@@ -1,10 +1,12 @@
-// Visitor analytics with Microsoft Clarity, behind a cookie consent banner.
+// Visitor analytics with Microsoft Clarity, plus a cookie consent banner for visitors in Europe.
 //
 // Runs only on the live site, so local builds (`build.py --serve`) and previews are not counted.
-// The Clarity project has cookies turned off by default (Clarity settings -> Setup -> Cookies: off), so
-// nothing is stored on a visitor's device until they press Accept. The choice is kept for 180 days and
-// sent to Clarity with its Consent API v2 on every page load. Ad storage is always denied.
-// "Cookie settings" in the footer opens the banner again so a visitor can change their mind.
+// Clarity's own cookie setting is on (the default). Clarity itself sets no cookies and collects nothing
+// for visits from the EEA, the UK and Switzerland until it receives a consent signal, so the banner is
+// shown automatically only to visitors who appear to be in Europe (judged from the browser's time zone,
+// which needs no lookup of the visitor's IP; an unknown or UTC time zone also gets the banner).
+// The choice is kept for 180 days and sent with Clarity's Consent API v2 on every page load; ad storage
+// is always denied. "Cookie settings" in the footer lets any visitor open the banner and opt in or out.
 (function () {
   'use strict';
 
@@ -12,6 +14,13 @@
   var CLARITY_ID = 'zn2zvs3252';
   var KEY = 'cr-consent';
   var MAX_AGE = 180 * 24 * 60 * 60 * 1000;
+  // EEA territories whose time zones are not under Europe/.
+  var EUROPE_EXTRA = [
+    'Atlantic/Reykjavik', 'Atlantic/Canary', 'Atlantic/Madeira', 'Atlantic/Azores', 'Atlantic/Faroe',
+    'Arctic/Longyearbyen', 'Africa/Ceuta', 'Asia/Nicosia', 'Asia/Famagusta', 'America/Cayenne',
+    'America/Guadeloupe', 'America/Martinique', 'America/Marigot', 'America/St_Barthelemy',
+    'Indian/Reunion', 'Indian/Mayotte'
+  ];
 
   if (location.hostname !== HOST) return;
 
@@ -38,6 +47,13 @@
     try { localStorage.setItem(KEY, JSON.stringify({ v: choice, t: Date.now() })); } catch (e) {}
   }
 
+  function inEurope() {
+    var tz = '';
+    try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+    if (!tz || tz === 'UTC' || tz.indexOf('Etc/') === 0) return true;
+    return tz.indexOf('Europe/') === 0 || EUROPE_EXTRA.indexOf(tz) !== -1;
+  }
+
   var banner = null;
 
   function build() {
@@ -46,9 +62,10 @@
     banner.setAttribute('aria-label', 'Cookie consent');
     banner.innerHTML =
       '<p>Conference Radar uses <strong>Microsoft Clarity</strong> to see how many people visit and how ' +
-      'the site is used (page views, clicks, scrolling and session replays). Clarity sets ' +
-      'cookies only if you accept. <a href="https://privacy.microsoft.com/privacystatement" ' +
-      'rel="noopener" target="_blank">Microsoft Privacy Statement</a></p>' +
+      'the site is used (page views, clicks, scrolling and session replays). Clarity uses cookies for ' +
+      'this. Accept to allow them or Decline to turn them off. ' +
+      '<a href="https://privacy.microsoft.com/privacystatement" rel="noopener" target="_blank">' +
+      'Microsoft Privacy Statement</a></p>' +
       '<div class="consent-actions">' +
       '<button type="button" class="btn small" data-choice="denied">Decline</button>' +
       '<button type="button" class="btn small primary" data-choice="granted">Accept</button>' +
@@ -70,7 +87,8 @@
   }
 
   var choice = stored();
-  if (choice) signal(choice); else show();
+  if (choice) signal(choice);
+  else if (inEurope()) show();
 
   var settings = document.getElementById('cookie-settings');
   if (settings) {
