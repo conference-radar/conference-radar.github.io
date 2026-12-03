@@ -330,6 +330,24 @@ dialog::backdrop { background: rgba(10,12,20,.45); }
 dialog h2 { margin: 0 36px 2px 0; font-size: 19px; }
 
 .site-footer { color: var(--muted); font-size: 12.5px; padding-top: 18px; padding-bottom: 28px; }
+.site-footer p { margin: 0 0 6px; }
+.linklike { background: none; border: 0; padding: 0; font: inherit; color: var(--accent); cursor: pointer; }
+.linklike:hover { text-decoration: underline; }
+
+/* Cookie consent banner (site/analytics.js) */
+.consent {
+  position: fixed; z-index: 50; left: 16px; right: 16px; bottom: 16px; margin: 0 auto; max-width: 760px;
+  display: flex; align-items: center; gap: 14px 18px; padding: 12px 16px;
+  background: var(--surface); color: var(--text); border: 1px solid var(--border); border-radius: var(--radius);
+  box-shadow: 0 8px 30px rgba(0,0,0,.18); font-size: 13px;
+}
+.consent[hidden] { display: none; }
+.consent p { margin: 0; flex: 1; }
+.consent-actions { display: flex; gap: 8px; flex-shrink: 0; }
+@media (max-width: 760px) {
+  .consent { flex-direction: column; align-items: stretch; left: 8px; right: 8px; bottom: 8px; }
+  .consent-actions { justify-content: flex-end; }
+}
 
 :root[data-theme="dark"] .cal-day.today .num, :root[data-theme="dark"] .filters-toggle .n { color: #0b1020; }
 @media (prefers-color-scheme: dark) {
