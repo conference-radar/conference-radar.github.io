@@ -42,7 +42,19 @@ editions:
     time: "20:00"
     tz: CET
     label: Extended from 2026-01-07
+- year: 2027
+  start: 2027-03-09
+  end: 2027-03-09
+  location: Lille Grand Palais, Lille, France
+  url: https://www.cecyf.fr/coriin/coriin-2027/
+  deadlines:
+  - kind: submission
+    date: 2026-12-07
+    time: "23:59"
+    tz: CET
 sources:
+- https://www.cecyf.fr/coriin/coriin-2027/
+- https://cfp.cecyf.fr/coriin-2027/cfp
 - https://www.cecyf.fr/coriin/coriin-2026/
 - https://cfp.cecyf.fr/coriin2026/cfp
 - https://www.cecyf.fr/coriin/coriin-2025/
@@ -51,5 +63,4 @@ sources:
 unverified:
 - The CFP invites optional 5 to 20 page articles in a publication format, but no page says where they are published
 - Notification dates are not published
-- CoRIIN 2027 not yet announced as of 2026-11-07
-last_verified: 2026-11-07
+last_verified: 2026-12-04

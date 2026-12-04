@@ -59,19 +59,30 @@ editions:
   start: 2027-08-07
   end: 2027-08-17
   location: Kyoto, Japan (Aug 7 to 13) and Hengqin, China (Aug 15 to 17)
-  url: https://www.ijcai.org/
-  deadlines: []
+  url: https://2027.ijcai.org/
+  deadlines:
+  - kind: abstract
+    date: 2027-01-04
+    time: '23:59'
+    tz: AoE
+  - kind: submission
+    date: 2027-01-11
+    time: '23:59'
+    tz: AoE
+  - kind: notification
+    date: 2027-04-21
+    time: '23:59'
+    tz: AoE
 sources:
 - https://www.ijcai.org/
 - https://2026.ijcai.org/
+- https://2027.ijcai.org/
 - https://2026.ijcai.org/ijcai-ecai-2026-call-for-papers-main-track/
 - https://www.ijcai.org/proceedings/2026/
 - https://portal.core.edu.au/conf-ranks/?search=IJCAI&by=acronym&source=ICORE2026
 - https://github.com/ccfddl/ccf-deadlines (CCF 2026 and 2022 list PDFs)
 - https://csconfstats.xoveexu.com/conferences/ijcai/
 unverified:
-- IJCAI 2027 submission deadlines not announced (2027.ijcai.org is password protected); past pattern suggests mid
-  January 2027
 - 'IJCAI-ECAI 2026 main track acceptance: a third-party aggregator reports 13.6% (713/5233); the official proceedings
   list 693 main track papers but no official submission count was found, so the acceptance_rate field is left empty'
-last_verified: 2026-09-28
+last_verified: 2026-12-04

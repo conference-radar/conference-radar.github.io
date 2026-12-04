@@ -37,7 +37,10 @@ editions:
   end: 2027-03-21
   location: Chemnitz, Germany
   url: https://chemnitzer.linux-tage.de/2027/de/
-  deadlines: []
+  deadlines:
+  - kind: submission
+    date: 2027-01-06
+    label: Talks and workshops (Call for Lectures)
 sources:
 - https://chemnitzer.linux-tage.de/
 - https://chemnitzer.linux-tage.de/2026/en/
@@ -45,8 +48,8 @@ sources:
 - https://chemnitzer.linux-tage.de/2026/de/presse/mitteilungen/pm01
 - https://chemnitzer.linux-tage.de/2026/de/presse/rueckblick
 - https://chemnitzer.linux-tage.de/2027/de/
+- https://chemnitzer.linux-tage.de/2027/de/programm/call-for-lectures
 - https://portal.core.edu.au/conf-ranks/?search=CLT&by=all&source=ICORE2026
 unverified:
-- CLT 2027 call for lectures not yet published
 - Not listed in the CORE ICORE2026 portal
-last_verified: 2026-10-17
+last_verified: 2026-12-04

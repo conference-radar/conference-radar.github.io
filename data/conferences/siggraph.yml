@@ -71,13 +71,45 @@ editions:
   end: 2027-08-12
   location: Anaheim, California, USA (Anaheim Convention Center)
   url: https://s2027.siggraph.org/
+  deadlines:
+  - kind: abstract
+    date: 2027-01-21
+    time: "22:00"
+    tz: UTC
+    label: Technical papers submission form
+  - kind: submission
+    date: 2027-01-28
+    time: "22:00"
+    tz: UTC
+    label: Technical papers
+  - kind: other
+    date: 2027-01-29
+    time: "22:00"
+    tz: UTC
+    label: Upload and conflicts deadline
+  - kind: other
+    date: 2027-03-15
+    time: "22:00"
+    tz: UTC
+    label: Rebuttals due
+  - kind: notification
+    date: 2027-04-05
+  - kind: other
+    date: 2027-05-04
+    time: "22:00"
+    tz: UTC
+    label: Revised paper due for final review
+  - kind: camera_ready
+    date: 2027-05-11
+    time: "22:00"
+    tz: UTC
 sources:
 - https://s2026.siggraph.org/
 - https://s2026.siggraph.org/program/technical-papers/
 - https://s2027.siggraph.org/
+- https://s2027.siggraph.org/program/technical-papers/
 - https://portal.core.edu.au/conf-ranks/?search=SIGGRAPH&by=all&source=ICORE2026
 - https://raw.githubusercontent.com/WenyanLiu/CCFrank4dblp/master/data/ccfRankUrl.js (CCF list mirror)
 unverified:
-- SIGGRAPH 2027 technical paper deadlines not announced as of 2026-10-11
 - CCF rank checked via the CCFrank4dblp mirror, not on ccf.org.cn directly
-last_verified: 2026-10-11
+last_verified: 2026-12-04

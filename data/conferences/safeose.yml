@@ -38,12 +38,13 @@ editions:
   status: confirmed
   deadlines:
   - kind: other
-    date: 2026-11-30
+    date: 2026-12-04
     tz: AoE
-    label: Hackathon submissions
+    label: Hackathon submissions (extended from 2026-11-30)
   - kind: submission
-    date: 2026-12-10
+    date: 2026-12-13
     tz: AoE
+    label: Papers (extended from 2026-12-10 on the workshop site)
   - kind: notification
     date: 2027-01-27
   - kind: camera_ready
@@ -60,4 +61,5 @@ unverified:
 - Whether SafeOSE continues as an annual workshop after 2027 and where (first edition)
 - Not checked against the CCF 2026 list directly (not believed to be listed)
 - Acceptance rate and registration fee not published yet
-last_verified: 2026-11-27
+- The NDSS CFP page still lists the original 2026-12-10 paper deadline; the workshop site shows the extension to 2026-12-13
+last_verified: 2026-12-04

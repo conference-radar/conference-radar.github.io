@@ -11,19 +11,20 @@ organizer: RP Steering Committee with a local host institution
 organizer_country: [europe]
 proceedings: Springer LNCS
 archival: true
-fee: About 350 EUR early regular, 200 EUR early student (2025)
+fee: 350 EUR early regular, 250 EUR early student (2026)
 typical:
   deadline_months: [7]
   conference_months: [9, 10]
 links:
-  website: https://rp25.software.imdea.org/
+  website: https://math.utu.fi/rp26/
 notes:
 - Theory conference on reachability problems in computational models, verification, automata, logic and algebraic structures, held since 2007
 - Proceedings in Springer LNCS
 - Regular papers up to 12 pages in LNCS format excluding bibliography and appendices, single-blind review
 - Also accepts presentation-only submissions (published elsewhere or 2-page abstracts), not included in the proceedings
 - Small conference; 12 regular papers accepted in 2025
-- Held in Europe (Kaiserslautern 2022, Nice 2023, Vienna 2024, Madrid 2025)
+- Held in Europe (Kaiserslautern 2022, Nice 2023, Vienna 2024, Madrid 2025, Turku 2026)
+- 2026 proceedings published as Springer LNCS 17140
 - Not listed in ICORE2026; not on the CCF 2026 list
 editions:
 - year: 2025
@@ -45,7 +46,29 @@ editions:
     date: 2025-08-13
   - kind: camera_ready
     date: 2025-09-05
+- year: 2026
+  label: 20th RP
+  start: 2026-10-21
+  end: 2026-10-23
+  location: Turku, Finland (University of Turku)
+  url: https://math.utu.fi/rp26/
+  deadlines:
+  - kind: submission
+    date: 2026-06-30
+    label: Regular papers (extended from 2026-06-21)
+  - kind: notification
+    date: 2026-08-03
+    label: Regular papers
+  - kind: other
+    date: 2026-08-10
+    label: Presentation-only submissions
+  - kind: camera_ready
+    date: 2026-08-21
 sources:
+- https://math.utu.fi/rp26/
+- https://math.utu.fi/rp26/important-dates/
+- https://math.utu.fi/rp26/submissions/
+- https://math.utu.fi/rp26/registration/
 - https://rp25.software.imdea.org/
 - https://rp25.software.imdea.org/aside.html
 - https://rp25.software.imdea.org/submission.html
@@ -54,8 +77,8 @@ sources:
 - https://rp25.software.imdea.org/past_rps.html
 - https://rp25.software.imdea.org/program_committee.html
 - https://portal.core.edu.au/conf-ranks/?search=Reachability&by=all&source=ICORE2026
-last_verified: 2026-11-27
+last_verified: 2026-12-04
 unverified:
-- RP 2026 (reportedly in Turku, Finland) is not recorded because its official website was not found
-- No RP 2027 edition announced as of 2026-11-27
+- No RP 2027 edition announced as of 2026-12-04
+- RP 2026 deadline time zones not stated on the official page
 - CCF list checked in a mirrored copy of the CCF 2026 list PDF (ccf.org.cn behind a captcha)

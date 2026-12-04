@@ -12,13 +12,14 @@ organizer_country: [china]
 proceedings: None (talks only)
 archival: false
 typical:
-  deadline_months: [7]
-  conference_months: [9]
+  deadline_months: [7, 9]
+  conference_months: [9, 10]
 links:
-  website: https://rustcc.cn/2025conf/
+  website: https://rustchinaconf.org/
 notes:
 - Community conference on the Rust programming language in China, hosted by RustCC (rustcc.cn), the Rust Chinese community
 - 2025 edition held together with RustGlobal China in Hangzhou, marking 10 years of Rust; Shanghai in 2024
+- 2026 edition co-located with GOSIM Shenzhen 2026 (theme Rust and AI; tracks Rust for AI, AI for Rust, Rust in Production); tickets 299 to 425 CNY
 - Talk proposals (abstract of 200 to 300 words) through a Google Form; talks are 25 minutes plus 5 minutes of discussion, in Chinese or English, on site only
 - 2025 tracks covered production use in industry, language ecosystem, and Rust for AI and OS infrastructure
 - No papers or proceedings; talks only
@@ -43,11 +44,26 @@ editions:
     label: Talk proposals
   - kind: notification
     date: 2025-08-05
+- year: 2026
+  label: RustChinaConf 2026
+  start: 2026-10-15
+  end: 2026-10-17
+  location: Aden Hotel Shenzhen Nanshan, Shenzhen, China (with GOSIM Shenzhen 2026)
+  url: https://rustchinaconf.org/
+  deadlines:
+  - kind: submission
+    date: 2026-09-20
+    time: "23:59"
+    tz: UTC+8
+    label: Talk proposals
 sources:
+- https://rustchinaconf.org/
+- https://shenzhen2026.gosim.org/
 - https://rustcc.cn/2025conf/
 - https://rustcc.cn/2025conf/cfp.html
 - https://rustcc.cn/2024conf/
 - https://portal.core.edu.au/conf-ranks/?search=RustChinaConf&by=all&source=ICORE2026
 unverified:
-- No 2026 or 2027 edition page found on rustcc.cn as of 2026-11-27 (rustcc.cn/2026conf/ and rustcc.cn/2027conf/ return 404)
-last_verified: 2026-11-27
+- 2027 edition not announced as of 2026-12-04
+- 2026 talk notification date not stated on the official site
+last_verified: 2026-12-04

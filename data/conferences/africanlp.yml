@@ -16,7 +16,7 @@ typical:
   deadline_months: [12, 3]
   conference_months: [3, 5, 7]
 links:
-  website: https://sites.google.com/view/africanlp2026
+  website: https://africanlp.github.io/2027/home
 notes:
 - Workshop on NLP for African languages, corpora and tasks that matter in the African context; held every year since
   2020
@@ -59,8 +59,23 @@ editions:
   start: 2027-03-13
   end: 2027-03-13
   location: Athens, Greece (co-located with EACL 2027)
-  url: https://2027.eacl.org/program/workshops/
+  url: https://africanlp.github.io/2027/home
+  deadlines:
+  - kind: submission
+    date: 2026-12-15
+    time: "23:59"
+    tz: AoE
+    label: Direct submission
+  - kind: other
+    date: 2026-12-22
+    time: "23:59"
+    tz: AoE
+    label: ARR commitment
+  - kind: notification
+    date: 2027-01-09
 sources:
+- https://africanlp.github.io/2027/home
+- https://africanlp.github.io/2027/dates
 - https://sites.google.com/view/africanlp2026
 - https://sites.google.com/view/africanlp2025
 - https://sites.google.com/view/africanlp2024
@@ -70,8 +85,9 @@ sources:
 - https://2027.eacl.org/program/workshops/
 - https://2027.eacl.org/
 - https://portal.core.edu.au/conf-ranks/?search=AfricaNLP&by=all&source=ICORE2026
-last_verified: 2026-11-27
+last_verified: 2026-12-04
 unverified:
 - 2026 submission deadline taken from the OpenReview venue page; the workshop site no longer lists the 2026 deadlines
 - 2026 notification and camera-ready dates not found on an official page
-- AfricaNLP 2027 listed for Saturday, March 13, 2027 on the EACL 2027 workshops page; workshop website and deadlines not announced as of 2026-11-27
+- AfricaNLP 2027 listed for Saturday, March 13, 2027 on the EACL 2027 workshops page; the workshop site still says the workshop day is to be announced
+- AfricaNLP 2027 camera-ready date not announced as of 2026-12-04

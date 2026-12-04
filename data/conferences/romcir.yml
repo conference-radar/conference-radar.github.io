@@ -19,6 +19,7 @@ links:
 notes:
 - Workshop at ECIR on misinformation, credibility assessment and retrieval of trustworthy information
 - Held every year with ECIR since 2021 (Lucca online 2021, Stavanger 2022, Dublin 2023, Glasgow 2024, Lucca 2025, Delft 2026, Southampton 2027)
+- The 2027 call names CEUR-WS or BCS eWiC as the planned proceedings venue, to be fixed after review; regular papers 10 to 14 pages, short papers 5 to 9 pages
 - Proceedings of the 2021 to 2025 editions in CEUR-WS (Vol-2838, 3138, 3406, 3677, 3986)
 - Regular papers 12 to 15 pages and short papers 6 to 11 pages in LNCS style; single-blind review via EasyChair
 - Already published or preliminary work may be presented without inclusion in the proceedings
@@ -43,13 +44,30 @@ editions:
     date: 2026-02-14
     tz: AoE
 - year: 2027
-  start: 2027-03-21
-  end: 2027-03-21
+  start: 2027-03-25
+  end: 2027-03-25
   location: Southampton, UK (with ECIR 2027)
   url: https://romcir.disco.unimib.it/2027-edition/2027-workshop
+  deadlines:
+  - kind: abstract
+    date: 2027-01-10
+    time: "23:59"
+    tz: AoE
+  - kind: submission
+    date: 2027-01-17
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-02-14
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-03-14
+    tz: AoE
 sources:
 - https://romcir.disco.unimib.it/
 - https://romcir.disco.unimib.it/2026-edition/2026-workshop/
+- https://romcir.disco.unimib.it/2027-edition/2027-workshop
+- https://romcir.disco.unimib.it/2027-edition/2027-workshop/submission-and-participation-instructions/
 - https://romcir.disco.unimib.it/2026-edition/2026-workshop/important-dates-aoe/
 - https://romcir.disco.unimib.it/2026-edition/2026-workshop/submission-instructions/
 - https://romcir.disco.unimib.it/2025-edition/2025-workshop/proceedings/
@@ -58,6 +76,5 @@ sources:
 - https://portal.core.edu.au/conf-ranks/?search=ROMCIR&by=all&source=ICORE2026
 unverified:
 - The 2026 call says accepted papers go into a proceedings volume but does not name the series; no 2026 volume found on CEUR-WS yet
-- No 2027 deadlines announced yet
-- The official 2027 page gives the workshop date as "March 21, 2026" with ECIR 2027; read as 2027-03-21, not yet confirmed on an ECIR 2027 page
-last_verified: 2026-11-07
+- 2027 proceedings series (CEUR-WS or BCS eWiC) not decided yet
+last_verified: 2026-12-04

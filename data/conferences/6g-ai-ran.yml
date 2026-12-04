@@ -17,7 +17,7 @@ typical:
 links:
   website: https://infocom2026.ieee-infocom.org/first-workshop-ai-native-distributed-intelligence-6g-networks-6g-ai-ran-2026-call-papers
 notes:
-- One-day workshop co-located with IEEE INFOCOM; first held with INFOCOM 2026 in Tokyo
+- One-day workshop co-located with IEEE INFOCOM; first held with INFOCOM 2026 in Tokyo, second edition with INFOCOM 2027 in Hawaii
 - Topics are AI-native 6G RAN and core networks (AI air interfaces, RIC control, Open RAN, federated edge learning, ISAC, RIS, NTN, testbeds)
 - Accepted papers appear in IEEE Xplore, subject to registration and presentation
 - Papers up to 6 pages in the IEEE INFOCOM workshop format, submitted via EDAS
@@ -39,12 +39,24 @@ editions:
     label: Extended from 2026-02-02
   - kind: camera_ready
     date: 2026-02-16
+- year: 2027
+  start: 2027-05-24
+  end: 2027-05-24
+  location: Hawaii, USA (with IEEE INFOCOM 2027)
+  url: https://infocom2027.ieee-infocom.org/workshop-ai-native-distributed-intelligence-6g-networks-6g-ai-ran-cfp
+  deadlines:
+  - kind: submission
+    date: 2026-12-29
+  - kind: notification
+    date: 2027-02-02
+  - kind: camera_ready
+    date: 2027-02-16
 sources:
+- https://infocom2027.ieee-infocom.org/workshop-ai-native-distributed-intelligence-6g-networks-6g-ai-ran-cfp
+- https://infocom2027.ieee-infocom.org/call-workshop-papers
 - https://infocom2026.ieee-infocom.org/first-workshop-ai-native-distributed-intelligence-6g-networks-6g-ai-ran-2026-call-papers
 - https://infocom2026.ieee-infocom.org/workshops
 - https://portal.core.edu.au/conf-ranks/?search=AI-RAN&by=all&source=ICORE2026
 unverified:
-- Whether a 2027 edition will be held with IEEE INFOCOM 2027; the INFOCOM 2027 workshop list was not yet published
-- Frequency assumed annual; only the 2026 edition has been held so far
 - Time zone of the deadlines (not stated on the workshop page)
-last_verified: 2026-10-17
+last_verified: 2026-12-04

@@ -7,7 +7,7 @@ areas: [software, security, systems]
 region: europe
 language: english
 frequency: irregular
-organizer: RSSRail Steering Committee (2025 hosted by CNR-ISTI, Pisa)
+organizer: RSSRail Steering Committee (2025 hosted by CNR-ISTI, Pisa; 2027 by the German Centre for Rail Traffic Research (DZSF), Dresden)
 organizer_country: [europe]
 proceedings: Springer LNCS
 archival: true
@@ -19,7 +19,7 @@ notes:
 - Working conference on formal methods for reliability, safety and security of railway systems, mixing academia
   and rail industry (SNCF, RATP, Siemens, Hitachi, CLEARSY)
 - Proceedings in Springer LNCS; special issues planned for extended versions of selected papers
-- Held in Europe at irregular intervals (Paris 2016, Pistoia 2017, Lille 2019, Paris 2022, Berlin 2023, Pisa 2025)
+- Held in Europe at irregular intervals (Paris 2016, Pistoia 2017, Lille 2019, Paris 2022, Berlin 2023, Pisa 2025, Dresden 2027)
 - Regular papers up to 16 pages and short papers up to 8 pages in LNCS format, plus journal-first, tutorial and
   poster tracks; submission via EasyChair
 - EURNEX sponsors a 500 EUR best student paper award
@@ -54,7 +54,32 @@ editions:
   - kind: notification
     date: 2025-10-10
     label: Posters
+- year: 2027
+  start: 2027-06-02
+  end: 2027-06-04
+  location: Dresden, Germany
+  url: https://rssrail2027.dzsf.de/WebS/RSSRail2027/EN/home_node.html
+  deadlines:
+  - kind: abstract
+    date: 2027-02-05
+    label: Papers and tutorials
+  - kind: submission
+    date: 2027-02-12
+    label: Papers
+  - kind: notification
+    date: 2027-03-26
+    label: Papers
+  - kind: abstract
+    date: 2027-04-02
+    label: Posters
+  - kind: camera_ready
+    date: 2027-04-11
+  - kind: notification
+    date: 2027-04-18
+    label: Posters
 sources:
+- https://rssrail2027.dzsf.de/WebS/RSSRail2027/EN/home_node.html
+- https://rssrail2027.dzsf.de/WebS/RSSRail2027/EN/01-Call-for-Papers/02-Proceedings-Dates/proceedings-dates_node.html
 - https://rssrail2025.isti.cnr.it/
 - https://rssrail2025.isti.cnr.it/cfp
 - https://rssrail2025.isti.cnr.it/series
@@ -62,6 +87,6 @@ sources:
 - https://rssrail2025.isti.cnr.it/registration
 - https://portal.core.edu.au/conf-ranks/?search=RSSRail&by=all&source=ICORE2026
 - https://www.ccf.org.cn/Academic_Evaluation/TCSE_SS_PDL/
-last_verified: 2026-11-27
+last_verified: 2026-12-04
 unverified:
-- Next edition (RSSRail 2027 or later) not announced on any official page found as of 2026-11-27
+- RSSRail 2027 deadline times and time zone not stated; early-bird registration deadline still to be determined

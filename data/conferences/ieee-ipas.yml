@@ -15,8 +15,8 @@ archival: true
 rank:
   core: C
 typical:
-  deadline_months: [7]
-  conference_months: [1]
+  deadline_months: [7, 11]
+  conference_months: [1, 4]
 links:
   website: https://ipas.ieee.tn/
 notes:
@@ -24,7 +24,7 @@ notes:
 - Technically sponsored by IEEE Region 8, the IEEE France and Tunisia sections and their SP chapters
 - Proceedings in IEEE Xplore (IEEE catalog CFP2540Z for 2025)
 - CORE C in ICORE2026
-- 2025 edition held in Lyon, France
+- 2025 edition held in Lyon, France; no 2026 edition; 7th edition in April 2027 at Universitat Jaume I, Castellon, Spain
 - Not to be confused with the SPIE/IS&T Image Processing, Algorithms and Systems conference
 editions:
 - year: 2025
@@ -39,11 +39,28 @@ editions:
     date: 2024-08-30
   - kind: camera_ready
     date: 2024-09-10
+- year: 2027
+  start: 2027-04-06
+  end: 2027-04-08
+  location: Universitat Jaume I, Castellon de la Plana, Spain
+  url: https://events.vtools.ieee.org/m/563249
+  deadlines:
+  - kind: submission
+    date: 2026-11-10
+  - kind: notification
+    date: 2026-12-15
+  - kind: camera_ready
+    date: 2027-01-25
+  - kind: other
+    date: 2027-01-30
+    label: Author registration
 sources:
+- https://events.vtools.ieee.org/m/563249
 - https://enotice.vtools.ieee.org/public/148767
 - https://www.proceedings.com/79331.html
 - https://portal.core.edu.au/conf-ranks/?search=IPAS&by=all&source=ICORE2026
 unverified:
 - Official site ipas.ieee.tn blocks automated access; dates taken from the organizers' IEEE vTools call for papers
-- Locations of editions before 2025 and any 7th edition not checked on an official page (ipas.ieee.tn still returns 403 to automated access as of 2026-11-14)
-last_verified: 2026-11-20
+- Locations of editions before 2025 not checked on an official page (ipas.ieee.tn still returns 403 to automated access as of 2026-12-04)
+- IPAS 2027 dates taken from the organizers' IEEE vTools event page; deadline time zone not stated
+last_verified: 2026-12-04

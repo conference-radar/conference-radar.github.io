@@ -17,9 +17,9 @@ typical:
 links:
   website: https://infocom2026.ieee-infocom.org/second-workshop-workshop-quantum-networked-applications-and-protocols-qunap-call-papers
 notes:
-- One-day workshop co-located with IEEE INFOCOM; first held in London in 2025, second edition in Tokyo in 2026
+- One-day workshop co-located with IEEE INFOCOM; first held in London in 2025, second edition in Tokyo in 2026, third with INFOCOM 2027 in Hawaii
 - Accepted and presented papers appear in the IEEE INFOCOM workshop proceedings in IEEE Xplore
-- Papers up to 6 pages in IEEE conference format, submitted via EDAS
+- Papers up to 6 pages in IEEE conference format; submitted via EDAS up to 2026, via the new INFOCOM workshops system (reviewsdue.com) in 2027
 - Topics are quantum networks and the quantum Internet, QKD, distributed quantum computing, quantum network protocols and testbeds
 - Not listed in ICORE2026
 editions:
@@ -49,15 +49,27 @@ editions:
     date: 2026-02-02
   - kind: camera_ready
     date: 2026-02-16
+- year: 2027
+  start: 2027-05-24
+  end: 2027-05-24
+  location: Hawaii, USA (with IEEE INFOCOM 2027)
+  url: https://infocom2027.ieee-infocom.org/workshop-quantum-networked-applications-and-protocols-qunap-2027
+  deadlines:
+  - kind: submission
+    date: 2026-12-29
+  - kind: notification
+    date: 2027-02-02
+  - kind: camera_ready
+    date: 2027-02-16
 sources:
+- https://infocom2027.ieee-infocom.org/workshop-quantum-networked-applications-and-protocols-qunap-2027
+- https://infocom2027.ieee-infocom.org/call-workshop-papers
 - https://infocom2026.ieee-infocom.org/second-workshop-workshop-quantum-networked-applications-and-protocols-qunap-call-papers
 - https://infocom2025.ieee-infocom.org/first-workshop-quantum-networked-applications-and-protocols-qunap-call-papers
 - https://infocom2025.ieee-infocom.org/program/workshops
 - https://infocom2026.ieee-infocom.org/workshops
 - https://portal.core.edu.au/conf-ranks/?search=QuNAP&by=all&source=ICORE2026&sort=atitle&page=1
 unverified:
-- Whether a 2027 edition will be held with IEEE INFOCOM 2027 (Honolulu, May 24, 2027 workshop day); the INFOCOM 2027
-  workshop list was not yet published
 - Time zone of the deadlines (not stated on the workshop pages)
 - CCF 2026 list not checked on ccf.org.cn directly; workshop not expected to be listed
-last_verified: 2026-10-17
+last_verified: 2026-12-04

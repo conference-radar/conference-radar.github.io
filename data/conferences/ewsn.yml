@@ -81,13 +81,34 @@ editions:
   url: https://ewsn27.diag.uniroma1.it/
   status: confirmed
   deadlines:
-  - kind: submission
+  - kind: abstract
     date: 2026-12-10
     time: "23:59"
     tz: AoE
+    label: Winter round (extended from 2026-12-03)
+  - kind: submission
+    date: 2026-12-17
+    time: "23:59"
+    tz: AoE
+    label: Winter round (extended from 2026-12-10)
+  - kind: notification
+    date: 2027-02-12
     label: Winter round
+  - kind: abstract
+    date: 2027-03-18
+    time: "23:59"
+    tz: AoE
+    label: Spring round
   - kind: submission
     date: 2027-03-25
+    time: "23:59"
+    tz: AoE
+    label: Spring round
+  - kind: notification
+    date: 2027-05-21
+    label: Spring round
+  - kind: camera_ready
+    date: 2027-06-18
     label: Spring round
 sources:
 - https://ewsn.org/
@@ -101,9 +122,8 @@ sources:
 - https://portal.core.edu.au/conf-ranks/?search=EWSN&by=all&source=ICORE2026&sort=atitle&page=1
 - https://raw.githubusercontent.com/WenyanLiu/CCFrank4dblp/master/data/ccfRankFull.js
 unverified:
-- EWSN 2027 abstract, notification and camera-ready dates (only the two submission dates are announced so far); the
-  winter time comes from HotCRP (Dec 11, 2026, 06:59:59 EST, which is Dec 10 23:59 AoE), spring time zone not stated
+- EWSN 2027 winter round camera-ready date not announced yet
 - Absence from the CCF list checked via a mirror of the CCF list, not on ccf.org.cn directly (site blocks automated
   access)
 - Acceptance rate (not stated on the official pages)
-last_verified: 2026-11-27
+last_verified: 2026-12-04

@@ -61,17 +61,39 @@ editions:
   end: 2027-09-17
   location: Vienna, Austria (University of Vienna)
   url: https://www.esorics2027.org/
-  deadlines: []
+  deadlines:
+  - kind: submission
+    date: 2027-01-08
+    time: '23:59'
+    tz: AoE
+    label: Winter cycle
+  - kind: notification
+    date: 2027-03-10
+    label: Winter cycle
+  - kind: camera_ready
+    date: 2027-03-24
+    label: Winter cycle
+  - kind: submission
+    date: 2027-04-20
+    time: '23:59'
+    tz: AoE
+    label: Spring cycle
+  - kind: notification
+    date: 2027-06-12
+    label: Spring cycle
+  - kind: camera_ready
+    date: 2027-06-26
+    label: Spring cycle
 sources:
 - https://sites.google.com/di.uniroma1.it/esorics2026/home
 - https://sites.google.com/di.uniroma1.it/esorics2026/call-for/papers
 - https://sites.google.com/di.uniroma1.it/esorics2026/attend/registration
 - https://conf.laas.fr/esorics/
 - https://www.esorics2027.org/
+- https://www.esorics2027.org/call-for/papers
 - https://portal.core.edu.au/conf-ranks/?search=ESORICS&by=all&source=ICORE2026&sort=atitle&page=1
 - http://jianying.space/conference-ranking.html
 unverified:
-- ESORICS 2027 submission deadlines not yet announced (main conference 13 to 15 September, workshops 16 to 17 September 2027)
 - Full registration fee table for 2026 not available (online registration closed)
 - Acceptance rate taken from Jianying Zhou's statistics page
-last_verified: 2026-11-27
+last_verified: 2026-12-04

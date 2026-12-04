@@ -73,6 +73,11 @@ editions:
     time: "23:59"
     tz: AoE
     label: Direct submission
+  - kind: other
+    date: 2026-12-22
+    time: "23:59"
+    tz: AoE
+    label: ARR commitment
   - kind: notification
     date: 2027-01-05
     time: "23:59"
@@ -89,6 +94,5 @@ sources:
 - https://aclanthology.org/volumes/2024.eacl-srw/
 - https://portal.core.edu.au/conf-ranks/?search=SRW&by=all&source=ICORE2026
 unverified:
-- "EACL 2027 SRW ARR commitment deadline is printed as December 22, 2027 on the call page (apparently a typo, left out)"
 - EACL 2027 SRW workshop day not announced; the edition uses the EACL 2027 conference dates
-last_verified: 2026-11-27
+last_verified: 2026-12-04

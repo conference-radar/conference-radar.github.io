@@ -51,12 +51,29 @@ editions:
     tz: AoE
     label: Forum, Doctoral Consortium, Research Projects
 - year: 2027
-  location: Athens, Greece
+  start: 2027-05-18
+  end: 2027-05-21
+  location: Athens, Greece (Harokopio University of Athens)
   url: https://www.rcis-conf.com/rcis2027/
+  deadlines:
+  - kind: abstract
+    date: 2027-01-10
+  - kind: submission
+    date: 2027-01-17
+  - kind: notification
+    date: 2027-03-15
+  - kind: camera_ready
+    date: 2027-04-04
+    label: Camera-ready and author registration
+  - kind: submission
+    date: 2027-03-07
+    label: Forum, Doctoral Consortium, Research Projects
 sources:
 - https://www.rcis-conf.com/rcis2026/
 - https://www.rcis-conf.com/rcis2026/pages_program.php
 - https://www.rcis-conf.com/rcis2027/
+- https://www.rcis-conf.com/rcis2027/calls.html
+- https://www.rcis-conf.com/rcis2027/call-forum.html
 - https://www.rcis-conf.com/rcis2025/
 - https://www.rcis-conf.com/rcis2024/
 - https://www.rcis-conf.com/rcis2023/
@@ -64,6 +81,6 @@ sources:
 - https://www.rcis-conf.com/rcis2021/
 - https://portal.core.edu.au/conf-ranks/?search=RCIS&by=all&source=ICORE2026
 unverified:
-- RCIS 2027 dates and deadlines not yet announced (page under construction)
+- Time zone of the 2027 deadlines (not stated on the 2027 pages; 2026 used AoE)
 - dblp page not checked (dblp blocked automated access)
-last_verified: 2026-11-07
+last_verified: 2026-12-04
