@@ -1,0 +1,80 @@
+id: ukrprog
+name: UkrPROG
+full_name: International Scientific and Practical Programming Conference
+type: conference
+tier: minor
+areas: [software, ai, security]
+region: europe
+language: mixed
+frequency: annual
+organizer: Institute of Software Systems of the National Academy of Sciences of Ukraine
+organizer_country: [other]
+proceedings: CEUR-WS (selected extended papers)
+archival: true
+typical:
+  deadline_months: [4]
+  conference_months: [5]
+links:
+  website: http://isofts.kiev.ua/UKRPROG/2026/
+notes:
+- Long-running Ukrainian conference on programming and software engineering (16th edition in 2026), held at the Cybernetics Center of the NAS of Ukraine in Kyiv
+- Run by the Institute of Software Systems and the Glushkov Institute of Cybernetics of the NAS of Ukraine, with the Ministry of Education and Science, Igor Sikorsky Kyiv Polytechnic Institute and Taras Shevchenko Kyiv National University
+- Sections on information security software systems, computer modelling, parallel and distributed programming, and AI
+- Since 2025 it includes two workshops, Software Engineering and Semantic Technologies (SEST) and Intelligent Information Technologies (UkrProg-IIT)
+- Talks in Ukrainian or English; held in person with video streaming, and the organizers advise remote participation where possible
+- Selected reports are published after the conference as extended English papers (9 to 20 pages) in CEUR-WS (Vol-3806 for 2024; Vol-4053 SEST and Vol-4049 IIT for 2025; Vol-4294 IIT for 2026); the 2024 page says other selected reports can go to the Ukrainian journal Problems in Programming
+- "Registration fee per paper: 900 UAH for Ukrainian authors (short paper), 100 EUR for foreign authors (2026)"
+- Not listed in CORE ICORE2026 or the CCF list
+editions:
+- year: 2025
+  start: 2025-05-13
+  end: 2025-05-14
+  location: Kyiv, Ukraine
+  url: http://isofts.kiev.ua/UKRPROG/2025/
+  deadlines:
+  - kind: submission
+    date: 2025-04-10
+  - kind: notification
+    date: 2025-04-17
+  - kind: other
+    date: 2025-05-07
+    label: Registration fee payment
+  - kind: other
+    date: 2025-05-28
+    label: Notification of recommendation for CEUR
+  - kind: camera_ready
+    date: 2025-06-26
+    label: Final CEUR version
+- year: 2026
+  start: 2026-05-05
+  end: 2026-05-06
+  location: Kyiv, Ukraine
+  url: http://isofts.kiev.ua/UKRPROG/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-04-02
+  - kind: notification
+    date: 2026-04-09
+  - kind: other
+    date: 2026-05-01
+    label: Registration fee payment
+  - kind: other
+    date: 2026-05-20
+    label: Notification of recommendation for CEUR
+  - kind: camera_ready
+    date: 2026-06-19
+    label: Final CEUR version
+sources:
+- http://isofts.kiev.ua/UKRPROG/2026/
+- http://isofts.kiev.ua/UKRPROG/2025/
+- http://isofts.kiev.ua/UKRPROG/2024/
+- https://ceur-ws.org/Vol-3806/
+- https://ceur-ws.org/Vol-4053/
+- https://ceur-ws.org/Vol-4049/
+- https://ceur-ws.org/Vol-4294/
+- https://portal.core.edu.au/conf-ranks/?search=UkrPROG&by=all&source=ICORE2026
+unverified:
+- UkrPROG 2027 not announced on the official site as of 2026-12-04
+- No main-conference CEUR-WS volume for 2025 or 2026 was found; only the SEST and IIT workshop volumes are listed
+- Acceptance rate not published
+last_verified: 2026-12-04

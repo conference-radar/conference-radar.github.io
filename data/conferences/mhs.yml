@@ -1,0 +1,70 @@
+id: mhs
+name: MHS
+full_name: International Symposium on Micro-NanoMechatronics and Human Science
+type: conference
+tier: minor
+areas: [systems, general]
+region: japan
+language: english
+frequency: annual
+organizer: Nagoya University and the City of Nagoya
+organizer_country: [japan]
+proceedings: IEEE Xplore (full papers, if the authors ask); conference proceedings for all papers
+archival: true
+typical:
+  deadline_months: [7, 8]
+  conference_months: [11, 12]
+links:
+  website: https://www.mein.nagoya-u.ac.jp/mhs/
+notes:
+- Annual international symposium in Nagoya since 1990 (started as the Micro Machine and Human Science symposium)
+- Organized by Nagoya University and the City of Nagoya; held at Noyori Conference Hall, Nagoya University (2025, 2026)
+- Micro and nano mechatronics, micro robotics and related human science topics; organized sessions proposed each May
+- Short papers (1 to 3 pages) appear only in the conference proceedings, not in IEEE Xplore
+- Full papers (4 to 6 pages, up to two extra pages at 20,000 JPY each) go into the proceedings and also IEEE Xplore
+  if the authors ask
+- Literature review manuscripts and review articles are not accepted
+- Paper deadline was extended in 2025 (by one week) and 2026 (by two weeks)
+- Not listed in ICORE2026 or the CCF list
+editions:
+- year: 2025
+  start: 2025-11-23
+  end: 2025-11-25
+  location: Noyori Conference Hall, Nagoya University, Nagoya, Japan
+  url: https://www.mein.nagoya-u.ac.jp/mhs/mhs2025-Top.html
+  deadlines:
+  - kind: other
+    date: 2025-05-23
+    label: Organized session proposals
+  - kind: submission
+    date: 2025-08-07
+    label: Short and full papers (extended from 2025-07-31)
+  - kind: notification
+    date: 2025-08-31
+  - kind: camera_ready
+    date: 2025-09-30
+- year: 2026
+  start: 2026-12-01
+  end: 2026-12-03
+  location: Noyori Conference Hall, Nagoya University, Nagoya, Japan
+  url: https://www.mein.nagoya-u.ac.jp/mhs/mhs2026-Top.html
+  deadlines:
+  - kind: other
+    date: 2026-05-22
+    label: Organized session proposals
+  - kind: submission
+    date: 2026-07-31
+    label: Short and full papers (extended from 2026-07-17)
+  - kind: notification
+    date: 2026-08-31
+  - kind: camera_ready
+    date: 2026-09-30
+sources:
+- https://www.mein.nagoya-u.ac.jp/mhs/
+- https://www.mein.nagoya-u.ac.jp/mhs/mhs2026-Top.html
+- https://www.mein.nagoya-u.ac.jp/mhs/submission26.html
+- https://www.mein.nagoya-u.ac.jp/mhs/mhs2025-Top.html
+unverified:
+- MHS 2027 dates
+- Registration fees
+last_verified: 2026-12-04

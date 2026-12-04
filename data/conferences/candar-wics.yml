@@ -1,0 +1,84 @@
+id: candar-wics
+name: WICS
+full_name: International Workshop on Information and Communication Security
+type: workshop
+tier: minor
+areas: [security, crypto]
+region: japan
+language: english
+frequency: annual
+organizer: CANDAR steering committee (workshop co-chairs from Hiroshima University and Okayama University)
+organizer_country: [japan]
+proceedings: IEEE Xplore (CANDAR Workshops proceedings, CANDARW)
+archival: true
+typical:
+  deadline_months: [8, 9]
+  conference_months: [11]
+links:
+  website: https://is-candar.github.io/wics26/
+notes:
+- Security and cryptography workshop held with CANDAR every November in Japan; 13th edition in 2026
+- Workshop papers are published by IEEE CPS in the CANDARW proceedings and submitted to IEEE Xplore and CSDL
+- 'Paper format: 5 to 7 pages regular, 3 to 4 pages poster, IEEE two-column'
+- 'Topics: authentication, ciphers, cryptanalysis, cryptographic protocols, signatures, implementations, network,
+  system and usable security, privacy'
+- Program committee mostly Japanese university researchers; shares deadlines and registration with the other CANDAR
+  workshops
+- Not listed in CORE ICORE2026 or the CCF 2026 list
+editions:
+- year: 2025
+  start: 2025-11-25
+  end: 2025-11-28
+  location: Yamagata, Japan
+  url: https://is-candar.github.io/candar25/workshops/
+  deadlines:
+  - kind: abstract
+    date: 2025-09-01
+    label: Workshop abstract (extended, firm)
+  - kind: submission
+    date: 2025-09-06
+    time: '23:59'
+    tz: UTC
+    label: Workshop paper (extended, firm)
+  - kind: notification
+    date: 2025-10-01
+  - kind: camera_ready
+    date: 2025-10-23
+    time: '23:59'
+    tz: UTC
+- year: 2026
+  start: 2026-11-24
+  end: 2026-11-27
+  location: Ishigaki, Okinawa, Japan
+  url: https://is-candar.github.io/wics26/
+  deadlines:
+  - kind: abstract
+    date: 2026-08-25
+    time: '23:59'
+    tz: UTC
+    label: Workshop abstract (extended)
+  - kind: submission
+    date: 2026-08-31
+    time: '23:59'
+    tz: UTC
+    label: Workshop paper (extended)
+  - kind: notification
+    date: 2026-09-25
+  - kind: camera_ready
+    date: 2026-10-15
+    time: '23:59'
+    tz: UTC
+sources:
+- https://is-candar.github.io/wics26/
+- https://is-candar.github.io/workshops/
+- https://is-candar.github.io/schedule/
+- https://is-candar.github.io/
+- https://is-candar.github.io/candar25/
+- https://is-candar.github.io/candar25/workshops/
+- https://is-candar.github.io/candar25/schedule/
+- https://is-candar.github.io/candar2027/
+- https://api.crossref.org/works?query.container-title=International+Symposium+on+Computing+and+Networking+Workshops+CANDARW&filter=from-pub-date:2024,prefix:10.1109
+- https://portal.core.edu.au/conf-ranks/?search=WICS&by=all&source=ICORE2026
+last_verified: 2026-12-04
+unverified:
+- 'WICS 2027 not yet announced (CANDAR 2027 is announced for Tokyo, 2027-11-23 to 26)'

@@ -1,0 +1,62 @@
+id: cspa
+name: CSPA
+full_name: IEEE International Colloquium on Signal Processing & Its Applications
+type: conference
+tier: minor
+areas: [communications, ai]
+region: southeast-asia
+language: english
+frequency: annual
+organizer: IEEE Malaysia Control Systems Society Chapter
+organizer_country: [malaysia]
+proceedings: IEEE Xplore
+archival: true
+indexing: [Scopus]
+fee: 1 paper USD 480 IEEE / USD 530 non-IEEE professional, USD 410 / 460 student (2027, international, physical)
+typical:
+  deadline_months: [12]
+  conference_months: [2, 3, 4, 5]
+links:
+  website: https://www.asprg.net/cms/conference.php?conf_short_name=cspa2027
+notes:
+- Run by the IEEE Malaysia Control Systems Society chapter, part of the same yearly series as ICSGRC, ICSET, ICSPC and I2CACIS
+- Two-day colloquium held in Malaysia every year (recently Langkawi, Selangor, Kedah, Penang and Kuala Lumpur); 23rd edition in 2027
+- Signal, speech and image processing plus AI, drones and remote sensing, instrumentation, automation and sensors
+- Accepted papers are submitted to IEEE Xplore; the series is indexed in Scopus
+- Double-blind review with at least 3 reviewers; similarity below 30% expected before submission
+- Not listed in CORE ICORE2026 or the CCF 2026 list
+editions:
+- year: 2026
+  label: 22nd CSPA
+  start: 2026-05-01
+  end: 2026-05-02
+  location: Westin Hotel, Kuala Lumpur, Malaysia
+  url: https://www.asprg.net/cms/conference.php?conf_short_name=cspa2026
+  deadlines:
+  - kind: camera_ready
+    date: 2026-03-31
+    label: Camera-ready and registration
+- year: 2027
+  label: 23rd CSPA
+  start: 2027-04-16
+  end: 2027-04-17
+  location: Westin Hotel, Kuala Lumpur, Malaysia
+  url: https://www.asprg.net/cms/conference.php?conf_short_name=cspa2027
+  deadlines:
+  - kind: submission
+    date: 2026-12-15
+  - kind: notification
+    date: 2026-12-31
+    label: Notifications from this date onwards
+  - kind: camera_ready
+    date: 2027-02-15
+    label: Camera-ready and registration
+sources:
+- https://www.asprg.net/cms/conference.php?conf_short_name=cspa2027
+- https://www.asprg.net/cms/conference.php?conf_short_name=cspa2026
+- https://api.crossref.org/works/10.1109/cspa68262.2026
+- https://api.crossref.org/works/10.1109/cspa64953.2025
+- https://portal.core.edu.au/conf-ranks/?search=CSPA&by=all&source=ICORE2026
+last_verified: 2026-12-04
+unverified:
+- "2026 submission deadline: the 2026 page lists 15 March 2026 with notifications from 1 February 2026 onwards, which is inconsistent, so it is left out"

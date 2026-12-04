@@ -1,0 +1,84 @@
+id: itg-speech
+name: ITG Speech Communication
+full_name: ITG Conference on Speech Communication
+type: conference
+tier: minor
+areas: [nlp, ai]
+region: europe
+language: english
+frequency: biennial
+organizer: VDE ITG with a rotating host university (TU Berlin in 2025, University of Hamburg in 2027)
+organizer_country: [europe]
+proceedings: IEEE Xplore (published by VDE Verlag as an ITG-Fachbericht)
+archival: true
+typical:
+  deadline_months: [5, 6]
+  conference_months: [9]
+links:
+  website: https://www.inf.uni-hamburg.de/en/inst/ab/sp/itg-2027.html
+notes:
+- German speech communication conference of the VDE Information Technology Society (ITG), held every two years in Germany at a rotating host university
+- Covers speech signal processing, speech enhancement, recognition, synthesis, hearing and audio
+- Full papers of at most 4 pages plus 1 page of references, in English and IEEE style, submitted via EasyChair in 2025
+- Papers are published by VDE Verlag in IEEE Xplore and as a printed ITG-Fachbericht (ITG-Fb. 321 for 2025)
+- 2025 also had 2-page demo poster papers, which go on the conference website only and not into the proceedings
+- Program committee drawn mostly from German and Austrian speech and audio groups
+- Not listed in CORE ICORE2026 and not on the CCF 2026 list
+editions:
+- year: 2025
+  label: 16th edition
+  start: 2025-09-24
+  end: 2025-09-26
+  location: Berlin, Germany (Harnack-Haus)
+  url: https://www.tu.berlin/qu/itg-sc-2025
+  deadlines:
+  - kind: abstract
+    date: 2025-05-23
+    label: Title, author list and abstract registration (updated)
+  - kind: submission
+    date: 2025-05-26
+    time: "23:59"
+    tz: CEST
+    label: Full paper (updated)
+  - kind: other
+    date: 2025-06-30
+    time: "23:59"
+    tz: CEST
+    label: Demo poster short paper
+  - kind: notification
+    date: 2025-07-18
+  - kind: camera_ready
+    date: 2025-08-13
+    time: "23:59"
+    tz: AoE
+- year: 2027
+  label: 17th edition
+  start: 2027-09-15
+  end: 2027-09-17
+  location: Hamburg, Germany (Universität Hamburg, Haus der Informatik)
+  url: https://www.inf.uni-hamburg.de/en/inst/ab/sp/itg-2027.html
+  deadlines:
+  - kind: abstract
+    date: 2027-06-02
+  - kind: submission
+    date: 2027-06-09
+    label: Full paper
+  - kind: notification
+    date: 2027-08-02
+  - kind: camera_ready
+    date: 2027-08-09
+sources:
+- https://www.tu.berlin/qu/itg-sc-2025
+- https://www.tu.berlin/qu/itg-sc-2025/call-for-papers
+- https://www.tu.berlin/qu/itg-sc-2025/information-for-authors
+- https://www.vde-verlag.de/p/fachwissen/itg-fb-321-speech-communication/456618
+- https://www.inf.uni-hamburg.de/en/inst/ab/sp/itg-2027.html
+- https://www.inf.uni-hamburg.de/en/inst/ab/sp/itg-2027/for-authors.html
+- https://www.inf.uni-hamburg.de/en/inst/ab/sp/itg-2027/for-authors/important-dates.html
+- https://www.inf.uni-hamburg.de/en/inst/ab/sp/itg-2027/venue.html
+- https://portal.core.edu.au/conf-ranks/?search=Speech+Communication&by=all&source=ICORE2026
+last_verified: 2026-12-04
+unverified:
+- 2027 submission system and deadline times not published yet (English, at most 4 pages plus 1 page of references, VDE Verlag / IEEE Xplore are stated)
+- Original 2025 deadlines before the update not stated on the call for papers page
+- Host cities before 2025 not checked on an official page

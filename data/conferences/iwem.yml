@@ -1,0 +1,65 @@
+id: iwem
+name: iWEM
+full_name: 'IEEE International Workshop on Electromagnetics: Applications and Student Innovation Competition'
+type: conference
+tier: minor
+areas: [communications]
+region: asia-pacific
+language: english
+frequency: annual
+organizer: Local IEEE AP-S chapter of the host country (2026 IEEE AP-S Tokyo Chapter, technically co-sponsored by the
+  IEEE AP-S Fukuoka, Nagoya and Kansai Chapters and IEICE Communications Society)
+organizer_country: [taiwan, china, japan]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  deadline_months: [4, 5]
+  conference_months: [7, 8]
+links:
+  website: https://attend.ieee.org/iwem-2026/
+notes:
+- Standalone IEEE electromagnetics meeting despite the "workshop" name; first held in Taipei in 2010 as ICAE/SIA,
+  renamed iWEM in 2011
+- Rotates among Taiwan, China, Hong Kong and Japan (Guangzhou 2021, Narashino 2022, Harbin 2023, Taoyuan 2024,
+  Hong Kong 2025, Tokyo 2026)
+- Single-session format with a student innovation competition and student paper awards
+- 'Topics: EM theory, computational EM, antennas, propagation, metamaterials, microwave circuits, mmWave and THz,
+  radar and remote sensing, EMI/EMC, AI and quantum computing for EM problems'
+- Short papers of 2 to 4 A4 pages; proceedings in IEEE Xplore (PDF eXpress used for compliance)
+- 'Fee: 80,000 JPY IEEE/IEICE member, 135,000 JPY non-member, 40,000 JPY student (2026, early bird)'
+- Not listed in CORE ICORE2026 or the CCF 2026 list
+editions:
+- year: 2025
+  start: 2025-08-04
+  end: 2025-08-06
+  location: Hong Kong
+- year: 2026
+  start: 2026-08-26
+  end: 2026-08-28
+  location: Tokyo University of Agriculture and Technology, Koganei Campus, Tokyo, Japan
+  url: https://attend.ieee.org/iwem-2026/
+  deadlines:
+  - kind: submission
+    date: 2026-04-26
+    label: Paper submission (original)
+  - kind: submission
+    date: 2026-05-07
+    label: Paper submission (extended)
+  - kind: notification
+    date: 2026-05-26
+  - kind: camera_ready
+    date: 2026-07-03
+    label: Final manuscript and early-bird registration
+sources:
+- https://attend.ieee.org/iwem-2026/
+- https://attend.ieee.org/iwem-2026/paper-submission/
+- https://attend.ieee.org/iwem-2026/registration/
+- https://attend.ieee.org/iwem-2026/wp-content/uploads/sites/756/iWEM2026_CFP_web.pdf
+- https://api.crossref.org/works?query.container-title=IEEE+International+Workshop+on+Electromagnetics+Applications+and+Student+Innovation+Competition&filter=from-pub-date:2019,prefix:10.1109
+- https://portal.core.edu.au/conf-ranks/?search=iWEM&by=all&source=ICORE2026
+last_verified: 2026-12-04
+unverified:
+- 2025 Hong Kong dates and the earlier host cities come from the IEEE Xplore (Crossref) proceedings metadata, not
+  from an official iWEM 2025 page
+- iWEM 2027 host and dates not yet announced
+- Time zone of the 2026 submission deadline not stated

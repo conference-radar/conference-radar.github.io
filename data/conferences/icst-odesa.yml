@@ -1,0 +1,50 @@
+id: icst-odesa
+name: ICST-Odesa
+full_name: International Conference on Information Control Systems and Technologies (ICST-Odesa)
+type: conference
+tier: minor
+areas: [general, ai, security, software]
+region: europe
+frequency: annual
+organizer: Odesa Polytechnic National University
+organizer_country: [other]
+proceedings: CEUR-WS
+archival: true
+indexing: [Scopus, DBLP]
+typical:
+  deadline_months: [6]
+  conference_months: [9]
+links:
+  website: https://icst-conf.com/main-eng.html
+notes:
+- Ukrainian international scientific and practical conference held every September at Odesa Polytechnic National University; not the IEEE ICST software testing conference
+- Three sections, information control systems (including data security and cryptography), intelligent systems and data analysis, modeling and software engineering
+- Full papers in a CEUR-WS volume (Vol-3513 for 2023, Vol-3790 for 2024, Vol-4048 for 2025); the organizers state Scopus and DBLP indexing
+- Abstracts (theses) and a collective monograph are published separately for a fee; participation in the main conference is free
+- Not listed in CORE ICORE2026 or the CCF list
+editions:
+- year: 2025
+  label: 13th ICST
+  start: 2025-09-24
+  end: 2025-09-26
+  location: Odesa Polytechnic National University, Odesa, Ukraine
+  url: https://icst-conf.com/main-eng.html
+  deadlines:
+  - kind: other
+    date: 2025-06-20
+    label: Application
+  - kind: submission
+    date: 2025-06-30
+  - kind: other
+    date: 2025-07-30
+    label: Pre-acceptance and reviewer comments
+  - kind: notification
+    date: 2025-08-30
+sources:
+- https://icst-conf.com/main-eng.html
+- https://ceur-ws.org/Vol-4048/
+- https://ceur-ws.org/Vol-3790/
+- https://portal.core.edu.au/conf-ranks/?search=ICST&by=all&source=ICORE2026
+last_verified: 2026-12-04
+unverified:
+- ICST 2026 not announced on the official site as of 2026-12-04 (the page still shows the 2025 edition)

@@ -1,0 +1,71 @@
+id: sice-ssi
+name: SSI
+full_name: SICE Symposium on Systems and Information
+name_local: 計測自動制御学会 システム・情報部門 学術講演会
+type: conference
+tier: domestic
+areas: [ai, systems]
+region: japan
+language: japanese
+frequency: annual
+organizer: SICE Systems and Information Division
+organizer_country: [japan]
+proceedings: SSI proceedings (SICE, 発表論文集)
+archival: false
+fee: 12,000 JPY SICE member, 17,000 JPY non-member, 1,000 JPY SICE student member, 7,000 JPY non-member student, plus 4,000 JPY per talk (2026, early)
+typical:
+  deadline_months: [9, 10]
+  conference_months: [11]
+links:
+  website: https://www.sice.or.jp/org/SSI2026/
+notes:
+- Annual domestic conference of the Systems and Information Division of SICE (Society of Instrument and Control Engineers)
+- Covers systems engineering, intelligent engineering, autonomous decentralized systems, social systems and computational intelligence
+- Accepts work already presented elsewhere (division meetings, SICE Annual Conference, other societies), so it is non-archival
+- Papers are 1 to 6 pages (a summary alone is allowed); copyright of the proceedings goes to SICE
+- Onsite poster format in 2026, with general sessions and proposed special sessions
+- About 150 talks and 230 participants in 2026 (178 talks and about 300 participants in 2025)
+- Talk application and paper deadlines were extended in both 2025 and 2026
+- Not the same as the SICE System Integration Division conference (sice-si)
+editions:
+- year: 2025
+  start: 2025-11-12
+  end: 2025-11-14
+  location: Tohoku University Aobayama Campus, Sendai, Japan
+  url: https://www.sice.or.jp/org/SSI2025/
+  deadlines:
+  - kind: abstract
+    date: 2025-09-08
+    time: "23:59"
+    tz: JST
+    label: Talk application (extended from 2025-08-29)
+  - kind: submission
+    date: 2025-09-29
+    time: "23:59"
+    tz: JST
+    label: Paper (extended from 2025-09-19)
+- year: 2026
+  start: 2026-11-11
+  end: 2026-11-13
+  location: Takeda Sentanchi Building, University of Tokyo Hongo Campus, Tokyo, Japan
+  url: https://www.sice.or.jp/org/SSI2026/
+  deadlines:
+  - kind: other
+    date: 2026-07-17
+    label: Special session proposals
+  - kind: abstract
+    date: 2026-09-04
+    label: Talk application (extended)
+  - kind: submission
+    date: 2026-10-02
+    label: Paper (extended from 2026-09-28)
+sources:
+- https://www.sice.or.jp/org/SSI2026/
+- https://www.sice.or.jp/org/SSI2026/presentation.html
+- https://www.sice.or.jp/org/SSI2026/presentation_registration.html
+- https://www.sice.or.jp/org/SSI2026/registration.html
+- https://www.sice.or.jp/org/SSI2025/
+unverified:
+- SSI2027 will be held in Kyoto; dates not announced yet
+- How the proceedings are distributed (participants only or public)
+last_verified: 2026-12-04

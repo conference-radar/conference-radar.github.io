@@ -1,0 +1,57 @@
+id: ml4al
+name: ML4AL
+full_name: Workshop on Machine Learning for Ancient Languages
+type: workshop
+tier: minor
+areas: [nlp, ai]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Workshop organizers (John Pavlopoulos, Athens University of Economics and Business; Thea Sommerschield, University of Nottingham; Yannis Assael, Google DeepMind UK); 2024 edition co-located with ACL
+organizer_country: [europe]
+proceedings: ACL Anthology
+archival: true
+indexing: [ACL Anthology]
+typical:
+  deadline_months: [5]
+  conference_months: [8]
+links:
+  website: https://www.ml4al.com
+notes:
+- Workshop on machine learning for ancient languages and texts (epigraphy, papyri, cuneiform, decipherment, restoration)
+- 1st edition on August 15, 2024 with ACL 2024, hybrid in Bangkok, Thailand and online (26 papers in the proceedings)
+- Regular papers appear in the ACL Anthology; non-archival submissions also accepted
+- Only one edition so far; not among the ACL 2025 or ACL 2026 workshops
+- Different series from LT4HALA (held with LREC)
+- Not listed in ICORE2026 and not on the CCF list
+editions:
+- year: 2024
+  label: 1st edition, with ACL 2024
+  start: 2024-08-15
+  end: 2024-08-15
+  location: Bangkok, Thailand (hybrid)
+  url: https://www.ml4al.com
+  deadlines:
+  - kind: submission
+    date: 2024-05-24
+    time: "23:59"
+    tz: AoE
+    label: Extended from May 17
+  - kind: notification
+    date: 2024-06-21
+    tz: AoE
+    label: Extended from June 17
+  - kind: camera_ready
+    date: 2024-07-05
+    tz: AoE
+    label: Extended from July 1
+sources:
+- https://www.ml4al.com
+- https://aclanthology.org/venues/ml4al/
+- https://aclanthology.org/volumes/2024.ml4al-1/
+- https://2025.aclweb.org/program/workshops/
+- https://2026.aclweb.org/program/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=ML4AL&by=all&source=ICORE2026
+last_verified: 2026-12-04
+unverified:
+- Next edition not announced as of 2026-12-04; the series may not repeat

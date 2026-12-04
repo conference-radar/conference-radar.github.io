@@ -1,0 +1,55 @@
+id: creai
+name: CREAI
+full_name: Workshop on Artificial Intelligence and Creativity
+type: workshop
+tier: minor
+areas: [ai]
+region: europe
+language: english
+frequency: annual
+organizer: CREAI workshop organizers (University of Bologna, VUB Brussels and independent researchers)
+organizer_country: [europe]
+proceedings: CEUR-WS
+archival: true
+typical:
+  deadline_months: [5, 6]
+  conference_months: [10, 11]
+links:
+  website: https://creai.github.io/creai2024/
+notes:
+- Workshop on computational creativity and generative AI (music, art, language, science), started in 2022
+- 2023 edition at AIxIA 2023 in Rome; 3rd edition (2024) at ECAI 2024 in Santiago de Compostela
+- 2024 proceedings in CEUR-WS Vol-3810 (14 papers accepted out of 18 submissions)
+- 2024 editors from the University of Bologna, VUB Brussels (Luc Steels) and Francois Pachet
+- Regular papers up to 12 pages and short or discussion papers up to 8 pages plus references, CEUR format; single-blind review by at least two PC members
+- ECAI 2024 main-track rejects could be resubmitted to the workshop
+- Not listed in ICORE2026 and not on the CCF list
+editions:
+- year: 2024
+  label: CREAI 2024 (at ECAI 2024)
+  start: 2024-10-20
+  end: 2024-10-20
+  location: Santiago de Compostela, Spain
+  url: https://creai.github.io/creai2024/
+  deadlines:
+  - kind: submission
+    date: 2024-06-08
+    tz: UTC
+    label: Extended from 2024-05-15
+  - kind: notification
+    date: 2024-07-01
+  - kind: camera_ready
+    date: 2024-08-31
+sources:
+- https://creai.github.io/creai2024/
+- https://creai.github.io/creai2024/call.html
+- https://creai.github.io/creai2024/program.html
+- https://creai.github.io/creai2023/
+- https://ceur-ws.org/Vol-3810/
+- https://ecai2025.org/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=CREAI&by=all&source=ICORE2026
+unverified:
+- No 2025 or 2026 edition found (not in the ECAI 2025 workshop list; creai.github.io has no 2025 or 2026 page); the series may be paused
+- 2022 edition host and proceedings not checked
+- Deadline time zone given as GMT on the 2024 call; no time of day stated
+last_verified: 2026-12-04

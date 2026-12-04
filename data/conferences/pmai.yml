@@ -1,0 +1,54 @@
+id: pmai
+name: PMAI
+full_name: International Workshop on Process Management in the AI Era
+type: workshop
+tier: minor
+areas: [ai, data]
+region: worldwide
+language: english
+frequency: annual
+organizer: Workshop organizers from IBM Research, Sapienza University of Rome, University of Calabria and University of Oxford; supported by the IEEE Task Force on Process Mining
+organizer_country: [europe, other]
+proceedings: CEUR-WS
+archival: true
+indexing: [Scopus, DBLP]
+typical:
+  deadline_months: [5]
+  conference_months: [10]
+links:
+  website: https://pmai25.github.io/
+notes:
+  - Workshop on AI for business process management and process mining, co-located with IJCAI or ECAI
+  - Editions at IJCAI-ECAI 2022, IJCAI 2023, ECAI 2024 (Santiago de Compostela) and ECAI 2025 (Bologna); 2024 and 2025 proceedings in CEUR-WS Vol-3779 and Vol-4087
+  - "2025: regular papers up to 12 pages, short papers 2-4 pages including references, single-blind review by 2 to 3 reviewers"
+  - "PMAI 2025 accepted 9 of 11 submissions (4 long, 5 short)"
+  - Not listed in ICORE2026 and not on the CCF list
+editions:
+  - year: 2025
+    start: 2025-10-25
+    end: 2025-10-25
+    location: Bologna, Italy (with ECAI 2025)
+    url: https://pmai25.github.io/
+    deadlines:
+      - kind: abstract
+        date: 2025-05-24
+        label: Extended from 2025-05-08
+      - kind: submission
+        date: 2025-05-31
+        label: Extended from 2025-05-15
+      - kind: notification
+        date: 2025-06-30
+      - kind: camera_ready
+        date: 2025-08-31
+sources:
+  - https://pmai25.github.io/
+  - https://pmai25.github.io/cfp
+  - https://ceur-ws.org/Vol-4087/
+  - https://ceur-ws.org/Vol-3779/
+  - https://ecai2025.org/workshops/
+  - https://2026.ijcai.org/accepted-workshops/
+  - https://portal.core.edu.au/conf-ranks/?search=PMAI&by=all&source=ICORE2026
+last_verified: 2026-12-04
+unverified:
+  - Time and time zone of the 2025 deadlines not stated
+  - Not in the IJCAI-ECAI 2026 workshop list; no 2026 edition found as of 2026-12-04

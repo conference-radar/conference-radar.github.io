@@ -1,0 +1,73 @@
+id: icct-pacific
+name: ICCT-Pacific
+full_name: IEEE International Conference on Consumer Technology - Pacific
+type: conference
+tier: minor
+areas: [general, ai, communications]
+region: japan
+language: english
+frequency: annual
+organizer: IEEE Consumer Technology Society (CTSoc), organizing committee from Japan and Taiwan
+organizer_country: [japan, taiwan]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  deadline_months: [12]
+  conference_months: [3]
+links:
+  website: https://2027.icct-pacific.org/
+notes:
+- Annual conference hosted by IEEE Consumer Technology Society, started in 2025
+- Held in western Japan in late March (2025 Matsue, 2026 Yoshida in Yamaguchi, 2027 Okayama)
+- Organizing committee mostly from Japanese and Taiwanese universities
+- Short papers of 2 to 4 pages via EDAS; PDF eXpress check and IEEE copyright form required
+- Proceedings of 2025 and 2026 published by IEEE (DOI 10.1109/icct-pacific63901.2025, 10.1109/icct-pacific69083.2026)
+- Broad consumer technology scope including AI, networks, security and privacy, quantum and blockchain
+- Paper deadline is extended several times each year
+- Selected papers may be invited to special issues of IEEE Transactions on Consumer Electronics or IEEE Consumer
+  Electronics Magazine
+editions:
+- year: 2026
+  start: 2026-03-28
+  end: 2026-03-30
+  location: Yoshida, Yamaguchi, Japan
+  url: https://2026.icct-pacific.org/
+  deadlines:
+  - kind: submission
+    date: 2025-12-06
+    label: Extended from Oct 17 and Nov 15
+  - kind: notification
+    date: 2025-12-27
+  - kind: camera_ready
+    date: 2026-02-17
+- year: 2027
+  start: 2027-03-27
+  end: 2027-03-29
+  location: Okayama, Japan
+  url: https://2027.icct-pacific.org/
+  deadlines:
+  - kind: other
+    date: 2026-08-01
+    label: Organized session proposals
+  - kind: submission
+    date: 2026-12-21
+    label: Extended from Oct 15, Nov 15 and Nov 30
+  - kind: notification
+    date: 2027-01-15
+  - kind: camera_ready
+    date: 2027-01-31
+sources:
+- https://2027.icct-pacific.org/
+- https://2027.icct-pacific.org/call-for-papers/
+- https://2027.icct-pacific.org/submission-guidelines/
+- https://2027.icct-pacific.org/organizing-committee/
+- https://2027.icct-pacific.org/wp-content/uploads/sites/846/ICCT2027-CFP_20260713_Draft_v8.pdf
+- https://2026.icct-pacific.org/
+- https://2025.icct-pacific.org/
+- https://doi.org/10.1109/icct-pacific69083.2026
+- https://api.crossref.org/works?query.bibliographic=International+Conference+on+Consumer+Technology+Pacific&filter=type:proceedings
+last_verified: 2026-12-04
+unverified:
+- The conference website does not state the proceedings venue in text; IEEE Xplore taken from the IEEE DOIs of the 2025 and 2026 proceedings
+- CORE rank (not listed in ICORE2026) and DBLP key
+- Acceptance rate and registration fees (2027 early registration deadline TBA)

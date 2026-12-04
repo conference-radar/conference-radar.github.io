@@ -1,0 +1,48 @@
+id: itextbooks
+name: iTextbooks
+full_name: International Workshop on Intelligent Textbooks
+type: workshop
+tier: minor
+areas: [ai, data]
+region: worldwide
+language: english
+frequency: annual
+organizer: iTextbooks workshop organizers (Utrecht University, University of Pittsburgh, University of Massachusetts Amherst), co-located with AIED
+organizer_country: [europe, usa]
+proceedings: CEUR-WS
+archival: true
+typical:
+  deadline_months: [5]
+  conference_months: [6, 7]
+links:
+  website: https://intextbooks.science.uu.nl/workshop2026/
+notes:
+- Full-day workshop at the International Conference on Artificial Intelligence in Education (AIED)
+- 7th edition held at AIED 2026 in Seoul on 2026-06-28, on-site and online; earlier editions 2019 to 2023 and 2025 (none in 2024)
+- Proceedings in CEUR-WS (2025 -> Vol-4010, 2026 -> Vol-4231)
+- Full papers up to 12 pages and short papers up to 6 pages, one-column CEUR-ART style
+- Reviewed by the workshop program committee; accepted papers are presented orally
+- Not listed in ICORE2026 and not on the CCF list
+editions:
+- year: 2026
+  start: 2026-06-28
+  end: 2026-06-28
+  location: Seoul, Republic of Korea (co-located with AIED 2026)
+  url: https://intextbooks.science.uu.nl/workshop2026/
+  deadlines:
+  - kind: submission
+    date: 2026-05-22
+    label: Extended from 2026-05-11
+  - kind: notification
+    date: 2026-06-08
+  - kind: camera_ready
+    date: 2026-06-22
+sources:
+- https://intextbooks.science.uu.nl/workshop2026/
+- https://ceur-ws.org/Vol-4231/
+- https://ceur-ws.org/Vol-4010/
+- https://portal.core.edu.au/conf-ranks/?search=iTextbooks&by=all&source=ICORE2026
+unverified:
+- No time zone given for the deadlines
+- Next edition (2027) not announced yet
+last_verified: 2026-12-04

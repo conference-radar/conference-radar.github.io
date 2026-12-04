@@ -1,0 +1,49 @@
+id: ecnlp
+name: ECNLP
+full_name: Workshop on e-Commerce and NLP
+type: workshop
+tier: minor
+areas: [nlp, data]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Workshop organizing committee (Amazon Research, Emory University, eBay and Facebook); co-located with *CL conferences
+organizer_country: [usa]
+proceedings: ACL Anthology
+archival: true
+indexing: [ACL Anthology]
+typical:
+  deadline_months: [3]
+  conference_months: [5]
+links:
+  website: https://sites.google.com/view/ecnlp
+notes:
+- Workshop on NLP for e-commerce (product search, reviews, question answering, recommendation and LLMs for online retail), run mainly by Amazon researchers with academic co-organizers
+- Proceedings in the ACL Anthology since 2020 (2024.ecnlp-1 for ECNLP 7, 15 papers)
+- ECNLP 7 was held on May 21, 2024 with LREC-COLING 2024 in Torino, Italy
+- Editions in 2020, 2021, 2022 and 2024, so not held every year
+- Not ranked in ICORE2026 and not on the CCF list
+editions:
+- year: 2024
+  start: 2024-05-21
+  end: 2024-05-21
+  location: Torino, Italy (with LREC-COLING 2024)
+  url: https://sites.google.com/view/ecnlp
+  deadlines:
+  - kind: submission
+    date: 2024-03-15
+    time: "23:59"
+    tz: AoE
+    label: Paper submission (extended)
+  - kind: camera_ready
+    date: 2024-04-08
+sources:
+- https://sites.google.com/view/ecnlp
+- https://sites.google.com/view/ecnlp/committee
+- https://aclanthology.org/venues/ecnlp/
+- https://aclanthology.org/volumes/2024.ecnlp-1/
+- https://portal.core.edu.au/conf-ranks/?search=ECNLP&by=all&source=ICORE2026
+last_verified: 2026-12-04
+unverified:
+- The 2024 notification date is shown as both March 29 and April 1 on the official page
+- No edition after ECNLP 7 (2024) could be found on an official page; the next edition is not announced

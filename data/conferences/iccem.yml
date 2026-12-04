@@ -1,0 +1,49 @@
+id: iccem
+name: IEEE ICCEM
+full_name: IEEE International Conference on Computational Electromagnetics
+type: conference
+tier: minor
+areas: [communications]
+region: asia-pacific
+language: english
+frequency: irregular
+organizer: IEEE Antennas and Propagation Society (AP-S), hosted by a local university
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  deadline_months: [12, 1]
+  conference_months: [4]
+links:
+  website: https://iccem2026.tongji.edu.cn/
+notes:
+- IEEE AP-S Topical Meeting on Computational Electromagnetics, financially sponsored by IEEE AP-S; 8th edition in 2026
+- Numerical methods (integral and differential equation solvers, fast algorithms, GPU and parallel computing), modeling, optimization and EM applications
+- Held in Asia, mostly China (2017 Kumamoto, 2018 Chengdu, 2019 Shanghai, 2020 Singapore, 2024 Nanjing, 2026 Shanghai)
+- Irregular schedule; no editions in 2021 to 2023 or 2025
+- Full papers of 2 to 4 pages in the IEEE AP-S conference template; presented papers go to IEEE Xplore
+- Not listed in the CORE portal (ICORE2026) or the CCF 2026 list
+editions:
+- year: 2026
+  start: 2026-04-10
+  end: 2026-04-12
+  location: Crowne Plaza Shanghai, Shanghai, China
+  url: https://iccem2026.tongji.edu.cn/
+  deadlines:
+  - kind: submission
+    date: 2026-01-31
+    label: Full papers (extended from 31 December 2025)
+  - kind: notification
+    date: 2026-02-10
+  - kind: camera_ready
+    date: 2026-02-28
+sources:
+- https://iccem2026.tongji.edu.cn/
+- https://iccem2026.tongji.edu.cn/documents/CFP_ICCEM2026.pdf
+- https://api.crossref.org/works/10.1109/iccem68495.2026
+- https://api.crossref.org/works/10.1109/iccem60619.2024
+- https://portal.core.edu.au/conf-ranks/?search=ICCEM&by=all&source=ICORE2026
+last_verified: 2026-12-04
+unverified:
+- Next edition not announced as of 2026-12-04
+- The 2026 site announced it would stop operating after 2026-04-30; each edition has its own host site

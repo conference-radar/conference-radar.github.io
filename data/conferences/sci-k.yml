@@ -1,0 +1,61 @@
+id: sci-k
+name: Sci-K
+full_name: "International Workshop on Scientific Knowledge: Representation, Discovery, and Assessment"
+type: workshop
+tier: minor
+areas: [data, ai, nlp]
+region: worldwide
+language: english
+frequency: annual
+organizer: Workshop organizing committee (TIB Hannover, FIZ Karlsruhe, CNR, The Open University, DFKI, TU Berlin, University of Amsterdam) with a steering committee (CNR, ULB, Athena RC); co-located with ISWC
+organizer_country: [europe]
+proceedings: CEUR-WS
+archival: true
+indexing: [Scopus, DBLP]
+typical:
+  deadline_months: [7, 8]
+  conference_months: [10, 11]
+links:
+  website: https://sci-k.github.io/2026/
+notes:
+- Workshop on scholarly knowledge graphs, representation and discovery of scientific knowledge, and research assessment
+- Held with The Web Conference 2021 to 2023 (ACM companion proceedings), with ISWC since 2024 (Baltimore 2024, Nara 2025, Bari 2026)
+- Proceedings in CEUR-WS since 2024 (2024 Vol-3780, 2025 Vol-4065, 2026 Vol-4291)
+- "Acceptance: 14 of 29 submissions (2026, 8 regular and 6 short)"
+- Full papers up to 12 pages, short and vision/position papers up to 6 pages, plus references and appendices; CEURART single-column format
+- Single-blind review with at least three PC members per paper
+- Separate track for papers rejected from the ISWC main tracks, with the ISWC reviews attached
+- OpenAIRE Graph Award (300 EUR) for the best paper using the OpenAIRE Graph
+- Not listed in ICORE2026 and not on the CCF list
+editions:
+- year: 2026
+  start: 2026-10-26
+  end: 2026-10-26
+  location: Bari, Italy (with ISWC 2026)
+  url: https://sci-k.github.io/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-07-24
+    time: "23:59"
+    tz: AoE
+    label: Papers rejected from ISWC (exclusive track)
+  - kind: submission
+    date: 2026-08-05
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2026-07-24
+  - kind: notification
+    date: 2026-08-25
+    label: Moved from 2026-08-21
+  - kind: camera_ready
+    date: 2026-09-13
+sources:
+- https://sci-k.github.io/2026/
+- https://sci-k.github.io/history/
+- https://ceur-ws.org/Vol-4291/
+- https://ceur-ws.org/Vol-4065/
+- https://ceur-ws.org/Vol-3780/
+- https://portal.core.edu.au/conf-ranks/?search=Sci-K&by=all&source=ICORE2026
+last_verified: 2026-12-04
+unverified:
+- Sci-K 2027 not announced yet

@@ -1,0 +1,67 @@
+id: geoext
+name: GeoExT
+full_name: International Workshop on Geographic Information Extraction from Texts
+type: workshop
+tier: minor
+areas: [nlp, data]
+region: europe
+language: english
+frequency: annual
+organizer: Workshop chairs (German Aerospace Center DLR, INSA Lyon, University of Zurich and others); co-located with ECIR
+organizer_country: [europe]
+proceedings: CEUR-WS
+archival: true
+indexing: [Scopus, DBLP]
+typical:
+  deadline_months: [1, 2]
+  conference_months: [3, 4]
+links:
+  website: https://geo-ext.github.io/GeoExT2026/
+notes:
+  - Workshop on extracting geographic information (toponyms, locations, place descriptions) from text, held with ECIR every year since 2023
+  - "Past venues: Dublin 2023, Glasgow 2024, Lucca 2025, Delft 2026; 2027 at ECIR in Southampton"
+  - Proceedings in CEUR-WS (2026 Vol-4201), indexed by Scopus and DBLP per the workshop page
+  - Full papers up to 8 pages, short and demo papers up to 4 pages, references not counted; CEUR-ART single-column style
+  - Single-blind review by at least three PC members; arXiv preprints allowed
+  - Supported by ISPRS working groups on geospatial data for the SDGs
+  - Not listed in ICORE2026 and not on the CCF list
+editions:
+  - year: 2026
+    start: 2026-04-02
+    end: 2026-04-02
+    location: Delft, Netherlands (with ECIR 2026)
+    url: https://geo-ext.github.io/GeoExT2026/
+    deadlines:
+      - kind: submission
+        date: 2026-02-13
+        label: Extended
+      - kind: notification
+        date: 2026-03-01
+      - kind: camera_ready
+        date: 2026-03-30
+  - year: 2027
+    location: Southampton, UK (with ECIR 2027)
+    url: https://geo-ext.github.io/GeoExT2027/
+    status: confirmed
+    deadlines:
+      - kind: submission
+        date: 2027-01-17
+      - kind: notification
+        date: 2027-02-19
+      - kind: camera_ready
+        date: 2027-03-15
+sources:
+  - https://geo-ext.github.io/
+  - https://geo-ext.github.io/GeoExT2026/
+  - https://geo-ext.github.io/GeoExT2026/important_dates/
+  - https://geo-ext.github.io/GeoExT2026/organization/
+  - https://geo-ext.github.io/GeoExT2026/submission/
+  - https://geo-ext.github.io/GeoExT2027/
+  - https://geo-ext.github.io/GeoExT2027/important_dates/
+  - https://ceur-ws.org/Vol-4201/
+  - https://portal.core.edu.au/conf-ranks/?search=GeoExT&by=all&source=ICORE2026
+last_verified: 2026-12-04
+unverified:
+  - 2027 workshop day not announced yet (ECIR 2027 runs 21 to 25 Mar 2027)
+  - 2026 original deadlines were submission 2026-02-02 and notification 2026-02-21 before the extension
+  - CEUR-WS volume numbers for 2023 to 2025 not checked

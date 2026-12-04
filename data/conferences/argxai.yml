@@ -1,0 +1,54 @@
+id: argxai
+name: ArgXAI
+full_name: International Workshop on Argumentation for eXplainable AI
+type: workshop
+tier: minor
+areas: [ai]
+region: europe
+language: english
+frequency: annual
+organizer: Workshop organizers from Umea University, SAP, King's College London and Imperial College London
+organizer_country: [europe]
+proceedings: CEUR-WS
+archival: true
+typical:
+  deadline_months: [7]
+  conference_months: [9, 10]
+links:
+  website: https://people.cs.umu.se/tkampik/argxai/2025.html
+notes:
+  - Workshop on computational argumentation for explainable AI, co-located with an AI or argumentation conference that changes each year
+  - 2nd edition at COMMA 2024 (Hagen, Germany), 3rd at ECAI 2025 (Bologna, Italy); proceedings in CEUR-WS Vol-3768 and Vol-4066
+  - "2025: papers up to 12 pages in the single-column CEUR-WS template, single-blind review via EasyChair"
+  - "ArgXAI 2025 accepted 6 of 8 submissions"
+  - At least one author must register for the host conference and present in person
+  - Not listed in ICORE2026 and not on the CCF list
+editions:
+  - year: 2025
+    start: 2025-10-26
+    end: 2025-10-26
+    location: Bologna, Italy (with ECAI 2025)
+    url: https://people.cs.umu.se/tkampik/argxai/2025.html
+    deadlines:
+      - kind: submission
+        date: 2025-07-22
+        time: "23:59"
+        tz: AoE
+        label: Extended from 2025-07-15
+      - kind: notification
+        date: 2025-09-10
+      - kind: camera_ready
+        date: 2025-10-01
+sources:
+  - https://people.cs.umu.se/tkampik/argxai/2025.html
+  - https://people.cs.umu.se/tkampik/argxai/2024.html
+  - https://people.cs.umu.se/tkampik/argxai/
+  - https://ceur-ws.org/Vol-4066/
+  - https://ceur-ws.org/Vol-3768/
+  - https://ecai2025.org/workshops/
+  - https://2026.ijcai.org/accepted-workshops/
+  - https://portal.core.edu.au/conf-ranks/?search=ArgXAI&by=all&source=ICORE2026
+last_verified: 2026-12-04
+unverified:
+  - No 2026 edition found on the workshop site or in the IJCAI-ECAI 2026 workshop list as of 2026-12-04
+  - Edition numbering is inconsistent on the site (a 2023 call for papers at ICLP 2023 also calls itself the 2nd workshop)

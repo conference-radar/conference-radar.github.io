@@ -1,0 +1,53 @@
+id: momlet
+name: MoMLeT
+full_name: Modern Machine Learning Technologies Workshop
+type: conference
+tier: minor
+areas: [ai]
+region: europe
+language: english
+frequency: annual
+organizer: Lviv Polytechnic National University with Leiden University
+organizer_country: [other, europe]
+proceedings: CEUR-WS
+archival: true
+typical:
+  deadline_months: [5]
+  conference_months: [6]
+links:
+  website: https://momlet.in.ua/
+notes:
+- Standalone machine learning workshop, held since 2019 (as MoMLeT&DS until 2023); hosted by Lviv Polytechnic, editors from Lviv Polytechnic and Leiden University
+- Usually in Lviv (2022 in Leiden); the site says the workshops take place online over Zoom
+- Proceedings in open-access CEUR-WS (Vol-3711 for 2024, Vol-4004 for 2025)
+- "Acceptance: 28 of 60 submissions (2025)"
+- Not listed in CORE ICORE2026 or the CCF list
+editions:
+- year: 2025
+  start: 2025-06-14
+  end: 2025-06-15
+  location: Lviv, Ukraine
+  url: https://momlet.in.ua/
+- year: 2027
+  start: 2027-06-07
+  end: 2027-06-07
+  url: https://momlet.in.ua/important-dates/
+  deadlines:
+  - kind: submission
+    date: 2027-05-14
+  - kind: notification
+    date: 2027-05-25
+  - kind: camera_ready
+    date: 2027-05-30
+sources:
+- https://momlet.in.ua/
+- https://momlet.in.ua/important-dates/
+- https://momlet.in.ua/workshop-proceedings/
+- https://ceur-ws.org/Vol-4004/
+- https://ceur-ws.org/Vol-3711/
+- https://portal.core.edu.au/conf-ranks/?search=MoMLeT&by=all&source=ICORE2026
+last_verified: 2026-12-04
+unverified:
+- No 2026 edition or proceedings volume found; the important dates page lists 2027 dates (2027-05-14 submission, 2027-06-07 workshop) while the home page still shows the 2025 programme
+- Whether the 2025 edition was online or in person is not stated clearly on the official site
+- 2025 end date (June 15) is taken from CEUR-WS Vol-4004; the site programme shows only June 14

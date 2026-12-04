@@ -1,0 +1,76 @@
+id: eeke
+name: EEKE
+full_name: Workshop on Extraction and Evaluation of Knowledge Entities from Scientific Documents
+type: workshop
+tier: minor
+areas: [nlp, data, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: EEKE / AII workshop organizers (UTS, Nanjing University of Science and Technology, GESIS)
+organizer_country: [china, australia, europe]
+proceedings: Springer (2026); CEUR-WS (2020 to 2025)
+archival: true
+typical:
+  deadline_months: [3, 4]
+  conference_months: [6, 7]
+links:
+  website: https://eeke-workshop.github.io/
+notes:
+- Workshop on information extraction from scholarly documents (methods, datasets, tasks, metrics as knowledge entities), held yearly since 2020
+- Run jointly with the AI + Informetrics (AII) workshop since 2023; host conference changes each year (iConference 2024 in Changchun, ISSI 2025 in Yerevan, FLINS-ISKE 2026 in Sydney)
+- Proceedings in CEUR-WS from 2020 to 2025 (2020 -> Vol-2658, 2021 -> Vol-3004, 2022 -> Vol-3210, 2023 -> Vol-3451, 2024 -> Vol-3745); 2026 papers published by Springer (LNCS template, series not named)
+- Selected papers recommended to journal special issues (Scientometrics in 2025, Technological Forecasting and Social Change in 2026)
+- General chairs Yi Zhang (UTS), Chengzhi Zhang (NJUST) and Philipp Mayr (GESIS)
+- 2026 submissions through OpenReview
+- Not listed in ICORE2026 and not on the CCF list
+editions:
+- year: 2025
+  label: AII-EEKE 2025 (6th EEKE, at ISSI 2025)
+  start: 2025-06-23
+  end: 2025-06-23
+  location: Yerevan, Armenia
+  url: https://eeke-workshop.github.io/2025/
+  deadlines:
+  - kind: submission
+    date: 2025-04-30
+    tz: AoE
+  - kind: notification
+    date: 2025-05-15
+    tz: AoE
+  - kind: camera_ready
+    date: 2025-05-30
+    tz: AoE
+- year: 2026
+  label: AII-EEKE 2026 (7th EEKE, at FLINS-ISKE 2026)
+  start: 2026-07-15
+  end: 2026-07-15
+  location: Sydney, Australia
+  url: https://ai-informetrics.github.io/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-03-30
+    tz: AoE
+    label: Extended from 2026-03-01 and 2026-03-15
+  - kind: notification
+    date: 2026-04-20
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-05-05
+    tz: AoE
+sources:
+- https://eeke-workshop.github.io/
+- https://eeke-workshop.github.io/2025/
+- https://ai-informetrics.github.io/2026/
+- https://ceur-ws.org/Vol-3745/
+- https://eeke2020.github.io/
+- https://eeke-workshop.github.io/2021/
+- https://eeke-workshop.github.io/2022/
+- https://eeke-workshop.github.io/2023/
+- https://portal.core.edu.au/conf-ranks/?search=EEKE&by=all&source=ICORE2026
+unverified:
+- 2027 edition not announced yet
+- Springer series for the 2026 proceedings not named on the official page
+- CEUR volume for the 2025 edition not checked
+- 2025 workshop day is June 23, 2025 in the programme but June 24, 2025 in the Important Dates list
+last_verified: 2026-12-04

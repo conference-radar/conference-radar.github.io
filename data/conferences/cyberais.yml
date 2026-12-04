@@ -1,0 +1,42 @@
+id: cyberais
+name: CyberAIS
+full_name: Workshop on Artificial Intelligence and Agentic Systems for Cybersecurity
+type: workshop
+tier: minor
+areas: [security, ai]
+region: europe
+language: english
+organizer: INSTICC (ICAART workshop); chairs from SUP'COM and ISTIC, University of Carthage
+organizer_country: [europe]
+proceedings: SCITEPRESS
+archival: true
+typical:
+  deadline_months: [12]
+  conference_months: [2]
+links:
+  website: https://icaart.scitevents.org/CyberAIS.aspx
+notes:
+- Workshop held with ICAART (INSTICC); 2027 edition in Valletta, Malta
+- "Topics: AI-based intrusion, malware and threat detection, LLM and RAG for threat intelligence and forensics, autonomous and multi-agent cyber defense, SOC automation"
+- Accepted papers go in a special section of the ICAART proceedings and the SCITEPRESS Digital Library with a DOI
+- Not on the CORE portal (ICORE2026) or the CCF 2026 list
+editions:
+- year: 2027
+  start: 2027-02-26
+  end: 2027-02-26
+  location: Valletta, Malta (with ICAART 2027)
+  url: https://icaart.scitevents.org/CyberAIS.aspx
+  deadlines:
+  - kind: submission
+    date: 2026-12-03
+  - kind: notification
+    date: 2026-12-21
+  - kind: camera_ready
+    date: 2027-01-08
+    label: Camera ready and registration
+sources:
+- https://icaart.scitevents.org/CyberAIS.aspx
+- https://portal.core.edu.au/conf-ranks/?search=CyberAIS&by=all&source=ICORE2026
+last_verified: 2026-12-04
+unverified:
+- Appears to be the first edition (no earlier CyberAIS edition mentioned on the official page)

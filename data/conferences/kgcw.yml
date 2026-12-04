@@ -1,0 +1,54 @@
+id: kgcw
+name: KGCW
+full_name: International Workshop on Knowledge Graph Construction
+type: workshop
+tier: minor
+areas: [data, ai]
+region: europe
+language: english
+frequency: annual
+organizer: Workshop organizing committee (Universidade de Santiago de Compostela, KU Leuven, University of Liege, L3S / Leibniz University Hannover, Ghent University); co-located with ESWC
+organizer_country: [europe]
+proceedings: CEUR-WS
+archival: true
+typical:
+  deadline_months: [3]
+  conference_months: [5, 6]
+links:
+  website: https://kg-construct.github.io/workshop/2026/
+notes:
+- Workshop on knowledge graph construction from heterogeneous data, including mapping languages such as RML, and LLM-based construction
+- Held with ESWC every year since 2019 (no 2020 edition); Portoroz 2019 and 2025, online 2021, Hersonissos 2022 to 2024, Dubrovnik 2026
+- Proceedings in CEUR-WS (2019 Vol-2489, 2021 Vol-2873, 2022 Vol-3141, 2023 Vol-3471, 2024 Vol-3718, 2025 Vol-3999, 2026 Vol-4245)
+- "Acceptance: 13 of 16 submissions (2026, 7 regular and 6 short)"
+- Full research and in-use papers 12 to 15 pages, short papers 5 to 8, position, vision and demo papers 4 to 6, journal paper abstracts 2 to 4; CEUR layout
+- Submission and review via OpenReview; in-person presentation required
+- Runs a Knowledge Graph Construction Challenge whose technical report appears in the proceedings
+- Not listed in ICORE2026 and not on the CCF list
+editions:
+- year: 2026
+  start: 2026-05-10
+  end: 2026-05-10
+  location: Dubrovnik, Croatia (with ESWC 2026)
+  url: https://kg-construct.github.io/workshop/2026/
+  deadlines:
+  - kind: abstract
+    date: 2026-02-17
+    label: Optional but recommended
+  - kind: submission
+    date: 2026-03-08
+    label: Extended
+  - kind: notification
+    date: 2026-04-07
+  - kind: camera_ready
+    date: 2026-04-24
+sources:
+- https://kg-construct.github.io/workshop/2026/
+- https://ceur-ws.org/Vol-4245/
+- https://ceur-ws.org/Vol-3999/
+- https://ceur-ws.org/Vol-3718/
+- https://portal.core.edu.au/conf-ranks/?search=KGCW&by=all&source=ICORE2026
+last_verified: 2026-12-04
+unverified:
+- KGCW 2027 not announced yet
+- 2026 original (pre-extension) submission deadline not shown on the official page

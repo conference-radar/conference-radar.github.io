@@ -1,0 +1,68 @@
+id: icmmt
+name: ICMMT
+full_name: International Conference on Microwave and Millimeter Wave Technology
+type: conference
+tier: minor
+areas: [communications]
+region: china
+language: english
+frequency: annual
+organizer: Chinese Institute of Electronics (CIE) and its Microwave Society, technically supported by IEEE MTT-S
+organizer_country: [china]
+proceedings: IEEE Xplore
+archival: true
+indexing: [EI]
+typical:
+  deadline_months: [2, 3]
+  conference_months: [5]
+links:
+  website: http://www.em-conf.com/icmmt2027/
+notes:
+- Covers all areas of microwave and millimeter wave engineering (devices, circuits, antennas, EM theory, systems, THz, AI/ML for RF)
+- Organized by the Chinese Institute of Electronics (CIE) with host universities; technically supported by IEEE MTT-S
+- Usually held in May (2022 was postponed to August) as part of CIE China Microwave Week, together with IEEE IWS and the Chinese-language NCMMW
+- Always held in China (2022 Harbin, 2023 Qingdao, 2024 Beijing, 2025 Xi'an, 2026 Shenzhen, 2027 Changsha)
+- 3-page paper submissions in English; accepted and presented papers go to IEEE Xplore and are submitted to EI Compendex
+- Not listed in the CORE portal (ICORE2026) or the CCF 2026 list; RF and microwave engineering venue outside the usual CS rankings
+editions:
+- year: 2026
+  start: 2026-05-09
+  end: 2026-05-12
+  location: Shenzhen, China
+  url: http://www.em-conf.com/icmmt2026/
+  deadlines:
+  - kind: other
+    date: 2026-02-28
+    label: Special session, workshop and tutorial proposals
+  - kind: submission
+    date: 2026-03-08
+    label: Papers (extended from 28 February)
+  - kind: notification
+    date: 2026-03-28
+  - kind: camera_ready
+    date: 2026-04-10
+- year: 2027
+  start: 2027-05-17
+  end: 2027-05-20
+  location: Changsha, China
+  url: http://www.em-conf.com/icmmt2027/
+  deadlines:
+  - kind: other
+    date: 2027-01-15
+    label: Special session, workshop, tutorial and industrial forum proposals
+  - kind: submission
+    date: 2027-02-15
+  - kind: notification
+    date: 2027-03-15
+  - kind: camera_ready
+    date: 2027-03-31
+sources:
+- http://www.em-conf.com/icmmt2027/
+- http://www.em-conf.com/icmmt2027/downloads/call_for_papers_icmmt2027_20261111.pdf
+- http://www.em-conf.com/cmw2027/
+- http://www.em-conf.com/icmmt2026/
+- http://www.em-conf.com/icmmt2026/about.php
+- http://www.em-conf.com/icmmt2026/authors.php
+- https://api.crossref.org/works/10.1109/icmmt69626.2026
+- https://portal.core.edu.au/conf-ranks/?search=ICMMT&by=all&source=ICORE2026
+last_verified: 2026-12-04

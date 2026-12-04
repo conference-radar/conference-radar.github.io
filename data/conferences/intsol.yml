@@ -1,0 +1,53 @@
+id: intsol
+name: IntSol
+full_name: International Scientific Symposium Intelligent Solutions
+type: conference
+tier: minor
+areas: [ai]
+region: europe
+language: english
+frequency: biennial
+organizer: Taras Shevchenko National University of Kyiv, with Igor Sikorsky Kyiv Polytechnic Institute, Glushkov Institute of Cybernetics, Institute for Information Recording (NAS of Ukraine) and Uzhhorod National University
+organizer_country: [other]
+proceedings: CEUR-WS
+archival: true
+typical:
+  deadline_months: [4]
+  conference_months: [5]
+links:
+  website: https://intsol.knu.ua/
+notes:
+- Biennial symposium on computational intelligence and decision-making theory (2021, 2023, 2025); held in Kyiv and Uzhhorod
+- Two tracks run as workshops, Computational Intelligence (IWSCI) and Decision Making Theory
+- Proceedings in open-access CEUR-WS (Vol-3018 and Vol-3106 for 2021, Vol-3538 for 2023, Vol-4035 for the 2025 IWSCI)
+- "Acceptance: 19 of 42 submissions for IWSCI 2025"
+- "Fee: 700 UAH (2025); at most two papers per author and four co-authors per paper"
+- The 2021 and 2023 editions were held in late September; 2025 moved to May
+- Not listed in CORE ICORE2026 or the CCF list
+editions:
+- year: 2025
+  label: IV IntSol
+  start: 2025-05-01
+  end: 2025-05-05
+  location: Kyiv and Uzhhorod, Ukraine
+  url: https://intsol.knu.ua/
+  deadlines:
+  - kind: submission
+    date: 2025-04-01
+  - kind: notification
+    date: 2025-04-10
+  - kind: camera_ready
+    date: 2025-04-15
+sources:
+- https://intsol.knu.ua/
+- https://intsol.knu.ua/important-dates/
+- https://intsol.knu.ua/terms-fees/
+- https://intsol.knu.ua/call-for-papers/
+- https://ceur-ws.org/Vol-4035/
+- https://ceur-ws.org/Vol-3538/
+- https://portal.core.edu.au/conf-ranks/?search=IntSol&by=all&source=ICORE2026
+last_verified: 2026-12-04
+unverified:
+- IntSol 2027 not announced as of 2026-12-04
+- 2025 location is taken from CEUR-WS Vol-4035; the official site does not state it
+- No CEUR-WS volume for the 2025 Decision Making Theory workshop found

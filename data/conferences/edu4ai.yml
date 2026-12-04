@@ -1,0 +1,73 @@
+id: edu4ai
+name: edu4AI
+full_name: International Workshop on Education for Artificial Intelligence
+type: workshop
+tier: minor
+areas: [ai]
+region: europe
+language: english
+frequency: annual
+organizer: Workshop organizers from the University of Turin, University of Eastern Piedmont and University of Naples Federico II
+organizer_country: [europe]
+proceedings: CEUR-WS (AI*IA series)
+archival: true
+indexing: [Scopus, DBLP]
+typical:
+  deadline_months: [8]
+  conference_months: [10, 11]
+links:
+  website: https://edu4ai.di.unito.it/
+notes:
+  - Workshop on AI education, AI literacy and AI awareness
+  - The 2024 edition also had a non-archival dissemination track for already published papers (oral slot only, not in the CEUR proceedings)
+  - 1st edition at AIxIA 2024 (Bolzano, Italy), 2nd at ECAI 2025 (Bologna); proceedings in CEUR-WS Vol-3902 and Vol-4114
+  - "2025: full papers 8-10 pages, short papers 6 pages including references, CEUR single-column template, double-blind review by at least two PC members"
+  - At least one author must attend to present the paper
+  - 2025 had an early submission deadline (before ECAI early registration) and a late one
+  - "edu4AI 2025 accepted 17 of 26 submissions (8 full, 9 short)"
+  - Not listed in ICORE2026 and not on the CCF list
+editions:
+  - year: 2025
+    start: 2025-10-26
+    end: 2025-10-26
+    location: Bologna, Italy (with ECAI 2025)
+    url: https://edu4ai.di.unito.it/
+    deadlines:
+      - kind: abstract
+        date: 2025-08-01
+        time: "23:59"
+        tz: AoE
+        label: Optional (late track)
+      - kind: submission
+        date: 2025-08-04
+        time: "23:59"
+        tz: AoE
+        label: Early track (extended from 2025-08-01)
+      - kind: submission
+        date: 2025-08-22
+        time: "23:59"
+        tz: AoE
+        label: Late track
+      - kind: notification
+        date: 2025-08-29
+        label: Early track
+      - kind: notification
+        date: 2025-09-26
+        label: Late track
+      - kind: camera_ready
+        date: 2025-10-20
+        label: Window from 2025-09-26
+sources:
+  - https://edu4ai.di.unito.it/
+  - https://edu4ai.di.unito.it/important-dates/
+  - https://edu4ai.di.unito.it/call-for-papers/
+  - https://edu4ai.di.unito.it/submission-2/
+  - https://edu4ai.di.unito.it/dissemination-track/
+  - https://edu4ai.di.unito.it/past-editions/
+  - https://ceur-ws.org/Vol-4114/
+  - https://ceur-ws.org/Vol-3902/
+  - https://ecai2025.org/workshops/
+  - https://portal.core.edu.au/conf-ranks/?search=edu4AI&by=all&source=ICORE2026
+last_verified: 2026-12-04
+unverified:
+  - No 2026 edition found as of 2026-12-04

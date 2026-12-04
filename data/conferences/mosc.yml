@@ -1,0 +1,59 @@
+id: mosc
+name: MOSC
+full_name: WiOpt Workshop on Modeling and Optimization for Semantic Communications
+type: workshop
+tier: minor
+areas: [communications, networking]
+region: worldwide
+language: english
+frequency: annual
+organizer: Workshop organizers (steering committee Yin Sun, Auburn University, and Elif Uysal, METU) with WiOpt (technical co-sponsorship of IEEE Control Systems Society and IEEE Information Theory Society, support of IFIP)
+organizer_country: [international]
+proceedings: IFIP Digital Library and IEEE Xplore
+archival: true
+typical:
+  deadline_months: [3]
+  conference_months: [6]
+links:
+  website: https://mosc2026.github.io/
+notes:
+- Workshop co-located with WiOpt (CORE B); the 3rd edition was held on 6 June 2026 at The Ohio State University, Columbus, Ohio, USA
+- Topics are semantic and goal-oriented communications, Age of Information and related metrics (VoI, AoII), semantic source and channel coding, and ML for semantic communications
+- 2026 general co-chairs were Yu Cheng (Illinois Institute of Technology) and Yin Sun (Auburn University)
+- Papers up to 8 pages in IEEE conference format (including references), submitted via EDAS
+- WiOpt papers are published open access in the IFIP Digital Library and submitted for inclusion in IEEE Xplore; a full registration and a presentation at the conference are required
+- Small workshop; the 2026 program had five papers and six invited talks
+- Not listed in ICORE2026 or in the CCF 2026 list
+editions:
+- year: 2026
+  label: 3rd MOSC, with WiOpt 2026
+  start: 2026-06-06
+  end: 2026-06-06
+  location: The Ohio State University, Columbus, Ohio, USA (with WiOpt 2026)
+  url: https://mosc2026.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-03-22
+    time: "23:59"
+    tz: EDT
+    label: Firm (extended from 2026-03-08)
+  - kind: notification
+    date: 2026-04-07
+  - kind: camera_ready
+    date: 2026-04-12
+    time: "23:59"
+    tz: EDT
+sources:
+- https://mosc2026.github.io/
+- https://mosc2026.github.io/program
+- https://wiopt2026.github.io/
+- https://wiopt2026.github.io/cfp.html
+- https://wiopt2026.github.io/camera-ready.html
+- https://portal.core.edu.au/conf-ranks/?search=MOSC&by=all&source=ICORE2026
+unverified:
+- Editions 1 and 2 not checked on official pages (the mosc2025.github.io link from the WiOpt 2025 site no longer resolves)
+- MOSC 2027 (WiOpt 2027 not announced yet)
+- IEEE Xplore inclusion is stated as "submitted for inclusion", not confirmed
+- WiOpt proceedings pages do not say explicitly that MOSC workshop papers are included (they say all accepted papers)
+- CCF absence assumed (workshop; not checked on ccf.org.cn directly)
+last_verified: 2026-12-04

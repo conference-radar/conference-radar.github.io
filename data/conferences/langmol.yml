@@ -1,0 +1,58 @@
+id: langmol
+name: L+M
+full_name: Workshop on Language + Molecules
+type: workshop
+tier: minor
+areas: [nlp, ai]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Workshop organizers from UIUC, Hebrew University of Jerusalem and AI2, Northwestern University and Yale University; 2024 edition co-located with ACL
+organizer_country: [usa, other]
+proceedings: ACL Anthology
+archival: true
+indexing: [ACL Anthology]
+typical:
+  deadline_months: [5]
+  conference_months: [8]
+links:
+  website: https://language-plus-molecules.github.io/
+notes:
+- Workshop on combining language models with molecules and chemistry (molecule captioning, text-guided molecule design), with a shared task
+- 1st edition on August 15, 2024 with ACL 2024, hybrid in Bangkok, Thailand (15 papers in the proceedings)
+- Archival inclusion in the ACL Anthology is opt-in; non-archival papers are hosted on the workshop site
+- Only one edition so far; not among the ACL 2025 or ACL 2026 workshops
+- Not listed in ICORE2026 and not on the CCF list
+editions:
+- year: 2024
+  label: 1st edition, with ACL 2024
+  start: 2024-08-15
+  end: 2024-08-15
+  location: Bangkok, Thailand (hybrid)
+  url: https://language-plus-molecules.github.io/
+  deadlines:
+  - kind: abstract
+    date: 2024-05-24
+    time: "23:59"
+    tz: AoE
+  - kind: submission
+    date: 2024-05-31
+    time: "23:59"
+    tz: AoE
+    label: Papers and shared task submissions
+  - kind: notification
+    date: 2024-07-05
+    tz: AoE
+  - kind: camera_ready
+    date: 2024-07-14
+    tz: AoE
+sources:
+- https://language-plus-molecules.github.io/
+- https://aclanthology.org/venues/langmol/
+- https://aclanthology.org/volumes/2024.langmol-1/
+- https://2025.aclweb.org/program/workshops/
+- https://2026.aclweb.org/program/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=Language%20Molecules&by=all&source=ICORE2026
+last_verified: 2026-12-04
+unverified:
+- Next edition not announced as of 2026-12-04; the series may not repeat

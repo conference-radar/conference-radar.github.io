@@ -1,0 +1,48 @@
+id: its-kyiv
+name: ITS
+full_name: International Scientific and Practical Conference Information Technologies and Security
+type: conference
+tier: minor
+areas: [security, ai, data]
+region: europe
+frequency: annual
+organizer: Institute for Information Recording of the National Academy of Sciences of Ukraine
+organizer_country: [other]
+proceedings: CEUR-WS (selected papers)
+archival: true
+typical:
+  conference_months: [11, 12]
+links:
+  website: https://its.ipri.kiev.ua/
+notes:
+- One-day conference in Kyiv (26th edition in 2026); not the Intelligent Tutoring Systems conference
+- Topics include security of critical infrastructures, AI and data science, OSINT analytics, network process modeling and decision support
+- Selected papers go to open-access CEUR-WS (Vol-3887 for 2023, Vol-4068 for 2024, Vol-4337 for 2025)
+- "Acceptance for the CEUR volume: 24 of 66 (2025), 16 of 53 (2024)"
+- The 2025 volume is split into two workshops, resilient systems and secure infrastructures, and intelligent technologies, decision support and data science
+- Not listed in CORE ICORE2026 or the CCF list
+editions:
+- year: 2025
+  label: XXV ITS
+  start: 2025-12-11
+  end: 2025-12-11
+  location: Kyiv, Ukraine
+- year: 2026
+  label: XXVI ITS
+  start: 2026-12-10
+  end: 2026-12-10
+  location: Institute for Information Recording of the NAS of Ukraine, Kyiv, Ukraine
+  url: https://its.ipri.kiev.ua/
+  deadlines:
+  - kind: other
+    date: 2026-12-06
+    label: Registration
+sources:
+- https://its.ipri.kiev.ua/
+- https://ceur-ws.org/Vol-4337/
+- https://ceur-ws.org/Vol-4068/
+- https://portal.core.edu.au/conf-ranks/?search=ITS&by=all&source=ICORE2026
+last_verified: 2026-12-04
+unverified:
+- Paper submission deadlines for ITS 2026 are not listed on the official site
+- 2025 date and location are taken from the CEUR-WS volume (Vol-4337)

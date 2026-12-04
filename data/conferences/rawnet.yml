@@ -1,0 +1,74 @@
+id: rawnet
+name: RAWNET
+full_name: WiOpt Workshop on Resource Allocation and Cooperation in Wireless Networks
+type: workshop
+tier: minor
+areas: [communications, networking]
+region: worldwide
+language: english
+frequency: annual
+organizer: Workshop organizers (change each year) with WiOpt (IEEE CSS and IEEE ITS technical co-sponsorship, IFIP)
+organizer_country: [international]
+proceedings: IFIP Digital Library and IEEE Xplore
+archival: true
+typical:
+  deadline_months: [3, 4]
+  conference_months: [5, 6]
+links:
+  website: https://rawnet2026.github.io
+notes:
+- Workshop co-located with WiOpt; 2025 in Linkoping, Sweden (May 26), 2026 in Columbus, Ohio, USA (June 6)
+- Topics are resource allocation and cooperation in wireless networks from communication, information and game theory and machine learning (scheduling, caching, spectrum sharing, RIS, massive MIMO, semantic communications)
+- 2026 organizers were Marco Cominelli (Politecnico di Milano), Salvatore D'Oro (Northeastern) and Francesco Gringoli (University of Brescia)
+- Papers up to 8 pages in IEEE conference format, submitted via EDAS
+- Accepted papers are published open access in the IFIP Digital Library and submitted to IEEE Xplore; one author must register and present
+- Small workshop; the 2026 program had four papers
+- Not in the CCF 2026 list
+editions:
+- year: 2025
+  start: 2025-05-26
+  end: 2025-05-26
+  location: Linkoping, Sweden (with WiOpt 2025)
+  url: https://sites.google.com/view/rawnet2025lb/home
+  deadlines:
+  - kind: submission
+    date: 2025-04-01
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2025-04-06
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2025-04-10
+    time: "23:59"
+    tz: AoE
+- year: 2026
+  start: 2026-06-06
+  end: 2026-06-06
+  location: The Ohio State University, Columbus, Ohio, USA (with WiOpt 2026)
+  url: https://rawnet2026.github.io
+  deadlines:
+  - kind: submission
+    date: 2026-03-22
+    time: "23:59"
+    tz: AoE
+    label: Paper registration and submission (extended)
+  - kind: notification
+    date: 2026-04-07
+  - kind: camera_ready
+    date: 2026-04-17
+sources:
+- https://rawnet2026.github.io
+- https://rawnet2026.github.io/camera-ready.html
+- https://rawnet2026.github.io/program.html
+- https://sites.google.com/view/rawnet2025lb/home
+- https://wiopt2026.github.io/
+- https://wiopt2025.github.io/
+- https://portal.core.edu.au/conf-ranks/?search=RAWNET&by=all&source=ICORE2026
+unverified:
+- RAWNET 2027 (WiOpt 2027 not announced yet)
+- Editions before 2025 not checked on official pages
+- IEEE Xplore inclusion is stated as "submitted for inclusion", not confirmed
+- Absence from ICORE2026 not re-checked (CORE portal not reachable during verification)
+last_verified: 2026-12-04

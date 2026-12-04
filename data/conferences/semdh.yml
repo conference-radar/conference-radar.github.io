@@ -1,0 +1,60 @@
+id: semdh
+name: SemDH
+full_name: International Workshop of Semantic Digital Humanities
+type: workshop
+tier: minor
+areas: [data, ai]
+region: europe
+language: english
+frequency: annual
+organizer: Workshop organizing committee (FIZ Karlsruhe and KIT, University of Groningen, Y.Digital, University of Amsterdam in 2026) with a steering committee; co-located with ESWC
+organizer_country: [europe]
+proceedings: CEUR-WS
+archival: true
+typical:
+  deadline_months: [3]
+  conference_months: [5, 6]
+links:
+  website: https://semdh.github.io/
+notes:
+  - Workshop on ontologies, knowledge graphs and Semantic Web methods for cultural heritage and digital humanities data
+  - Held with ESWC since 2024 (Hersonissos 2024, Portoroz 2025, Dubrovnik 2026)
+  - Proceedings in CEUR-WS (2024 Vol-3724, 2025 Vol-4009, 2026 Vol-4212)
+  - "Acceptance: 12 of 20 submissions (2025, 3 full and 9 short or position papers)"
+  - Research, resource and work-in-progress papers plus panel proposals; CEUR single-column style, submission via EasyChair
+  - On-site only; at least one author must register for ESWC and present
+  - Travel grants for student authors sponsored by NFDI4Culture
+  - Not listed in ICORE2026 and not on the CCF list
+editions:
+  - year: 2026
+    start: 2026-05-10
+    end: 2026-05-10
+    location: Dubrovnik, Croatia (with ESWC 2026)
+    url: https://semdh.github.io/
+    deadlines:
+      - kind: submission
+        date: 2026-03-10
+        time: "23:59"
+        tz: AoE
+        label: Extended
+      - kind: notification
+        date: 2026-03-31
+        time: "23:59"
+        tz: AoE
+      - kind: camera_ready
+        date: 2026-04-15
+        time: "23:59"
+        tz: AoE
+sources:
+  - https://semdh.github.io/
+  - https://semdh.github.io/callforpapers.html
+  - https://semdh.github.io/organization.html
+  - https://semdh.github.io/semdh2025.html
+  - https://ceur-ws.org/Vol-4212/
+  - https://ceur-ws.org/Vol-4009/
+  - https://ceur-ws.org/Vol-3724/
+  - https://portal.core.edu.au/conf-ranks/?search=SemDH&by=all&source=ICORE2026
+last_verified: 2026-12-04
+unverified:
+  - 2026 original submission deadline was 2026-03-03 before the extension
+  - No 2027 edition announced as of 2026-12-04

@@ -1,0 +1,56 @@
+id: tcset
+name: IEEE TCSET
+full_name: IEEE International Conference on Advanced Trends in Radioelectronics, Telecommunications and Computer Engineering
+type: conference
+tier: minor
+areas: [communications, networking, general]
+region: europe
+language: english
+frequency: biennial
+organizer: IEEE Ukraine Section society chapters, with Lviv Polytechnic National University
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  deadline_months: [11]
+  conference_months: [2]
+links:
+  website: https://tcset.ieee.org.ua/
+notes:
+- Organized by IEEE Ukraine Section society chapters with Lviv Polytechnic National University; held in Lviv within the IEEE Lviv Polytechnic Winter Week
+- Biennial in even years; 2026 was the 18th edition, held in hybrid format
+- Accepted papers that are presented go to IEEE Xplore; no-show papers are excluded
+- Papers 4 to 6 pages in IEEE format, at most 3 papers per author
+- Future editions announced for 22-26 February 2028 and 19-22 February 2030 in Lviv
+- Not listed in ICORE2026 or the CCF list
+editions:
+- year: 2026
+  label: 18th TCSET
+  start: 2026-02-17
+  end: 2026-02-21
+  location: Lviv, Ukraine (hybrid)
+  url: https://tcset.ieee.org.ua/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-11-30
+  - kind: notification
+    date: 2026-01-12
+  - kind: camera_ready
+    date: 2026-01-14
+    label: Final revision
+- year: 2028
+  label: 19th TCSET
+  start: 2028-02-22
+  end: 2028-02-26
+  location: Lviv, Ukraine
+  url: https://tcset.ieee.org.ua/future-conferences/
+  status: confirmed
+sources:
+- https://tcset.ieee.org.ua/
+- https://tcset.ieee.org.ua/call-for-papers/
+- https://tcset.ieee.org.ua/future-conferences/
+- https://portal.core.edu.au/conf-ranks/?search=TCSET&by=all&source=ICORE2026
+unverified:
+- 2028 deadlines not announced; the site says submission opens 15 to 18 months before the conference
+last_verified: 2026-12-04

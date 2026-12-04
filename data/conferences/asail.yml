@@ -1,0 +1,72 @@
+id: asail
+name: ASAIL
+full_name: Workshop on Automated Semantic Analysis of Information in Law
+type: workshop
+tier: minor
+areas: [nlp, ai]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Workshop organizing committee (University of Liverpool, European University Institute and University of Bologna, Maastricht University in 2026); co-located with ICAIL
+organizer_country: [europe]
+proceedings: CEUR-WS
+archival: true
+typical:
+  deadline_months: [4, 5]
+  conference_months: [6]
+links:
+  website: https://sites.google.com/view/asail/asail-home
+notes:
+  - Workshop on NLP and machine learning for the semantic analysis of legal information, held with ICAIL (once with JURIX in 2020)
+  - Editions since 2015 (2015, 2017, 2019, 2020, 2021, 2023, 2025, 2026); runs whenever ICAIL is held
+  - Renamed in 2026 from "Automated Semantic Analysis of Information in Legal Texts" to "Automated Semantic Analysis of Information in Law" to cover multimodal legal information
+  - Proceedings in CEUR-WS (2017 Vol-2143, 2019 Vol-2385, 2020 Vol-2764, 2021 Vol-2888, 2023 Vol-3441, 2025 Vol-4174)
+  - Full papers 10 pages plus bibliography, short papers 5 to 9 pages, CEUR single-column style, single-blind review via Microsoft CMT
+  - Separate call for presentations (abstracts only) alongside the paper track
+  - 15 papers received for peer review in 2026
+  - Hybrid format; 2026 held at Singapore Management University
+  - Not listed in ICORE2026 and not on the CCF list
+editions:
+  - year: 2025
+    start: 2025-06-16
+    end: 2025-06-16
+    location: Chicago, USA (with ICAIL 2025, hybrid)
+    url: https://sites.google.com/view/asail/past-asail-workshops/asail-2025-papers-call
+    deadlines:
+      - kind: submission
+        date: 2025-05-06
+        tz: AoE
+  - year: 2026
+    start: 2026-06-12
+    end: 2026-06-12
+    location: Singapore (with ICAIL 2026, hybrid)
+    url: https://sites.google.com/view/asail/call-for-papers
+    status: confirmed
+    deadlines:
+      - kind: submission
+        date: 2026-04-26
+        tz: AoE
+        label: Extended
+      - kind: notification
+        date: 2026-05-13
+        tz: AoE
+      - kind: camera_ready
+        date: 2026-05-20
+        tz: AoE
+      - kind: other
+        date: 2026-05-11
+        tz: AoE
+        label: Presentation abstracts
+sources:
+  - https://sites.google.com/view/asail/asail-home
+  - https://sites.google.com/view/asail/call-for-papers
+  - https://sites.google.com/view/asail/schedule
+  - https://sites.google.com/view/asail/past-asail-workshops
+  - https://sites.google.com/view/asail/past-asail-workshops/asail-2025-papers-call
+  - https://ceur-ws.org/Vol-4174/
+  - https://portal.core.edu.au/conf-ranks/?search=ASAIL&by=all&source=ICORE2026
+last_verified: 2026-12-04
+unverified:
+  - Original 2026 submission deadline was 2026-04-19 (AoE) before the extension
+  - CEUR-WS volume for ASAIL 2026 not published yet; the official page says proceedings follow later in the year
+  - No 2027 edition announced as of 2026-12-04

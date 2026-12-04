@@ -1,0 +1,53 @@
+id: acit-ternopil
+name: ACIT
+full_name: International Conference on Advanced Computer Information Technologies
+type: conference
+tier: minor
+areas: [general, ai, security]
+region: europe
+language: english
+frequency: annual
+organizer: West Ukrainian National University (Ternopil) with Central European partner universities; technical sponsor IEEE Czechoslovakia Section Computer Chapter
+organizer_country: [other, europe]
+proceedings: IEEE Xplore
+archival: true
+indexing: [Scopus, Web of Science, DBLP]
+acceptance_rate: 46.92% (2026, 305/650); 54.33% (2025, 207/381)
+typical:
+  deadline_months: [4]
+  conference_months: [9]
+links:
+  website: https://acit.wunu.edu.ua/
+notes:
+- Run by the Faculty of Computer Information Technologies of West Ukrainian National University (Ternopil), co-organized with partner universities in Slovakia, Czech Republic, Poland, Croatia and Germany
+- Started in 2011 as a Ukrainian school-workshop; international since 2017
+- Held in hybrid format at a partner university in Central Europe (Ceske Budejovice 2024, Sibenik 2025, Zlin 2026, Nitra 2027)
+- Proceedings in IEEE Xplore since 2019 (ISSN 2770-5226) and indexed in Scopus as a periodical
+- Topics include computational intelligence, AI, cyber security, information in economy and management, and IT in education
+- Papers 4 to 10 pages in IEEE format, extra fee of EUR 20 per page above 4; at least two reviews per paper
+- Not the same venue as the International Arab Conference on Information Technology (also ACIT, file acit.yml)
+- Not listed in ICORE2026 or the CCF list
+editions:
+- year: 2027
+  label: 17th ACIT
+  start: 2027-09-13
+  end: 2027-09-15
+  location: Nitra, Slovakia (hybrid)
+  url: https://acit.wunu.edu.ua/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-04-04
+  - kind: notification
+    date: 2027-05-23
+  - kind: camera_ready
+    date: 2027-06-13
+sources:
+- https://acit.wunu.edu.ua/
+- https://acit.wunu.edu.ua/index.php/call-for-papers
+- https://acit.wunu.edu.ua/index.php/history
+- https://portal.core.edu.au/conf-ranks/?search=ACIT&by=all&source=ICORE2026
+unverified:
+- DBLP venue page could not be opened to confirm its URL (dblp.org blocked automated access)
+- Exact dates of ACIT 2026 (Zlin, Czech Republic) are no longer on the official site and could not be confirmed
+last_verified: 2026-12-04

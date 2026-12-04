@@ -1,0 +1,48 @@
+id: aequitas
+name: AEQUITAS
+full_name: Workshop on Fairness and Bias in AI
+type: workshop
+tier: minor
+areas: [ai]
+region: europe
+language: english
+frequency: annual
+organizer: AEQUITAS project (EU Horizon Europe); chairs from University of Bologna, Utrecht University and Umea University; co-located with ECAI
+organizer_country: [europe]
+proceedings: CEUR-WS
+archival: true
+typical:
+  deadline_months: [6]
+  conference_months: [10]
+links:
+  website: https://aequitas-aod.github.io/aequitas-ecai25.github.io/
+notes:
+- ECAI workshop on fairness and bias in AI, sponsored by the EU AEQUITAS project
+- 2nd edition at ECAI 2024 (Santiago de Compostela), 3rd edition at ECAI 2025 (Bologna)
+- Proceedings in CEUR-WS (Vol-3808 for 2024, Vol-4147 for 2025)
+- "Acceptance: 14 of 27 submissions (2025), 17 of 35 (2024)"
+- Not on the CORE portal (ICORE2026) or the CCF 2026 list
+editions:
+- year: 2025
+  start: 2025-10-26
+  end: 2025-10-26
+  location: Bologna, Italy (with ECAI 2025)
+  url: https://aequitas-aod.github.io/aequitas-ecai25.github.io/
+  deadlines:
+  - kind: submission
+    date: 2025-06-26
+    label: Extended from 2025-05-15
+  - kind: notification
+    date: 2025-07-20
+sources:
+- https://aequitas-aod.github.io/aequitas-ecai25.github.io/
+- https://aequitas-aod.github.io/aequitas-ecai25.github.io/dates.html
+- https://aequitas-aod.github.io/aequitas-ecai25.github.io/organizers.html
+- https://ceur-ws.org/Vol-4147/
+- https://ceur-ws.org/Vol-3808/
+- https://ecai2025.eu/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=AEQUITAS&by=all&source=ICORE2026
+last_verified: 2026-12-04
+unverified:
+- No 2026 or 2027 edition found as of 2026-12-04 (ECAI 2026 site not reachable)
+- 2025 camera-ready date on the official page is a leftover 2024 date, so it is omitted

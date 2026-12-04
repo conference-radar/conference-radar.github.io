@@ -1,0 +1,66 @@
+id: ittap
+name: ITTAP
+full_name: "International Conference on Information Technologies: Theoretical and Applied Problems"
+type: conference
+tier: minor
+areas: [ai, security, general]
+region: europe
+language: english
+frequency: annual
+organizer: Ternopil Ivan Puluj National Technical University and Opole University of Technology
+organizer_country: [other, europe]
+proceedings: CEUR-WS
+archival: true
+typical:
+  deadline_months: [7, 8]
+  conference_months: [10, 11]
+links:
+  website: https://ittap.tntu.edu.ua/
+notes:
+- Ukrainian conference on applied information technology, signal and system modeling, cybersecurity and AI in medicine, held every year since 2021
+- Run by Ternopil Ivan Puluj National Technical University (Ukraine) with Opole University of Technology (Poland); 2026 co-organizers also include Halmstad University, the American University in Kyiv and Aqaba University of Technology
+- Called a workshop until 2025; since 2026 it is a conference made of three workshops (applied IT, human-centric AI in medicine, cybersecurity in the era of AI)
+- Held in Ternopil, with Opole as co-host in 2023 to 2025; the 2026 page says participation is remote
+- Proceedings in CEUR-WS (Vol-4146 for 2025, Vol-3896 for 2024, Vol-3628 for 2023); the organizers say earlier volumes are indexed in Scopus and DBLP
+- "Acceptance: 43 of 56 submissions (2025, 31 regular and 12 short)"
+- Two reviewers per paper, a third if needed; papers in the CEUR-ART one-column template, submitted through Microsoft CMT
+- Participation and publication in the proceedings are free of charge; best papers are invited to a paid journal special issue
+- Not listed in CORE ICORE2026 or the CCF list
+editions:
+- year: 2025
+  start: 2025-10-22
+  end: 2025-10-24
+  location: Ternopil, Ukraine and Opole, Poland
+  url: https://ittap.tntu.edu.ua/archives/
+- year: 2026
+  start: 2026-10-19
+  end: 2026-10-21
+  location: Ternopil, Ukraine
+  url: https://ittap.tntu.edu.ua/
+  deadlines:
+  - kind: submission
+    date: 2026-07-27
+  - kind: submission
+    date: 2026-08-03
+    label: Extended
+  - kind: other
+    date: 2026-08-31
+    label: Revised paper submission (extended from 2026-08-24)
+  - kind: notification
+    date: 2026-09-10
+    label: Extended from 2026-09-03
+  - kind: camera_ready
+    date: 2026-09-15
+sources:
+- https://ittap.tntu.edu.ua/
+- https://ittap.tntu.edu.ua/archives/
+- https://ceur-ws.org/Vol-4146/
+- https://ceur-ws.org/Vol-3896/
+- https://ceur-ws.org/Vol-3628/
+- https://portal.core.edu.au/conf-ranks/?search=ITTAP&by=all&source=ICORE2026
+unverified:
+- ITTAP 2027 not announced on the official site as of 2026-12-04
+- The CEUR-WS volume for the 2026 edition was not yet listed as of 2026-12-04
+- Deadlines for the 2025 edition are no longer on the official site
+- Scopus and DBLP indexing of the 2026 proceedings is only stated as planned
+last_verified: 2026-12-04

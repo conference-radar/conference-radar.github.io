@@ -1,0 +1,69 @@
+id: chr
+name: CHR
+full_name: Computational Humanities Research Conference
+type: conference
+tier: minor
+areas: [nlp, ai, data]
+region: europe
+language: english
+frequency: annual
+organizer: Computational Humanities Research (CHR) community and board
+organizer_country: [international]
+proceedings: Anthology of Computers and the Humanities
+archival: true
+typical:
+  deadline_months: [7, 8]
+  conference_months: [12, 1]
+links:
+  website: https://computational-humanities-research.org/conference/
+notes:
+- Annual conference of the international Computational Humanities Research community on computational methods for humanities research (text, history, literature, culture)
+- Double-blind review by at least three reviewers; final decisions by the Programme Chairs
+- Long papers up to 6,000 words (CHR 2027), short papers and posters up to 3,000 words, plus lightning talks and workshop proposals
+- Proceedings in the Anthology of Computers and the Humanities (anthology.ach.org) since 2025; CHR 2020 to 2024 were published in CEUR-WS
+- Held in Europe (Antwerp 2022, Paris 2023, Aarhus 2024, Luxembourg 2025, Manchester 2027); 2020 and 2021 were online
+- The 7th edition is in January 2027, so there is no edition in calendar year 2026
+- Pre-conference workshops on the first day are included in the dates below
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-12-09
+  end: 2025-12-12
+  location: C2DH, University of Luxembourg, Luxembourg
+  url: https://2025.computational-humanities-research.org/
+  deadlines:
+  - kind: submission
+    date: 2025-07-18
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2025-09-18
+  - kind: camera_ready
+    date: 2025-10-29
+- year: 2027
+  start: 2027-01-05
+  end: 2027-01-08
+  location: University of Manchester, Manchester, UK
+  url: https://2027.computational-humanities-research.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-08-14
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-10-23
+  - kind: camera_ready
+    date: 2026-11-19
+    time: "23:59"
+    tz: AoE
+sources:
+- https://computational-humanities-research.org/conference/
+- https://2025.computational-humanities-research.org/cfp/
+- https://2027.computational-humanities-research.org/
+- https://2027.computational-humanities-research.org/cfp/
+- https://portal.core.edu.au/conf-ranks/?search=CHR&by=all&source=ICORE2026
+last_verified: 2026-12-04
+unverified:
+- CCF 2026 list not checked directly on ccf.org.cn (site behind a captcha); not believed to be listed
+- Registration fees not stated on the official pages

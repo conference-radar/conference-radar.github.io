@@ -1,0 +1,51 @@
+id: twin2real
+name: Twin2Real
+full_name: Workshop on Measurement-Grounded Digital Twins for 6G Radio Environments
+type: workshop
+tier: minor
+areas: [communications]
+region: worldwide
+language: english
+organizer: Workshop organizers (KAUST, Iowa State University, RIKEN AIP) with IEEE ICC (IEEE ComSoc)
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  deadline_months: [1]
+  conference_months: [5]
+links:
+  website: https://icc2027.ieee-icc.org/events/ws-27-workshop-measurement-grounded-digital-twins-6g-radio-environments-twin2real
+notes:
+- Workshop WS-27 at IEEE ICC 2027 (Washington, DC); in-person; no edition number on the official page, apparently the first edition
+- Topics are fidelity, calibration, uncertainty and validation of radio-environment digital twins against measurements (ray tracing, neural fields, sim-to-real, paired datasets)
+- Narrow scope; generic digital-twin applications without a radio-environment fidelity contribution are out of scope
+- Organizers are Ahmed M. Eltawil (KAUST), Mohamed Y. Selim (Iowa State), Ahmed Nasser (KAUST) and Sherief Hashima (RIKEN AIP)
+- Accepted and presented papers go into the IEEE ICC 2027 proceedings and IEEE Xplore; no-show papers can be removed from Xplore
+- Submissions via EDAS through the ICC workshop call; 6 pages in IEEE format
+- Not in the CCF 2026 list (only the main IEEE ICC is listed there)
+editions:
+- year: 2027
+  label: WS-27 at IEEE ICC 2027
+  location: Washington, DC, USA (with IEEE ICC 2027)
+  url: https://icc2027.ieee-icc.org/events/ws-27-workshop-measurement-grounded-digital-twins-6g-radio-environments-twin2real
+  deadlines:
+  - kind: submission
+    date: 2027-01-17
+  - kind: notification
+    date: 2027-03-07
+  - kind: camera_ready
+    date: 2027-03-21
+sources:
+- https://icc2027.ieee-icc.org/events/ws-27-workshop-measurement-grounded-digital-twins-6g-radio-environments-twin2real
+- https://icc2027.ieee-icc.org/authors/call-workshop-papers
+- https://icc2027.ieee-icc.org/call-workshop-proposals
+- https://icc2027.ieee-icc.org/submission-guidelines
+- https://icc2027.ieee-icc.org/event-policies
+- https://portal.core.edu.au/conf-ranks/?search=Twin2Real&by=all&source=ICORE2026
+unverified:
+- Workshop day not fixed (the ICC 2027 page shows a placeholder slot on May 30, 2027 for every workshop; workshops run on May 30 or June 4)
+- Camera-ready is March 21, 2027 on the workshop page but March 28, 2027 on the ICC 2027 event policies page
+- Deadline time zone not stated
+- Frequency unknown (apparently the first edition)
+- Absence from ICORE2026 not re-checked (CORE portal not reachable during verification)
+last_verified: 2026-12-04

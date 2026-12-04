@@ -1,0 +1,59 @@
+id: inc4
+name: InC4
+full_name: IEEE International Conference on Contemporary Computing and Communications
+type: conference
+tier: minor
+areas: [general, communications, networking, ai]
+region: south-asia
+language: english
+frequency: annual
+organizer: IEEE Computer Society Bangalore Chapter and IEEE Computer Society Student Branch Chapter, with CHRIST
+  University, Bengaluru
+organizer_country: [india]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  deadline_months: [5]
+  conference_months: [3, 8]
+links:
+  website: https://ic4.co.in/
+notes:
+- Run by the IEEE Computer Society Bangalore Chapter with CHRIST University (Kengeri campus), Bengaluru, India
+- Annual since 2023; the 2023, 2024 and 2025 proceedings are in IEEE Xplore
+- 2026 is the 4th edition (IEEE conference record 70839)
+- Held at CHRIST University, Bengaluru (2025 in March, 2026 in August)
+editions:
+- year: 2025
+  label: 3rd InC4
+  start: 2025-03-14
+  end: 2025-03-15
+  location: CHRIST University, Kengeri Campus, Bengaluru, India
+  url: https://archive-2025.ic4.co.in/
+- year: 2026
+  label: 4th InC4
+  start: 2026-08-07
+  end: 2026-08-08
+  location: CHRIST University, Kengeri Campus, Bengaluru, India
+  url: https://ic4.co.in/
+  deadlines:
+  - kind: submission
+    date: 2026-05-20
+    time: "23:59"
+    tz: IST
+  - kind: notification
+    date: 2026-07-01
+  - kind: other
+    date: 2026-07-15
+    label: Registration
+  - kind: camera_ready
+    date: 2026-07-30
+sources:
+- https://ic4.co.in/
+- https://ic4.co.in/important-dates
+- https://archive-2025.ic4.co.in/
+last_verified: 2026-12-04
+unverified:
+- The official site does not yet state that the 2026 proceedings will appear in IEEE Xplore (2023 to 2025 did)
+- The submission deadline page states "23:59 local time"; IST assumed as the local zone
+- Dates and venues of the 2023 and 2024 editions not checked
+- No 2027 edition announced yet

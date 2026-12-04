@@ -1,0 +1,49 @@
+id: textgraphs
+name: TextGraphs
+full_name: Workshop on Graph-based Methods for Natural Language Processing
+type: workshop
+tier: minor
+areas: [nlp, ai]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Workshop organizing committee (2024 organizers from JetBrains, Binghamton University, AIRI, University of Wisconsin-Madison, University of Hamburg, Kazan Federal University, University of Toronto and Idiap); co-located with *CL conferences
+organizer_country: [international]
+proceedings: ACL Anthology
+archival: true
+indexing: [ACL Anthology]
+typical:
+  deadline_months: [5]
+  conference_months: [8]
+links:
+  website: https://sites.google.com/view/textgraphs2024
+notes:
+- Long-running workshop on graph-based methods for NLP (knowledge graphs, graph neural networks, graph algorithms for text), first held in 2006
+- Proceedings in the ACL Anthology for every edition since 2006 (2024.textgraphs-1 for TextGraphs-17, 15 papers)
+- TextGraphs-17 was held on August 15, 2024 with ACL 2024 in Bangkok, Thailand
+- Recent editions are not yearly (2020, 2021, 2022, 2024) and move between ACL, COLING and other *CL venues
+- Submissions through OpenReview using the ACL templates; deadlines in AoE
+- Not ranked in ICORE2026 and not on the CCF list
+editions:
+- year: 2024
+  start: 2024-08-15
+  end: 2024-08-15
+  location: Bangkok, Thailand (with ACL 2024)
+  url: https://sites.google.com/view/textgraphs2024
+  deadlines:
+  - kind: submission
+    date: 2024-05-14
+    tz: AoE
+    label: Paper submission (extended from May 7)
+  - kind: notification
+    date: 2024-06-15
+  - kind: camera_ready
+    date: 2024-07-01
+sources:
+- https://sites.google.com/view/textgraphs2024
+- https://aclanthology.org/venues/textgraphs/
+- https://aclanthology.org/volumes/2024.textgraphs-1/
+- https://portal.core.edu.au/conf-ranks/?search=TextGraphs&by=all&source=ICORE2026
+last_verified: 2026-12-04
+unverified:
+- No edition after TextGraphs-17 (2024) could be found on an official page; the next edition is not announced

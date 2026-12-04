@@ -1,0 +1,56 @@
+id: iicc
+name: IICC
+full_name: Intelligent Information and Control Conference
+name_local: 지능정보 및 제어 학술대회
+type: conference
+tier: domestic
+areas: [ai, systems, general]
+region: korea
+language: korean
+frequency: annual
+organizer: IEIE (Institute of Electronics and Information Engineers) and KIEE (Korean Institute of Electrical Engineers), jointly
+organizer_country: [korea]
+proceedings: IICC proceedings (download for registrants, login required)
+archival: false
+fee: 190,000 KRW member, 160,000 KRW graduate student member, 250,000 KRW non-member (2026, pre-registration)
+typical:
+  deadline_months: [3, 4]
+  conference_months: [4]
+links:
+  website: https://ics.theieie.org/
+notes:
+- Domestic conference run jointly by IEIE and KIEE
+- "2026 theme: Physical AI-X (defense and aerospace, robots, industrial safety AI, manufacturing AI-X)"
+- Topic areas include AI, control systems, intelligent control, robotics, embedded systems, communication and signal
+  processing, power electronics, smart cars, ship IT and physical AI
+- Papers in the IEIE Korean template (HWP); one registration per paper
+- Selected papers can be reviewed further for the IEIE journal
+- Held at Muju Deogyusan Resort in 2026
+- Separate from the KIEE CICS (Conference on Information and Control Systems) held in the autumn
+editions:
+- year: 2026
+  start: 2026-04-22
+  end: 2026-04-24
+  location: Muju Deogyusan Resort, Muju, South Korea
+  url: https://ics.theieie.org/
+  deadlines:
+  - kind: submission
+    date: 2026-04-03
+    time: "17:00"
+    tz: KST
+    label: Extended from 2026-03-20
+  - kind: notification
+    date: 2026-04-06
+    label: Second notification (first on 2026-03-31)
+  - kind: other
+    date: 2026-04-10
+    label: Pre-registration closes
+sources:
+- https://ics.theieie.org/
+- https://ics.theieie.org/pages/outline.vm
+- https://ics.theieie.org/pages/submission.vm
+- https://ics.theieie.org/pages/registration.vm
+unverified:
+- Whether papers are peer reviewed and page limits
+- IICC 2027 dates and venue
+last_verified: 2026-12-04
