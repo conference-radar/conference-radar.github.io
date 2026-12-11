@@ -58,9 +58,38 @@ editions:
     time: "23:59"
     tz: AoE
 - year: 2027
-  location: St. Pete Beach, Florida, USA
-  url: https://www.flairs.com/conferences/future-conferences
+  start: 2027-05-24
+  end: 2027-05-27
+  location: TradeWinds Resort, St. Pete Beach, Florida, USA
+  url: https://www.flairs-40.info/
+  deadlines:
+  - kind: other
+    date: 2026-09-01
+    time: "23:59"
+    tz: AoE
+    label: Special track proposals
+  - kind: abstract
+    date: 2027-01-22
+    time: "23:59"
+    tz: AoE
+  - kind: submission
+    date: 2027-02-01
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-03-09
+  - kind: other
+    date: 2027-03-15
+    time: "23:59"
+    tz: AoE
+    label: Poster papers (2 pages)
+  - kind: camera_ready
+    date: 2027-04-05
+    time: "23:59"
+    tz: AoE
 sources:
+- https://www.flairs-40.info/
+- https://www.flairs-40.info/important-dates
 - https://www.flairs-39.info/
 - https://www.flairs-39.info/call-for-papers
 - https://www.flairs-39.info/important-dates
@@ -71,5 +100,5 @@ sources:
 - https://journals.flvc.org/FLAIRS/
 - https://portal.core.edu.au/conf-ranks/?search=FLAIRS&by=all&source=ICORE2026
 unverified:
-- FLAIRS-40 (2027) dates and deadlines not yet announced (only St. Pete Beach is listed as of 2026-10-11)
-last_verified: 2026-10-11
+- FLAIRS-40 (2027) acceptance rate and registration fee not yet published
+last_verified: 2026-12-11

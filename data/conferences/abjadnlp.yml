@@ -15,7 +15,7 @@ typical:
   deadline_months: [11, 1]
   conference_months: [1, 3, 5]
 links:
-  website: https://elhaj.uk/abjad2027.html
+  website: https://abjadnlp.com/abjad2027.html
 notes:
 - Workshop on NLP for Arabic, Persian, Urdu, Kurdish and other languages written in Arabic script
 - Held with COLING 2025 (Abu Dhabi), EACL 2026 (Rabat) and COLING 2027 (Macau); in person
@@ -40,25 +40,33 @@ editions:
   - kind: camera_ready
     date: 2026-02-06
 - year: 2027
-  label: 3rd edition, with COLING 2027 (May 9 to 14; workshop day TBA)
+  label: 3rd edition, with COLING 2027 (May 9 to 14)
+  start: 2027-05-13
+  end: 2027-05-13
   location: Macau, China
-  url: https://elhaj.uk/abjad2027.html
+  url: https://abjadnlp.com/abjad2027.html
+  status: tentative
   deadlines:
   - kind: submission
-    date: 2027-01-05
-    label: Direct submission
+    date: 2027-01-22
+    tz: AoE
+    label: Direct submission (moved from 2027-01-05)
   - kind: notification
-    date: 2027-02-06
+    date: 2027-02-23
   - kind: camera_ready
     date: 2027-03-05
+  - kind: other
+    date: 2027-04-15
+    label: Pre-recorded videos (hard deadline)
 sources:
-- https://elhaj.uk/abjad2027.html
+- https://abjadnlp.com/abjad2027.html
+- https://wp.lancs.ac.uk/abjad/
 - https://wp.lancs.ac.uk/abjad/abjadnlp2026/
 - https://wp.lancs.ac.uk/abjad/abjad2025/
 - https://aclanthology.org/venues/abjadnlp/
 - https://portal.core.edu.au/conf-ranks/?search=AbjadNLP&by=all&source=ICORE2026
-last_verified: 2026-10-17
+last_verified: 2026-12-11
 unverified:
-- Exact day of the 2027 workshop within COLING 2027 (May 9 to 14)
+- 2027 workshop day (May 13) is marked TBC on the official page
 - 2027 ARR commitment deadline (TBA)
-- Deadline time zones are not stated on the official pages
+- Only the 2027 direct submission deadline states a time zone (AoE); 2026 deadline time zones not stated

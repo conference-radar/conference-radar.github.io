@@ -12,17 +12,17 @@ organizer_country: [europe]
 proceedings: ACL Anthology (2025 volume published by University of Tartu Library)
 archival: true
 typical:
-  deadline_months: [12]
+  deadline_months: [12, 3]
   conference_months: [3, 5]
 links:
-  website: https://divvungiellatekno.github.io/giellalt.uit.no/events/2025-cg/
+  website: https://divvungiellatekno.github.io/giellalt.uit.no/events/2027-cg/
 notes:
 - Workshop on Constraint Grammar (CG) and finite state transducer (FST) methods, rule-based and hybrid NLP tools for user communities
 - Focus on under-resourced and minority languages (spelling and grammar checking, CALL, machine translation, lexicography)
 - Held with NoDaLiDa (Vilnius 2015, Gothenburg 2017, Turku 2019, Torshavn 2023, Tallinn 2025), so it follows the NoDaLiDa schedule
 - 2025 was the 9th workshop; proceedings in the ACL Anthology under the venue CGMTA (9 papers in 2025)
 - Regular (8 pages), short and demo papers (4 pages), anonymous review on OpenReview in 2025; demo papers are not published
-- Full-day, on-site only event in 2025
+- Full-day, on-site only event in 2025; the 2027 workshop is a full-day hybrid event with 30 in-person seats
 - Not listed in ICORE2026 and not on the CCF list
 editions:
 - year: 2025
@@ -41,13 +41,32 @@ editions:
     date: 2025-02-03
     time: "23:59"
     tz: AoE
+- year: 2027
+  label: With NoDaLiDa 2027
+  start: 2027-05-25
+  end: 2027-05-25
+  location: Copenhagen, Denmark
+  url: https://divvungiellatekno.github.io/giellalt.uit.no/events/2027-cg/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-03-15
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-04-12
+  - kind: camera_ready
+    date: 2027-04-26
 sources:
+- https://divvungiellatekno.github.io/giellalt.uit.no/events/2027-cg/
+- https://divvungiellatekno.github.io/giellalt.uit.no/events/2027-cg/dates.html
+- https://divvungiellatekno.github.io/giellalt.uit.no/events/2027-cg/submission.html
 - https://divvungiellatekno.github.io/giellalt.uit.no/events/2025-cg/
 - https://divvungiellatekno.github.io/giellalt.uit.no/events/cgworkshoplist.html
 - https://aclanthology.org/venues/cgmta/
 - https://aclanthology.org/volumes/2025.cgmta-1/
 - https://portal.core.edu.au/conf-ranks/?search=CGMTA&by=all&source=ICORE2026
 unverified:
-- No 2027 workshop announced as of 2026-12-04 (NoDaLiDa 2027 is planned for Copenhagen in May 2027)
+- 2027 proceedings venue and submission system not yet stated on the workshop site (template and instructions to be posted)
 - 2025 notification date not stated on the official page
-last_verified: 2026-12-04
+last_verified: 2026-12-11

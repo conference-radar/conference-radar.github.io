@@ -17,7 +17,7 @@ typical:
   deadline_months: [1, 2]
   conference_months: [6, 7]
 links:
-  website: https://www.um.org/umap2026/
+  website: https://www.um.org/umap2027/
 notes:
 - Run by User Modeling Inc. (UM Inc.) and sponsored by ACM SIGCHI and ACM SIGWEB; proceedings in the ACM DL
 - Main venue for user modeling, adaptive systems, personalization and recommender systems
@@ -25,7 +25,7 @@ notes:
 - Long papers up to 8 pages and short papers up to 4 pages plus references (ACM two-column format), double-blind
   review with a rebuttal phase
 - Abstract deadline one week before the paper deadline (late January in 2026)
-- Mostly held in Europe (Cagliari 2024, Gothenburg 2026); New York in 2025; in-person conference
+- Mostly held in Europe (Cagliari 2024, Gothenburg 2026); New York in 2025 and Chicago in 2027; in-person conference
 editions:
 - year: 2026
   start: 2026-06-08
@@ -44,7 +44,43 @@ editions:
     date: 2026-03-25
   - kind: camera_ready
     date: 2026-04-10
+- year: 2027
+  start: 2027-06-09
+  end: 2027-06-12
+  location: Chicago, USA
+  url: https://www.um.org/umap2027/
+  deadlines:
+  - kind: abstract
+    date: 2027-01-22
+    time: "23:59"
+    tz: AoE
+  - kind: submission
+    date: 2027-01-29
+    time: "23:59"
+    tz: AoE
+    label: Full and short papers
+  - kind: other
+    date: 2027-02-06
+    time: "23:59"
+    tz: AoE
+    label: Doctoral consortium
+  - kind: other
+    date: 2027-03-22
+    time: "23:59"
+    tz: AoE
+    label: Industry track, late-breaking results and demos
+  - kind: notification
+    date: 2027-03-15
+    time: "23:59"
+    tz: AoE
+    label: Full and short papers (rebuttal March 2 to 8)
+  - kind: camera_ready
+    date: 2027-04-02
+    time: "23:59"
+    tz: AoE
+    label: Full and short papers
 sources:
+- https://www.um.org/umap2027/
 - https://www.um.org/umap2026/
 - https://www.um.org/umap2026/call-for-full-short-papers/
 - https://www.um.org/umap2025/
@@ -52,6 +88,5 @@ sources:
 - https://www.um.org/
 - https://portal.core.edu.au/conf-ranks/?search=UMAP&by=all&source=ICORE2026
 unverified:
-- UMAP 2027 dates and location not announced on um.org as of 2026-10-11
 - Not found in the CCF 2026 list (checked a mirror copy of the list PDF, not ccf.org.cn)
-last_verified: 2026-10-11
+last_verified: 2026-12-11

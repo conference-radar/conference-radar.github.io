@@ -69,16 +69,35 @@ editions:
   end: 2027-07-08
   location: Melbourne, Australia
   url: https://icdcs2027.icdcs.org/
-  deadlines: []
+  deadlines:
+  - kind: abstract
+    date: 2027-01-06
+    tz: AoE
+    label: Abstract registration (no extension)
+  - kind: submission
+    date: 2027-01-13
+    tz: AoE
+    label: Research papers (no extension)
+  - kind: other
+    date: 2027-03-11
+    tz: AoE
+    label: Early rejection notification
+  - kind: notification
+    date: 2027-04-18
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-05-05
+    tz: AoE
 sources:
 - https://icdcs2026.icdcs.org/
 - https://icdcs2026.icdcs.org/calls/call-for-papers/
 - https://icdcs2026.icdcs.org/registration/
 - https://icdcs2027.icdcs.org/
+- https://icdcs2027.icdcs.org/calls/call-for-research-papers/
 - https://portal.core.edu.au/conf-ranks/?search=ICDCS&by=all&source=ICORE2026&sort=atitle&page=1
 - https://raw.githubusercontent.com/WenyanLiu/CCFrank4dblp/master/data/ccfRankUrl.js
 unverified:
-- ICDCS 2027 deadlines (all TBD on the official site as of 2026-09-28)
+- ICDCS 2027 workshop, poster and doctoral consortium deadlines not checked
 - Original (pre-extension) ICDCS 2026 paper deadline (site only says it was extended on 23 Nov 2025)
 - Acceptance rate
-last_verified: 2026-09-28
+last_verified: 2026-12-11

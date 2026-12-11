@@ -54,14 +54,18 @@ editions:
   url: https://workshop-wassa.github.io/
   deadlines:
   - kind: submission
-    date: 2027-01-05
+    date: 2027-01-19
     tz: AoE
-    label: Direct submission
+    label: Direct submission (moved from 2027-01-05)
+  - kind: other
+    date: 2027-02-02
+    tz: AoE
+    label: ARR submission deadline
   - kind: notification
-    date: 2027-02-06
+    date: 2027-02-10
     tz: AoE
   - kind: camera_ready
-    date: 2027-03-05
+    date: 2027-03-19
     tz: AoE
 sources:
 - https://workshop-wassa.github.io/
@@ -73,8 +77,8 @@ sources:
 - https://aclanthology.org/venues/wassa/
 - https://aclanthology.org/volumes/2026.wassa-1/
 - https://portal.core.edu.au/conf-ranks/?search=WASSA&by=all&source=ICORE2026&sort=atitle&page=1
-last_verified: 2026-10-17
+last_verified: 2026-12-11
 unverified:
 - Exact WASSA 2027 workshop day within COLING 2027 (May 9-14, 2027) not announced
-- WASSA 2027 ARR commitment deadline listed as TBA
+- The official page calls the 2027-02-02 date the ARR submission deadline; whether it is the ARR commitment deadline is not stated
 - Acceptance rate not published

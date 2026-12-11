@@ -61,6 +61,26 @@ editions:
   end: 2027-07-16
   location: Kraków, Poland
   url: https://gecco-2027.sigevo.org/
+  deadlines:
+  - kind: other
+    date: 2026-11-24
+    label: Tutorial and workshop proposals
+  - kind: other
+    date: 2026-12-15
+    label: Competition proposals
+  - kind: abstract
+    date: 2027-01-18
+    label: Full papers
+  - kind: submission
+    date: 2027-01-25
+    label: Full papers and poster-only papers
+  - kind: notification
+    date: 2027-03-19
+  - kind: camera_ready
+    date: 2027-04-09
+  - kind: other
+    date: 2027-05-10
+    label: Mandatory presenter registration
 sources:
 - https://gecco-2026.sigevo.org/
 - https://gecco-2026.sigevo.org/Important+Dates
@@ -69,10 +89,12 @@ sources:
 - https://gecco-2026.sigevo.org/Paper+Submission+Instructions
 - https://gecco-2025.sigevo.org/Important+Dates
 - https://gecco-2027.sigevo.org/HomePage
+- https://gecco-2027.sigevo.org/Important-Dates
+- https://gecco-2027.sigevo.org/Call-for-Papers
 - https://portal.core.edu.au/conf-ranks/?search=GECCO&by=all&source=ICORE2026
 - https://github.com/ccfddl/ccf-deadlines (CCF 2026 list mirror)
 unverified:
-- GECCO 2027 deadlines (the 2027 site still shows the 2026 dates on its Important Dates and CFP pages)
+- GECCO 2027 workshop paper deadline (not yet listed on the 2027 Important Dates page)
 - Deadline time zone (not stated on the CFP)
 - CCF rank checked via the ccfddl mirror of the CCF 2026 list, not on ccf.org.cn directly (site behind a captcha)
-last_verified: 2026-10-04
+last_verified: 2026-12-11

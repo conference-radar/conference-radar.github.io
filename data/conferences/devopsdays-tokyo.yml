@@ -22,6 +22,7 @@ notes:
 - Held in April at Osaki Bright Core Hall, Shinagawa, Tokyo, hybrid with online streaming
 - Japanese and English talks, with simultaneous interpretation for English sessions; overseas keynote speakers
 - 30 min talk and Ignite (5 min) proposals; no papers or proceedings
+- The 2027 edition is announced as the tenth and final DevOpsDays Tokyo, launching a successor event called MIRAI/Ops
 - "2025 edition: 249 participants, 36 sessions, 43 speakers; 2026 edition: 220 participants, 38 sessions, 48 speakers (official figures)"
 editions:
 - year: 2026
@@ -47,6 +48,17 @@ editions:
   end: 2027-04-14
   location: Osaki Bright Core Hall, Tokyo, Japan
   url: https://www.devopsdaystokyo.org/
+  deadlines:
+  - kind: submission
+    date: 2027-01-15
+    time: "13:00"
+    tz: JST
+    label: Talk proposals (1st round)
+  - kind: submission
+    date: 2027-03-01
+    time: "13:00"
+    tz: JST
+    label: Talk proposals (2nd round)
 sources:
 - https://www.devopsdaystokyo.org/
 - https://www.devopsdaystokyo.org/2026
@@ -56,6 +68,6 @@ sources:
 - https://devopsdays.org/events/2025-tokyo/welcome/
 - https://portal.core.edu.au/conf-ranks/?search=DevOpsDays&by=all&source=ICORE2026
 unverified:
-- DevOpsDays Tokyo 2027 call for speakers dates not announced yet (marked in preparation as of 2026-12-04)
+- DevOpsDays Tokyo 2027 notification date not announced (as of 2026-12-11)
 - Not listed in the CORE ICORE2026 portal
-last_verified: 2026-12-04
+last_verified: 2026-12-11

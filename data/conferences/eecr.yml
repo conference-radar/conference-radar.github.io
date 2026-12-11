@@ -38,11 +38,12 @@ editions:
   status: confirmed
   deadlines:
   - kind: submission
-    date: 2026-12-10
+    date: 2027-01-15
+    label: Extended from 2026-12-10
   - kind: notification
-    date: 2027-01-10
+    date: 2027-02-10
   - kind: other
-    date: 2027-01-30
+    date: 2027-03-01
     label: Registration
 sources:
 - https://www.eecr.org/
@@ -57,9 +58,8 @@ sources:
 - https://www.eecr.org/2021.html
 - https://ieeexplore.ieee.org/xpl/conhome/11548697/proceeding
 - https://portal.core.edu.au/conf-ranks/?search=EECR&by=all&source=ICORE2026
-last_verified: 2026-12-04
+last_verified: 2026-12-11
 unverified:
-- Publisher of the EECR 2027 proceedings not named on the official site (it says only EECR 2027 Conference Proceedings)
 - Deadlines of EECR 2026 not given on the official history page
 - Organizing company and its country not stated, so organizer_country is left out
 - No deadline time or time zone stated

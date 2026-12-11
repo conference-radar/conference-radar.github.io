@@ -40,18 +40,18 @@ editions:
   url: https://www.iciai.org/
   deadlines:
   - kind: submission
-    date: 2026-12-10
-    label: Full paper
-  - kind: other
-    date: 2026-12-10
-    label: Abstract (presentation only)
-  - kind: notification
     date: 2027-01-10
+    label: Full paper (extended from 2026-12-10)
   - kind: other
-    date: 2027-01-30
+    date: 2027-01-10
+    label: Abstract (presentation only, extended from 2026-12-10)
+  - kind: notification
+    date: 2027-02-10
+  - kind: other
+    date: 2027-02-25
     label: Registration
   - kind: camera_ready
-    date: 2027-02-10
+    date: 2027-03-01
 sources:
 - https://www.iciai.org/
 - https://www.iciai.org/html/publication.html
@@ -67,4 +67,4 @@ sources:
 unverified:
 - Deadlines of ICIAI 2026 not shown on the archived 2026 page
 - No deadline time or time zone stated
-last_verified: 2026-12-04
+last_verified: 2026-12-11

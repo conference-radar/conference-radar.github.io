@@ -71,6 +71,19 @@ editions:
     time: '23:59'
     tz: AoE
     label: ARR January 2027 cycle (final ARR deadline for ACL 2027)
+  - kind: other
+    date: 2027-03-15
+    time: '23:59'
+    tz: AoE
+    label: Commitment to ACL 2027
+  - kind: notification
+    date: 2027-05-07
+    time: '23:59'
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-05-21
+    time: '23:59'
+    tz: AoE
 sources:
 - https://2026.aclweb.org/calls/main_conference_papers/
 - https://2027.aclweb.org/
@@ -79,6 +92,4 @@ sources:
 - https://aclrollingreview.org/dates
 - https://aclanthology.org/2026.acl-long.0.pdf
 - https://portal.core.edu.au/conf-ranks/?search=ACL&by=acronym&source=ICORE2026
-unverified:
-- ACL 2027 commitment, notification and camera-ready dates are TBA (first call published 2026-09-29)
-last_verified: 2026-09-29
+last_verified: 2026-12-11

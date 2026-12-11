@@ -45,16 +45,26 @@ editions:
   end: 2027-04-12
   location: Basel, Switzerland (co-located with REFSQ 2027)
   url: https://nlp4re.github.io/2027/
-  status: tentative
+  deadlines:
+  - kind: submission
+    date: 2027-02-04
+    tz: AoE
+  - kind: notification
+    date: 2027-02-25
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-03-04
+    tz: AoE
 sources:
 - https://nlp4re.github.io/2026/
 - https://nlp4re.github.io/2027/
+- https://2027.refsq.org/
 - https://ceur-ws.org/Vol-4208/
 - https://2026.refsq.org/
 - https://2027.refsq.org/
 - https://ceur-ws.org/
 - https://portal.core.edu.au/conf-ranks/?search=NLP4RE&by=all&source=ICORE2026
 unverified:
-- NLP4RE 2027 is announced as planned for April 12, 2027 with REFSQ 2027; deadlines not yet published
+- NLP4RE 2027 page does not name the city; Basel taken from the REFSQ 2027 site
 - dblp page not checked
-last_verified: 2026-11-07
+last_verified: 2026-12-11

@@ -49,23 +49,40 @@ editions:
   url: https://iis-international.org/its2027/
   deadlines:
   - kind: other
-    date: 2026-11-15
-    label: Tutorial proposals
+    date: 2026-12-31
+    time: "23:59"
+    tz: PST
+    label: Tutorial and workshop proposals (tutorials moved from 2026-11-15)
   - kind: submission
-    date: 2027-01-10
-    label: Papers, posters, workshop proposals, industry track
+    date: 2027-01-15
+    time: "23:59"
+    tz: PST
+    label: Full papers, short papers, posters (moved from 2027-01-10)
   - kind: other
-    date: 2027-01-30
-    label: Doctoral consortium
+    date: 2027-01-15
+    time: "23:59"
+    tz: PST
+    label: Doctoral consortium (moved from 2027-01-30)
   - kind: other
-    date: 2027-03-15
-    label: Workshop papers
+    date: 2027-02-15
+    time: "23:59"
+    tz: PST
+    label: Industry track
+  - kind: notification
+    date: 2027-03-05
+    label: Papers, posters, doctoral consortium
+  - kind: camera_ready
+    date: 2027-03-14
+    label: Final version
+  - kind: other
+    date: 2027-05-15
+    label: Workshop papers final version (submission dates set by each workshop)
 sources:
 - https://iis-international.org/its/
 - https://iis-international.org/its2026/
 - https://iis-international.org/its2027/
 - https://link.springer.com/conference/its
 - https://portal.core.edu.au/conf-ranks/?search=ITS&by=all&source=ICORE2026&sort=atitle&page=1
-last_verified: 2026-10-17
+last_verified: 2026-12-11
 unverified:
-- ITS 2027 notification date (shown only in an image table on the official site)
+- The official page says dates may still be updated by the organisers; it gives the time as 11:59 pm Pacific Time, recorded as PST

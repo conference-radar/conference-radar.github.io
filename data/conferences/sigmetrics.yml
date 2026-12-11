@@ -80,7 +80,7 @@ editions:
     label: Winter
 - year: 2027
   start: 2027-06-07
-  end: 2027-06-11
+  end: 2027-06-10
   location: Atlanta, USA
   url: https://www.sigmetrics.org/sigmetrics2027/
   deadlines:
@@ -128,6 +128,11 @@ editions:
     time: '23:59'
     tz: AoE
     label: Workshop proposals
+  - kind: other
+    date: 2026-11-20
+    time: '23:59'
+    tz: AoE
+    label: Tutorial proposals
 sources:
 - https://www.sigmetrics.org/sigmetrics2027/
 - https://www.sigmetrics.org/sigmetrics2027/pages/cfp.html
@@ -147,4 +152,4 @@ unverified:
 - SIGMETRICS 2027 registration fees (not announced yet)
 - Acceptance rates (not stated on the official pages)
 - Scopus indexing of POMACS
-last_verified: 2026-10-04
+last_verified: 2026-12-11

@@ -42,10 +42,15 @@ editions:
   end: 2027-06-04
   location: Rennes, France
   url: https://www.sstic.org/2027/
-  deadlines: []
+  deadlines:
+  - kind: submission
+    date: 2027-01-18
+    time: "23:59"
+    tz: CET
 sources:
 - https://www.sstic.org/
 - https://www.sstic.org/2027/
+- https://www.sstic.org/2027/cfp/
 - https://www.sstic.org/2026/
 - https://www.sstic.org/2026/cfp/
 - https://www.sstic.org/2025/
@@ -53,6 +58,6 @@ sources:
 - https://actes.sstic.org/SSTIC26/sstic-2026-actes.pdf
 - https://portal.core.edu.au/conf-ranks/?search=SSTIC&by=all&source=ICORE2026
 unverified:
-- SSTIC 2027 call for papers not yet published (the site says it will open soon)
+- SSTIC 2027 notification and final version dates (the CFP says mid-March and mid-April 2027)
 - Exact 2026 notification and final version dates (the CFP said mid-March and mid-April 2026)
-last_verified: 2026-10-11
+last_verified: 2026-12-11

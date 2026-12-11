@@ -32,25 +32,25 @@ editions:
   location: Chengdu, China
 - year: 2027
   label: 6th JCICE
-  start: 2027-05-14
-  end: 2027-05-16
+  start: 2027-05-28
+  end: 2027-05-30
   location: Nanjing, China
   url: https://www.jcice.org/
   status: confirmed
   deadlines:
   - kind: abstract
-    date: 2026-12-08
-    label: Second round abstract submission
-  - kind: submission
     date: 2026-12-22
-    label: Full papers
+    label: Second round abstract submission (moved from 2026-12-08)
+  - kind: submission
+    date: 2027-01-06
+    label: Full papers (moved from 2026-12-22)
   - kind: notification
-    date: 2027-02-03
+    date: 2027-02-17
   - kind: other
-    date: 2027-03-05
+    date: 2027-03-19
     label: Registration
   - kind: camera_ready
-    date: 2027-04-05
+    date: 2027-04-19
 sources:
 - https://www.jcice.org/
 - https://www.jcice.org/cfp.html
@@ -59,8 +59,7 @@ sources:
 - https://www.jcice.org/venue27.html
 - https://www.jcice.org/pubinde.html
 - https://portal.core.edu.au/conf-ranks/?search=JCICE&by=all&source=ICORE2026&sort=atitle&page=1
-last_verified: 2026-12-04
+last_verified: 2026-12-11
 unverified:
-- "2027 location: the welcome text and the 2026-08-01 news item say Nanjing, but the venue page (venue27.html) still says Chengdu"
 - Deadlines for the 2026 edition, acceptance rate and fees not found on official pages
 - The 2027 publisher is not named; the site only says proceedings will be submitted to Ei Compendex and Scopus

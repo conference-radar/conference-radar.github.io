@@ -58,11 +58,13 @@ editions:
     time: "23:59"
     tz: AoE
   - kind: notification
-    date: 2027-02-14
+    date: 2027-02-01
     tz: AoE
+    label: Changed from 2027-02-14
   - kind: camera_ready
-    date: 2027-03-14
+    date: 2027-03-01
     tz: AoE
+    label: Changed from 2027-03-14
 sources:
 - https://romcir.disco.unimib.it/
 - https://romcir.disco.unimib.it/2026-edition/2026-workshop/
@@ -77,4 +79,4 @@ sources:
 unverified:
 - The 2026 call says accepted papers go into a proceedings volume but does not name the series; no 2026 volume found on CEUR-WS yet
 - 2027 proceedings series (CEUR-WS or BCS eWiC) not decided yet
-last_verified: 2026-12-04
+last_verified: 2026-12-11

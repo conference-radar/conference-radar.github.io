@@ -39,7 +39,12 @@ editions:
   end: 2027-06-05
   location: Savoia Regency Hotel, Bologna, Italy
   url: https://2027.pycon.it/en
-  deadlines: []
+  deadlines:
+  - kind: submission
+    date: 2027-01-19
+    time: "12:59"
+    tz: UTC
+    label: Talk and workshop proposals (CFP, opened 2026-12-01)
 sources:
 - https://2027.pycon.it/en
 - https://2027.pycon.it/en/call-for-proposals
@@ -53,6 +58,6 @@ sources:
 - https://2023.pycon.it/en
 - https://portal.core.edu.au/conf-ranks/?search=PyCon&by=all&source=ICORE2026
 unverified:
-- 2027 call for proposals is open (as of 2026-12-04) but its closing date is not stated on the public pages
+- 2027 CFP closing time (2027-01-19 12:59 UTC) taken from the deadline data embedded in the 2027.pycon.it site, not from visible page text
 - Not listed in the CORE ICORE2026 portal
-last_verified: 2026-12-04
+last_verified: 2026-12-11

@@ -45,7 +45,12 @@ editions:
   location: Nakano Central Park Conference, Nakano, Tokyo, Japan
   url: https://phperkaigi.jp/2027/
   status: confirmed
-  deadlines: []
+  deadlines:
+  - kind: submission
+    date: 2027-01-12
+    time: "23:59"
+    tz: JST
+    label: Call for proposals (talks)
 sources:
 - https://phperkaigi.jp/2027/
 - https://phperkaigi.jp/2026/
@@ -56,6 +61,6 @@ sources:
 - https://blog.phperkaigi.jp/
 - https://portal.core.edu.au/conf-ranks/?search=PHPerKaigi&by=all&source=ICORE2026
 unverified:
-- PHPerKaigi 2027 call for proposals not yet open as of 2026-12-04 (fortee lists only the sponsor call, closing 2026-12-25); deadline unknown
+- PHPerKaigi 2027 notification date and pamphlet article call not announced as of 2026-12-11 (talk call opened 2026-12-09 on fortee)
 - Not listed in the CORE ICORE2026 portal
-last_verified: 2026-12-04
+last_verified: 2026-12-11

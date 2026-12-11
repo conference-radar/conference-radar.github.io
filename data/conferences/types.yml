@@ -79,8 +79,20 @@ editions:
 - year: 2027
   start: 2027-06-07
   end: 2027-06-11
-  location: Udine, Italy
-  url: https://sites.google.com/view/thetypesconferences/next-types-meeting
+  location: Udine, Italy (University of Udine)
+  url: https://types2027.uniud.it/
+  deadlines:
+  - kind: submission
+    date: 2027-02-19
+    tz: AoE
+    label: 2-page abstract
+  - kind: notification
+    date: 2027-03-22
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-04-30
+    tz: AoE
+    label: Abstract camera-ready
 - year: 2028
   start: 2028-06-12
   end: 2028-06-16
@@ -92,6 +104,7 @@ sources:
 - https://sites.google.com/view/thetypesconferences/next-types-meeting
 - https://sites.google.com/view/thetypesconferences/earlier-meetings
 - https://msp.cis.strath.ac.uk/types2025/index.html
+- https://types2027.uniud.it/
 - https://types2026.cse.chalmers.se/
 - https://types2026.cse.chalmers.se/call-for-contributions.html
 - https://types2026.cse.chalmers.se/postproceedings.html
@@ -99,6 +112,6 @@ sources:
 - https://msp.cis.strath.ac.uk/types2025/postproceedings.html
 - https://portal.core.edu.au/conf-ranks/?search=TYPES&by=all&source=ICORE2026
 unverified:
-- TYPES 2027 call for contributions and deadlines not yet published on an official page found as of 2026-11-14
+- TYPES 2027 post-proceedings deadlines not yet announced
 - CCF list checked in a mirrored copy of the CCF 2026 list (ccf.org.cn not reachable)
-last_verified: 2026-11-14
+last_verified: 2026-12-11

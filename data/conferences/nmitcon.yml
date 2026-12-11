@@ -14,7 +14,7 @@ archival: true
 fee: 'INR 6,000 to 8,500 for Indian authors, 80 to 150 USD for foreign authors (2025)'
 typical:
   deadline_months: [5]
-  conference_months: [8]
+  conference_months: [8, 9]
 links:
   website: https://nmit.ac.in/nmitcon
 notes:
@@ -38,12 +38,26 @@ editions:
   - kind: other
     date: 2025-07-10
     label: Registration
+- year: 2026
+  start: 2026-09-24
+  end: 2026-09-25
+  url: https://nitte.edu.in/nmit/nmitcon/
+  deadlines:
+  - kind: submission
+    date: 2026-05-15
+  - kind: notification
+    date: 2026-07-31
+  - kind: other
+    date: 2026-08-20
+    label: Registration
 sources:
+- https://nitte.edu.in/nmit/nmitcon/
 - https://nmit.ac.in/nmitcon
 - https://nmit.ac.in/nmitcon2024/
 - https://portal.core.edu.au/conf-ranks/?search=NMITCON&by=all&source=ICORE2026
 unverified:
-- No 2026 edition found on the official site (the conference page still shows NMITCON 2025)
+- 2026 venue not stated on the NMITCON 2026 page (earlier editions were at NMIT, Bengaluru)
+- NMITCON 2027 not announced as of 2026-12-11
 - Name of the IEEE technical co-sponsor is shown only as a logo
 - CCF 2026 list not checked
-last_verified: 2026-12-04
+last_verified: 2026-12-11

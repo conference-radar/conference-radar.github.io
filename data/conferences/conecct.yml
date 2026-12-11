@@ -57,16 +57,19 @@ editions:
     date: 2026-05-31
 - year: 2027
   label: 13th CONECCT
-  start: 2027-07-29
-  end: 2027-07-31
+  start: 2027-08-24
+  end: 2027-08-26
   location: Bengaluru, India
   url: https://ieee-conecct.org/
   deadlines:
   - kind: submission
-    date: 2026-12-15
+    date: 2027-04-30
     label: Papers
   - kind: notification
-    date: 2027-02-15
+    date: 2027-06-15
+  - kind: camera_ready
+    date: 2027-07-15
+    label: Camera-ready and mandatory author registration
 sources:
 - https://ieee-conecct.org/
 - https://web.archive.org/web/20260309084612/https://ieee-conecct.org/
@@ -74,12 +77,12 @@ sources:
 - https://web.archive.org/web/20250821182640/https://ieee-conecct.org/home-new/about/
 - http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=178801
 unverified:
-- CONECCT 2027 venue and camera-ready date not yet published; the homepage timeline says the CFP opens in Dec 2026,
-  so the Dec 15, 2026 deadline may still move
+- CONECCT 2027 venue not yet published; the homepage timeline (checked 2026-12-11) says the CFP opens on 2027-02-01
 - CONECCT 2027 CFP, tracks and registration subpages were not reachable (tracks page returns 404)
-- CONECCT 2027 dates were recorded earlier as March 13 to 15, 2027; the official homepage now gives July 29 to 31, 2027
+- CONECCT 2027 dates were recorded earlier as March 13 to 15 and then July 29 to 31, 2027 (with a 2026-12-15 deadline);
+  the official homepage now gives August 24 to 26, 2027 with a 2027-04-30 paper deadline
 - CONECCT 2024 dates (Jul 12 to 14, 2024) and deadline (Mar 11, 2024) are from WikiCFP only
 - Whether every past edition was held in Bengaluru (2020 and 2021 editions) not confirmed
 - Registration fees not published
 - DBLP URL not re-checked (dblp.org blocked automated access)
-last_verified: 2026-12-04
+last_verified: 2026-12-11

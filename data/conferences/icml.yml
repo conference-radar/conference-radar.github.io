@@ -22,7 +22,7 @@ links:
 notes:
 - One of the three flagship ML conferences; proceedings in PMLR; CCF A, CORE A*
 - ICML 2026 was held in Seoul (COEX), July 6 to 11, 2026
-- 'Future meetings: 2027 in South America, 2028 in the Eastern United States (cities not yet announced)'
+- 'Future meetings: 2027 in Rio de Janeiro (July 31 to August 6), 2028 in the Eastern United States'
 - Double-blind review on OpenReview; acceptance has been roughly 26 to 28% in recent years
 - Abstract deadline in late January, full paper about a week later; conference in July
 editions:
@@ -42,20 +42,37 @@ editions:
     date: 2026-04-30
     tz: AoE
 - year: 2027
-  location: South America (city TBA)
-  url: https://icml.cc/Conferences/FutureMeetings
-  status: tentative
-  deadlines: []
+  start: 2027-07-31
+  end: 2027-08-06
+  location: Riocentro, Rio de Janeiro, Brazil
+  url: https://icml.cc/Conferences/2027
+  deadlines:
+  - kind: abstract
+    date: 2027-01-14
+    time: "23:59"
+    tz: AoE
+  - kind: submission
+    date: 2027-01-22
+    time: "23:59"
+    tz: AoE
+  - kind: other
+    date: 2027-02-23
+    label: First-stage rejection notification
+  - kind: notification
+    date: 2027-05-03
+    label: Final decisions
 sources:
 - https://icml.cc/
 - https://icml.cc/Conferences/2026
 - https://icml.cc/Conferences/2026/Dates
 - https://icml.cc/Conferences/FutureMeetings
+- https://icml.cc/Conferences/2027
+- https://icml.cc/Conferences/2027/Dates
+- https://icml.cc/Conferences/2027/CallForPapers
 - https://portal.core.edu.au/conf-ranks/?search=ICML&by=acronym&source=ICORE2026
 - https://github.com/ccfddl/ccf-deadlines (CCF 2026 list PDF)
 - https://csconfstats.xoveexu.com/conferences/icml/2026/
 unverified:
-- ICML 2027 city, dates and deadlines not announced (only 'South America')
 - 'ICML 2026 acceptance: a third-party aggregator reports 26.6% (6352/23918); no official ICML figure found, so
   the acceptance_rate field is left empty'
-last_verified: 2026-09-28
+last_verified: 2026-12-11

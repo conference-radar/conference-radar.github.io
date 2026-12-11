@@ -61,8 +61,11 @@ editions:
     date: 2026-12-14
     time: "23:59"
     tz: AoE
+  - kind: other
+    date: 2027-02-19
+    label: Author response period (to 2027-02-23)
   - kind: notification
-    date: 2027-02-26
+    date: 2027-03-19
     tz: AoE
 sources:
 - https://www.icaps-conference.org/
@@ -83,4 +86,4 @@ unverified:
 - CCF rank checked via the ccfddl and CCFrank4dblp mirrors of the CCF list, not on ccf.org.cn directly
 - ICAPS 2027 camera-ready date and registration fees (not announced yet)
 - Acceptance rate not stated on the official pages
-last_verified: 2026-12-04
+last_verified: 2026-12-11

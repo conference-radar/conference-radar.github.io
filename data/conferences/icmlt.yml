@@ -40,11 +40,12 @@ editions:
   status: confirmed
   deadlines:
   - kind: submission
-    date: 2026-12-10
-  - kind: notification
     date: 2027-01-10
+    label: Extended from 2026-12-10
+  - kind: notification
+    date: 2027-02-05
   - kind: camera_ready
-    date: 2027-01-25
+    date: 2027-02-20
     label: Camera ready and registration
 sources:
 - https://www.icmlt.org/
@@ -60,6 +61,6 @@ sources:
 - https://www.icmlt.org/2022.html
 - https://www.icmlt.org/2021.html
 - https://portal.core.edu.au/conf-ranks/?search=ICMLT&by=all&source=ICORE2026
-last_verified: 2026-12-04
+last_verified: 2026-12-11
 unverified:
 - No deadline time or time zone stated

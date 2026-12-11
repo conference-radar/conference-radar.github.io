@@ -23,7 +23,8 @@ links:
 notes:
 - Flagship symposium of Formal Methods Europe (FME); research track plus a Tests and Proofs (TAP) track, industry day, doctoral symposium and workshops
 - Proceedings in Springer LNCS (FM subline), gold open access
-- Regular, long tool and case study papers up to 15 pages, short papers up to 6 pages; single-blind review
+- Regular, long tool and case study papers up to 15 pages, short papers up to 6 pages
+- From 2027 double-anonymised review for regular and work-in-progress short papers; single-anonymised for tool and case study papers (2026 was single-blind)
 - Held roughly every 18 months until 2026; from 2027 it becomes annual, each autumn
 - Usually in Europe but also abroad (Beijing 2021, Tokyo 2026); next Athens 2027 and Twente 2028
 - CORE B (ICORE2026), CCF A
@@ -51,7 +52,20 @@ editions:
   start: 2027-10-18
   end: 2027-10-22
   location: Athens, Greece
-  url: https://www.fmeurope.org/feature/upcoming_conferences/
+  url: https://conf.researchr.org/home/fm-2027
+  deadlines:
+  - kind: abstract
+    date: 2027-04-08
+    tz: AoE
+  - kind: submission
+    date: 2027-04-15
+    tz: AoE
+  - kind: notification
+    date: 2027-07-01
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-07-29
+    tz: AoE
 sources:
 - https://www.fmeurope.org/
 - https://www.fmeurope.org/symposia/
@@ -61,11 +75,12 @@ sources:
 - https://conf.researchr.org/home/fm-2026
 - https://conf.researchr.org/dates/fm-2026
 - https://conf.researchr.org/home/fm-2027
+- https://conf.researchr.org/track/fm-2027/fm-2027-event-track-fm2027
 - https://portal.core.edu.au/conf-ranks/?search=FM&by=all&source=ICORE2026
 - https://github.com/ccfddl/ccf-deadlines (CCF 2026 list mirror)
 unverified:
 - CCF rank checked via the ccfddl mirror of the CCF 2026 list, not on ccf.org.cn directly
 - FM 2026 ran May 18-22 including workshops and tutorials; the main symposium was May 20-22
 - The FM 2026 CFP printed the full paper deadline as "December 2 6, 2025"; the conference dates page gives 2025-12-02 (used here)
-- FM 2027 has no call for papers as of 2026-12-04 (conf.researchr.org/home/fm-2027 confirms Athens, October 18-22, 2027 but says no calls yet); no deadlines announced
-last_verified: 2026-12-04
+- FM 2027 call gives deadlines as AoE without a clock time; TAP track, workshop and doctoral symposium dates not yet published as of 2026-12-11
+last_verified: 2026-12-11

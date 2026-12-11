@@ -49,8 +49,17 @@ editions:
   url: https://aclsigvar.org/vardial2027
   deadlines:
   - kind: submission
-    date: 2026-12-15
-    label: Direct submissions
+    date: 2026-12-19
+    tz: AoE
+    label: Direct submissions (extended from 2026-12-15)
+  - kind: other
+    date: 2027-01-13
+    tz: AoE
+    label: Pre-reviewed (ARR) submissions
+  - kind: other
+    date: 2027-01-13
+    tz: AoE
+    label: Non-archival paper submissions
   - kind: notification
     date: 2027-01-20
   - kind: camera_ready
@@ -67,7 +76,6 @@ sources:
 - https://2026.eacl.org/program/workshops/
 - https://aclanthology.org/venues/vardial/
 - https://portal.core.edu.au/conf-ranks/?search=VarDial&by=all&source=ICORE2026&sort=atitle&page=1
-last_verified: 2026-12-04
+last_verified: 2026-12-11
 unverified:
-- VarDial 2027 deadlines for ARR pre-reviewed and non-archival submissions are still to be determined (as of 2026-12-04)
 - Acceptance rate not published

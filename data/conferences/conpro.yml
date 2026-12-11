@@ -17,9 +17,9 @@ typical:
   deadline_months: [1]
   conference_months: [5]
 links:
-  website: https://conpro26.ieee-security.org/
+  website: https://conpro27.ieee-security.org/
 notes:
-- One-day workshop co-located with IEEE S&P in May (San Francisco since 2022); 2026 was the 10th edition
+- One-day workshop co-located with IEEE S&P in May (San Francisco 2022 to 2026, Montreal 2027); 2026 was the 10th edition
 - Security and privacy research with an impact on consumers (fraud and scams, dark patterns, advertising, consumer
   privacy); audience includes researchers from consumer protection agencies
 - Since 2025 accepts only short research proposals of at most 2 pages (IEEE format, references excluded), anonymous
@@ -44,7 +44,24 @@ editions:
   - kind: camera_ready
     date: 2026-03-11
     label: Final versions (extended from 2026-03-04)
+- year: 2027
+  start: 2027-05-20
+  end: 2027-05-20
+  location: Montreal, Canada (Le Centre Sheraton Montreal Hotel, with IEEE S&P 2027)
+  url: https://conpro27.ieee-security.org/
+  deadlines:
+  - kind: submission
+    date: 2027-01-13
+    time: "23:59"
+    tz: EST
+  - kind: notification
+    date: 2027-02-10
+  - kind: camera_ready
+    date: 2027-03-03
+    label: Final versions
 sources:
+- https://conpro27.ieee-security.org/
+- https://conpro27.ieee-security.org/cfp.html
 - https://conpro26.ieee-security.org/
 - https://conpro26.ieee-security.org/cfp.html
 - https://conpro26.ieee-security.org/organization.html
@@ -52,5 +69,6 @@ sources:
 - https://conpro24.ieee-security.org/
 - https://portal.core.edu.au/conf-ranks/?search=ConPro&by=all&source=ICORE2026&sort=atitle&page=1
 unverified:
-- ConPro 2027 dates and deadlines (not announced yet; conpro27 site not reachable on 2026-10-04)
-last_verified: 2026-10-04
+- ConPro 2027 home page gives the workshop date as "May 20, 2026" (typo); the CFP page says May 20, 2027, which is used
+- Submission deadline is stated as 11:59:59 PM ET; recorded as EST
+last_verified: 2026-12-11
