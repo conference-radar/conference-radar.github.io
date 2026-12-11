@@ -1,0 +1,101 @@
+id: chigreece
+name: CHIGreece
+full_name: International ACM Conference of the Greek SIGCHI Chapter (ACM CHIGreece)
+type: conference
+tier: minor
+areas: [general]
+region: europe
+language: english
+frequency: biennial
+organizer: ACM Greek SIGCHI Chapter (GreekCHI)
+organizer_country: [europe]
+proceedings: ACM DL (ACM International Conference Proceedings Series)
+archival: true
+typical:
+  deadline_months: [4]
+  conference_months: [9]
+links:
+  website: https://chigreece.gr/
+notes:
+- Human-computer interaction conference of the Greek ACM SIGCHI chapter, held every two years in Greece (odd years)
+- Grew out of the Usability and Accessibility Days event held yearly in Athens from 2008 to 2020
+- Accepted full papers and Late Breaking Works are published by ACM in the Digital Library (ICPS, ACM Open, APC may apply); extended abstracts stay on the conference website
+- Double-blind review for full papers and Late Breaking Works with at least three reviewers; ACM single-column format
+- Full papers 10 to 12 (up to 16) single-column pages; Late Breaking Works 8 pages; separate tracks for young researchers, exhibition and interactive experiences, case studies and workshops
+- 2023 edition in Athens co-located with MobileHCI 2023, 2025 edition in Syros, 2027 edition at Aristotle University of Thessaloniki
+- Not listed in the CORE portal (ICORE2026)
+editions:
+- year: 2025
+  start: 2025-09-24
+  end: 2025-09-26
+  location: Syros, Greece
+  url: https://chigreece.gr/2025/
+  deadlines:
+  - kind: abstract
+    date: 2025-04-03
+    time: "23:59"
+    tz: AoE
+    label: Full and short papers
+  - kind: submission
+    date: 2025-04-30
+    time: "23:59"
+    tz: AoE
+    label: Full and short papers (extended from Apr 17)
+  - kind: notification
+    date: 2025-06-11
+    label: Full and short papers (extended from May 30)
+  - kind: camera_ready
+    date: 2025-06-25
+    time: "23:59"
+    tz: AoE
+- year: 2027
+  start: 2027-09-27
+  end: 2027-09-30
+  location: Thessaloniki, Greece
+  url: https://chigreece.gr/2027/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2027-04-02
+    time: "23:59"
+    tz: AoE
+    label: Full papers and Late Breaking Works (mandatory)
+  - kind: submission
+    date: 2027-04-16
+    time: "23:59"
+    tz: AoE
+    label: Full papers and Late Breaking Works
+  - kind: notification
+    date: 2027-05-28
+    label: Full papers and Late Breaking Works
+  - kind: camera_ready
+    date: 2027-06-25
+    time: "23:59"
+    tz: AoE
+    label: Full papers and Late Breaking Works
+  - kind: submission
+    date: 2027-06-11
+    time: "23:59"
+    tz: AoE
+    label: Young researchers and workshop proposals (extended abstracts)
+  - kind: submission
+    date: 2027-07-02
+    time: "23:59"
+    tz: AoE
+    label: Exhibition, interactive experiences and case studies (extended abstracts)
+sources:
+- https://chigreece.gr/
+- https://chigreece.gr/2027/
+- https://chigreece.gr/2027/dates/
+- https://chigreece.gr/2027/submissions/
+- https://chigreece.gr/2027/information/
+- https://chigreece.gr/2025/
+- https://chigreece.gr/2025/dates/
+- https://chigreece.gr/2025/submissions/
+- https://chigreece.gr/2023/
+- https://portal.core.edu.au/conf-ranks/?search=CHIGreece&by=all&source=ICORE2026
+unverified:
+- CCF list not rechecked (CCF list mirror unreachable); not expected to be listed
+- 2021 (1st) edition location not checked
+- Acceptance rate and registration fee not found on official pages
+last_verified: 2026-12-11

@@ -1,0 +1,47 @@
+id: openssl-conference
+name: OpenSSL Conference
+full_name: The OpenSSL Conference
+type: industry
+tier: minor
+areas: [security, crypto]
+region: europe
+language: english
+frequency: annual
+organizer: OpenSSL Foundation and OpenSSL Corporation
+organizer_country: [other]
+proceedings: None (talks only)
+archival: false
+typical:
+  deadline_months: [5]
+  conference_months: [9, 10]
+links:
+  website: https://openssl-conference.org/
+notes:
+- Practitioner conference on OpenSSL, TLS and applied cryptography, run by the OpenSSL project; held in Prague
+- First edition in 2025; the 2027 edition is the third
+- Open call for talks and panels in technical, security, business and community tracks; first-time speakers welcome
+- "2027 fee: 330 EUR early bird for academics and individuals, up to 1,050 EUR for large businesses"
+- No formal proceedings
+editions:
+- year: 2026
+  start: 2026-10-13
+  end: 2026-10-15
+  location: Prague, Czech Republic
+  url: https://openssl-conference.org/
+- year: 2027
+  start: 2027-09-13
+  end: 2027-09-15
+  location: CUBEX, Prague, Czech Republic
+  url: https://openssl-conference.org/
+  deadlines:
+  - kind: submission
+    date: 2027-05-01
+    label: Call for talks and panels closes (no extensions)
+sources:
+- https://openssl-conference.org/
+- https://openssl-conference.org/cfp/
+last_verified: 2026-12-11
+unverified:
+- organizer_country set to other; the OpenSSL Foundation and Corporation are not tied to one of the listed countries in the official pages checked
+- No notification date and no time or time zone for the call deadline given on the CFP page
+- CORE ICORE2026 portal could not be checked (access blocked on 2026-12-11); not on the CCF 2026 list

@@ -1,0 +1,50 @@
+id: signal-wacv
+name: SIGNAL
+full_name: "SIGNAL: Source-Integrated Generative-content Attribution and Labeling (First Workshop on Multimodal Watermarking and Fingerprinting for Content Provenance)"
+type: workshop
+tier: minor
+areas: [vision, security, ai]
+region: north-america
+language: english
+organizer: Phi Lab Foundation, UCLA and Lawrence Berkeley National Laboratory researchers; co-located with WACV 2027
+organizer_country: [usa]
+proceedings: IEEE Xplore (WACV 2027 workshop proceedings), archival full papers
+archival: true
+typical:
+  deadline_months: [10]
+  conference_months: [1]
+links:
+  website: https://signal.philab.fund/
+notes:
+  - Half-day workshop on watermarking, fingerprinting and attribution of AI-generated content across images, video, audio, model weights and biological sequences
+  - 1st edition, held with WACV 2027
+  - Full papers of 8 pages are archival in the WACV 2027 proceedings and IEEE Xplore; 4-page short papers are non-archival
+  - Double-blind review with at least two reviews per paper
+  - Not listed in ICORE2026 or the CCF list
+editions:
+  - year: 2027
+    label: 1st edition, with WACV 2027
+    start: 2027-01-04
+    end: 2027-01-04
+    location: Disney Springs, Buena Vista, Florida, USA (with WACV 2027)
+    url: https://signal.philab.fund/
+    deadlines:
+      - kind: submission
+        date: 2026-10-22
+        time: "23:59"
+        tz: AoE
+        label: All tracks (extended)
+      - kind: notification
+        date: 2026-10-30
+        time: "23:59"
+        tz: AoE
+      - kind: camera_ready
+        date: 2026-11-20
+        time: "23:59"
+        tz: PST
+sources:
+  - https://signal.philab.fund/
+  - https://signal.philab.fund/cfp.html
+  - https://wacv.thecvf.com/Conferences/2027/Workshops
+  - https://portal.core.edu.au/conf-ranks/?search=SIGNAL&by=all&source=ICORE2026
+last_verified: 2026-12-11

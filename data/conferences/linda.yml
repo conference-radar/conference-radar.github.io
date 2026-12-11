@@ -1,0 +1,54 @@
+id: linda
+name: LInDA
+full_name: Workshop on Linguistic Information for Downstream Applications
+type: workshop
+tier: minor
+areas: [nlp, ai]
+region: europe
+language: english
+frequency: irregular
+organizer: Workshop organizers from TU Munich, Johns Hopkins University, University of Tartu, Universite Paris-Saclay, Universitat d'Alacant and Charles University; co-located with EACL 2027
+organizer_country: [europe, usa]
+proceedings: ACL Anthology
+archival: true
+typical:
+  deadline_months: [12]
+  conference_months: [3]
+links:
+  website: https://linda-workshop.github.io/
+notes:
+- 1st edition, co-located with EACL 2027 at the Megaron Athens International Conference Centre; hybrid
+- Topic is how linguistic resources and annotations can improve downstream NLP tasks, with a focus on low-resource and underrepresented languages
+- Each submission must address both a linguistic resource and its effect on an NLP task (position and ethics papers may be exceptions)
+- Archival long (8 pages) and short (4 pages) papers go into the workshop proceedings in the ACL Anthology
+- Non-archival extended abstracts (up to 2 pages) for ongoing or already published work
+- Double-blind review on OpenReview; ARR commitments accepted; preprints allowed
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2027
+  start: 2027-03-13
+  end: 2027-03-13
+  location: Athens, Greece (with EACL 2027)
+  url: https://linda-workshop.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-12-15
+    time: "23:59"
+    tz: AoE
+    label: Direct submission (archival and non-archival)
+  - kind: other
+    date: 2026-12-22
+    time: "23:59"
+    tz: AoE
+    label: ARR commitment
+  - kind: notification
+    date: 2027-01-18
+  - kind: camera_ready
+    date: 2027-01-27
+sources:
+- https://linda-workshop.github.io/
+- https://linda-workshop.github.io/dates/
+- https://linda-workshop.github.io/cfp/
+- https://linda-workshop.github.io/committee/
+- https://portal.core.edu.au/conf-ranks/?search=LInDA&by=all&source=ICORE2026
+last_verified: 2026-12-11

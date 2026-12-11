@@ -1,0 +1,61 @@
+id: acm-ccnc
+name: ACM (CCNC)
+full_name: International Workshop on AI-Native Connected Mobility
+type: workshop
+tier: minor
+areas: [networking, communications, ai]
+region: north-america
+language: english
+frequency: annual
+organizer: Workshop chairs (Toyota Motor North America, Arizona State University, Georgia State University) with IEEE CCNC (IEEE ComSoc)
+organizer_country: [usa]
+proceedings: IEEE Xplore (IEEE CCNC proceedings)
+archival: true
+typical:
+  deadline_months: [10]
+  conference_months: [1]
+links:
+  website: https://han-kt.github.io/acm2027/
+notes:
+- Half-day workshop at IEEE CCNC in Las Vegas on co-design of AI and communication for connected vehicles (V2X, cooperative perception, foundation models for mobility)
+- The acronym ACM stands for AI-native Connected Mobility; unrelated to the Association for Computing Machinery
+- 1st edition (ACM'26) held on 2026-01-09 with IEEE CCNC 2026; 2nd edition (ACM'27) on 2027-01-12 with IEEE CCNC 2027
+- Led by Toyota Motor North America researchers with US university co-chairs
+- Papers up to 6 pages plus up to 3 extra pages at USD 100 each, submitted via EDAS, published in the IEEE CCNC proceedings and IEEE Xplore
+- Shares the common CCNC workshop paper deadline (mid October)
+- Small workshop; the 2027 program lists three technical papers plus a keynote and an interactive session
+editions:
+- year: 2026
+  start: 2026-01-09
+  end: 2026-01-09
+  location: Las Vegas, NV, USA (with IEEE CCNC 2026)
+  url: https://han-kt.github.io/acm2026/
+  deadlines:
+  - kind: submission
+    date: 2025-10-19
+  - kind: notification
+    date: 2025-11-10
+  - kind: camera_ready
+    date: 2025-11-23
+- year: 2027
+  start: 2027-01-12
+  end: 2027-01-12
+  location: Las Vegas, NV, USA (with IEEE CCNC 2027)
+  url: https://han-kt.github.io/acm2027/
+  deadlines:
+  - kind: submission
+    date: 2026-10-19
+    label: CCNC workshop papers (marked as extended)
+  - kind: notification
+    date: 2026-11-10
+  - kind: camera_ready
+    date: 2026-11-23
+sources:
+- https://han-kt.github.io/acm2027/
+- https://han-kt.github.io/acm2026/
+- https://ccnc2027.ieee-ccnc.org/events/ws-09-2nd-international-workshop-ai-native-connected-mobility
+- https://ccnc2027.ieee-ccnc.org/authors/call-workshop-papers
+last_verified: 2026-12-11
+unverified:
+- CORE ICORE2026 listing not checked (portal unreachable); co-located workshops are normally not ranked
+- Deadline time zone not stated

@@ -1,0 +1,57 @@
+id: ifac-rocond-lpvs
+name: ROCOND & LPVS
+full_name: IFAC Symposium on Robust Control Design (ROCOND) and IFAC Workshop on Linear Parameter Varying Systems (LPVS)
+type: conference
+tier: minor
+areas: [systems]
+region: worldwide
+language: english
+frequency: irregular
+organizer: IFAC TC 2.5 Robust Control (ROCOND) and TC 2.2 Linear Control Systems (LPVS); hosted in 2027 by the Brazilian Automatic Control Society (SBA)
+organizer_country: [international]
+proceedings: IFAC-PapersOnLine (Elsevier ScienceDirect)
+archival: true
+typical:
+  deadline_months: [1]
+  conference_months: [7]
+links:
+  website: https://sba.org.br/rocondlpvs2027/
+notes:
+- Joint event in 2027 of the 12th IFAC Symposium on Robust Control Design and the 7th IFAC Workshop on Linear Parameter Varying Systems
+- ROCOND has been held roughly every three years since 1994 (Florianopolis 2018, Kyoto 2021, Porto 2025, Fortaleza 2027)
+- Authors submit to either ROCOND or LPVS; regular papers 4 to 8 pages at submission, 6 pages final in the open access IFAC-PapersOnLine proceedings
+- Joint submission option with the IFAC Journal of Systems and Control, with an earlier deadline
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2027
+  start: 2027-07-28
+  end: 2027-07-30
+  location: Fortaleza, Ceara, Brazil
+  url: https://sba.org.br/rocondlpvs2027/
+  deadlines:
+  - kind: other
+    date: 2026-12-15
+    label: Invited and open track session proposals; joint IFAC Journal of Systems and Control submissions
+  - kind: submission
+    date: 2027-01-31
+    label: Regular papers
+  - kind: other
+    date: 2027-02-15
+    label: Discussion and dissemination papers
+  - kind: notification
+    date: 2027-03-15
+  - kind: other
+    date: 2027-03-15
+    label: Tutorial sessions
+  - kind: camera_ready
+    date: 2027-04-15
+sources:
+- https://sba.org.br/rocondlpvs2027/
+- https://sba.org.br/rocondlpvs2027/participate/
+- https://sba.org.br/rocondlpvs2027/general-information/
+- https://portal.core.edu.au/conf-ranks/?search=ROCOND&by=all&source=ICORE2026
+- https://portal.core.edu.au/conf-ranks/?search=LPVS&by=all&source=ICORE2026
+last_verified: 2026-12-11
+unverified:
+- Dates and deadlines of the previous ROCOND (Porto 2025) and LPVS editions could not be confirmed from an official page
+- Deadline time zones not stated on the official pages

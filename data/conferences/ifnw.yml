@@ -1,0 +1,67 @@
+id: ifnw
+name: IFNW
+full_name: International FrameNet Workshop
+type: workshop
+tier: minor
+areas: [nlp, ai]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Global FrameNet community (2027 organizers from Federal University of Juiz de Fora, Aristotle University of Thessaloniki, Institut fur Translatologie, Keio University, ATHENA Research Centre); SIGLEX-endorsed
+organizer_country: [international]
+proceedings: EACL 2027 workshop proceedings (archival track); the 2020 edition is in the ACL Anthology
+archival: true
+typical:
+  deadline_months: [11, 12]
+  conference_months: [3]
+links:
+  website: https://www.globalframenet.org/ifnw-2027
+notes:
+  - Workshop on frame semantics, FrameNets and frame-based language resources and their use with LLMs and AI
+  - Irregular; editions 2013 Berkeley, 2016 Juiz de Fora, 2018 Miyazaki, 2020 online, 2023 Dusseldorf, 2025 Yokohama, 2027 Athens
+  - 2025 edition was a NINJAL International Symposium at Keio University with abstract submissions
+  - 7th edition (2027) is a SIGLEX-endorsed workshop co-located with EACL 2027 in Athens
+  - Long (8 pages) and short (4 pages) papers; archival submissions follow ARR requirements and two-way anonymized review
+  - Non-archival submissions, including previously published work, are also accepted
+  - Not listed in ICORE2026 or the CCF list
+editions:
+  - year: 2025
+    label: 6th IFNW
+    start: 2025-03-07
+    end: 2025-03-08
+    location: Keio University Hiyoshi Campus, Yokohama, Japan
+    url: https://www.globalframenet.org/ifnw-2025
+    deadlines:
+      - kind: abstract
+        date: 2024-11-10
+        tz: AoE
+        label: Abstracts (extended)
+      - kind: notification
+        date: 2024-12-01
+      - kind: camera_ready
+        date: 2025-01-01
+  - year: 2027
+    label: 7th IFNW, with EACL 2027
+    start: 2027-03-13
+    end: 2027-03-13
+    location: Megaron Athens International Conference Centre, Athens, Greece (with EACL 2027)
+    url: https://www.globalframenet.org/ifnw-2027
+    deadlines:
+      - kind: submission
+        date: 2026-12-21
+        tz: AoE
+      - kind: notification
+        date: 2027-01-11
+      - kind: camera_ready
+        date: 2027-01-25
+sources:
+  - https://www.globalframenet.org/ifnw-2027
+  - https://www.globalframenet.org/ifnw-2025
+  - https://2027.eacl.org/program/workshops/
+  - https://2027.eacl.org/calls/workshops/
+  - https://aclanthology.org/venues/framenet/
+  - https://portal.core.edu.au/conf-ranks/?search=FrameNet&by=all&source=ICORE2026
+last_verified: 2026-12-11
+unverified:
+  - The 2027 workshop page does not name the proceedings publisher; EACL workshop proceedings normally go to the ACL Anthology
+  - Proceedings for the 2025 abstract-based edition not stated

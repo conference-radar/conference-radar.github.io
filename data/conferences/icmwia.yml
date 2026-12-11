@@ -1,0 +1,65 @@
+id: icmwia
+name: ICMWIA
+full_name: International Conference on Medical Microwave Imaging Applications
+type: conference
+tier: minor
+areas: [communications]
+region: europe
+language: english
+frequency: annual
+organizer: Faculty of Sciences, University of Lisbon, under the EU-funded 3BAtwin project (with University of Galway and Politecnico di Torino)
+organizer_country: [europe]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  deadline_months: [2]
+  conference_months: [7]
+links:
+  website: https://icmwia.org/
+notes:
+- Small conference on microwave engineering for medicine, held at the Faculty of Sciences of the University of Lisbon
+- Topics include dielectric characterisation of biological tissues, microwave imaging, tissue-mimicking materials and phantoms, and antenna development
+- Organised under the 3BAtwin project funded by the European Union; supported by IEEE Portugal chapters (APS/EDS/MTT-S), IEEE EMBS, URSI, EuRAAP and EuMA
+- Listed among the conferences sponsored or co-sponsored by IEEE MTT-S
+- Papers of 2 to 5 pages in IEEE format via EDAS; presented papers go to IEEE Xplore (the 2026 proceedings are already there)
+- Up to 30 registrations are free
+- The 2027 edition was postponed from February 2-4 to July 6-8, 2027, and all deadlines moved with it
+- Borderline in scope for this list (microwave EE applied to medicine)
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2026
+  start: 2026-02-03
+  end: 2026-02-05
+  location: Lisbon, Portugal
+  url: https://icmwia.org/icmwia-2026/
+- year: 2027
+  start: 2027-07-06
+  end: 2027-07-08
+  location: Lisbon, Portugal
+  url: https://icmwia.org/
+  deadlines:
+  - kind: submission
+    date: 2027-02-12
+    tz: UTC
+    label: Postponed from 2026-09-20
+  - kind: notification
+    date: 2027-04-23
+    tz: UTC
+  - kind: camera_ready
+    date: 2027-05-21
+    tz: UTC
+  - kind: other
+    date: 2027-06-06
+    tz: UTC
+    label: Author registration
+sources:
+- https://icmwia.org/
+- https://icmwia.org/paper-submission/
+- https://icmwia.org/venue/
+- https://icmwia.org/registration/
+- https://icmwia.org/icmwia-2026/
+- https://mtt.org/mtt-s-sponsored-conferences
+- https://portal.core.edu.au/conf-ranks/?search=ICMWIA&by=all&source=ICORE2026
+unverified:
+- The 2026 page does not name the city; Lisbon is taken from the venue page, which is not dated
+last_verified: 2026-12-11

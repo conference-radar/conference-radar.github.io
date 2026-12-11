@@ -1,0 +1,54 @@
+id: sup-soups
+name: SUP
+full_name: Workshop on Surveillance and Usable Privacy
+type: workshop
+tier: minor
+areas: [security]
+region: europe
+language: english
+frequency: irregular
+organizer: SUP organizers (workshop at SOUPS; MPI-SP and University of Washington)
+organizer_country: [europe, usa]
+proceedings: None (accepted papers shared with attendees; posted on the workshop website only if authors opt in)
+archival: false
+typical:
+  deadline_months: [5, 6]
+  conference_months: [8]
+links:
+  website: https://sup2026.codeberg.page/
+notes:
+- Half-day workshop co-located with SOUPS on the intersection of surveillance studies and usable privacy research
+- First edition 2026 in Hannover, Germany, with SOUPS 2026
+- Submissions are one-page position papers or provocations, or extended abstracts of up to two pages, excluding references, via HotCRP
+- Any template accepted; anonymization not required; reviewed by the program committee
+- 'Non-archival: the site states "This workshop is a non-archival venue"'
+- Program of lightning talks, breakout group discussions and a keynote
+- Organized by researchers from MPI-SP (Germany) and the University of Washington (USA)
+- Not listed in CORE ICORE2026 or the CCF list
+editions:
+- year: 2026
+  start: 2026-08-24
+  end: 2026-08-24
+  location: Hannover, Germany (co-located with SOUPS 2026)
+  url: https://sup2026.codeberg.page/
+  deadlines:
+  - kind: submission
+    date: 2026-06-11
+    time: "23:59"
+    tz: AoE
+    label: Extended deadline (originally 2026-05-28)
+  - kind: notification
+    date: 2026-06-25
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-07-09
+    time: "23:59"
+    tz: AoE
+sources:
+- https://sup2026.codeberg.page/
+- https://sup26.usenix.hotcrp.com/
+- https://portal.core.edu.au/conf-ranks/?search=Surveillance&by=all&source=ICORE2026
+unverified:
+- Only one edition so far; no 2027 edition announced as of 2026-12-11
+last_verified: 2026-12-11

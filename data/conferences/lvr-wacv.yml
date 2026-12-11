@@ -1,0 +1,47 @@
+id: lvr-wacv
+name: LVR
+full_name: "Latent Visual Reasoning: Perception, Imagination, and Multimodal Thought"
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: north-america
+language: english
+organizer: University of Alabama at Birmingham, Yale, UTHealth Houston, University of Virginia and Northeastern University researchers; co-located with WACV 2027
+organizer_country: [usa]
+proceedings: WACV 2027 Workshop Proceedings (IEEE), archival regular papers
+archival: true
+typical:
+  deadline_months: [10]
+  conference_months: [1]
+links:
+  website: https://chenliu-1996.github.io/LVR-WACV2027/
+notes:
+  - Half-day workshop on latent visual reasoning in multimodal models (perception, imagination, multimodal thought)
+  - 1st edition, held with WACV 2027
+  - Archival regular papers of 8 pages go in the WACV 2027 proceedings; non-archival 4-page short papers and presentation-only papers are also accepted
+  - Submissions through OpenReview in the WACV 2027 author kit
+  - Not listed in ICORE2026 or the CCF list
+editions:
+  - year: 2027
+    label: 1st edition, with WACV 2027
+    start: 2027-01-05
+    end: 2027-01-05
+    location: Disney Springs, Buena Vista, Florida, USA (with WACV 2027)
+    url: https://chenliu-1996.github.io/LVR-WACV2027/
+    deadlines:
+      - kind: submission
+        date: 2026-10-18
+        time: "07:00"
+        tz: EDT
+      - kind: notification
+        date: 2026-10-30
+      - kind: camera_ready
+        date: 2026-11-20
+sources:
+  - https://chenliu-1996.github.io/LVR-WACV2027/
+  - https://wacv.thecvf.com/Conferences/2027/Workshops
+  - https://portal.core.edu.au/conf-ranks/?search=LVR&by=all&source=ICORE2026
+last_verified: 2026-12-11
+unverified:
+  - The page does not describe the review process
+  - The workshop page says archival papers appear in the WACV 2027 proceedings with metadata sent to IEEE but does not name IEEE Xplore

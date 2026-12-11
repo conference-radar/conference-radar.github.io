@@ -1,0 +1,69 @@
+id: ifac-sysid
+name: SYSID
+full_name: IFAC Symposium on System Identification
+type: conference
+tier: minor
+areas: [systems, ai]
+region: worldwide
+language: english
+frequency: irregular
+organizer: IFAC TC 1.1 Modelling, Identification and Signal Processing
+organizer_country: [international]
+proceedings: IFAC-PapersOnLine (Elsevier ScienceDirect)
+archival: true
+typical:
+  deadline_months: [11, 12]
+  conference_months: [7]
+links:
+  website: https://conferences.ifac-control.org/sysid2027/
+notes:
+- Flagship event of IFAC TC 1.1 (Modelling, Identification and Signal Processing), first held in Prague in 1967
+- Held every three years; the 20th edition was in Boston in 2024 (shortened to two days, July 17 and 18) and the 21st is in Lyon in 2027
+- Scope covers system identification, machine learning for decision and control, experimental modeling, signal processing, adaptive control and reinforcement learning
+- Accepted and presented papers are published in the open access IFAC-PapersOnLine series
+- Joint journal/conference option with an earlier deadline; papers accepted by the journal go to the preprints only, not to IFAC-PapersOnLine
+- Final papers limited to 6 pages in IFAC format; dissemination and discussion papers have a later deadline
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2024
+  start: 2024-07-17
+  end: 2024-07-18
+  location: Boston, MA, USA (Northeastern University)
+  url: https://conferences.ifac-control.org/sysid2024/
+  deadlines:
+  - kind: submission
+    date: 2023-12-10
+    label: Papers (extended from 2023-11-20)
+  - kind: notification
+    date: 2024-04-06
+- year: 2027
+  start: 2027-07-07
+  end: 2027-07-09
+  location: Lyon, France (ECAM Lyon)
+  url: https://conferences.ifac-control.org/sysid2027/
+  deadlines:
+  - kind: other
+    date: 2026-10-01
+    label: Invited session and open invited track proposals
+  - kind: other
+    date: 2026-10-11
+    label: Joint journal/conference submissions and tutorial proposals (extended from 2026-10-01)
+  - kind: submission
+    date: 2026-11-15
+    label: Conference papers (extended from 2026-11-02)
+  - kind: other
+    date: 2027-01-15
+    label: Dissemination and discussion papers
+  - kind: notification
+    date: 2027-02-15
+sources:
+- https://conferences.ifac-control.org/sysid2027/
+- https://conferences.ifac-control.org/sysid2027/participate/
+- https://conferences.ifac-control.org/sysid2027/general-information/
+- https://www.ifac-control.org/conferences/sysid-2027/
+- https://conferences.ifac-control.org/sysid2024/
+- https://conferences.ifac-control.org/sysid2024/participate/
+- https://portal.core.edu.au/conf-ranks/?search=SYSID&by=all&source=ICORE2026
+last_verified: 2026-12-11
+unverified:
+- Deadline time zones not stated on the official pages

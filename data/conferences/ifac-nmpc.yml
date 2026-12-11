@@ -1,0 +1,61 @@
+id: ifac-nmpc
+name: NMPC
+full_name: IFAC Conference on Nonlinear Model Predictive Control
+type: conference
+tier: minor
+areas: [systems]
+region: worldwide
+language: english
+frequency: irregular
+organizer: IFAC TC 2.4 Optimal Control
+organizer_country: [international]
+proceedings: IFAC-PapersOnLine (Elsevier ScienceDirect)
+archival: true
+typical:
+  deadline_months: [12, 1]
+  conference_months: [8, 9]
+links:
+  website: https://conferences.ifac-control.org/nmpc2027/
+notes:
+- IFAC conference on nonlinear model predictive control; main sponsor TC 2.4 Optimal Control, co-sponsored by TC 2.3 Nonlinear Control Systems and TC 6.1 Chemical Process Control
+- Held about every three years; the 8th edition was in Kyoto in 2024 and the 9th is at TUHH in Hamburg in 2027
+- Regular papers limited to 6 pages at submission and in the final version; accepted papers go to the open access IFAC-PapersOnLine proceedings
+- Discussion contributions (for industry, government and education participants) have a later deadline
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2024
+  start: 2024-08-21
+  end: 2024-08-24
+  location: Kyoto, Japan (Kyoto University Clock Tower Centennial Hall)
+  url: https://nmpc2024.org/
+  deadlines:
+  - kind: submission
+    date: 2024-01-07
+    label: Initial papers (extended from 2023-12-18)
+  - kind: notification
+    date: 2024-03-15
+  - kind: camera_ready
+    date: 2024-04-15
+- year: 2027
+  start: 2027-09-13
+  end: 2027-09-16
+  location: Hamburg, Germany (Hamburg University of Technology, TUHH)
+  url: https://conferences.ifac-control.org/nmpc2027/
+  deadlines:
+  - kind: submission
+    date: 2026-12-21
+    label: Regular papers
+  - kind: other
+    date: 2027-02-26
+    label: Discussion papers
+  - kind: notification
+    date: 2027-03-13
+sources:
+- https://conferences.ifac-control.org/nmpc2027/
+- https://conferences.ifac-control.org/nmpc2027/participate/
+- https://www.ifac-control.org/conferences/nmpc-2027/
+- https://nmpc2024.org/
+- https://portal.core.edu.au/conf-ranks/?search=NMPC&by=all&source=ICORE2026
+last_verified: 2026-12-11
+unverified:
+- Deadline time zones not stated on the official pages

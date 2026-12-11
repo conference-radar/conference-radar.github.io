@@ -1,0 +1,60 @@
+id: ifac-lhmnc
+name: LHMNC
+full_name: IFAC Workshop on Lagrangian and Hamiltonian Methods for Nonlinear Control
+type: conference
+tier: minor
+areas: [systems]
+region: worldwide
+language: english
+frequency: irregular
+organizer: IFAC TC 2.3 Non-Linear Control Systems
+organizer_country: [international]
+proceedings: IFAC-PapersOnLine (Elsevier ScienceDirect)
+archival: true
+typical:
+  deadline_months: [1]
+  conference_months: [6, 7]
+links:
+  website: https://lhmnc27.itam.mx/
+notes:
+- Standalone IFAC workshop on port-Hamiltonian systems, passivity-based control and geometric methods for nonlinear control, held about every three years since 2000
+- Main sponsor IFAC TC 2.3 (TC 2.1 and TC 2.6 co-sponsored the 2024 edition)
+- Accepted papers (up to 6 pages, IFAC format) are published in IFAC-PapersOnLine
+- Valparaiso 2018, Berlin 2021, Besancon 2024, ITAM Mexico City 2027
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2024
+  start: 2024-06-10
+  end: 2024-06-12
+  location: Besancon, France
+  url: https://conferences.ifac-control.org/lhmnc24
+  deadlines:
+  - kind: submission
+    date: 2024-01-05
+    label: Invited session proposals and draft papers
+  - kind: notification
+    date: 2024-02-28
+  - kind: camera_ready
+    date: 2024-03-31
+- year: 2027
+  start: 2027-06-30
+  end: 2027-07-02
+  location: Mexico City, Mexico (ITAM)
+  url: https://lhmnc27.itam.mx/
+  deadlines:
+  - kind: submission
+    date: 2027-01-18
+    label: Regular and invited papers
+  - kind: notification
+    date: 2027-04-20
+  - kind: camera_ready
+    date: 2027-06-01
+sources:
+- https://ifac-control.org/conferences/lhmnc-2027/
+- https://ifac-control.org/wp-content/uploads/2026/09/LHMNC27_CFP_v1.pdf
+- https://conferences.ifac-control.org/lhmnc24
+- https://tc.ifac-control.org/2/3/past-events
+- https://portal.core.edu.au/conf-ranks/?search=LHMNC&by=all&source=ICORE2026
+unverified:
+- The LHMNC 2027 site (lhmnc27.itam.mx) returned HTTP 503 on 2026-12-11; dates taken from the IFAC event page and the official call for papers
+last_verified: 2026-12-11

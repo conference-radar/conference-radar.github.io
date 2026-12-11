@@ -1,0 +1,61 @@
+id: calipose
+name: CALIPOSE
+full_name: Camera Calibration and Pose Estimation Workshop
+type: workshop
+tier: minor
+areas: [vision]
+region: north-america
+language: english
+frequency: irregular
+organizer: Czech Technical University in Prague, Lund University and National Institute of Informatics (Japan); co-located with ICCV 2025 and WACV 2027
+organizer_country: [europe, japan]
+proceedings: ICCV / WACV Workshops proceedings
+archival: true
+typical:
+  deadline_months: [7, 10]
+  conference_months: [1, 10]
+links:
+  website: https://sites.google.com/view/calipose2027
+notes:
+  - Half-day workshop on camera calibration, relative and absolute pose estimation and minimal solvers
+  - Organized by Zuzana Kukelova, Torsten Sattler (CTU Prague), Viktor Larsson (Lund) and others
+  - First edition at ICCV 2025 in Honolulu (9 posters), second at WACV 2027
+  - Full papers only, 5 pages or longer excluding references, WACV template, submitted through OpenReview
+  - Not listed in ICORE2026 or the CCF list
+editions:
+  - year: 2025
+    label: 1st edition, with ICCV 2025
+    start: 2025-10-19
+    end: 2025-10-19
+    location: Honolulu, Hawaii, USA
+    url: https://sites.google.com/view/calipose2025/home
+    deadlines:
+      - kind: submission
+        date: 2025-07-01
+        label: Papers (extended)
+      - kind: notification
+        date: 2025-07-08
+      - kind: camera_ready
+        date: 2025-08-10
+  - year: 2027
+    label: 2nd edition, with WACV 2027
+    start: 2027-01-05
+    end: 2027-01-05
+    location: Disney Springs, Buena Vista (Orlando), Florida, USA
+    url: https://sites.google.com/view/calipose2027
+    deadlines:
+      - kind: submission
+        date: 2026-10-22
+sources:
+  - https://sites.google.com/view/calipose2027
+  - https://sites.google.com/view/calipose2027/call-for-papers
+  - https://sites.google.com/view/calipose2027/organizers
+  - https://sites.google.com/view/calipose2025/home
+  - https://wacv.thecvf.com/Conferences/2027/Workshops
+  - https://portal.core.edu.au/conf-ranks/?search=CALIPOSE&by=all&source=ICORE2026
+unverified:
+  - The workshop site says January 4 or 5, 2027; Tuesday January 5 is from the WACV 2027 workshop list
+  - The 2027 call for papers lists two versions of the decision (Oct 30 or Nov 5) and camera-ready (Nov 20 or Nov 25) dates, so they are left out
+  - No time zone given for the 2027 submission deadline
+  - The site does not say whether the workshop papers go to IEEE Xplore or CVF Open Access
+last_verified: 2026-12-11

@@ -1,0 +1,50 @@
+id: eval-ai-scientists
+name: EvalAIScientists
+full_name: Effective and Efficient Evaluation for AI Scientists (AAAI-27 Workshop)
+type: workshop
+tier: minor
+areas: [ai]
+region: north-america
+language: english
+frequency: irregular
+organizer: Workshop organizers (McGill University, Universite de Montreal and Mila, Shanghai University of Finance and Economics, ServiceNow AI Research, University of Calgary); co-located with AAAI
+organizer_country: [canada, china]
+proceedings: None (non-archival)
+archival: false
+typical:
+  deadline_months: [11]
+  conference_months: [2]
+links:
+  website: https://eval-ai-scientists.github.io/aaai27/
+notes:
+  - AAAI workshop on evaluation methodology, benchmarking and verification for AI scientist systems
+  - Listed as W30 in the AAAI-27 workshop program
+  - AAAI-27 in Montreal, February 22, 2027, at the Palais des congres
+  - Full papers 6 to 8 pages; position, resource and artifact, and reproduction or negative result papers 2 to 4 pages; AAAI-27 two-column author kit
+  - Double-blind review on OpenReview with at least two reviews per paper
+  - Non-archival, authors retain full rights
+  - At least one author must present in person; no virtual presentation
+  - The site uses no acronym; the short name here is the OpenReview group id
+  - Not listed in ICORE2026 or the CCF list
+editions:
+  - year: 2027
+    start: 2027-02-22
+    end: 2027-02-22
+    location: Palais des congres, Montreal, Canada (with AAAI-27)
+    url: https://eval-ai-scientists.github.io/aaai27/
+    deadlines:
+      - kind: submission
+        date: 2026-11-27
+        time: "12:00"
+        tz: UTC
+      - kind: notification
+        date: 2026-12-22
+        tz: AoE
+      - kind: camera_ready
+        date: 2027-01-15
+        tz: AoE
+sources:
+  - https://eval-ai-scientists.github.io/aaai27/
+  - https://aaai.org/conference/aaai/aaai-27/workshop-program/list/
+  - https://portal.core.edu.au/conf-ranks/?search=Scientists&by=all&source=ICORE2026
+last_verified: 2026-12-11

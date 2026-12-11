@@ -1,0 +1,48 @@
+id: fabric-wacv
+name: FABRIC
+full_name: Workshop on Foundation AI for Biomedical Reasoning, Imaging, and Cognition
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: north-america
+language: english
+frequency: annual
+organizer: Organizers from University of Georgia, NTNU, Virginia Tech, University of Toronto / SickKids / Vector Institute and TReNDS (Georgia State, Georgia Tech, Emory); co-located with WACV 2027
+organizer_country: [usa, europe, canada]
+proceedings: CVF Open Access (WACV Workshops proceedings)
+archival: true
+typical:
+  deadline_months: [10]
+  conference_months: [1]
+links:
+  website: https://sites.google.com/view/fabric-wacv
+notes:
+  - Full-day workshop on foundation models for biomedical imaging, reasoning and cognitive AI
+  - First edition, at WACV 2027
+  - Papers up to 8 pages plus references, double-blind review on OpenReview
+  - Accepted papers appear in the WACV 2027 workshop proceedings, public about two weeks before the conference
+  - Not listed in ICORE2026 or the CCF list
+editions:
+  - year: 2027
+    label: 1st edition, with WACV 2027
+    start: 2027-01-05
+    end: 2027-01-05
+    location: Orlando, Florida, USA
+    url: https://sites.google.com/view/fabric-wacv
+    deadlines:
+      - kind: submission
+        date: 2026-10-20
+        label: Papers (extended)
+      - kind: notification
+        date: 2026-11-07
+      - kind: camera_ready
+        date: 2026-11-20
+sources:
+  - https://sites.google.com/view/fabric-wacv
+  - https://sites.google.com/view/fabric-wacv/call-for-papers
+  - https://wacv.thecvf.com/Conferences/2027/Workshops
+  - https://portal.core.edu.au/conf-ranks/?search=FABRIC&by=all&source=ICORE2026
+unverified:
+  - No time zone given for the 2027 deadlines
+  - Whether the workshop will continue after WACV 2027 is not announced
+last_verified: 2026-12-11

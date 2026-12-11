@@ -1,0 +1,69 @@
+id: iccste
+name: ICCSTE
+full_name: International Conference on Computer Science, Technology and Engineering
+type: conference
+tier: minor
+areas: [general]
+region: china
+language: english
+frequency: annual
+organizer: Conference secretariat (contact csesecretary@163.com), local committee from Wuhan universities
+organizer_country: [china]
+proceedings: IEEE Xplore
+archival: true
+indexing: [EI Compendex]
+fee: 4,000 CNY / 600 USD per paper (2027, regular); 3,700 CNY / 550 USD student or IEEE member
+typical:
+  deadline_months: [3, 6]
+  conference_months: [6, 8]
+links:
+  website: http://www.iccste2027.com/
+notes:
+- Smaller commercially run general CS conference held in Wuhan every year since 2025
+- Topics include computer science, AI, communication networks and human-computer interaction
+- 2025 and 2026 proceedings are in IEEE Xplore; the 2025 volume is stated as indexed by EI Compendex
+- 2027 publisher not yet announced; selected papers recommended to SCI or EI journals
+- Papers up to 12 pages, registration covers 6 pages; generative AI writing of manuscripts is not allowed
+- Not listed in the CORE portal (ICORE2026) or the CCF 2026 list
+editions:
+- year: 2026
+  label: 2nd ICCSTE
+  start: 2026-08-14
+  end: 2026-08-16
+  location: Wuhan, China (Wuhan Junyi Dynasty Hotel)
+  url: http://www.iccste2026.com/index.html
+  deadlines:
+  - kind: submission
+    date: 2026-06-10
+  - kind: other
+    date: 2026-07-20
+    label: Author registration
+  - kind: camera_ready
+    date: 2026-08-01
+- year: 2027
+  label: 3rd ICCSTE
+  start: 2027-08-13
+  end: 2027-08-15
+  location: Wuhan, China
+  url: http://www.iccste2027.com/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-03-10
+  - kind: other
+    date: 2027-05-20
+    label: Author registration
+  - kind: camera_ready
+    date: 2027-05-30
+sources:
+- http://www.iccste2026.com/index.html
+- http://www.iccste2027.com/
+- http://www.iccste2027.com/pub.html
+- http://www.iccste2027.com/reg.html
+- http://www.iccste2027.com/com.html
+- https://ieeexplore.ieee.org/xpl/conhome/11778088/proceeding
+- https://ieeexplore.ieee.org/xpl/conhome/11137808/proceeding
+- https://portal.core.edu.au/conf-ranks/?search=ICCSTE&by=all&source=ICORE2026
+last_verified: 2026-12-11
+unverified:
+- ICCSTE 2027 publisher and indexing not yet announced

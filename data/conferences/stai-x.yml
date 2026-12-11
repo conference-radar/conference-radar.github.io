@@ -1,0 +1,52 @@
+id: stai-x
+name: STAI-X
+full_name: Conference on Statistics and Trustworthy AI for Cross (X)-Domain Acceleration
+type: conference
+tier: minor
+areas: [ai, data]
+region: north-america
+language: english
+organizer: StatsUpAI (an American Statistical Association interest group), co-hosted by the Harvard Departments of Statistics and Biostatistics in 2026
+organizer_country: [usa]
+proceedings: PMLR (paper track, 2026 vol. 335)
+archival: true
+typical:
+  deadline_months: [5]
+  conference_months: [7, 8]
+links:
+  website: https://statsupai.org/STAIX2026/
+notes:
+- Conference at the interface of statistics and AI (foundation and generative models, synthetic data, AI agents and benchmarks, applications in science and society)
+- First edition held at Harvard University, Cambridge, MA; short courses on 31 July 2026 and the conference on 1 August 2026
+- Archival paper track (up to 8 pages excluding references) with rebuttal and meta-review on OpenReview; non-archival poster track (2-page long abstracts)
+- 2026 papers published in PMLR volume 335 (38 papers)
+- Reciprocal review; accepted papers may get fast-track review at partner statistics journals
+- Partner organizations include ASA, IMS, NISS, COPSS, ENAR, WNAR, ICSA and SSC
+- Not on the CCF 2026 list
+editions:
+- year: 2026
+  label: 1st edition
+  start: 2026-07-31
+  end: 2026-08-01
+  location: Harvard University, Cambridge, MA, USA
+  url: https://statsupai.org/STAIX2026/
+  deadlines:
+  - kind: submission
+    date: 2026-05-11
+    tz: AoE
+    label: Papers and posters
+  - kind: notification
+    date: 2026-05-25
+    label: Posters
+  - kind: notification
+    date: 2026-06-11
+    label: Papers
+sources:
+- https://statsupai.org/STAIX2026/
+- https://statsupai.org/STAIX2026/call-for-papers.html
+- https://statsupai.org/
+- https://proceedings.mlr.press/v335/
+last_verified: 2026-12-11
+unverified:
+- No 2027 edition announced on statsupai.org
+- CORE ICORE2026 portal not reachable from this session (rank not checked)

@@ -1,0 +1,48 @@
+id: urbanstate
+name: UrbanState
+full_name: "UrbanState: Multimodal Urban Sensing and Representation for Autonomous Mobility"
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: north-america
+language: english
+organizer: University of Central Florida, University of Arkansas, Purdue University and University of South Florida researchers; co-located with WACV 2027
+organizer_country: [usa]
+proceedings: WACV 2027 Workshop Proceedings, archival regular papers (submitted for IEEE Xplore / CVF Open Access)
+archival: true
+typical:
+  deadline_months: [10]
+  conference_months: [1]
+links:
+  website: https://urbanstate-wacv.github.io
+notes:
+  - Half-day workshop on multimodal urban sensing and scene representation for autonomous driving and mobility
+  - 1st edition, held with WACV 2027
+  - Regular papers up to 8 pages are archival in the WACV 2027 workshop proceedings; 4-page extended abstracts are non-archival
+  - Double-blind review on OpenReview
+  - 23 archival papers and 2 non-archival posters accepted in 2027
+  - Not listed in ICORE2026 or the CCF list
+editions:
+  - year: 2027
+    label: 1st edition, with WACV 2027
+    start: 2027-01-05
+    end: 2027-01-05
+    location: Disney Springs, Buena Vista, Florida, USA (with WACV 2027)
+    url: https://urbanstate-wacv.github.io
+    deadlines:
+      - kind: submission
+        date: 2026-10-19
+        time: "23:59"
+        tz: AoE
+        label: Papers (extended)
+      - kind: notification
+        date: 2026-10-30
+      - kind: camera_ready
+        date: 2026-11-17
+        time: "23:00"
+        tz: EST
+sources:
+  - https://urbanstate-wacv.github.io
+  - https://wacv.thecvf.com/Conferences/2027/Workshops
+  - https://portal.core.edu.au/conf-ranks/?search=UrbanState&by=all&source=ICORE2026
+last_verified: 2026-12-11

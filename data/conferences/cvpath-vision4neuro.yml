@@ -1,0 +1,56 @@
+id: cvpath-vision4neuro
+name: CVPath + Vision4Neuro
+full_name: Vision for Biomedical Discovery (CVPath + Vision4Neuro) Workshop
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: north-america
+language: english
+frequency: annual
+organizer: University of Naples Federico II (CVPath track) and University of Colorado Colorado Springs (Vision4Neuro track); co-located with WACV 2027
+organizer_country: [europe, usa]
+proceedings: IEEE Xplore and CVF Open Access (WACV Workshops proceedings), regular papers only
+archival: true
+typical:
+  deadline_months: [10]
+  conference_months: [1]
+links:
+  website: https://cvpath-vision4neuro.github.io/wacv2027/
+notes:
+  - Full-day workshop with two tracks, CVPath (computational and digital pathology) and Vision4Neuro (neural decoding, behaviour, clinical neuroscience)
+  - First edition, at WACV 2027; also hosts the OWL challenge
+  - Regular papers (8 pages) are archival in the WACV 2027 Workshop Proceedings; short papers (4 pages) and extended abstracts (2 pages) are non-archival
+  - Not listed in ICORE2026 or the CCF list
+editions:
+  - year: 2027
+    label: 1st edition, with WACV 2027
+    start: 2027-01-04
+    end: 2027-01-04
+    location: Disney Springs, Lake Buena Vista, Florida, USA
+    url: https://cvpath-vision4neuro.github.io/wacv2027/
+    deadlines:
+      - kind: submission
+        date: 2026-10-16
+        time: "23:59"
+        tz: AoE
+        label: Regular papers (extended)
+      - kind: notification
+        date: 2026-10-30
+        label: Regular papers
+      - kind: other
+        date: 2026-11-13
+        time: "23:59"
+        tz: AoE
+        label: Short papers and extended abstracts (extended)
+      - kind: camera_ready
+        date: 2026-11-25
+        time: "23:59"
+        tz: PST
+sources:
+  - https://cvpath-vision4neuro.github.io/wacv2027/
+  - https://wacv.thecvf.com/Conferences/2027/Workshops
+  - https://portal.core.edu.au/conf-ranks/?search=CVPath&by=all&source=ICORE2026
+  - https://portal.core.edu.au/conf-ranks/?search=Vision4Neuro&by=all&source=ICORE2026
+unverified:
+  - Whether the workshop will continue after WACV 2027 is not announced
+last_verified: 2026-12-11

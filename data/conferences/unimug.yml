@@ -1,0 +1,46 @@
+id: unimug
+name: UniMUG
+full_name: Workshop on Visual Storytelling with Unified Multimodal Understanding and Generation
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: north-america
+language: english
+organizer: Amazon researchers with Arizona State University, Adobe and Google DeepMind; co-located with WACV 2027
+organizer_country: [usa]
+proceedings: WACV 2027 Workshop Proceedings (IEEE), archival full papers
+archival: true
+typical:
+  deadline_months: [10]
+  conference_months: [1]
+links:
+  website: https://unimug.github.io/unimug2027
+notes:
+  - Full-day workshop on unified models for multimodal understanding and generation applied to visual storytelling
+  - 1st edition, held with WACV 2027
+  - Full papers up to 8 pages are archival and go in the WACV proceedings; short papers up to 4 pages are non-archival
+  - Double-blind review on OpenReview, WACV main conference template
+  - 11 accepted papers listed in the 2027 program
+  - Not listed in ICORE2026 or the CCF list
+editions:
+  - year: 2027
+    label: 1st edition, with WACV 2027
+    start: 2027-01-05
+    end: 2027-01-05
+    location: Disney Springs, Buena Vista, Florida, USA (with WACV 2027)
+    url: https://unimug.github.io/unimug2027
+    deadlines:
+      - kind: submission
+        date: 2026-10-24
+      - kind: notification
+        date: 2026-11-05
+      - kind: camera_ready
+        date: 2026-11-25
+sources:
+  - https://unimug.github.io/unimug2027
+  - https://wacv.thecvf.com/Conferences/2027/Workshops
+  - https://portal.core.edu.au/conf-ranks/?search=UniMUG&by=all&source=ICORE2026
+last_verified: 2026-12-11
+unverified:
+  - The workshop page gives no time or time zone for the deadlines
+  - The workshop page says archival papers go in the official WACV proceedings with metadata sent to IEEE but does not name IEEE Xplore

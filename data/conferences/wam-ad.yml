@@ -1,0 +1,48 @@
+id: wam-ad
+name: WAM-AD
+full_name: Workshop on World Action Models for Autonomous Driving
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: north-america
+language: english
+organizer: Purdue University, Bosch Center for Artificial Intelligence, Toyota Research Institute, Northeastern University and UCF researchers; co-located with WACV 2027
+organizer_country: [usa]
+proceedings: WACV 2027 Workshop Proceedings
+archival: true
+typical:
+  deadline_months: [10]
+  conference_months: [1]
+links:
+  website: https://wam-ad.github.io/
+notes:
+  - Half-day workshop on world models and world action models for autonomous driving (generative driving world models, VLA models, closed-loop planning)
+  - 1st edition, held with WACV 2027
+  - Archival regular papers of 5 to 8 pages excluding references, in the WACV 2027 workshop proceedings
+  - Double-blind review on OpenReview; every accepted paper gets a 10-minute oral slot
+  - Not listed in ICORE2026 or the CCF list
+editions:
+  - year: 2027
+    label: 1st edition, with WACV 2027
+    start: 2027-01-05
+    end: 2027-01-05
+    location: Disney Springs, Buena Vista, Florida, USA (with WACV 2027)
+    url: https://wam-ad.github.io/
+    deadlines:
+      - kind: submission
+        date: 2026-10-17
+        time: "23:59"
+        tz: PDT
+      - kind: notification
+        date: 2026-11-04
+      - kind: camera_ready
+        date: 2026-11-25
+        time: "23:59"
+        tz: PST
+sources:
+  - https://wam-ad.github.io/
+  - https://wacv.thecvf.com/Conferences/2027/Workshops
+  - https://portal.core.edu.au/conf-ranks/?search=WAM-AD&by=all&source=ICORE2026
+last_verified: 2026-12-11
+unverified:
+  - The workshop page names the WACV 2027 Workshop Proceedings but not IEEE Xplore

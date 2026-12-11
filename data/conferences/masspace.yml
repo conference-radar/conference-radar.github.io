@@ -1,0 +1,46 @@
+id: masspace
+name: MASSpace
+full_name: International Workshop on Autonomous Agents and Multi-Agent Systems for Space Applications
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+organizer: MASSpace chairs (NASA JPL, ONERA, Carnegie Mellon University), co-located with AAMAS
+organizer_country: [usa, europe]
+proceedings: None (proceedings PDF on the workshop website)
+archival: false
+typical:
+  deadline_months: [2]
+  conference_months: [5]
+links:
+  website: https://mas-space.github.io/aamas2026ws/
+notes:
+- AAMAS workshop on agent and multi-agent techniques for space applications (spacecraft operations, onboard-ground coordination, mission simulation, autonomous navigation)
+- Held with AAMAS 2024 (Auckland) and AAMAS 2026 (Paphos)
+- Technical papers up to 8 pages and short papers up to 4 pages in the AAMAS format via Microsoft CMT; at least two PC reviews per paper
+- Workshop proceedings published as a PDF on the workshop website
+- Not listed in ICORE2026 or the CCF list
+editions:
+- year: 2026
+  start: 2026-05-26
+  end: 2026-05-26
+  location: Paphos, Cyprus (AAMAS 2026)
+  url: https://mas-space.github.io/aamas2026ws/
+  deadlines:
+  - kind: submission
+    date: 2026-02-22
+    label: Extended from February 4
+  - kind: notification
+    date: 2026-03-20
+  - kind: camera_ready
+    date: 2026-05-01
+sources:
+- https://mas-space.github.io/aamas2026ws/
+- https://mas-space.github.io/
+- https://cyprusconferences.org/aamas2026/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=MASSpace&by=all&source=ICORE2026
+unverified:
+- No 2025 edition page was found, so it is unclear whether the workshop is annual
+- Next edition not announced as of 2026-12-11
+last_verified: 2026-12-11

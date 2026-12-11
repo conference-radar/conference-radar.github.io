@@ -1,0 +1,68 @@
+id: ifac-cpes
+name: CPES
+full_name: IFAC Symposium on Control of Power and Energy Systems
+type: conference
+tier: minor
+areas: [systems]
+region: worldwide
+language: english
+frequency: irregular
+organizer: IFAC TC 10.1 Power Systems and Power Electronics
+organizer_country: [international]
+proceedings: IFAC-PapersOnLine (Elsevier ScienceDirect)
+archival: true
+typical:
+  deadline_months: [2]
+  conference_months: [6, 7]
+links:
+  website: https://cpes2027.org/
+notes:
+- IFAC symposium on modeling, analysis, control and optimization of power and energy systems, smart grids, renewables, microgrids and storage
+- Sponsored by IFAC TC 10.1 (formerly TC 6.3 Power and Energy Systems); organized by a local committee in each host country
+- Accepted and presented papers are published in the open access IFAC-PapersOnLine series on ScienceDirect
+- Regular papers are 4 to 6 pages in IFAC format, submitted through IFAC PaperPlaza
+- Editions include New Delhi (2015, 9th), Rabat (2024, 12th) and Cluj-Napoca (2027, 13th)
+- The 2027 edition is organized by SRAIT and the Technical University of Cluj-Napoca
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2024
+  start: 2024-07-10
+  end: 2024-07-12
+  location: Rabat, Morocco
+  url: https://www.cpes2024.org/
+  deadlines:
+  - kind: submission
+    date: 2024-02-19
+    label: Initial papers (extended from 2024-02-12)
+  - kind: notification
+    date: 2024-04-19
+  - kind: camera_ready
+    date: 2024-05-10
+- year: 2027
+  start: 2027-06-10
+  end: 2027-06-12
+  location: Cluj-Napoca, Romania (DoubleTree by Hilton Cluj City Plaza)
+  url: https://cpes2027.org/
+  deadlines:
+  - kind: other
+    date: 2026-12-15
+    label: Special session proposals
+  - kind: abstract
+    date: 2027-01-26
+  - kind: submission
+    date: 2027-02-02
+    label: Draft papers
+  - kind: notification
+    date: 2027-04-06
+  - kind: camera_ready
+    date: 2027-04-20
+sources:
+- https://cpes2027.org/
+- https://www.cpes2027.org/cfp/CPES2027_Call_For_Papers.pdf
+- https://ifac-control.org/conferences/cpes-2027/
+- https://www.cpes2024.org/
+- https://tc.ifac-control.org/6/3/news
+- https://portal.core.edu.au/conf-ranks/?search=CPES&by=all&source=ICORE2026
+unverified:
+- CPES 2024 deadlines were shown as pairs of dates on the official site; the later date of each pair is assumed to be the extension
+last_verified: 2026-12-11

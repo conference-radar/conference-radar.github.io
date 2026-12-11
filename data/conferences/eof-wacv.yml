@@ -1,0 +1,52 @@
+id: eof-wacv
+name: EOF
+full_name: "Eyes of the Future: Deployable Vision and AI for Smart Eyewear"
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Smart Eyewear Lab (joint research centre of EssilorLuxottica and Politecnico di Milano), with ETH Zurich; co-located with WACV 2027
+organizer_country: [europe]
+proceedings: IEEE Xplore (WACV Workshops proceedings), archival regular papers
+archival: true
+typical:
+  deadline_months: [10]
+  conference_months: [1]
+links:
+  website: https://eof-workshop.github.io/
+notes:
+  - Half-day workshop on computer vision and AI for smart eyewear (on-device perception, low-power vision, wearable sensing)
+  - Third edition; earlier editions ran under other names at ECCV 2024 in Milan (ICVSE, 12 of 16 accepted) and IJCNN 2025 in Rome (IAISE, 7 of 9 accepted)
+  - Papers in WACV format, double-blind review on OpenReview with at least three reviews each
+  - Accepted archival regular papers go in the WACV 2027 Workshop Proceedings and are submitted to IEEE Xplore
+  - Best paper receives a smart eyewear device from EssilorLuxottica
+  - Not listed in ICORE2026 or the CCF list
+editions:
+  - year: 2027
+    label: 3rd edition, with WACV 2027
+    start: 2027-01-04
+    end: 2027-01-04
+    location: Orlando, Florida, USA
+    url: https://eof-workshop.github.io/
+    deadlines:
+      - kind: submission
+        date: 2026-10-21
+        time: "23:59"
+        tz: AoE
+        label: Papers (extended)
+      - kind: notification
+        date: 2026-11-01
+      - kind: camera_ready
+        date: 2026-11-25
+        time: "23:59"
+        tz: PST
+sources:
+  - https://eof-workshop.github.io/
+  - https://wacv.thecvf.com/Conferences/2027/Workshops
+  - https://portal.core.edu.au/conf-ranks/?search=EOF&by=all&source=ICORE2026
+unverified:
+  - The site gives the paper length as both 4 to 8 and 5 to 8 pages excluding references
+  - Dates of the ECCV 2024 and IJCNN 2025 editions were not recorded
+last_verified: 2026-12-11

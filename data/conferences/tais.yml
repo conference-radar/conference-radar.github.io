@@ -1,0 +1,67 @@
+id: tais
+name: TAIS
+full_name: Technical AI Safety Conference
+type: conference
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Noeon Research (with local partners such as the Oxford Martin AI Governance Initiative in 2026)
+organizer_country: [japan]
+proceedings: None
+archival: false
+typical:
+  deadline_months: [2]
+  conference_months: [4, 5]
+links:
+  website: https://tais2027.cc/
+notes:
+- Short (one or two day) conference on the technical foundations of safe and trustworthy AI, started by Noeon Research (Tokyo)
+- Held in Tokyo in 2024 (April 5-6) and 2025 (April 12), at the Examination Schools in Oxford in 2026, and in New Jersey, USA in 2027
+- Free to attend; talk recordings are posted on the AI Safety Tokyo YouTube channel
+- Short papers of up to 8 pages; not peer reviewed, editors accept or reject each submission and most accepted papers become posters
+- Non-archival; papers under review elsewhere may be submitted
+- Not listed in ICORE2026 or the CCF list
+editions:
+- year: 2026
+  start: 2026-05-14
+  end: 2026-05-14
+  location: Oxford, UK
+  url: https://tais2026.cc/
+  deadlines:
+  - kind: submission
+    date: 2026-02-15
+    time: "23:59"
+    tz: AoE
+    label: Extended deadline
+  - kind: notification
+    date: 2026-03-01
+  - kind: camera_ready
+    date: 2026-04-30
+    time: "23:59"
+    tz: AoE
+- year: 2027
+  location: New Jersey, USA
+  url: https://tais2027.cc/
+  deadlines:
+  - kind: submission
+    date: 2027-02-08
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-02-22
+  - kind: camera_ready
+    date: 2027-04-30
+sources:
+- https://tais2027.cc/
+- https://tais2027.cc/paper-submission
+- https://tais2026.cc/
+- https://tais2026.cc/paper-submission
+- https://noeon.ai/
+- https://www.tais2025.cc/
+- https://tais2024.cc/
+- https://portal.core.edu.au/conf-ranks/?search=TAIS&by=all&source=ICORE2026
+unverified:
+- Exact TAIS 2027 date (only May 2027) and venue in New Jersey not announced as of 2026-12-11
+last_verified: 2026-12-11

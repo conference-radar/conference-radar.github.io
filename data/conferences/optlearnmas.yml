@@ -1,0 +1,49 @@
+id: optlearnmas
+name: OptLearnMAS
+full_name: International Workshop on Optimization and Learning in Multiagent Systems
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Workshop chairs from IIIA-CSIC and the University of Southampton, co-located with AAMAS
+organizer_country: [europe]
+proceedings: None (accepted papers posted on the workshop website)
+archival: false
+typical:
+  deadline_months: [1, 2]
+  conference_months: [5]
+links:
+  website: https://optlearnmas.github.io
+notes:
+- Long-running AAMAS workshop on multi-agent optimization and learning (distributed constraint optimization, coalition formation, auctions, equilibrium computation, multi-agent planning); 18th edition in 2027
+- Held with AAMAS every year (Paphos 2026, Hanoi 2027)
+- Technical papers up to 8 pages and short or position papers up to 4 pages in the AAMAS format, reviewed by at least two PC members
+- Accepted papers are posted on the workshop website; no formal proceedings are mentioned
+- At least one author of each accepted paper must attend
+- Not listed in ICORE2026 or the CCF list
+editions:
+- year: 2026
+  start: 2026-05-25
+  end: 2026-05-25
+  location: Paphos, Cyprus (AAMAS 2026)
+  url: https://optlearnmas.github.io
+- year: 2027
+  location: Hanoi, Vietnam (AAMAS 2027)
+  url: https://optlearnmas.github.io
+  deadlines:
+  - kind: submission
+    date: 2027-01-24
+    time: "23:59"
+    tz: AoE
+sources:
+- https://optlearnmas.github.io
+- https://cyprusconferences.org/aamas2026/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=OptLearnMAS&by=all&source=ICORE2026
+unverified:
+- OptLearnMAS 2027 workshop day given as May 3 or 4, 2027 (TBD)
+- The site lists the 2027 notification as Feb 28, 2026, apparently a typo; not recorded
+- OptLearnMAS 2026 deadlines not recorded (the site now shows the 2027 call)
+- The site does not say explicitly whether the workshop is archival
+last_verified: 2026-12-11

@@ -1,0 +1,60 @@
+id: icept
+name: ICEPT
+full_name: International Conference on Electronic Packaging Technology
+type: conference
+tier: minor
+areas: [communications]
+region: china
+language: english
+frequency: annual
+organizer: Institute of Microelectronics, Chinese Academy of Sciences (IMECAS) and CIE-EMPT, with IEEE EPS and a host university
+organizer_country: [china]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  deadline_months: [3]
+  conference_months: [8]
+links:
+  website: https://www.icept.org/
+notes:
+- Large annual electronic packaging and microelectronics manufacturing conference held in China since 1994; 28th edition in 2027
+- Hosted by IMECAS, the IEEE Electronics Packaging Society (EPS), the CIE Electronic Manufacturing and Packaging Technology Society and a host university; logistics by Beijing Herogees Consulting
+- Host city rotates within China (2021 Xiamen online, 2022 Dalian, 2023 Shihezi, 2024 Tianjin, 2025 Shanghai, 2026 Xi'an, 2027 Shenzhen)
+- Two-stage submission - a 500-word abstract first, then a full paper after abstract acceptance
+- All accepted manuscripts are submitted for inclusion in IEEE Xplore; selected papers are recommended to IEEE/EPS journals
+- Topics include advanced packaging, materials and processes, design and simulation, interconnects, reliability, power electronics, photonics and MEMS
+- Professional development courses on the first day; more than 1,800 participants in 2026 (post-conference report)
+- Not listed in ICORE2026 or the CCF list
+editions:
+- year: 2026
+  start: 2026-08-05
+  end: 2026-08-07
+  location: Xi'an, China
+  url: https://www.icept.org/
+- year: 2027
+  start: 2027-08-17
+  end: 2027-08-20
+  location: Shenzhen, China
+  url: https://www.icept.org/
+  deadlines:
+  - kind: abstract
+    date: 2027-03-20
+  - kind: notification
+    date: 2027-04-20
+    label: Abstract acceptance
+  - kind: submission
+    date: 2027-05-20
+    label: Full paper
+  - kind: notification
+    date: 2027-06-30
+    label: Full paper acceptance
+sources:
+- https://www.icept.org/
+- https://www.icept.org/pro.aspx?nid=3
+- https://www.icept.org/about_complex.aspx?nid=1
+- https://www.icept.org/enrollment_complex.aspx?nid=27
+- https://www.icept.org/Private/Files/20260813/6392223427251585859440785.pdf
+- https://portal.core.edu.au/conf-ranks/?search=ICEPT&by=all&source=ICORE2026
+unverified:
+- ICEPT 2026 deadlines not recorded (the 2026 call is no longer on the site)
+last_verified: 2026-12-11

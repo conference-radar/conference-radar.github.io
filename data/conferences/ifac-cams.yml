@@ -1,0 +1,70 @@
+id: ifac-cams
+name: IFAC CAMS
+full_name: IFAC Conference on Control Applications in Marine Systems, Robotics and Vehicles
+type: conference
+tier: minor
+areas: [systems]
+region: worldwide
+language: english
+frequency: annual
+organizer: IFAC TC 7.2 Marine Systems
+organizer_country: [international]
+proceedings: IFAC-PapersOnLine (Elsevier ScienceDirect)
+archival: true
+typical:
+  deadline_months: [2, 4]
+  conference_months: [8, 10]
+links:
+  website: https://conferences.ifac-control.org/cams2027/
+notes:
+- IFAC conference on control, guidance, navigation and robotics for ships, underwater vehicles and other marine systems
+- Main event of IFAC TC 7.2 Marine Systems, held every year except IFAC World Congress years
+- Accepted and presented regular papers are published in the open access IFAC-PapersOnLine series on ScienceDirect
+- Initial manuscripts 4 to 8 pages, final papers up to 6 pages
+- Hosted by a different university each time (HUST Wuhan 2025, University of Zagreb LABUST in Sibenik 2027)
+- Not the computer architecture workshop CAMS
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2025
+  start: 2025-08-25
+  end: 2025-08-28
+  location: Wuhan, China (Huazhong University of Science and Technology)
+  url: https://conferences.ifac-control.org/cams2025/
+  deadlines:
+  - kind: other
+    date: 2025-03-31
+    label: Invited sessions (extended from 2025-02-21)
+  - kind: submission
+    date: 2025-04-21
+    label: Contributed papers (extended from 2025-03-21)
+  - kind: notification
+    date: 2025-06-11
+  - kind: camera_ready
+    date: 2025-07-15
+- year: 2027
+  start: 2027-10-04
+  end: 2027-10-07
+  location: Sibenik, Croatia
+  url: https://conferences.ifac-control.org/cams2027/
+  deadlines:
+  - kind: other
+    date: 2027-01-18
+    label: Invited session and tutorial proposals
+  - kind: submission
+    date: 2027-02-01
+    label: Contributed and invited papers
+  - kind: notification
+    date: 2027-03-15
+  - kind: camera_ready
+    date: 2027-05-17
+sources:
+- https://conferences.ifac-control.org/cams2027/
+- https://conferences.ifac-control.org/cams2027/index.php/participate/
+- https://conferences.ifac-control.org/cams2027/index.php/general-information/
+- https://conferences.ifac-control.org/cams2025/
+- https://conferences.ifac-control.org/cams2025/index.php/participate/
+- https://tc.ifac-control.org/7/2/
+- https://portal.core.edu.au/conf-ranks/?search=CAMS&by=all&source=ICORE2026
+unverified:
+- CAMS 2025 deadlines were shown as pairs of dates; the later date of each pair is assumed to be the extension
+last_verified: 2026-12-11

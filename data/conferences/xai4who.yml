@@ -1,0 +1,62 @@
+id: xai4who
+name: XAI4Who
+full_name: "XAI4Who: Audience-Aware Explainability for Language Technologies"
+type: workshop
+tier: minor
+areas: [nlp, ai]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Workshop organizers from University of Birmingham Dubai, University of Aberdeen, JGU Mainz, TU Berlin, Fraunhofer HHI and University of Liverpool; co-located with ACL 2027
+organizer_country: [europe]
+proceedings: ACL 2027 workshop proceedings
+typical:
+  deadline_months: [4]
+  conference_months: [8]
+links:
+  website: https://xai4who.github.io/
+notes:
+- Inaugural edition, accepted workshop at ACL 2027 in Kyoto (workshop days August 18-19, exact day to be announced)
+- Topic is explainability tailored to different audiences, domains and interaction settings, explaining agents, evaluation of
+  faithfulness and usefulness, and links between mechanistic interpretability and user-facing explanations
+- Short (4 pages) and long (8 pages) papers in the official ACL template
+- Two routes, direct submission and commitment of papers already reviewed in ACL Rolling Review
+- The dates page lists a hard deadline for final proceedings papers (2027-07-03) and pre-recorded videos (2027-07-18)
+- Not listed in ICORE2026 or the CCF 2026 list
+- Held with ACL, so the location follows ACL each year (Kyoto in 2027)
+editions:
+- year: 2027
+  start: 2027-08-18
+  end: 2027-08-19
+  location: Kyoto, Japan (with ACL 2027)
+  url: https://xai4who.github.io/
+  status: tentative
+  deadlines:
+  - kind: submission
+    date: 2027-04-25
+    time: "23:59"
+    tz: AoE
+    label: Direct submission
+  - kind: notification
+    date: 2027-05-22
+  - kind: camera_ready
+    date: 2027-06-12
+  - kind: other
+    date: 2027-07-03
+    time: "23:59"
+    tz: AoE
+    label: Proceedings (hard deadline)
+sources:
+- https://xai4who.github.io/
+- https://xai4who.github.io/dates.html
+- https://xai4who.github.io/call-for-papers.html
+- https://xai4who.github.io/organizers.html
+- https://www.aclweb.org/portal/node/14655
+- https://2027.aclweb.org/
+- https://portal.core.edu.au/conf-ranks/?search=XAI4Who&by=all&source=ICORE2026
+unverified:
+- Exact workshop day within ACL 2027 (August 18 or 19) not announced
+- ARR commitment deadline given only as April 2027, day TBA
+- All dates are announced as planned and subject to confirmation in the formal call
+- Archival policy and whether papers go to the ACL Anthology will be set in the formal call
+last_verified: 2026-12-11

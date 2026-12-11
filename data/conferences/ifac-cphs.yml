@@ -1,0 +1,67 @@
+id: ifac-cphs
+name: CPHS
+full_name: IFAC Workshop on Cyber-Physical Human Systems
+type: conference
+tier: minor
+areas: [systems]
+region: worldwide
+language: english
+frequency: biennial
+organizer: IFAC TC 9.2 Systems and Control for Societal Impact and TC 9.1
+organizer_country: [international]
+proceedings: IFAC-PapersOnLine (Elsevier ScienceDirect)
+archival: true
+typical:
+  deadline_months: [5, 6]
+  conference_months: [12]
+links:
+  website: https://www.cphs2026.org/
+notes:
+- Standalone IFAC workshop on cyber-physical human systems, human in the loop control, transportation, energy and health applications
+- Main sponsors are IFAC TC 9.2 and TC 9.1; held in December of even years
+- Full papers (4 to 6 pages) are published in IFAC-PapersOnLine; 2-page extended abstracts and late breaking posters are not published
+- Selected authors are invited to a special section of Annual Reviews in Control
+- Antalya, Turkiye in 2024 and Redondo Beach, CA, USA in 2026 (general chairs from USC and Institute of Science Tokyo)
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2024
+  start: 2024-12-12
+  end: 2024-12-13
+  location: Antalya, Turkiye
+  url: https://www.cphs2024.org/
+  deadlines:
+  - kind: submission
+    date: 2024-06-07
+    label: Papers and abstracts (final extension from 2024-05-31)
+  - kind: notification
+    date: 2024-09-15
+  - kind: camera_ready
+    date: 2024-10-15
+- year: 2026
+  start: 2026-12-11
+  end: 2026-12-12
+  location: Redondo Beach, CA, USA
+  url: https://www.cphs2026.org/
+  deadlines:
+  - kind: other
+    date: 2026-05-26
+    label: Invited sessions (extended from 2026-05-06)
+  - kind: submission
+    date: 2026-06-12
+    label: Papers and abstracts (extended from 2026-05-20)
+  - kind: notification
+    date: 2026-09-15
+  - kind: other
+    date: 2026-10-02
+    label: Late breaking posters
+  - kind: camera_ready
+    date: 2026-10-15
+sources:
+- https://www.cphs2026.org/
+- https://www.cphs2026.org/about/committee
+- https://www.cphs2024.org/
+- https://ifac-control.org/conferences/cphs-2026/
+- https://portal.core.edu.au/conf-ranks/?search=CPHS&by=all&source=ICORE2026
+unverified:
+- Next edition (2028) not yet announced
+last_verified: 2026-12-11

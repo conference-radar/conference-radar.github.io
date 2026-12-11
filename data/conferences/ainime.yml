@@ -1,0 +1,46 @@
+id: ainime
+name: AINIME
+full_name: AI for Animation Workshop
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: north-america
+language: english
+organizer: University of Wurzburg, University of Catania (IPLab) and University of Tokyo researchers; co-located with WACV 2027
+organizer_country: [europe, japan]
+proceedings: IEEE Xplore (WACV 2027 workshop proceedings)
+archival: true
+typical:
+  deadline_months: [10]
+  conference_months: [1]
+links:
+  website: https://mv-lab.github.io/ainime/
+notes:
+  - Half-day workshop on generation, control, restoration and evaluation of anime, manga and natural-video animation
+  - 1st edition, held with WACV 2027; builds on the AIGENS workshop at CVPR 2026
+  - Runs the Anime Restoration Challenge on the Re-Anime600 dataset; top teams are invited to a journal special issue
+  - Regular papers of 5 to 8 pages, double-blind review on OpenReview, archival in the WACV 2027 workshop proceedings and IEEE Xplore
+  - Not listed in ICORE2026 or the CCF list
+editions:
+  - year: 2027
+    label: 1st edition, with WACV 2027
+    start: 2027-01-05
+    end: 2027-01-05
+    location: Disney Springs, Buena Vista, Florida, USA (with WACV 2027)
+    url: https://mv-lab.github.io/ainime/
+    deadlines:
+      - kind: submission
+        date: 2026-10-20
+        time: "23:59"
+        tz: AoE
+        label: Papers (including challenge papers)
+      - kind: other
+        date: 2026-10-28
+        label: Challenge results announced
+sources:
+  - https://mv-lab.github.io/ainime/
+  - https://wacv.thecvf.com/Conferences/2027/Workshops
+  - https://portal.core.edu.au/conf-ranks/?search=AINIME&by=all&source=ICORE2026
+last_verified: 2026-12-11
+unverified:
+  - Notification and camera-ready dates are not given on the workshop page
