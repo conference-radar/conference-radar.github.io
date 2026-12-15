@@ -42,6 +42,9 @@ editions:
     date: 2026-04-24
     label: Technical papers
 - year: 2027
+  start: 2027-06-28
+  end: 2027-07-02
+  location: Seoul, South Korea
   url: https://netsoft2027.ieee-netsoft.org/
   status: tentative
   deadlines:
@@ -55,6 +58,7 @@ editions:
     date: 2027-04-23
     label: Technical papers
 sources:
+- https://www.comsoc.org/conferences-events/ieee-international-conference-network-softwarization-2027
 - https://netsoft2026.ieee-netsoft.org/
 - https://netsoft2026.ieee-netsoft.org/call-technical-session-papers
 - https://netsoft2026.ieee-netsoft.org/registration
@@ -66,8 +70,8 @@ sources:
 - https://nfvsdn2026.ieee-nfvsdn.org/call-papers
 - https://portal.core.edu.au/conf-ranks/?search=NetSoft&by=all&source=ICORE2026
 unverified:
-- NetSoft 2027 location and dates not published; the netsoft2027 site is password protected (HTTP 401)
+- NetSoft 2027 dates and location from the IEEE ComSoc event page (it also lists the 2027-01-15 paper deadline); the netsoft2027 site is password protected (HTTP 401) and the notification date is not on the ComSoc page
 - NetSoft 2027 deadlines come from a NetSoft 2027 CFP page that is served (apparently by mistake) under the NFV-SDN
   2026 site; treat as tentative
 - Acceptance rate (submission count) not published
-last_verified: 2026-09-28
+last_verified: 2026-12-15
