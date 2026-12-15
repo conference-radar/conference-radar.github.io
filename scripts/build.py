@@ -23,6 +23,9 @@ from urllib.parse import urlsplit
 
 import yaml
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from api import write_api  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "conferences"
 SITE = ROOT / "site"
@@ -417,6 +420,17 @@ def build(out: Path, records: list[dict], cfg: dict) -> None:
     payload = {"meta": meta, "conferences": records}
     (out / "conferences.json").write_text(
         json.dumps(payload, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    # AI-friendly static API (api/v1/*.json, llms.txt); see scripts/api.py.
+    write_api(out, records, meta, site_url(meta["repo"]))
+
+
+def site_url(repo: str) -> str:
+    """GitHub Pages address of the repository: owner.github.io/ for a user/org site, else owner.github.io/repo/."""
+    owner, _, name = (repo or "conference-radar/conference-radar.github.io").partition("/")
+    owner = owner.lower()
+    if name.lower() == f"{owner}.github.io":
+        return f"https://{owner}.github.io/"
+    return f"https://{owner}.github.io/{name}/"
 
 
 def main() -> int:

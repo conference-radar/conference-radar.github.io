@@ -157,6 +157,7 @@
     return it;
   }
 
+  // Keep the estimate rules in step with timeline() in scripts/api.py (the static API for AI agents).
   function prepare(c) {
     c.areas = c.areas || []; c.notes = c.notes || []; c.editions = c.editions || [];
     c.rank = c.rank || {}; c.typical = c.typical || {}; c.links = c.links || {}; c.sources = c.sources || [];
@@ -984,7 +985,8 @@
     const built = meta.generated_at ? meta.generated_at.slice(0, 10) : '';
     $('#footer-meta').innerHTML = `${state.all.length} venues${built ? ` \u00b7 data built ${esc(built)}` : ''} \u00b7 CORE: ${esc(meta.core_edition || '')}, CCF: ${esc(meta.ccf_edition || '')} \u00b7 ` +
       'Dates marked ~ are estimated from the previous edition. Always confirm on the official site before planning travel.' +
-      (r ? ` \u00b7 <a href="${esc(gh(''))}" target="_blank" rel="noopener">Source and data on GitHub</a>` : '');
+      (r ? ` \u00b7 <a href="${esc(gh(''))}" target="_blank" rel="noopener">Source and data on GitHub</a>` : '') +
+      ' \u00b7 <a href="llms.txt">API for AI agents (llms.txt)</a>';
   }
   const TEMPLATE_HINT = [
     'id: new-conference   # rename the file to <id>.yml and use the same id here',
