@@ -58,7 +58,7 @@ TZ_OFFSET = re.compile(r"^(UTC|GMT)\s*[+-]\s*\d{1,2}(:?\d{2})?$")
 TOP_KEYS = {"id", "name", "full_name", "name_local", "type", "tier", "areas", "region", "organizer_country",
             "language", "frequency", "organizer", "proceedings", "archival", "indexing",
             "rank", "acceptance_rate", "fee", "typical", "links", "notes", "editions",
-            "sources", "last_verified", "unverified", "added_by"}
+            "sources", "last_verified", "unverified", "added_by", "paused"}
 EDITION_KEYS = {"year", "label", "start", "end", "location", "url", "status", "deadlines"}
 DEADLINE_KEYS = {"kind", "date", "time", "tz", "label"}
 ID_RE = re.compile(r"^[a-z0-9][a-z0-9-]*$")
@@ -232,7 +232,11 @@ def validate(path: Path, doc, rep: Report) -> dict | None:
         "unverified": str_list(doc.get("unverified"), f"{where} unverified", rep),
         "last_verified": as_date(doc.get("last_verified"), f"{where} last_verified", rep),
         "added_by": str(doc["added_by"]) if doc.get("added_by") else None,
+        # Why no next edition is expected (for example missing from the host's final workshop list).
+        "paused": str(doc["paused"]).strip() if doc.get("paused") else None,
     }
+    if doc.get("paused") is not None and not isinstance(doc.get("paused"), str):
+        rep.error(f"{where} paused", "must be one line of text saying why no next edition is expected")
     if rec["archival"] is not None and not isinstance(rec["archival"], bool):
         rep.error(f"{where} archival", "must be true or false")
         rec["archival"] = None

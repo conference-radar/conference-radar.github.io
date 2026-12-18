@@ -72,6 +72,7 @@ pre code { background: none; padding: 0; }
 .brand h1 { margin: 0; font-size: 20px; letter-spacing: -.01em; }
 .brand p { margin: 2px 0 0; color: var(--muted); font-size: 13px; }
 .brand p.updated { margin-top: 1px; font-size: 12.5px; }
+.brand p.updated a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 .header-actions { display: flex; gap: 8px; align-items: center; }
 .tabs { display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; }
 .tabs::-webkit-scrollbar { display: none; }

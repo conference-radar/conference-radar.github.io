@@ -7,7 +7,7 @@ conferences.json.
 
 Dates are estimated exactly as the site does in site/app.js (prepare()): when a venue has no announced
 submission deadline in the future, the latest edition's dates are shifted by whole years and marked
-estimated. Keep the two in step.
+estimated. Venues marked paused (no next edition expected) or irregular get no estimate. Keep the two in step.
 """
 from __future__ import annotations
 
@@ -101,6 +101,7 @@ def _deadline(c: dict, d: dict, *, estimated: bool, tentative: bool, shift: int 
 def timeline(c: dict, now: dt.datetime) -> dict:
     """Announced plus estimated items for one venue, as the site shows them (site/app.js prepare())."""
     step = 2 if c.get("frequency") == "biennial" else 1
+    estimate = not c.get("paused") and c.get("frequency") != "irregular"
     groups = []  # one per edition: {year, label, start, end, location, url, estimated, tentative, based_on, deadlines}
     for ed in c["editions"]:
         tentative = ed.get("status") == "tentative"
@@ -117,7 +118,7 @@ def timeline(c: dict, now: dt.datetime) -> dict:
     has_future_sub = any(d["kind"] in SUB and closes(d) >= now for g in groups for d in g["deadlines"])
     with_subs = [e for e in c["editions"] if any(d["kind"] in SUB for d in e["deadlines"])]
     next_deadline_month = None
-    if not has_future_sub and with_subs:
+    if estimate and not has_future_sub and with_subs:
         src = with_subs[-1]
         last = [d for d in src["deadlines"] if d["kind"] in SUB][-1]
         tz_last = last.get("tz") or default_tz(c)
@@ -133,14 +134,14 @@ def timeline(c: dict, now: dt.datetime) -> dict:
             "location": None, "url": None, "estimated": True, "tentative": False, "based_on": src["year"],
             "deadlines": [_deadline(c, d, estimated=True, tentative=False, shift=k) for d in src["deadlines"]],
         })
-    elif not has_future_sub and c["typical"].get("deadline_months"):
+    elif estimate and not has_future_sub and c["typical"].get("deadline_months"):
         next_deadline_month = next_month(c["typical"]["deadline_months"], now)
 
     next_conference_month = None
     has_future_conf = any(
         g.get("start") and dt.datetime.fromisoformat(g["end"] or g["start"]).replace(tzinfo=dt.timezone.utc)
         + dt.timedelta(days=1) > now for g in groups)
-    if not has_future_conf:
+    if estimate and not has_future_conf:
         with_conf = [e for e in c["editions"] if e.get("start")]
         if with_conf:
             src = with_conf[-1]
@@ -240,6 +241,7 @@ def summary(c: dict, tl: dict, rows: list[dict], now_iso: str) -> dict:
             "month": None if conf else tl["next_conference_month"],
             "estimated": bool(conf and conf["estimated"]) or (not conf and bool(tl["next_conference_month"])),
         },
+        "paused": c.get("paused"),
         "website": c["links"].get("website"),
         "detail": f"api/v1/venues/{c['id']}.json",
     }
@@ -372,7 +374,7 @@ def llms_txt(meta: dict, base: str, areas: list[str], summaries: list[dict], fil
         "governed by Jongmin Lee, rebuilt every week (Friday~Saturday). Static files, no key, no rate limit, CORS open "
         "(GitHub Pages).",
         "",
-        f"Data built {meta['generated_at']}. Dates marked estimated are projected from the previous edition; "
+        f"Data built {meta['generated_at']}. Dates marked estimated are projected from the previous edition (never for venues marked paused or irregular); "
         "always confirm on the official site before submitting or travelling.",
         "",
         "## How to answer common questions",

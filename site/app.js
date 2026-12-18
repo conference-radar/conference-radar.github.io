@@ -171,7 +171,8 @@
       if (ed.start) items.push(mk(c, ed, 'conf', ed.start, { end: ed.end, location: ed.location, tentative }));
     }
     const est = [];
-    {
+    // No estimate when the next edition is known not to be coming (paused) or the venue has no regular cycle.
+    if (!c.paused && c.frequency !== 'irregular') {
       const hasFutureSub = items.some((i) => isSub(i.kind) && i.t >= now);
       const withSubs = c.editions.filter((e) => (e.deadlines || []).some((d) => isSub(d.kind)));
       if (!hasFutureSub && withSubs.length) {
@@ -424,8 +425,13 @@
     // Long labels ("National: India", "National/Regional") are set smaller and may break after the slash.
     return `<span class="rank${String(v).length > 2 ? ' long' : ''}" title="${esc(title)}">${esc(v).replace('/', '/<wbr>')}</span>`;
   }
-  function deadlineHTML(it) {
-    if (!it) return '<span class="sub">no date yet</span>';
+  function noDateHTML(c) {
+    if (c && c.paused) return `<span class="sub" title="${esc(c.paused)}">no next edition announced</span>`;
+    if (c && c.frequency === 'irregular') return '<span class="sub">irregular, next edition not announced</span>';
+    return '<span class="sub">no date yet</span>';
+  }
+  function deadlineHTML(it, c) {
+    if (!it) return noDateHTML(c);
     if (it.monthOnly) return `<span class="est">${fmtMonthOnly(it)}</span><div class="sub">estimated from usual month</div>`;
     const lbl = [KIND[it.kind], redundantLabel(it) ? '' : it.label, it.tentative ? 'tentative' : '', it.est ? `estimated from ${it.basedOn}` : ''].filter(Boolean).join(' \u00b7 ');
     const left = leftText(it.t);
@@ -433,8 +439,8 @@
     return `<span class="nowrap${it.est ? ' est' : ''}" ${it.est ? `title="Estimated from the ${it.basedOn} edition"` : ''}>${it.est ? '~' : ''}${fmtDate(it.date)}</span>` +
       `<div class="sub">${esc(lbl)}</div><div><span class="left ${left.cls}" data-t="${it.t}">${left.text}</span>${aoe}</div>`;
   }
-  function confHTML(it) {
-    if (!it) return '<span class="sub">no date yet</span>';
+  function confHTML(it, c) {
+    if (!it) return noDateHTML(c);
     if (it.monthOnly) return `<span class="est">${fmtMonthOnly(it)}</span>`;
     const running = it.t <= state.now && it.tEnd > state.now;
     return `<span class="${it.est ? 'est' : ''}">${it.est ? '~' : ''}${rangeHTML(it.date, it.end)}</span>` +
@@ -516,7 +522,7 @@
     }
     const facts = [
       ['Organizer', c.organizer], ['Run by', c.organizer_country.map((o) => ORG[o] || o).join(', ')], ['Type', TYPES[c.type]], ['Region', REGIONS[c.region]], ['Language', LANG[c.language]],
-      ['Held', FREQ[c.frequency]],
+      ['Held', FREQ[c.frequency]], ['Next edition', c.paused],
       ['Proceedings', c.proceedings ? `${c.proceedings}${c.archival === false && !/non-archival|not peer-reviewed|non-refereed/i.test(c.proceedings) ? ' (non-archival)' : ''}` : (c.archival === false ? 'Non-archival' : '')],
       ['Indexing', (c.indexing || []).join(', ')],
       [`CORE`, c.rank.core ? `${c.rank.core} (${c.rank.core_source || state.meta.core_edition || 'CORE'})` : ''],
@@ -583,8 +589,8 @@
         <td class="c-core" data-label="CORE">${rankCell(c.rank.core, c.rank.core_source || state.meta.core_edition)}${c.rank.ccf ? `<div class="alt alt-block sub" title="${esc(state.meta.ccf_edition || 'CCF')}">CCF <span class="rank">${esc(c.rank.ccf)}</span></div>` : ''}</td>
         <td class="c-ccf" data-label="CCF">${rankCell(c.rank.ccf, state.meta.ccf_edition)}</td>
         <td class="c-proc" data-label="Proceedings">${procCell(c)}</td>
-        <td class="c-dl" data-label="Deadline">${deadlineHTML(dl)}</td>
-        <td class="c-held" data-label="Conference">${confHTML(cf)}<div class="alt alt-block alt-loc">${loc}</div></td>
+        <td class="c-dl" data-label="Deadline">${deadlineHTML(dl, c)}</td>
+        <td class="c-held" data-label="Conference">${confHTML(cf, c)}<div class="alt alt-block alt-loc">${loc}</div></td>
         <td class="c-loc" data-label="Location">${loc}</td>
       </tr>`);
       if (open) rows.push(`<tr class="detail-row" data-for="${esc(c.id)}"><td colspan="${cols}">${detailsHTML(c)}</td></tr>`);

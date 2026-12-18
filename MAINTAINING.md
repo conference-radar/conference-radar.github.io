@@ -24,6 +24,10 @@ should follow it too. Field definitions are in [CONTRIBUTING.md](CONTRIBUTING.md
 - Keep old editions that are needed for estimates (at least the latest one that took place); add the next
   edition as soon as anything is announced. Mark announced-as-tentative editions `status: tentative`.
 - Set `last_verified` to the date you checked.
+- When an official source shows that the expected next edition is not coming (a workshop missing from the host
+  conference's published workshop list, an organizer's notice), add `paused` with the reason and the date checked,
+  so the site stops showing estimated dates. Remove `paused` when a new edition is announced. Use
+  `frequency: irregular` for venues that skip years without a pattern; they get no estimates either.
 - Ranks: `rank.core` from the CORE portal, ICORE2026 edition
   (<https://portal.core.edu.au/conf-ranks/?search=ACRONYM&by=all&source=ICORE2026>), using the exact label
   shown there (`A*`, `A`, `B`, `C`, `National: Japan`, `Australasian B`, `Multiconference`, `Unranked`, ...).
