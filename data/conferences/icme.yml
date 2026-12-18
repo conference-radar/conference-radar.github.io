@@ -66,6 +66,7 @@ editions:
   deadlines:
   - kind: submission
     date: 2026-12-30
+    tz: AoE
     label: Regular papers incl. special sessions
   - kind: other
     date: 2027-02-26
@@ -95,11 +96,12 @@ sources:
 - https://2027.ieeeicme.org/
 - https://2027.ieeeicme.org/about/important-dates
 - https://2027.ieeeicme.org/authors/call-for-papers
+- https://confcats-siteplex.s3.amazonaws.com/icme/files/icme27-cfp_web-06.pdf
 - https://ieee-cas.org/event/conference/2027-ieee-international-conference-multimedia-expo-icme
 - https://portal.core.edu.au/conf-ranks/?search=ICME&by=all&source=ICORE2026&sort=atitle&page=1
 - https://github.com/ccfddl/ccf-deadlines (CCF 2026 list PDF)
 unverified:
-- ICME 2027 regular paper deadline time and time zone not stated on the important dates page
+- ICME 2027 regular paper deadline time of day not stated in the CFP PDF (states AOE)
 - ICME 2026 acceptance rate not stated on the official site
 - CCF rank checked via the ccfddl mirror of the CCF 2026 list, not on ccf.org.cn directly
-last_verified: 2026-12-11
+last_verified: 2026-12-18

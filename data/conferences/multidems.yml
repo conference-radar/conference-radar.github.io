@@ -40,10 +40,20 @@ editions:
     tz: AoE
     label: Direct submission
   - kind: other
+    date: 2027-01-03
+    time: "23:59"
+    tz: AoE
+    label: Shared task system submission (extended from 2026-12-25)
+  - kind: other
     date: 2027-01-18
     time: "23:59"
     tz: AoE
     label: ARR commitment
+  - kind: other
+    date: 2027-01-20
+    time: "23:59"
+    tz: AoE
+    label: Shared task system-description paper (extended from 2027-01-15)
   - kind: notification
     date: 2027-01-22
     time: "23:59"
@@ -55,9 +65,10 @@ editions:
 sources:
 - https://sites.google.com/view/multidems/home
 - https://sites.google.com/view/multidems/submission
+- https://sites.google.com/view/multidems/shared-task
 - https://sites.google.com/view/multidems/organizers
 - https://portal.core.edu.au/conf-ranks/?search=MultiDems&by=all&source=ICORE2026
 unverified:
 - Workshop site does not name the proceedings venue (EACL workshop proceedings are normally in the ACL Anthology)
-- Shared task deadlines given only as approximate periods (late December 2026, mid January 2027)
-last_verified: 2026-12-11
+- Shared task acceptance notification date given only as Late January 2027
+last_verified: 2026-12-18

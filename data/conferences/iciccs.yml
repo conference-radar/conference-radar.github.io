@@ -11,6 +11,7 @@ organizer: Maldives National University (2027 host), technical co-sponsor IEEE P
 organizer_country: [other]
 proceedings: IEEE Xplore
 archival: true
+fee: 200 USD IEEE PES member, 225 USD IEEE member, 250 USD non-member (2027, author)
 typical:
   deadline_months: [12]
   conference_months: [3]
@@ -39,8 +40,13 @@ editions:
   - kind: other
     date: 2027-02-24
     label: Registration
+  - kind: camera_ready
+    date: 2027-02-24
+    label: Final paper and copyright
 sources:
 - https://www.iciccs.com/
+- https://www.iciccs.com/2027/registration.html
+- https://www.iciccs.com/2027/publication.html
 - https://conferences.ieee.org/conferences_events/conferences/conferencedetails/72427
 - https://ieeexplore.ieee.org/xpl/conhome/11502015/proceeding
 - https://ieeexplore.ieee.org/xpl/conhome/10982535/proceeding
@@ -53,5 +59,4 @@ unverified:
   editions not confirmed on the official site
 - Earlier editions were hosted by Indian colleges; organizer_country follows the 2027 organizer named on the official
   site
-- Subpages of the official site (submission, registration, publication) redirect to the home page; fees not published
-last_verified: 2026-12-11
+last_verified: 2026-12-18
