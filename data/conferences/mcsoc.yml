@@ -12,7 +12,7 @@ organizer: MCSoC Forum steering board, sponsored by the IEEE Computer Society TC
 organizer_country: [international]
 proceedings: IEEE Xplore (IEEE CPS conference proceedings, also in the IEEE Computer Society Digital Library)
 indexing: [Scopus, EI, DBLP]
-fee: 620 USD IEEE member, 635 USD non-member (2026, author registration)
+fee: 660 USD IEEE member, 680 USD non-member, 620 USD IEEE student, 635 USD non-member student (2027, early bird; 50 USD per extra page over 8)
 typical:
   deadline_months: [6, 9]
   conference_months: [12]
@@ -26,8 +26,7 @@ notes:
   issues
 - Held in Singapore or Malaysia from 2021 to 2025 (2025 in December); 2026 is in Shanghai, China in December and the
   20th edition (2027) moves to May at UEC, Tokyo
-- 2025 and 2026 had two independent submission rounds (roughly June and September), often extended; 2027 has a single
-  deadline (November 2026)
+- 2025 and 2026 had two independent submission rounds (roughly June and September), often extended; 2027 Round 1 submission deadline was extended to December 2026
 - Hybrid format with onsite or online presentation; also accepts short papers and presentation-only contributions
   (presentation-only work is not included in the proceedings)
 - Not ranked by CORE (not listed in ICORE2026) or CCF; regarded as a smaller venue
@@ -94,15 +93,29 @@ editions:
     date: 2027-01-31
   - kind: camera_ready
     date: 2027-02-10
+    time: '23:59'
+    tz: AoE
     label: With author registration
+  - kind: other
+    date: 2027-01-15
+    label: Special session proposals
+  - kind: submission
+    date: 2027-02-15
+    label: Special session papers
+  - kind: other
+    date: 2027-03-01
+    label: Tutorial proposals
 sources:
 - https://mcsoc-forum.org/
 - https://mcsoc-forum.org/about.php
 - https://mcsoc-forum.org/archive.php
 - https://mcsoc-forum.org/2027/
+- https://mcsoc-forum.org/2027/index.php/cfp/
+- https://mcsoc-forum.org/2027/index.php/registration/
 - https://mcsoc-forum.org/2027/wp-content/uploads/2026/09/MCSOC2027_CFP.pdf
 - https://mcsoc-forum.org/2027/wp-content/uploads/2026/11/cropped-mcsoc2027-header-may10-13.png
 - https://mcsoc-forum.org/2027/wp-content/uploads/2026/11/MCSoC2027_CFP_Flyer.pdf
+- https://mcsoc-forum.org/2027/wp-content/uploads/2026/12/MCSoC2027_CFP_Flyer.pdf
 - https://mcsoc-forum.org/site/
 - https://mcsoc-forum.org/site/index.php/cfp/
 - https://mcsoc-forum.org/site/index.php/registration2026/
@@ -114,12 +127,11 @@ sources:
 unverified:
 - MCSoC 2025 dates and deadlines taken from the PhD Symposium page on the official site (the 2025 main pages were
   replaced by the 2026 site)
-- No submission time or time zone stated for 2026 and 2027 deadlines
+- No submission time or time zone stated for 2026 deadlines or 2027 submission/notification (2027 camera-ready and author
+  registration are 23:59 AoE)
 - Acceptance rate not published
-- 2027 notification (2027-01-31) and camera-ready (2027-02-10) dates as shown on the 2027 home page as of 2026-11-14;
+- 2027 notification (2027-01-31) and camera-ready (2027-02-10) dates as shown on the 2027 home page and CFP page;
   the earlier CFP PDF printed 2027-03-31 and 2027-04-10
-- 2027 conference dates (10 to 13 May 2027) come from the 2027 site header banner and the November 2026 CFP flyer; the
-  home page text gives no dates, the September 2026 CFP PDF is no longer online, and this file earlier listed 12 to 15 May
 - The 2026 site (mcsoc-forum.org/site) currently hosts unrelated injected spam posts; conference pages themselves
   look intact
-last_verified: 2026-12-11
+last_verified: 2026-12-18

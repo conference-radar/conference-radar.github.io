@@ -15,7 +15,7 @@ typical:
   deadline_months: [3]
   conference_months: [6, 7, 8]
 links:
-  website: http://www.okanagan.ieee.ca/tok-workshops/antem-2027/
+  website: https://antem2027.ieeecanada.org/
 notes:
 - Signature symposium of IEEE Canada, rotating among Canadian cities (Victoria 2014, Montreal 2016, Waterloo 2018,
   Winnipeg 2021 virtual, St. John's 2025, Kelowna 2027)
@@ -23,6 +23,7 @@ notes:
 - Covers antennas, propagation, computational electromagnetics, microwave to THz devices, radar and wireless systems
 - Proceedings in IEEE Xplore
 - Abstract submission precedes the full paper deadline; student paper and WIE best paper competitions
+- For 2027, the dedicated conference site (antem2027.ieeecanada.org) sets a single full paper deadline (2027-02-01, 23:59 PST) with 3 to 4 pages, superseding the earlier host section page dates
 - Antenna and electromagnetics venue outside the usual CS rankings; not listed in ICORE2026 or the CCF 2026 list
 editions:
 - year: 2025
@@ -33,28 +34,29 @@ editions:
 - year: 2027
   start: 2027-06-13
   end: 2027-06-16
-  location: Kelowna, Canada (UBC Okanagan)
-  url: http://www.okanagan.ieee.ca/tok-workshops/antem-2027/
+  location: Kelowna, Canada (The Okanagan Golf Club)
+  url: https://antem2027.ieeecanada.org/
   deadlines:
-  - kind: abstract
-    date: 2027-01-05
   - kind: submission
-    date: 2027-03-16
-    label: Full papers
+    date: 2027-02-01
+    time: "23:59"
+    tz: PST
   - kind: notification
-    date: 2027-03-02
-    label: As stated on the host section page (before the full paper date)
+    date: 2027-03-15
   - kind: camera_ready
-    date: 2027-04-06
+    date: 2027-04-01
 sources:
+- https://antem2027.ieeecanada.org/
+- https://antem2027.ieeecanada.org/important-dates-2/
+- https://antem2027.ieeecanada.org/paper-preparation/
+- https://antem2027.ieeecanada.org/venue/
 - http://www.okanagan.ieee.ca/tok-workshops/antem-2027/
 - https://www.ieee.ca/en/conferences/
 - https://doi.org/10.1109/antem64578.2025.11114307
 - https://portal.core.edu.au/conf-ranks/?search=ANTEM&by=all&source=ICORE2026
 unverified:
-- The IEEE Canada conferences page lists the next ANTEM as 2028 in British Columbia, while the host section page gives
-  June 2027 in Kelowna
-- The 2027 notification date (March 2) is earlier than the full paper date (March 16) on the host section page
+- The IEEE Canada conferences page lists the next ANTEM as 2028 in British Columbia, while the host section page and
+  the ANTEM 2027 site give June 2027 in Kelowna
 - ANTEM 2025 deadlines not checked; the 2025 site (antem2025.ieee.ca) could not be loaded
-- Deadline times and time zone not stated
-last_verified: 2026-12-11
+- Notification and camera-ready deadline times and time zone not stated
+last_verified: 2026-12-18

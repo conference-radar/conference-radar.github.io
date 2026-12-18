@@ -12,7 +12,7 @@ organizer: 'ECTI Association (Thailand) with universities in Northern Thailand (
   of Phayao and Chitose Institute of Science and Technology)'
 organizer_country: [thailand]
 proceedings: IEEE Xplore
-fee: 13,000 THB regular non-member early, 11,500 THB student non-member early, 12,000 THB IEEE/ECTI member early (2026)
+fee: 20,000 THB regular non-member early, 18,000 THB IEEE/ECTI member early, 16,200 THB student non-member early, 15,500 THB IEEE student member early (2027)
 typical:
   deadline_months: [10, 11]
   conference_months: [1, 2, 3]
@@ -60,7 +60,7 @@ editions:
   label: ECTI DAMT & NCON 2027
   start: 2027-05-12
   end: 2027-05-15
-  location: Hokkaido, Japan
+  location: Chitose, Hokkaido, Japan
   url: https://icdamt.ict.up.ac.th/2027/
   deadlines:
   - kind: submission
@@ -77,11 +77,19 @@ editions:
     label: Final manuscript
   - kind: other
     date: 2027-03-18
+    tz: UTC+7
     label: Early-bird registration ends (window 2027-03-11 to 2027-03-18)
+  - kind: other
+    date: 2027-03-30
+    tz: UTC+7
+    label: Regular registration ends (window 2027-03-19 to 2027-03-30)
 sources:
 - https://icdamt.ict.up.ac.th/
 - https://icdamt.ict.up.ac.th/2027/cfp.php
+- https://icdamt.ict.up.ac.th/2027/registration.php
+- https://icdamt.ict.up.ac.th/2027/venue.php
 - https://icdamt.ict.up.ac.th/2027/docs/CFP_DAMT_NCON2027.pdf
+- https://icdamt.ict.up.ac.th/2027/docs/Call-for-paper-ICDAMT-2027.pdf
 - https://ectidamtncon2026.payap.ac.th/
 - https://2025.icdamt.org
 - https://icdamt.ict.up.ac.th/2024
@@ -90,8 +98,7 @@ sources:
 - https://portal.core.edu.au/conf-ranks/?search=DAMT&by=all&source=ICORE2026
 unverified:
 - 'ECTI DAMT & NCON 2027 Round 2 notification: the CFP page says 2027-02-22, the CFP PDF says 2027-02-28'
-- Exact 2027 city in Hokkaido (the site says Hokkaido; co-host CIST is in Chitose)
 - Acceptance rate
 - Not checked against the CCF 2026 list (not expected to be listed)
 - No extension of the Round 1 deadline posted as of 2026-10-31
-last_verified: 2026-12-11
+last_verified: 2026-12-18

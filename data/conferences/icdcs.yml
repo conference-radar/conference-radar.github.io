@@ -78,26 +78,56 @@ editions:
     date: 2027-01-13
     tz: AoE
     label: Research papers (no extension)
+  - kind: submission
+    date: 2027-01-29
+    tz: AoE
+    label: Workshop proposals
   - kind: other
     date: 2027-03-11
     tz: AoE
     label: Early rejection notification
+  - kind: submission
+    date: 2027-03-26
+    tz: AoE
+    label: Industry event papers
+  - kind: submission
+    date: 2027-04-02
+    tz: AoE
+    label: Posters and demos
+  - kind: submission
+    date: 2027-04-04
+    time: "23:59"
+    tz: AoE
+    label: Doctoral consortium
   - kind: notification
     date: 2027-04-18
     tz: AoE
+    label: Research papers
+  - kind: submission
+    date: 2027-04-23
+    tz: AoE
+    label: Workshop papers (suggested)
   - kind: camera_ready
     date: 2027-05-05
     tz: AoE
+    label: Research papers, industry event, posters/demos and doctoral consortium
+  - kind: camera_ready
+    date: 2027-05-21
+    tz: AoE
+    label: Workshop papers
 sources:
 - https://icdcs2026.icdcs.org/
 - https://icdcs2026.icdcs.org/calls/call-for-papers/
 - https://icdcs2026.icdcs.org/registration/
 - https://icdcs2027.icdcs.org/
 - https://icdcs2027.icdcs.org/calls/call-for-research-papers/
+- https://icdcs2027.icdcs.org/calls/call-for-workshop-proposals/
+- https://icdcs2027.icdcs.org/calls/call-for-industry-papers/
+- https://icdcs2027.icdcs.org/calls/call-for-demos-and-posters/
+- https://icdcs2027.icdcs.org/calls/call-for-doctoral-consortium-submissions/
 - https://portal.core.edu.au/conf-ranks/?search=ICDCS&by=all&source=ICORE2026&sort=atitle&page=1
 - https://raw.githubusercontent.com/WenyanLiu/CCFrank4dblp/master/data/ccfRankUrl.js
 unverified:
-- ICDCS 2027 workshop, poster and doctoral consortium deadlines not checked
 - Original (pre-extension) ICDCS 2026 paper deadline (site only says it was extended on 23 Nov 2025)
 - Acceptance rate
-last_verified: 2026-12-11
+last_verified: 2026-12-18

@@ -69,14 +69,33 @@ editions:
     date: 2027-01-11
     time: '23:59'
     tz: AoE
+  - kind: other
+    date: 2027-01-18
+    time: '23:59'
+    tz: AoE
+    label: Non-primary paper payment deadline
+  - kind: other
+    date: 2027-02-25
+    time: '23:59'
+    tz: AoE
+    label: Summary reject notification
+  - kind: other
+    date: 2027-03-30
+    label: Author response period (until Apr 2)
   - kind: notification
     date: 2027-04-21
+    time: '23:59'
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-05-07
     time: '23:59'
     tz: AoE
 sources:
 - https://www.ijcai.org/
 - https://2026.ijcai.org/
 - https://2027.ijcai.org/
+- https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/
+- https://2027.ijcai.org/ijcai-2027-submission-process/
 - https://2026.ijcai.org/ijcai-ecai-2026-call-for-papers-main-track/
 - https://www.ijcai.org/proceedings/2026/
 - https://portal.core.edu.au/conf-ranks/?search=IJCAI&by=acronym&source=ICORE2026
@@ -85,4 +104,4 @@ sources:
 unverified:
 - 'IJCAI-ECAI 2026 main track acceptance: a third-party aggregator reports 13.6% (713/5233); the official proceedings
   list 693 main track papers but no official submission count was found, so the acceptance_rate field is left empty'
-last_verified: 2026-12-11
+last_verified: 2026-12-18

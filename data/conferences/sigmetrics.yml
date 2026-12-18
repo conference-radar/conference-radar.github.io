@@ -129,13 +129,21 @@ editions:
     tz: AoE
     label: Workshop proposals
   - kind: other
+    date: 2026-12-15
+    label: Workshop proposals notification
+  - kind: other
     date: 2026-11-20
     time: '23:59'
     tz: AoE
     label: Tutorial proposals
+  - kind: other
+    date: 2027-01-15
+    label: Tutorial proposals notification
 sources:
 - https://www.sigmetrics.org/sigmetrics2027/
 - https://www.sigmetrics.org/sigmetrics2027/pages/cfp.html
+- https://www.sigmetrics.org/sigmetrics2027/pages/cfw.html
+- https://www.sigmetrics.org/sigmetrics2027/pages/cft.html
 - https://www.sigmetrics.org/sigmetrics2026/
 - https://www.sigmetrics.org/sigmetrics2026/call_for_papers.html
 - https://www.sigmetrics.org/sigmetrics2026/registration.html
@@ -152,4 +160,4 @@ unverified:
 - SIGMETRICS 2027 registration fees (not announced yet)
 - Acceptance rates (not stated on the official pages)
 - Scopus indexing of POMACS
-last_verified: 2026-12-11
+last_verified: 2026-12-18
