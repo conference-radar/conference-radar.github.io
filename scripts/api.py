@@ -68,7 +68,7 @@ def shift_years(iso: str, n: int) -> str:
 
 
 def default_tz(c: dict) -> str:
-    if (c.get("tier") == "domestic" or c.get("type") == "industry") and c.get("region") in LOCAL_TZ:
+    if c.get("tier") == "domestic" and c.get("region") in LOCAL_TZ:
         return LOCAL_TZ[c["region"]]
     return "AoE"
 
@@ -403,7 +403,7 @@ def llms_txt(meta: dict, base: str, areas: list[str], summaries: list[dict], fil
         "",
         "- core: CORE rank (A*, A, B, C, National: <country>, Unranked, ...). Counts now: "
         + ", ".join(f"{k} {v}" for k, v in counts.items()) + ".",
-        "- ccf: CCF rank A/B/C or null. tier: top | major | minor | domestic. type: conference | workshop | industry.",
+        "- ccf: CCF rank A/B/C or null. tier: top | major | minor | domestic. type: conference | workshop.",
         "- areas: security crypto ai nlp data vision networking communications systems software general.",
         "- submission / notification / abstract: YYYY-MM-DD. submission_closes_utc: when the deadline closes in UTC "
         "(23:59 in the stated zone, AoE when the CFP gives none).",

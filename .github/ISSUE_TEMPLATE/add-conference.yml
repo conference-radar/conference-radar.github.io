@@ -50,7 +50,7 @@ body:
     id: type
     attributes:
       label: Type
-      options: [conference, workshop, industry]
+      options: [conference, workshop]
       default: 0
     validations:
       required: true

@@ -8,7 +8,7 @@
   };
   const TIERS = { top: 'Top', major: 'Major', minor: 'Minor', domestic: 'Domestic' };
   const TIER_ORDER = { top: 0, major: 1, minor: 2, domestic: 3 };
-  const TYPES = { conference: 'Conference', workshop: 'Workshop', industry: 'Industry' };
+  const TYPES = { conference: 'Conference', workshop: 'Workshop' };
   const REGIONS = {
     japan: 'Japan', korea: 'Korea', taiwan: 'Taiwan', china: 'China', 'southeast-asia': 'Southeast Asia',
     'south-asia': 'South Asia', 'asia-pacific': 'Asia-Pacific (rotating)', oceania: 'Oceania',
@@ -144,11 +144,11 @@
   };
 
   // ---------------------------------------------------------------- data preparation
-  // Zone used when a deadline states none: local time for domestic conferences and local industry events
+  // Zone used when a deadline states none: local time for domestic conferences
   // (a Korean domestic deadline "Sep 28" means Sep 28 in Korea), AoE otherwise (the usual CFP convention).
   const LOCAL_TZ = { korea: 'KST', japan: 'JST', china: 'UTC+8', taiwan: 'UTC+8' };
   function defaultTz(c) {
-    return (c.tier === 'domestic' || c.type === 'industry') && LOCAL_TZ[c.region] ? LOCAL_TZ[c.region] : 'AoE';
+    return c.tier === 'domestic' && LOCAL_TZ[c.region] ? LOCAL_TZ[c.region] : 'AoE';
   }
   function mk(c, ed, kind, date, extra) {
     const it = Object.assign({ c, ed, kind, date, est: false }, extra || {});
@@ -965,7 +965,8 @@
     if (meta.subtitle) $('#site-subtitle').textContent = meta.subtitle;
     if (meta.data_updated) {
       const u = $('#site-updated');
-      u.textContent = `Last updated: ${fmtDate(meta.data_updated)}`;
+      const note = meta.data_updated === '2026-12-18' ? ' (updated by Gemini 4 Neon today due to token limits)' : '';
+      u.textContent = `Last updated: ${fmtDate(meta.data_updated)}${note}`;
       u.title = 'The latest day a venue was checked against its official site';
       u.hidden = false;
     }
@@ -990,7 +991,7 @@
   }
   const TEMPLATE_HINT = [
     'id: new-conference   # rename the file to <id>.yml and use the same id here',
-    'name: ACRONYM', 'full_name: Full Conference Name', 'type: conference   # conference | workshop | industry',
+    'name: ACRONYM', 'full_name: Full Conference Name', 'type: conference   # conference | workshop',
     'tier: minor        # top | major | minor | domestic', 'areas: [security]  # security crypto ai nlp data vision networking communications systems software general',
     'region: japan      # japan korea taiwan china southeast-asia south-asia asia-pacific oceania europe north-america worldwide ...',
     'organizer: ', 'proceedings: ', 'rank:', '  core:   # A*, A, B, C, Unranked', '  ccf:    # A, B, C',

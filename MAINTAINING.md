@@ -6,8 +6,8 @@ should follow it too. Field definitions are in [CONTRIBUTING.md](CONTRIBUTING.md
 
 ## Scope
 
-- Conferences only: `type` is `conference`, `workshop` (co-located academic workshop) or `industry`
-  (hacker/practitioner conference). Do not add recurring society meetings (IEICE/IPSJ kenkyukai),
+- Academic conferences and workshops only: `type` is `conference` or `workshop` (co-located academic workshop).
+  Do not add industry, hacker or practitioner conferences, recurring society meetings (IEICE/IPSJ kenkyukai),
   network operators' group meetings (JANOG, SANOG, ...), trade shows, or chapter paper meetings.
 - Focus: security, AI, networking, communications and general EECS venues anywhere in the world, from the
   major venues to the smaller ones students can realistically attend.

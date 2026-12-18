@@ -24,7 +24,7 @@ instead; a bot converts it into a pull request.
 | `name` | yes | Short name as people write it: `ICISSP`, `IEEE S&P` |
 | `full_name` | yes | Official full name |
 | `name_local` | no | Japanese / Korean / Chinese name for domestic venues |
-| `type` | yes | `conference`, `workshop` (co-located), `industry` (hacker or practitioner conference). Recurring society meetings such as IEICE/IPSJ kenkyukai are not listed; the site covers conferences only. |
+| `type` | yes | `conference` or `workshop` (co-located academic workshop). Industry/hacker conferences and recurring society meetings such as IEICE/IPSJ kenkyukai are not listed; the site covers academic conferences and workshops only. |
 | `tier` | yes | `top` (flagship of its field, usually CORE A*), `major` (well-established and competitive, CORE A/B or CCF A/B), `minor` (smaller or regional, CORE C or unranked, high acceptance), `domestic` (national conference in a local language) |
 | `areas` | yes | Any of `security` (incl. privacy), `crypto`, `ai`, `nlp`, `data` (data mining, databases, web, knowledge graphs), `vision`, `networking` (incl. network management), `communications` (wireless, telecom, EE), `systems`, `software`, `general` (broad CS/EE) |
 | `region` | yes | Where it is usually held, judged from the last six editions (a country or region that hosts at least five of them; otherwise `asia-pacific` if it rotates within Asia/Oceania, or `worldwide`). The site marks an edition held elsewhere with "usually ...". Values: `japan`, `korea`, `taiwan`, `china`, `southeast-asia`, `south-asia`, `asia-pacific` (rotates within Asia/Oceania), `oceania`, `europe`, `north-america`, `latin-america`, `middle-east`, `africa`, `worldwide` (rotates globally), `online` |
@@ -71,8 +71,8 @@ editions:
         label: Regular papers  # use labels for multiple cycles or tracks
 ```
 
-Without `tz` the site assumes a zone and shows it with a question mark: local time for domestic conferences and
-local industry events in Japan, Korea, China and Taiwan (`JST?`, `KST?`, `UTC+8?`), because a domestic deadline
+Without `tz` the site assumes a zone and shows it with a question mark: local time for domestic conferences
+in Japan, Korea, China and Taiwan (`JST?`, `KST?`, `UTC+8?`), because a domestic deadline
 "Sep 28" means Sep 28 in that country; AoE (`AoE?`) for everything else. It uses 23:59 when `time` is missing too. Use `status: tentative` for an
 edition whose dates are announced as tentative; the site labels its dates "tentative".
 
