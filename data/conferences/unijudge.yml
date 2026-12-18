@@ -1,0 +1,51 @@
+id: unijudge
+name: UniJudge
+full_name: The First Workshop on Universal Judges
+type: workshop
+tier: minor
+areas: [ai, nlp, vision]
+region: north-america
+language: english
+organizer: UniJudge organizing committee
+links:
+  website: https://acmtrustunijudge.github.io/
+notes:
+- Full-day workshop co-located with ACM TRUST 2027 on the reliability of AI judges across languages, modalities and representations.
+- Submission routes include direct review via OpenReview and ACL Rolling Review (ARR) commitments.
+- Archival and non-archival papers are welcome. PMLR has conditionally approved a volume for archival papers.
+editions:
+- year: 2027
+  start: 2027-03-07
+  end: 2027-03-07
+  location: Arlington, VA, USA (hybrid)
+  url: https://acmtrustunijudge.github.io/
+  deadlines:
+  - kind: abstract
+    date: 2026-12-18
+    time: "23:59"
+    tz: AoE
+    label: Direct abstract registration (extended)
+  - kind: submission
+    date: 2026-12-24
+    time: "23:59"
+    tz: AoE
+    label: Direct paper submission (extended)
+  - kind: submission
+    date: 2027-01-08
+    time: "23:59"
+    tz: AoE
+    label: ARR commitment
+  - kind: notification
+    date: 2027-01-22
+  - kind: camera_ready
+    date: 2027-02-19
+    time: "23:59"
+    tz: AoE
+    label: PMLR camera-ready (accepted archival papers)
+sources:
+- https://acmtrustunijudge.github.io/#dates
+- https://acmtrustunijudge.github.io/#call
+- https://openreview.net/group?id=ACM.org/TRUST/2027/Workshop/UniJudge
+- https://openreview.net/group?id=ACM.org/TRUST/2027/Workshop/UniJudge_ARR_Commitment
+- https://eigtrust.acm.org/trust2027/workshops-trust-2027/
+last_verified: 2026-12-18
