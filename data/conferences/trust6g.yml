@@ -37,6 +37,19 @@ editions:
   - kind: camera_ready
     date: 2026-03-22
     label: Workshop home page (the submissions page lists 2026-03-15)
+- year: 2027
+  label: Trust6G 2027 (at ICC 2027)
+  start: 2027-05-30
+  end: 2027-05-30
+  location: Washington, DC, USA
+  url: https://icc2027.ieee-icc.org/events/ws-08-3rd-workshop-building-trust-6g-architectures-algorithms-and-testbeds
+  deadlines:
+  - kind: submission
+    date: 2027-01-17
+  - kind: notification
+    date: 2027-03-07
+  - kind: camera_ready
+    date: 2027-03-21
 sources:
 - https://icc2026.ieee-icc.org/workshop/ws10-workshop-building-trust-6g-architectures-algorithms-and-testbeds.html
 - https://icc2026.ieee-icc.org/workshop/ws10-workshop-building-trust-6g-architectures-algorithms-and-testbeds/submissions.html
@@ -47,10 +60,11 @@ sources:
 - https://icc2025.ieee-icc.org/program/workshops.html
 - https://globecom2025.ieee-globecom.org/workshops
 - https://portal.core.edu.au/conf-ranks/?search=Trust6G&by=all&source=ICORE2026
+- https://icc2027.ieee-icc.org/authors/call-workshop-papers
+- https://icc2027.ieee-icc.org/events/ws-08-3rd-workshop-building-trust-6g-architectures-algorithms-and-testbeds
 unverified:
 - Short name Trust6G is not used on the official pages
 - The workshop home page and submissions page give different submission and camera-ready dates
-- Next edition not announced (not in the GLOBECOM 2026 workshop list; ICC 2027 workshop list not yet published)
 - Time zone of the deadlines (not stated)
 - Region and organizer are based on the single 2026 edition
-last_verified: 2026-11-27
+last_verified: 2026-12-18

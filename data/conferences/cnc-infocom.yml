@@ -44,6 +44,21 @@ editions:
   - kind: camera_ready
     date: 2026-02-16
     tz: AoE
+- year: 2027
+  start: 2027-05-24
+  end: 2027-05-24
+  location: Honolulu, HI, USA
+  url: https://silverbullet9.github.io/infocom-2027-cnc/
+  deadlines:
+  - kind: submission
+    date: 2026-12-29
+    label: Provisional
+  - kind: notification
+    date: 2027-02-02
+    label: Provisional
+  - kind: camera_ready
+    date: 2027-02-16
+    label: Provisional
 sources:
 - https://www.ieeeinfocom-cnc2026.com/
 - https://infocom2026.ieee-infocom.org/call-workshop-papers
@@ -51,9 +66,11 @@ sources:
 - https://ctccri.github.io/ieee-mass-CNC-2024/index.html
 - https://icnp25.cs.ucr.edu/workshops.html
 - https://portal.core.edu.au/conf-ranks/?search=CNC&by=all&source=ICORE2026&sort=atitle&page=1
+- https://silverbullet9.github.io/infocom-2027-cnc/
+- https://infocom2027.ieee-infocom.org/call-workshop-papers
 unverified:
 - Proceedings series of the 2024 (IEEE MASS) and 2025 (IEEE ICNP) editions; the 2025 workshop site no longer loads
-- No 2027 edition found as of 2026-12-11 (the 2027 workshop domain does not resolve and the INFOCOM 2027 workshop pages could not be loaded)
+- CNC 2027 deadlines are marked provisional on the workshop site (checked 2026-12-18)
 - The INFOCOM workshop instructions give a final paper deadline of 2026-03-02, later than the 2026-02-16
   camera-ready date on the workshop site
-last_verified: 2026-12-11
+last_verified: 2026-12-18

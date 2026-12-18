@@ -78,6 +78,19 @@ editions:
   - kind: camera_ready
     date: 2027-02-18
 - year: 2027
+  label: 7th 6G SAGA as numbered on the ICC page, with IEEE ICC 2027
+  start: 2027-05-30
+  end: 2027-05-30
+  location: Washington, DC, USA (with IEEE ICC 2027)
+  url: https://icc2027.ieee-icc.org/events/ws-16-7th-6g-saga-ai-native-orchestration-digital-twins-and-quantum-secure-multi-orbit-ntn
+  deadlines:
+  - kind: submission
+    date: 2027-01-17
+  - kind: notification
+    date: 2027-03-07
+  - kind: camera_ready
+    date: 2027-03-21
+- year: 2027
   label: 7th 6G-SAGA, with IEEE VTC2027-Spring
   start: 2027-06-20
   end: 2027-06-23
@@ -100,8 +113,10 @@ sources:
 - https://events.vtsociety.org/vtc2027-spring/current-workshops/w11/
 - https://events.vtsociety.org/vtc2027-spring/
 - https://portal.core.edu.au/conf-ranks/?search=SAGA&by=all&source=ICORE2026&sort=atitle&page=1
+- https://icc2027.ieee-icc.org/authors/call-workshop-papers
+- https://icc2027.ieee-icc.org/events/ws-16-7th-6g-saga-ai-native-orchestration-digital-twins-and-quantum-secure-multi-orbit-ntn
 unverified:
 - Exact workshop day within each host conference (GLOBECOM 2026 page says 7 or 11 December, CCNC 2027 page says 9 or 12 January)
 - VTC2027-Spring workshop notification and camera-ready dates not yet stated
-- "Possible ICC 2027 WS-16 edition at https://icc2027.ieee-icc.org/authors/call-workshop-papers could not be verified directly (HTTP 418)"
+- The IEEE ICC 2027 page numbers its workshop the 7th 6G SAGA, the same number the series uses for the VTC2027-Spring edition
 last_verified: 2026-12-18
