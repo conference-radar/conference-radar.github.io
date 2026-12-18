@@ -73,16 +73,24 @@ editions:
     label: Tool demonstration
   - kind: abstract
     date: 2026-11-19
+    tz: AoE
     label: ERA (optional abstract)
   - kind: submission
     date: 2026-11-26
+    tz: AoE
     label: ERA
   - kind: abstract
     date: 2026-12-11
+    tz: AoE
     label: RENE
   - kind: submission
     date: 2026-12-18
+    tz: AoE
     label: RENE
+  - kind: submission
+    date: 2027-01-16
+    tz: AoE
+    label: Journal First
   - kind: notification
     date: 2027-01-14
     time: "23:59"
@@ -93,11 +101,22 @@ editions:
     time: "23:59"
     tz: AoE
     label: Research track
+  - kind: camera_ready
+    date: 2027-01-28
+    tz: AoE
+    label: ERA
+  - kind: camera_ready
+    date: 2027-01-29
+    tz: AoE
+    label: RENE
 sources:
 - https://conf.researchr.org/series/icpc
 - https://conf.researchr.org/home/icpc-2027
 - https://conf.researchr.org/track/icpc-2027/icpc-2027-research-track
 - https://conf.researchr.org/track/icpc-2027/icpc-2027-tool-demonstration
+- https://conf.researchr.org/track/icpc-2027/icpc-2027-early-research-achievements--era-
+- https://conf.researchr.org/track/icpc-2027/icpc-2027-replications-and-negative-results--rene-
+- https://conf.researchr.org/track/icpc-2027/icpc-2027-journal-first
 - https://conf.researchr.org/home/icpc-2026
 - https://conf.researchr.org/track/icpc-2026/icpc-2026-research
 - https://portal.core.edu.au/conf-ranks/?search=ICPC&by=all&source=ICORE2026
@@ -106,4 +125,4 @@ unverified:
 - Sponsoring bodies (IEEE TCSE / ACM SIGSOFT) not named on the official pages read
 - Whether a given year's proceedings go to IEEE Xplore or ACM DL (CFP says ACM or IEEE digital libraries)
 - Acceptance rate not found on an official page
-last_verified: 2026-12-11
+last_verified: 2026-12-18

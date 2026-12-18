@@ -38,15 +38,18 @@ editions:
     date: 2026-04-07
 - year: 2027
   start: 2027-06-20
-  end: 2027-06-23
+  end: 2027-06-20
   location: Hamburg, Germany (with IEEE VTC2027-Spring)
   url: https://events.vtsociety.org/vtc2027-spring/current-workshops/w1/
   deadlines:
   - kind: submission
     date: 2026-12-20
     label: VTC workshop papers
+  - kind: notification
+    date: 2027-03-01
 sources:
 - https://events.vtsociety.org/vtc2027-spring/current-workshops/w1/
+- https://sites.google.com/view/ai-vwn-ws
 - https://events.vtsociety.org/vtc2027-spring/current-workshops/
 - https://events.vtsociety.org/vtc2027-spring/
 - https://events.vtsociety.org/vtc2027-spring/call-for-papers-2/
@@ -55,6 +58,5 @@ sources:
 - https://ieeeexpressconferencepublishing.ieee.org/confid/author-instructions-for-vtc2026-spring/
 - https://portal.core.edu.au/conf-ranks/?search=VWAN&by=all&source=ICORE2026&sort=atitle&page=1
 unverified:
-- Exact workshop day within VTC2027-Spring (20 to 23 June)
-- VTC2027-Spring workshop notification and camera-ready dates not yet stated
-last_verified: 2026-12-11
+- VTC2027-Spring workshop camera-ready date is listed as TBD on the workshop site
+last_verified: 2026-12-18

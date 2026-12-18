@@ -14,7 +14,7 @@ indexing: [DBLP, Scopus, EI]
 rank:
   core: A
   ccf: B
-fee: About 870 EUR (2026, author/early, IEEE member, conference only; 1045 EUR non-member)
+fee: 1,250 USD early IEEE member / 1,500 USD non-member (2027 conference; late 1,400 / 1,680 USD; student early 875 / 1,050 USD)
 typical:
   deadline_months: [9, 10]
   conference_months: [3]
@@ -85,24 +85,42 @@ editions:
   - kind: notification
     date: 2026-12-08
     label: Other tracks
-  - kind: notification
-    date: 2026-12-24
-    tz: AoE
-    label: Registered Reports (Stage 1 final notification)
   - kind: submission
     date: 2026-12-15
     tz: AoE
     label: Tutorials
   - kind: submission
     date: 2026-12-18
+    time: "23:59"
+    tz: AoE
+    label: Doctoral Symposium
+  - kind: notification
+    date: 2026-12-22
+    label: Tutorials and Journal First tracks
+  - kind: notification
+    date: 2026-12-24
+    tz: AoE
+    label: Registered Reports (Stage 1 final notification)
+  - kind: camera_ready
+    date: 2027-01-05
+    label: Tutorials
+  - kind: camera_ready
+    date: 2027-01-08
+    label: Research and other tracks
+  - kind: notification
+    date: 2027-01-18
     tz: AoE
     label: Doctoral Symposium
   - kind: camera_ready
-    date: 2027-01-08
+    date: 2027-01-29
+    tz: AoE
+    label: Doctoral Symposium
 sources:
 - https://conf.researchr.org/home/saner-2027
 - https://conf.researchr.org/dates/saner-2027
 - https://conf.researchr.org/track/saner-2027/saner-2027-papers
+- https://conf.researchr.org/track/saner-2027/saner-2027-doctoral-symposium-track
+- https://conf.researchr.org/attending/saner-2027/registration+
 - https://conf.researchr.org/track/saner-2026/saner-2026-papers
 - https://conf.researchr.org/home/saner-2026
 - https://conf.researchr.org/attending/saner-2026/registration
@@ -110,4 +128,4 @@ sources:
 - https://portal.core.edu.au/conf-ranks/?search=SANER&by=acronym&source=ICORE2026
 unverified:
 - Recent acceptance rate not found in an official source
-last_verified: 2026-12-11
+last_verified: 2026-12-18

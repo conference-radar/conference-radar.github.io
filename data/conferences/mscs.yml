@@ -12,7 +12,7 @@ organizer: SICE Control Division
 organizer_country: [japan]
 proceedings: None (participants only)
 archival: false
-fee: 11,000 JPY presentation fee (7,700 JPY for student posters) on top of registration (2027)
+fee: 14,000 JPY SICE member / 26,400 JPY non-member early registration (7,000 JPY / 11,000 JPY students) plus 11,000 JPY presentation fee (7,700 JPY student posters) (2027)
 typical:
   deadline_months: [12]
   conference_months: [3]
@@ -23,6 +23,7 @@ notes:
   - Merges the Control Theory Symposium, Plant Modeling Symposium, Adaptive and Learning Control Symposium, Guidance and Control Symposium and the System Construction and Control Technology Symposium
   - Papers are 1 to 8 pages (paper or slide format); the preprint PDF is released to participants on the first day
   - Includes the English SICE International Symposium on Control Systems (ISCS) with peer-reviewed regular papers submitted to IEEE Xplore and a separate October deadline
+  - Domestic talks (excluding ISCS) are not peer-reviewed and are accepted upon registration
   - Selected talks can go to a special issue of the Transactions of SICE
   - Student poster session aimed at contact with industry
   - Held in a different Japanese city each year (Toyama 2026, Tokyo 2027)
@@ -59,20 +60,25 @@ editions:
       - kind: abstract
         date: 2026-12-18
         label: Talk application (extended from 2026-12-04)
+      - kind: camera_ready
+        date: 2026-12-25
+        time: "23:59"
+        tz: PST
+        label: ISCS 2027 final submission
       - kind: submission
         date: 2027-01-15
         label: Manuscript (extended from 2026-12-25)
 sources:
   - https://www.sice-ctrl.jp/mscs2027/
   - https://www.sice-ctrl.jp/mscs2027/cfp
+  - https://www.sice-ctrl.jp/mscs2027/registration
   - https://www.sice-ctrl.jp/mscs2026/
   - https://www.sice-ctrl.jp/mscs2026/cfp
   - https://iscs2027.sice-ctrl.jp/
   - https://iscs2027.sice-ctrl.jp/submission
+  - https://iscs2027.sice-ctrl.jp/registration
   - https://portal.core.edu.au/conf-ranks/?search=MSCS&by=all&source=ICORE2026
   - https://portal.core.edu.au/conf-ranks/?search=ISCS&by=all&source=ICORE2026
 unverified:
-  - Registration fees (only the presentation fees are stated)
-  - Whether domestic talks get any review (the site does not mention review)
-  - ISCS 2027 notification is late November 2026 and the final submission date is TBA
-last_verified: 2026-12-11
+  - ISCS 2027 notification is stated only as late November 2026 (exact date not posted)
+last_verified: 2026-12-18

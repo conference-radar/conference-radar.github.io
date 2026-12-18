@@ -50,10 +50,16 @@ editions:
     deadlines:
       - kind: submission
         date: 2026-12-20
+        time: "23:59"
+        tz: AoE
       - kind: notification
         date: 2027-01-19
+        time: "23:59"
+        tz: AoE
       - kind: camera_ready
         date: 2027-01-29
+        time: "23:59"
+        tz: AoE
 sources:
   - https://dt-engineering.uibk.ac.at/
   - https://dt-engineering.uibk.ac.at/previous_editions/edition-2026.html
@@ -64,7 +70,7 @@ sources:
   - https://conf.researchr.org/track/icsa-2027/icsa-2027-workshops
   - https://conf.researchr.org/track/icsa-2026/icsa-2026-workshops
   - https://portal.core.edu.au/conf-ranks/?search=AEDT&by=all&source=ICORE2026
-last_verified: 2026-12-11
+last_verified: 2026-12-18
 unverified:
   - "AEDT 2027 workshop day not announced; ICSA 2027 runs 2027-03-08 to 2027-03-12 in Sydney"
   - 2027 submission system listed as TBA on the workshop page
