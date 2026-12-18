@@ -48,14 +48,18 @@ editions:
   - kind: notification
     date: 2027-01-17
     label: First round notification
+  - kind: notification
+    date: 2027-01-24
+    label: Second round notification
 sources:
 - https://www.bsidessd.org/
 - https://www.bsidessd.org/cfp
+- https://sessionize.com/bsides-san-diego-2027
 - https://www.bsidessd.org/faqs
 - https://www.bsidessd.org/about
 - https://www.bsidessd.org/past-events
 - https://portal.core.edu.au/conf-ranks/?search=BSides&by=all&source=ICORE2026
-last_verified: 2026-12-11
+last_verified: 2026-12-18
 unverified:
-- Time and time zone of the 2027 CFP deadline not stated
+- "Time of the 2027 CFP deadline is omitted on bsidessd.org/cfp; Sessionize header shows 11:59 PM PST while its Important Dates text states 5pm PST (with a 2027 year typo)"
 - Dates of editions before 2026 not stated on the official site
