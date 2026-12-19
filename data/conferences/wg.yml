@@ -46,7 +46,31 @@ editions:
     date: 2026-04-03
   - kind: camera_ready
     date: 2026-05-04
+- year: 2027
+  start: 2027-06-16
+  end: 2027-06-18
+  location: Franken-Akademie Schloss Schney, Germany
+  url: https://www.uni-bamberg.de/en/wg2027/
+  deadlines:
+  - kind: abstract
+    date: 2027-01-31
+    time: "23:59"
+    tz: AoE
+  - kind: submission
+    date: 2027-02-05
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-04-09
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-05-10
+    time: "23:59"
+    tz: AoE
 sources:
+- https://www.uni-bamberg.de/en/wg2027/
+- https://www.uni-bamberg.de/en/wg2027/call-for-papers/
 - https://wg2026.github.io/
 - https://wg2026.github.io/cfp.html
 - https://wg2026.github.io/history.html
@@ -54,6 +78,5 @@ sources:
 - https://portal.core.edu.au/conf-ranks/?search=WG&by=all&source=ICORE2026
 - https://raw.githubusercontent.com/WenyanLiu/CCFrank4dblp/master/data/ccfRankFull.js
 unverified:
-- WG 2027 not yet announced (no official site found as of 2026-10-17)
 - Not on the CCF list per the CCFrank4dblp mirror (ccf.org.cn behind a captcha)
-last_verified: 2026-10-17
+last_verified: 2026-12-19

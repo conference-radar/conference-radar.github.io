@@ -38,7 +38,23 @@ editions:
     date: 2025-09-26
   - kind: camera_ready
     date: 2025-10-15
+- year: 2026
+  label: XXI WVC
+  start: 2026-11-16
+  end: 2026-11-18
+  location: Campinas, SP, Brazil (Unicamp)
+  url: https://www.ime.unicamp.br/~wvc/
+  deadlines:
+  - kind: submission
+    date: 2026-08-31
+    label: Main track (extended firm from 2026-08-24)
+  - kind: notification
+    date: 2026-10-05
+  - kind: camera_ready
+    date: 2026-10-25
 sources:
+- https://www.ime.unicamp.br/~wvc/
+- https://www.ime.unicamp.br/~wvc/main-track.html
 - https://www.wvc.ufscar.br/
 - https://www.wvc.ufscar.br/pt-br/calls/maintrack
 - https://www.wvc.ufscar.br/pt-br/program
@@ -47,6 +63,5 @@ sources:
 - https://sol.sbc.org.br/index.php/wvc/issue/archive
 - https://portal.core.edu.au/conf-ranks/?search=WVC&by=all&source=ICORE2026
 unverified:
-- WVC 2025 proceedings not yet listed in SBC OpenLib (latest issue there is WVC 2024)
-- WVC 2026 (reported at Unicamp in November 2026) not confirmed on an official page as of 2026-12-11
-last_verified: 2026-12-11
+- WVC 2027 not yet announced as of 2026-12-19 (WVC 2025 proceedings are now published on SBC OpenLib with 46 accepted of 88 submitted)
+last_verified: 2026-12-19

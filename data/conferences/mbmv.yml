@@ -55,7 +55,29 @@ editions:
   - kind: other
     date: 2026-03-06
     label: Registration deadline
+- year: 2027
+  label: 30th MBMV
+  start: 2027-03-02
+  end: 2027-03-03
+  location: Paderborn, Germany
+  url: https://www.hni.uni-paderborn.de/mbmv2027
+  deadlines:
+  - kind: abstract
+    date: 2027-01-05
+  - kind: submission
+    date: 2027-01-09
+    label: Full paper
+  - kind: notification
+    date: 2027-02-01
+  - kind: camera_ready
+    date: 2027-02-19
+  - kind: other
+    date: 2027-02-20
+    label: Author registration deadline
 sources:
+- https://www.hni.uni-paderborn.de/mbmv2027
+- https://www.hni.uni-paderborn.de/fileadmin-hni/sct/2027-mbmv-cfp-final.pdf
+- https://www.vde.com/de/veranstaltungen/info?id=24540&type=vde%7Cvdb
 - https://go.uniwue.de/mbmv26
 - https://www.informatik.uni-wuerzburg.de/fileadmin/10031730/2025/2026-mbmv-cfp-v01.pdf
 - https://www.informatik.uni-wuerzburg.de/mbmv/
@@ -64,8 +86,7 @@ sources:
 - https://www.informatik.uni-wuerzburg.de/mbmv/tagungsort/
 - https://portal.core.edu.au/conf-ranks/?search=MBMV&by=all&source=ICORE2026
 unverified:
-- MBMV 2027 host, dates and call for papers not announced as of 2026-10-17
 - Host sites of editions before 2026 not checked on official pages, so region europe rests on the venue being run by
   German societies
 - CCF rank checked only via the CCFrank4dblp mirror of the CCF list, not on ccf.org.cn directly
-last_verified: 2026-10-17
+last_verified: 2026-12-19

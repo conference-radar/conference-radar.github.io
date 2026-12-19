@@ -68,6 +68,57 @@ editions:
   end: 2027-07-23
   location: Adelaide, Australia
   url: https://educationaldatamining.org/edm2027/
+  deadlines:
+  - kind: other
+    date: 2026-11-15
+    time: "23:59"
+    tz: AoE
+    label: JEDM track first cut-off
+  - kind: other
+    date: 2026-12-15
+    time: "23:59"
+    tz: AoE
+    label: JEDM track second cut-off
+  - kind: other
+    date: 2027-01-15
+    time: "23:59"
+    tz: AoE
+    label: JEDM track third cut-off
+  - kind: abstract
+    date: 2027-02-08
+    time: "23:59"
+    tz: AoE
+    label: Full and short papers
+  - kind: submission
+    date: 2027-02-15
+    time: "23:59"
+    tz: AoE
+    label: Full, short and industry papers
+  - kind: other
+    date: 2027-03-22
+    time: "23:59"
+    tz: AoE
+    label: Rebuttal due
+  - kind: other
+    date: 2027-03-27
+    time: "23:59"
+    tz: AoE
+    label: Posters, demos and doctoral consortium papers
+  - kind: notification
+    date: 2027-04-06
+    time: "23:59"
+    tz: AoE
+    label: Full, short and industry papers
+  - kind: notification
+    date: 2027-04-27
+    time: "23:59"
+    tz: AoE
+    label: Posters, demos and doctoral consortium
+  - kind: camera_ready
+    date: 2027-05-03
+    time: "23:59"
+    tz: AoE
+    label: Full, short, DC, posters and demos (with copyright)
 sources:
 - https://educationaldatamining.org/conferences/
 - https://educationaldatamining.org/edm2025/
@@ -77,8 +128,9 @@ sources:
 - https://educationaldatamining.org/edm2026/proceedings/
 - https://educationaldatamining.org/edm2026/venue-and-accommodations/
 - https://educationaldatamining.org/edm2027/
+- https://educationaldatamining.org/edm2027/important-dates/
 - https://portal.core.edu.au/conf-ranks/?search=EDM&by=all&source=ICORE2026
 unverified:
-- EDM 2027 deadlines and venue (important dates page says TBD); 2027 dates taken from the banner image on the EDM 2027 site
+- EDM 2027 important dates page announces proceedings will move to ACM DL (details pending) as of 2026-12-19
 - Whether EDM 2027 dates include workshop days
-last_verified: 2026-10-11
+last_verified: 2026-12-19

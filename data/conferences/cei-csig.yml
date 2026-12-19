@@ -43,15 +43,36 @@ editions:
   - kind: other
     date: 2025-11-20
     label: Submission closing date (as listed)
+- year: 2026
+  label: 4th edition
+  start: 2026-10-30
+  end: 2026-11-01
+  location: Jiangsu University, Zhenjiang, Jiangsu, China
+  url: https://www.cei2026.com/
+  deadlines:
+  - kind: submission
+    date: 2026-09-22
+    label: Long papers (final listed date; earlier dates 2026-08-30 and 2026-09-15 also appear)
+  - kind: abstract
+    date: 2026-09-30
+    label: Research abstracts
+  - kind: notification
+    date: 2026-10-10
+    label: Long papers and abstracts (earlier date 2026-10-05 also appears)
+  - kind: camera_ready
+    date: 2026-10-15
+    label: Final submission and registration
 sources:
+- https://www.cei2026.com/
+- https://www.csig.org.cn/86/202610/60707.html
 - https://www.cei2025.cn/
 - https://www.cei2025.cn/en/
 - https://doi.org/10.1007/978-981-96-5084-2
 - https://doi.org/10.1007/978-981-95-9493-1
 - https://portal.core.edu.au/conf-ranks/?search=CEI&by=all&source=ICORE2026
-last_verified: 2026-12-11
+last_verified: 2026-12-19
 unverified:
-- CEI 2026 (4th edition) site not found; the 2026 domain did not resolve
+- CEI 2026 homepage Chromium text lists multiple dates without strikethrough styling (long paper 2026-08-30, 2026-09-15, 2026-09-22; notification 2026-10-05, 2026-10-10), likely prior deadlines extended to the latest listed date; no times or time zones stated
 - Earlier editions (2023, 2024) locations and proceedings not confirmed on an official page
 - The 2025 site lists a second "submission deadline" of 2025-11-20 after camera-ready; its meaning is unclear
 - CCF list not checked on ccf.org.cn directly; CEI is not known to be on it

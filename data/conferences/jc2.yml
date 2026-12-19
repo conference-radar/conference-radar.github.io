@@ -59,6 +59,11 @@ editions:
   location: Village Vacances Azureva, Ronce-les-Bains (La Tremblade), France
   url: https://jc2-2027.sciencesconf.org/
   deadlines:
+  - kind: submission
+    date: 2026-11-18
+    time: "16:00"
+    tz: CET
+    label: Talk proposal (one page)
   - kind: other
     date: 2026-11-30
     label: Early registration
@@ -70,6 +75,8 @@ editions:
     label: Registration closes
 sources:
 - https://jc2-2027.sciencesconf.org/
+- https://jc2-2027.sciencesconf.org/page/soumission?lang=fr
+- https://jc2-2027.inria.fr/CFP_JC2_2027_fr.pdf
 - https://jc2-2026.sciencesconf.org/
 - https://jc2-2026.sciencesconf.org/program?lang=en
 - https://jc2-2026.sciencesconf.org/page/page_personnalisable_2?lang=fr
@@ -80,5 +87,5 @@ sources:
 - https://portal.core.edu.au/conf-ranks/?search=C2&by=all&source=ICORE2026
 unverified:
 - Talk proposal deadline for the 2026 edition not found on the official site
-- 2027 talk proposal deadline not stated on the official site as of 2026-12-11 (only registration dates; submission page requires login); the early registration date (30 November) is given without a year and taken as 2026
-last_verified: 2026-12-11
+- 2027 early registration date (30 November) is given without a year on the official site and taken as 2026
+last_verified: 2026-12-19

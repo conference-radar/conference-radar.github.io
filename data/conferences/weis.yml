@@ -61,7 +61,21 @@ editions:
     date: 2026-03-06
   - kind: camera_ready
     date: 2026-05-08
+- year: 2027
+  label: 26th WEIS
+  status: tentative
+  start: 2027-06-16
+  end: 2027-06-17
+  location: Munich, Germany
+  url: https://weis2027.econinfosec.org/
+  deadlines:
+  - kind: submission
+    date: 2027-01-21
+    label: Papers
+  - kind: notification
+    date: 2027-03-11
 sources:
+- https://weis2027.econinfosec.org/
 - https://weis2026.econinfosec.org/
 - https://weis2026.econinfosec.org/call-for-papers/
 - https://weis2026.econinfosec.org/travel-registration/
@@ -74,6 +88,6 @@ sources:
 - https://portal.core.edu.au/conf-ranks/?search=WEIS&by=all&source=all&sort=atitle&page=1
 unverified:
 - Acceptance rate
-- 2027 edition (not announced; weis2027.econinfosec.org is an empty placeholder)
+- WEIS 2027 dates are marked tentative on weis2027.econinfosec.org (welcome reception June 15, alternative workshop dates June 30 to July 1, 2027; checked 2026-12-19); deadline time and time zone not stated
 - DBLP key not rechecked (dblp blocked automated access)
-last_verified: 2026-09-28
+last_verified: 2026-12-19

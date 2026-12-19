@@ -74,7 +74,43 @@ editions:
   - kind: camera_ready
     date: 2026-04-03
     label: Firm
+- year: 2027
+  start: 2027-04-19
+  end: 2027-04-23
+  location: EURECOM, Sophia Antipolis, France
+  url: https://wiopt2027.github.io/
+  deadlines:
+  - kind: other
+    date: 2026-11-30
+    time: "23:59"
+    tz: AoE
+    label: Workshop proposal submission
+  - kind: submission
+    date: 2027-01-11
+    time: "23:59"
+    tz: AoE
+    label: Paper registration and submission (firm)
+  - kind: notification
+    date: 2027-02-28
+    time: "23:59"
+    tz: AoE
+  - kind: other
+    date: 2027-03-15
+    time: "23:59"
+    tz: AoE
+    label: Author registration
+  - kind: camera_ready
+    date: 2027-03-15
+    time: "23:59"
+    tz: AoE
+  - kind: other
+    date: 2027-04-09
+    time: "23:59"
+    tz: AoE
+    label: Early registration
 sources:
+- https://wiopt2027.github.io/
+- https://wiopt2027.github.io/cfp.html
 - https://wiopt2026.github.io/
 - https://wiopt2026.github.io/cfp.html
 - https://wiopt2026.github.io/ifa.html
@@ -88,10 +124,9 @@ sources:
 - https://portal.core.edu.au/conf-ranks/?search=WiOpt&by=all&source=ICORE2026&sort=atitle&page=1
 - https://github.com/ccfddl/ccf-deadlines (CCF 2026 list mirror)
 unverified:
-- WiOpt 2027 dates and location (not announced yet)
 - 2026 camera-ready date is April 3 on the home page but March 3 on the CFP page; April 3 used since notification was
   March 16
 - Acceptance rate not published on the official sites
 - Hosts of editions before 2025 not checked on official pages (older edition sites are offline)
 - CCF absence checked via the ccfddl mirror of the CCF 2026 list, not on ccf.org.cn directly
-last_verified: 2026-10-04
+last_verified: 2026-12-19

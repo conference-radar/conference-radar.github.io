@@ -15,7 +15,7 @@ typical:
   deadline_months: [1, 2]
   conference_months: [5]
 links:
-  website: https://ccece2026.ieee.ca/
+  website: https://attend.ieee.org/ccece-2027/
 notes:
 - Flagship annual conference of IEEE Canada covering all of electrical and computer engineering in twelve main tracks
   (communications and networking, ML and AI, signal processing, power, control, and more)
@@ -43,12 +43,46 @@ editions:
     label: Poster abstracts
   - kind: camera_ready
     date: 2026-04-15
+- year: 2027
+  label: 40th CCECE
+  start: 2027-05-23
+  end: 2027-05-26
+  location: Toronto Metropolitan University, Toronto, Ontario, Canada
+  url: https://attend.ieee.org/ccece-2027/
+  deadlines:
+  - kind: other
+    date: 2026-12-25
+    label: Workshop proposals
+  - kind: submission
+    date: 2027-01-25
+    label: Full papers
+  - kind: other
+    date: 2027-01-25
+    label: Tutorial proposals
+  - kind: notification
+    date: 2027-03-25
+    label: Full papers
+  - kind: other
+    date: 2027-04-01
+    label: Short papers (poster presentation)
+  - kind: camera_ready
+    date: 2027-04-15
+    label: Full papers
+  - kind: other
+    date: 2027-04-15
+    label: Early bird registration
+  - kind: other
+    date: 2027-04-30
+    label: Student design project competition
 sources:
+- https://attend.ieee.org/ccece-2027/
+- https://attend.ieee.org/ccece-2027/authors/
+- https://attend.ieee.org/ccece-2027/call-for-paper/
 - https://ccece2026.ieee.ca/
 - https://ccece2026.ieee.ca/authors/
 - https://ccece2026.ieee.ca/wp-content/uploads/sites/781/CFP-CCECE2026-EN.pdf
 - https://ccece2026.ieee.ca/program/student-paper-awards/
 - https://portal.core.edu.au/conf-ranks/?search=CCECE&by=all&source=ICORE2026
 unverified:
-- CCECE 2027 dates, location and deadlines not found as of 2026-10-11
-last_verified: 2026-10-11
+- CCECE 2027 deadline times and timezone not stated on the official website
+last_verified: 2026-12-19

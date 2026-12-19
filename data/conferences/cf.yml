@@ -60,7 +60,36 @@ editions:
     date: 2026-04-06
     tz: AoE
     label: Full papers, posters and special sessions
+- year: 2027
+  label: CF'27
+  start: 2027-05-25
+  end: 2027-05-27
+  location: Trento, Italy
+  url: https://www.computingfrontiers.org/2027/
+  deadlines:
+  - kind: abstract
+    date: 2027-01-18
+    time: "23:59"
+    tz: AoE
+    label: Full papers
+  - kind: submission
+    date: 2027-01-25
+    time: "23:59"
+    tz: AoE
+    label: Full papers
+  - kind: notification
+    date: 2027-03-15
+    tz: AoE
+    label: Full papers
+  - kind: camera_ready
+    date: 2027-04-16
+    time: "23:59"
+    tz: AoE
+    label: Main track
 sources:
+- https://www.computingfrontiers.org/2027/
+- https://www.computingfrontiers.org/2027/cfp.html
+- https://www.computingfrontiers.org/2027/assets/cf27-deadlines.ics
 - https://www.computingfrontiers.org/2026/
 - https://www.computingfrontiers.org/2025/
 - https://www.computingfrontiers.org/2024/
@@ -70,7 +99,7 @@ sources:
 - https://portal.core.edu.au/conf-ranks/?search=Computing+Frontiers&by=all&source=ICORE2026
 - https://www.ccf.org.cn/Academic_Evaluation/ARCH_DCP_SS/
 unverified:
-- CF 2027 dates and location not announced (no 2027 page found as of 2026-10-11)
+- CF 2027 artifact submission and notification dates are TBD on the official CFP page as of 2026-12-19
 - CCF rank checked via the ccfddl mirror of the CCF 2026 list PDF, not on ccf.org.cn directly (site behind a captcha)
 - Acceptance rate not stated on the official site
-last_verified: 2026-10-11
+last_verified: 2026-12-19

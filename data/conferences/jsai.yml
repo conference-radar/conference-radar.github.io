@@ -66,7 +66,25 @@ editions:
   end: 2027-06-11
   location: Nagasaki, Japan
   url: https://conf.ai-gakkai.or.jp/jsai2027/
-  deadlines: []
+  deadlines:
+  - kind: abstract
+    date: 2027-02-03
+    time: '14:00'
+    tz: JST
+    label: Presentation application and abstract (opens 2026-12-22)
+  - kind: submission
+    date: 2027-02-17
+    time: '14:00'
+    tz: JST
+    label: Paper submission (opens 2027-02-04)
+  - kind: notification
+    date: 2027-03-17
+    label: Acceptance notification
+  - kind: other
+    date: 2027-04-23
+    time: '18:00'
+    tz: JST
+    label: Early pre-registration ends (opens 2027-03-01)
 sources:
 - https://www.ai-gakkai.or.jp/jsai2026/
 - https://www.ai-gakkai.or.jp/jsai2026/cfp/
@@ -74,10 +92,9 @@ sources:
 - https://www.ai-gakkai.or.jp/jsai2026/en/cfp/
 - https://www.ai-gakkai.or.jp/jsai2026/en/attendance/
 - https://conf.ai-gakkai.or.jp/jsai2027/
+- https://conf.ai-gakkai.or.jp/jsai2027/important-dates/
 - https://www.ai-gakkai.or.jp/jsai2025/
 - https://www.ai-gakkai.or.jp/jsai2025/en/cfp/
 - https://www.jstage.jst.go.jp/browse/pjsai/-char/en
 - https://link.springer.com/book/10.1007/978-3-031-29168-5
-unverified:
-- JSAI 2027 submission deadlines (not yet announced on 2026-09-28)
-last_verified: 2026-09-28
+last_verified: 2026-12-19

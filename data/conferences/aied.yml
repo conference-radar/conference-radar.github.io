@@ -66,7 +66,33 @@ editions:
     time: "23:59"
     tz: AoE
     label: Main track
+- year: 2027
+  start: 2027-07-18
+  end: 2027-07-23
+  location: Adelaide Convention Centre, Adelaide, South Australia, Australia
+  url: https://www.aied-conference.org/2027/
+  deadlines:
+  - kind: abstract
+    date: 2027-01-22
+    time: "23:59"
+    tz: AoE
+    label: Main track
+  - kind: submission
+    date: 2027-02-01
+    time: "23:59"
+    tz: AoE
+    label: Main track
+  - kind: notification
+    date: 2027-03-31
+    label: Main track
+  - kind: camera_ready
+    date: 2027-04-21
+    time: "23:59"
+    tz: AoE
+    label: Main track
 sources:
+- https://www.aied-conference.org/2027/
+- https://www.aied-conference.org/2027/important-dates
 - https://aied-conference.org/2026
 - https://aied-conference.org/2026/call-for-paper
 - https://aied-conference.org/2026/call-for-paper/important-dates
@@ -77,7 +103,7 @@ sources:
 - https://educationaldatamining.org/edm2027/
 - https://portal.core.edu.au/conf-ranks/?search=AIED&by=all&source=ICORE2026
 unverified:
-- AIED 2027 dates and deadlines; the EDM 2027 site says the 2027 Festival of Learning with AIED is in Adelaide, Australia, but no AIED 2027 site was found
+- AIED 2027 sub-track deadlines (Blue Sky, PIP, WideAIED, Late Breaking Results, Workshops/Tutorials, Doctoral Consortium, Interactive Events) not yet announced as of 2026-12-19
 - Acceptance rate
 - AIED 2025 (Palermo) details not checked on an official AIED page (2025 site unreachable)
-last_verified: 2026-10-11
+last_verified: 2026-12-19

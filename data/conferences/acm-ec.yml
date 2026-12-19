@@ -54,12 +54,28 @@ editions:
   - kind: notification
     date: 2026-05-18
     label: Final decisions
+- year: 2027
+  start: 2027-07-12
+  end: 2027-07-16
+  location: Northwestern University Pritzker School of Law, Chicago, IL, USA
+  url: https://ec27.sigecom.org/
+  deadlines:
+  - kind: submission
+    date: 2027-02-04
+    time: "23:59"
+    tz: AoE
+    label: Paper and two-page summary submission
+  - kind: notification
+    date: 2027-05-03
+    label: Final paper decisions
 sources:
+- https://ec27.sigecom.org/
+- https://ec27.sigecom.org/call-for-contributions-acm/papers/
 - https://ec26.sigecom.org/
 - https://ec26.sigecom.org/call-for-contributions-acm/papers/
 - https://www.sigecom.org/events.html
 - https://portal.core.edu.au/conf-ranks/?search=EC&by=all&source=ICORE2026
 - https://github.com/ccfddl/ccf-deadlines (CCF 2026 list mirror)
 unverified:
-- EC'27 dates, location and deadlines not yet announced (SIGecom events page lists up to EC'26 as of 2026-10-11)
-last_verified: 2026-10-11
+- EC'27 intermediate phase dates (Phase 0 screening/rebuttal/desk-reject, Phase 1 decisions, Phase 2 reviews/responses) listed as TBA as of 2026-12-19
+last_verified: 2026-12-19

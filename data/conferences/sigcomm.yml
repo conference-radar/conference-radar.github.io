@@ -58,9 +58,13 @@ editions:
 - year: 2027
   start: 2027-08-08
   end: 2027-08-12
-  location: Bangkok, Thailand
+  location: Queen Sirikit National Convention Center, Bangkok, Thailand
   url: https://conferences.sigcomm.org/sigcomm/2027/
-  deadlines: []
+  deadlines:
+  - kind: submission
+    date: 2027-02-02
+    tz: AoE
+    label: Main conference paper submission (hard deadline, no extensions)
 sources:
 - https://conferences.sigcomm.org/sigcomm/2026/
 - https://conferences.sigcomm.org/sigcomm/2026/cfp/
@@ -68,8 +72,10 @@ sources:
 - https://conferences.sigcomm.org/sigcomm/2026/accepted/
 - https://conferences.sigcomm.org/sigcomm/2026/program/papers/
 - https://conferences.sigcomm.org/sigcomm/2027/
+- https://conferences.sigcomm.org/sigcomm/2027/cfp/
+- https://conferences.sigcomm.org/sigcomm/2027/submission/
 - https://portal.core.edu.au/conf-ranks/?search=SIGCOMM&by=all&source=ICORE2026&sort=atitle&page=1
 unverified:
-- SIGCOMM 2027 submission deadlines (listed as TBA on the 2027 site)
+- SIGCOMM 2027 notification, revision and camera-ready dates not yet posted on the 2027 CFP/submission pages as of 2026-12-19
 - SIGCOMM 2026 submission count, so no official acceptance rate recorded
-last_verified: 2026-09-28
+last_verified: 2026-12-19

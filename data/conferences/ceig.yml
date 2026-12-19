@@ -15,7 +15,7 @@ typical:
   deadline_months: [2, 3]
   conference_months: [6]
 links:
-  website: https://www.eurographics.es/CEIG26/
+  website: https://www.eurographics.es/ceig27/
   dblp: https://dblp.org/db/conf/ceig/
 notes:
 - Main Spanish computer graphics and visualization conference, run by the Spanish Section of Eurographics (35th edition in 2026); foreign groups are welcome
@@ -77,7 +77,45 @@ editions:
     label: Short papers, posters and already published works
   - kind: camera_ready
     date: 2026-04-27
+- year: 2027
+  label: 36th CEIG
+  start: 2027-05-31
+  end: 2027-06-02
+  location: Madrid, Spain
+  url: https://www.eurographics.es/ceig27/
+  deadlines:
+  - kind: abstract
+    date: 2027-01-15
+    label: Full papers
+  - kind: submission
+    date: 2027-01-22
+    label: Full papers
+  - kind: notification
+    date: 2027-03-02
+    label: Full papers (and selection for C&G or GM)
+  - kind: other
+    date: 2027-03-16
+    label: Major reviews due for C&G-selected papers
+  - kind: camera_ready
+    date: 2027-03-27
+    label: Full papers and short papers final versions
+  - kind: abstract
+    date: 2027-03-03
+    label: Short papers
+  - kind: submission
+    date: 2027-03-10
+    label: Short papers
+  - kind: notification
+    date: 2027-03-24
+    label: Short papers
+  - kind: other
+    date: 2027-03-12
+    label: Posters and already published papers submission
+  - kind: other
+    date: 2027-03-26
+    label: Posters and already published papers notification
 sources:
+- https://www.eurographics.es/ceig27/
 - https://www.eurographics.es/CEIG26/
 - https://www.eurographics.es/CEIG26/assets/index-DrXBunrB.js (CEIG26 site content with important dates and submission rules)
 - https://www.eurographics.es/CEIG25/
@@ -85,7 +123,7 @@ sources:
 - https://portal.core.edu.au/conf-ranks/?search=CEIG&by=all&source=ICORE2026
 - https://raw.githubusercontent.com/WenyanLiu/CCFrank4dblp/master/data/ccfRankUrl.js (CCF list mirror)
 unverified:
-- CEIG 2027 host and dates not yet announced
+- CEIG 2027 venue address, registration fees, thesis award deadline and GM-selected major review date (tentative July 2027) still TBD on the official site as of 2026-12-19
 - CCF absence checked via the CCFrank4dblp mirror, not on ccf.org.cn directly
 - Acceptance rate and fees not recorded
-last_verified: 2026-10-17
+last_verified: 2026-12-19
