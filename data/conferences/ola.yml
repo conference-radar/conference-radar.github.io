@@ -48,6 +48,17 @@ editions:
 - year: 2027
   location: AGH University of Krakow, Krakow, Poland
   url: https://ola2027.sciencesconf.org/
+  deadlines:
+  - kind: other
+    date: 2026-11-20
+    label: Invited session proposals
+  - kind: submission
+    date: 2026-12-18
+  - kind: notification
+    date: 2027-01-23
+  - kind: camera_ready
+    date: 2027-03-06
+    label: Final version and early registration
 sources:
 - https://ola2026.sciencesconf.org/
 - https://ola2026.sciencesconf.org/page/customizable_page?lang=en
@@ -60,11 +71,14 @@ sources:
 - https://ola2025.sciencesconf.org/data/pages/Program_OLA_2038.htm
 - https://ola2024.sciencesconf.org/
 - https://ola2027.sciencesconf.org/
+- https://ola2027.sciencesconf.org/page/customizable_page_2?lang=en
 - https://ola2027.sciencesconf.org/page/customizable_page_4?lang=en
+- https://ola2027.sciencesconf.org/page/customizable_page_7?lang=en
 - https://link.springer.com/conference/ola
 - https://portal.core.edu.au/conf-ranks/?search=OLA&by=all&source=ICORE2026
 unverified:
-- OLA2027 dates still not on the official site as of 2026-12-11
+- OLA2027 conference start/end dates not yet shown on the fetched pages of ola2027.sciencesconf.org as of 2026-12-20
+- OLA2027 registration page (customizable_page_7) says early registration before March 14, 2027, which differs from March 6, 2027 on the submission page (customizable_page_2)
 - OLA2026 notification date not stated on the site
-- OLA2027 site names AGH University of Krakow as the venue but gives no conference or submission dates yet (its registration page repeats a March 14, 2027 author registration date that looks carried over from 2026)
-last_verified: 2026-12-11
+- Deadline time zone not stated on OLA2027 submission page
+last_verified: 2026-12-20

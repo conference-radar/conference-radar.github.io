@@ -25,7 +25,7 @@ notes:
 - Flagship conference of ISCB; CORE A (ICORE2026), CCF B (2026 list)
 - Proceedings track papers appear in an online-only open access (CC-BY) special issue of the journal Bioinformatics
   (Oxford University Press) about a month before the conference
-- "Publication fee: 700 USD per proceedings paper (2026)"
+- "Publication fee: 700 USD per proceedings paper (2026); 1052 USD (2027)"
 - Two review rounds with a possible major revision; no deadline extensions
 - Large meeting with many COSI tracks, abstract and poster tracks besides the proceedings track; hybrid attendance
   is offered
@@ -48,7 +48,59 @@ editions:
   end: 2027-07-22
   location: Bella Center Copenhagen, Copenhagen, Denmark
   url: https://www.iscb.org/ismbeccb2027/home
+  deadlines:
+  - kind: other
+    date: 2026-12-17
+    time: "23:59"
+    tz: AoE
+    label: Tutorial proposals (no extensions)
+  - kind: submission
+    date: 2027-01-14
+    time: "23:59"
+    tz: AoE
+    label: Proceedings track (no extensions)
+  - kind: other
+    date: 2027-01-26
+    label: Tutorial acceptance notification
+  - kind: notification
+    date: 2027-03-02
+    label: Proceedings conditional acceptance
+  - kind: other
+    date: 2027-03-18
+    time: "23:59"
+    tz: AoE
+    label: Revised proceedings papers (no extensions)
+  - kind: notification
+    date: 2027-03-30
+    label: Proceedings final acceptance
+  - kind: abstract
+    date: 2027-04-08
+    time: "23:59"
+    tz: AoE
+    label: Abstracts for talks and/or posters (no extensions)
+  - kind: other
+    date: 2027-04-29
+    time: "23:59"
+    tz: AoE
+    label: Tech track proposals (if capacity not reached)
+  - kind: notification
+    date: 2027-05-04
+    label: Abstract acceptance
+  - kind: other
+    date: 2027-05-06
+    label: Publication fee due for accepted proceedings papers
+  - kind: other
+    date: 2027-05-06
+    time: "23:59"
+    tz: AoE
+    label: Late-breaking poster submissions (no extensions)
+  - kind: other
+    date: 2027-06-10
+    label: Presenter registration deadline
 sources:
+- https://www.iscb.org/ismbeccb2027/home
+- https://www.iscb.org/ismbeccb2027/key-dates
+- https://www.iscb.org/ismbeccb2027/call-for-submissions/proceedings
 - https://www.iscb.org/ismb2026/home
 - https://www.iscb.org/ismb2026/call-for-submissions/proceedings
 - https://www.iscb.org/ismb2026/key-dates
@@ -56,6 +108,5 @@ sources:
 - https://portal.core.edu.au/conf-ranks/?search=ISMB&by=all&source=ICORE2026
 - https://github.com/ccfddl/ccf-deadlines (CCF 2026 list mirror)
 unverified:
-- ISMB/ECCB 2027 proceedings deadlines (https://www.iscb.org/ismbeccb2027/key-dates and call-for-submissions/proceedings load the key dates table dynamically via JS and could not be read on 2026-12-19; proceedings page lists $1052 USD publication fee due 2027-05-06)
 - Acceptance rate not stated on the official site
-last_verified: 2026-10-11
+last_verified: 2026-12-20

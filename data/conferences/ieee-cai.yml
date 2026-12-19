@@ -51,7 +51,58 @@ editions:
   end: 2027-12-02
   location: Singapore, Singapore
   url: https://cai.ieee.org/2027/
-  deadlines: []
+  status: confirmed
+  deadlines:
+  - kind: other
+    date: 2027-02-24
+    time: "23:59"
+    tz: AoE
+    label: Special-session proposal
+  - kind: other
+    date: 2027-02-24
+    time: "23:59"
+    tz: AoE
+    label: Tutorial proposal
+  - kind: other
+    date: 2027-03-19
+    time: "23:59"
+    tz: AoE
+    label: Special-session proposal acceptance
+  - kind: submission
+    date: 2027-03-31
+    time: "23:59"
+    tz: AoE
+    label: Paper submission
+  - kind: other
+    date: 2027-04-09
+    time: "23:59"
+    tz: AoE
+    label: Tutorial proposal acceptance
+  - kind: other
+    date: 2027-06-25
+    time: "23:59"
+    tz: AoE
+    label: Reviews available to authors
+  - kind: other
+    date: 2027-07-07
+    time: "23:59"
+    tz: AoE
+    label: Author rebuttal
+  - kind: notification
+    date: 2027-08-06
+    time: "23:59"
+    tz: AoE
+    label: Paper acceptance notification
+  - kind: camera_ready
+    date: 2027-08-11
+    time: "23:59"
+    tz: AoE
+    label: Final paper submission
+  - kind: other
+    date: 2027-08-25
+    time: "23:59"
+    tz: AoE
+    label: Author registration
 sources:
 - https://cai.ieee.org/2027/
 - https://cai.ieee.org/2027/author-information/important-dates/
@@ -64,7 +115,6 @@ sources:
 - https://web.archive.org/web/2024/https://ieeecai.org/2024/
 - https://portal.core.edu.au/conf-ranks/?search=CAI&by=all&source=ICORE2026&sort=atitle&page=1
 unverified:
-- CAI 2027 paper deadlines not yet published (official 2027 site is a save-the-date page as of 2026-12-11)
 - DBLP key not confirmed
 - Acceptance rate and 2026 fees not checked
-last_verified: 2026-12-11
+last_verified: 2026-12-20

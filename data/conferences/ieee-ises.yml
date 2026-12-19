@@ -14,7 +14,7 @@ typical:
   deadline_months: [8]
   conference_months: [12]
 links:
-  website: https://ieee-ises.github.io/
+  website: https://isesconf.github.io/iSES_2026_Website/
 notes:
 - Sponsored meeting of the IEEE Computer Society Technical Committee on VLSI (TCVLSI), a sister venue of ASAP,
   ISVLSI and ARITH; annual since 2015 (proceedings 2015 to 2024 linked from the official site)
@@ -48,7 +48,30 @@ editions:
   - kind: other
     date: 2025-11-05
     label: Author registration
+- year: 2026
+  label: 12th iSES, NIT Goa
+  start: 2026-12-15
+  end: 2026-12-17
+  location: Goa, India
+  url: https://isesconf.github.io/iSES_2026_Website/
+  deadlines:
+  - kind: submission
+    date: 2026-08-31
+    label: Hard deadline
+  - kind: notification
+    date: 2026-08-30
+    label: First round acceptance
+  - kind: notification
+    date: 2026-09-30
+    label: Second round acceptance
+  - kind: camera_ready
+    date: 2026-10-15
+  - kind: other
+    date: 2026-11-25
+    label: Accommodation request deadline
 sources:
+- https://isesconf.github.io/iSES_2026_Website/
+- https://isesconf.github.io/iSES_2026_Website/important-dates.html
 - https://ieee-ises.github.io/
 - https://ieee-ises.github.io/IEEE-iSES_2025_Website/index.html
 - https://ieee-ises.github.io/IEEE-iSES_2025_Website/important-dates.html
@@ -63,9 +86,8 @@ sources:
 - https://ieee-ises.github.io/IEEE-iSES_2020_Website/
 - https://portal.core.edu.au/conf-ranks/?search=iSES&by=all&source=ICORE2026&sort=atitle&page=1
 unverified:
-- 12th iSES (2026) dates, venue and deadlines; search results point to a 2026 website and CFP at
-  ises-ieee.github.io/IEEE-iSES_2026_Website, but it and the 2026 CFP PDF returned 404 on 2026-11-14, 2026-11-20, 2026-11-27, 2026-12-04 and 2026-12-11, and ieee-ises.github.io still redirects to the 2025
-  website; a search snippet of that CFP gives 15-17 December 2026 in Goa with submission 2026-06-06, not confirmed
+- 13th iSES (2027) not yet announced as of 2026-12-20; 2026 was hosted at isesconf.github.io/iSES_2026_Website/
+- On the 2026 important-dates page, First Round Acceptance (2026-08-30) precedes the Submission Hard Deadline (2026-08-31), likely reflecting an extension
 - Original 2025 submission deadline before the extensions
 - Not listed on the CORE portal (ICORE2026)
-last_verified: 2026-12-11
+last_verified: 2026-12-20

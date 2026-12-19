@@ -60,7 +60,23 @@ editions:
     time: "23:59"
     tz: CEST
     label: Early registration
+- year: 2027
+  label: 28th IPCO
+  start: 2027-06-15
+  end: 2027-06-17
+  location: Columbia University, New York City, USA
+  url: https://ieor.columbia.edu/ipco2027
+  deadlines:
+  - kind: submission
+    date: 2026-11-10
+    tz: AoE
+    label: Extended abstract
+  - kind: notification
+    date: 2027-01-31
 sources:
+- https://ieor.columbia.edu/ipco2027
+- https://ieor.columbia.edu/ipco2027/ipco-2027-call-papers
+- https://ieor.columbia.edu/ipco2027/ipco-2027-call-posters
 - https://events.math.unipd.it/ipco2026/
 - https://events.math.unipd.it/ipco2026/call-for-papers.html
 - https://events.math.unipd.it/ipco2026/proceedings.html
@@ -71,6 +87,6 @@ sources:
 - https://link.springer.com/conference/ipco
 - https://portal.core.edu.au/conf-ranks/?search=IPCO&by=all&source=ICORE2026
 - https://www.ccf.org.cn/Academic_Evaluation/TCS/
-last_verified: 2026-12-11
+last_verified: 2026-12-20
 unverified:
-- IPCO 2027 (28th) announced for New York, USA, but official pages were blocked by WAF/CAPTCHA on 2026-12-19 (https://www.mathopt.org/confs/ipco and https://ieor.columbia.edu/ipco-2027 returned captcha_or_waf/403; ipco2027.org and ipco2027.columbia.edu did not resolve)
+- IPCO 2027 summer school is June 13-14, 2027; poster deadlines and camera-ready/time of day not yet stated on the official page (verified via Windows PC Chrome on 2026-12-20)

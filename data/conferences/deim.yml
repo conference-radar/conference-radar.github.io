@@ -57,14 +57,47 @@ editions:
   - kind: other
     date: 2026-03-18
     label: Final paper
+- year: 2027
+  label: DEIM2027 (19th forum, 25th DBSJ annual meeting)
+  start: 2027-02-26
+  end: 2027-03-03
+  location: Kumamoto, Japan (onsite Mar 1-3, Kumamoto Castle Hall) and Online (Feb 26-27)
+  url: https://pub.confit.atlas.jp/ja/event/deim2027
+  deadlines:
+  - kind: abstract
+    date: 2026-12-16
+    time: "23:59"
+    tz: JST
+    label: Paper registration
+  - kind: submission
+    date: 2027-01-08
+    time: "23:59"
+    tz: JST
+    label: First draft
+  - kind: camera_ready
+    date: 2027-02-10
+    time: "23:59"
+    tz: JST
+    label: Proceedings version
+  - kind: other
+    date: 2027-02-10
+    time: "23:59"
+    label: Submission fee payment (11,000 JPY)
+  - kind: other
+    date: 2027-03-17
+    time: "23:59"
+    tz: JST
+    label: Final paper
 sources:
+- https://pub.confit.atlas.jp/ja/event/deim2027
+- https://pub.confit.atlas.jp/ja/event/deim2027/content/callforpaper
 - https://dbsj.org/events/host/deim2026/
 - https://dbsj.org/events/host/deim2025/
 - https://dbsj.org/events/host/deim2024/
 - https://portal.core.edu.au/conf-ranks/?search=DEIM&by=all&source=ICORE2026&sort=atitle&page=1
 unverified:
 - DEIM2025 submission deadlines (Confit site returns 403 to automated access)
-- DEIM2027 pages returned HTTP 429 (https://dbsj.org/events/host/deim2027/) and HTTP 202 JS-only (https://pub.confit.atlas.jp/ja/event/deim2027) on 2026-12-19; https://dbsj.org/events/host/ does not list DEIM2027 yet; dates and deadlines require a browser check
+- DEIM2027 travel day is 2027-02-28 (no events held); submission fee payment deadline does not explicitly print JST next to 23:59 (site assumes JST for domestic Japan events); verified via Windows PC Chrome on 2026-12-20
 - Registration fees
 - Whether English-language presentations are accepted
-last_verified: 2026-12-11
+last_verified: 2026-12-20

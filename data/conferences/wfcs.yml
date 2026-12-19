@@ -17,7 +17,7 @@ typical:
   deadline_months: [1, 2]
   conference_months: [4]
 links:
-  website: https://www.hs-offenburg.de/wfcs2026/en/welcome
+  website: https://wfcs2027.ieee-ies.org/
 notes:
 - Supported by the IEEE Industrial Electronics Society and led by the IEEE-IES Technical Committee on Factory Automation
 - Describes itself as the only IEEE conference dedicated to communication for industrial automation (TSN, industrial wireless, 5G/6G, OPC UA, IIoT)
@@ -53,12 +53,49 @@ editions:
   - kind: camera_ready
     date: 2026-03-29
     label: Work in progress and demos
+- year: 2027
+  start: 2027-04-20
+  end: 2027-04-23
+  location: Bilbao, Spain
+  url: https://wfcs2027.ieee-ies.org/
+  deadlines:
+  - kind: other
+    date: 2026-11-16
+    label: Special session proposals
+  - kind: submission
+    date: 2027-01-11
+    label: Regular and special session papers
+  - kind: other
+    date: 2027-01-29
+    label: Tutorial proposals
+  - kind: notification
+    date: 2027-02-22
+    label: Regular and special session papers
+  - kind: camera_ready
+    date: 2027-03-03
+    label: Regular and special session papers
+  - kind: submission
+    date: 2027-02-22
+    label: Work in progress and demos
+  - kind: notification
+    date: 2027-03-18
+    label: Work in progress and demos
+  - kind: camera_ready
+    date: 2027-04-02
+    label: Work in progress and demos
+  - kind: other
+    date: 2027-03-19
+    label: Early bird registration
+  - kind: other
+    date: 2027-04-09
+    label: Standard registration
 sources:
+- https://wfcs2027.ieee-ies.org/
+- https://wfcs2027.ieee-ies.org/calls_and_dates/index.html
 - https://www.hs-offenburg.de/wfcs2026/en/welcome
 - https://www.hs-offenburg.de/fileadmin/Forschung/institute/ivesk/wfcs2026/WFCS2026_CFP_v9.pdf
 - https://portal.core.edu.au/conf-ranks/?search=WFCS&by=all&source=ICORE2026&sort=atitle&page=1
 unverified:
-- WFCS 2027 location and dates not found as of 2026-10-17
 - Region and annual frequency are based on recent editions, not checked against official pages of each edition
 - CCF rank checked via the CCFrank4dblp mirror of the CCF list, not on ccf.org.cn directly
-last_verified: 2026-10-17
+last_verified: 2026-12-20

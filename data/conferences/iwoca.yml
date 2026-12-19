@@ -52,7 +52,34 @@ editions:
     date: 2026-04-06
     time: "23:59"
     tz: AoE
+- year: 2027
+  label: 38th IWOCA, Charles University
+  start: 2027-06-21
+  end: 2027-06-25
+  location: Prague, Czechia
+  url: https://kam.mff.cuni.cz/conferences/iwoca27/
+  deadlines:
+  - kind: abstract
+    date: 2027-02-08
+    time: "23:59"
+    tz: AoE
+  - kind: submission
+    date: 2027-02-15
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-04-12
+  - kind: camera_ready
+    date: 2027-04-22
+  - kind: other
+    date: 2027-04-26
+    label: Early registration
+  - kind: other
+    date: 2027-06-15
+    label: Late registration
 sources:
+- https://kam.mff.cuni.cz/conferences/iwoca27/
+- https://kam.mff.cuni.cz/conferences/iwoca27/cfp.html
 - https://iwoca2026.limos.fr/
 - https://iwoca2026.limos.fr/cfp.php
 - https://tomasz-radzik.github.io/IWOCA/
@@ -62,8 +89,7 @@ sources:
 - https://link.springer.com/book/10.1007/978-3-032-27732-9
 - https://portal.core.edu.au/conf-ranks/?search=IWOCA&by=all&source=ICORE2026
 - https://raw.githubusercontent.com/WenyanLiu/CCFrank4dblp/master/data/ccfRankUrl.js (CCF list mirror)
-last_verified: 2026-10-17
+last_verified: 2026-12-20
 unverified:
-- IWOCA 2027 not announced on the official IWOCA pages as of 2026-10-17
 - Not found in the CCF 2026 list via the CCFrank4dblp mirror (ccf.org.cn not checked directly)
 - Fees not recorded

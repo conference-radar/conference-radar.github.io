@@ -14,11 +14,12 @@ proceedings: IEEE Xplore; selected papers extended in ECTI Transactions on Compu
 archival: true
 rank:
   core: Unranked
+fee: 14,000 THB (non-member early) / 15,500 THB (late), 12,600 THB (IEEE/student early) / 14,000 THB (late), 7,000 THB (participant) (2027)
 typical:
   deadline_months: [1, 3, 4]
   conference_months: [6, 11]
 links:
-  website: https://jcsse2026.org/
+  website: https://jcsse2027.mfu.ac.th/
 notes:
 - Long-running Thai international computer science and software engineering conference (23rd edition in 2026); host
   rotates (2023 Phitsanulok, 2024 Phuket, 2025 Chiang Mai, 2026 KMUTT Bangkok)
@@ -61,7 +62,38 @@ editions:
   - kind: other
     date: 2026-05-17
     label: Author registration (early bird until 2026-05-10)
+- year: 2027
+  label: 24th JCSSE
+  start: 2027-06-16
+  end: 2027-06-18
+  location: Chiang Rai, Thailand
+  url: https://jcsse2027.mfu.ac.th/
+  deadlines:
+  - kind: submission
+    date: 2026-11-27
+    label: Round 1 paper submission
+  - kind: other
+    date: 2026-12-18
+    label: Special session and tutorial proposals (extended from 2026-11-27)
+  - kind: notification
+    date: 2027-01-15
+    label: Round 1 notification
+  - kind: submission
+    date: 2027-01-22
+    label: Round 2 paper submission
+  - kind: notification
+    date: 2027-03-05
+    label: Round 2 notification
+  - kind: other
+    date: 2027-04-23
+    label: Early registration
+  - kind: camera_ready
+    date: 2027-05-07
+    label: Final manuscript submission
 sources:
+- https://jcsse2027.mfu.ac.th/
+- https://jcsse2027.mfu.ac.th/regular-paper-submission/
+- https://jcsse2027.mfu.ac.th/registration-information/
 - https://jcsse2026.org/
 - https://api.crossref.org/works/10.1109/jcsse67377.2025
 - https://api.crossref.org/works/10.1109/jcsse68839.2026
@@ -69,7 +101,6 @@ sources:
 - https://doi.org/10.1109/jcsse58229.2023.10202073
 - https://portal.core.edu.au/conf-ranks/?search=JCSSE&by=all&source=all
 unverified:
-- JCSSE 2027 host and dates not found
-- Registration fees and acceptance rate
+- Acceptance rate
 - DBLP key (DBLP blocks automated access)
-last_verified: 2026-09-28
+last_verified: 2026-12-20

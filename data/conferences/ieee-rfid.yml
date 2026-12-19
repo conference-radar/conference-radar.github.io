@@ -15,7 +15,7 @@ typical:
   deadline_months: [1]
   conference_months: [6]
 links:
-  website: https://2026.ieee-rfid.org/
+  website: https://2027.ieee-rfid.org/
 notes:
 - Main conference of the IEEE Council on RFID; 20th edition in 2026
 - "Two paper options: regular 4 to 6 page papers in the proceedings on IEEE Xplore, or journal papers reviewed by the
@@ -66,11 +66,43 @@ editions:
     time: "23:59"
     tz: AoE
     label: Poster submission (extended from 2026-04-06)
+- year: 2027
+  start: 2027-06-14
+  end: 2027-06-17
+  location: Memphis, Tennessee, USA
+  url: https://2027.ieee-rfid.org/
+  deadlines:
+  - kind: other
+    date: 2026-11-10
+    label: Special session proposals
+  - kind: other
+    date: 2026-12-10
+    label: Workshop proposals
+  - kind: submission
+    date: 2026-12-21
+    label: Papers (option B, JRFID)
+  - kind: submission
+    date: 2027-01-14
+    label: Papers (option A)
+  - kind: notification
+    date: 2027-03-30
+    label: Papers (option A)
+  - kind: other
+    date: 2027-04-08
+    label: Poster submission
+  - kind: notification
+    date: 2027-04-20
+    label: Posters
+  - kind: camera_ready
+    date: 2027-05-05
+    label: Final papers (option A) and final abstracts (option B)
 sources:
+- https://2027.ieee-rfid.org/
+- https://2027.ieee-rfid.org/authors/
 - https://2026.ieee-rfid.org/
 - https://2026.ieee-rfid.org/call-for-papers/
 - https://portal.core.edu.au/conf-ranks/?search=RFID&by=all&source=ICORE2026
 unverified:
-- IEEE RFID 2027 dates and location not found as of 2026-10-11
+- IEEE RFID 2027 deadline time zone not stated on the 2027 site (2026 used 23:59 AoE)
 - Acceptance rate
-last_verified: 2026-10-11
+last_verified: 2026-12-20

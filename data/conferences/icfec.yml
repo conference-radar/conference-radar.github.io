@@ -17,7 +17,7 @@ typical:
   deadline_months: [1]
   conference_months: [5]
 links:
-  website: https://icfec2026.hanyang.ac.kr/
+  website: https://fcrlab.unime.it/icfec2027/
   dblp: https://dblp.org/db/conf/icfec/index.html
 notes:
 - Held in conjunction with IEEE/ACM CCGrid every year, so it follows CCGrid around the world; registration and venue are shared
@@ -41,11 +41,33 @@ editions:
     date: 2026-02-23
   - kind: camera_ready
     date: 2026-03-15
+- year: 2027
+  label: 11th ICFEC
+  start: 2027-05-24
+  end: 2027-05-27
+  location: Dallas-Fort Worth, Texas, USA (with CCGrid 2027)
+  url: https://fcrlab.unime.it/icfec2027/
+  deadlines:
+  - kind: submission
+    date: 2026-12-20
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-01-20
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-03-16
+    time: "23:59"
+    tz: AoE
 sources:
+- https://fcrlab.unime.it/icfec2027/
+- https://fcrlab.unime.it/icfec2027/files/icfec2027-cfp.pdf
+- https://fcrlab.unime.it/icfec2027/data/site.js
+- https://hpcclab.org/ccgrid27/
 - https://icfec2026.hanyang.ac.kr/
 - https://icfec2026.hanyang.ac.kr/pdf/CFP-ICFEC2026.pdf
 - https://portal.core.edu.au/conf-ranks/?search=ICFEC&by=all&source=ICORE2026
-last_verified: 2026-12-11
+last_verified: 2026-12-20
 unverified:
-- ICFEC 2027 dates and location not announced (expected with CCGrid 2027)
 - Earlier edition locations not checked on official pages

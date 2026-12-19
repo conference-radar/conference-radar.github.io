@@ -20,7 +20,7 @@ typical:
   deadline_months: [1, 2]
   conference_months: [6, 7, 8]
 links:
-  website: https://ijtcs-faw.github.io/2025/
+  website: https://ijtcs-faw2026.github.io/IJTCS-FAW2026/
 notes:
 - Joint conference of IJTCS (started 2020) and FAW, Frontiers of Algorithmics Workshop (started 2007); joint since 2021
 - Three tracks in 2025, algorithms and complexity (the FAW track), blockchain and multi-agent systems, and algorithmic game theory and ML theory
@@ -46,13 +46,40 @@ editions:
   - kind: camera_ready
     date: 2025-04-20
     label: Full version
+- year: 2026
+  label: 7th IJTCS and 20th FAW
+  start: 2026-11-07
+  end: 2026-11-10
+  location: Renmin University of China, Beijing, China
+  url: https://ijtcs-faw2026.github.io/IJTCS-FAW2026/
+  deadlines:
+  - kind: submission
+    date: 2026-09-07
+    tz: AoE
+    label: Extended
+  - kind: submission
+    date: 2026-09-15
+    tz: AoE
+    label: WINE and ISAAC fast track
+  - kind: notification
+    date: 2026-09-30
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-10-20
+    time: "00:00"
+    tz: UTC+8
+  - kind: other
+    date: 2026-10-29
+    label: Poster submission
 sources:
+- https://ijtcs-faw2026.github.io/IJTCS-FAW2026/
+- https://ijtcs-faw2026.github.io/IJTCS-FAW2026/cfp.html
 - https://ijtcs-faw.github.io/2025/
 - https://link.springer.com/book/10.1007/978-981-96-8312-3
 - https://link.springer.com/conference/faw
 - https://portal.core.edu.au/conf-ranks/?search=FAW&by=all&source=ICORE2026
 - https://github.com/ccfddl/ccf-deadlines (CCF 2026 list PDF)
 unverified:
-- No 2026 or 2027 edition found as of 2026-12-11; ijtcs-faw.github.io/2026/ and /2027/ return 404
+- No 2027 edition found as of 2026-12-20; 2026 was hosted at ijtcs-faw2026.github.io/IJTCS-FAW2026/ (not ijtcs-faw.github.io/2026/)
 - CCF rank checked in the CCF 2026 list PDF mirrored by ccfddl (ccf.org.cn blocks automated access)
-last_verified: 2026-12-11
+last_verified: 2026-12-20

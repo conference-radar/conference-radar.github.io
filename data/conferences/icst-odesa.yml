@@ -15,7 +15,7 @@ typical:
   deadline_months: [6]
   conference_months: [9]
 links:
-  website: https://icst-conf.com/main-eng.html
+  website: https://icst-conf.com/
 notes:
 - Ukrainian international scientific and practical conference held every September at Odesa Polytechnic National University; not the IEEE ICST software testing conference
 - Three sections, information control systems (including data security and cryptography), intelligent systems and data analysis, modeling and software engineering
@@ -40,11 +40,31 @@ editions:
     label: Pre-acceptance and reviewer comments
   - kind: notification
     date: 2025-08-30
+- year: 2026
+  label: 14th ICST
+  start: 2026-09-22
+  end: 2026-09-24
+  location: Odesa Polytechnic National University, Odesa, Ukraine
+  url: https://icst-conf.com/
+  deadlines:
+  - kind: other
+    date: 2026-07-15
+    label: Application
+  - kind: submission
+    date: 2026-07-15
+  - kind: other
+    date: 2026-08-30
+    label: Pre-acceptance and reviewer comments
+  - kind: notification
+    date: 2026-09-10
 sources:
+- https://icst-conf.com/
 - https://icst-conf.com/main-eng.html
+- https://easychair.org/cfp/adtismddc2026
 - https://ceur-ws.org/Vol-4048/
 - https://ceur-ws.org/Vol-3790/
 - https://portal.core.edu.au/conf-ranks/?search=ICST&by=all&source=ICORE2026
-last_verified: 2026-12-11
+last_verified: 2026-12-20
 unverified:
-- ICST 2026 not announced on the official site as of 2026-12-11 (the page still shows the 2025 edition)
+- The 2026 dates on icst-conf.com are listed for the co-located ADT-ISMDDC workshop within 14th ICST-Odesa-2026; EasyChair (adtismddc2026) shows an earlier 2026-06-30 submission deadline, while main-eng.html still shows 2025
+- ICST 2027 not announced as of 2026-12-20

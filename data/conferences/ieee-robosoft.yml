@@ -16,7 +16,7 @@ typical:
   deadline_months: [10]
   conference_months: [4]
 links:
-  website: https://www.robosoft2026.org/
+  website: https://robosoft27.com/
 notes:
 - Fully sponsored by the IEEE Robotics and Automation Society; the main venue for soft robotics
 - Contributed papers are published in the proceedings and on IEEE Xplore; extended abstracts are presented but not published
@@ -49,14 +49,43 @@ editions:
     time: "23:59"
     tz: PST
     label: Extended abstracts (not published)
+- year: 2027
+  start: 2027-04-05
+  end: 2027-04-09
+  location: Brisbane, Australia
+  url: https://robosoft27.com/
+  deadlines:
+  - kind: submission
+    date: 2026-10-31
+    label: Contributed papers (23:59 PT, extended from 2026-10-15)
+  - kind: other
+    date: 2026-11-06
+    label: Workshop and tutorial proposals
+  - kind: other
+    date: 2026-12-31
+    label: Journal transfer deadline (RA-L, RAM, T-RO, T-RL, T-MRB, T-MECH)
+  - kind: other
+    date: 2027-01-18
+    label: Competition applications
+  - kind: notification
+    date: 2027-01-30
+    label: Contributed papers
+  - kind: other
+    date: 2027-01-31
+    label: T-SRO journal transfer deadline
+  - kind: other
+    date: 2027-02-15
+    label: Extended abstracts (not published, 23:59 PT, extended from 2027-01-15)
 sources:
+- https://robosoft27.com/
+- https://robosoft27.com/call-for-papers/
 - https://www.robosoft2026.org/
 - https://www.robosoft2026.org/calls/call-for-papers/
 - https://www.robosoft2025.org/
 - https://portal.core.edu.au/conf-ranks/?search=RoboSoft&by=all&source=ICORE2026
 unverified:
-- RoboSoft 2027 not announced on an official page as of 2026-12-11 (robosoft2026.org mentions no 2027 edition)
+- RoboSoft 2027 camera-ready deadline and notification dates for extended abstracts, workshops and competitions not yet announced as of 2026-12-20
 - Region set from past editions not confirmed on an official history page
 - CCF 2026 list not checked directly; rank.ccf left out
 - dblp page could not be opened (bot check), so no dblp link
-last_verified: 2026-12-11
+last_verified: 2026-12-20

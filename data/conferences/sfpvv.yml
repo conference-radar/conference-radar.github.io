@@ -16,7 +16,7 @@ typical:
   deadline_months: [9]
   conference_months: [11, 12]
 links:
-  website: https://sfpvv2025.world/
+  website: https://sfpvv2026.github.io/
 notes:
 - Symposium on formal, testing-based and AI approaches to software fault prevention, verification and validation
 - Steering committee chaired by Shaoying Liu (East China Normal University); supported by ECNU and Hiroshima University
@@ -44,13 +44,35 @@ editions:
   - kind: notification
     date: 2025-10-08
     label: Presentation track
+- year: 2026
+  start: 2026-11-30
+  end: 2026-12-01
+  location: Center for Information Technology, Ehime University, Matsuyama, Ehime, Japan
+  url: https://sfpvv2026.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-09-22
+    label: Regular papers (extended from 2026-09-01)
+  - kind: notification
+    date: 2026-10-20
+    label: Regular papers (updated from 2026-09-29)
+  - kind: camera_ready
+    date: 2026-11-08
+    label: Regular papers (updated from 2026-10-20)
+  - kind: submission
+    date: 2026-10-06
+    label: Presentation track (extended from 2026-09-15)
+  - kind: notification
+    date: 2026-10-20
+    label: Presentation track (updated from 2026-10-08)
 sources:
+- https://sfpvv2026.github.io/
 - https://sfpvv2025.world/
 - https://link.springer.com/book/10.1007/978-981-96-1621-3
 - https://link.springer.com/book/10.1007/978-981-95-6032-5
 - https://portal.core.edu.au/conf-ranks/?search=SFPVV&by=all&source=ICORE2026
-last_verified: 2026-12-11
+last_verified: 2026-12-20
 unverified:
-- SFPVV 2026 edition not found (sfpvv2026.world does not resolve, checked 2026-12-11); check whether the series continues
+- SFPVV 2027 edition not yet announced as of 2026-12-20
 - 2024 edition location (possibly Hiroshima, alongside ICFEM 2024), LNCS volume numbers and acceptance counts not confirmed on an official page
 - CCF list not checked on ccf.org.cn directly; SFPVV is not known to be on it
