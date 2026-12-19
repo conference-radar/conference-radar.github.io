@@ -68,9 +68,23 @@ editions:
   - kind: camera_ready
     date: 2027-03-20
     label: Research papers
+  - kind: other
+    date: 2027-03-15
+    tz: AoE
+    label: Workshop papers
+  - kind: other
+    date: 2027-04-10
+    tz: AoE
+    label: Workshop papers notification
+  - kind: other
+    date: 2027-04-15
+    tz: AoE
+    label: Workshop author registration
 sources:
 - https://www.svcc-svcsi.org/
 - https://www.svcc-svcsi.org/callforpaper
+- https://www.svcc-svcsi.org/posters
+- https://www.svcc-svcsi.org/workshoppapers
 - https://www.svcc-svcsi.org/pastconferences
 - https://www.svcc-svcsi.org/_files/ugd/fbc193_d663f920aac149779e88c6701152c2b5.pdf
 - https://www.svcc-svcsi.org/_files/ugd/07396a_75b6a1893af24b89aa2f8eeef1f3218d.pdf
@@ -87,4 +101,5 @@ unverified:
 - Region kept as north-america although only 2023, 2025 and 2026 of the last six editions were held in person in the USA
   (2021 and 2022 virtual, 2024 in Korea)
 - Acceptance rate and fees not published yet for 2027
-last_verified: 2026-10-17
+- Workshop papers page lists conference dates as Jun 17-19, 2027, whereas the homepage, research CFP and posters page list June 21-23, 2027 (checked 2026-12-19)
+last_verified: 2026-12-19

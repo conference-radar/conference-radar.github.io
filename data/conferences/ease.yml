@@ -61,9 +61,11 @@ editions:
     label: Workshop proposals
   - kind: abstract
     date: 2027-01-15
+    tz: AoE
     label: Research papers
   - kind: submission
     date: 2027-01-22
+    tz: AoE
     label: Research papers
   - kind: abstract
     date: 2027-02-22
@@ -79,6 +81,7 @@ editions:
     label: Doctoral symposium
   - kind: notification
     date: 2027-03-12
+    tz: AoE
     label: Research papers
   - kind: submission
     date: 2027-03-16
@@ -88,11 +91,12 @@ sources:
 - https://conf.researchr.org/track/ease-2026/ease-2026-research-papers
 - https://conf.researchr.org/home/ease-2027
 - https://conf.researchr.org/dates/ease-2027
+- https://conf.researchr.org/track/ease-2027/ease-2027-papers
 - https://conf.researchr.org/series/ease
 - https://portal.core.edu.au/conf-ranks/?search=EASE&by=all&source=ICORE2026&sort=atitle&page=1
 - https://github.com/ccfddl/ccf-deadlines (CCF 2026 list mirror)
 unverified:
 - CCF rank checked via the ccfddl mirror of the CCF 2026 list, not on ccf.org.cn directly (site behind a captcha)
-- EASE 2027 dates page does not state a time zone (EASE 2026 used AoE)
+- EASE 2027 Research papers track states AoE; other tracks' time zones not checked on the track pages
 - Recent acceptance rate not found on an official page
-last_verified: 2026-10-11
+last_verified: 2026-12-19

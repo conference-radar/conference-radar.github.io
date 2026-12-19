@@ -57,10 +57,11 @@ editions:
     tz: AoE
     label: Paper proposals (800 words, extended)
   - kind: notification
-    date: 2026-12-04
-    label: Paper proposals
+    date: 2026-12-07
+    label: Paper proposals (new date)
   - kind: submission
     date: 2027-01-15
+    tz: AoE
     label: Poster proposals
   - kind: camera_ready
     date: 2027-01-29
@@ -69,6 +70,10 @@ editions:
   - kind: other
     date: 2027-02-12
     label: Author registration (papers)
+  - kind: submission
+    date: 2027-04-02
+    tz: AoE
+    label: Late Breaking Work paper proposals
 sources:
 - https://2027.hci.international/
 - https://2027.hci.international/deadlines.html
@@ -84,4 +89,4 @@ unverified:
 - Acceptance rate and registration fee not checked
 - organizer_country set to international (founder in the USA, general chair in Greece, 22 international boards)
 - Absence from the CCF list checked via a mirror of the CCF list (CCFrank4dblp), not on ccf.org.cn directly (site behind a captcha)
-last_verified: 2026-10-17
+last_verified: 2026-12-19

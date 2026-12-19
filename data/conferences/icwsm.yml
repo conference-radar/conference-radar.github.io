@@ -99,7 +99,24 @@ editions:
     date: 2027-01-15
     time: '23:59'
     tz: AoE
-    label: Round 3 full papers, posters, demos, datasets, workshop and tutorial proposals
+    label: Round 3 full papers, posters, demos, datasets
+  - kind: other
+    date: 2027-01-22
+    time: '23:59'
+    tz: AoE
+    label: Workshop proposals
+  - kind: other
+    date: 2027-01-22
+    time: '23:59'
+    tz: AoE
+    label: Tutorial proposals
+  - kind: notification
+    date: 2027-02-02
+    tz: AoE
+    label: Workshop proposals
+  - kind: notification
+    date: 2027-02-12
+    label: Tutorial proposals
   - kind: notification
     date: 2027-03-15
     label: Round 3
@@ -117,4 +134,4 @@ unverified:
 - ICWSM 2027 conference dates (site says Edinburgh, dates not announced yet)
 - CCF rank checked via the ccfddl mirror of the CCF 2026 list, not on ccf.org.cn directly
 - ICWSM 2026 notification dates have no time zone on the site
-last_verified: 2026-10-04
+last_verified: 2026-12-19

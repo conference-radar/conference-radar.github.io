@@ -25,28 +25,39 @@ notes:
 - 2025 was the 29th edition (Pisa, Italy), 2026 the 30th (University of the Bundeswehr Munich), 2027 the 31st (CTTC, Castelldefels)
 editions:
 - year: 2027
-  start: 2027-05-25
-  end: 2027-05-28
-  location: Castelldefels (Barcelona), Spain
+  start: 2027-05-18
+  end: 2027-05-21
+  location: Barcelona, Spain (Hotel SB Icaria)
   url: https://ondm2027.cttc.es/
   deadlines:
   - kind: other
     date: 2026-11-27
     tz: AoE
     label: Workshop and special session proposals
+  - kind: other
+    date: 2027-01-15
+    tz: AoE
+    label: Workshop and special session notification
   - kind: submission
     date: 2027-01-18
     tz: AoE
     label: Regular papers
   - kind: other
-    date: 2027-03-12
+    date: 2027-02-26
     tz: AoE
     label: Demo papers
+  - kind: other
+    date: 2027-03-12
+    label: Demo papers notification
   - kind: notification
-    date: 2027-04-05
+    date: 2027-03-18
     label: Regular papers
+  - kind: other
+    date: 2027-03-26
+    tz: AoE
+    label: Demo papers camera-ready
   - kind: camera_ready
-    date: 2027-04-19
+    date: 2027-04-01
     tz: AoE
     label: Regular papers
 - year: 2026
@@ -74,6 +85,7 @@ editions:
 sources:
 - https://ondm2027.cttc.es/
 - https://ondm2027.cttc.es/authors/call-for-papers.html
+- https://ondm2027.cttc.es/authors/registration.html
 - https://www.unibw.de/home/veranstaltungen/zentrale-termine/30th-international-conference-on-optical-network-design-and-modelling-ondm-2026-2
 - http://ondm2025.santannapisa.it/
 - http://ondm2025.santannapisa.it/assets/ONDM2025_CFP_final.pdf
@@ -81,4 +93,4 @@ sources:
 unverified:
 - ONDM 2026 paper deadlines (official 2026 site not reachable; dates from the host university page)
 - Hosting countries of editions before 2025 (region europe based on the 2025, 2026 and 2027 hosts)
-last_verified: 2026-10-11
+last_verified: 2026-12-19

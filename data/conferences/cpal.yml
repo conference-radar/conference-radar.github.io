@@ -37,10 +37,10 @@ editions:
   url: https://cpal.cc/
   deadlines:
   - kind: submission
-    date: 2026-12-12
+    date: 2026-12-17
     time: "23:59"
     tz: AoE
-    label: Proceedings track (earlier listed as 2026-11-25, then 2026-12-05)
+    label: Proceedings track (extended from 2026-11-25, 2026-12-05 and 2026-12-12)
   - kind: other
     date: 2026-12-15
     time: "23:59"
@@ -59,8 +59,12 @@ editions:
   - kind: other
     date: 2027-01-11
     label: Proceedings track author rebuttal (Jan 11 to 17)
+  - kind: other
+    date: 2027-01-22
+    label: Author-reviewer discussion ends (Jan 18 to 22)
   - kind: notification
     date: 2027-02-01
+    label: Proceedings track and Recent Spotlight track
   - kind: camera_ready
     date: 2027-02-12
     label: Proceedings track
@@ -75,5 +79,5 @@ sources:
 - https://proceedings.mlr.press/v328/
 - https://portal.core.edu.au/conf-ranks/?search=CPAL&by=all&source=ICORE2026
 unverified:
-- CPAL 2027 earlier listed an abstract deadline (2026-11-13) and a paper deadline (2026-11-25), later 2026-12-05; as of 2026-12-04 the official deadlines page lists 2026-12-12 and does not call it an extension
-last_verified: 2026-12-11
+- CPAL 2027 earlier listed an abstract deadline (2026-11-13) and a paper deadline (2026-11-25), later 2026-12-05 and 2026-12-12; on 2026-12-13 the official site announced an extension to 2026-12-17 23:59 AoE
+last_verified: 2026-12-19
