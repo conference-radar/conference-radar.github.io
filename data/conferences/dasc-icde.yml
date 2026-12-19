@@ -15,7 +15,7 @@ typical:
   deadline_months: [1, 2]
   conference_months: [5]
 links:
-  website: https://dasc2026.wordpress.com/
+  website: https://dasc2027.wordpress.com/
 notes:
 - Workshop on data management, analytics and AI for smart cities (IoT data, stream processing, digital twins, applications)
 - Not to be confused with IEEE DASC (Dependable, Autonomic and Secure Computing) or the AIAA/IEEE Digital Avionics Systems Conference
@@ -46,7 +46,28 @@ editions:
   - kind: camera_ready
     date: 2026-03-18
     label: Moved from March 9
+- year: 2027
+  label: 8th edition, with ICDE 2027
+  start: 2027-05-17
+  end: 2027-05-17
+  location: Copenhagen, Denmark (with ICDE 2027)
+  url: https://dasc2027.wordpress.com/
+  deadlines:
+  - kind: submission
+    date: 2027-01-18
+    time: "23:59"
+    tz: CEST
+  - kind: notification
+    date: 2027-02-16
+    time: "23:59"
+    tz: CEST
+  - kind: camera_ready
+    date: 2027-03-09
 sources:
+- https://dasc2027.wordpress.com/
+- https://dasc2027.wordpress.com/call-for-papers-2/
+- https://dasc2027.wordpress.com/organizers/
+- https://icde2027.github.io/workshops.html
 - https://dasc2026.wordpress.com/
 - https://dasc2026.wordpress.com/call-for-papers/
 - https://dasc2026.wordpress.com/program/
@@ -60,5 +81,5 @@ unverified:
 - The call states deadlines in CEST although CET applied in January and February
 - The workshop page does not itself name the proceedings; taken from the ICDE 2026 call for workshops, and inclusion in IEEE Xplore was not confirmed
 - Venues of editions 1 to 5 not checked; region set from the 2025 and 2026 editions
-- No 2027 edition announced as of November 2026
-last_verified: 2026-11-07
+- The 2027 CFP page lists CEST for January and February 2027 deadlines (same pattern as 2026), although CET applies in winter; also has a typo saying "DASC 2026 workshop is held on May 17th within ... ICDE 2027".
+last_verified: 2026-12-20

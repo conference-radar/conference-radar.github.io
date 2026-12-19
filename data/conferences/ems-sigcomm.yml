@@ -17,7 +17,7 @@ typical:
   deadline_months: [5]
   conference_months: [8, 9]
 links:
-  website: https://conferences.sigcomm.org/sigcomm/2025/workshop/ems/
+  website: https://athena.itec.aau.at/ems-2026/
 notes:
 - Co-located with ACM SIGCOMM; started at SIGCOMM 2023, the 2024 edition was in Sydney and the 2025 edition in Coimbra was the 3rd
 - Topics are video streaming, AR/VR/XR and volumetric video, real-time conferencing, AI-generated content and QoE
@@ -25,7 +25,7 @@ notes:
 - SIGCOMM workshop papers go into the conference proceedings in the ACM Digital Library unless authors opt out
 - In 2024 lightning papers were presented demo style and not published in the proceedings
 - Full-day workshop with a keynote and a best paper award
-- Not among the ACM SIGCOMM 2026 workshops; no 2026 edition found
+- Not among the ACM SIGCOMM 2026 workshops; the 4th edition (EMS 2026) was held with ACM CoNEXT 2026 in Utrecht on 2026-12-07 as a successor of the SIGCOMM EMS workshop
 editions:
 - year: 2024
   start: 2024-08-04
@@ -53,7 +53,22 @@ editions:
     date: 2025-06-25
   - kind: camera_ready
     date: 2025-07-23
+- year: 2026
+  label: 4th edition, with ACM CoNEXT 2026
+  start: 2026-12-07
+  end: 2026-12-07
+  location: Utrecht, Netherlands (with ACM CoNEXT 2026)
+  url: https://athena.itec.aau.at/ems-2026/
+  deadlines:
+  - kind: submission
+    date: 2026-07-24
+    label: Firm deadline (extended from 2026-07-14)
+  - kind: notification
+    date: 2026-08-26
+  - kind: camera_ready
+    date: 2026-09-21
 sources:
+- https://athena.itec.aau.at/ems-2026/
 - https://conferences.sigcomm.org/sigcomm/2025/workshop/ems/
 - https://conferences.sigcomm.org/sigcomm/2024/workshop/ems/
 - https://conferences.sigcomm.org/sigcomm/2025/cf-workshops/
@@ -65,5 +80,6 @@ sources:
 - https://portal.core.edu.au/conf-ranks/?search=Emerging+Multimedia&by=all&source=ICORE2026
 unverified:
 - Not listed in CORE ICORE2026 or the CCF list
-- No 2026 or 2027 edition found as of 2026-12-11 (not among the SIGCOMM 2026 workshops; not among the workshops listed so far on the SIGCOMM 2027 site)
-last_verified: 2026-12-11
+- No 2027 edition found as of 2026-12-20 (not among the workshops listed so far on the SIGCOMM 2027 site)
+- Deadline time zones not stated on the EMS 2026 official page
+last_verified: 2026-12-20

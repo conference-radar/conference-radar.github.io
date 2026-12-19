@@ -17,7 +17,7 @@ typical:
   deadline_months: [5]
   conference_months: [9]
 links:
-  website: https://conferences.sigcomm.org/sigcomm/2025/workshop/openrit6g/
+  website: https://openrit-6g.org/
 notes:
 - 1st edition was a half-day workshop co-located with ACM SIGCOMM 2025 in Coimbra, Portugal
 - Topics are open, federated and AI-driven 6G testbeds, Open RAN, open-source toolkits and shared open data
@@ -39,7 +39,23 @@ editions:
     date: 2025-06-26
   - kind: camera_ready
     date: 2025-07-01
+- year: 2027
+  label: With IEEE WCNC 2027 (WS06)
+  start: 2027-04-05
+  end: 2027-04-05
+  location: Panama City, Panama (with IEEE WCNC 2027)
+  url: https://openrit-6g.org/call-for-papers/
+  deadlines:
+  - kind: submission
+    date: 2026-10-16
+  - kind: notification
+    date: 2027-01-22
+  - kind: camera_ready
+    date: 2027-02-18
 sources:
+- https://openrit-6g.org/
+- https://openrit-6g.org/call-for-papers/
+- https://wcnc2027.ieee-wcnc.org/authors/call-workshop-papers
 - https://conferences.sigcomm.org/sigcomm/2025/workshop/openrit6g/
 - https://conferences.sigcomm.org/sigcomm/2025/cf-workshops/
 - https://conferences.sigcomm.org/sigcomm/2025/
@@ -50,6 +66,6 @@ sources:
 - https://portal.core.edu.au/conf-ranks/?search=OpenRIT6G&by=all&source=ICORE2026
 unverified:
 - Not listed in CORE ICORE2026 or the CCF list
-- No 2026 or 2027 edition found as of 2026-12-11 (not among the SIGCOMM 2026 workshops; not among the workshops listed so far on the SIGCOMM 2027 site)
-- Exact submission time (the page says "12 AM AoE", which may mean the start of the day)
-last_verified: 2026-12-11
+- No 2026 edition found at ACM SIGCOMM; moved to IEEE WCNC 2027 (WS06) per openrit-6g.org (checked 2026-12-20). WCNC 2027 call-workshop-papers page did not show WS06 in fetched HTML text.
+- Exact submission time (the 2025 page says "12 AM AoE", which may mean the start of the day)
+last_verified: 2026-12-20

@@ -52,5 +52,5 @@ last_verified: 2026-12-11
 unverified:
 - SDS 2024 notification date is printed as "20 October 2023" on the official page (a typo), so it is left out
 - SDS 2025 dates and location are from the IEEE Xplore proceedings record (DOI 10.1109/SDS68531.2025); the official site gcet-conference.com/SDS2025/ could not be loaded (expired certificate), so its deadlines are left out
-- No 2026 edition confirmed on a directly inspected official page as of 2026-12-20 (emergingtechnet.org lists editions only up to SDS2024; search results point to https://www.gcet-conference.com/SDS2026/ for Dec 8-10 2026 in Madrid, but gcet-conference.com failed TLS verification with curl_exit_60 on 2026-12-20 and needs browser inspection)
+- No 2026 edition confirmed on a directly inspected official page as of 2026-12-20 (https://www.gcet-conference.com/SDS2026/ failed with ERR_CERT_COMMON_NAME_INVALID in Windows PC Chrome on 2026-12-20; warning not bypassed)
 - Organizer country is not stated; the advisory board is spread over Europe, North America and the Middle East

@@ -17,13 +17,13 @@ typical:
   deadline_months: [5]
   conference_months: [8, 9]
 links:
-  website: https://conferences.sigcomm.org/sigcomm/2025/workshop/ebpf/
+  website: https://ebpf.github.io/2026/
 notes:
 - Workshop on eBPF and kernel extensions co-located with ACM SIGCOMM; the 3rd edition was at SIGCOMM 2025 in Coimbra
 - Workshop papers appear in the ACM Digital Library as part of the official proceedings
 - Research papers up to 6 pages plus references, 2-page extended abstracts presented as lightning talks;
   double-blind; at least one author must attend
-- No eBPF workshop is listed among the SIGCOMM 2026 workshops
+- No eBPF workshop is listed among the SIGCOMM 2026 workshops; the 4th edition (eBPF'26) moved to ACM SOSP 2026 in Prague
 - Not listed in the CORE portal (ICORE2026)
 editions:
 - year: 2025
@@ -38,7 +38,27 @@ editions:
     date: 2025-06-23
   - kind: camera_ready
     date: 2025-07-23
+- year: 2026
+  label: 4th edition, with ACM SOSP 2026
+  start: 2026-09-29
+  end: 2026-09-29
+  location: Prague, Czech Republic (with ACM SOSP 2026)
+  url: https://ebpf.github.io/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-06-26
+    tz: AoE
+    label: Extended from 2026-06-19
+  - kind: notification
+    date: 2026-07-29
+    label: Extended from 2026-07-24
+  - kind: camera_ready
+    date: 2026-08-12
+    tz: AoE
+    label: Extended from 2026-08-07
 sources:
+- https://ebpf.github.io/2026/
+- https://ebpf.github.io/2026/cfp.html
 - https://conferences.sigcomm.org/sigcomm/2025/workshop/ebpf/
 - https://conferences.sigcomm.org/sigcomm/2025/
 - https://conferences.sigcomm.org/sigcomm/2027/
@@ -47,5 +67,5 @@ sources:
 - https://conferences.sigcomm.org/sigcomm/2026/workshops/
 - https://portal.core.edu.au/conf-ranks/?search=eBPF&by=all&source=ICORE2026
 unverified:
-- No 2026 edition (not among the SIGCOMM 2026 workshops); a 2027 edition is not announced as of 2026-12-11 (not among the workshops listed so far on the SIGCOMM 2027 site)
-last_verified: 2026-12-11
+- No 2027 edition announced as of 2026-12-20 (not among the workshops listed so far on the SIGCOMM 2027 site)
+last_verified: 2026-12-20

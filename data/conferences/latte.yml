@@ -15,7 +15,7 @@ typical:
   deadline_months: [1]
   conference_months: [3]
 links:
-  website: https://capra.cs.cornell.edu/latte26/
+  website: https://capra.cs.cornell.edu/latte27/
 notes:
 - Workshop on bringing programming language and tool ideas to hardware accelerator design (HDLs, HLS, design automation)
 - Held with ASPLOS every year since 2021; 2026 was hybrid, in person in Pittsburgh and online over Zoom
@@ -34,11 +34,27 @@ editions:
     date: 2026-01-31
   - kind: notification
     date: 2026-02-17
+- year: 2027
+  start: 2027-04-11
+  end: 2027-04-12
+  status: tentative
+  location: Heraklion, Greece and online (with ASPLOS 2027)
+  url: https://capra.cs.cornell.edu/latte27/
+  deadlines:
+  - kind: submission
+    date: 2027-02-03
+    tz: AoE
+    label: Tentative
+  - kind: notification
+    date: 2027-02-28
+    label: Tentative
 sources:
+- https://capra.cs.cornell.edu/latte27/
+- https://capra.cs.cornell.edu/latte27/cfp/
 - https://capra.cs.cornell.edu/latte26/
 - https://capra.cs.cornell.edu/latte26/cfp/
 - https://portal.core.edu.au/conf-ranks/?search=LATTE&by=all&source=ICORE2026
 unverified:
 - The 2026 call does not state a time zone for the submission deadline
-- 2027 edition not announced yet
-last_verified: 2026-11-20
+- LATTE 2027 dates and exact workshop day (April 11 or 12, 2027) are listed as tentative on the official CFP page (checked 2026-12-20)
+last_verified: 2026-12-20

@@ -16,18 +16,30 @@ typical:
   deadline_months: [7]
   conference_months: [9]
 links:
-  website: https://disa-iccs.github.io/
+  website: https://michal-choras.com/disa/
 notes:
 - Small workshop on fake news and disinformation detection, image and video manipulation, explainability and
   adversarial attacks on detectors
-- Co-located with ESORICS (Bydgoszcz 2024, Toulouse 2025)
+- Co-located with ICCS 2021, IEEE DSAA 2023, ESORICS (Bydgoszcz 2024, Toulouse 2025) and IEEE Big Data 2026 (online, Phoenix, AZ, USA)
 - Papers appear in the Springer LNCS volumes of the ESORICS International Workshops (2024 -> LNCS 15264 Part II,
-  2025 -> LNCS 16233 Part III)
+  2025 -> LNCS 16233 Part III); DisA 2026 proceedings are published by IEEE as part of the IEEE Big Data 2026 Workshop Proceedings
 - "Acceptance: 4 of 8 submissions (2024), 4 of 7 submissions (2025)"
 - LNCS format, at most 16 pages excluding bibliography and appendices (20 pages total); submission via the ESORICS
   EasyChair
-- Not among the accepted workshops of ESORICS 2026 (Rome)
+- Not among the accepted workshops of ESORICS 2026 (Rome); moved to IEEE Big Data 2026 (December 14, 2026, online)
 editions:
+- year: 2026
+  start: 2026-12-14
+  end: 2026-12-14
+  location: Online (with IEEE Big Data 2026, Phoenix, AZ, USA)
+  url: https://michal-choras.com/disa/
+  deadlines:
+  - kind: submission
+    date: 2026-10-20
+  - kind: notification
+    date: 2026-11-11
+  - kind: camera_ready
+    date: 2026-11-20
 - year: 2025
   start: 2025-09-25
   end: 2025-09-25
@@ -41,6 +53,7 @@ editions:
   - kind: camera_ready
     date: 2025-08-01
 sources:
+- https://michal-choras.com/disa/
 - https://disa-iccs.github.io/
 - https://esorics2025.sciencesconf.org/page/page_personnalisable_13?lang=en
 - https://esorics2025.sciencesconf.org/page/workshop_schedule?lang=en
@@ -49,7 +62,7 @@ sources:
 - https://link.springer.com/book/10.1007/978-3-032-16165-9
 - https://portal.core.edu.au/conf-ranks/?search=DisA&by=all&source=ICORE2026
 unverified:
-- No 2026 or 2027 edition announced as of 2026-11-27; DisA is not in the ESORICS 2026 workshop list and the workshop site still shows
-  2025
-- Editions before 2024 not checked
-last_verified: 2026-12-11
+- No 2027 edition announced as of 2026-12-20
+- DisA 2026 page notes 12-16 expected submissions and 4-8 accepted papers (7 papers on the program); exact submission count not published
+- Editions before 2024 not checked in detail
+last_verified: 2026-12-20

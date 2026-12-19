@@ -50,7 +50,42 @@ editions:
   end: 2026-10-09
   location: Paris, France (Cnam)
   url: https://icec2026.cnam.fr/
+  deadlines:
+  - kind: submission
+    date: 2026-02-06
+    tz: AoE
+    label: Journal track (extended from 2026-01-24)
+  - kind: other
+    date: 2026-02-27
+    tz: AoE
+    label: Workshop and tutorial proposals
+  - kind: submission
+    date: 2026-04-30
+    tz: AoE
+    label: Conference papers, WIP, interactive showcase, student competition (extended from 2026-04-15)
+  - kind: notification
+    date: 2026-04-20
+    tz: AoE
+    label: Journal papers 1st review cycle (moved from 2026-04-10)
+  - kind: camera_ready
+    date: 2026-05-30
+    tz: AoE
+    label: Journal papers
+  - kind: notification
+    date: 2026-06-16
+    tz: AoE
+    label: Other tracks (June 13-16, moved from 2026-06-09)
+  - kind: camera_ready
+    date: 2026-06-30
+    tz: AoE
+    label: Other tracks (extended from 2026-06-20)
+  - kind: other
+    date: 2026-09-30
+    tz: AoE
+    label: Doctoral consortium late submission (extended from 2026-07-05)
 sources:
+- https://icec2026.cnam.fr/
+- https://icec2026.cnam.fr/authors.html
 - https://icec2025.entcomp.org/
 - https://icec2025.entcomp.org/cfp-conference/
 - https://icec2025.entcomp.org/proceedings
@@ -60,6 +95,6 @@ sources:
 - https://cedric.cnam.fr/?p=3207
 - https://portal.core.edu.au/conf-ranks/?search=ICEC&by=all&source=ICORE2026
 unverified:
-- ICEC 2026 deadlines not recorded; the official site icec2026.cnam.fr was unreachable (TLS error and HTTP 503) on 2026-11-07, 2026-11-08, 2026-11-14, 2026-11-20, 2026-11-27, 2026-12-04, 2026-12-11 and 2026-12-20 (curl_exit_60). Conference dates taken from the event page of the host lab CEDRIC at Cnam
-- ICEC 2027 not yet announced as of 2026-12-20 (ifip-tc14.org returned empty content on 2026-12-20)
-last_verified: 2026-12-11
+- ICEC 2026 verified via Windows PC Chrome on 2026-12-20; deadline time of day not stated (only AoE)
+- ICEC 2027 not yet announced as of 2026-12-20 (ifip-tc14.org events page was last updated 2017)
+last_verified: 2026-12-20
