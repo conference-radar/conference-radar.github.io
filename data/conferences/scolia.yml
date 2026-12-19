@@ -43,13 +43,35 @@ editions:
   - kind: camera_ready
     date: 2026-03-15
     tz: AoE
+- year: 2027
+  start: 2027-03-21
+  end: 2027-03-25
+  status: tentative
+  location: Southampton, UK (co-located with ECIR 2027)
+  url: https://sites.google.com/view/bir-ws/scolia-2027
+  deadlines:
+  - kind: abstract
+    date: 2027-01-10
+    tz: AoE
+  - kind: submission
+    date: 2027-01-17
+    tz: AoE
+    label: Full paper
+  - kind: notification
+    date: 2027-02-03
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-03-07
+    tz: AoE
 sources:
 - https://sites.google.com/view/bir-ws/
+- https://sites.google.com/view/bir-ws/scolia-2027
+- https://www.ecir2027.co.uk
 - https://sites.google.com/view/bir-ws/scolia-2026
 - https://ceur-ws.org/Vol-4187/
 - https://portal.core.edu.au/conf-ranks/?search=SCOLIA&by=all&source=ICORE2026
 - https://portal.core.edu.au/conf-ranks/?search=Bibliometric&by=all&source=ICORE2026
 unverified:
-- No 2027 edition announced as of 2026-11-07 (the 2026 page only mentions shared task results to be presented at SCOLIA 2027)
+- SCOLIA 2027 is a full-day workshop held during ECIR 2027 (2027-03-21 to 2027-03-25); exact single workshop day not yet stated on the workshop page as of 2026-12-19
 - DBLP page not checked (dblp.org blocked automated access)
-last_verified: 2026-11-07
+last_verified: 2026-12-19

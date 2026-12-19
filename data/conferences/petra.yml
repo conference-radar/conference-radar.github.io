@@ -60,6 +60,47 @@ editions:
     date: 2026-04-25
     tz: PST
     label: Workshop and poster papers
+- year: 2027
+  start: 2027-07-01
+  end: 2027-07-04
+  location: Crete, Greece
+  url: https://www.petrae.org/
+  deadlines:
+  - kind: other
+    date: 2026-12-14
+    time: "23:59"
+    tz: AoE
+    label: Workshop proposals (extended from 2026-12-07)
+  - kind: notification
+    date: 2026-12-21
+    time: "23:59"
+    tz: AoE
+    label: Workshop proposals
+  - kind: submission
+    date: 2027-01-08
+    time: "23:59"
+    tz: AoE
+    label: Full and short papers
+  - kind: other
+    date: 2027-02-19
+    time: "23:59"
+    tz: AoE
+    label: Workshop and poster papers
+  - kind: notification
+    date: 2027-03-05
+    time: "23:59"
+    tz: AoE
+    label: Full and short papers
+  - kind: notification
+    date: 2027-03-19
+    time: "23:59"
+    tz: AoE
+    label: Workshop and poster papers
+  - kind: camera_ready
+    date: 2027-04-09
+    time: "23:59"
+    tz: AoE
+    label: Full, short, workshop and poster papers
 sources:
 - https://www.petrae.org/
 - https://www.petrae.org/announcement.html
@@ -71,7 +112,6 @@ sources:
 - https://www.petrae.org/committee.html
 - https://dl.acm.org/doi/proceedings/10.1145/3733155
 - https://portal.core.edu.au/conf-ranks/?search=PETRA&by=all&source=ICORE2026
-last_verified: 2026-10-17
+last_verified: 2026-12-19
 unverified:
 - Original (pre-extension) 2026 deadlines not stated on the official pages
-- PETRA 2027 not announced as of 2026-10-17

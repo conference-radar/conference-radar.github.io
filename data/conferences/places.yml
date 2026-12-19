@@ -62,8 +62,20 @@ editions:
   - kind: notification
     date: 2026-03-08
     tz: AoE
+- year: 2027
+  label: 18th PLACES
+  start: 2027-04-11
+  end: 2027-04-11
+  location: Copenhagen, Denmark (ETAPS 2027)
+  url: https://places-workshop.github.io/2027/
+  deadlines:
+  - kind: abstract
+    date: 2027-01-23
+    tz: AoE
 sources:
 - https://places-workshop.github.io/
+- https://places-workshop.github.io/2027/
+- https://places-workshop.github.io/2027/cfp
 - https://places-workshop.github.io/2026/
 - https://places-workshop.github.io/2026/cfp
 - https://places-workshop.github.io/2026/programme-proceedings
@@ -73,5 +85,5 @@ sources:
 - https://eptcs.web.cse.unsw.edu.au/content.cgi?PLACES2026
 - https://portal.core.edu.au/conf-ranks/?search=PLACES&by=all&source=ICORE2026
 unverified:
-- PLACES 2027 not announced on the official site as of 2026-11-07
-last_verified: 2026-11-07
+- On https://places-workshop.github.io/2027/cfp as of 2026-12-19, abstract registration lists 23 January 2027 AoE, while submission ("30 January 2026, AoE"), notification ("08 March 2026, AoE"), and workshop ("11 April 2026") still print year 2026 (likely copy-paste typo from 2026; home page lists 11 April 2027)
+last_verified: 2026-12-19

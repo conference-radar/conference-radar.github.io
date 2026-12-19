@@ -15,13 +15,13 @@ typical:
   deadline_months: [11]
   conference_months: [1]
 links:
-  website: https://popl26.sigplan.org/home/wits-2026
+  website: https://wits2027.github.io/
 notes:
 - Workshop for implementors of languages with advanced type systems (binders, unification, elaboration, tactics, error messages)
-- First held in 2022 (Philadelphia); 2026 was the 5th edition; co-located with POPL (London 2024, Denver 2025, Rennes 2026)
+- First held in 2022 (Philadelphia); 2026 was the 5th edition (Rennes); 2027 is the 6th edition (Mexico City, Hilton Mexico City Reforma, same venue as POPL 2027)
 - Contributed talks and 45-minute roundtable proposals, each with an abstract of at most 1 page (SIGPLAN acmart format)
 - No published proceedings, so submitting does not conflict with other venues
-- 2026 edition sponsored by Jane Street
+- 2026 edition sponsored by Jane Street; 2027 registration is free (PC chair Yannick Forster, INRIA Paris)
 - Not listed in CORE ICORE2026; not in the CCF 2026 list
 editions:
 - year: 2026
@@ -35,7 +35,19 @@ editions:
     tz: AoE
   - kind: notification
     date: 2025-12-01
+- year: 2027
+  start: 2027-01-16
+  end: 2027-01-16
+  location: Mexico City, Mexico (Hilton Mexico City Reforma, same venue as POPL 2027)
+  url: https://wits2027.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-11-11
+    tz: AoE
+  - kind: notification
+    date: 2026-12-03
 sources:
+- https://wits2027.github.io/
 - https://popl26.sigplan.org/home/wits-2026
 - https://popl25.sigplan.org/home/wits-2025
 - https://popl24.sigplan.org/home/wits-2024
@@ -43,5 +55,6 @@ sources:
 - https://popl27.sigplan.org/
 - https://portal.core.edu.au/conf-ranks/?search=WITS&by=all&source=ICORE2026
 unverified:
-- No WITS 2027 announced yet; it is not in the POPL 2027 workshop list as of 2026-12-11
-last_verified: 2026-12-11
+- WITS 2027 is hosted at wits2027.github.io at the same hotel as POPL 2027, though it is not listed on the POPL 2027 main page as of 2026-12-19
+- 2027 notification time and time zone not stated
+last_verified: 2026-12-19

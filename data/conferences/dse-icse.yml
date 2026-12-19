@@ -22,7 +22,7 @@ notes:
 - Long papers up to 8 pages, short papers up to 6 pages and extended abstracts, ACM format, single-blind review by at least three reviewers
 - 2026 papers published in the ACM Digital Library in the ICSE Companion Proceedings; extended abstracts are APC free
 - Selected papers invited to extended versions in IEEE Reliability Magazine or a book chapter
-- Not on the ICSE 2027 workshop list, so the next edition is not announced yet
+- Not on the ICSE 2027 workshop list; 2027 edition moved to FSE 2027 (Shenzhen, China, July 12-13, 2027), with organizers Mohamad Kassab, Phillip Laplante and Ed Solovey
 - Not listed in the CORE portal (ICORE2026) or on the CCF 2026 list
 editions:
 - year: 2026
@@ -40,12 +40,32 @@ editions:
   - kind: camera_ready
     date: 2026-01-26
     tz: AoE
+- year: 2027
+  start: 2027-07-12
+  end: 2027-07-13
+  location: Shenzhen, China (with FSE 2027)
+  url: https://conf.researchr.org/track/fse-2027/fse-2027-workshops
+  status: tentative
+  deadlines:
+  - kind: submission
+    date: 2027-02-11
+    tz: AoE
+    label: Suggested FSE 2027 workshop deadline
+  - kind: notification
+    date: 2027-03-18
+    tz: AoE
+    label: Suggested FSE 2027 workshop notification
+  - kind: camera_ready
+    date: 2027-04-08
+    tz: AoE
+    label: Hard FSE 2027 workshop camera-ready deadline
 sources:
 - https://conf.researchr.org/home/icse-2026/dse-2026
 - https://conf.researchr.org/series/dse
 - https://conf.researchr.org/track/icse-2027/icse-2027-workshops
+- https://conf.researchr.org/track/fse-2027/fse-2027-workshops
 - https://portal.core.edu.au/conf-ranks/?search=DSE&by=all&source=ICORE2026
 unverified:
-- No 2027 edition announced as of 2026-12-11; DSE is not among the ICSE 2027 workshops
+- DSE 2027 is accepted at FSE 2027 (workshops run July 12-13, 2027), but its dedicated workshop page and final paper submission/notification deadlines are not yet published as of 2026-12-19; dates listed use the FSE 2027 suggested timeline (camera-ready deadline April 8, 2027 is hard)
 - Acceptance rate not found on an official page
-last_verified: 2026-12-11
+last_verified: 2026-12-19

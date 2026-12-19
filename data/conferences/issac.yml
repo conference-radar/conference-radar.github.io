@@ -63,15 +63,41 @@ editions:
     time: "23:59"
     tz: AoE
     label: Software presentations (extended from 2026-04-24)
+- year: 2027
+  start: 2027-07-12
+  end: 2027-07-15
+  location: Tsukuba, Japan (University Hall, University of Tsukuba)
+  url: https://www.issac-conference.org/2027/
+  deadlines:
+  - kind: abstract
+    date: 2027-01-16
+    label: Regular papers
+  - kind: submission
+    date: 2027-01-23
+    label: Regular papers
+  - kind: notification
+    date: 2027-04-10
+    label: First notification
+  - kind: other
+    date: 2027-04-17
+    label: End of rebuttal phase
+  - kind: notification
+    date: 2027-04-24
+    label: Final notification after rebuttal
+  - kind: camera_ready
+    date: 2027-05-01
+    label: Regular papers
 sources:
 - https://www.issac-conference.org/
 - https://www.issac-conference.org/past.php
+- https://www.issac-conference.org/2027/
+- https://www.issac-conference.org/2027/submission_guidelines.php
 - https://www.issac-conference.org/2026/
 - https://www.issac-conference.org/2026/calls/ISSAC26-CFP-F.txt
 - https://www.issac-conference.org/2026/registration.php
 - https://portal.core.edu.au/conf-ranks/?search=ISSAC&by=acronym&source=ICORE2026&sort=atitle&page=1
 - https://github.com/ccfddl/ccf-deadlines/blob/main/.readme_assets/ccf_recommended_2026.pdf
 unverified:
-- ISSAC 2027 (Tsukuba, Japan) announced for July 2027 only; exact dates and deadlines not published yet
+- ISSAC 2027 exact cutoff time/timezone and software/poster presentation deadlines not published yet as of 2026-12-19
 - Not found in the ccfddl mirror of the CCF 2026 list PDF (ccf.org.cn behind a captcha)
-last_verified: 2026-10-17
+last_verified: 2026-12-19

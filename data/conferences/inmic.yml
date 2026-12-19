@@ -39,7 +39,24 @@ editions:
   - kind: camera_ready
     date: 2025-11-19
     label: Updated date on home page (CFP page said 2025-09-25)
+- year: 2026
+  start: 2026-11-25
+  end: 2026-11-26
+  location: Lahore, Pakistan (UET Lahore)
+  url: https://inmic.uet.edu.pk/
+  deadlines:
+  - kind: submission
+    date: 2026-10-05
+  - kind: notification
+    date: 2026-10-31
+  - kind: camera_ready
+    date: 2026-10-30
+    label: Camera ready (listed before notification on site)
+  - kind: other
+    date: 2026-11-05
+    label: Author registration
 sources:
+- https://inmic.uet.edu.pk/
 - https://doi.org/10.1109/INMIC65900.2025.11348265 2025 proceedings in IEEE Xplore (Islamabad, 2025-12-23 to 24)
 - https://doi.org/10.1109/INMIC64792.2024.11004355 2024 proceedings in IEEE Xplore (Karachi)
 - https://doi.org/10.1109/INMIC60434.2023.10465925 2023 proceedings in IEEE Xplore (Lahore)
@@ -50,5 +67,6 @@ unverified:
   is not linked because it is compromised; its CFP page and home page disagree on notification and camera-ready dates
 - The 2025 registration page says paper submission closed on 2025-11-19 23:59 PKT, which conflicts with the
   2025-08-15 submission deadline
-- INMIC 2026 host, dates and deadlines (no official INMIC 2026 page found as of 2026-11-14)
-last_verified: 2026-11-14
+- INMIC 2026 site (inmic.uet.edu.pk) lists camera-ready (2026-10-30) before notification (2026-10-31) and contains template leftovers (e.g. Saudi/PMU committee entries); deadline time and zone not stated
+- INMIC 2027 not announced as of 2026-12-19
+last_verified: 2026-12-19

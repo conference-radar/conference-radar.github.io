@@ -50,10 +50,23 @@ editions:
     date: 2026-06-29
     label: Cycle 2 notification (delayed from 25 Jun)
 - year: 2027
-  location: Victoria, Canada
+  start: 2027-08-23
+  end: 2027-08-27
+  location: Victoria, Canada (University of Victoria)
   url: https://sacworkshop.org/SAC27/
-  status: tentative
-  deadlines: []
+  deadlines:
+  - kind: submission
+    date: 2027-02-08
+    label: Cycle 1
+  - kind: notification
+    date: 2027-03-24
+    label: Cycle 1 notification
+  - kind: submission
+    date: 2027-05-17
+    label: Cycle 2
+  - kind: notification
+    date: 2027-06-30
+    label: Cycle 2 notification
 sources:
 - https://sacworkshop.org/SAC26/
 - https://sacworkshop.org/SAC27/
@@ -62,5 +75,5 @@ sources:
 - https://sacworkshop.org/historical-acceptance.html
 - https://portal.core.edu.au/conf-ranks/?search=SAC&by=all&source=ICORE2026&sort=atitle&page=1
 unverified:
-- SAC 2027 dates, special topic and deadlines are still 'to be announced'
-last_verified: 2026-09-28
+- SAC 2027 special topic, Summer School dates and deadline timezone not announced as of 2026-12-19
+last_verified: 2026-12-19

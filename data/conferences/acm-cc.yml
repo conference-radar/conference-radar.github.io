@@ -56,7 +56,45 @@ editions:
     date: 2026-05-04
     tz: AoE
     label: Papers
+- year: 2027
+  start: 2027-06-13
+  end: 2027-06-16
+  location: Online (virtual)
+  url: https://cc.acm.org/2027/
+  deadlines:
+  - kind: abstract
+    date: 2027-01-19
+    time: "23:59"
+    tz: AoE
+    label: Papers (abstract and metadata)
+  - kind: submission
+    date: 2027-01-25
+    time: "23:59"
+    tz: AoE
+    label: Papers
+  - kind: other
+    date: 2027-01-27
+    time: "23:59"
+    tz: AoE
+    label: Supplementary material
+  - kind: notification
+    date: 2027-03-23
+    time: "23:59"
+    tz: AoE
+    label: Papers (conditional acceptance, recast, or rejection)
+  - kind: camera_ready
+    date: 2027-04-13
+    time: "23:59"
+    tz: AoE
+    label: Papers (camera-ready and E-Rights)
+  - kind: notification
+    date: 2027-04-20
+    time: "23:59"
+    tz: AoE
+    label: Final unconditional acceptance
 sources:
+- https://cc.acm.org/2027/
+- https://cc.acm.org/2027/submit/papers
 - https://cc.acm.org/2026/
 - https://cc.acm.org/2026/papers/
 - https://cc.acm.org/2026/venue/
@@ -67,6 +105,5 @@ sources:
 - https://portal.core.edu.au/conf-ranks/?search=Creativity&by=all&source=ICORE2026&sort=atitle&page=1
 - https://github.com/WenyanLiu/CCFrank4dblp/blob/master/data/ccfRankUrl.js
 unverified:
-- C&C 2027 dates, location and deadlines not yet announced (cc.acm.org shows only a 2027 placeholder)
 - Absence from the CCF list checked via a mirror of the CCF list (CCFrank4dblp), not on ccf.org.cn directly
-last_verified: 2026-10-17
+last_verified: 2026-12-19

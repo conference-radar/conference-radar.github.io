@@ -17,7 +17,7 @@ typical:
   deadline_months: [8]
   conference_months: [11]
 links:
-  website: http://conf.uni-obuda.hu/cinti2025
+  website: https://conf.uni-obuda.hu/cinti/2027
 notes:
 - One of the Obuda University IEEE conference series (with SAMI, SACI, SISY, ICCC, INES)
 - Held at Obuda University in Budapest every November (2020 virtual, 2022 joint with MACRo in Budapest and Tirgu Mures)
@@ -39,7 +39,22 @@ editions:
     date: 2025-09-16
   - kind: camera_ready
     date: 2025-10-14
+- year: 2027
+  start: 2027-11-17
+  end: 2027-11-19
+  location: Budapest, Hungary
+  url: https://conf.uni-obuda.hu/cinti/2027
+  deadlines:
+  - kind: submission
+    date: 2027-08-03
+  - kind: notification
+    date: 2027-09-17
+  - kind: camera_ready
+    date: 2027-10-15
 sources:
+- https://conf.uni-obuda.hu/cinti/2027
+- https://conf.uni-obuda.hu/cinti/2027/submission
+- https://conf.uni-obuda.hu/cinti/2027/registration
 - http://conf.uni-obuda.hu/cinti2025
 - http://conf.uni-obuda.hu/cinti2025/general.html
 - http://conf.uni-obuda.hu/cinti2025/paper.html
@@ -56,8 +71,7 @@ sources:
 - https://portal.core.edu.au/conf-ranks/?search=CINTI&by=all&source=ICORE2026
 - https://raw.githubusercontent.com/WenyanLiu/CCFrank4dblp/master/data/ccfRankFull.js (CCF list mirror)
 unverified:
-- CINTI 2027 (26th edition) is listed on conf.uni-obuda.hu/2027.html without dates, and its page
-  (conf.uni-obuda.hu/cinti2027) returned 404 as of 2026-12-11; dates and deadlines unknown
+- CINTI 2027 registration fee amounts are not filled in yet on conf.uni-obuda.hu/cinti/2027/registration as of 2026-12-19 (payment deadline listed as 2027-10-07, late payment 2027-10-29, accompanying person EUR 250)
 - Unclear whether the series is moving to a biennial cycle after skipping 2026
 - Acceptance rate not published
-last_verified: 2026-12-11
+last_verified: 2026-12-19

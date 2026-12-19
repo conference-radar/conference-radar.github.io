@@ -64,8 +64,44 @@ editions:
     time: "23:59"
     tz: AoE
     label: Papers (TAPS upload)
+- year: 2027
+  start: 2027-09-20
+  end: 2027-09-23
+  location: Limassol, Cyprus (St. Raphael Resort & Marina)
+  url: https://mobilehci.acm.org/2027/
+  deadlines:
+  - kind: abstract
+    date: 2027-02-10
+    tz: AoE
+    label: Papers
+  - kind: submission
+    date: 2027-02-17
+    tz: AoE
+    label: Papers
+  - kind: notification
+    date: 2027-04-15
+    tz: AoE
+    label: Papers (first decision)
+  - kind: other
+    date: 2027-05-13
+    tz: AoE
+    label: Papers, revised submission
+  - kind: notification
+    date: 2027-06-17
+    tz: AoE
+    label: Papers (final)
+  - kind: camera_ready
+    date: 2027-07-15
+    tz: AoE
+    label: Papers
+  - kind: other
+    date: 2027-08-20
+    tz: AoE
+    label: Early-bird registration
 sources:
 - https://mobilehci.acm.org/
+- https://mobilehci.acm.org/2027/
+- https://mobilehci.acm.org/2027/submission/
 - https://mobilehci.acm.org/2026/
 - https://mobilehci.acm.org/2026/submit/papers.html
 - https://mobilehci.acm.org/2025/
@@ -73,6 +109,6 @@ sources:
 - https://portal.core.edu.au/conf-ranks/?search=MobileHCI&by=all&source=ICORE2026
 - https://github.com/ccfddl/ccf-deadlines (CCF 2026 list PDF)
 unverified:
-- MobileHCI 2027 dates and location not yet announced on mobilehci.acm.org as of 2026-10-11
+- Exact cutoff hour on MobileHCI 2027 AoE dates not stated on the 2027 site
 - CCF rank checked via the ccfddl mirror of the CCF 2026 list PDF, not on ccf.org.cn directly (site behind a captcha)
-last_verified: 2026-10-11
+last_verified: 2026-12-19

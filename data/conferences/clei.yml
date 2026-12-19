@@ -50,8 +50,20 @@ editions:
   location: Mexico City, Mexico (ITAM)
   url: https://conferencia2026.clei.org/es-cl/inicio/
 - year: 2027
-  location: Asunción, Paraguay
+  start: 2027-09-13
+  end: 2027-09-17
+  location: Asunción, Paraguay (Universidad Nacional de Asunción)
   url: https://conferencia2027.clei.org/
+  deadlines:
+  - kind: abstract
+    date: 2027-04-02
+  - kind: submission
+    date: 2027-04-16
+    label: Full papers
+  - kind: notification
+    date: 2027-05-21
+  - kind: camera_ready
+    date: 2027-06-25
 sources:
 - https://clei.org/
 - https://clei.org/clei-anteriores/
@@ -66,6 +78,6 @@ sources:
 - https://portal.core.edu.au/conf-ranks/?search=CLEI&by=all&source=ICORE2026&sort=atitle&page=1
 unverified:
 - CLEI 2026 deadlines (not found on the 2026 site)
-- CLEI 2027 dates and deadlines (the 2027 site names only Asunción, Paraguay; its call page still shows the 2025 text as of 2026-12-11)
+- CLEI 2027 deadline times and time zones not stated; the 2027 call page still contains leftover text mentioning CLEI 2025 proceedings and EasyChair while the submission format page names CTM Microsoft (checked 2026-12-19)
 - Acceptance rate
-last_verified: 2026-12-11
+last_verified: 2026-12-19
