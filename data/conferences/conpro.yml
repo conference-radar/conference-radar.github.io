@@ -52,8 +52,7 @@ editions:
   deadlines:
   - kind: submission
     date: 2027-01-13
-    time: "23:59"
-    tz: EST
+    tz: AoE
   - kind: notification
     date: 2027-02-10
   - kind: camera_ready
@@ -69,6 +68,5 @@ sources:
 - https://conpro24.ieee-security.org/
 - https://portal.core.edu.au/conf-ranks/?search=ConPro&by=all&source=ICORE2026&sort=atitle&page=1
 unverified:
-- ConPro 2027 home page gives the workshop date as "May 20, 2026" (typo); the CFP page says May 20, 2027, which is used
-- Submission deadline is stated as 11:59:59 PM ET; recorded as EST
-last_verified: 2026-12-11
+- Deadline times not stated (only AoE for submission)
+last_verified: 2026-12-19

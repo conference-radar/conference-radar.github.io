@@ -62,27 +62,41 @@ editions:
     date: 2027-01-11
     tz: AoE
     label: Main track
+  - kind: abstract
+    date: 2027-01-11
+    tz: AoE
+    label: Posters and projects
   - kind: submission
     date: 2027-01-18
     tz: AoE
     label: Main track
   - kind: submission
     date: 2027-02-01
+    tz: AoE
     label: Doctoral symposium, journal first
   - kind: submission
     date: 2027-02-18
+    tz: AoE
     label: Posters and projects
   - kind: notification
     date: 2027-03-08
     tz: AoE
-    label: Main track
+    label: Main track, posters and projects
+  - kind: notification
+    date: 2027-03-15
+    tz: AoE
+    label: Doctoral symposium, journal first
   - kind: camera_ready
     date: 2027-03-22
     tz: AoE
-    label: Main track
+    label: Main track, posters and projects, doctoral symposium, journal first
 sources:
 - https://conf.researchr.org/home/cibse-2027
+- https://conf.researchr.org/dates/cibse-2027
 - https://conf.researchr.org/track/cibse-2027/cibse-2027-main-track
+- https://conf.researchr.org/track/cibse-2027/cibse-2027-posters-and-projects
+- https://conf.researchr.org/track/cibse-2027/cibse-2027-doctoral-symposium
+- https://conf.researchr.org/track/cibse-2027/cibse-2027-journal-first
 - https://conf.researchr.org/home/cibse-2026
 - https://conf.researchr.org/track/cibse-2026/cibse-2026-cibse-2026--main-track-
 - https://conf.researchr.org/home/cibse-2025
@@ -92,6 +106,5 @@ sources:
 - https://raw.githubusercontent.com/WenyanLiu/CCFrank4dblp/master/data/ccfRankUrl.js (CCF list mirror)
 unverified:
 - Host cities for 2020 to 2022 could not be confirmed (old researchr pages gone); region judged from 2023 to 2027
-- Time zone for doctoral symposium, journal first and poster deadlines not stated
 - CCF rank checked via the CCFrank4dblp mirror of the CCF list, not on ccf.org.cn directly
-last_verified: 2026-10-17
+last_verified: 2026-12-19

@@ -57,6 +57,7 @@ editions:
     label: Research papers
   - kind: notification
     date: 2026-12-22
+    tz: AoE
     label: Initial notification
   - kind: submission
     date: 2027-01-13
@@ -68,15 +69,19 @@ editions:
     label: Industry track
   - kind: other
     date: 2027-01-31
+    tz: AoE
     label: Major revision due
   - kind: notification
     date: 2027-02-20
+    tz: AoE
     label: Final notification
   - kind: submission
     date: 2027-03-05
+    tz: AoE
     label: Journal-first papers
   - kind: camera_ready
     date: 2027-03-18
+    tz: AoE
   - kind: submission
     date: 2027-03-19
     tz: AoE
@@ -84,6 +89,10 @@ editions:
 sources:
 - https://conf.researchr.org/home/icst-2027
 - https://conf.researchr.org/track/icst-2027/icst-2027-research-papers
+- https://conf.researchr.org/track/icst-2027/icst-2027-nier
+- https://conf.researchr.org/track/icst-2027/icst-2027-industry
+- https://conf.researchr.org/track/icst-2027/icst-2027-doctoral-symposium
+- https://conf.researchr.org/track/icst-2027/icst-2027-journal-first-papers
 - https://conf.researchr.org/dates/icst-2027
 - https://conf.researchr.org/track/icst-2026/icst-2026-research
 - https://conf.researchr.org/home/icst-2026
@@ -92,5 +101,6 @@ sources:
 - https://conf.researchr.org/series/icst
 - https://portal.core.edu.au/conf-ranks/?search=ICST&by=acronym&source=ICORE2026
 unverified:
+- Journal-first track body text gives the submission deadline as 4 March 2027 (23:59 AoE), while the track sidebar and dates page list 5 March 2027 AoE
 - Recent acceptance rate not found in an official source
-last_verified: 2026-10-31
+last_verified: 2026-12-19

@@ -24,6 +24,7 @@ notes:
 - ICML 2026 was held in Seoul (COEX), July 6 to 11, 2026
 - 'Future meetings: 2027 in Rio de Janeiro (July 31 to August 6), 2028 in the Eastern United States'
 - Double-blind review on OpenReview; acceptance has been roughly 26 to 28% in recent years
+- Starting in 2027, introduces a $20 submission fee (waived if all authors are from low-income economies, $10 if all are from low- or lower middle-income economies), two-stage review (first-stage rejection Feb 23), 20-submission author cap, and reciprocal reviewing
 - Abstract deadline in late January, full paper about a week later; conference in July
 editions:
 - year: 2026
@@ -56,11 +57,19 @@ editions:
     time: "23:59"
     tz: AoE
   - kind: other
+    date: 2027-01-28
+    tz: AoE
+    label: Submission fee payment ($20, or fee waiver)
+  - kind: other
     date: 2027-02-23
     label: First-stage rejection notification
   - kind: notification
     date: 2027-05-03
     label: Final decisions
+  - kind: camera_ready
+    date: 2027-05-28
+    time: "23:59"
+    tz: AoE
 sources:
 - https://icml.cc/
 - https://icml.cc/Conferences/2026
@@ -69,10 +78,11 @@ sources:
 - https://icml.cc/Conferences/2027
 - https://icml.cc/Conferences/2027/Dates
 - https://icml.cc/Conferences/2027/CallForPapers
+- https://icml.cc/Conferences/2027/AuthorInstructions
 - https://portal.core.edu.au/conf-ranks/?search=ICML&by=acronym&source=ICORE2026
 - https://github.com/ccfddl/ccf-deadlines (CCF 2026 list PDF)
 - https://csconfstats.xoveexu.com/conferences/icml/2026/
 unverified:
 - 'ICML 2026 acceptance: a third-party aggregator reports 26.6% (6352/23918); no official ICML figure found, so
   the acceptance_rate field is left empty'
-last_verified: 2026-12-11
+last_verified: 2026-12-19

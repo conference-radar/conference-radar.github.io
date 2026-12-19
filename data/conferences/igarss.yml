@@ -53,11 +53,19 @@ editions:
     label: Tutorial proposals
   - kind: submission
     date: 2027-01-11
-    label: Abstracts and full papers
+    time: "23:59"
+    tz: AoE
+    label: Abstracts, full papers and Student Paper Competition
+  - kind: other
+    date: 2027-03-08
+    label: Travel support applications
   - kind: notification
     date: 2027-03-12
   - kind: camera_ready
     date: 2027-04-30
+  - kind: other
+    date: 2027-04-30
+    label: Accepted paper registration
 sources:
 - https://ieeeigarss.org/
 - https://2026.ieeeigarss.org/
@@ -66,8 +74,9 @@ sources:
 - https://2027.ieeeigarss.org/
 - https://2027.ieeeigarss.org/important_dates.php
 - https://2027.ieeeigarss.org/call_for_papers.php
+- https://2027.ieeeigarss.org/papers.php
 - https://portal.core.edu.au/conf-ranks/?search=IGARSS&by=all&source=ICORE2026
 unverified:
-- Deadline times and time zones not stated on the official pages
+- Notification, camera-ready, proposal, travel support, and accepted paper registration deadline times and time zones not stated on the official pages
 - IGARSS 2026 notification is 2026-03-15 on the call for papers page but 2026-03-19 on the important dates page (the later page is used)
-last_verified: 2026-10-17
+last_verified: 2026-12-19

@@ -12,6 +12,7 @@ organizer_country: [other]
 proceedings: IEEE Xplore
 archival: true
 indexing: [IEEE Xplore]
+fee: 200 USD (2027, IEEE member author; 175 USD IEEE SMC member; 225 USD non-IEEE member)
 typical:
   deadline_months: [1]
   conference_months: [4]
@@ -47,6 +48,8 @@ editions:
     label: Registration deadline
 sources:
 - https://icicts.com/
+- https://icicts.com/2027/
+- https://icicts.com/2027/ICICT-2027-Brochure.pdf
 - https://ieeexplore.ieee.org/xpl/conhome/11510710/proceeding
 - https://ieeexplore.ieee.org/xpl/conhome/11004643/proceeding
 - https://api.crossref.org/works?query.bibliographic=International+Conference+on+Inventive+Computation+Technologies
@@ -54,5 +57,5 @@ sources:
 unverified:
 - 2026 edition dates and location are from IEEE Crossref metadata of the proceedings; the official site no longer shows them
 - 2027 venue is not stated on the site (organized by Pulchowk Campus, IOE, Tribhuvan University); the home page markup also has a hidden "Online Event" line
-- Camera-ready deadline, fees and acceptance rate not published
-last_verified: 2026-11-20
+- Camera-ready deadline and acceptance rate not published
+last_verified: 2026-12-19

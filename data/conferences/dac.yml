@@ -52,11 +52,20 @@ editions:
   - kind: notification
     date: 2027-03-08
     label: Research manuscripts
+  - kind: other
+    date: 2027-03-22
+    label: Manuscript confirmation (research manuscripts)
   - kind: camera_ready
     date: 2027-03-31
     label: Research manuscripts
   - kind: other
+    date: 2027-04-10
+    label: Author registration (research manuscripts)
+  - kind: other
     date: 2026-11-18
+    label: Workshop proposals
+  - kind: notification
+    date: 2027-03-08
     label: Workshop proposals
   - kind: submission
     date: 2027-01-11
@@ -64,6 +73,9 @@ editions:
   - kind: notification
     date: 2027-03-08
     label: Engineering track presentations
+  - kind: other
+    date: 2027-04-10
+    label: Presenter registration (engineering track)
 sources:
 - https://www.dac.com/
 - https://www.dac.com/2027/authors/call-for-contributions
@@ -80,4 +92,4 @@ unverified:
 - DAC 2026 submission deadlines not recorded
 - DAC 2027 engineering track and workshop deadline times and time zones not stated on their pages
 - CCF rank checked via the ccfddl mirror, not on ccf.org.cn directly
-last_verified: 2026-11-14
+last_verified: 2026-12-19

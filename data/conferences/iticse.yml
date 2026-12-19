@@ -68,13 +68,30 @@ editions:
   deadlines:
   - kind: abstract
     date: 2027-01-11
-    label: Papers (mandatory, provisional)
+    time: "23:59"
+    tz: AoE
+    label: Papers (mandatory)
+  - kind: other
+    date: 2027-01-11
+    time: "23:59"
+    tz: AoE
+    label: Working group proposals
   - kind: submission
     date: 2027-01-18
-    label: Papers (provisional)
+    time: "23:59"
+    tz: AoE
+    label: Papers
   - kind: notification
-    date: 2027-03-08
-    label: Papers (provisional)
+    date: 2027-03-15
+    label: Papers
+  - kind: submission
+    date: 2027-03-15
+    time: "23:59"
+    tz: AoE
+    label: Panels, posters, tips/techniques/courseware, doctoral consortium
+  - kind: notification
+    date: 2027-04-12
+    label: Panels, posters, tips/techniques/courseware, doctoral consortium
 sources:
 - https://iticse.acm.org/
 - https://iticse.acm.org/history/
@@ -82,9 +99,10 @@ sources:
 - https://iticse.acm.org/2026/call-for-papers/
 - https://iticse.acm.org/2026/awards-proceedings/
 - https://iticse.acm.org/2027/
+- https://iticse.acm.org/2027/call-for-participation/
+- https://iticse.acm.org/2027/call-for-papers/
 - https://portal.core.edu.au/conf-ranks/?search=ITiCSE&by=all&source=ICORE2026
 unverified:
-- ITiCSE 2027 paper deadlines are provisional and the page gives weekday and date without the year or time zone
-  (Monday 11 January and Monday 18 January match 2027)
+- ITiCSE 2027 camera-ready deadline is listed as TBA; Important Dates table lists weekday and day without repeating the year on the ITiCSE 2027 site (Monday Jan 11, Jan 18, Mar 15 and Apr 12 match 2027)
 - Acceptance rate not found on the official pages
-last_verified: 2026-10-11
+last_verified: 2026-12-19

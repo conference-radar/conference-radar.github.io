@@ -79,13 +79,35 @@ editions:
     date: 2027-01-18
     tz: AoE
     label: Papers and pictorials
+  - kind: other
+    date: 2027-02-01
+    tz: AoE
+    label: Workshop proposals
+  - kind: notification
+    date: 2027-02-16
+    tz: AoE
+    label: Workshop proposals
+  - kind: other
+    date: 2027-02-19
+    tz: AoE
+    label: Doctoral consortium and interactivities
   - kind: notification
     date: 2027-03-19
-    label: Papers and pictorials
+    tz: AoE
+    label: Papers, pictorials, interactivities and doctoral consortium
+  - kind: camera_ready
+    date: 2027-04-16
+    tz: AoE
+    label: Papers, pictorials, workshops, interactivities and doctoral consortium
 sources:
 - https://dis.acm.org/
 - https://dis.acm.org/2027/
+- https://dis.acm.org/2027/contributing/
 - https://dis.acm.org/2027/call-for-papers/
+- https://dis.acm.org/2027/pictorials/
+- https://dis.acm.org/2027/workshops/
+- https://dis.acm.org/2027/dis-doctoral-consortium/
+- https://dis.acm.org/2027/interactivity-arts/
 - https://dis.acm.org/2026/
 - https://dis.acm.org/2026/papers/
 - https://dis.acm.org/2025/
@@ -94,6 +116,6 @@ sources:
 - https://portal.core.edu.au/conf-ranks/?search=DIS&by=all&source=ICORE2026
 - https://github.com/ccfddl/ccf-deadlines (CCF 2026 list PDF)
 unverified:
-- DIS 2027 camera-ready and other track deadlines not yet stated
+- DIS 2027 contributing page labels the schedule as provisional contribution dates, while the individual track pages list the matching dates without a provisional caveat (call-for-papers omits camera-ready, and contributing omits interactivities notification)
 - CCF rank checked via the ccfddl mirror of the CCF 2026 list PDF, not on ccf.org.cn directly (site behind a captcha)
-last_verified: 2026-11-27
+last_verified: 2026-12-19

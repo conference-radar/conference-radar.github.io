@@ -26,6 +26,7 @@ notes:
 - 'Journal-conference hybrid: four TCHES deadlines a year (15 Jan, 15 Apr, 15 Jul, 15 Oct, AoE) with rebuttal and
   revision decisions; accepted papers are presented at the next CHES'
 - CHES 2027 introduces an extended-review long paper format whose review can span two TCHES issues
+- Temporary measures announced 2026-12-07 for TCHES 2027 -> Issue 3 submission moved to 2027-02-15 as the final regular issue (Issue 4 cancelled), 5-submission author limit, pre-screening, and emergency review-capacity limit
 - Location rotates worldwide (2025 Kuala Lumpur, 2026 Antalya, 2027 Cancun)
 - Presenting students can get a registration fee waiver; stipends on request
 editions:
@@ -119,35 +120,25 @@ editions:
     date: 2027-01-14
     label: TCHES 2027/2 camera-ready
   - kind: submission
-    date: 2027-01-15
+    date: 2027-02-15
     time: '23:59'
     tz: AoE
-    label: TCHES 2027/3
+    label: TCHES 2027/3 (moved from 2027-01-15; Issue 4 cancelled)
   - kind: other
-    date: 2027-02-23
-    label: TCHES 2027/3 rebuttal period (until 2027-02-28)
+    date: 2027-02-16
+    label: TCHES 2027/3 pre-screening (until 2027-02-25)
+  - kind: other
+    date: 2027-04-17
+    label: TCHES 2027/3 rebuttal period (until 2027-04-24)
   - kind: notification
-    date: 2027-03-15
+    date: 2027-05-15
     label: TCHES 2027/3 notification
   - kind: camera_ready
-    date: 2027-04-14
-    label: TCHES 2027/3 camera-ready
-  - kind: submission
-    date: 2027-04-15
-    time: '23:59'
-    tz: AoE
-    label: TCHES 2027/4
-  - kind: other
-    date: 2027-05-23
-    label: TCHES 2027/4 rebuttal period (until 2027-05-28)
-  - kind: notification
     date: 2027-06-15
-    label: TCHES 2027/4 notification
-  - kind: camera_ready
-    date: 2027-07-14
-    label: TCHES 2027/4 camera-ready
+    label: TCHES 2027/3 camera-ready
 sources:
 - https://ches.iacr.org/2027/
+- https://ches.iacr.org/2027/temporarymeasures.php
 - https://ches.iacr.org/2027/callforpapers.php
 - https://ches.iacr.org/2027/papersubmission.php
 - https://ches.iacr.org/2026/
@@ -161,4 +152,4 @@ unverified:
 - The CHES 2027 site labels the TCHES 2027 deadline schedule as tentative
 - No official acceptance rate for CHES/TCHES found
 - Scopus indexing of TCHES not checked
-last_verified: 2026-10-11
+last_verified: 2026-12-19
