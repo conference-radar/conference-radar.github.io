@@ -15,12 +15,12 @@ typical:
   deadline_months: [2]
   conference_months: [4]
 links:
-  website: https://uspace-workshop.github.io/2026/index.html
+  website: https://uspace-workshop.github.io/2027/
 notes:
 - Workshop on safe, dependable and secure UAV operations in low-altitude urban airspace (U-Space, UTM, CNS, GNSS vulnerabilities, assurance)
-- Co-located with the European Dependable Computing Conference (EDCC); 2026 was the second edition
-- Accepted papers go to the EDCC companion proceedings (EDCC-C) managed by IEEE Conference Publishing Services and considered for inclusion in IEEE Xplore
-- Papers up to 8 pages in IEEE two-column format, submitted via EasyChair; an author must register for the full EDCC conference
+- Co-located with the European Dependable Computing Conference (EDCC); 2026 was the second edition and 2027 is the third edition
+- 2026 accepted papers went to the EDCC companion proceedings (EDCC-C) managed by IEEE Conference Publishing Services; 2027 offers optional publication in the Springer companion proceedings of EDCC 2027
+- 2027 accepts regular, practical experience, and industry papers (up to 10 pages excluding references) and short papers (up to 6 pages including references) in Springer single-column format, submitted via EasyChair
 editions:
 - year: 2026
   start: 2026-04-07
@@ -35,7 +35,23 @@ editions:
     date: 2026-02-24
   - kind: camera_ready
     date: 2026-03-05
+- year: 2027
+  label: 3rd U-SPACE Workshop (with EDCC 2027)
+  start: 2027-04-06
+  end: 2027-04-06
+  location: Trondheim, Norway
+  url: https://uspace-workshop.github.io/2027/
+  deadlines:
+  - kind: submission
+    date: 2026-12-22
+    label: Paper submission (extended)
+  - kind: notification
+    date: 2027-01-20
 sources:
+- https://uspace-workshop.github.io/2027/
+- https://uspace-workshop.github.io/2027/call-for-papers.html
+- https://uspace-workshop.github.io/2027/submission.html
+- https://uspace-workshop.github.io/2027/organization.html
 - https://uspace-workshop.github.io/2026/index.html
 - https://uspace-workshop.github.io/2026/importantdates.html
 - https://uspace-workshop.github.io/2026/callforpaper.html
@@ -43,7 +59,8 @@ sources:
 - https://uspace-workshop.github.io/2026/organization.html
 - https://www.cs.kent.ac.uk/EDCC2026/workshops
 unverified:
-- Deadline time and time zone not stated
-- 2025 first edition details (old site no longer online) and 2027 edition not announced
+- Deadline time and time zone not stated for 2026 or 2027
+- 2027 camera-ready deadline and EasyChair link not yet published (site notes all dates and location indicators are TBC)
+- 2025 first edition details (old site no longer online)
 - Not found in the CORE ICORE2026 portal or the CCF 2026 list
-last_verified: 2026-10-17
+last_verified: 2026-12-20

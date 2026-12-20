@@ -6,20 +6,20 @@ tier: minor
 areas: [systems]
 region: europe
 language: english
-organizer: Workshop chairs from University of Athens, University of Thessaly and University of Modena and Reggio Emilia, at IEEE ICDCS
+organizer: Workshop chairs from University of Athens, University of Thessaly and University of Modena and Reggio Emilia (2025 with IEEE ICDCS; 2026 with IEEE MDM)
 organizer_country: [europe]
-proceedings: IEEE Xplore (IEEE ICDCSW companion proceedings)
+proceedings: IEEE Xplore (host conference workshop proceedings)
 archival: true
 typical:
-  deadline_months: [3]
-  conference_months: [7]
+  deadline_months: [3, 4]
+  conference_months: [6, 7]
 links:
-  website: https://www.iprism.eu/dcssl.html
+  website: https://www.iprism.eu/mdm_dcssl.html
 notes:
-- Workshop held with IEEE ICDCS on distributed and intelligent computing systems for logistics (IoT, stream processing, route and resource optimization)
-- First edition in 2025 with ICDCS 2025 in Glasgow (July 20, 2025)
-- Papers up to 8 pages in IEEE two-column format, single-blind review
-- Accepted and presented papers go into the IEEE ICDCSW companion proceedings and the IEEE digital library; in-person presentation required
+- Workshop on distributed and intelligent computing systems for logistics (IoT, stream processing, route and resource optimization)
+- First edition in 2025 with ICDCS 2025 in Glasgow (July 20, 2025); second edition in 2026 moved to IEEE MDM 2026 in Athens (June 29, 2026)
+- Papers up to 8 pages (2025) or 6 pages plus 1 optional paid page (2026) in IEEE two-column format, single-blind review
+- Accepted and presented papers go into the host conference workshop proceedings in the IEEE digital library; in-person presentation required
 - Not listed in the ICORE2026 portal or the CCF 2026 list
 editions:
 - year: 2025
@@ -38,10 +38,28 @@ editions:
   - kind: camera_ready
     date: 2025-04-16
     tz: AoE
+- year: 2026
+  label: 2nd DCSSL (with IEEE MDM 2026)
+  start: 2026-06-29
+  end: 2026-06-29
+  location: Athens, Greece (IEEE MDM 2026)
+  url: https://www.iprism.eu/mdm_dcssl.html
+  deadlines:
+  - kind: submission
+    date: 2026-04-26
+    tz: AoE
+  - kind: notification
+    date: 2026-05-04
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-05-11
+    tz: AoE
 sources:
+- https://www.iprism.eu/mdm_dcssl.html
+- https://mdm-2026.github.io/workshops.html
 - https://www.iprism.eu/dcssl.html
 - https://icdcs2025.icdcs.org/workshops/
 - https://portal.core.edu.au/conf-ranks/?search=DCSSL&by=all&source=ICORE2026
 unverified:
-- No 2026 edition found; DCSSL is not on the ICDCS 2026 workshops page. No 2027 edition announced as of 2026-12-11
-last_verified: 2026-12-11
+- No 2027 edition announced as of 2026-12-20
+last_verified: 2026-12-20

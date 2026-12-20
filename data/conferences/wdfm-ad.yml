@@ -38,6 +38,21 @@ editions:
         date: 2025-07-11
       - kind: camera_ready
         date: 2025-08-18
+  - year: 2026
+    label: "WDFM-EAI @ CVPR 2026 (1st Workshop on Deployment of Foundation Models for Embodied AI)"
+    start: 2026-06-03
+    end: 2026-06-03
+    location: Denver, Colorado, USA (with CVPR 2026)
+    url: https://wdfm-eai.github.io/CVPR26/
+    deadlines:
+      - kind: submission
+        date: 2026-03-08
+        time: "07:59"
+        tz: AoE
+      - kind: notification
+        date: 2026-03-20
+      - kind: camera_ready
+        date: 2026-04-08
 sources:
   - https://wdfm-ad.github.io/
   - https://wdfm-ad.github.io/iccv25/
@@ -45,9 +60,13 @@ sources:
   - https://openaccess.thecvf.com/ICCV2025_workshops/WDFM-AD
   - https://openaccess.thecvf.com/CVPR2025_workshops/WDFM-AD
   - https://openaccess.thecvf.com/CVPR2026_workshops/menu
+  - https://wdfm-eai.github.io/CVPR26/
+  - https://wdfm-eai.github.io/CVPR26/call_for_papers.html
+  - https://openaccess.thecvf.com/CVPR2026_workshops/WDFM-EAI
   - https://portal.core.edu.au/conf-ranks/?search=WDFM-AD&by=all&source=ICORE2026
 unverified:
   - Original ICCV 2025 submission deadline was 2025-06-27 before the extension
   - CVPR 2025 edition dates and deadlines not given on the site (only June 2025, Nashville)
-  - No 2026 edition announced; CVPR 2026 instead had a separate 1st Workshop on Deployment of Foundation Models for Embodied AI (WDFM-EAI), relation not confirmed
-last_verified: 2026-12-11
+  - "CVPR 2026 WDFM-EAI explicitly builds on the CVPR & ICCV 2025 WDFM-AD workshops with the same organizing committee (Burhan Yaman, wdfm@googlegroups.com) and broadened scope to embodied AI; no 2027 edition announced as of 2026-12-20"
+  - "WDFM-EAI call_for_papers.html notes tentative dates; no updated page found after the workshop"
+last_verified: 2026-12-20

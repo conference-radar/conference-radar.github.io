@@ -15,13 +15,13 @@ typical:
   deadline_months: [1, 2]
   conference_months: [3]
 links:
-  website: https://transforming-graph-data.github.io/2026/
+  website: https://transforming-graph-data.github.io/2027/
 notes:
 - Workshop on graph transformations, graph query languages and evolving graph data, held with EDBT/ICDT since 2025
-- Research, application and vision papers of six pages in CEUR double column format; single-blind review via CMT
+- Research, application and vision papers in CEUR format; single-blind review via CMT
 - Papers appear in the joint EDBT/ICDT Workshops volume of CEUR-WS (2026 Vol-4192, 2025 Vol-3946)
 - Previously published results may be presented; only a short abstract then goes into the proceedings
-- 3rd edition announced with EDBT/ICDT 2027 in Lille
+- 3rd edition held with EDBT/ICDT 2027 in Lille on April 6, 2027
 - Not ranked in ICORE2026 and not on the CCF 2026 list
 editions:
 - year: 2026
@@ -39,10 +39,20 @@ editions:
     date: 2026-02-26
 - year: 2027
   label: 3rd edition, with EDBT/ICDT 2027
+  start: 2027-04-06
+  end: 2027-04-06
   location: Lille, France
-  url: https://edbticdt2027.github.io/contents/workshops.html
-  deadlines: []
+  url: https://transforming-graph-data.github.io/2027/
+  deadlines:
+  - kind: submission
+    date: 2027-01-29
+  - kind: notification
+    date: 2027-02-14
+  - kind: camera_ready
+    date: 2027-02-25
 sources:
+- https://transforming-graph-data.github.io/2027/
+- https://transforming-graph-data.github.io/2027/cfp/
 - https://transforming-graph-data.github.io/2026/
 - https://transforming-graph-data.github.io/2026/cfp/
 - https://transforming-graph-data.github.io/2025/
@@ -52,5 +62,6 @@ sources:
 - https://ceur-ws.org/Vol-3946/
 - https://portal.core.edu.au/conf-ranks/?search=TGD&by=all&source=ICORE2026
 unverified:
-- TGD 2027 workshop date and deadlines not announced yet (EDBT/ICDT 2027 runs April 6 to 9, 2027)
-last_verified: 2026-11-07
+- Deadline time zone not stated on the TGD 2027 website
+- "TGD 2027 CFP page has inconsistent page length text (mentions six pages in CEUR Single Column Format, then states research papers at least 10 pages and application/vision papers 5-9 pages)"
+last_verified: 2026-12-20

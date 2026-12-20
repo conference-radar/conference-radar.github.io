@@ -15,13 +15,13 @@ typical:
   deadline_months: [1]
   conference_months: [5, 6]
 links:
-  website: https://www.ashes-hpc.org/2026/
+  website: https://www.ashes-hpc.org/2027/
 notes:
 - Workshop on heterogeneous and accelerator-based systems (GPUs, FPGAs, novel accelerators), covering applications,
   programming models, compilers and runtime systems
-- Held since 2011 (first as CACHES); 16th edition in 2026
+- Held since 2011 (first as CACHES); 16th edition in 2026, 17th edition in 2027
 - Co-located with IEEE IPDPS every year, so it moves with IPDPS (virtual 2021 and 2022, St. Petersburg FL 2023, San
-  Francisco 2024, Milan 2025, New Orleans 2026)
+  Francisco 2024, Milan 2025, New Orleans 2026, Seattle 2027)
 - Papers appear with the IPDPS workshops proceedings in IEEE Xplore (stated on the 2024 and 2025 calls)
 - Full papers up to 10 pages and short papers up to 4 pages, both including references; single-blind review;
   submission through the IPDPS Linklings site
@@ -43,7 +43,26 @@ editions:
   - kind: camera_ready
     date: 2026-03-06
     tz: AoE
+- year: 2027
+  label: 17th AsHES, with IEEE IPDPS 2027
+  start: 2027-06-01
+  end: 2027-06-01
+  location: Seattle, USA (with IPDPS 2027)
+  url: https://www.ashes-hpc.org/2027/
+  deadlines:
+  - kind: submission
+    date: 2027-01-22
+    tz: AoE
+  - kind: notification
+    date: 2027-02-22
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-03-06
+    tz: AoE
 sources:
+- https://www.ashes-hpc.org/2027/
+- https://www.ashes-hpc.org/2027/cfp.html
+- https://www.ashes-hpc.org/2027/submission.html
 - https://www.ashes-hpc.org/2026/
 - https://www.ashes-hpc.org/2026/cfp.html
 - https://www.ashes-hpc.org/2026/organizers.html
@@ -54,7 +73,6 @@ sources:
 - https://portal.core.edu.au/conf-ranks/?search=AsHES&by=all&source=ICORE2026
 - https://www.ipdps.org/
 unverified:
-- The 2026 call lists proceedings as TBD; IEEE Xplore is taken from the 2024 and 2025 calls
-- AsHES 2027 not yet announced; IPDPS 2027 (Seattle, June 1-5, 2027) lists its workshops as announced in November 2026
+- The 2026 and 2027 calls list proceedings as TBD; IEEE Xplore is taken from the 2024 and 2025 calls
 - CCF rank checked via a mirror of the CCF 2026 list, not on ccf.org.cn directly
-last_verified: 2026-10-17
+last_verified: 2026-12-20
