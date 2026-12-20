@@ -12,16 +12,15 @@ organizer_country: [europe]
 proceedings: Springer LNCS
 archival: true
 typical:
-  deadline_months: [5]
-  conference_months: [8]
+  deadline_months: [2, 3, 5]
+  conference_months: [2, 6, 8]
 links:
-  website: https://sites.google.com/uji.es/dynreshpc-workshop/home
+  website: https://dynreshpc.github.io/
 notes:
-- Workshop on dynamic resource management and malleability in HPC systems, runtimes, I/O and applications, linked to several EuroHPC projects
-- Grew out of the EuroHPC malleability workshop and hackathons (Garching, Grenoble, Barcelona); 3rd edition in Madrid with Euro-Par 2024, 4th in Dresden with Euro-Par 2025
-- Long papers of 10 to 12 pages in LNCS format, at least 3 reviews; published in the Euro-Par workshops volume of Springer LNCS after the conference
-- Submission through the shared Euro-Par EasyChair
-- Not among the Euro-Par 2026 workshops
+- Workshop on dynamic resource management and malleability in HPC systems, runtimes, I/O and applications, linked to the DynResHPC consortium
+- Grew out of the EuroHPC malleability workshop and hackathons (Garching 2022, Barcelona 2023); 3rd edition with Euro-Par 2024 (Madrid), 4th with Euro-Par 2025 (Dresden), 5th independent in Grenoble (Feb 2026), 6th with ISC 2027 (Hamburg)
+- 2024 and 2025 Euro-Par editions published 10 to 12 page papers in Springer LNCS; 2027 edition at ISC 2027 accepts full papers only (7 to 10 pages excluding references, max 18 pages camera-ready) published in Elsevier Future Generation Computer Systems (FGCS)
+- Not among the Euro-Par 2026 workshops; moved to ISC for 2027
 - Not listed in the CORE ICORE2026 portal
 editions:
 - year: 2025
@@ -36,13 +35,42 @@ editions:
     label: Extended (originally May 5)
   - kind: notification
     date: 2025-06-23
+- year: 2026
+  label: 5th DynResHPC (independent event)
+  start: 2026-02-11
+  end: 2026-02-12
+  location: Grenoble, France (Université Grenoble Alpes)
+  url: https://dynreshpc2026.sciencesconf.org/
+- year: 2027
+  label: 6th DynResHPC (DynResHPC27), with ISC 2027
+  start: 2027-06-11
+  end: 2027-06-11
+  location: Hamburg, Germany (with ISC 2027)
+  url: https://dynreshpc.github.io/workshops/dynreshpc2027/
+  deadlines:
+  - kind: abstract
+    date: 2027-02-22
+    tz: AoE
+  - kind: submission
+    date: 2027-03-01
+    tz: AoE
+  - kind: notification
+    date: 2027-04-02
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-04-23
+    tz: AoE
 sources:
+- https://dynreshpc.github.io/
+- https://dynreshpc.github.io/workshops/dynreshpc2027/
+- https://dynreshpc.github.io/news/
+- https://dynreshpc2026.sciencesconf.org/
 - https://sites.google.com/uji.es/dynreshpc-workshop/home
 - https://2025.euro-par.org/workshops/
 - https://2026.euro-par.org/workshops/
-- https://2027.euro-par.org/
 - https://portal.core.edu.au/conf-ranks/?search=DynResHPC&by=all&source=ICORE2026
-last_verified: 2026-12-11
+last_verified: 2026-12-20
 unverified:
-- No 2026 edition (not listed with Euro-Par 2026) and no 2027 edition announced as of 2026-12-11
-- Deadline times and time zones not stated
+- 2026 independent edition submission deadlines not stated on the main landing page
+- 2027 exact deadline clock time not stated (site gives dates in AoE)
+- 2027 proceedings moved from Springer LNCS (Euro-Par) to Elsevier FGCS (ISC 2027)

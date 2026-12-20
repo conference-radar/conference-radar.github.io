@@ -15,15 +15,28 @@ typical:
   deadline_months: [12, 1]
   conference_months: [5]
 links:
-  website: https://sites.google.com/view/ngresnet2025/2026
+  website: https://ngresnet.github.io/
 notes:
 - Workshop on resilience of 5G, 6G and beyond networks (ML-driven resilience, predictive network management, self-healing architectures, security)
-- 1st edition held with IEEE INFOCOM 2025 in London (May 19, 2025); 2nd edition held with IEEE/IFIP NOMS 2026 in Rome
-- The 2026 site titles it Workshop on Resilience in Next Generation Network Management
+- 1st edition held with IEEE INFOCOM 2025 in London (May 19, 2025); 2nd edition held with IEEE/IFIP NOMS 2026 in Rome; 3rd edition accepted as WS7 at IEEE/IFIP NOMS 2027 in Montréal
+- The 2026 site titles it Workshop on Resilience in Next Generation Network Management; the 2027 site titles it Workshop on Resilience in Next-Generation Network and Service Management
 - Accepted papers published in the host conference proceedings on IEEE Xplore
-- Papers up to six pages including references, IEEE two-column format; EDAS (2025) or JEMS (2026) submission
+- Papers up to six pages including references, IEEE two-column format; EDAS (2025), JEMS (2026) or JEMS3 (2027) submission
 - Not listed in ICORE2026; not on the CCF 2026 list
 editions:
+- year: 2027
+  label: 3rd NGResNet (WS7)
+  start: 2027-05-10
+  end: 2027-05-14
+  location: Montréal, Canada (with IEEE/IFIP NOMS 2027)
+  url: https://ngresnet.github.io/
+  deadlines:
+  - kind: submission
+    date: 2027-02-13
+  - kind: notification
+    date: 2027-03-05
+  - kind: camera_ready
+    date: 2027-03-12
 - year: 2025
   start: 2025-05-19
   end: 2025-05-19
@@ -50,12 +63,16 @@ editions:
   - kind: camera_ready
     date: 2026-03-16
 sources:
+- https://ngresnet.github.io/
+- https://ngresnet.github.io/call-for-papers.html
+- https://noms2027.ieee-noms.org/ws7-resilience-next-generation-network-and-service-management-ngresnet
+- https://noms2027.ieee-noms.org/authors/workshops
 - https://sites.google.com/view/ngresnet2025/2026
 - https://sites.google.com/view/ngresnet2025/2025
 - https://portal.core.edu.au/conf-ranks/?search=NGResNet&by=all&source=ICORE2026
 unverified:
+- Exact workshop day within NOMS 2027 (May 10 or May 14, 2027) not yet fixed
 - Exact workshop day within NOMS 2026 (May 18-22, 2026); the workshop site gives only the NOMS dates
-- Time zone of the deadlines (not stated on the workshop site)
-- Whether a 2027 edition is planned and with which host conference
+- Time zone of the 2026 and 2027 deadlines (not stated on the workshop or NOMS 2027 pages)
 - CCF 2026 list not checked on ccf.org.cn directly; workshop not expected to be listed
-last_verified: 2026-11-07
+last_verified: 2026-12-20
