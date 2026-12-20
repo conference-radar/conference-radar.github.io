@@ -15,12 +15,12 @@ typical:
   deadline_months: [1, 2]
   conference_months: [3, 4, 5]
 links:
-  website: https://papoc-workshop.github.io/2026/
+  website: https://papoc-workshop.github.io/2027/
 notes:
 - One-day workshop on consistency in distributed systems (CRDTs, replication, transactions, verification), running since 2014
-- Co-located with EuroSys every recent year (Rome 2023, Athens 2024, Rotterdam 2025, Edinburgh 2026)
-- 'Three formats: short papers (up to 6 pages), full papers (up to 12 pages, may be submitted elsewhere, not published) and 300-word lightning talks'
-- Only short papers can go into the ACM Digital Library (author's choice, with other EuroSys workshops); full papers and lightning talks are not published
+- Co-located with EuroSys every recent year (Rome 2023, Athens 2024, Rotterdam 2025, Edinburgh 2026, Morocco 2027)
+- 'Three formats in earlier editions: short papers (up to 6 pages), full papers (up to 12 pages, may be submitted elsewhere, not published) and 300-word lightning talks; 2027 invites regular research papers (up to 6 pages excl. bibliography, +1 page for camera-ready) and presentation-only abstracts (up to 1 page)'
+- Only short / regular research papers can go into the ACM Digital Library (author's choice, with other EuroSys workshops); presentation-only abstracts are not published
 - Submissions need not be anonymised; deadline in January or February, usually extended (by one to three weeks in 2025 and 2026)
 - Not listed in CORE ICORE2026 or the CCF list
 editions:
@@ -58,7 +58,30 @@ editions:
     date: 2026-04-03
     time: "23:59"
     tz: AoE
+- year: 2027
+  label: 14th edition (with EuroSys 2027)
+  start: 2027-04-19
+  end: 2027-04-19
+  location: UM6P Conference Center, Morocco
+  url: https://papoc-workshop.github.io/2027/
+  deadlines:
+  - kind: submission
+    date: 2027-01-22
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-02-26
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-03-19
+    time: "23:59"
+    tz: AoE
 sources:
+- https://papoc-workshop.github.io/2027/
+- https://papoc-workshop.github.io/2027/cfp.html
+- https://papoc-workshop.github.io/2027/program.html
+- https://papoc-workshop.github.io/2027/committees.html
 - https://papoc-workshop.github.io/2026/
 - https://papoc-workshop.github.io/2026/cfp.html
 - https://papoc-workshop.github.io/2026/program.html
@@ -69,6 +92,5 @@ sources:
 - https://papoc-workshop.github.io/2023/
 - https://portal.core.edu.au/conf-ranks/?search=PaPoC&by=all&source=ICORE2026&sort=atitle&page=1
 unverified:
-- PaPoC 2027 not announced yet (EuroSys 2027 workshops are planned for April 19, 2027)
 - Acceptance rate and fee not published (registration goes through the host conference)
-last_verified: 2026-10-17
+last_verified: 2026-12-20

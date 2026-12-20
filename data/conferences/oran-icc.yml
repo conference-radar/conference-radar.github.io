@@ -14,13 +14,13 @@ typical:
   deadline_months: [1]
   conference_months: [5]
 links:
-  website: https://nia.ucd.ie/ORAN-WS/
+  website: https://nia.ucd-cs.ie/ORAN-WCNC2026/
 notes:
-- First edition ran with IEEE WCNC 2025; second edition (WS01, half day) with IEEE ICC 2026 in Glasgow
+- First edition ran with IEEE WCNC 2025; second edition (WS01, half day) with IEEE ICC 2026 in Glasgow; third edition with IEEE WCNC 2027 in Panama City, Panama
 - Host conference may change from year to year
 - Topics include RIC architecture, xApp/rApp conflicts and interoperability, AI for the RAN, testbeds, security and spectrum policy for Open RAN
 - TPC co-chairs from University College Dublin, University of Surrey and University of York
-- Accepted and presented papers go into the IEEE ICC 2026 proceedings and IEEE Xplore
+- Accepted and presented papers go into the host conference proceedings (IEEE ICC 2026 / IEEE WCNC 2027) and IEEE Xplore
 - Papers up to 6 pages; submissions via EDAS
 - Distinct from the ACM Open-AI RAN workshop (MobiCom) and INTRAN (WCNC)
 - Not listed in ICORE2026
@@ -39,7 +39,22 @@ editions:
   - kind: camera_ready
     date: 2026-03-22
     label: ICC workshop call date (workshop page says 2026-03-15)
+- year: 2027
+  label: 3rd edition, with IEEE WCNC 2027
+  start: 2027-04-05
+  end: 2027-04-08
+  location: Panama City, Panama (with IEEE WCNC 2027)
+  url: https://nia.ucd-cs.ie/ORAN-WCNC2026/
+  deadlines:
+  - kind: submission
+    date: 2026-11-30
+    label: Page header date (Important Dates section still says 2026-10-16)
+  - kind: notification
+    date: 2027-01-22
+  - kind: camera_ready
+    date: 2027-02-18
 sources:
+- https://nia.ucd-cs.ie/ORAN-WCNC2026/
 - https://icc2026.ieee-icc.org/workshop/ws01-2nd-international-workshop-open-radio-access-networks-open-ran.html
 - https://nia.ucd.ie/ORAN-WS/
 - https://icc2026.ieee-icc.org/program/workshops.html
@@ -47,6 +62,8 @@ sources:
 - https://icc2027.ieee-icc.org/authors/call-workshop-papers
 - https://portal.core.edu.au/conf-ranks/?search=Open+RAN&by=all&source=ICORE2026
 unverified:
-- Whether and where a 2027 edition will run (the ICC 2027 call for workshop papers said "coming soon" on 2026-11-07)
+- Exact workshop day within IEEE WCNC 2027 (2027-04-05 to 2027-04-08) is not yet stated on the workshop page
+- 2027 submission deadline shows 2026-11-30 in the page header but 2026-10-16 in the Important Dates section
+- The WCNC 2027 workshop page uses the URL slug ORAN-WCNC2026
 - Deadline time zone not stated
-last_verified: 2026-11-07
+last_verified: 2026-12-20

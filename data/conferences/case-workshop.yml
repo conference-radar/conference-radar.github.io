@@ -64,7 +64,23 @@ editions:
   end: 2026-07-03
   location: San Diego, CA, USA (co-located with ACL 2026)
   url: https://research.ku.edu.tr/research-infrastructure/research-centers-and-units/emw/workshops/#eeuca-2026
-  deadlines: []
+  deadlines:
+  - kind: submission
+    date: 2026-03-29
+    tz: AoE
+  - kind: other
+    date: 2026-04-15
+    tz: AoE
+    label: Pre-reviewed ARR commitment
+  - kind: notification
+    date: 2026-04-28
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-05-12
+    tz: AoE
+  - kind: other
+    date: 2026-06-04
+    label: Pre-recorded video due (hard deadline)
 sources:
 - https://2026.aclweb.org/program/workshops/
 - https://aclanthology.org/volumes/2026.eeuca-1/
@@ -76,10 +92,9 @@ sources:
 - https://ranlp.org/ranlp2025/index.php/workshops/
 - https://aclanthology.org/venues/case/
 - https://portal.core.edu.au/conf-ranks/?search=Socio-political&by=all&source=ICORE2026
-last_verified: 2026-12-11
+last_verified: 2026-12-20
 unverified:
-- 2026 deadlines not recorded because the official workshop page (research.ku.edu.tr) returned HTTP 403; the CFP posted to
-  the Corpora mailing list gave submission 2026-03-16, notification 2026-04-28 and camera ready 2026-05-12
-- No 2027 edition announced as of 2026-12-11 (official page and emw.ku.edu.tr still HTTP 403; no 2027 call found)
+- Pre-recorded video deadline (2026-06-04) has no time zone stated on the official workshop page
+- No 2027 edition announced as of 2026-12-20
 - Acceptance rate not published
 - CCF rank checked via the CCFrank4dblp mirror of the CCF list, not on ccf.org.cn directly

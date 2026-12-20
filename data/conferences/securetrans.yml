@@ -15,9 +15,9 @@ typical:
   deadline_months: [2]
   conference_months: [5]
 links:
-  website: https://securetrans2025.ieee-security.org/
+  website: https://www.uh.edu/cybercare/newsevents/ieee-secure-2027/securetrans-2027.php
 notes:
-- First and so far only edition held on 2025-05-15 in San Francisco as an IEEE S&P 2025 workshop
+- First edition held on 2025-05-15 in San Francisco as an IEEE S&P 2025 workshop; 2027 edition listed under IEEE Secure 2027 at University of Houston CYBER-CARE
 - Security and privacy of intelligent transportation systems, connected and automated vehicles and AI in transport
 - 'Paper types: full papers (6 pages plus references), demo or in-progress papers (2 pages), and review-only papers
   that are not included in the proceedings'
@@ -39,7 +39,24 @@ editions:
     date: 2025-03-20
   - kind: camera_ready
     date: 2025-04-05
+- year: 2027
+  label: Tentative, with IEEE Secure 2027
+  start: 2027-10-01
+  end: 2027-10-02
+  location: San Antonio, TX, USA
+  url: https://www.uh.edu/cybercare/newsevents/ieee-secure-2027/securetrans-2027.php
+  deadlines:
+  - kind: submission
+    date: 2027-05-01
+    label: Tentative
+  - kind: notification
+    date: 2027-06-01
+    label: Tentative
+  - kind: camera_ready
+    date: 2027-06-15
+    label: Tentative
 sources:
+- https://www.uh.edu/cybercare/newsevents/ieee-secure-2027/securetrans-2027.php
 - https://securetrans2025.ieee-security.org/
 - https://sp2025.ieee-security.org/workshops.html
 - https://sp2026.ieee-security.org/workshops.html
@@ -47,6 +64,7 @@ sources:
 - https://sp2027.ieee-security.org/cfworkshops.html
 - https://portal.core.edu.au/conf-ranks/?search=SecureTrans&by=all&source=ICORE2026&sort=atitle&page=1
 unverified:
-- No 2027 edition announced as of 2026-12-11 (no 2026 edition; not on the IEEE SPW 2027 workshop list published after the 2026-11-10 acceptance)
-- Original submission deadline before the extension not stated on the site
-last_verified: 2026-12-11
+- SecureTrans 2027 dates, deadlines, and venue are marked tentative on the UH CYBER-CARE page; no time zone is stated for the 2027 deadlines and the submission portal is not yet open
+- No 2026 edition held (absent from IEEE S&P 2026 and IEEE S&P 2027 workshop lists)
+- Original 2025 submission deadline before the extension not stated on the site
+last_verified: 2026-12-20

@@ -15,7 +15,7 @@ typical:
   deadline_months: [1]
   conference_months: [5]
 links:
-  website: https://ltb2026.github.io/
+  website: https://ltb2027.github.io/
 notes:
 - One-day workshop co-located with the ACM/SPEC International Conference on Performance Engineering (ICPE); 14th edition in 2026
 - Topics are load testing, benchmarking, performance and resilience testing, chaos engineering, and load testing of cloud, serverless and AI/LLM systems
@@ -47,7 +47,33 @@ editions:
     date: 2026-02-27
   - kind: camera_ready
     date: 2026-03-04
+- year: 2027
+  label: 15th edition, with ICPE 2027
+  start: 2027-05-24
+  end: 2027-05-28
+  location: Gothenburg, Sweden (Conference Centre Wallenberg, co-located with ICPE 2027)
+  url: https://ltb2027.github.io/
+  status: tentative
+  deadlines:
+  - kind: abstract
+    date: 2027-01-19
+    tz: AoE
+    label: Optional
+  - kind: submission
+    date: 2027-02-01
+    tz: AoE
+    label: Research and industry papers
+  - kind: submission
+    date: 2027-02-26
+    tz: AoE
+    label: Presentation track extended abstracts
+  - kind: notification
+    date: 2027-03-05
+  - kind: camera_ready
+    date: 2027-03-12
+    label: Same as ICPE
 sources:
+- https://ltb2027.github.io/
 - https://ltb2026.github.io/
 - https://ltb2025.github.io/
 - https://icpe2026.spec.org/
@@ -55,6 +81,7 @@ sources:
 - https://portal.core.edu.au/conf-ranks/?search=LTB&by=all&source=ICORE2026
 - https://github.com/ccfddl/ccf-deadlines (CCF 2026 list PDF)
 unverified:
-- Whether LTB will run with ICPE 2027 (Gothenburg, May 2027); the ICPE 2027 workshop list was not yet published
+- LTB 2027 workshop day is TBA within the ICPE 2027 dates (May 24-28, 2027), and the HotCRP submission link and publication details are marked TBA
+- LTB 2027 notification (2027-03-05) and camera-ready (2027-03-12) dates do not state a time zone on the workshop website
 - CCF rank checked via the ccfddl mirror of the CCF 2026 list, not on ccf.org.cn directly (site behind a captcha)
-last_verified: 2026-10-31
+last_verified: 2026-12-20
