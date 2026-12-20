@@ -24,6 +24,22 @@ notes:
 - Successor of the COMPSYS (2022, 2023) and HCM (2023) workshops listed as past editions
 - Not listed in CORE ICORE2026
 editions:
+- year: 2027
+  label: Tentative dates (exact single day TBD; co-located with ASPLOS 2027)
+  start: 2027-04-11
+  end: 2027-04-12
+  location: Heraklion, Crete, Greece (with ASPLOS 2027)
+  url: https://hcds-workshop.github.io/edition/2027/
+  deadlines:
+  - kind: submission
+    date: 2027-01-29
+    tz: AoE
+  - kind: notification
+    date: 2027-02-19
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-02-26
+    tz: AoE
 - year: 2026
   start: 2026-03-23
   end: 2026-03-23
@@ -39,10 +55,13 @@ editions:
   - kind: camera_ready
     date: 2026-02-27
 sources:
+- https://hcds-workshop.github.io/edition/2027/
+- https://www.asplos-conference.org/asplos2027/workshops-and-tutorials/
 - https://hcds-workshop.github.io/edition/2026/
 - https://hcds-workshop.github.io/edition/2025/
 - https://hcds-workshop.github.io/edition/2024/
 - https://portal.core.edu.au/conf-ranks/?search=HCDS&by=all&source=ICORE2026
 unverified:
-- HCDS 2027 host conference and dates (not announced)
-last_verified: 2026-11-07
+- HCDS 2027 dates are explicitly marked tentative on the official site and the exact single workshop day within April 11-12, 2027 is TBD
+- HCDS 2027 submission link is TBD
+last_verified: 2026-12-20

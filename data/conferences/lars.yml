@@ -43,12 +43,29 @@ editions:
     time: "23:59"
     tz: AoE
 - year: 2027
+  label: 2nd edition, with The Web Conference 2027
   start: 2027-05-10
   end: 2027-05-11
   location: Dublin, Ireland (with The Web Conference 2027)
-  url: https://www2027.thewebconf.org/workshops/
+  url: https://llmandagents4recsys.github.io/2027/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-04
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-02-01
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-02-16
+    time: "23:59"
+    tz: AoE
 sources:
 - https://llmandagents4recsys.github.io/
+- https://llmandagents4recsys.github.io/2027/
+- https://openreview.net/group?id=ACM.org/TheWebConf/2027/Workshop/LARS
 - https://www2026.thewebconf.org/accepted/workshops.html
 - https://www2026.thewebconf.org/accepted/workshop-papers.html
 - https://www2027.thewebconf.org/workshops/
@@ -56,6 +73,6 @@ sources:
 - https://www2027.thewebconf.org/important-dates/
 - https://portal.core.edu.au/conf-ranks/?search=LARS&by=all&source=ICORE2026
 unverified:
-- No 2027 workshop website or call for papers found yet (as of 2026-12-11); WWW 2027 lists LARS among accepted workshops and gives January 4, 2027 (AoE) as the general workshop paper deadline
-- Exact 2027 workshop day (May 10 or 11) not yet announced
-last_verified: 2026-12-11
+- Exact 2027 workshop day (May 10 or 11) not yet announced (listed as TBD on the LARS 2027 site)
+- LARS 2027 uses conference-published workshop dates; site notes any LARS-specific changes will be announced there
+last_verified: 2026-12-20

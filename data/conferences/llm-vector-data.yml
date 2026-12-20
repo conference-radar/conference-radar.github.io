@@ -15,7 +15,7 @@ typical:
   deadline_months: [2]
   conference_months: [5]
 links:
-  website: https://llmvdb2.github.io/
+  website: https://llmvdb3.github.io/
 notes:
 - Workshop on combining large language models with vector databases, RAG and AI agents, held with IEEE ICDE, so it moves with ICDE (2025 Hong Kong, 2026 Montreal)
 - 2nd edition in 2026 as the "Agentic RAG Edition"; 1st edition at ICDE 2025
@@ -43,7 +43,23 @@ editions:
     date: 2026-03-09
     time: "23:59"
     tz: PST
+- year: 2027
+  label: 3rd edition (Data Infrastructure for Agentic AI), with ICDE 2027
+  start: 2027-05-17
+  end: 2027-05-17
+  location: Copenhagen, Denmark (with ICDE 2027)
+  url: https://llmvdb3.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-15
+  - kind: notification
+    date: 2027-02-20
+  - kind: camera_ready
+    date: 2027-03-09
 sources:
+- https://llmvdb3.github.io/
+- https://llmvdb3.github.io/submissions/
 - https://llmvdb2.github.io/
 - https://llmvdb2.github.io/submissions/
 - https://llmvdb2.github.io/people/
@@ -52,7 +68,7 @@ sources:
 - https://icde2026.github.io/workshops.html
 - https://icde2026.github.io/cf-workshop-proposals.html
 - https://portal.core.edu.au/conf-ranks/?search=LLM&by=all&source=ICORE2026
-last_verified: 2026-10-31
+last_verified: 2026-12-20
 unverified:
-- 2027 edition not announced yet
+- The 2027 CFP site states that the deadline time and time zone will be announced; no tz recorded
 - Workshop site itself does not name the proceedings venue; IEEE Xplore inclusion assumed from the ICDE workshop call

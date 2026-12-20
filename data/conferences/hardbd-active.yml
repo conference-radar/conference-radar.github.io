@@ -15,7 +15,7 @@ typical:
   deadline_months: [1, 2]
   conference_months: [5]
 links:
-  website: https://hardbd-active.github.io/2026/index.html
+  website: https://hardbd-active.github.io/2027/index.html
 notes:
 - One-day workshop held with IEEE ICDE every year since 2015, so it moves with ICDE (2024 Utrecht, 2025 Hong Kong, 2026 Montreal)
 - "Scope: data management on new hardware (GPUs, FPGAs, DPUs, SSDs, NVM, RDMA, CXL), main memory data management, hardware and software co-design, disaggregated storage and memory"
@@ -24,6 +24,21 @@ notes:
 - Small workshop; 3 research papers and 2 keynotes in 2026
 - Not listed in CORE ICORE2026 or in the CCF 2026 list
 editions:
+- year: 2027
+  label: With ICDE 2027
+  start: 2027-05-17
+  end: 2027-05-17
+  location: Copenhagen, Denmark
+  url: https://hardbd-active.github.io/2027/index.html
+  deadlines:
+  - kind: submission
+    date: 2027-01-20
+    time: "23:59"
+    tz: PST
+  - kind: notification
+    date: 2027-02-24
+  - kind: camera_ready
+    date: 2027-03-10
 - year: 2026
   label: With ICDE 2026
   start: 2026-05-04
@@ -41,13 +56,14 @@ editions:
   - kind: camera_ready
     date: 2026-03-09
 sources:
+- https://hardbd-active.github.io/2027/index.html
 - https://hardbd-active.github.io/2026/index.html
 - https://hardbd-active.github.io/2025/index.html
 - https://hardbd-active.github.io/2024/index.html
 - https://icde2026.github.io/workshops.html
 - https://icde2026.github.io/cf-workshop-proposals.html
 - https://portal.core.edu.au/conf-ranks/?search=HardBD&by=all&source=ICORE2026
-last_verified: 2026-10-31
+last_verified: 2026-12-20
 unverified:
-- HardBD & Active 2027 (with ICDE 2027, Copenhagen) not announced yet
-- The 2026 workshop page does not itself name the proceedings; taken from the ICDE 2026 workshop call, which says workshop proceedings are published alongside the conference proceedings
+- HardBD & Active 2027 notification and camera-ready time zones are not stated on the official page; submission deadline says PT (January is PST)
+- The 2026/2027 workshop pages do not themselves name the proceedings; taken from the ICDE 2026 workshop call, which says workshop proceedings are published alongside the conference proceedings

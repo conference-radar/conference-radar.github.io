@@ -17,7 +17,7 @@ typical:
   deadline_months: [1]
   conference_months: [5, 6]
 links:
-  website: https://hips-ipdps-2026.github.io/
+  website: https://hips2027.github.io/
 notes:
 - Workshop on high-level parallel programming, covering languages, compilers, runtime systems, tools and parallel
   applications; held since 1996 (31st edition in 2026)
@@ -45,11 +45,32 @@ editions:
     date: 2026-03-13
     tz: AoE
     label: Extended from March 6
+- year: 2027
+  label: 32nd edition, with IPDPS 2027
+  location: Seattle, WA, USA (with IPDPS 2027)
+  url: https://hips2027.github.io/
+  deadlines:
+  - kind: abstract
+    date: 2027-01-18
+    tz: AoE
+  - kind: submission
+    date: 2027-01-22
+    tz: AoE
+  - kind: notification
+    date: 2027-02-21
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-03-06
+    tz: AoE
 sources:
+- https://hips2027.github.io/
+- https://hips2027.github.io/cfp.html
+- https://www.ipdps.org/ipdps2027/2027-workshops.html
 - https://hips-ipdps-2026.github.io/
 - https://portal.core.edu.au/conf-ranks/?search=HIPS&by=all&source=ICORE2026
 - https://www.ipdps.org/
 unverified:
-- HIPS 2027 not yet announced; IPDPS 2027 (Seattle, June 1-5, 2027) lists its workshops as announced in November 2026
+- HIPS 2027 workshop day is marked TBA on the official CFP page (IPDPS 2027 dates TBA there)
+- HIPS 2027 deadlines specify AoE without a time of day
 - CCF rank checked via a mirror of the CCF 2026 list, not on ccf.org.cn directly
-last_verified: 2026-10-17
+last_verified: 2026-12-20

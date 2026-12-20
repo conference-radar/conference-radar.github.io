@@ -68,18 +68,35 @@ editions:
   - kind: camera_ready
     date: 2026-04-01
     tz: AoE
+- year: 2027
+  label: 13th edition, with ACM AsiaCCS 2027
+  start: 2027-07-13
+  end: 2027-07-13
+  location: Macau (Wynn Palace)
+  url: https://cpss-workshop.github.io/2027/
+  deadlines:
+  - kind: submission
+    date: 2027-02-20
+    time: '23:59'
+    tz: AoE
+  - kind: notification
+    date: 2027-04-20
+  - kind: camera_ready
+    date: 2027-05-05
+    label: tentative
 sources:
 - http://jianying.space/cpss/
 - http://jianying.space/cpss/CPSS2025/
 - http://web.archive.org/web/20260508122954/https://cpss26.github.io/
+- https://cpss-workshop.github.io/2027/
+- https://cpss27.hotcrp.com/deadlines
 - https://asiaccs2026.cse.iitkgp.ac.in/registration/
 - https://asiaccs2027.cityu.edu.mo/workshops/index.html
 - https://asiaccs2027.cityu.edu.mo/call-for-workshops/index.html
 - https://portal.core.edu.au/conf-ranks/?search=CPSS&by=all&source=ICORE2026&sort=atitle&page=1
 unverified:
-- CPSS 2027 not announced; AsiaCCS 2027 is Jul 12-16, 2027 in Macau and its call for workshops sets the workshop
-  day to Jul 13, 2027, but the workshop list is still TBA
+- CPSS 2027 notification (2027-04-20) and tentative camera-ready (2027-05-05) dates do not state a timezone on the workshop page; AsiaCCS 2027 workshops page still says "To be announced later" as of 2026-12-20
 - The 2026 site cpss26.github.io was offline on 2026-09-28; 2026 dates come from a Wayback Machine snapshot (May
   2026)
 - dblp venue page not confirmed (dblp was unreachable)
-last_verified: 2026-09-28
+last_verified: 2026-12-20

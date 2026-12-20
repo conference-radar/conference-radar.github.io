@@ -17,9 +17,9 @@ links:
   website: https://glow-workshop.github.io/www2026/
 notes:
 - Workshop on combining LLMs with knowledge graphs and property graphs for reliable, explainable Web data management (graph RAG, hallucination detection, provenance)
-- First edition at The Web Conference 2026, held remotely on June 29, 2026 after the conference was postponed
+- First edition at The Web Conference 2026, held remotely on June 29, 2026 after the conference was postponed; second edition (GLOW@ISWC'26) held at ISWC 2026 in Bari, Italy on October 25, 2026
 - Different venue from the IJCAI workshop GLOW (Generalizing from Limited Resources in the Open World)
-- Papers appear in The Web Conference 2026 Companion Proceedings (ACM DL); APC may apply under ACM open access
+- Papers at WWW 2026 appear in The Web Conference 2026 Companion Proceedings (ACM DL); GLOW@ISWC'26 proceedings are planned on CEUR-WS.org (43% acceptance rate, 13/30 submissions)
 - Papers 4 to 8 pages plus up to 2 pages of references and appendix, non-anonymous submissions
 - Selected papers may be invited to a special issue of the World Wide Web journal (Springer)
 - Not on the CORE portal (ICORE2026) or the CCF 2026 list
@@ -39,13 +39,29 @@ editions:
   - kind: camera_ready
     date: 2026-02-02
     tz: AoE
+- year: 2026
+  start: 2026-10-25
+  end: 2026-10-25
+  location: Bari, Italy (co-located with ISWC 2026)
+  url: https://glow-workshop.github.io/iswc2026/
+  deadlines:
+  - kind: submission
+    date: 2026-07-24
+    tz: AoE
+  - kind: notification
+    date: 2026-08-28
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-09-08
+    tz: AoE
 sources:
 - https://glow-workshop.github.io/www2026/
+- https://glow-workshop.github.io/iswc2026/
 - https://www2026.thewebconf.org/accepted/workshops.html
 - https://www2026.thewebconf.org/accepted/workshop-papers.html
 - https://www2027.thewebconf.org/workshops/
 - https://portal.core.edu.au/conf-ranks/?search=GLOW&by=all&source=ICORE2026
 unverified:
-- No 2027 edition announced as of 2026-12-11 (not among the WWW 2027 accepted workshops)
-- Only one edition so far, so frequency and region are not yet established
-last_verified: 2026-12-11
+- Not among WWW 2027 accepted workshops, but held a 2nd edition at ISWC 2026 (Oct 25, 2026, Bari, Italy); no 2027 edition announced as of 2026-12-20
+- Two editions both in 2026 at different hosts (WWW 2026, ISWC 2026), so long-term frequency and region are not yet established
+last_verified: 2026-12-20

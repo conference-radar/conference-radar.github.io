@@ -21,7 +21,9 @@ notes:
   - Workshop on AI education, AI literacy and AI awareness
   - The 2024 edition also had a non-archival dissemination track for already published papers (oral slot only, not in the CEUR proceedings)
   - 1st edition at AIxIA 2024 (Bolzano, Italy), 2nd at ECAI 2025 (Bologna); proceedings in CEUR-WS Vol-3902 and Vol-4114
+  - "2026: merged with AIxEdu into AI-LEAP 2026 (1st International Workshop on AI Learning, Education And Practice), co-located with AIxIA 2026 in Perugia, Italy; proceedings in CEUR-WS Vol-4305 (11 of 14 accepted)"
   - "2025: full papers 8-10 pages, short papers 6 pages including references, CEUR single-column template, double-blind review by at least two PC members"
+  - "2026 (AI-LEAP): full papers 10-12 pages excluding references, short/project papers 6-9 pages including references, CEUR single-column template, single-blind review on CMT"
   - At least one author must attend to present the paper
   - 2025 had an early submission deadline (before ECAI early registration) and a late one
   - "edu4AI 2025 accepted 17 of 26 submissions (8 full, 9 short)"
@@ -57,6 +59,21 @@ editions:
       - kind: camera_ready
         date: 2025-10-20
         label: Window from 2025-09-26
+  - year: 2026
+    label: AI-LEAP 2026 (merger of edu4AI and AIxEdu), with AIxIA 2026
+    start: 2026-10-08
+    end: 2026-10-09
+    location: Perugia, Italy (with AIxIA 2026)
+    url: https://ai-leap.pa.itd.cnr.it/
+    deadlines:
+      - kind: submission
+        date: 2026-08-04
+        label: Extended from 2026-07-31
+      - kind: notification
+        date: 2026-09-03
+        label: Extended from 2026-08-31
+      - kind: camera_ready
+        date: 2026-09-14
 sources:
   - https://edu4ai.di.unito.it/
   - https://edu4ai.di.unito.it/important-dates/
@@ -66,8 +83,14 @@ sources:
   - https://edu4ai.di.unito.it/past-editions/
   - https://ceur-ws.org/Vol-4114/
   - https://ceur-ws.org/Vol-3902/
+  - https://ceur-ws.org/Vol-4305/
+  - https://ai-leap.pa.itd.cnr.it/
+  - https://ai-leap.pa.itd.cnr.it/call-for-papers
+  - https://ai-leap.pa.itd.cnr.it/organizers
+  - https://ai-leap.pa.itd.cnr.it/author-guidelines
   - https://ecai2025.org/workshops/
   - https://portal.core.edu.au/conf-ranks/?search=edu4AI&by=all&source=ICORE2026
-last_verified: 2026-12-11
+last_verified: 2026-12-20
 unverified:
-  - No 2026 edition found as of 2026-12-04; the official site returned HTTP 503 on 2026-12-11, so it could not be rechecked
+  - Time zone of AI-LEAP 2026 deadlines not stated on the CFP page
+  - AI-LEAP 2027 not announced as of 2026-12-20
