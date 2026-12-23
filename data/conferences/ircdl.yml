@@ -38,10 +38,16 @@ editions:
   url: https://ircdl2026.unimore.it/
   deadlines:
   - kind: submission
-    date: 2025-11-28
-    label: Papers (original deadline in the call for papers)
+    date: 2025-12-12
+    time: "23:59"
+    tz: AoE
+    label: Papers (extended from 2025-11-28)
   - kind: notification
     date: 2026-01-23
+  - kind: camera_ready
+    date: 2026-02-09
+    time: "23:59"
+    tz: AoE
 - year: 2027
   label: 23rd IRCDL
   start: 2027-02-25
@@ -78,5 +84,4 @@ sources:
 - https://portal.core.edu.au/conf-ranks/?search=IRCDL&by=all&source=ICORE2026
 unverified:
 - Acceptance rate not checked
-- IRCDL 2026 deadline extension and final camera-ready date not confirmed (2026 site unreachable on 2026-10-19; the organizers' call for papers lists submission Nov 28, 2025 and camera-ready Feb 6, 2026)
-last_verified: 2026-12-18
+last_verified: 2026-12-23
