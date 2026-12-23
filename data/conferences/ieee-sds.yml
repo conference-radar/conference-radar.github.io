@@ -50,7 +50,7 @@ sources:
 - https://portal.core.edu.au/conf-ranks/?search=SDS&by=all&source=ICORE2026
 last_verified: 2026-12-11
 unverified:
-- "https://gcet-conference.com/SDS2025/ could not be opened on 2026-12-23 (HTTP 502, connection to the server failed)"
+- "https://gcet-conference.com/SDS2025/ could not be opened on 2026-12-23 (HTTP 502, connection to the server failed); it also failed in a browser on 2026-12-23 (certificate name error)"
 - SDS 2024 notification date is printed as "20 October 2023" on the official page (a typo), so it is left out
 - SDS 2025 dates and location are from the IEEE Xplore proceedings record (DOI 10.1109/SDS68531.2025); the official site gcet-conference.com/SDS2025/ could not be loaded (expired certificate), so its deadlines are left out
 - No 2026 edition confirmed on a directly inspected official page as of 2026-12-20 (https://www.gcet-conference.com/SDS2026/ failed with ERR_CERT_COMMON_NAME_INVALID in Windows PC Chrome on 2026-12-20; warning not bypassed)
