@@ -1,0 +1,58 @@
+id: moco
+name: MOCO
+full_name: International Conference on Movement and Computing
+type: conference
+tier: minor
+areas: [ai, general]
+region: worldwide
+language: english
+frequency: biennial
+organizer: MOCO Steering Committee; the 2026 edition was hosted by EuroMov Digital Health in Motion (University of Montpellier and IMT Mines Ales)
+organizer_country: [international]
+proceedings: ACM DL (International Conference Proceedings Series)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [11]
+  conference_months: [4, 5, 6]
+links:
+  website: https://www.movementcomputing.org/
+notes:
+- Interdisciplinary venue on computing and human movement (dance and technology, movement analysis, machine learning for movement, embodied interaction)
+- Started in 2014 and held yearly at first; every two years since 2020 (2022, 2024, 2026)
+- ACM publication track goes to the ACM Digital Library; the Open track takes abstracts and short papers of up to 2 pages that are not in the ACM proceedings
+- Also takes practice works such as performances, installations, demos and movement workshops, plus a doctoral consortium
+- Double-blind peer review
+- ACM ICPS open access fees can apply to authors outside ACM Open institutions
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 10th MOCO
+  start: 2026-04-23
+  end: 2026-04-25
+  location: Montpellier, France (Cité des Arts)
+  url: https://moco26.movementcomputing.org/
+  deadlines:
+  - kind: submission
+    date: 2025-11-10
+    label: Extended deadline
+  - kind: notification
+    date: 2026-01-12
+  - kind: camera_ready
+    date: 2026-03-11
+    label: ACM track (metadata)
+  - kind: camera_ready
+    date: 2026-03-18
+    label: Open track
+sources:
+- https://moco-2026.sciencesconf.org/
+- https://moco26.movementcomputing.org/
+- https://www.movementcomputing.org/
+- https://www.movementcomputing.org/proceedings/
+- https://www.movementcomputing.org/about/
+- https://portal.core.edu.au/conf-ranks/?search=MOCO&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Next edition not announced yet
+- Deadline time and time zone not stated

@@ -1,0 +1,81 @@
+id: iiki
+name: IIKI
+full_name: International Conference on Identification, Information and Knowledge in the Internet of Things
+type: conference
+tier: minor
+areas: [networking, ai, data, systems]
+region: worldwide
+language: english
+frequency: annual
+organizer: University of Ljubljana, Faculty of Electrical Engineering (2026 host), with Beijing Normal University, Ritsumeikan University and other partner universities
+organizer_country: [europe, china, japan]
+proceedings: IEEE Xplore (submitted for inclusion, 2026); EAI ARIS series on EUDL (2025)
+archival: true
+rank:
+  core: Unranked
+typical:
+  conference_months: [9, 10, 12]
+links:
+  website: https://www.lait.fe.uni-lj.si/IIKI/
+notes:
+- IoT, knowledge engineering, data science, edge computing, security and e-health
+- "Host and publisher change by year: Kusatsu, Japan (2024), Chengdu, China (2025), Bled, Slovenia (2026)"
+- Double-blind review by at least 2 to 3 reviewers
+- Full papers up to 6 pages, short and position papers up to 4 pages, IEEE format
+- Selected papers may be invited to Elektrotehniski vestnik or a Sensors special issue
+- 2026 is the 14th edition, held together with AI-DEFIT 2026
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-12-18
+  end: 2025-12-21
+  location: Chengdu, China
+  url: https://www.ihpc.se.ritsumei.ac.jp/iiki/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-11-15
+    label: Early round
+  - kind: submission
+    date: 2025-11-26
+    label: Second round
+  - kind: notification
+    date: 2025-12-05
+    label: Second round
+- year: 2026
+  start: 2026-09-29
+  end: 2026-10-02
+  location: Bled, Slovenia
+  url: https://www.lait.fe.uni-lj.si/IIKI/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-07-15
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2026-06-15
+  - kind: notification
+    date: 2026-07-30
+    time: "23:59"
+    tz: AoE
+    label: For papers sent by the extended deadline
+  - kind: camera_ready
+    date: 2026-08-31
+    time: "23:59"
+    tz: AoE
+sources:
+- https://www.lait.fe.uni-lj.si/IIKI/
+- https://www.lait.fe.uni-lj.si/IIKI/dates.html
+- https://www.lait.fe.uni-lj.si/IIKI/cfp.html
+- https://www.lait.fe.uni-lj.si/IIKI/publishing.html
+- https://www.lait.fe.uni-lj.si/IIKI/author-guidelines.html
+- https://www.lait.fe.uni-lj.si/IIKI/committee.html
+- https://www.ihpc.se.ritsumei.ac.jp/iiki/
+- https://www.ihpc.se.ritsumei.ac.jp/iiki/cfp.html
+- https://www.ihpc.se.ritsumei.ac.jp/iiki/iiki2024/
+- https://eudl.eu/proceedings/IIKI/2025
+- https://portal.core.edu.au/conf-ranks/?search=IIKI&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Whether the 2026 papers have appeared in IEEE Xplore (the site says they are submitted for inclusion)
+- Place and dates of the 2027 edition not announced on the pages checked

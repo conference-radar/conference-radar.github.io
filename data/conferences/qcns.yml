@@ -1,0 +1,54 @@
+id: qcns
+name: QCNS
+full_name: International Workshop on Quantum Computing and Networking for Smart Systems
+type: workshop
+tier: minor
+areas: [networking, systems, communications]
+region: worldwide
+language: english
+organizer: CNR-IIT, CINECA, University of Messina and University of Pisa, with IEEE SMARTCOMP
+organizer_country: [europe]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [6]
+links:
+  website: https://qcns.iit.cnr.it/
+notes:
+- Workshop on quantum computing and quantum networking for IoT, cyber-physical and other smart systems, co-located with IEEE SMARTCOMP
+- 1st edition at SMARTCOMP 2026 in Messina
+- Topics include quantum machine learning for sensor data, quantum optimization, quantum key distribution and quantum networks with edge and cloud
+- Papers up to 6 pages in IEEE format via EDAS
+- Accepted papers go into the SMARTCOMP 2026 workshop proceedings and IEEE Xplore
+- The region follows the host conference, which moves worldwide
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st QCNS, with IEEE SMARTCOMP 2026
+  start: 2026-06-22
+  end: 2026-06-22
+  location: Messina, Italy
+  url: https://qcns.iit.cnr.it/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-03-23
+    label: Extended from 2026-03-09
+  - kind: notification
+    date: 2026-04-29
+  - kind: camera_ready
+    date: 2026-05-08
+sources:
+- https://qcns.iit.cnr.it/
+- https://qcns.iit.cnr.it/cfp
+- https://qcns.iit.cnr.it/committees
+- https://smartcomp2026.unime.it/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=QCNS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadline time zone not stated
+- Camera-ready date (the workshop site says 2026-05-08, the SMARTCOMP workshop page says 2026-05-22)
+- 2027 edition not announced yet

@@ -1,0 +1,51 @@
+id: pedaitrics
+name: PedAItrics
+full_name: MICCAI Workshop on AI and Imaging for Childhood Diseases and Pediatric Cancers
+type: workshop
+tier: minor
+areas: [ai, vision]
+region: worldwide
+language: english
+organizer: Workshop organizing committee (Emory University, Cincinnati Children's Hospital, University of Wisconsin-Madison, Children's National Hospital, Cleveland Clinic and others); held with MICCAI
+organizer_country: [usa]
+proceedings: Springer LNCS
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [9, 10]
+links:
+  website: https://pedaitrics.github.io/
+notes:
+- Half-day MICCAI satellite workshop on medical imaging and AI for pediatric, neonatal and prenatal diseases and childhood cancers
+- "Topics: small and heterogeneous cohorts, adaptation of models trained on adults, multimodal data, synthetic data, clinical translation"
+- The 2026 program had 8 oral and 8 poster presentations
+- Papers are submitted and decided on OpenReview; accepted authors sign a Springer License to Publish
+- An open-access version of accepted papers is also posted on the MICCAI Society website
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-10-01
+  end: 2026-10-01
+  location: Strasbourg, France (with MICCAI 2026)
+  url: https://pedaitrics.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-07-16
+    time: "23:59"
+    label: Papers (extended from 2026-07-10)
+  - kind: notification
+    date: 2026-08-17
+  - kind: camera_ready
+    date: 2026-08-21
+sources:
+- https://pedaitrics.github.io/
+- https://conferences.miccai.org/2026/files/downloads/MICCAI2026-Satellite-Events-Program.pdf
+- https://portal.core.edu.au/conf-ranks/?search=PedAItrics&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadline time zone is unclear (the page says 23:59 AoE in one place and 23:59 Pacific Time in another)
+- The page gives the camera-ready date as both 2026-08-21 and 2026-08-24
+- LNCS volume number not found
+- Next edition (MICCAI 2027) not announced as of 2026-12-23

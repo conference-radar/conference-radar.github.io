@@ -1,0 +1,56 @@
+id: quhpc
+name: QuHPC
+full_name: Workshop on Quantum-HPC use cases and Hybrid-pipeline Performance Characterization
+type: workshop
+tier: minor
+areas: [systems]
+region: worldwide
+language: english
+organizer: Leibniz Supercomputing Centre (LRZ), with SupercomputingAsia
+organizer_country: [europe]
+proceedings: SCA2027 conference proceedings (ACM)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [3]
+links:
+  website: https://lrz-qc.pages.gitlab.lrz.de/quhpc/
+notes:
+- Workshop on practical use cases that combine quantum computing and HPC, and on measuring their performance
+- Topics include hybrid workflows, programming models, metrics, benchmarks, performance modelling, classical baselines and reproducibility
+- Positive and negative results are welcome
+- Held with SupercomputingAsia 2027 (SCA2027) at Marina Bay Sands, Singapore
+- SCA2027 accepts workshop papers in its conference proceedings, for which ACM is the designated publisher
+- Presenters must attend in person
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: With SCA2027
+  start: 2027-03-01
+  end: 2027-03-01
+  location: Singapore (with SCA2027)
+  url: https://sca27.sc-asia.org/quhpc-workshop/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-04
+    tz: AoE
+    label: Common SCA2027 workshop paper date (extended from 2026-11-24)
+  - kind: notification
+    date: 2027-01-13
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-01-31
+    tz: AoE
+sources:
+- https://sca27.sc-asia.org/quhpc-workshop/
+- https://sca27.sc-asia.org/submit/call-for-workshops/
+- https://sca27.sc-asia.org/submit/
+- https://sca27.sc-asia.org/submit/call-for-papers/
+- https://portal.core.edu.au/conf-ranks/?search=QuHPC&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The deadlines are the common SCA2027 workshop dates; SCA2027 says individual workshops may differ, and the workshop's own site could not be opened on 2026-12-23
+- Page limit and review type not checked

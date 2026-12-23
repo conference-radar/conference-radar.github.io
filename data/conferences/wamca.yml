@@ -1,0 +1,67 @@
+id: wamca
+name: WAMCA
+full_name: Workshop on Applications for Multi-Core Architectures
+type: workshop
+tier: minor
+areas: [systems]
+region: worldwide
+language: english
+frequency: annual
+organizer: Claude Tadonki (Mines Paris - PSL) with chairs from Brazil and Italy; co-located with SBAC-PAD
+organizer_country: [europe, other]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [8, 9]
+  conference_months: [10]
+links:
+  website: http://www.hemisphere-education.com/confs/wamca2026/
+notes:
+- Workshop on applications, parallelization and performance on multi-core and many-core processors
+- Held in conjunction with SBAC-PAD; 2026 is the 17th edition
+- Papers up to 10 pages in IEEE conference format (2026)
+- The workshop states that all accepted papers are published at IEEE Xplore; selected ones are considered for a journal
+- Deadlines were extended in both 2025 and 2026
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 16th edition, with SBAC-PAD 2025
+  start: 2025-10-28
+  end: 2025-10-31
+  location: Bonito, Brazil
+  url: http://www.hemisphere-education.com/confs/wamca2025/
+  deadlines:
+  - kind: submission
+    date: 2025-09-03
+    label: Last extension; new submissions accepted until 2025-09-08
+  - kind: notification
+    date: 2025-09-18
+  - kind: camera_ready
+    date: 2025-09-22
+- year: 2026
+  label: 17th edition, with SBAC-PAD 2026
+  start: 2026-10-14
+  end: 2026-10-16
+  location: Madrid, Spain
+  url: http://www.hemisphere-education.com/confs/wamca2026/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-08-07
+    label: Last extension; additional submissions accepted until 2026-08-10
+  - kind: notification
+    date: 2026-08-21
+  - kind: camera_ready
+    date: 2026-09-05
+sources:
+- http://www.hemisphere-education.com/confs/wamca2026/
+- http://www.hemisphere-education.com/confs/wamca2025/
+- https://coco-arcos.github.io/sbac-pad2026/conference/workshops-tutorials/
+- https://portal.core.edu.au/conf-ranks/?search=WAMCA&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The site gives the SBAC-PAD dates, not the exact workshop day
+- Time and time zone of the submission deadline are not stated
+- Next edition not announced

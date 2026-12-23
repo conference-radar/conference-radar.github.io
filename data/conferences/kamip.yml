@@ -1,0 +1,70 @@
+id: kamip
+name: KAMIP
+full_name: Workshop on Knowledge-Augmented Multimodal Information Processing
+type: workshop
+tier: minor
+areas: [ai, nlp, data]
+region: worldwide
+language: english
+frequency: annual
+organizer: Researchers from Xi'an Jiaotong-Liverpool University, University of Surrey and University of Liverpool; co-located with IEEE BigData
+organizer_country: [china, europe]
+proceedings: IEEE Xplore (IEEE BigData workshop proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [11]
+  conference_months: [12]
+links:
+  website: https://sites.google.com/view/kamip-workshop/home
+notes:
+- Small IEEE BigData workshop on combining external knowledge with multimodal learning and large language models
+- "Topics: multimodal knowledge extraction, knowledge-augmented generation and reasoning, multimodal knowledge graphs and explainability"
+- First edition at IEEE BigData 2025 in Macau; the second in 2026 was a two-hour session
+- Papers accepted for IEEE BigData workshops go into the workshop proceedings published by the IEEE Computer Society
+- The 2025 edition also took papers transferred from the main conference
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st KAMIP, with IEEE BigData 2025
+  start: 2025-12-08
+  end: 2025-12-11
+  location: Macau, China
+  url: https://sites.google.com/view/kamip-workshop/previous-editions/kamip2025
+  deadlines:
+  - kind: submission
+    date: 2025-11-05
+    label: Extended
+  - kind: notification
+    date: 2025-11-14
+    label: Direct submissions
+  - kind: camera_ready
+    date: 2025-11-23
+- year: 2026
+  label: 2nd KAMIP, with IEEE BigData 2026
+  start: 2026-12-16
+  end: 2026-12-16
+  location: Phoenix, Arizona, USA
+  url: https://sites.google.com/view/kamip-workshop/home
+  deadlines:
+  - kind: submission
+    date: 2026-11-06
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2026-10-30
+  - kind: notification
+    date: 2026-11-14
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-11-25
+sources:
+- https://sites.google.com/view/kamip-workshop/home
+- https://sites.google.com/view/kamip-workshop/previous-editions/kamip2025
+- https://bigdataieee.org/BigData2026/program/workshop-schedule/
+- https://bigdataieee.org/BigData2026/calls/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=KAMIP&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Next edition not announced yet
+- The 2025 dates are those of the host conference; the exact workshop day was not checked

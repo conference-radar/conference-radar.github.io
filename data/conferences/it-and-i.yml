@@ -1,0 +1,64 @@
+id: it-and-i
+name: IT&I
+full_name: International Conference "Information Technology and Implementation"
+type: conference
+tier: minor
+areas: [ai, data, security, software]
+region: europe
+language: english
+frequency: annual
+organizer: Taras Shevchenko National University of Kyiv, with Igor Sikorsky Kyiv Polytechnic Institute, the Glushkov Institute of Cybernetics and other institutes of the National Academy of Sciences of Ukraine
+organizer_country: [other]
+proceedings: Springer CCIS (planned for 2026), CEUR-WS (earlier editions)
+archival: true
+rank:
+  core: Unranked
+fee: 1000 UAH per publication (2026)
+typical:
+  deadline_months: [9]
+  conference_months: [11]
+links:
+  website: http://iti.fit.univ.kiev.ua/en/home-2/
+notes:
+- Ukrainian computer science conference with tracks on AI and data science, cybersecurity, mathematical modelling and software engineering
+- Held in Kyiv in November (early December in 2020 and 2021)
+- Proceedings of the main conference in CEUR-WS from 2020 to 2024 (Vol-3909 for 2024); workshop volumes Vol-4158 and Vol-4170 for 2025
+- Double-blind review through Microsoft CMT; full papers of 12 to 15 pages or more and short papers of 6 to 11 pages in the CCIS template
+- A separate satellite conference, IT&I(S), publishes its own collection
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-11-20
+  end: 2025-11-21
+  location: Kyiv, Ukraine
+  url: https://ceur-ws.org/Vol-4158/
+- year: 2026
+  label: 13th edition
+  start: 2026-11-19
+  end: 2026-11-20
+  location: Kyiv, Ukraine
+  url: http://iti.fit.univ.kiev.ua/en/call-for-papers-iti/
+  deadlines:
+  - kind: submission
+    date: 2026-09-15
+    label: Extended from 1 September
+  - kind: notification
+    date: 2026-10-15
+  - kind: camera_ready
+    date: 2026-10-30
+sources:
+- http://iti.fit.univ.kiev.ua/en/call-for-papers-iti/
+- http://iti.fit.univ.kiev.ua/en/home-2/
+- http://iti.fit.univ.kiev.ua/en/fee-iti/
+- http://iti.fit.univ.kiev.ua/en/archive/
+- https://ceur-ws.org/Vol-3909/
+- https://ceur-ws.org/Vol-4158/
+- https://ceur-ws.org/Vol-4170/
+- https://ceur-ws.org/Vol-3132/
+- https://ceur-ws.org/Vol-2833/
+- https://portal.core.edu.au/conf-ranks/?search=IT%26I&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The CCIS volume for 2026 is only stated as planned
+- The 2025 dates are those of the IT&I 2025 workshop volume in CEUR-WS
+- Deadline times and time zones not stated

@@ -1,0 +1,63 @@
+id: msc
+name: MST Congress (VDE)
+full_name: Microelectronics and Systems Congress
+name_local: MikroSystemTechnik Kongress (name until 2025)
+type: conference
+tier: minor
+areas: [communications, general]
+region: europe
+language: english
+frequency: biennial
+organizer: VDE
+organizer_country: [europe]
+proceedings: VDE Verlag (IEEE Xplore optional)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [10]
+links:
+  website: https://www.microelectronics-systems-congress.de/en
+notes:
+- Listed by VDE as "MST-Congress"; German congress on microelectronics and microsystems (chip design, MEMS and sensors, packaging, power and RF electronics)
+- Known as MikroSystemTechnik Kongress until the 11th edition in 2025, which had about 500 participants; renamed for 2027
+- Single-stage submission of a publication-ready paper of 2 to 3 pages in English, selected by the program committee
+- Accepted papers are published by VDE Verlag; authors can ask for inclusion in IEEE Xplore when submitting
+- Mix of research and industry talks, with an exhibition and student competitions
+- The call does not permit generative AI tools in preparing the submission
+- Not listed in ICORE2026
+fee: 620 EUR early bird, 820 EUR regular (2027, corresponding author)
+editions:
+- year: 2025
+  label: 11th MikroSystemTechnik Kongress
+  start: 2025-10-27
+  end: 2025-10-29
+  location: Duisburg, Germany
+  url: https://www.microelectronics-systems-congress.de/en/mikrosystemtechnik-kongress-2025
+  deadlines:
+  - kind: submission
+    date: 2025-03-09
+    label: Abstract of up to 2 pages
+  - kind: notification
+    date: 2025-05-09
+- year: 2027
+  start: 2027-10-25
+  end: 2027-10-27
+  location: Lübeck, Germany
+  url: https://www.microelectronics-systems-congress.de/en
+  deadlines:
+  - kind: submission
+    date: 2027-03-14
+  - kind: notification
+    date: 2027-05-13
+sources:
+- https://www.microelectronics-systems-congress.de/en
+- https://www.microelectronics-systems-congress.de/en/call-for-papers-mst-congress
+- https://www.microelectronics-systems-congress.de/en/mikrosystemtechnik-kongress-2025
+- https://elektronikforschung.de/dateien/aktuelles/call-for-papers-final.pdf
+- https://portal.core.edu.au/conf-ranks/?search=Microelectronics&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadline time and time zone not stated
+- Camera-ready date for 2027 not stated

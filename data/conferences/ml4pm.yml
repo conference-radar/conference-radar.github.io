@@ -1,0 +1,76 @@
+id: ml4pm
+name: ML4PM
+full_name: International Workshop on Leveraging Machine Learning in Process Mining
+type: workshop
+tier: minor
+areas: [data, ai]
+region: europe
+language: english
+frequency: annual
+organizer: University of Milan, University of Trieste and University of Bari; an activity of the IEEE Task Force on Process Mining, held with ICPM
+organizer_country: [europe]
+proceedings: Springer LNBIP (post-workshop proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [8, 11]
+  conference_months: [2, 10]
+links:
+  website: https://ml4pm.di.unimi.it/
+notes:
+- Workshop on machine learning for process mining, held with the International Conference on Process Mining (ICPM); 7th edition in 2027
+- Topics include predictive process monitoring, deep learning, anomaly detection, stream mining and LLM interfaces to process mining
+- Earlier editions in Padua (2020), Eindhoven (2021), Bolzano (2022), Rome (2023), Copenhagen (2024) and Montevideo (2025)
+- Papers up to 12 pages in Springer LNBIP format; the call expects an acceptance rate of at most 40%
+- No 2026 edition is listed among the past editions; the 2025 edition was in October and the next is in February 2027
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 6th edition
+  start: 2025-10-20
+  end: 2025-10-20
+  location: Montevideo, Uruguay (with ICPM 2025)
+  url: https://ml4pm.di.unimi.it/2025/index.html
+  deadlines:
+  - kind: abstract
+    date: 2025-07-25
+    label: Extended from 2025-07-18
+  - kind: submission
+    date: 2025-08-01
+    label: Extended from 2025-07-25
+  - kind: notification
+    date: 2025-08-22
+- year: 2027
+  label: 7th edition
+  start: 2027-02-08
+  end: 2027-02-08
+  location: Rende, Italy (with ICPM 2027)
+  url: https://ml4pm.di.unimi.it/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-11-15
+    tz: AoE
+    label: Extended from 2026-11-11
+  - kind: submission
+    date: 2026-11-22
+    tz: AoE
+    label: Extended from 2026-11-18
+  - kind: notification
+    date: 2026-12-21
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-01-21
+    tz: AoE
+    label: Pre-workshop version
+  - kind: camera_ready
+    date: 2027-02-22
+    label: Post-workshop version
+sources:
+- https://ml4pm.di.unimi.it/
+- https://ml4pm.di.unimi.it/2025/index.html
+- https://icpmconference.org/2027/workshops/
+- https://icpmconference.org/2025/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=ML4PM&by=all&source=ICORE2026
+last_verified: 2026-12-23

@@ -1,0 +1,74 @@
+id: colas
+name: COLAS
+full_name: MICCAI Workshop on COLlaborative Intelligence and Autonomy in Image-guided Surgery
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Organizers from CUHK, Shanghai Jiao Tong University, National University of Singapore, UCL, Johns Hopkins University and NVIDIA (held with MICCAI)
+organizer_country: [international]
+proceedings: Springer LNCS (MICCAI workshop proceedings)
+archival: true
+acceptance_rate: 61% (2025, 19/31)
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [9]
+links:
+  website: https://sites.google.com/view/2026-colas/
+notes:
+- MICCAI workshop on AI and robotics for image-guided surgery (scene understanding, workflow analysis, human-robot collaboration)
+- First edition in 2025 in Daejeon, second in 2026 in Strasbourg
+- The 2025 papers are in their own volume, Springer LNCS 16298 (19 papers)
+- 23 papers in the 2026 joint MICCAI satellite events proceedings
+- Full papers of 8 pages plus 2 pages of references, double-blind review
+- Extended abstracts of 4 pages are presentation only and not in the proceedings; dataset papers have their own spotlight session
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st edition
+  start: 2025-09-23
+  end: 2025-09-23
+  location: Daejeon, Korea (with MICCAI 2025)
+  url: https://sites.google.com/view/miccai-2025-colas
+  deadlines:
+  - kind: submission
+    date: 2025-07-06
+    tz: AoE
+  - kind: notification
+    date: 2025-07-28
+  - kind: camera_ready
+    date: 2025-08-03
+- year: 2026
+  label: 2nd edition
+  start: 2026-09-27
+  end: 2026-09-27
+  location: Strasbourg, France (with MICCAI 2026)
+  url: https://sites.google.com/view/2026-colas/
+  deadlines:
+  - kind: submission
+    date: 2026-07-22
+    time: "23:59"
+    tz: UTC
+    label: Extended from 2026-07-01 and 2026-07-15
+  - kind: notification
+    date: 2026-08-19
+  - kind: camera_ready
+    date: 2026-08-26
+sources:
+- https://sites.google.com/view/2026-colas/
+- https://sites.google.com/view/2026-colas/organizer
+- https://sites.google.com/view/miccai-2025-colas
+- https://link.springer.com/conference/colas
+- https://link.springer.com/book/10.1007/978-3-032-09784-2
+- https://conferences.miccai.org/2026/en/workshops.asp
+- https://papers.miccai.org/miccai-2026-sat/
+- https://portal.core.edu.au/conf-ranks/?search=COLAS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2026 page lists July 31 and August 19 for notification and July 1, 15 and 22 for submission; the latest dates are recorded
+- The LNCS volume number of the 2026 papers is not given on the MICCAI open access page
+- No 2027 edition announced as of 2026-12-23

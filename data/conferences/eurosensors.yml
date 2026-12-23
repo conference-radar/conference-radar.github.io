@@ -1,0 +1,90 @@
+id: eurosensors
+name: Eurosensors
+full_name: Eurosensors Conference
+type: conference
+tier: minor
+areas: [general]
+region: europe
+language: english
+frequency: annual
+organizer: Eurosensors Steering Committee with a local host (2026 -> ETH Zurich)
+organizer_country: [europe]
+proceedings: Eurosensors proceedings (AMA Science, short papers with DOI)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4, 5]
+  conference_months: [9]
+links:
+  website: https://www.eurosensors.net/
+notes:
+- European conference on sensors, actuators, microsystems and nanosystems, first held in Cambridge in 1987
+- 38th edition in 2026; the organizers report more than 500 participants each year
+- Held in Debrecen (2024), Wroclaw (2025) and Zurich (2026)
+- The 2026 program had 112 contributed oral presentations and around 200 posters
+- Submissions are abstracts evaluated by an international program committee; a late news round takes posters only
+- Accepted abstracts are published as short papers by AMA Service with DOI registration, without copyright transfer
+- Every six years it is held jointly with Transducers, next in Stockholm in June 2027 with an earlier deadline and proceedings in IEEE Xplore
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 38th edition
+  start: 2026-09-06
+  end: 2026-09-09
+  location: Zurich, Switzerland
+  url: https://www.eurosensors2026.ch/
+  deadlines:
+  - kind: submission
+    date: 2026-05-04
+    time: "23:59"
+    tz: CEST
+    label: Abstracts (extended)
+  - kind: notification
+    date: 2026-06-15
+  - kind: submission
+    date: 2026-07-31
+    label: Late news posters
+- year: 2027
+  label: EUROSENSORS XXXIX
+  start: 2027-06-20
+  end: 2027-06-24
+  location: Stockholm, Sweden (joint with Transducers 2027)
+  url: https://transducers-eurosensors2027.org/
+  deadlines:
+  - kind: submission
+    date: 2026-12-08
+    time: "23:59"
+    tz: UTC-10
+    label: Two-page abstract
+  - kind: notification
+    date: 2027-02-15
+  - kind: submission
+    date: 2027-03-09
+    time: "23:59"
+    tz: UTC-10
+    label: Late news abstract
+  - kind: notification
+    date: 2027-03-30
+    label: Late news
+  - kind: camera_ready
+    date: 2027-04-13
+    time: "23:59"
+    tz: UTC-10
+    label: Manuscript
+sources:
+- https://www.eurosensors2026.ch/
+- https://www.eurosensors2026.ch/forauthors
+- https://www.eurosensors2026.ch/program
+- https://www.ama-science.org/eurosensors2026/proceedings
+- https://www.ama-science.org/proceedings/details/6103
+- https://www.ama-science.org/proceedings/details/5272
+- https://www.eurosensors.net/
+- https://transducers-eurosensors2027.org/
+- https://transducers-eurosensors2027.org/authors/deadlines.html
+- https://transducers-eurosensors2027.org/authors/archiving_and_copyright.html
+- https://transducers-eurosensors2027.org/about/conference_info.html
+- https://portal.core.edu.au/conf-ranks/?search=Eurosensors&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Time zone of the 2026 late news deadline is not stated

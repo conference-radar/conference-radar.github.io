@@ -1,0 +1,58 @@
+id: cv4edu
+name: CV4Edu
+full_name: "Workshop on Computer Vision x Education: Building a Cross-Community Agenda for Multimodal Vision in Classrooms"
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: north-america
+language: english
+organizer: University of Colorado Boulder, Vanderbilt University, Colorado State University and others
+organizer_country: [usa, europe]
+proceedings: CVF Open Access and IEEE Xplore (CVPR workshop proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [6]
+links:
+  website: https://cv4edu.github.io
+notes:
+- Workshop on computer vision and multimodal AI for classrooms and learning, linking the vision, HCI and education communities
+- Held with CVPR 2026
+- Archival papers of 6 to 8 pages go into the CVPR workshop proceedings (17 papers in 2026)
+- Non-archival track for extended abstracts (2 pages) and short or position papers (4 pages)
+- Double-blind review by at least three reviewers through OpenReview
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: With CVPR 2026
+  start: 2026-06-04
+  end: 2026-06-04
+  location: Denver, Colorado, USA (with CVPR 2026)
+  url: https://cv4edu.github.io
+  deadlines:
+  - kind: submission
+    date: 2026-03-16
+    tz: AoE
+    label: Archival papers (extended)
+  - kind: notification
+    date: 2026-03-24
+    tz: AoE
+    label: Archival papers
+  - kind: other
+    date: 2026-04-09
+    tz: AoE
+    label: Non-archival submissions
+  - kind: camera_ready
+    date: 2026-04-10
+    tz: PDT
+    label: Archival papers
+sources:
+- https://cv4edu.github.io
+- https://openaccess.thecvf.com/CVPR2026_workshops/menu
+- https://openaccess.thecvf.com/CVPR2026_workshops/CV4Edu
+- https://portal.core.edu.au/conf-ranks/?search=CV4Edu&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No next edition announced as of December 2026

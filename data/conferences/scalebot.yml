@@ -1,0 +1,58 @@
+id: scalebot
+name: ScaleBot
+full_name: Workshop on Scalable Robot Learning Systems
+type: workshop
+tier: minor
+areas: [ai, vision]
+region: north-america
+language: english
+organizer: Organizers from The University of Hong Kong, HKUST, Tsinghua University, University of Oxford, Nanyang Technological University and UT Austin; co-located with CVPR
+organizer_country: [china, europe, singapore, usa]
+proceedings: IEEE Xplore and CVF Open Access (CVPR Workshops), proceedings track only
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3, 4]
+  conference_months: [6]
+links:
+  website: https://scalebot-workshop.github.io/
+notes:
+- CVPR workshop on scaling the robot learning pipeline, from data collection and training to models, systems and evaluation
+- 1st edition at CVPR 2026 in Denver (half day)
+- Proceedings track takes original papers of 4 to 8 pages excluding references, published in the CVPR 2026 workshop proceedings
+- Non-proceedings track is non-archival, has a later deadline and accepts work in progress and recently published papers with no page limit
+- Double-blind review on OpenReview; accepted papers are expected to be presented in person
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition
+  start: 2026-06-04
+  end: 2026-06-04
+  location: Denver, Colorado, USA (with CVPR 2026)
+  url: https://scalebot-workshop.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-03-01
+    tz: AoE
+    label: Proceedings track
+  - kind: notification
+    date: 2026-03-20
+    label: Proceedings track
+  - kind: camera_ready
+    date: 2026-04-10
+    label: Proceedings track
+  - kind: submission
+    date: 2026-04-14
+    tz: AoE
+    label: Non-proceedings track (non-archival)
+  - kind: notification
+    date: 2026-05-04
+    label: Non-proceedings track
+sources:
+- https://scalebot-workshop.github.io/
+- https://openaccess.thecvf.com/CVPR2026_workshops/ScaleBot
+- https://portal.core.edu.au/conf-ranks/?search=ScaleBot&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No 2nd edition announced as of 2026-12-23

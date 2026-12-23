@@ -1,0 +1,66 @@
+id: owad
+name: OWAD
+full_name: ICDM Workshop on Open World Anomaly Detection in Dynamic and Evolving Environments
+type: workshop
+tier: minor
+areas: [ai, data, security]
+region: worldwide
+language: english
+frequency: annual
+organizer: Workshop organizers from American University, AGH University of Krakow, University of Padua and Xinjiang University; co-located workshop of IEEE ICDM
+organizer_country: [usa, europe, china]
+proceedings: IEEE (ICDM workshop proceedings)
+archival: true
+indexing: [EI]
+rank:
+  core: Unranked
+typical:
+  deadline_months: [8, 9]
+  conference_months: [11]
+links:
+  website: https://sites.google.com/view/icdm-owad-2026-workshop/home
+notes:
+- Workshop on anomaly detection when data, labels and threats change after deployment; 2026 is the 2nd edition
+- Application areas include intrusion, fraud and malware detection, industrial monitoring and healthcare
+- Held with the IEEE International Conference on Data Mining (ICDM), so the location rotates with ICDM
+- Accepted papers appear in the ICDM Workshop Proceedings, published by IEEE and EI-indexed
+- Regular papers up to 8 pages plus 2 for references, short papers up to 4 plus 1; triple-blind review
+- Video presentation is possible for authors who cannot attend (2026)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st
+  start: 2025-11-12
+  end: 2025-11-12
+  location: Washington DC, USA (with IEEE ICDM 2025)
+  url: https://sites.google.com/view/icdm2025-open-world-workshop/home
+  deadlines:
+  - kind: submission
+    date: 2025-09-05
+    label: Extended from 2025-08-29
+  - kind: notification
+    date: 2025-09-15
+- year: 2026
+  label: 2nd
+  start: 2026-11-12
+  end: 2026-11-12
+  location: Shenyang, China (with IEEE ICDM 2026)
+  url: https://sites.google.com/view/icdm-owad-2026-workshop/home
+  deadlines:
+  - kind: submission
+    date: 2026-08-20
+  - kind: notification
+    date: 2026-09-18
+  - kind: camera_ready
+    date: 2026-10-04
+    time: "23:59"
+    tz: PDT
+sources:
+- https://sites.google.com/view/icdm-owad-2026-workshop/home
+- https://sites.google.com/view/icdm2025-open-world-workshop/home
+- https://icdm2026.neu.edu.cn/Workshops/list.htm
+- https://portal.core.edu.au/conf-ranks/?search=OWAD&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Time zone of the submission deadline not stated
+- No 2027 edition announced yet

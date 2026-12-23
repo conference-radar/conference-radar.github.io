@@ -1,0 +1,67 @@
+id: cmc-corpora
+name: CMC-Corpora
+full_name: International Conference on CMC and Social Media Corpora for the Humanities
+type: conference
+tier: minor
+areas: [nlp]
+region: europe
+language: english
+frequency: annual
+organizer: CMC-Corpora steering committee with a yearly host university (University of Oulu in 2026)
+organizer_country: [europe]
+proceedings: Open access proceedings volume by the host or IDS Mannheim (with DOI)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4, 5]
+  conference_months: [8, 9]
+links:
+  website: https://cmc-corpora.org/
+notes:
+- Conference on corpora of computer-mediated communication (CMC) and social media, between corpus linguistics and NLP
+- Yearly series since 2013, always in Europe in recent years (Nice 2024, Bayreuth 2025, Oulu 2026)
+- Short papers of 3 to 5 pages for talks and abstracts of up to 300 words for posters
+- Double-blind review by two or three members of the scientific committee
+- The 2026 proceedings were published by the Leibniz Institute for the German Language (IDS)
+- Selected authors may be invited to extend their papers for a special issue or edited volume
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 12th edition
+  start: 2025-09-04
+  end: 2025-09-05
+  location: Bayreuth, Germany
+  url: https://cmc-corpora.org/conferences/cmc-corpora2025/
+  deadlines:
+  - kind: submission
+    date: 2025-05-28
+- year: 2026
+  label: 13th edition
+  start: 2026-08-27
+  end: 2026-08-28
+  location: Oulu, Finland
+  url: https://cmc2026.org/
+  deadlines:
+  - kind: submission
+    date: 2026-04-15
+    time: "23:59"
+    tz: EEST
+  - kind: notification
+    date: 2026-06-01
+  - kind: camera_ready
+    date: 2026-06-15
+    time: "23:59"
+    tz: EEST
+sources:
+- https://cmc-corpora.org/
+- https://cmc-corpora.org/conferences/
+- https://cmc-corpora.org/proceedings/
+- https://cmc2026.org/
+- https://cmc2026.org/call/
+- https://www.oulu.fi/en/events/13th-international-conference-cmc-and-social-media-corpora-for-humanities-cmc-corpora
+- https://portal.core.edu.au/conf-ranks/?search=CMC-Corpora&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- A 2026 deadline extension to April 22 was reported on a mailing list but is not on the official pages
+- The 2027 edition was not announced on the series site as of 2026-12-23

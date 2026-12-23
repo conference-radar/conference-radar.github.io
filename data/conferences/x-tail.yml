@@ -1,0 +1,79 @@
+id: x-tail
+name: X-TAIL
+full_name: Workshop on Extraction and Exploitation of Long-TAIL Knowledge with LLMs and KGs
+type: workshop
+tier: minor
+areas: [nlp, ai, data]
+region: europe
+language: english
+frequency: biennial
+organizer: Workshop organizing committee (University of Turin, University of Groningen, The Open University, Universidad de Chile); co-located with EKAW
+organizer_country: [europe, other]
+proceedings: CEUR-WS
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7, 9]
+  conference_months: [9, 11]
+links:
+  website: https://www.xtail-workshop.org/
+notes:
+- Small workshop on knowledge that is rare in LLM training data, such as long-tail entity linking, relation extraction, knowledge graph completion and RAG for specialised, historical or low-resource sources
+- Both editions so far were held with EKAW, which is biennial (Amsterdam 2024, Turin 2026)
+- Papers appear in the joint EKAW volume of posters, demos and workshops (CEUR-WS Vol-3967 for 2024, Vol-4340 for 2026)
+- Half-day program with one keynote; three papers in 2024 and four in 2026
+- The 2026 workshop site gives long papers up to 8 pages and short papers up to 5 pages, excluding references, in the CEUR-WS template
+- At least one author of each accepted paper must register for EKAW
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 1st edition
+  start: 2024-11-26
+  end: 2024-11-26
+  location: Amsterdam, Netherlands (with EKAW 2024)
+  url: https://www.xtail-workshop.org/2024/
+  deadlines:
+  - kind: abstract
+    date: 2024-09-13
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2024-09-08
+  - kind: submission
+    date: 2024-09-27
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2024-09-17
+  - kind: camera_ready
+    date: 2024-11-20
+    time: "23:59"
+    tz: AoE
+- year: 2026
+  label: 2nd edition
+  start: 2026-09-29
+  end: 2026-09-29
+  location: Turin, Italy (with EKAW 2026)
+  url: https://www.xtail-workshop.org/
+  deadlines:
+  - kind: submission
+    date: 2026-07-31
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2026-07-26
+  - kind: notification
+    date: 2026-08-31
+  - kind: camera_ready
+    date: 2026-09-20
+    time: "23:59"
+    tz: AoE
+sources:
+- https://www.xtail-workshop.org/
+- https://www.xtail-workshop.org/2024/
+- https://easychair.org/cfp/x-tail26
+- https://ceur-ws.org/Vol-4340/
+- https://ceur-ws.org/Vol-3967/
+- https://portal.core.edu.au/conf-ranks/?search=X-TAIL&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No next edition announced yet; the biennial frequency is inferred from the two editions held with EKAW
+- 2026 page limits differ between the workshop site and the EasyChair call (8 to 12 pages for full papers, 4 to 6 for short papers)

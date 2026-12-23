@@ -1,0 +1,55 @@
+id: aap-pain
+name: AAP (Pain)
+full_name: International Workshop on Automated Assessment of Pain
+type: workshop
+tier: minor
+areas: [ai, vision]
+region: worldwide
+language: english
+frequency: annual
+organizer: Researchers from Carnegie Mellon University, Ulm University and University College London; usually co-located with ACM ICMI
+organizer_country: [usa, europe]
+proceedings: ACM DL (ICMI adjunct proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [10]
+links:
+  website: https://sites.google.com/view/aap2026/
+notes:
+- Workshop on multimodal pain assessment from video, audio, movement and physiological signals, with a focus on clinical use
+- "Earlier editions: 2020, 2021, 2023, 2024 and 2025; 2026 is the 6th. The 2024 edition was held with ACII in Glasgow, not ICMI"
+- Double-blind review, ICMI author guidelines
+- ICMI 2026 states that workshop papers are indexed in the ACM Digital Library in adjunct proceedings
+- The published 2026 program was a half day with three invited talks and a panel, without paper presentations
+- Unrelated to the AAP workshop on NLG architectures at INLG
+editions:
+- year: 2026
+  label: 6th AAP
+  start: 2026-10-05
+  end: 2026-10-05
+  location: Naples, Italy (with ICMI 2026)
+  url: https://sites.google.com/view/aap2026/
+  deadlines:
+  - kind: submission
+    date: 2026-07-01
+    label: Papers (extended)
+  - kind: notification
+    date: 2026-07-23
+  - kind: camera_ready
+    date: 2026-08-01
+sources:
+- https://sites.google.com/view/aap2026/
+- https://sites.google.com/view/aap2026/home/submisssion
+- https://sites.google.com/view/aap2026/home/program
+- https://icmi.acm.org/2026/workshops/
+- https://icmi.acm.org/2026/call-for-workshops/
+- https://doi.org/10.1109/aciiw63320.2024.00005
+- https://portal.core.edu.au/conf-ranks/?search=AAP&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Proceedings are stated on the ICMI 2026 call for workshops page, not on the workshop site; whether the 2026 edition had any published papers was not confirmed
+- Time and time zone of the deadlines not stated
+- No 2027 edition announced as of 2026-12-23

@@ -1,0 +1,54 @@
+id: aida-agri
+name: AIDA (Agriculture)
+full_name: "International Workshop on AI-driven Agriculture: Opportunities and Challenges"
+type: workshop
+tier: minor
+areas: [ai, data]
+region: worldwide
+language: english
+frequency: annual
+organizer: DIMES, University of Calabria, with CNR Nanotec and Manipal University Jaipur; co-located with IEEE BigData
+organizer_country: [europe, india]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [11]
+  conference_months: [12]
+links:
+  website: https://sites.google.com/dimes.unical.it/aida-2026/home-page
+notes:
+- Workshop on AI and big data analytics for agriculture (precision farming, IoT, remote sensing, plant disease detection); 2026 is the 4th edition
+- Fully online workshop of the IEEE International Conference on Big Data
+- Full papers up to 10 pages, short papers up to 6 pages, IEEE two-column format including references
+- Accepted papers go into the IEEE BigData proceedings published by the IEEE Computer Society
+- In 2026 the papers were presented in one session of the AI-DARLD workshop, run by the same chairs
+- Not the same as the AIDA symposium held with IDSTA (aida-idsta)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 4th edition
+  start: 2026-12-15
+  end: 2026-12-15
+  location: Online (with IEEE BigData 2026, Phoenix, Arizona, USA)
+  url: https://sites.google.com/dimes.unical.it/aida-2026/home-page
+  deadlines:
+  - kind: submission
+    date: 2026-11-05
+    label: Extended
+  - kind: notification
+    date: 2026-11-13
+  - kind: camera_ready
+    date: 2026-11-26
+sources:
+- https://sites.google.com/dimes.unical.it/aida-2026/home-page
+- https://sites.google.com/dimes.unical.it/ai-darldbigdata2026/home-page
+- https://bigdataieee.org/BigData2026/program/workshop-schedule/
+- https://conferences.cis.um.edu.mo/ieeebigdata2025/workshops.html
+- https://portal.core.edu.au/conf-ranks/?search=AIDA&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The workshop page still says December 9, 2025 for the workshop day; the date here is from the IEEE BigData 2026 programme
+- Deadline time zone not stated
+- No 2027 edition announced as of 2026-12-23

@@ -1,0 +1,67 @@
+id: imeko-wc
+name: IMEKO World Congress
+full_name: World Congress of the International Measurement Confederation (IMEKO World Congress)
+type: conference
+tier: minor
+areas: [general, communications]
+region: worldwide
+language: english
+frequency: irregular
+organizer: IMEKO (International Measurement Confederation)
+organizer_country: [international]
+proceedings: IMEKO conference proceedings (imeko.org, open access)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [8, 9]
+links:
+  website: https://imeko2027.org/
+notes:
+- Covers all areas of measurement science through the 26 IMEKO technical committees, including electrical measurement, digitalization, robotics and quantum measurement
+- Normally every three years; the most recent were Yokohama (2021) and Hamburg (2024)
+- Submit an extended abstract of at least 4 pages, reviewed by at least two reviewers, then a final paper of up to 6 pages
+- Authors can submit extended versions to peer-reviewed journals
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: XXIV edition
+  start: 2024-08-26
+  end: 2024-08-29
+  location: Hamburg, Germany
+  url: https://imeko.org/events/world-congresses/xxiv-imeko-world-congress
+  status: confirmed
+- year: 2027
+  label: XXV edition
+  start: 2027-08-30
+  end: 2027-09-03
+  location: Rimini, Italy (Palacongressi di Rimini)
+  url: https://imeko2027.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-15
+    label: Extended abstracts (min. 4 pages)
+  - kind: notification
+    date: 2027-02-28
+  - kind: other
+    date: 2027-05-18
+    label: Revised full papers
+  - kind: camera_ready
+    date: 2027-06-15
+    label: Final full papers
+sources:
+- https://imeko2027.org/
+- https://imeko2027.org/call-for-papers/
+- https://imeko2027.org/important-dates/
+- https://imeko2027.org/initial-author-instructions/
+- https://imeko.org/news/the-call-for-papers-for-the-xxv-imeko-world-congress-is-now-open
+- https://imeko.org/events/world-congresses
+- https://imeko.org/events/world-congresses/xxiv-imeko-world-congress
+- https://imeko.org/secretariat
+- https://imeko.org/proceedings
+- https://portal.core.edu.au/conf-ranks/?search=IMEKO&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadline time and time zone not stated

@@ -1,0 +1,63 @@
+id: acmcst
+name: ACMCST
+full_name: International Conference on Advanced Communications with Modern Circuits and Systems Technologies
+type: conference
+tier: minor
+areas: [communications, general, ai]
+region: africa
+language: english
+frequency: biennial
+organizer: MISET Research Laboratory, Sultan Moulay Slimane University
+organizer_country: [other]
+proceedings: Springer LNNS
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7, 8]
+  conference_months: [11]
+links:
+  website: https://www.acmcst.com/
+notes:
+- Moroccan conference on communications, circuits, embedded systems, power and intelligent systems; first held in 2025, second edition in 2027
+- Held at the Faculty of Science and Technology in Beni Mellal; hybrid (in person or online)
+- The 2025 proceedings are Springer LNNS volume 1852
+- Papers up to 12 pages, anonymous review by at least two reviewers
+- Not an ACM conference; the name is only an acronym
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-11-26
+  end: 2025-11-28
+  location: Beni Mellal, Morocco
+  url: https://acmcst.sciencesconf.org/
+  deadlines:
+  - kind: submission
+    date: 2025-08-15
+    label: Papers (extended from 2025-07-15)
+  - kind: notification
+    date: 2025-08-31
+- year: 2027
+  label: ACMCST 2027 (2nd)
+  start: 2027-11-10
+  end: 2027-11-12
+  location: Beni Mellal, Morocco (hybrid)
+  url: https://www.acmcst.com/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-07-31
+  - kind: notification
+    date: 2027-09-15
+  - kind: camera_ready
+    date: 2027-10-15
+sources:
+- https://www.acmcst.com/
+- https://acmcst-website.pages.dev/dates.html
+- https://acmcst-website.pages.dev/submission.html
+- https://acmcst.sciencesconf.org/
+- https://link.springer.com/book/10.1007/978-3-032-18857-1
+- https://portal.core.edu.au/conf-ranks/?search=ACMCST&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The submission page of the site gives other dates for notification (2027-09-30) and camera-ready (2027-10-20) than the home and dates pages used here

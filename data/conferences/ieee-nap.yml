@@ -1,0 +1,63 @@
+id: ieee-nap
+name: IEEE NAP
+full_name: "IEEE International Conference Nanomaterials: Applications & Properties"
+type: conference
+tier: minor
+areas: [general]
+region: europe
+language: english
+frequency: annual
+organizer: IEEE Nanotechnology Council with Sumy State University, University of Latvia and other partners
+organizer_country: [europe]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+fee: 600 EUR regular, 400 EUR student (2027, early, before 15 June)
+typical:
+  deadline_months: [4, 6]
+  conference_months: [9]
+links:
+  website: https://ieeenap.org/
+notes:
+- Conference on nanomaterials, thin films, quantum materials and nanoelectronic devices; closer to materials science than to core EECS
+- Held every year since 2011
+- Recent editions in Krakow 2022, Bratislava 2023, Riga 2024, Bratislava 2025 and Budva 2026
+- Two steps, first an abstract and then an optional manuscript after the abstract is accepted
+- Only peer-reviewed manuscripts are proposed for IEEE Xplore; one manuscript per presenter
+- Papers that are not presented are removed from the proceedings
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-09-06
+  end: 2026-09-11
+  location: Budva, Montenegro
+  url: https://ieeenap.org/ieee-nap26/
+- year: 2027
+  start: 2027-09-05
+  end: 2027-09-10
+  location: Riga, Latvia
+  url: https://ieeenap.org/
+  deadlines:
+  - kind: abstract
+    date: 2027-04-01
+  - kind: notification
+    date: 2027-05-15
+    label: Abstract acceptance
+  - kind: submission
+    date: 2027-06-15
+    label: Manuscripts (after abstract acceptance)
+sources:
+- https://ieeenap.org/
+- https://ieeenap.org/important-dates/
+- https://ieeenap.org/authors-guide/
+- https://ieeenap.org/organization/
+- https://ieeenap.org/fees/
+- https://ieeenap.org/ieee-nap26/
+- https://ieeenap.org/ieee-nap25/
+- https://ieeenap.org/ieee-nap24/
+- https://portal.core.edu.au/conf-ranks/?search=NAP&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadline time and time zone not stated
+- 2026 submission deadlines no longer shown on the site

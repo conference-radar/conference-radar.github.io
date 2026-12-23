@@ -1,0 +1,73 @@
+id: ukg
+name: UKG
+full_name: International Workshop on Users and Knowledge Graphs
+type: workshop
+tier: minor
+areas: [data, ai]
+region: europe
+language: english
+frequency: annual
+organizer: University of Liège, Cape Breton University and Saint Mary's University; held with SEMANTiCS
+organizer_country: [europe, canada]
+proceedings: CEUR-WS
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6]
+  conference_months: [9]
+links:
+  website: https://ukgworkshop.github.io/
+notes:
+- Workshop on how people use knowledge graphs, covering usability, exploration, visualization, explainability and LLM interfaces
+- Half-day event held with SEMANTiCS; 2nd edition in 2026 (Vienna 2025, Ghent 2026)
+- Published in joint CEUR-WS volumes with other SEMANTiCS events (Vol-4064 for 2025, Vol-4292 for 2026)
+- Full papers of 12 to 15 pages, short papers of 5 to 8 pages, demo, position and vision papers of 4 to 6 pages
+- Submission through OpenReview
+- Small, with three paper talks in the 2026 program
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st UKG, with SEMANTiCS 2025
+  start: 2025-09-03
+  end: 2025-09-03
+  location: Vienna, Austria
+  url: https://ukgworkshop.github.io/2025/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2025-06-07
+  - kind: submission
+    date: 2025-06-14
+  - kind: notification
+    date: 2025-07-05
+  - kind: camera_ready
+    date: 2025-08-05
+- year: 2026
+  label: 2nd UKG, with SEMANTiCS 2026
+  start: 2026-09-15
+  end: 2026-09-15
+  location: Ghent, Belgium
+  url: https://ukgworkshop.github.io/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-06-23
+    label: Extended from 2026-06-15
+  - kind: submission
+    date: 2026-06-30
+    label: Extended from 2026-06-25
+  - kind: notification
+    date: 2026-07-30
+  - kind: camera_ready
+    date: 2026-08-15
+sources:
+- https://ukgworkshop.github.io/
+- https://ukgworkshop.github.io/2025/
+- https://ceur-ws.org/Vol-4292/
+- https://ceur-ws.org/Vol-4064/
+- https://portal.core.edu.au/conf-ranks/?search=UKG&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadline time and time zone not stated
+- 2027 edition not yet announced

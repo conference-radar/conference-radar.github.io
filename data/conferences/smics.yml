@@ -1,0 +1,69 @@
+id: smics
+name: SMICS
+full_name: International Conference on Security of Modern Information and Communication Systems
+type: conference
+tier: minor
+areas: [security, crypto, ai]
+region: europe
+language: mixed
+frequency: annual
+organizer: Ivan Franko National University of Lviv, with the University of the National Education Commission (Krakow) and other universities
+organizer_country: [europe]
+proceedings: CEUR-WS (workshop papers); abstracts of the main tracks in the conference proceedings
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [9]
+  conference_months: [9, 10]
+links:
+  website: https://smics.lnu.edu.ua/en/
+notes:
+- Ukrainian and Polish cybersecurity and cryptology conference
+- Rebranding of SITS (State and Improvement of Security of Information and Telecommunication Systems); 2026 is announced as the 15th conference
+- Lviv in 2025, Krakow in 2026
+- Main tracks take abstracts of 3 to 5 pages in English, sent by email; these are not full papers
+- Two workshops take papers of more than 9 pages via CMT (AI for Cybersecurity, Cryptology and Data Security)
+- First author of a workshop paper must have at least 5 papers in DBLP
+- The 2025 cryptology workshop is CEUR-WS Vol-4191, where all 14 submitted papers were accepted
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-10-16
+  end: 2025-10-18
+  location: Lviv, Ukraine
+  url: https://smics2025.lnu.edu.ua/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-09-10
+    label: Applications and abstracts
+  - kind: notification
+    date: 2025-09-20
+    label: Abstracts
+- year: 2026
+  start: 2026-09-24
+  end: 2026-09-25
+  location: Krakow, Poland
+  url: https://smics.lnu.edu.ua/en/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-09-10
+    label: Registration form, abstracts and workshop papers
+  - kind: notification
+    date: 2026-09-10
+sources:
+- https://smics.lnu.edu.ua/en/
+- https://smics.lnu.edu.ua/en/dates
+- https://smics.lnu.edu.ua/en/authors
+- https://smics.lnu.edu.ua/en/tracks
+- https://smics2025.lnu.edu.ua/
+- https://ceur-ws.org/Vol-4191/
+- https://portal.core.edu.au/conf-ranks/?search=SMICS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2026 CEUR-WS volumes are planned by the organizers but were not found yet
+- The official dates page gives the same day for submission and notification in 2026
+- Deadline time and time zone not stated
+- 2027 edition not announced yet

@@ -1,0 +1,55 @@
+id: oedm
+name: OEDM
+full_name: ICDM Workshop on Optimization Based Techniques for Emerging Data Mining Problems
+type: workshop
+tier: minor
+areas: [data, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Workshop chairs from the Chinese Academy of Sciences, University of Nebraska at Omaha, University of Texas at Arlington and Peking University; co-located workshop of IEEE ICDM
+organizer_country: [china, usa]
+proceedings: IEEE Computer Society Press (ICDM workshop proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [8]
+  conference_months: [11]
+links:
+  website: https://fan-meng.github.io/ICDM-Workshop/OEDM-26/index.html
+notes:
+- Workshop on optimization methods for data mining and machine learning, such as convex and nonconvex optimization, matrix and tensor methods and large margin methods
+- Long-running series at ICDM; the organizers trace it back to an ICDM 2005 workshop
+- Held with the IEEE International Conference on Data Mining (ICDM), so the location rotates with ICDM
+- Accepted ICDM workshop papers are published in the dedicated ICDMW proceedings by IEEE Computer Society Press
+- Up to 8 pages plus 2 extra pages under the ICDM 2026 workshop rules
+- Half-day session in 2026
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: OEDM'26
+  start: 2026-11-12
+  end: 2026-11-12
+  location: Shenyang, China (with IEEE ICDM 2026)
+  url: https://fan-meng.github.io/ICDM-Workshop/OEDM-26/index.html
+  deadlines:
+  - kind: submission
+    date: 2026-08-20
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-09-18
+  - kind: camera_ready
+    date: 2026-10-05
+    time: "23:59"
+    tz: AoE
+sources:
+- https://fan-meng.github.io/ICDM-Workshop/OEDM-26/index.html
+- https://icdm2026.neu.edu.cn/Workshops/list.htm
+- https://icdm2026.neu.edu.cn/CallforWorkshops/list.htm
+- https://portal.core.edu.au/conf-ranks/?search=OEDM&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The list of past editions on the workshop page has no 2025 or 2008 entry
+- No 2027 edition announced yet

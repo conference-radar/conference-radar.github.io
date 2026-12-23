@@ -1,0 +1,69 @@
+id: erel-mir
+name: EReL@MIR
+full_name: Workshop on Efficient Representation Learning for Multimodal Information Retrieval
+type: workshop
+tier: minor
+areas: [data, ai, vision]
+region: worldwide
+language: english
+frequency: annual
+organizer: Academic organizers led from the University of Glasgow, as a workshop of ACM Multimedia 2026
+organizer_country: [international]
+proceedings: ACM DL (workshop proceedings of the host conference)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [11]
+links:
+  website: https://erel-mir.github.io/
+notes:
+- First edition with The Web Conference 2025 (Sydney), second with ACM Multimedia 2026; the host conference and season change
+- "Topics: efficient multimodal representation learning, fusion, generative and omni-modal retrieval, recommendation, real-time inference, benchmarks"
+- Papers of 4 to 8 pages plus references in ACM two-column format; double-blind review; on-site presentation required
+- Fast track for papers rejected from the host conference, decided by meta-reviewers from the earlier reviews
+- The 2026 programme was a half-day session with 2 keynotes and 7 oral papers
+editions:
+- year: 2025
+  label: 1st EReL@MIR
+  start: 2025-04-28
+  end: 2025-04-29
+  location: Sydney, Australia (with The Web Conference 2025)
+  url: https://erel-mir.github.io/2025/
+  deadlines:
+  - kind: submission
+    date: 2025-01-06
+    time: "23:59"
+    tz: AoE
+    label: Papers (extended from 2024-12-18)
+  - kind: notification
+    date: 2025-01-27
+  - kind: camera_ready
+    date: 2025-02-06
+- year: 2026
+  label: 2nd EReL@MIR
+  start: 2026-11-10
+  end: 2026-11-10
+  location: Rio de Janeiro, Brazil (with ACM Multimedia 2026)
+  url: https://erel-mir.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-07-26
+    label: Papers (extended from 2026-07-16)
+  - kind: notification
+    date: 2026-08-06
+  - kind: camera_ready
+    date: 2026-08-20
+sources:
+- https://erel-mir.github.io/
+- https://erel-mir.github.io/2025/
+- https://easychair.org/cfp/EReL-MIR2025
+- https://www2025.thewebconf.org/accepted-workshops
+- https://portal.core.edu.au/conf-ranks/?search=EReL&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Time and time zone of the 2026 deadline not stated
+- The 2025 dates are the two workshop days of the host conference; the exact day of the half-day session was not confirmed
+- No 2027 edition announced yet

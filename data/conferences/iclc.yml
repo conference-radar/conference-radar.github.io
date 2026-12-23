@@ -1,0 +1,62 @@
+id: iclc
+name: ICLC
+full_name: International Conference on Live Coding
+type: conference
+tier: minor
+areas: [general, software]
+region: worldwide
+language: english
+frequency: irregular
+organizer: TOPLAP live coding community, with local hosts (Lambdasonic, Royal Conservatoire of Antwerp and De Singel in 2027)
+organizer_country: [international]
+proceedings: ICLC proceedings (one DOI per article)
+archival: true
+fee: 270 EUR standard, 150 EUR community, 370 EUR supported rate (2027)
+rank:
+  core: Unranked
+typical:
+  deadline_months: [8, 9]
+  conference_months: [3, 5]
+links:
+  website: https://iclc.toplap.org/
+notes:
+- Research and arts conference on live coding, writing and changing code as a performance, with papers next to concerts, workshops and installations
+- Single-blind review with at least two reviewers per submission; no submission fee
+- Short papers of 2 to 4 pages and long papers of 5 to 12 pages; performance and workshop abstracts are also in the proceedings
+- Proceedings are published by the conference itself, not in a publisher's series; past ones are on Zenodo
+- "First held in Leeds in 2015; no edition in 2018, 2022 or 2026"
+- "Location rotates worldwide: Utrecht 2023, Shanghai 2024, Barcelona 2025, Antwerp 2027"
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 9th ICLC
+  start: 2025-05-27
+  end: 2025-05-31
+  location: Barcelona, Spain
+  url: https://iclc.toplap.org/2025/
+- year: 2027
+  label: 10th ICLC
+  start: 2027-03-09
+  end: 2027-03-13
+  location: Royal Conservatoire of Antwerp and De Singel, Antwerp, Belgium
+  url: https://iclc.toplap.org/2027/
+  deadlines:
+  - kind: submission
+    date: 2026-09-01
+    label: Papers, performances, workshops and installations (extended)
+  - kind: notification
+    date: 2026-11-21
+    label: At the latest
+sources:
+- https://iclc.toplap.org/
+- https://iclc.toplap.org/2027/
+- https://iclc.toplap.org/2027/call.html
+- https://iclc.toplap.org/2025/
+- https://iclc.toplap.org/2025/call.html
+- https://iclc.toplap.org/2023/catalogue/
+- https://event.fourwaves.com/iclc2027/registration
+- https://portal.core.edu.au/conf-ranks/?search=ICLC&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Submission deadline of the 2025 edition not recorded
+- CCF 2026 list not checked directly on ccf.org.cn

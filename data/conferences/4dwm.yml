@@ -1,0 +1,49 @@
+id: 4dwm
+name: ReGen4D
+full_name: "Workshop on 4D World Models: Bridging Generation and Reconstruction"
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: north-america
+language: english
+organizer: Brown University with partners from CMU, TU Munich, Zhejiang University, University of Pennsylvania and Meta (CVPR workshop)
+organizer_country: [usa]
+proceedings: CVPR Workshops proceedings (CVF Open Access, IEEE Xplore)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [6]
+links:
+  website: https://ivl.cs.brown.edu/4dworldmodels/
+notes:
+- Half-day CVPR 2026 workshop on reconstructing and generating dynamic 3D scenes (radiance fields, Gaussian splatting, avatars, world models)
+- ReGen4D is the short name in the CVPR 2026 workshop program and on CVF Open Access; the workshop site uses only the full title
+- Full papers and dataset papers up to 8 pages plus references, peer reviewed through CMT
+- Accepted papers are published in the CVPR 2026 workshop proceedings and presented as 5-minute spotlight talks
+- "Different from the 4DVision workshop (4D Vision: Modeling the Dynamic World), also held at CVPR 2026"
+editions:
+- year: 2026
+  start: 2026-06-04
+  end: 2026-06-04
+  location: Denver, Colorado, USA (with CVPR 2026)
+  url: https://ivl.cs.brown.edu/4dworldmodels/
+  deadlines:
+  - kind: submission
+    date: 2026-03-11
+    time: "23:59"
+    tz: AoE
+    label: Papers (extended)
+  - kind: notification
+    date: 2026-03-23
+  - kind: camera_ready
+    date: 2026-04-07
+sources:
+- https://ivl.cs.brown.edu/4dworldmodels/
+- https://openaccess.thecvf.com/CVPR2026_workshops/ReGen4D
+- https://cvpr.thecvf.com/Conferences/2026/Workshops
+- https://portal.core.edu.au/conf-ranks/?search=ReGen4D&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No earlier edition found and no next edition announced as of 2026-12-23, so the frequency is unknown

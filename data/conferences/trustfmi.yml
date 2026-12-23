@@ -1,0 +1,51 @@
+id: trustfmi
+name: TrustFMI
+full_name: Workshop on Trustworthy Foundation Models in Medical Imaging
+type: workshop
+tier: minor
+areas: [vision, ai, security]
+region: japan
+language: english
+frequency: irregular
+organizer: Organizers from University of Hyogo, Institute of Science Tokyo and Panasonic Holdings (co-located with ACCV)
+organizer_country: [japan]
+proceedings: Springer LNCS (ACCV 2026 workshop proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [10]
+  conference_months: [12]
+links:
+  website: https://rashedlab.github.io/TrustFMI
+notes:
+- Half-day workshop at ACCV 2026 on reliability, privacy, fairness and clinical safety of medical foundation models
+- Full papers 6 to 8 pages, short papers 4 pages, references not counted; LNCS style, submitted on OpenReview
+- Double-blind review by at least two reviewers
+- Only accepted full papers go into the ACCV 2026 proceedings; short and position papers are presented but not published
+- Papers are also free to read on the CVF open access site
+- Invited talks, oral sessions, posters and a panel in 2026
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-12-14
+  end: 2026-12-14
+  location: Osaka, Japan (with ACCV 2026)
+  url: https://rashedlab.github.io/TrustFMI
+  deadlines:
+  - kind: submission
+    date: 2026-10-01
+    label: Extended from 2026-09-25
+  - kind: notification
+    date: 2026-10-16
+  - kind: camera_ready
+    date: 2026-10-23
+sources:
+- https://rashedlab.github.io/TrustFMI
+- https://accv2026.org/workshops/
+- https://openaccess.thecvf.com/ACCV2026_workshops/TrustFMI
+- https://portal.core.edu.au/conf-ranks/?search=TrustFMI&by=all&source=ICORE2026
+unverified:
+- No earlier edition and no plan for a next edition found on the workshop site
+- Deadline time zone not stated
+last_verified: 2026-12-23

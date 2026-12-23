@@ -1,0 +1,74 @@
+id: cvis
+name: CVIS
+full_name: Annual Conference on Vision and Intelligent Systems
+type: conference
+tier: minor
+areas: [vision, ai]
+region: north-america
+language: english
+frequency: annual
+organizer: University of Waterloo
+organizer_country: [canada]
+proceedings: Journal of Computational Vision and Imaging Systems (KWVIS Society), special issue, optional for accepted papers
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [11]
+  conference_months: [12]
+links:
+  website: https://cvis-conference.com/
+notes:
+- Small conference on AI, computer vision and imaging, held at the University of Waterloo, Canada
+- Papers of up to 4 pages plus references, anonymized and reviewed through OpenReview
+- Accepted papers appear in a special issue of the Journal of Computational Vision and Imaging Systems unless the authors opt out
+- Registration is free (2025 and 2026)
+- Not listed in ICORE2026
+fee: Free (2026)
+editions:
+- year: 2025
+  label: 11th edition
+  start: 2025-12-15
+  end: 2025-12-16
+  location: Waterloo, Canada (University of Waterloo)
+  url: https://uwcvis.github.io/cvis2025/
+  deadlines:
+  - kind: submission
+    date: 2025-11-21
+    time: "23:59"
+    tz: EST
+    label: Papers (extended)
+  - kind: notification
+    date: 2025-12-01
+    time: "23:59"
+    tz: EST
+  - kind: camera_ready
+    date: 2026-02-15
+    time: "23:59"
+    tz: EST
+- year: 2026
+  label: 12th edition
+  start: 2026-12-09
+  end: 2026-12-10
+  location: Waterloo, Canada (University of Waterloo)
+  url: https://cvis-conference.com/
+  deadlines:
+  - kind: submission
+    date: 2026-11-06
+    time: "23:59"
+    tz: EST
+    label: Paper registration and full papers (extended)
+  - kind: notification
+    date: 2026-11-20
+    time: "23:59"
+    tz: EST
+sources:
+- https://cvis-conference.com/
+- https://cvis-conference.com/call-for-papers
+- https://cvis-conference.com/author-guidelines
+- https://uwcvis.github.io/cvis2025/
+- https://uwcvis.github.io/cvis2025/author-guidelines
+- https://portal.core.edu.au/conf-ranks/?search=CVIS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2026 camera-ready date is still "TBA" on the official site

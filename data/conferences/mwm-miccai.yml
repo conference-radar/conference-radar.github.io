@@ -1,0 +1,48 @@
+id: mwm-miccai
+name: MWM (MICCAI)
+full_name: International Workshop on Medical World Model
+type: workshop
+tier: minor
+areas: [ai, vision]
+region: europe
+language: english
+organizer: MWM organizers (Jinan University, The University of Sydney, Case Western Reserve University, The University of Auckland), held with MICCAI
+organizer_country: [china, australia, usa, new-zealand]
+proceedings: Springer LNCS (joint MICCAI Satellite Events proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [10]
+links:
+  website: https://mwm2026.github.io/
+notes:
+- MICCAI workshop on world models in medicine (digital twins, simulation-based AI, multimodal health models)
+- First edition in 2026, a half-day event with 8 oral and 12 poster papers
+- Papers of up to 8 pages plus 2 pages of references in Springer LNCS format
+- Single-blind review on OpenReview
+- MWM papers are listed among the MICCAI 2026 satellite event papers published with Springer
+- Hosts three MICCAI 2026 challenges (FoundUS, MVAA and CMRSeg)
+- Different from the AAAI-27 workshop on medical world models (MedWM)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-10-01
+  end: 2026-10-01
+  location: Strasbourg, France (with MICCAI 2026)
+  url: https://mwm2026.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-07-20
+  - kind: camera_ready
+    date: 2026-08-01
+sources:
+- https://mwm2026.github.io/
+- https://papers.miccai.org/miccai-2026-sat/categories
+- https://conferences.miccai.org/2026/en/OPEN-ACCESS-AND-PROCEEDINGS.html
+- https://portal.core.edu.au/conf-ranks/?search=MWM&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Notification date and deadline time zone not stated on the site
+- No 2027 edition announced yet

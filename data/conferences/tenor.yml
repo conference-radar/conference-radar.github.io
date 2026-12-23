@@ -1,0 +1,67 @@
+id: tenor
+name: TENOR
+full_name: International Conference on Technologies for Music Notation and Representation
+type: conference
+tier: minor
+areas: [general, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: TENOR steering committee with a rotating host; Orpheus Institute, Ghent in 2027
+organizer_country: [international]
+proceedings: TENOR proceedings (open access on the conference website, with ISBN)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [11, 1]
+  conference_months: [4, 5]
+links:
+  website: https://www.tenor-conference.org/
+notes:
+- Research and tools for music notation and representation, including software, AI and machine learning, computer-aided composition and live coding
+- Music technology venue, at the edge of the EECS scope
+- Held since 2015 and moves around the world (Zurich 2024, Beijing 2025, Vienna 2026, Ghent 2027)
+- Double-blind peer review; papers of 4 to 12 pages, submitted in full
+- Also takes workshop proposals and artistic presentations
+- "Theme of the 2027 edition: Notation of Electronic Music"
+- "Fee in 2027: 100 EUR regular, 50 EUR students"
+- Presentation in person is expected in 2027
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-05-21
+  end: 2026-05-24
+  location: Vienna, Austria
+  url: https://soundscore.org/TENOR26/
+  deadlines:
+  - kind: submission
+    date: 2026-01-08
+  - kind: notification
+    date: 2026-03-14
+  - kind: camera_ready
+    date: 2026-03-27
+- year: 2027
+  start: 2027-04-21
+  end: 2027-04-23
+  location: Ghent, Belgium
+  url: https://orpheusinstituut.be/en/news/tenor2027
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-11-21
+    label: Extended from 2026-11-14
+  - kind: notification
+    date: 2027-01-21
+  - kind: camera_ready
+    date: 2027-02-22
+sources:
+- https://www.tenor-conference.org/
+- https://www.tenor-conference.org/proceedings.html
+- https://orpheusinstituut.be/en/news/tenor2027
+- https://soundscore.org/TENOR26/
+- https://soundscore.org/TENOR26/submission.html
+- https://portal.core.edu.au/conf-ranks/?search=TENOR&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadline time and time zone not stated

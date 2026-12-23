@@ -1,0 +1,58 @@
+id: wild-vision
+name: WILD VISION
+full_name: Workshop on Reliable and Responsible Computer Vision in the Wild
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: europe
+language: english
+frequency: irregular
+organizer: Workshop organizers (University of Groningen, University of Leon, University of Salerno, CINI); co-located with BMVC
+organizer_country: [europe]
+proceedings: BMVC 2026 proceedings (with the main conference papers)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [9]
+  conference_months: [11]
+links:
+  website: https://wildvisionworkshop.github.io/wildvision2026/
+notes:
+- Workshop on robust, reliable and responsible computer vision in unconstrained real-world conditions
+- Half-day event at BMVC 2026 (an in-person conference) with 10 oral papers and 2 invited talks given online
+- Grew out of a Pattern Recognition special issue on computer vision from bench to the wild
+- Papers must be longer than five pages and follow the BMVC format; submission via Microsoft CMT
+- The workshop states that accepted papers are published in the proceedings together with those of BMVC
+- Different from CVinW, the Computer Vision in the Wild workshop at CVPR
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: With BMVC 2026
+  start: 2026-11-26
+  end: 2026-11-26
+  location: Lancaster, UK
+  url: https://wildvisionworkshop.github.io/wildvision2026/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-09-27
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-10-20
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-10-30
+    time: "23:59"
+    tz: AoE
+sources:
+- https://wildvisionworkshop.github.io/wildvision2026/
+- https://bmvc2026.bmva.org/programme/workshops/
+- https://bmvc2026.bmva.org/calls/call-for-workshops/
+- https://portal.core.edu.au/conf-ranks/?search=WILD&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Whether the workshop papers are already online in the BMVC 2026 proceedings was not confirmed
+- Next edition not announced

@@ -1,0 +1,61 @@
+id: cpem
+name: CPEM
+full_name: Conference on Precision Electromagnetic Measurements
+type: conference
+tier: minor
+areas: [general, communications]
+region: worldwide
+language: english
+frequency: biennial
+organizer: 'CPEM Executive Committee with a national metrology institute as host (2026: Centro Espanol de Metrologia), technically co-sponsored by IEEE IMS'
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+fee: 1,200 EUR early bird (1,100 EUR IEEE member), 1,400 EUR standard (1,300 EUR IEEE member) (2026)
+typical:
+  deadline_months: [3]
+  conference_months: [7, 9]
+links:
+  website: https://cpem2026.com/
+notes:
+- Conference on electromagnetic measurements at the highest accuracy, from DC to optical frequencies; 2026 is the 35th edition
+- Attended mostly by national metrology institutes, university laboratories and instrument makers; more than 400 participants expected in 2026
+- Summary papers of two pages in IEEE format, reviewed by at least two committee members
+- Extended papers can be submitted to a special section of IEEE Transactions on Instrumentation and Measurement (November 1 to 30, 2026)
+- Topics include quantum standards, impedance, power and energy, RF and microwave, time and frequency, and AI for electrical measurements
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  start: 2024-07-08
+  end: 2024-07-12
+  location: Denver, Colorado, USA
+- year: 2026
+  label: CPEM 2026 (35th)
+  start: 2026-09-06
+  end: 2026-09-11
+  location: Madrid, Spain
+  url: https://cpem2026.com/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-03-15
+    time: "23:59"
+    tz: UTC
+    label: Summary papers (extended from 2026-02-27)
+  - kind: notification
+    date: 2026-05-20
+sources:
+- https://cpem2026.com/
+- https://cpem2026.com/author
+- https://cpem2026.com/organization
+- https://cpem2026.com/program
+- https://cdn.sanity.io/files/jaxrlx7s/production/13bd9bc663d5915fa84d2944ccda316380a14156.pdf
+- https://cdn.sanity.io/files/jaxrlx7s/production/eb7ad7c810a1f7d28dcbfbdeb65e1f8c8a14c097.pdf
+- https://api.crossref.org/works/10.1109/cpem68396.2026
+- https://api.crossref.org/works/10.1109/cpem61406.2024
+- https://portal.core.edu.au/conf-ranks/?search=CPEM&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Place and dates of CPEM 2028 (the 2026 program had an announcement at the closing session, but the site does not give them)

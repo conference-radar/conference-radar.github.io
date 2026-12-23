@@ -1,0 +1,58 @@
+id: eval4sd
+name: Eval4SD
+full_name: Workshop on Evaluating LLMs for Specialized Domains
+type: workshop
+tier: minor
+areas: [nlp, ai]
+region: europe
+language: english
+organizer: University of Hamburg (Language Technology Group and Trustworthy AI Lab), co-located with KONVENS
+organizer_country: [europe]
+proceedings: ACL Anthology
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [9]
+links:
+  website: https://eval4sd.github.io/
+notes:
+- Workshop on evaluating large language models in specialized domains such as law, medicine, finance, education and the digital humanities
+- First edition in 2026, co-located with KONVENS in Hamburg and held in hybrid form on the morning of 15 September, before the main conference opened
+- Focus on LLM benchmarking, replication of domain research, and metrics and evaluation methodology
+- Long papers up to 8 pages and short or position papers up to 4 pages plus references (ACL template), double-blind review on OpenReview
+- The call says that the proceedings are published in the ACL Anthology; a non-archival option exists
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition
+  start: 2026-09-15
+  end: 2026-09-15
+  location: Hamburg, Germany (with KONVENS 2026)
+  url: https://eval4sd.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-07-08
+    time: "23:59"
+    tz: CEST
+    label: Papers (extended from 2026-07-03)
+  - kind: notification
+    date: 2026-08-05
+    time: "23:59"
+    tz: CEST
+  - kind: camera_ready
+    date: 2026-08-15
+    time: "23:59"
+    tz: CEST
+sources:
+- https://eval4sd.github.io/
+- https://eval4sd.github.io/cfp/
+- https://eval4sd.github.io/committee/
+- https://konvens2026.uni-hamburg.de/index.php/dates-program/
+- https://konvens2026.uni-hamburg.de/index.php/workshops-germeval-tutorials/
+- https://portal.core.edu.au/conf-ranks/?search=Eval4SD&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2026 proceedings were not found in the ACL Anthology on 2026-12-23
+- Whether a second edition will take place

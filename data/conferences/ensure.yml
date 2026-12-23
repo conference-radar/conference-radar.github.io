@@ -1,0 +1,48 @@
+id: ensure
+name: ENSURE
+full_name: International Workshop on Evolving Networks towards SecUre and Resilient Agentic AchitEctures
+type: workshop
+tier: minor
+areas: [networking, security, ai]
+region: europe
+language: english
+organizer: Researchers from Universidad de Murcia, UBITECH and Orange Romania, as a workshop of ICIN (organized by DNAC)
+organizer_country: [europe]
+proceedings: ICIN conference proceedings (IEEE Xplore)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [3]
+links:
+  website: https://www.icin-conference.org/index.php/ensure-2027/
+notes:
+- First edition in 2027 with ICIN 2027; supported by the EU projects AGENTIC6G, AICYROS and CASTOR
+- "Topics: trust and governance in AI-native networks, 6G security and trust, zero-touch security management, IoT-edge-cloud continuum security, privacy, testbeds"
+- Papers up to 7 pages including references in IEEE two-column format, submitted through EDAS
+- ICIN is technically co-sponsored by IEEE and IEEE ComSoc and submits accepted and presented papers to IEEE Xplore
+- The spelling "AchitEctures" in the full name is as printed on the official page
+editions:
+- year: 2027
+  label: 1st ENSURE
+  start: 2027-03-15
+  end: 2027-03-15
+  location: Pisa, Italy (with ICIN 2027)
+  url: https://www.icin-conference.org/index.php/ensure-2027/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-03
+  - kind: notification
+    date: 2027-01-18
+  - kind: camera_ready
+    date: 2027-02-07
+sources:
+- https://www.icin-conference.org/index.php/ensure-2027/
+- https://www.icin-conference.org/index.php/submissions/
+- https://portal.core.edu.au/conf-ranks/?search=ENSURE&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Time and time zone of the deadlines not stated
+- The workshop page only says "conference proceedings"; the IEEE Xplore statement is on the ICIN submissions page and does not mention workshop papers separately

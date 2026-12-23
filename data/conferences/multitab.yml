@@ -1,0 +1,50 @@
+id: multitab
+name: MultiTab
+full_name: MICCAI Workshop on Multimodal Learning with Medical Tabular Data
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: worldwide
+language: english
+organizer: Organizers from Télécom Paris, Imperial College London, Helmholtz Munich and TU Munich; co-located with MICCAI 2026
+organizer_country: [europe]
+proceedings: Springer LNCS (MICCAI 2026 Workshops and Challenges)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [9, 10]
+links:
+  website: https://multitab-miccai-2026.github.io/
+notes:
+- Workshop on learning from clinical tabular data (health records, lab values, omics) together with medical images
+- Two-hour event at MICCAI 2026 with a keynote, talks and posters
+- Papers of 8 pages plus references in LNCS format; double-blind review through OpenReview, no supplementary material
+- 12 papers of the 2026 edition are on the MICCAI open access site for satellite events
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: With MICCAI 2026
+  start: 2026-09-27
+  end: 2026-09-27
+  location: Strasbourg, France
+  url: https://multitab-miccai-2026.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-07-07
+    label: Extended from 2026-07-01
+  - kind: notification
+    date: 2026-07-31
+  - kind: camera_ready
+    date: 2026-08-07
+sources:
+- https://multitab-miccai-2026.github.io/
+- https://conferences.miccai.org/2026/en/workshops.asp
+- https://papers.miccai.org/miccai-2026-sat/
+- https://papers.miccai.org/miccai-2026-sat/MultiTab_001.html
+- https://portal.core.edu.au/conf-ranks/?search=MultiTab&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadline time and time zone not stated
+- Whether another edition is planned

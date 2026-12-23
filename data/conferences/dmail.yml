@@ -1,0 +1,87 @@
+id: dmail
+name: DMAIL
+full_name: International Workshop on Data Mining and AI for Law
+type: workshop
+tier: minor
+areas: [data, ai, nlp]
+region: worldwide
+language: english
+frequency: annual
+organizer: Haihua Chen, University of North Texas, with co-chairs from VinUniversity, Hugging Face and ETH Zurich; co-located with IEEE BigData (2026) and IEEE ICDM (2025)
+organizer_country: [usa]
+proceedings: IEEE Xplore (workshop proceedings of the host conference)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [9, 10]
+  conference_months: [11, 12]
+links:
+  website: https://dmail-workshop.github.io/DMAIL2026/
+notes:
+- Workshop on legal text mining, legal reasoning, retrieval and large language models for law
+- 1st edition at IEEE ICDM 2025, 2nd at IEEE BigData 2026, so the host conference can change
+- 2026 papers up to 8 pages plus 2 extra pages in IEEE two-column format; triple-blind review
+- IEEE BigData publishes all accepted workshop papers in its workshop proceedings (IEEE Computer Society Press)
+- 10 papers accepted in 2026
+- Deadlines were extended in both editions
+editions:
+- year: 2025
+  label: 1st DMAIL, with IEEE ICDM 2025
+  start: 2025-11-14
+  end: 2025-11-14
+  location: Washington DC, USA
+  url: https://dmail-workshop.github.io/DMAIL2025/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-09-10
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2025-09-01
+  - kind: notification
+    date: 2025-09-19
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2025-09-25
+    time: "23:59"
+    tz: AoE
+- year: 2026
+  label: 2nd DMAIL, with IEEE BigData 2026
+  start: 2026-12-14
+  end: 2026-12-14
+  location: Phoenix, Arizona, USA (hybrid)
+  url: https://dmail-workshop.github.io/DMAIL2026/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-10-15
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2026-09-30
+  - kind: notification
+    date: 2026-11-01
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-11-15
+    time: "23:59"
+    tz: AoE
+sources:
+- https://dmail-workshop.github.io/DMAIL2026/
+- https://dmail-workshop.github.io/DMAIL2026/dates/
+- https://dmail-workshop.github.io/DMAIL2026/cfp/
+- https://dmail-workshop.github.io/DMAIL2026/organization/
+- https://dmail-workshop.github.io/DMAIL2026/accepted-papers/
+- https://dmail-workshop.github.io/DMAIL2025/dates/
+- https://dmail-workshop.github.io/DMAIL2025/cfp/
+- https://dmail-workshop.github.io/DMAIL2025/program/
+- https://bigdataieee.org/BigData2026/program/workshop-schedule/
+- https://bigdataieee.org/BigData2026/assets/docs/ieee-bigdata-2026-program-schedule.pdf
+- https://bigdataieee.org/BigData2026/calls/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=DMAIL&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The workshop site says 2026-12-17 (tentative); the date shown is from the final IEEE BigData workshop schedule
+- 2027 edition and its host conference not yet announced

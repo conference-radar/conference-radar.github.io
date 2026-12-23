@@ -1,0 +1,95 @@
+id: siam-imr
+name: SIAM IMR
+full_name: SIAM International Meshing Roundtable Workshop
+type: workshop
+tier: minor
+areas: [general, software]
+region: worldwide
+language: english
+frequency: annual
+organizer: SIAM and the IMR Steering Committee
+organizer_country: [usa]
+proceedings: SIAM (SIAM Publications Library)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [9, 10]
+  conference_months: [2, 3]
+links:
+  website: https://internationalmeshingroundtable.com/
+notes:
+- Long-running workshop on mesh generation, geometry processing and meshing for scientific and high-performance computing
+- Became a SIAM workshop in 2022; now held with a SIAM conference (PP26 in 2026, CSE27 in 2027)
+- Rotates between North America and Europe (Amsterdam 2023, Baltimore 2024, Fort Worth 2025, Berlin 2026)
+- Full papers are peer-reviewed in two phases and published in the Proceedings of the SIAM International Meshing Roundtable with a DOI
+- Also takes research notes, posters and a meshing contest; research notes only appear on the IMR website
+- Top papers are invited to a special issue of Engineering with Computers
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: SIAM IMR26
+  start: 2026-03-03
+  end: 2026-03-06
+  location: Berlin, Germany
+  url: https://internationalmeshingroundtable.com/imr34/
+  deadlines:
+  - kind: submission
+    date: 2025-10-01
+    time: "23:59"
+    tz: AoE
+    label: Full papers
+  - kind: notification
+    date: 2025-12-15
+    label: Preliminary decision
+  - kind: camera_ready
+    date: 2026-02-01
+    time: "23:59"
+    tz: AoE
+- year: 2027
+  label: SIAM IMR27
+  start: 2027-02-22
+  end: 2027-02-25
+  location: Pittsburgh, Pennsylvania, USA (with SIAM CSE27)
+  url: https://internationalmeshingroundtable.com/imr35/
+  deadlines:
+  - kind: submission
+    date: 2026-09-25
+    time: "23:59"
+    tz: AoE
+    label: Full papers
+  - kind: notification
+    date: 2026-11-16
+    label: Preliminary decision
+  - kind: notification
+    date: 2026-12-18
+    label: Final decision after major revisions
+  - kind: submission
+    date: 2026-12-23
+    time: "23:59"
+    tz: AoE
+    label: Research notes
+  - kind: notification
+    date: 2027-01-08
+    label: Research notes
+  - kind: camera_ready
+    date: 2027-01-29
+    time: "23:59"
+    tz: AoE
+    label: Full papers
+  - kind: submission
+    date: 2027-02-15
+    time: "23:59"
+    tz: AoE
+    label: Posters (note of commitment due 2027-01-14)
+sources:
+- https://internationalmeshingroundtable.com/imr35/
+- https://internationalmeshingroundtable.com/imr35/call-for-papers/
+- https://internationalmeshingroundtable.com/imr35/research-notes/
+- https://internationalmeshingroundtable.com/imr35/posters/
+- https://internationalmeshingroundtable.com/imr34/
+- https://internationalmeshingroundtable.com/imr34/call-for-papers/
+- https://internationalmeshingroundtable.com/previous-imrs/
+- https://internationalmeshingroundtable.com/steering-committee/
+- https://portal.core.edu.au/conf-ranks/?search=Meshing&by=all&source=ICORE2026
+last_verified: 2026-12-23

@@ -1,0 +1,51 @@
+id: dtf
+name: DTF
+full_name: Workshop on Leveraging Derived Text Formats to Unlock Copyrighted Collections for Open Science
+type: workshop
+tier: minor
+areas: [nlp, data]
+region: europe
+language: english
+frequency: irregular
+organizer: Text+ consortium members (University of Trier, Göttingen State and University Library, German National Library and others); co-located workshop of LREC
+organizer_country: [europe]
+proceedings: ACL Anthology (ELRA)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [5]
+links:
+  website: https://text-plus.org/aktuelles/veranstaltungen/2026-05-12-lrec-dtf/
+notes:
+- Workshop on derived text formats (extracted features), which let researchers share data from copyrighted or private texts
+- Covers creation, legal questions, standards and use in NLP, corpus linguistics and digital humanities
+- Held once so far, with LREC 2026 in Palma as a hybrid event
+- Proceedings published by ELRA and in the ACL Anthology (2026.dtf-1)
+- Papers of 4 to 8 pages without references in the LREC style
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: With LREC 2026
+  start: 2026-05-12
+  end: 2026-05-12
+  location: Palma, Mallorca, Spain (hybrid)
+  url: https://text-plus.org/aktuelles/veranstaltungen/2026-05-12-lrec-dtf/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-03-02
+    tz: AoE
+    label: Extended deadline
+  - kind: notification
+    date: 2026-03-11
+  - kind: camera_ready
+    date: 2026-03-30
+sources:
+- https://text-plus.org/aktuelles/veranstaltungen/2026-05-12-lrec-dtf/
+- https://aclanthology.org/volumes/2026.dtf-1/
+- https://portal.core.edu.au/conf-ranks/?search=DTF&by=all&source=ICORE2026
+unverified:
+- No later edition announced
+last_verified: 2026-12-23

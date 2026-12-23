@@ -1,0 +1,55 @@
+id: pp-misdet
+name: PP-MisDet
+full_name: "Workshop From Perception to Persuasion: Challenges and Advances in Misinformation Detection in Society"
+type: workshop
+tier: minor
+areas: [vision, security, ai]
+region: north-america
+language: english
+organizer: Workshop organizers from The University of Queensland and the University at Albany, SUNY; co-located with CVPR
+organizer_country: [australia, usa]
+proceedings: IEEE Xplore and CVF Open Access (CVPR Workshops)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [6]
+links:
+  website: https://eecs.uq.edu.au/CVPR2026
+notes:
+- Half-day CVPR workshop on visual and multimodal misinformation, media forensics, provenance and human trust
+- Papers up to 8 pages in CVPR style, blind review, submitted on CMT
+- Papers published in the CVPR 2026 Workshops proceedings
+- 2026 edition also ran the DGM4+ challenge on global scene inconsistency detection
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: with CVPR 2026
+  start: 2026-06-04
+  end: 2026-06-04
+  location: Denver, USA (with CVPR 2026)
+  url: https://eecs.uq.edu.au/CVPR2026
+  deadlines:
+  - kind: submission
+    date: 2026-03-06
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-03-20
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-04-10
+    time: "23:59"
+    tz: AoE
+sources:
+- https://eecs.uq.edu.au/CVPR2026
+- https://eecs.uq.edu.au/files/26806/PP-MisDet_CVPR%202026.pdf
+- https://cvpr.thecvf.com/virtual/2026/workshop/36100
+- https://openaccess.thecvf.com/CVPR2026_workshops/PPMisDet
+- https://portal.core.edu.au/conf-ranks/?search=MISDET&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The PDF call gives 2026-04-03 as the notification date, while the workshop page gives 2026-03-20
+- No earlier edition found, and no 2027 edition announced yet

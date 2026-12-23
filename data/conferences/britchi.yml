@@ -1,0 +1,76 @@
+id: britchi
+name: BritCHI
+full_name: BCS British HCI Conference (International BCS Human-Computer Interaction Conference)
+type: conference
+tier: minor
+areas: [general]
+region: europe
+language: english
+frequency: annual
+organizer: BCS Interaction Specialist Group (2026 host -> Brunel University of London)
+organizer_country: [europe]
+proceedings: BCS Electronic Workshops in Computing (eWiC), on ScienceOpen
+archival: true
+rank:
+  core: National
+typical:
+  deadline_months: [5, 7]
+  conference_months: [11]
+links:
+  website: https://www.britchi.uk/
+notes:
+- Annual UK conference on human-computer interaction, run by the BCS Interaction Specialist Group; 39th edition in 2026
+- Called BCS HCI or British HCI in earlier years
+- Hosted by a different UK university each year (Cardiff 2025, Brunel 2026)
+- Open access proceedings with DOI; the call says papers are indexed in Scopus, Web of Science CPCI and the ACM Digital Library
+- Full papers of 6 to 10 pages without references, double-blind, at least three reviews
+- 25 full papers and 40 short papers in the 2026 program
+- Also has alt.britchi, a doctoral consortium, workshops and a student research competition
+- Listed in ICORE2026 as British Computer Society Conference on Human-Computer Interaction (HCI)
+editions:
+- year: 2025
+  label: BCS HCI 2025
+  start: 2025-11-09
+  end: 2025-11-11
+  location: Cardiff University, Cardiff, UK
+  url: https://www.britchi.uk/2025/
+  status: confirmed
+- year: 2026
+  label: 39th edition
+  start: 2026-11-01
+  end: 2026-11-03
+  location: Brunel University of London, London, UK
+  url: https://www.britchi.uk/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-05-21
+    tz: AoE
+    label: Full papers
+  - kind: notification
+    date: 2026-07-02
+    label: Full papers (approximate)
+  - kind: camera_ready
+    date: 2026-07-30
+    label: Full papers
+  - kind: submission
+    date: 2026-07-16
+    tz: AoE
+    label: Short papers
+  - kind: notification
+    date: 2026-08-20
+    label: Short papers (approximate)
+  - kind: camera_ready
+    date: 2026-08-27
+    label: Short papers
+sources:
+- https://www.britchi.uk/
+- https://www.britchi.uk/authors/
+- https://www.britchi.uk/authors/papers/
+- https://www.britchi.uk/2025/
+- https://www.brunel.ac.uk/news-and-events/events/2026/BCS-BritCHI-2026-conference
+- https://portal.core.edu.au/conf-ranks/?search=British&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2025 submission deadlines not recorded
+- Next edition not announced yet

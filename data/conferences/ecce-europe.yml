@@ -1,0 +1,74 @@
+id: ecce-europe
+name: ECCE Europe
+full_name: Energy Conversion Congress and Expo Europe
+type: conference
+tier: minor
+areas: [communications]
+region: europe
+language: english
+frequency: annual
+organizer: IEEE Power Electronics Society (PELS) and European Center for Power Electronics (ECPE)
+organizer_country: [international, europe]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [8, 9]
+links:
+  website: https://www.ecce-europe.org/2027/
+notes:
+- European power electronics and energy conversion congress run by IEEE PELS and ECPE since 2024; one of three regional ECCE events next to North America and Asia
+- Darmstadt 2024, Birmingham 2025, Valencia 2026, Aachen 2027 (hosted by RWTH Aachen University)
+- Over 900 participants from 45 countries in 2026, with 270 lectures and over 300 posters
+- Submission is an extended digest of up to 5 pages in the IEEE template; final papers up to 6 pages
+- Topics include AI for converter design and operation and cybersecurity of power electronic systems
+- Papers that are not presented are left out of the proceedings
+- Separate from IEEE ECCE in North America
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-09-14
+  end: 2026-09-18
+  location: Valencia, Spain
+  url: https://www.ecce-europe.org/2026/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-03-16
+    label: Extended digest (final extension)
+  - kind: notification
+    date: 2026-04-24
+  - kind: camera_ready
+    date: 2026-06-08
+    label: Final full paper
+- year: 2027
+  start: 2027-08-30
+  end: 2027-09-03
+  location: Aachen, Germany
+  url: https://www.ecce-europe.org/2027/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-03-01
+    label: Extended digest
+  - kind: notification
+    date: 2027-04-12
+  - kind: camera_ready
+    date: 2027-06-01
+    label: Final full paper
+sources:
+- https://www.ecce-europe.org/2027/
+- https://www.ecce-europe.org/2027/authors/reviewers/call-for-papers/
+- https://www.ecce-europe.org/2027/about/conference-dates/
+- https://www.ecce-europe.org/2027/about/ecce/
+- https://www.ecce-europe.org/2026/about/conference-dates/
+- https://www.ecce-europe.org/2026/authorsreviewers/author-central/
+- https://doi.org/10.1109/ECCE-Europe62795.2025
+- https://doi.org/10.1109/ecceeurope67962.2026.11737800
+- https://portal.core.edu.au/conf-ranks/?search=Energy+Conversion&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 pages do not name the publisher; IEEE Xplore is taken from the IEEE DOIs of the 2024 to 2026 proceedings
+- No deadline time or time zone stated

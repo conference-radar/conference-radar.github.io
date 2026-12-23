@@ -1,0 +1,75 @@
+id: tktp
+name: TKTP
+full_name: Annual Symposium of Computer Science (Tietojenkäsittelytieteen päivät)
+type: conference
+tier: minor
+areas: [general, software, ai]
+region: europe
+language: english
+frequency: annual
+organizer: Finnish Society for Computer Science (Tietojenkäsittelytieteen Seura, TKTS) with a host university (University of Turku and Åbo Akademi University in 2026)
+organizer_country: [europe]
+proceedings: CEUR-WS
+archival: true
+rank:
+  core: Unranked
+acceptance_rate: 48% (2026, 16/33)
+fee: 250 EUR (2026)
+typical:
+  deadline_months: [4]
+  conference_months: [6]
+links:
+  website: https://tkts.fi/tietojenkasittelytieteen-paivat-2/
+notes:
+- Annual two-day meeting of the Finnish computer science community, hosted by a different university each year (Vaasa 2024, Helsinki 2025, Turku 2026)
+- "The CEUR-WS volumes use the name Annual Doctoral Symposium of Computer Science (Vol-4181 for 2025, Vol-4309 for 2026)"
+- Early-stage doctoral students are especially encouraged to submit
+- Papers are 5 to 12 pages in the CEUR-WS format and written in English; under 10 pages counts as a short paper
+- Double-blind review with 2 to 3 reviewers per paper
+- Only papers presented on site go into the proceedings; talks may be in English or Finnish
+- 21 papers submitted and 16 accepted in 2025; 33 submitted and 16 accepted in 2026
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-06-02
+  end: 2025-06-03
+  location: Helsinki, Finland
+  url: https://www.helsinki.fi/en/conferences/annual-symposium-computer-science-2025
+  deadlines:
+  - kind: submission
+    date: 2025-04-07
+    time: "23:59"
+    tz: EEST
+  - kind: notification
+    date: 2025-05-06
+- year: 2026
+  label: 43rd
+  start: 2026-06-08
+  end: 2026-06-09
+  location: Turku, Finland
+  url: https://sites.utu.fi/tktp26/en/
+  deadlines:
+  - kind: abstract
+    date: 2026-04-07
+    tz: AoE
+  - kind: submission
+    date: 2026-04-14
+    tz: AoE
+    label: Extended from 2026-04-07
+  - kind: notification
+    date: 2026-05-03
+  - kind: camera_ready
+    date: 2026-07-01
+sources:
+- https://sites.utu.fi/tktp26/en/important-information/
+- https://sites.utu.fi/tktp26/en/organizers/
+- https://easychair.org/cfp/TKTP2026
+- https://ceur-ws.org/Vol-4309/
+- https://www.helsinki.fi/en/conferences/annual-symposium-computer-science-2025/call-papers
+- https://ceur-ws.org/Vol-4181/
+- https://tkts.fi/
+- https://tkts.fi/tietojenkasittelytieteen-paivat-2/
+- https://portal.core.edu.au/conf-ranks/?search=TKTP&by=all&source=ICORE2026
+unverified:
+- The 2027 edition is not announced yet
+last_verified: 2026-12-23

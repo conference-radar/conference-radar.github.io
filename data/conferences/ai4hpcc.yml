@@ -1,0 +1,49 @@
+id: ai4hpcc
+name: AI4HPCC
+full_name: Workshop on AI for High Performance Compiler Construction
+type: workshop
+tier: minor
+areas: [systems, software, ai]
+region: worldwide
+language: english
+organizer: Institute of Computing Technology, Chinese Academy of Sciences, and University of Leeds; workshop of ACM ICS
+organizer_country: [china, europe]
+proceedings: ACM ICS workshop proceedings (ICS-W)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4]
+  conference_months: [7]
+links:
+  website: https://ai4hpcc.github.io/ai4hpcc-2026/
+notes:
+- One-day workshop on AI methods for compilers in high-performance computing (LLMs, reinforcement learning, autotuning, code generation)
+- Subtitle on the site is Workshop on AI-enhanced compiler technologies for HPC systems
+- Co-located with ACM ICS 2026 in Belfast; no earlier edition is mentioned on the site
+- Regular papers up to 8 pages and short papers up to 5 pages without references, in ACM sigconf format
+- Proceedings published with the ICS conference by ACM
+- Small (ten talks in 2026, several given online)
+- Not listed in ICORE2026 (ICS itself is CORE A)
+editions:
+- year: 2026
+  start: 2026-07-06
+  end: 2026-07-06
+  location: Belfast, Northern Ireland, UK (with ACM ICS 2026)
+  url: https://ai4hpcc.github.io/ai4hpcc-2026/
+  deadlines:
+  - kind: submission
+    date: 2026-04-15
+    label: Papers (extended from 2026-03-30)
+  - kind: notification
+    date: 2026-04-20
+sources:
+- https://ai4hpcc.github.io/ai4hpcc-2026/
+- https://dipsa-qub.github.io/ICS2026-webpage/program/program.html
+- https://dipsa-qub.github.io/ICS2026-webpage/call-for/call-for-workshop.html
+- https://portal.core.edu.au/conf-ranks/?search=AI4HPCC&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadline time zone and camera-ready date not stated
+- The published ACM proceedings volume has not been checked
+- No 2027 edition announced yet

@@ -1,0 +1,56 @@
+id: hcmiw
+name: HCMIW
+full_name: Workshop on Human-Centered Multimodal Intelligence in the Wild
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: worldwide
+language: english
+organizer: Researchers from Wuhan University, Harbin Institute of Technology, National University of Singapore, University of Bonn, Lancaster University and University at Buffalo; workshop of ECCV
+organizer_country: [china, singapore, europe, usa]
+proceedings: ECCV Workshops proceedings (Springer)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [9]
+links:
+  website: https://hcmiw.github.io/hcmiw-eccv2026/
+notes:
+- Half-day ECCV workshop on multimodal foundation models for perceiving and understanding people in real-world conditions
+- First edition in 2026, with ECCV 2026 in Malmö
+- Topics include adverse conditions, cross-modal grounding (RGB, thermal, depth, event cameras, LiDAR, audio), domain transfer and benchmarks
+- Papers of 4 to 14 pages without references in the ECCV format, double-blind review on OpenReview
+- Work already published or under review elsewhere is not accepted
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition
+  start: 2026-09-08
+  end: 2026-09-08
+  location: Malmö, Sweden (with ECCV 2026)
+  url: https://hcmiw.github.io/hcmiw-eccv2026/
+  deadlines:
+  - kind: submission
+    date: 2026-07-15
+    time: "23:59"
+    tz: CEST
+    label: Extended from 2026-07-01
+  - kind: notification
+    date: 2026-08-01
+    time: "23:59"
+    tz: CEST
+  - kind: camera_ready
+    date: 2026-08-14
+    time: "23:59"
+    tz: UTC+8
+sources:
+- https://hcmiw.github.io/hcmiw-eccv2026/
+- https://eccv.ecva.net/Conferences/2026/Workshops
+- https://portal.core.edu.au/conf-ranks/?search=HCMIW&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The news list on the workshop page gives other dates for notification (July 6) and camera-ready (July 14), plus a proceedings submission date of August 27, than its Important Dates section, which is used here
+- The page says accepted papers are expected in the ECCV proceedings (Springer); the published volume was not checked
+- No next edition announced yet

@@ -1,0 +1,72 @@
+id: uav-iot
+name: UAV-IoT
+full_name: International Workshop on Unmanned Aerial Vehicles and Internet of Things
+type: workshop
+tier: minor
+areas: [networking, communications, systems]
+region: worldwide
+language: english
+frequency: annual
+organizer: Jadavpur University, University of Padova and University of Exeter (2026 chairs); co-located with IEEE MASS
+organizer_country: [india, europe]
+proceedings: IEEE Xplore (IEEE MASS proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7, 8]
+  conference_months: [9, 10]
+links:
+  website: https://uav-iot.github.io/
+notes:
+- Workshop of IEEE MASS on drones combined with IoT, covering communication protocols, path planning, swarms, energy and testbeds
+- Run with IEEE MASS since 2023; in 2025 it shared one afternoon session with the RAIN4C workshop
+- The 4th edition was announced for MASS 2026 (Hong Kong), but the published MASS 2026 technical program has no UAV-IoT session
+- Papers up to 6 pages in IEEE conference format, submitted via EDAS; single-blind review
+- Accepted workshop papers appear in the conference proceedings published by IEEE
+- Extended versions of selected papers are considered for a special issue of ACM JATS
+- The submission deadline was extended in 2024, 2025 and 2026
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 3rd UAV-IoT, with IEEE MASS 2025
+  start: 2025-10-08
+  end: 2025-10-08
+  location: Chicago, USA
+  url: https://uav-iot.github.io/2025/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-07-23
+    label: Extended from 2025-06-30
+  - kind: notification
+    date: 2025-08-07
+  - kind: camera_ready
+    date: 2025-08-15
+- year: 2026
+  label: 4th UAV-IoT, with IEEE MASS 2026
+  start: 2026-10-21
+  end: 2026-10-23
+  location: Hong Kong SAR, China
+  url: https://uav-iot.github.io/
+  status: tentative
+  deadlines:
+  - kind: submission
+    date: 2026-08-31
+    tz: AoE
+    label: Extended from 2026-07-31
+sources:
+- https://uav-iot.github.io/
+- https://uav-iot.github.io/2025/
+- https://iwuav-iot.github.io/
+- https://sites.google.com/view/ieee-mass-uav-iot-2023/home
+- https://mass-conf.github.io/2026/listofworkshops.html
+- https://mass-conf.github.io/2026/technicalsessions.html
+- https://ieeemass2025.github.io/ieeemass2025/index.html
+- https://ieeemass2025.github.io/ieeemass2025/technicalsessions.html
+- https://portal.core.edu.au/conf-ranks/?search=UAV-IoT&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Whether the 2026 edition took place (the workshop page lists no accepted papers or workshop day, and the MASS 2026 program has no UAV-IoT session)
+- 2026 notification and camera-ready dates are given as TBA
+- 2027 edition not yet announced

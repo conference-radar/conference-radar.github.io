@@ -1,0 +1,73 @@
+id: socialllm
+name: SocialLLM
+full_name: Workshop on Large Language Models for Social Reasoning and Simulation
+type: workshop
+tier: minor
+areas: [ai, nlp, data]
+region: north-america
+language: english
+organizer: Workshop organizers from Texas A&M University, KAIST and University of British Columbia, held with ICWSM and NeurIPS
+organizer_country: [usa, korea, canada]
+proceedings: ICWSM Workshop Proceedings (AAAI) for the ICWSM edition; NeurIPS edition non-archival
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4, 8]
+  conference_months: [5, 12]
+links:
+  website: https://social-llm-workshop.github.io/
+notes:
+- Workshop on LLM agents for social reasoning and social simulation
+- First edition with ICWSM 2026 (half day), second edition with NeurIPS 2026 under the name SocialAgent
+- "ICWSM edition: long papers up to 8 pages and short papers up to 4 pages, archival or non-archival; abstracts and demos up to 2 pages are non-archival"
+- "NeurIPS edition: papers up to 9 pages and short papers up to 4 pages, all non-archival"
+- Double-blind review via OpenReview
+- Archival papers of the first edition are in the ICWSM 2026 workshop proceedings
+- Different from SocialSim-LLM (Social Simulation with LLMs)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: With ICWSM 2026
+  start: 2026-05-26
+  end: 2026-05-26
+  location: Los Angeles, California, USA (with ICWSM 2026)
+  url: https://social-llm-workshop.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-04-01
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-04-15
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-04-30
+    tz: AoE
+- year: 2026
+  label: 2nd edition (SocialAgent), with NeurIPS 2026
+  start: 2026-12-13
+  end: 2026-12-13
+  location: Atlanta, Georgia, USA (with NeurIPS 2026)
+  url: https://social-llm-workshop.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-08-29
+    tz: AoE
+    label: Extended from 2026-08-25
+  - kind: notification
+    date: 2026-09-29
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-11-08
+    tz: AoE
+    label: Extended from 2026-10-30
+sources:
+- https://social-llm-workshop.github.io/
+- https://workshop-proceedings.icwsm.org/index.php?year=2026
+- https://portal.core.edu.au/conf-ranks/?search=SocialLLM&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No 2027 edition announced yet; region is based on the two 2026 editions

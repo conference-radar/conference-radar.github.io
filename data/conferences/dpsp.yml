@@ -1,0 +1,93 @@
+id: dpsp
+name: DPSP
+full_name: IET International Conference on Developments in Power System Protection
+type: conference
+tier: minor
+areas: [communications]
+region: worldwide
+language: english
+frequency: multiple-per-year
+organizer: Institution of Engineering and Technology (IET); with the Hong Kong Polytechnic University for the APAC edition
+organizer_country: [europe]
+proceedings: IET Digital Library, IEEE Xplore
+archival: true
+indexing: [Scopus, EI, Inspec]
+rank:
+  core: Unranked
+fee: 726 EUR IET member, 831 EUR non-member, 399 EUR student; academic authors 580 EUR member, 664 EUR non-member (Europe 2027, early bird)
+typical:
+  deadline_months: [9, 11]
+  conference_months: [1, 3, 4]
+links:
+  website: https://dpsp.theiet.org/
+notes:
+- Run by the IET (UK); 20th edition in 2026 (DPSP Global), 21st in January 2027 (APAC), 22nd in April 2027 (Europe), 23rd in 2028 (Global)
+- Covers protection relays, fault detection and location, digital substations, inverter-based networks and related cyber security
+- Papers are published in the IET Digital Library and IEEE Xplore
+- Full paper submission with peer review; many authors and attendees come from utilities and manufacturers
+- In-person presentation only at the Europe edition; at least one registered author per paper
+- Extended versions of selected 2027 papers are invited to IET Generation, Transmission & Distribution and IET Smart Grid
+- Over 200 attendees in 2026
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: DPSP Global 2026
+  start: 2026-03-02
+  end: 2026-03-06
+  location: London, UK
+  url: https://dpsp.theiet.org/2028-global/2026-programme
+  status: confirmed
+- year: 2027
+  label: DPSP APAC 2027
+  start: 2027-01-06
+  end: 2027-01-09
+  location: Hong Kong
+  url: https://dpsp.theiet.org/2027-apac
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-09-04
+    label: Full paper
+  - kind: notification
+    date: 2026-10-16
+  - kind: other
+    date: 2026-11-06
+    label: Author registration
+- year: 2027
+  label: DPSP Europe 2027
+  start: 2027-04-14
+  end: 2027-04-16
+  location: Munich, Germany
+  url: https://dpsp.theiet.org/2027-europe
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-11-27
+    label: Full paper
+  - kind: notification
+    date: 2027-01-22
+  - kind: other
+    date: 2027-02-08
+    label: Author registration
+- year: 2028
+  label: DPSP Global 2028
+  start: 2028-03-27
+  end: 2028-03-30
+  location: London, UK
+  url: https://dpsp.theiet.org/2028-global
+  status: confirmed
+sources:
+- https://dpsp.theiet.org/
+- https://dpsp.theiet.org/2027-apac
+- https://dpsp.theiet.org/2027-apac/author-information
+- https://dpsp.theiet.org/2027-europe
+- https://dpsp.theiet.org/2027-europe/author-information
+- https://dpsp.theiet.org/2027-europe/registration
+- https://dpsp.theiet.org/2028-global
+- https://dpsp.theiet.org/2028-global/2026-programme
+- https://portal.core.edu.au/conf-ranks/?search=DPSP&by=all&source=ICORE2026
+unverified:
+- 2026 paper deadlines
+- Time and time zone of the deadlines not stated
+- DPSP Global 2028 paper deadline not announced yet
+last_verified: 2026-12-23

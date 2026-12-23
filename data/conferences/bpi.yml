@@ -1,0 +1,82 @@
+id: bpi
+name: BPI
+full_name: International Workshop on Business Process Intelligence
+type: workshop
+tier: minor
+areas: [data, software]
+region: europe
+language: english
+frequency: irregular
+organizer: Workshop organizers from the Technical University of Denmark, KU Leuven and Eindhoven University of Technology, held with ICPM
+organizer_country: [europe]
+proceedings: Springer LNBIP (post-workshop proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6, 11]
+  conference_months: [2, 9]
+links:
+  website: https://bpi-workshop.github.io/
+notes:
+- Workshop on process mining, process discovery, conformance checking and process analytics; 20th edition in 2027
+- Long a workshop of the BPM conference (2024 in Krakow); the 2027 edition is with ICPM, the process mining conference
+- The BPI Challenge, a process mining contest on a real event log, runs with the workshop (reports due 2027-01-25)
+- Papers up to 12 pages in Springer LNCS/LNBIP format; the call caps the acceptance rate at 50%
+- Predictive and prescriptive machine learning topics are directed to the ML4PM workshop instead
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  start: 2024-09-02
+  end: 2024-09-02
+  location: Krakow, Poland (with BPM 2024)
+  url: https://feb.kuleuven.be/drc/LIRIS/misc/bpiworkshop
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2024-06-14
+    tz: AoE
+    label: Extended
+  - kind: notification
+    date: 2024-07-12
+  - kind: camera_ready
+    date: 2024-07-19
+- year: 2027
+  label: 20th edition
+  start: 2027-02-08
+  end: 2027-02-08
+  location: Rende, Italy (with ICPM 2027)
+  url: https://bpi-workshop.github.io/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-11-15
+    tz: AoE
+    label: Extended from 2026-11-11
+  - kind: submission
+    date: 2026-11-22
+    tz: AoE
+    label: Extended from 2026-11-18
+  - kind: notification
+    date: 2026-12-21
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-01-21
+    tz: AoE
+    label: Pre-workshop version
+  - kind: camera_ready
+    date: 2027-02-22
+    label: Post-workshop version
+sources:
+- https://bpi-workshop.github.io/
+- https://icpmconference.org/2027/workshops/
+- https://icpmconference.org/2027/
+- https://feb.kuleuven.be/drc/LIRIS/misc/bpiworkshop
+- https://www.bpm2025seville.org/workshops/
+- https://icpmconference.org/2025/workshops/
+- https://www.yorku.ca/events/bpm2026/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=BPI&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Both the 2024 and the 2027 page call their edition the 20th
+- No 2025 or 2026 edition was found on the BPM 2025, ICPM 2025 and BPM 2026 workshop lists

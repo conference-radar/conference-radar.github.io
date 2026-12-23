@@ -1,0 +1,68 @@
+id: ica-acca
+name: ICA-ACCA
+full_name: IEEE International Conference on Automation / Congress of the Chilean Association of Automatic Control
+name_local: Congreso de la Asociación Chilena de Control Automático
+type: conference
+tier: minor
+areas: [general, ai, communications]
+region: latin-america
+language: mixed
+frequency: biennial
+organizer: Chilean Association of Automatic Control (ACCA) with a host university (Universidad del Bio-Bio in 2026)
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6, 7]
+  conference_months: [10, 12]
+links:
+  website: https://ieee-ica-acca-2026.ubiobio.cl/
+notes:
+- National control congress of Chile (XXVII edition in 2026) held together with the IEEE International Conference on Automation
+- Held every two years in a Chilean city; Santiago in 2024, Concepcion in 2026
+- 6 page papers in IEEE format, written in English, Spanish or Portuguese
+- The 2024 call says accepted and presented papers are published on IEEE Xplore
+- Topics are control, robotics, AI, computer vision, IoT, communication and power systems
+- The 2026 deadline was extended from Jun 30 to Jul 31 by an organizers' notice
+editions:
+- year: 2024
+  start: 2024-10-20
+  end: 2024-10-23
+  location: Santiago, Chile (Universidad de Santiago de Chile)
+  url: https://easychair.org/cfp/IEEE-ICA-ACCA2024
+  deadlines:
+  - kind: submission
+    date: 2024-07-15
+    label: Full paper (last extension)
+  - kind: notification
+    date: 2024-08-30
+  - kind: camera_ready
+    date: 2024-09-20
+- year: 2026
+  start: 2026-12-09
+  end: 2026-12-11
+  location: Concepcion, Chile (Universidad del Bio-Bio)
+  url: https://ieee-ica-acca-2026.ubiobio.cl/
+  deadlines:
+  - kind: submission
+    date: 2026-07-31
+    label: Full paper (extended from 2026-06-30)
+  - kind: notification
+    date: 2026-09-30
+  - kind: camera_ready
+    date: 2026-10-20
+sources:
+- https://ieee-ica-acca-2026.ubiobio.cl/
+- https://ieee-ica-acca-2026.ubiobio.cl/pdf/CFP-IEEE-ICA-ACCA-2026.pdf
+- https://easychair.org/cfp/ICA-ACCA-2026
+- https://lists.robocup.org/archives/list/robocup-athome@lists.robocup.org/thread/XY2IGK4AVC7MKNA6QC4CXNIMAQBGJII4/
+- https://easychair.org/cfp/IEEE-ICA-ACCA2024
+- https://enotice.vtools.ieee.org/attachments/download/30960
+- https://proceedings.com/content/077/077522webtoc.pdf
+- https://portal.core.edu.au/conf-ranks/?search=ICA-ACCA&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2026 site does not name the proceedings publisher; IEEE Xplore is taken from the 2024 call
+- The extension to Jul 31, 2026 is from the organizers' mailing list notice; the site and CFP PDF still show Jun 30

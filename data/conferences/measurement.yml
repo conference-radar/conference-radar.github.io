@@ -1,0 +1,70 @@
+id: measurement
+name: MEASUREMENT
+full_name: International Conference on Measurement
+type: conference
+tier: minor
+areas: [communications, general]
+region: europe
+language: english
+frequency: biennial
+organizer: Institute of Measurement Science, Slovak Academy of Sciences
+organizer_country: [europe]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+fee: 560 EUR regular, 500 EUR IEEE member or early bird, 300 EUR student (2027, until April 30)
+typical:
+  deadline_months: [3]
+  conference_months: [5, 6]
+links:
+  website: https://www.measurement.sk/M2027/
+notes:
+- Biennial conference in Slovakia since 1997 on measurement theory, measurement of physical quantities, and measurement in biology and medicine
+- Traditionally held at Smolenice Castle; the 2027 edition moves to the High Tatras
+- Small single-venue event with about 100 participants
+- Papers up to 4 pages, reviewed by two or three reviewers; up to two papers per registered author
+- Accepted and presented papers are submitted to IEEE Xplore, subject to its scope and quality requirements
+- Selected authors are invited to extend their paper for the journal Measurement Science Review
+- Young Investigator Award for presenting authors up to 35 years old
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 15th
+  start: 2025-06-02
+  end: 2025-06-04
+  location: Smolenice Castle, Slovakia
+  url: https://um.sav.sk/en/measurement-2025-conference/
+  deadlines:
+  - kind: submission
+    date: 2025-03-10
+  - kind: notification
+    date: 2025-04-15
+- year: 2027
+  label: 16th
+  start: 2027-05-24
+  end: 2027-05-26
+  location: Tatranska Lomnica, High Tatras, Slovakia
+  url: https://www.measurement.sk/M2027/
+  deadlines:
+  - kind: other
+    date: 2027-02-01
+    time: "23:59"
+    tz: CET
+    label: Special session proposals
+  - kind: submission
+    date: 2027-03-01
+    time: "23:59"
+    tz: CET
+  - kind: notification
+    date: 2027-04-10
+  - kind: camera_ready
+    date: 2027-05-05
+sources:
+- https://www.measurement.sk/M2027/
+- https://www.measurement.sk/M2027/call-for-papers.php
+- https://www.measurement.sk/M2027/past-conferences.php
+- https://um.sav.sk/en/measurement-2025-conference/
+- https://www.measurement.sk/M2025/doc/M2025_leaflet.pdf
+- https://portal.core.edu.au/conf-ranks/?search=MEASUREMENT&by=all&source=ICORE2026
+last_verified: 2026-12-23

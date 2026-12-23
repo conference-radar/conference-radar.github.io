@@ -1,0 +1,61 @@
+id: mec
+name: MEC
+full_name: Music Encoding Conference
+type: conference
+tier: minor
+areas: [data, general]
+region: worldwide
+language: english
+frequency: annual
+organizer: Music Encoding Initiative (MEI)
+organizer_country: [international]
+proceedings: Book of abstracts (MEC proceedings on the MEI website, recent years on Knowledge Commons)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [12]
+  conference_months: [5, 6]
+links:
+  website: https://music-encoding.org/conference/
+notes:
+- Annual meeting of the Music Encoding Initiative community on digital music notation, digital editions, computational musicology and symbolic music information retrieval
+- Place changes every year (Halifax 2022, Paderborn 2023 jointly with TEI, Denton 2024, London 2025, Tokyo 2026, Rome 2027)
+- Submissions are extended abstracts, not full papers (long papers 1000 to 1500 words, short papers and posters 500 to 1000 words)
+- Double-blind review by several committee members
+- Accepted abstracts appear in a book of abstracts after the conference
+- Also takes panels, showcase demonstrations and half-day or full-day workshops
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-05-26
+  end: 2026-05-29
+  location: Tokyo University of Science, Tokyo, Japan
+  url: https://music-encoding.org/conference/2026/
+  deadlines:
+  - kind: submission
+    date: 2025-12-05
+    tz: AoE
+- year: 2027
+  start: 2027-06-07
+  end: 2027-06-10
+  location: German Historical Institute and Pontifical Institute of Sacred Music, Rome, Italy
+  url: https://music-encoding.org/conference/2027/
+  deadlines:
+  - kind: submission
+    date: 2026-12-18
+    tz: AoE
+    label: All proposals, no extension
+  - kind: notification
+    date: 2027-02-08
+  - kind: camera_ready
+    date: 2027-05-03
+    label: Last changes to abstracts
+sources:
+- https://music-encoding.org/conference/2027/call/
+- https://music-encoding.org/conference/2026/
+- https://music-encoding.org/conference/2026/call/
+- https://music-encoding.org/conference/past.html
+- https://music-encoding.org/conference/proceedings.html
+- https://portal.core.edu.au/conf-ranks/?search=MEC&by=all&source=ICORE2026
+last_verified: 2026-12-23

@@ -1,0 +1,50 @@
+id: hyperagents
+name: HyperAgents
+full_name: Workshop on High-Performance Agent Systems
+type: workshop
+tier: minor
+areas: [ai, systems, networking]
+region: europe
+language: english
+organizer: Program co-chairs from the University of Pisa and the University of Derby, as a workshop of ICCCN
+organizer_country: [europe]
+proceedings: IEEE Xplore (ICCCN proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [7]
+links:
+  website: https://hyperagents.di.unipi.it/
+notes:
+- First edition in 2027 with ICCCN 2027
+- "Topics: runtimes and hardware acceleration for LLM agents, agent placement and offloading, agent memory and security, multi-agent communication, agents for network management"
+- At most 6 pages including references in IEEE two-column format; at least three reviews per paper
+- Accepted papers must be presented in person by a registered author to be in the ICCCN proceedings
+- Submission through the ICCCN EasyChair site, track W13
+editions:
+- year: 2027
+  label: 1st HyperAgents, with ICCCN 2027
+  start: 2027-07-14
+  end: 2027-07-15
+  location: Rome, Italy (with ICCCN 2027)
+  url: https://hyperagents.di.unipi.it/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-03-07
+  - kind: notification
+    date: 2027-04-23
+  - kind: camera_ready
+    date: 2027-05-07
+sources:
+- https://hyperagents.di.unipi.it/
+- http://www.icccn.org/ICCCN27/workshop/list-of-workshops/index.html
+- http://www.icccn.org/ICCCN27/call-for-papers/index.html
+- http://www.icccn.org/ICCCN27/call-for-papers/author-information/index.html
+- https://portal.core.edu.au/conf-ranks/?search=HyperAgents&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Time and time zone of the deadlines not stated
+- The workshop page only says ICCCN 2027 conference proceedings; IEEE Xplore is mentioned on the ICCCN author information page

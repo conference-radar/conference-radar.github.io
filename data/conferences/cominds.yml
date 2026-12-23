@@ -1,0 +1,87 @@
+id: cominds
+name: CoMinDS
+full_name: International Workshop on Collaboration Mining for Distributed Systems
+type: workshop
+tier: minor
+areas: [data, software]
+region: worldwide
+language: english
+frequency: annual
+organizer: Universidad de la República (Uruguay), Gran Sasso Science Institute, RWTH Aachen University and Hasso Plattner Institute, held with ICPM
+organizer_country: [europe, other]
+proceedings: Springer LNBIP (post-workshop proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [8, 11]
+  conference_months: [2, 10]
+links:
+  website: https://cominds-ws.github.io/
+notes:
+- Workshop on process mining for collaborative processes across organizations and distributed systems
+- Fifth edition in 2027; first held in 2022 with DisCoTeC, with ICPM, the process mining conference, since 2023
+- Topics include distributed event logs, privacy-preserving and federated process mining, and object-centric process mining
+- Papers up to 12 pages in Springer LNCS/LNBIP format
+- Abstracts of 2 pages and posters are also accepted and appear on the workshop website only
+- An activity of the IEEE Task Force on Process Mining
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 4th edition
+  start: 2025-10-20
+  end: 2025-10-20
+  location: Montevideo, Uruguay (with ICPM 2025)
+  url: https://cominds-ws.github.io/2025/index.html
+  deadlines:
+  - kind: abstract
+    date: 2025-07-25
+    tz: AoE
+    label: Extended from 2025-07-18
+  - kind: submission
+    date: 2025-08-01
+    tz: AoE
+    label: Extended from 2025-07-25
+  - kind: notification
+    date: 2025-08-22
+    tz: AoE
+  - kind: camera_ready
+    date: 2025-11-04
+    tz: AoE
+    label: Post-workshop version
+- year: 2027
+  label: 5th edition
+  start: 2027-02-08
+  end: 2027-02-08
+  location: Rende, Italy (with ICPM 2027)
+  url: https://cominds-ws.github.io/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-11-15
+    tz: AoE
+    label: Extended from 2026-11-11
+  - kind: submission
+    date: 2026-11-22
+    tz: AoE
+    label: Extended from 2026-11-18
+  - kind: notification
+    date: 2026-12-21
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-01-21
+    tz: AoE
+    label: Pre-workshop version
+  - kind: camera_ready
+    date: 2027-02-22
+    tz: AoE
+    label: Post-workshop version
+sources:
+- https://cominds-ws.github.io/
+- https://cominds-ws.github.io/2025/index.html
+- https://icpmconference.org/2027/
+- https://icpmconference.org/2027/workshops/
+- https://cominds-ws.github.io/2023/index.html
+- https://www.discotec.org/2022/cominds
+- https://portal.core.edu.au/conf-ranks/?search=CoMinDS&by=all&source=ICORE2026
+last_verified: 2026-12-23

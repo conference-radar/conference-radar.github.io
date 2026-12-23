@@ -1,0 +1,53 @@
+id: off-grid
+name: Off-Grid
+full_name: Workshop on Continuous Representations and Grid-Free Methods in Medical Imaging
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: europe
+language: english
+organizer: Workshop organizers from University of Basel, Technical University of Munich, University College London, University of Zurich and University of Twente; co-located workshop of MICCAI 2026
+organizer_country: [europe]
+proceedings: Springer LNCS (MICCAI 2026 workshop proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [10]
+links:
+  website: https://off-grid-workshop.github.io/
+notes:
+- Half-day MICCAI workshop on continuous, grid-free representations for medical images; 2026 was the first edition
+- Topics include implicit neural representations, NeRFs, Gaussian splatting, neural operators and physics-informed networks
+- 24 papers accepted in 2026, all as posters and 8 also as talks
+- Papers of 8 pages plus 2 for references, in MICCAI LNCS format
+- Double-blind review on OpenReview with at least three reviewers per paper
+- Accepted papers must be presented in person
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st
+  start: 2026-10-01
+  end: 2026-10-01
+  location: Strasbourg, France (with MICCAI 2026)
+  url: https://off-grid-workshop.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-07-07
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2026-06-30
+  - kind: notification
+    date: 2026-07-31
+  - kind: camera_ready
+    date: 2026-08-14
+    time: "23:59"
+    tz: AoE
+sources:
+- https://off-grid-workshop.github.io/
+- https://portal.core.edu.au/conf-ranks/?search=OFF-GRID&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The published proceedings volume has not been checked
+- No 2027 edition announced yet

@@ -1,0 +1,58 @@
+id: latell
+name: LaTeLL
+full_name: International Conference on Language Technologies for Low-resource Languages
+type: conference
+tier: minor
+areas: [nlp, ai]
+region: africa
+language: english
+frequency: irregular
+organizer: Organizing committee led by Lancaster University and University of Alicante, with Mohammed VI Polytechnic University as local host
+organizer_country: [europe, other]
+proceedings: ACL Anthology
+archival: true
+rank:
+  core: Unranked
+fee: 420 to 550 EUR (2026, main conference, international)
+typical:
+  deadline_months: [6]
+  conference_months: [9]
+links:
+  website: https://latell.org/2026/
+notes:
+- Conference on NLP and language models for low-resource languages; the first edition was held in Fes, Morocco in 2026
+- Different from SPELLL, LoResLM and LoResMT, which cover similar topics
+- Chaired by Ruslan Mitkov
+- Long papers up to 8 pages and short (poster) papers up to 4 pages, in English, ACL format
+- The 2026 proceedings are in the ACL Anthology (48 papers)
+- The 2026 edition also planned a student workshop and special theme tracks on LLM applications and on Arabic and its dialects
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st LaTeLL
+  start: 2026-09-28
+  end: 2026-09-30
+  location: Fes, Morocco
+  url: https://latell.org/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-06-15
+    tz: AoE
+    label: Extended
+  - kind: notification
+    date: 2026-07-21
+  - kind: camera_ready
+    date: 2026-08-10
+sources:
+- https://latell.org/2026/
+- https://latell.org/2026/important-dates/
+- https://latell.org/2026/submissions-and-publication/
+- https://latell.org/2026/organisers-contacts/
+- https://latell.org/2026/fees-registration/
+- https://latell.org/2026/wp-content/uploads/2026/06/LaTELL-2026-Final-Call.pdf
+- https://aclanthology.org/venues/latell/
+- https://portal.core.edu.au/conf-ranks/?search=LaTeLL&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The final call PDF gives 2026-07-31 as the camera-ready date; the date shown is from the important dates page
+- Next edition, frequency and place not announced

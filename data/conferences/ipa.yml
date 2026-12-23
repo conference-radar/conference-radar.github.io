@@ -1,0 +1,50 @@
+id: ipa
+name: IPA
+full_name: International Workshop on Interactive Physical AI
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: north-america
+language: english
+organizer: Organizing team from NVIDIA and Carnegie Mellon University; workshop of CVPR
+organizer_country: [usa]
+proceedings: IEEE Xplore and CVF Open Access (CVPR Workshops proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [6]
+links:
+  website: https://research.nvidia.com/labs/amri/projects/IPA/2026/
+notes:
+- CVPR workshop on AI systems that interact with people in the physical world, such as robots, avatars and on-device agents
+- First edition in 2026, a half-day event with keynotes, oral sessions and posters
+- Full papers of 8 pages in CVPR format, double-blind review on OpenReview
+- Papers rejected from the main conference are welcome with the earlier reviews and a letter of changes
+- 2 papers in the CVPR 2026 workshop proceedings on CVF Open Access; the oral sessions also showed other papers
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition, with CVPR 2026
+  start: 2026-06-03
+  end: 2026-06-03
+  location: Denver, USA
+  url: https://research.nvidia.com/labs/amri/projects/IPA/2026/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-03-10
+    time: "23:59"
+    tz: PST
+  - kind: notification
+    date: 2026-03-24
+  - kind: camera_ready
+    date: 2026-04-10
+sources:
+- https://research.nvidia.com/labs/amri/projects/IPA/2026/
+- https://openaccess.thecvf.com/CVPR2026_workshops/IPA
+- https://portal.core.edu.au/conf-ranks/?search=IPA&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No CVPR 2027 edition announced yet

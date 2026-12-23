@@ -1,0 +1,84 @@
+id: hpcms
+name: HPCMS
+full_name: High Performance Computing in Modelling and Simulation
+type: workshop
+tier: minor
+areas: [systems]
+region: europe
+language: english
+frequency: annual
+organizer: University of Calabria, University of Sassari and ICAR-CNR; special session of Euromicro PDP
+organizer_country: [europe]
+proceedings: IEEE Xplore (PDP proceedings, IEEE CPS); IEEE eScience workshop proceedings for the eScience edition
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [11]
+  conference_months: [3]
+links:
+  website: https://research.ac.upc.edu/PDP2027/hpcms.html
+notes:
+- Special session of the Euromicro PDP conference on parallel and high-performance computing for modelling and simulation
+- 13th edition at PDP in 2027 (Barcelona); the 12th was at PDP 2026 (Cluj-Napoca)
+- "The same chairs also ran an HPCMS workshop at IEEE eScience 2026 in Naples, titled Modelling and Simulation at the Convergence of HPC, AI, and Data-Driven Science"
+- Topics include cellular automata, numerical methods, GPU and heterogeneous computing, optimization and digital twins
+- Papers up to 8 pages in IEEE format, double-blind review, submitted through the host conference EasyChair
+- PDP proceedings are published by IEEE CPS and submitted for Scopus indexing
+- Not listed in ICORE2026 (PDP itself is CORE C)
+editions:
+- year: 2026
+  label: 12th edition, with PDP 2026
+  start: 2026-03-25
+  end: 2026-03-27
+  location: Cluj-Napoca, Romania (with PDP 2026)
+  url: https://www.pdp2026.org/hpcms/
+  deadlines:
+  - kind: submission
+    date: 2025-11-15
+    label: Extended from 2025-10-31
+  - kind: notification
+    date: 2025-12-22
+  - kind: camera_ready
+    date: 2026-01-20
+- year: 2026
+  label: With IEEE eScience 2026
+  start: 2026-09-29
+  end: 2026-09-29
+  location: Naples, Italy (with IEEE eScience 2026)
+  url: https://sites.google.com/unical.it/e-science-hpcms26
+  deadlines:
+  - kind: submission
+    date: 2026-06-15
+    label: Extended from 2026-05-18
+  - kind: notification
+    date: 2026-06-29
+  - kind: camera_ready
+    date: 2026-08-07
+- year: 2027
+  label: 13th edition, with PDP 2027
+  start: 2027-03-17
+  end: 2027-03-19
+  location: Barcelona, Spain (with PDP 2027)
+  url: https://research.ac.upc.edu/PDP2027/hpcms.html
+  deadlines:
+  - kind: submission
+    date: 2026-11-16
+    label: Extended from 2026-11-12
+  - kind: notification
+    date: 2026-12-20
+  - kind: camera_ready
+    date: 2027-01-27
+sources:
+- https://research.ac.upc.edu/PDP2027/hpcms.html
+- https://www.pdp2026.org/hpcms/
+- https://www.pdp2026.org/
+- https://sites.google.com/unical.it/e-science-hpcms26
+- https://sites.google.com/unical.it/e-science-hpcms26/program
+- https://www.escience-conference.org/2026/call-for-workshops
+- https://portal.core.edu.au/conf-ranks/?search=HPCMS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Exact session days within PDP 2026 and PDP 2027 (dates shown are the whole conference)
+- Deadline time and time zone not stated on the HPCMS pages
+- Whether the workshop will return to IEEE eScience is not known

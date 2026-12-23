@@ -1,0 +1,65 @@
+id: cipa
+name: CIPA
+full_name: International CIPA Symposium on Heritage Documentation
+type: conference
+tier: minor
+areas: [vision, data]
+region: worldwide
+language: english
+frequency: biennial
+organizer: CIPA Heritage Documentation (ICOMOS and ISPRS), with the Department of Culture and Tourism Abu Dhabi in 2027
+organizer_country: [international]
+proceedings: ISPRS Archives and ISPRS Annals
+archival: true
+indexing: [Scopus, EI, DOAJ]
+rank:
+  core: Unranked
+fee: 300 USD regular, 280 USD CIPA member, 100 USD student (2027, early bird)
+typical:
+  deadline_months: [5]
+  conference_months: [8, 11]
+links:
+  website: https://www.cipaheritagedocumentation.org/activities/conferences/
+notes:
+- Symposium on the digital documentation of cultural heritage, held in every odd year; the first was in Brno in 1971
+- Covers photogrammetry, laser scanning, 3D modelling, building information models, AI and VR/AR for heritage
+- "Two submission paths: extended abstract with single-blind review for the ISPRS Archives, or full paper with double-blind review for the ISPRS Annals"
+- Both paths need a camera-ready full paper and a regular registration
+- Recent editions were in Avila (2019), Beijing (2021), Florence (2023) and Seoul (2025)
+- Workshops are held before the symposium
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 30th edition
+  start: 2025-08-25
+  end: 2025-08-29
+  location: Seoul, Korea
+  url: https://cipa2025seoul.org/
+- year: 2027
+  label: 31st edition
+  start: 2027-11-15
+  end: 2027-11-19
+  location: Cultural Foundation, Abu Dhabi, United Arab Emirates
+  url: https://cipa2027abudhabi.org/
+  deadlines:
+  - kind: submission
+    date: 2027-05-03
+    time: "23:59"
+    tz: UTC
+    label: Extended abstracts (ISPRS Archives) and full papers (ISPRS Annals)
+  - kind: notification
+    date: 2027-06-30
+  - kind: camera_ready
+    date: 2027-08-05
+    time: "23:59"
+    tz: UTC
+sources:
+- https://cipa2027abudhabi.org/
+- https://cipa2027abudhabi.org/call-for-abstracts-and-papers.html
+- https://cipa2027abudhabi.org/registration.html
+- https://www.cipaheritagedocumentation.org/activities/conferences/
+- https://cipa2025seoul.org/
+- https://portal.core.edu.au/conf-ranks/?search=CIPA&by=all&source=ICORE2026
+unverified:
+- The CIPA society page gives November 13 to 19 for 2027; the symposium site says November 15 to 19
+last_verified: 2026-12-23

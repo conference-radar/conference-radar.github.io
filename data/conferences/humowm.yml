@@ -1,0 +1,48 @@
+id: humowm
+name: HuMoWM
+full_name: Workshop on Human Motion-Informed World Models and Socially Intelligent Action
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: europe
+language: english
+organizer: Researchers from EPFL, Orebro University, TU Munich, KTH, CUHK, Bosch and Meta, as a workshop of ECCV
+organizer_country: [international]
+proceedings: ECCV 2026 Workshops proceedings (archival track only)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [9]
+links:
+  website: https://human-motion-world-model.github.io/
+notes:
+- Half-day workshop with ECCV 2026 on using human motion models inside visual world models and embodied AI
+- "Topics: motion perception and generation, dynamic world models, safe navigation, autonomous driving, robustness"
+- Archival and non-archival tracks; only archival papers go into the ECCV 2026 workshop proceedings
+- Up to 7 pages excluding references in the ECCV format, double-blind review on OpenReview
+editions:
+- year: 2026
+  label: with ECCV 2026
+  start: 2026-09-09
+  end: 2026-09-09
+  location: Malmo, Sweden (with ECCV 2026)
+  url: https://human-motion-world-model.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-07-26
+    tz: AoE
+  - kind: notification
+    date: 2026-08-10
+    label: Extended from 2026-08-08
+  - kind: camera_ready
+    date: 2026-08-15
+    tz: AoE
+sources:
+- https://human-motion-world-model.github.io/
+- https://portal.core.edu.au/conf-ranks/?search=HuMoWM&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Next edition not announced yet; how often it will be held is unknown

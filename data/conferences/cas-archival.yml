@@ -1,0 +1,69 @@
+id: cas-archival
+name: CAS (Archival Science)
+full_name: Computational Archival Science Workshop
+type: workshop
+tier: minor
+areas: [data, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Advanced Information Collaboratory; chairs from King's College London, University of British Columbia and University of Maryland, held with IEEE BigData
+organizer_country: [usa, canada, europe]
+proceedings: IEEE BigData proceedings (IEEE Computer Society Press)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [11]
+  conference_months: [12]
+links:
+  website: https://ai-collaboratory.net/cas/
+notes:
+- Workshop on computational methods for digital records and archives, such as AI for archival description, appraisal, provenance and privacy
+- Held every year since 2016 with the IEEE International Conference on Big Data; 11th edition in 2026
+- Accepted papers are included in the conference proceedings from the IEEE Computer Society Press
+- 22 papers from 11 countries in 2026; 18 papers in 2025
+- Held online in 2025, in Phoenix in 2026
+- Different from the Workshop on Computational Affective Science (id cas-workshop)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 10th edition
+  start: 2025-12-09
+  end: 2025-12-09
+  location: Online (with IEEE BigData 2025, Macau)
+  url: https://ai-collaboratory.net/cas/cas-workshops/ieee-big-data-2025-cas-10/
+  deadlines:
+  - kind: submission
+    date: 2025-11-09
+  - kind: notification
+    date: 2025-11-16
+  - kind: camera_ready
+    date: 2025-11-23
+- year: 2026
+  label: 11th edition
+  start: 2026-12-15
+  end: 2026-12-15
+  location: Phoenix, Arizona, USA (with IEEE BigData 2026)
+  url: https://ai-collaboratory.net/cas/cas-workshops/ieee-big-data-2026-cas-11/
+  deadlines:
+  - kind: submission
+    date: 2026-11-09
+    label: Full papers (announced as tentative)
+  - kind: notification
+    date: 2026-11-16
+    label: Announced as tentative
+  - kind: camera_ready
+    date: 2026-11-23
+    label: Announced as tentative
+sources:
+- https://ai-collaboratory.net/cas/cas-workshops/ieee-big-data-2026-cas-11/
+- https://ai-collaboratory.net/cas/cas-workshops/ieee-big-data-2025-cas-10/
+- https://groups.google.com/g/collectionsasdata/c/bagN50JU_Mg
+- https://groups.google.com/g/collectionsasdata/c/O-ESvmiSi-c
+- https://bigdataieee.org/BigData2026/program/workshop-schedule/
+- https://portal.core.edu.au/conf-ranks/?search=Archival&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2026 deadlines come from the chair's call on a mailing list, which marked them as tentative; the workshop page does not list them
+- Deadline time and time zone not stated

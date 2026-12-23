@@ -1,0 +1,55 @@
+id: ema4miccai
+name: EMA4MICCAI
+full_name: MICCAI Workshop on Efficient Medical AI
+type: workshop
+tier: minor
+areas: [ai, vision]
+region: worldwide
+language: english
+frequency: annual
+organizer: EMA4MICCAI organizing committee (University of Sydney, TUM, UCL, University of Manchester, MBZUAI and others; MICCAI satellite workshop)
+organizer_country: [international]
+proceedings: Springer LNCS (joint MICCAI workshops proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6]
+  conference_months: [9, 10]
+links:
+  website: https://sites.google.com/view/ema2026
+notes:
+- MICCAI satellite workshop on computationally efficient medical AI; 2026 was the 2nd edition
+- Topics include model compression, efficient adaptation of foundation models, data-centric efficiency, federated learning and edge deployment
+- Proceedings in Springer LNCS (2025 edition -> LNCS 16318)
+- Papers up to 8 pages plus 2 pages of references in LNCS format, double-blind review on CMT
+- Held with MICCAI (Daejeon 2025, Strasbourg 2026); full day in 2025, half day in 2026
+editions:
+- year: 2026
+  label: 2nd edition, with MICCAI 2026
+  start: 2026-10-01
+  end: 2026-10-01
+  location: Strasbourg, France
+  url: https://sites.google.com/view/ema2026
+  deadlines:
+  - kind: submission
+    date: 2026-06-29
+    tz: AoE
+    label: Extended
+  - kind: notification
+    date: 2026-07-21
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-08-03
+    tz: AoE
+sources:
+- https://sites.google.com/view/ema2026
+- https://sites.google.com/view/ema2026/call-for-papers
+- https://sites.google.com/view/ema4miccai2025
+- https://conferences.miccai.org/2026/en/workshops.asp
+- https://conferences.miccai.org/2026/files/downloads/MICCAI2026-Satellite-Events-Program.pdf
+- https://link.springer.com/book/10.1007/978-3-032-13961-0
+- https://portal.core.edu.au/conf-ranks/?search=EMA4MICCAI&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2027 edition not announced

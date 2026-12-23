@@ -1,0 +1,57 @@
+id: iards
+name: IARDS
+full_name: International Workshop on Intelligent, Adaptive and Resilient Distributed Systems
+type: workshop
+tier: minor
+areas: [systems, networking, ai, security]
+region: europe
+language: english
+organizer: University of Messina (MDSLab and ProSoDiAC), as a workshop of ICCCN
+organizer_country: [europe]
+proceedings: IEEE Xplore (ICCCN proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [7]
+links:
+  website: https://prosodiac.github.io/iards/
+notes:
+- First edition in 2027 with ICCCN 2027; one-day workshop
+- "Topics: IoT-edge-cloud platforms, AI for orchestration, self-adaptive systems, federated learning, fault tolerance, security and trust, digital twins"
+- At most 6 pages including references in IEEE two-column format; at least three reviews per paper
+- Registered and presented papers are published in the ICCCN proceedings; on-site presentation required
+- Submission through the ICCCN EasyChair site
+editions:
+- year: 2027
+  label: 1st IARDS, with ICCCN 2027 (one day within these dates)
+  start: 2027-07-14
+  end: 2027-07-15
+  location: Rome, Italy (with ICCCN 2027)
+  url: https://prosodiac.github.io/iards/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-03-07
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-04-23
+  - kind: camera_ready
+    date: 2027-05-07
+    time: "23:59"
+    tz: AoE
+sources:
+- https://prosodiac.github.io/iards/
+- https://prosodiac.github.io/iards/dates/
+- https://prosodiac.github.io/iards/call-for-papers/
+- https://prosodiac.github.io/iards/committee/
+- http://www.icccn.org/ICCCN27/workshop/list-of-workshops/index.html
+- http://www.icccn.org/ICCCN27/call-for-papers/author-information/index.html
+- https://portal.core.edu.au/conf-ranks/?search=IARDS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The exact day (14 or 15 July 2027) is still to be announced
+- The site says the 23:59 AoE deadline time is expected and still to be confirmed
+- The workshop page only says ICCCN proceedings; IEEE Xplore is mentioned on the ICCCN author information page

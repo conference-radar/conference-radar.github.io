@@ -1,0 +1,50 @@
+id: emergingad
+name: EmergingAD
+full_name: Workshop on Emerging Behaviors in Embodied AI for Achieving Robust Autonomy
+type: workshop
+tier: minor
+areas: [ai, vision]
+region: worldwide
+language: english
+organizer: Researchers from Bosch Center for AI, NVIDIA, Coburg University of Applied Sciences, New York University, UT Austin and Zoox, as a workshop of ECCV 2026
+organizer_country: [international]
+proceedings: ECCV workshop proceedings (Springer LNCS)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [9]
+links:
+  website: https://emerging-ad.github.io/
+notes:
+- First edition with ECCV 2026 as a full-day workshop
+- "Topics: self-play and multi-agent reinforcement learning for driving, imitation learning, vision-language-action models, generative world models, closed-loop simulation"
+- Full papers up to 14 pages (archival) go to the ECCV workshop proceedings; short papers up to 7 pages are non-archival (references excluded in both)
+- Accepted papers are presented as posters; two selected papers get a 15-minute oral
+- A CVPR 2027 edition is only proposed so far
+editions:
+- year: 2026
+  start: 2026-09-08
+  end: 2026-09-08
+  location: Malmo, Sweden (with ECCV 2026)
+  url: https://emerging-ad.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-07-27
+    label: Archival and non-archival papers (extended from 2026-07-20)
+  - kind: notification
+    date: 2026-08-08
+  - kind: camera_ready
+    date: 2026-08-14
+sources:
+- https://emerging-ad.github.io/
+- https://emerging-ad.github.io/2027/index.html
+- https://eccv.ecva.net/Conferences/2026/Workshops
+- https://portal.core.edu.au/conf-ranks/?search=EmergingAD&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Time and time zone of the deadline not stated
+- The workshop page names the ECCV workshop proceedings but not the Springer LNCS series
+- The CVPR 2027 edition is listed only as proposed with the date to be announced (tentative submission deadline 2027-03-08)

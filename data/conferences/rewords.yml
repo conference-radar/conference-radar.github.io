@@ -1,0 +1,71 @@
+id: rewords
+name: ReWorDS
+full_name: Workshop on Reproducible Workflows, Data Management, and Security
+type: workshop
+tier: minor
+areas: [systems, data, security]
+region: worldwide
+language: english
+frequency: annual
+organizer: Sandia National Laboratories, with IEEE eScience
+organizer_country: [usa]
+proceedings: IEEE proceedings (IEEE eScience workshops)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [9]
+links:
+  website: https://sites.google.com/view/rewords26/
+notes:
+- Workshop on workflow systems, reproducibility, data management, provenance and data privacy for scientific computing
+- Held with IEEE eScience (Limassol 2023, Osaka 2024, Chicago 2025, Naples 2026); 2026 was the 6th edition
+- Position and experience papers are welcome
+- Half-day workshop on the first day of eScience (afternoon in 2025 and 2026)
+- Papers up to 6 pages without references in IEEE format, submitted through EasyChair
+- eScience 2026 states that workshop proceedings are published by IEEE in dedicated proceedings
+- Small workshop; the 2026 schedule had one invited talk and two papers
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 5th edition, with IEEE eScience 2025
+  start: 2025-09-15
+  end: 2025-09-15
+  location: Chicago, IL, USA (with IEEE eScience 2025)
+  url: https://sites.google.com/view/rewords25/
+  deadlines:
+  - kind: submission
+    date: 2025-07-14
+    tz: AoE
+  - kind: notification
+    date: 2025-08-04
+  - kind: camera_ready
+    date: 2025-08-11
+- year: 2026
+  label: 6th edition, with IEEE eScience 2026
+  start: 2026-09-28
+  end: 2026-09-28
+  location: Naples, Italy (with IEEE eScience 2026)
+  url: https://sites.google.com/view/rewords26/
+  deadlines:
+  - kind: submission
+    date: 2026-07-03
+    tz: AoE
+  - kind: notification
+    date: 2026-08-03
+  - kind: camera_ready
+    date: 2026-08-07
+sources:
+- https://sites.google.com/view/rewords26/
+- https://sites.google.com/view/rewords25/
+- https://sites.google.com/view/rewords24/
+- https://www.escience-conference.org/2026/workshops
+- https://www.escience-conference.org/2026/timetable
+- https://www.escience-conference.org/2025/timetable
+- https://www.escience-conference.org/2026/call-for-workshops
+- https://portal.core.edu.au/conf-ranks/?search=ReWorDS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The ReWorDS page itself does not name the proceedings; the IEEE statement comes from the eScience 2026 call for workshops
+- 2027 edition not announced yet

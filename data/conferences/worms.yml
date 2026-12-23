@@ -1,0 +1,60 @@
+id: worms
+name: WoRMS
+full_name: International Workshop on Reading Music Systems
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: europe
+language: english
+frequency: irregular
+organizer: Chairs from University of Alicante, Queen Mary University of London, Charles University and TU Wien
+organizer_country: [europe]
+proceedings: Springer LNCS (ICDAR 2026 workshop proceedings); arXiv volumes for earlier editions
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5]
+  conference_months: [9, 11]
+links:
+  website: https://sites.google.com/view/worms2026
+notes:
+- Workshop on optical music recognition and other systems that read written music
+- Seven editions since 2018; official ICDAR workshop for the first time in 2026
+- Earlier editions were in Paris 2018, Delft 2019, Alicante 2021 and Milan 2023, with 2022 and 2024 online
+- Proceedings of the first six editions are on arXiv
+- Scientific papers up to 10 pages without references go into the workshop proceedings; non-archival papers up to 8 pages do not
+- Single-blind review; submission through Microsoft CMT
+- 6th edition in 2024 accepted 15 of 22 submissions
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 7th edition, with ICDAR 2026
+  start: 2026-09-04
+  end: 2026-09-04
+  location: Vienna, Austria (with ICDAR 2026)
+  url: https://sites.google.com/view/worms2026
+  deadlines:
+  - kind: submission
+    date: 2026-05-25
+  - kind: notification
+    date: 2026-06-22
+  - kind: camera_ready
+    date: 2026-07-13
+sources:
+- https://sites.google.com/view/worms2026
+- https://sites.google.com/view/worms2026/call-for-papers
+- https://sites.google.com/view/worms2026/people
+- https://sites.google.com/view/worms2026/programme
+- https://icdar2026.org/index.php/workshops/
+- https://icdar2026.org/index.php/call-for-workshops/
+- https://sites.google.com/view/worms2024
+- https://arxiv.org/abs/2411.15741
+- https://arxiv.org/abs/2311.04091
+- https://arxiv.org/abs/2212.00378
+- https://portal.core.edu.au/conf-ranks/?search=WoRMS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2026 home page gives 20 May (AoE) as the deadline, the call for papers page gives 25 May; the call for papers date is used here
+- The proceedings are published alongside the ICDAR main proceedings; the workshop page does not name the publisher, the ICDAR 2026 call for workshops names Springer LNCS
+- No next edition announced yet

@@ -1,0 +1,51 @@
+id: nextaccel
+name: NextAccel
+full_name: International Workshop on Next-generation Accelerators For HPC, Data, and AI
+type: workshop
+tier: minor
+areas: [systems, ai]
+region: worldwide
+language: english
+organizer: Organizers from KTH Royal Institute of Technology, Pacific Northwest National Laboratory and Oak Ridge National Laboratory; co-located with ACM ICS
+organizer_country: [europe, usa]
+proceedings: ACM DL (ACM ICS Workshops proceedings, optional for accepted papers)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4]
+  conference_months: [7]
+links:
+  website: https://kth-scalab.github.io/events/nextaccel26
+notes:
+- Workshop on AI accelerators, neuromorphic and analog devices, in-memory computing, RISC-V, CGRAs and quantum processors for HPC, data and AI
+- First edition in 2026, a half-day workshop with ACM ICS 2026 in Belfast, in cooperation with ACM
+- Accepted papers can be included in the ACM proceedings; the three 2026 papers are in the ICS 2026 Workshops volume (DOI 10.1145/3774895)
+- The ACM open access fee applies unless the institution takes part in ACM Open
+- Regular papers up to 8 pages and short papers from 4 pages, without references
+- The 2026 program had three contributed papers plus a keynote and invited talks
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st NextAccel, with ACM ICS 2026
+  start: 2026-07-06
+  end: 2026-07-06
+  location: Belfast, UK
+  url: https://kth-scalab.github.io/events/nextaccel26
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-04-20
+    tz: AoE
+    label: Extended from 2026-04-15
+  - kind: notification
+    date: 2026-05-01
+    tz: AoE
+sources:
+- https://doi.org/10.1145/3774895.3815549
+- https://kth-scalab.github.io/events/nextaccel26
+- https://dipsa-qub.github.io/ICS2026-webpage/workshops/workshops.html
+- https://portal.core.edu.au/conf-ranks/?search=NextAccel&by=all&source=ICORE2026
+unverified:
+- Whether a second edition is planned (first edition in 2026)
+last_verified: 2026-12-23

@@ -1,0 +1,60 @@
+id: videoworldmodel
+name: VideoWorldModel
+full_name: "Workshop on Video World Models: Interaction, Memory, and Efficiency"
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: north-america
+language: english
+organizer: University of Hong Kong with the University of Oxford, NUS, Stanford University and NVIDIA (CVPR workshop)
+organizer_country: [china]
+proceedings: CVPR Workshops proceedings (CVF Open Access, IEEE Xplore)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3, 4]
+  conference_months: [6]
+links:
+  website: https://videoworldmodel-workshop.github.io/
+notes:
+- Half-day CVPR 2026 workshop on interactive video generation as world models, with long-term memory and real-time efficiency
+- First edition in 2026
+- Proceedings track of 4 to 8 pages in the CVPR template with double-blind review, published in the CVPR workshop proceedings
+- Separate non-archival track for work in progress, datasets, reports and recently published papers
+- 2 papers in the proceedings track and 25 in the non-proceedings track (2026)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition
+  start: 2026-06-03
+  end: 2026-06-03
+  location: Denver, Colorado, USA (with CVPR 2026)
+  url: https://videoworldmodel-workshop.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-03-01
+    tz: AoE
+    label: Proceedings track
+  - kind: notification
+    date: 2026-03-20
+    label: Proceedings track
+  - kind: camera_ready
+    date: 2026-04-10
+    label: Proceedings track
+  - kind: submission
+    date: 2026-04-14
+    tz: AoE
+    label: Non-proceedings track
+  - kind: notification
+    date: 2026-05-04
+    label: Non-proceedings track
+sources:
+- https://videoworldmodel-workshop.github.io/
+- https://openaccess.thecvf.com/CVPR2026_workshops/VideoWorldModel
+- https://cvpr.thecvf.com/Conferences/2026/Workshops
+- https://portal.core.edu.au/conf-ranks/?search=VideoWorldModel&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No next edition announced as of 2026-12-23, so the frequency is unknown

@@ -1,0 +1,63 @@
+id: gensign
+name: GenSign
+full_name: Workshop on Generative AI for Sign Language
+type: workshop
+tier: minor
+areas: [vision, ai, nlp]
+region: north-america
+language: english
+organizer: University of Texas at Austin, Institute of Computing Technology (CAS), Imperial College London, Microsoft Research, USTC and others, held with CVPR
+organizer_country: [usa, china, europe]
+proceedings: CVF Open Access and IEEE Xplore (CVPR workshop proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [6]
+links:
+  website: https://genai4sl.github.io/
+notes:
+- Workshop on generative models for sign language production, recognition and translation; 1st edition in 2026
+- Held with CVPR 2026 as a half-day workshop with ASL interpreters
+- Proceedings track of 5 to 8 pages plus references with double-blind review on OpenReview; two papers in the 2026 proceedings
+- Non-proceedings track for work in progress, datasets, position papers and published work, with a later deadline in May
+- Good papers are recommended to the journals Visual Intelligence and JCST
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition
+  start: 2026-06-03
+  end: 2026-06-03
+  location: Denver, Colorado, USA (with CVPR 2026)
+  url: https://genai4sl.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-03-14
+    tz: AoE
+    label: Proceedings track
+  - kind: notification
+    date: 2026-03-20
+    tz: AoE
+    label: Proceedings track
+  - kind: camera_ready
+    date: 2026-04-10
+    tz: AoE
+    label: Proceedings track
+  - kind: other
+    date: 2026-05-10
+    tz: AoE
+    label: Non-proceedings submissions
+  - kind: notification
+    date: 2026-05-16
+    tz: AoE
+    label: Non-proceedings track
+sources:
+- https://genai4sl.github.io/
+- https://openaccess.thecvf.com/CVPR2026_workshops/menu
+- https://openaccess.thecvf.com/CVPR2026_workshops/GenSign
+- https://portal.core.edu.au/conf-ranks/?search=GenSign&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No next edition announced as of December 2026

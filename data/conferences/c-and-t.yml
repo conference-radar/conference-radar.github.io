@@ -1,0 +1,60 @@
+id: c-and-t
+name: C&T
+full_name: International Conference on Communities & Technologies
+type: conference
+tier: minor
+areas: [general]
+region: europe
+language: english
+frequency: biennial
+organizer: 'EUSSET (European Society for Socially Embedded Technologies) with a host university (2027: TU Delft)'
+organizer_country: [europe]
+proceedings: ACM DL
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [11]
+  conference_months: [4, 7]
+links:
+  website: https://2027.comtech.community/
+notes:
+- Human-computer interaction conference on how communities use, shape and resist information technology; run by the society behind ECSCW
+- Held every two years since 2003 (Vienna 2019, Seattle 2021, Lahti 2023, Siegen 2025, Delft 2027)
+- Full papers (8,000 to 12,000 words), short papers (up to 5,000 words) and exploratory papers
+- Double-anonymous review by two reviewers, no rebuttal
+- Accepted papers appear in the ACM Digital Library; authors pay an article processing charge
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-07-20
+  end: 2025-07-23
+  location: Siegen, Germany
+  url: https://2025.comtech.community/
+- year: 2027
+  label: C&T 2027 (13th)
+  start: 2027-04-12
+  end: 2027-04-16
+  location: Delft, Netherlands
+  url: https://2027.comtech.community/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-11-09
+    time: "23:59"
+    tz: AoE
+    label: Full, short and exploratory papers
+  - kind: notification
+    date: 2027-01-15
+  - kind: camera_ready
+    date: 2027-02-26
+    tz: AoE
+sources:
+- https://2027.comtech.community/
+- https://2027.comtech.community/papers/
+- https://2025.comtech.community/
+- https://www.eusset.eu/events/communities-and-technologies-ct/
+- https://portal.core.edu.au/conf-ranks/?search=Communities&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadlines of the 2025 edition

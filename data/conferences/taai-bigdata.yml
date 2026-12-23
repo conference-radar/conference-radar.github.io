@@ -1,0 +1,70 @@
+id: taai-bigdata
+name: TAAI (IEEE BigData)
+full_name: "International Workshop on Trustworthy and Aligned AI: Governance, Controllability and Safety"
+type: workshop
+tier: minor
+areas: [ai, data, security]
+region: worldwide
+language: english
+frequency: annual
+organizer: Workshop chairs from Beijing University of Technology, Shanghai Jiao Tong University and Chongqing University with IEEE BigData
+organizer_country: [china]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [10, 11]
+  conference_months: [12]
+links:
+  website: https://aidatalab.github.io/bigdata2026/
+notes:
+- Workshop at the IEEE International Conference on Big Data on AI alignment, governance, LLM safety, guardrails and red-teaming, plus data mining and graph topics
+- "The theme and name change: the 3rd edition (2025) was called Exploring Cutting-edge Data Mining: Applications of Infrared Target Detection and Large Language Models, and the first two were on Data-driven Science for Graphs"
+- Accepted papers go into the IEEE Big Data workshop proceedings in IEEE Xplore
+- Full papers up to 10 pages and short papers up to 6 pages including references; review is not double-blind
+- The 2025 edition was held online on Zoom; the 2026 edition was hybrid
+- Different from TAAI, the Taiwanese conference on Technologies and Applications of Artificial Intelligence
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 3rd edition, under the earlier name, held online
+  start: 2025-12-11
+  end: 2025-12-11
+  location: Online (with IEEE BigData 2025 in Macau SAR, China)
+  url: https://aidatalab.github.io/bigdata2025/index.html
+  deadlines:
+  - kind: submission
+    date: 2025-10-01
+    tz: AoE
+  - kind: notification
+    date: 2025-10-30
+  - kind: camera_ready
+    date: 2025-11-10
+- year: 2026
+  label: 4th edition
+  start: 2026-12-14
+  end: 2026-12-14
+  location: Phoenix, Arizona, USA
+  url: https://aidatalab.github.io/bigdata2026/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-11-16
+    tz: AoE
+  - kind: notification
+    date: 2026-11-24
+  - kind: camera_ready
+    date: 2026-11-26
+sources:
+- https://aidatalab.github.io/bigdata2026/
+- https://aidatalab.github.io/bigdata2026/Submissions.html
+- https://aidatalab.github.io/bigdata2026/Organizers.html
+- https://aidatalab.github.io/bigdata2026/pastworkshopd.html
+- https://aidatalab.github.io/bigdata2025/Submissions.html
+- https://bigdataieee.org/BigData2025/
+- https://bigdataieee.org/BigData2026/program/workshop-schedule/
+- https://portal.core.edu.au/conf-ranks/?search=TAAI&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2027 edition not announced yet

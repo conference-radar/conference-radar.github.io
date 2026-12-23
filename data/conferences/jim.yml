@@ -1,0 +1,67 @@
+id: jim
+name: JIM
+full_name: Journées d'Informatique Musicale
+type: conference
+tier: domestic
+areas: [ai, general]
+region: europe
+language: mixed
+frequency: annual
+organizer: AFIM (Association Francophone d'Informatique Musicale) with a rotating host lab (CRIStAL, Lille in 2026)
+organizer_country: [europe]
+proceedings: HAL (conference proceedings volume)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [5, 6]
+links:
+  website: https://jim2026.sciencesconf.org/
+notes:
+- Annual French-speaking meeting on computer music, supported by the French Ministry of Culture
+- Topics include AI and machine learning for music, music information retrieval, audio signal processing, sound synthesis and musical interfaces
+- Papers of 4 to 10 pages in French or English; an English paper needs a French abstract
+- Double-blind review for new work; the 2026 edition also took talks on papers already published in 2025 or 2026
+- The 2026 programme had 18 new papers and 5 already published ones, with over 70 participants
+- Also takes music works and performances, played at concerts
+- Moves between cities (Marseille 2024, Lyon 2025, Lille 2026)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-06-23
+  end: 2025-06-25
+  location: INSA Lyon, Lyon, France
+  url: https://jim25.sciencesconf.org/
+  deadlines:
+  - kind: submission
+    date: 2025-03-31
+    label: Papers (extended from 2025-03-24)
+  - kind: notification
+    date: 2025-04-25
+  - kind: camera_ready
+    date: 2025-05-23
+- year: 2026
+  start: 2026-06-15
+  end: 2026-06-18
+  location: Lille, France
+  url: https://jim2026.sciencesconf.org/
+  deadlines:
+  - kind: submission
+    date: 2026-03-15
+    label: Papers and music (fixed-media music works until 2026-05-01)
+  - kind: notification
+    date: 2026-04-22
+  - kind: camera_ready
+    date: 2026-05-15
+sources:
+- https://jim2026.sciencesconf.org/
+- https://hal.science/hal-05655272
+- https://jim25.sciencesconf.org/
+- https://jim25.sciencesconf.org/page/editions_anterieures
+- https://en.gmem.org/jim-2024-journees-d-informatique-musicale
+- https://portal.core.edu.au/conf-ranks/?search=JIM&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Next edition not announced yet
+- Deadline time and time zone not stated

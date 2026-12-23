@@ -1,0 +1,52 @@
+id: gaiv
+name: GAIV
+full_name: International Workshop on Generative AI and Variability
+type: workshop
+tier: minor
+areas: [software, ai]
+region: worldwide
+language: english
+organizer: Organizers from Fraunhofer IESE, TU Wien and Hitachi; co-located with VARIABILITY
+organizer_country: [europe, japan]
+proceedings: Springer LNCS (VARIABILITY proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6]
+  conference_months: [9]
+links:
+  website: https://sites.google.com/view/gaiv-2026
+notes:
+- Half-day workshop of the VARIABILITY conference (successor of SPLC, VaMoS and ICSR), first held in 2026
+- Covers generative AI for variability engineering and product lines, and variability in prompts, models and AI pipelines
+- Regular papers of up to 16 pages, short and tool papers of up to 9 pages, all including references
+- Single-blind review by at least three experts
+- Accepted papers, except position papers, appear in the Springer LNCS proceedings of VARIABILITY 2026
+- The 2026 program had two accepted papers, a keynote and invited talks
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition
+  start: 2026-09-29
+  end: 2026-09-29
+  location: Limassol, Cyprus (with VARIABILITY 2026)
+  url: https://sites.google.com/view/gaiv-2026
+  deadlines:
+  - kind: submission
+    date: 2026-06-30
+    tz: AoE
+    label: Papers (extended from 2026-06-15)
+  - kind: notification
+    date: 2026-07-15
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-07-31
+    tz: AoE
+sources:
+- https://sites.google.com/view/gaiv-2026
+- https://conf.researchr.org/track/variability-2026/variability-2026-gaiv
+- https://portal.core.edu.au/conf-ranks/?search=GAIV&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- A 2027 edition is not announced yet

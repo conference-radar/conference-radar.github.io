@@ -1,0 +1,77 @@
+id: erpm
+name: ERPM
+full_name: Workshop on Empirical Research in Process Mining
+type: workshop
+tier: minor
+areas: [data, software]
+region: worldwide
+language: english
+organizer: Researchers from WU Vienna, University of St. Gallen and Celonis, as a workshop of ICPM
+organizer_country: [europe]
+proceedings: Springer LNBIP (ICPM workshops post-proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [11]
+  conference_months: [2]
+links:
+  website: https://erpm-workshop.github.io/homepage/
+notes:
+- Workshop of the ICPM conference (Lyngby 2024, Montevideo 2025, Rende 2027); no ICPM research conference took place in 2026
+- "Topics: empirical methods in process mining such as experiments, user studies, case studies and field studies"
+- Regular papers up to 12 pages appear in the Springer LNBIP post-workshop volume
+- One-page Lessons Learned abstracts are also accepted but are not in the proceedings
+- In-person presentation by at least one author is required; submission through EasyChair
+editions:
+- year: 2025
+  label: 2nd ERPM
+  start: 2025-10-20
+  end: 2025-10-20
+  location: Montevideo, Uruguay (with ICPM 2025)
+  url: https://icpmconference.org/2025/workshops/
+  deadlines:
+  - kind: abstract
+    date: 2025-07-25
+    label: Abstracts (ICPM 2025 workshops, extended from 2025-07-18)
+  - kind: submission
+    date: 2025-08-01
+    label: Papers (ICPM 2025 workshops, extended from 2025-07-25)
+  - kind: notification
+    date: 2025-08-22
+- year: 2027
+  label: 3rd ERPM
+  start: 2027-02-08
+  end: 2027-02-08
+  location: Rende, Italy (with ICPM 2027)
+  url: https://erpm-workshop.github.io/homepage/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-11-15
+    tz: AoE
+    label: Abstracts (extended from 2026-11-11)
+  - kind: submission
+    date: 2026-11-22
+    tz: AoE
+    label: Papers (extended from 2026-11-18)
+  - kind: notification
+    date: 2026-12-21
+  - kind: camera_ready
+    date: 2027-01-21
+    label: Pre-workshop version
+  - kind: camera_ready
+    date: 2027-02-22
+    label: Post-workshop proceedings version
+sources:
+- https://erpm-workshop.github.io/homepage/
+- https://icpmconference.org/2027/workshops/
+- https://icpmconference.org/2027/
+- https://icpmconference.org/2025/workshops/
+- https://icpmconference.org/2024/workshops/
+- https://link.springer.com/book/9783032184078
+- https://link.springer.com/book/9783031822247
+- https://portal.core.edu.au/conf-ranks/?search=ERPM&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2025 deadlines are the common dates for all ICPM 2025 workshops; the ERPM 2025 page is no longer online

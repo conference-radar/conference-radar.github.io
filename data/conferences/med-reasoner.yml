@@ -1,0 +1,69 @@
+id: med-reasoner
+name: Med-Reasoner
+full_name: Workshop on Medical Reasoning with Vision Language Foundation Models
+type: workshop
+tier: minor
+areas: [vision, ai, nlp]
+region: north-america
+language: english
+frequency: irregular
+organizer: Organizers from UT MD Anderson Cancer Center, UNC Chapel Hill, Allen Institute for AI, University of British Columbia, Stanford University and Amazon; co-located with CVPR and NeurIPS
+organizer_country: [usa, canada]
+proceedings: CVF Open Access and IEEE Xplore (CVPR Workshops proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3, 9]
+  conference_months: [6, 12]
+links:
+  website: https://med-reasoner.github.io/cvpr2026/
+notes:
+- Workshop on reasoning, grounding and evaluation of medical vision-language models
+- Held twice in 2026, at CVPR (Denver) and at NeurIPS (Atlanta)
+- At CVPR 2026, long papers (8 pages) are archival in the CVPR Workshops proceedings; short papers (4 pages) are non-archival
+- At NeurIPS 2026, long and short papers are all non-archival
+- Double-blind review on OpenReview
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: With CVPR 2026
+  start: 2026-06-04
+  end: 2026-06-04
+  location: Denver, Colorado, USA
+  url: https://med-reasoner.github.io/cvpr2026/
+  deadlines:
+  - kind: submission
+    date: 2026-03-06
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2026-03-01
+  - kind: notification
+    date: 2026-03-20
+  - kind: camera_ready
+    date: 2026-04-08
+- year: 2026
+  label: With NeurIPS 2026 (non-archival)
+  start: 2026-12-13
+  end: 2026-12-13
+  location: Atlanta, Georgia, USA
+  url: https://med-reasoner.github.io/neurips2026/
+  deadlines:
+  - kind: submission
+    date: 2026-09-05
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2026-08-29
+  - kind: notification
+    date: 2026-09-29
+    tz: AoE
+sources:
+- https://med-reasoner.github.io/cvpr2026/
+- https://med-reasoner.github.io/cvpr2026/call_for_paper.html
+- https://med-reasoner.github.io/neurips2026/
+- https://med-reasoner.github.io/neurips2026/call_for_paper.html
+- https://openaccess.thecvf.com/CVPR2026_workshops/Med-Reasoner
+- https://portal.core.edu.au/conf-ranks/?search=Med-Reasoner&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No 2027 edition announced yet, nor at which conference it would be held

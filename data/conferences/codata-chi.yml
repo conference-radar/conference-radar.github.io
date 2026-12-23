@@ -1,0 +1,61 @@
+id: codata-chi
+name: Co-Data (CHI)
+full_name: "Co-Data: Workshop on Tacit Data Work: Eliciting Expertise in Human-Agent Collaborative Data Work"
+type: workshop
+tier: minor
+areas: [data, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Organizers from Northeastern University, Université Claude Bernard Lyon 1 (CNRS LIRIS), CMU Africa and others; co-located with ACM CHI
+organizer_country: [usa, europe]
+proceedings: CEUR-WS
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2]
+  conference_months: [4, 5]
+links:
+  website: https://codata.design/
+notes:
+- ACM CHI workshop on how people and LLM agents work together on data collection, annotation and synthetic data
+- Second edition in 2027; the title changes each year (2026 was Cultivating Effective Human-LLM Collaboration for Collaborative Data Processing)
+- Papers of 5 to 6 pages in CEURART format (position paper, work in progress or case study), submitted through OpenReview
+- Double-blind review by at least three program committee members
+- Accepted papers are submitted to CEUR-WS for publication
+- About 60 participants and 20 accepted papers in 2026
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition
+  start: 2026-04-13
+  end: 2026-04-13
+  location: Barcelona, Spain (with CHI 2026)
+  url: https://codata.design/2026/index.html
+  deadlines:
+  - kind: submission
+    date: 2026-02-19
+  - kind: notification
+    date: 2026-03-03
+- year: 2027
+  label: 2nd edition
+  start: 2027-05-10
+  end: 2027-05-14
+  location: Pittsburgh, USA (with CHI 2027)
+  url: https://codata.design/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-02-04
+    tz: AoE
+sources:
+- https://codata.design/
+- https://codata.design/2026/index.html
+- https://chi2027.acm.org/authors/workshops/accepted-workshops/
+- https://portal.core.edu.au/conf-ranks/?search=CoData&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 workshop day is not announced yet; the dates shown are those of CHI 2027
+- No CEUR-WS volume was found for the 2026 edition, which only planned one
+- 2027 notification date not stated

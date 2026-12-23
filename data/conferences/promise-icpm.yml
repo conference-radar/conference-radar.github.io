@@ -1,0 +1,57 @@
+id: promise-icpm
+name: PROMISE (ICPM)
+full_name: Workshop on Process Mining for Intelligent, Sustainable, and Explainable AI-Driven Systems
+type: workshop
+tier: minor
+areas: [data, ai]
+region: europe
+language: english
+organizer: University of Calabria and University of Naples Federico II; co-located with ICPM
+organizer_country: [europe]
+proceedings: Springer LNBIP (ICPM workshops post-proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [11]
+  conference_months: [2]
+links:
+  website: https://sites.google.com/view/promise-2027/home
+notes:
+- New workshop of the International Conference on Process Mining (ICPM), first edition in 2027
+- Process mining combined with LLMs, agentic AI, federated learning, digital twins and sustainable AI
+- Papers up to 12 pages in Springer LNBIP format, submitted on EasyChair; the abstract is mandatory
+- The call expects an acceptance rate of at most 40% for papers in the LNBIP volume
+- Not related to PROMISE, the conference on predictive models in software engineering
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: 1st edition, with ICPM 2027
+  start: 2027-02-08
+  end: 2027-02-08
+  location: Rende, Italy (with ICPM 2027)
+  url: https://sites.google.com/view/promise-2027/home
+  deadlines:
+  - kind: abstract
+    date: 2026-11-25
+    tz: AoE
+  - kind: submission
+    date: 2026-11-30
+    tz: AoE
+  - kind: notification
+    date: 2026-12-21
+  - kind: camera_ready
+    date: 2027-01-21
+    label: Pre-workshop version
+  - kind: camera_ready
+    date: 2027-02-22
+    label: Post-workshop version
+sources:
+- https://sites.google.com/view/promise-2027/home
+- https://sites.google.com/view/promise-2027/call-for-papers
+- https://sites.google.com/view/promise-2027/committees-and-organization
+- https://icpmconference.org/2027/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=PROMISE&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The ICPM workshops page gives earlier common deadlines (abstract 2026-11-15, paper 2026-11-22) than the workshop's own call, which is used here

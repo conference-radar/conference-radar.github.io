@@ -1,0 +1,62 @@
+id: monetec
+name: MoNeTec
+full_name: International Conference on Modern Network Technologies
+type: conference
+tier: minor
+areas: [networking, communications]
+region: europe
+language: mixed
+frequency: biennial
+organizer: Lomonosov Moscow State University and the Applied Research Center for Computer Networks (ARCCN)
+organizer_country: [other]
+proceedings: Springer CCIS (English papers); eLibrary.ru (Russian papers)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5, 6]
+  conference_months: [10]
+links:
+  website: https://monetec.ru/
+notes:
+- Russian conference on computer networks (computation-centric networks, quality of service, SDN, cloud and edge resource control)
+- Held in 2014 and every two years since 2018, in Moscow (2020 online)
+- Proceedings of the 2014 to 2024 editions are in IEEE Xplore; the 2026 call moved to Springer CCIS for English papers
+- An extended abstract of 1 to 2 pages is due first, then a full paper of 12 to 15 pages in Springer format
+- Papers in Russian are published in eLibrary.ru and indexed in RINC
+- Authors from Russia must also hand in an official clearance for open publication
+- Not listed in ICORE2026
+fee: 10000 RUB (2026, author); 3000 RUB (student author without co-authors)
+editions:
+- year: 2026
+  label: 6th MoNeTec
+  start: 2026-10-24
+  end: 2026-10-30
+  location: Moscow, Russia (Lomonosov Moscow State University)
+  url: https://monetec.ru/
+  deadlines:
+  - kind: abstract
+    date: 2026-05-12
+    label: Extended abstract
+  - kind: notification
+    date: 2026-05-15
+    label: Preliminary acceptance of abstracts
+  - kind: submission
+    date: 2026-06-08
+    label: Full paper
+  - kind: notification
+    date: 2026-09-05
+    label: Full paper
+  - kind: camera_ready
+    date: 2026-10-05
+sources:
+- https://monetec.ru/
+- https://monetec.ru/authors
+- https://monetec.ru/about
+- https://monetec.ru/organizing_committee
+- https://monetec.ru/fees
+- https://portal.core.edu.au/conf-ranks/?search=MoNeTec&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The Springer CCIS volume for 2026 was not found yet
+- Deadline time and time zone not stated on the authors page

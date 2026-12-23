@@ -1,0 +1,54 @@
+id: pnse
+name: PNSE
+full_name: International Workshop on Petri Nets and Software Engineering
+type: workshop
+tier: minor
+areas: [software, systems]
+region: europe
+language: english
+frequency: annual
+organizer: Workshop chairs from HAW Hamburg, University of Hamburg and FH Graubünden, with the Petri Nets conference
+organizer_country: [europe]
+proceedings: CEUR-WS
+archival: true
+rank:
+  core: Unranked
+acceptance_rate: 73% (2026, 11/15)
+typical:
+  deadline_months: [4]
+  conference_months: [6]
+links:
+  website: http://www.pnse.de/
+notes:
+- Satellite workshop of the Petri Nets conference on software engineering and development based on Petri nets
+- Started in Hamburg in 1997
+- Published in the joint Petri Nets workshop proceedings at CEUR-WS (Vol-3998 in 2025, Vol-4236 in 2026)
+- At least three referees per paper; long and short presentations plus poster abstracts
+- "Acceptance: 8 of 16 papers in 2025, 11 of 15 in 2026"
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-06-23
+  end: 2025-06-23
+  location: Paris, France (with Petri Nets 2025)
+  url: https://ceur-ws.org/Vol-3998/
+- year: 2026
+  start: 2026-06-22
+  end: 2026-06-22
+  location: Hamburg, Germany (with Petri Nets 2026)
+  url: https://www.informatik.uni-hamburg.de/TGI/events/pnse/pnse26
+  deadlines:
+  - kind: submission
+    date: 2026-04-25
+  - kind: notification
+    date: 2026-05-19
+sources:
+- https://ceur-ws.org/Vol-4236/xpreface-pnse26.pdf
+- https://ceur-ws.org/Vol-4236/
+- https://ceur-ws.org/Vol-3998/xpreface-pnse25.pdf
+- https://petrinets2026.informatik.uni-hamburg.de/pages/conference/workshops.html
+- https://portal.core.edu.au/conf-ranks/?search=PNSE&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The workshop website was unreachable when checked; the 2026 dates come from the chairs' preface at CEUR-WS
+- Whether PNSE returns with Petri Nets 2027

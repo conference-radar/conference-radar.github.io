@@ -1,0 +1,70 @@
+id: plm
+name: PLM
+full_name: IFIP International Conference on Product Lifecycle Management
+type: conference
+tier: minor
+areas: [software, general]
+region: worldwide
+language: english
+frequency: annual
+organizer: IFIP WG 5.1 (Global Product Development for the Whole Lifecycle) with a local host university
+organizer_country: [international]
+proceedings: Springer IFIP AICT (revised selected papers)
+archival: true
+indexing: [Scopus]
+rank:
+  core: Unranked
+fee: 450 to 550 EUR (2026, regular)
+typical:
+  deadline_months: [4]
+  conference_months: [7]
+links:
+  website: https://www.plm-conference.org/
+notes:
+- Held since 2003 and the official conference of IFIP WG 5.1 since 2010
+- Covers product data management, digital twins, model-based engineering, smart manufacturing and sustainability
+- Moves around the world (Curitiba 2021, Bangkok 2024, Seville 2025, Lecce 2026, Samarkand 2027)
+- Full papers of 8 to 11 pages including references, double-blind review
+- Industry papers are presented from a 200-word abstract and are not published by Springer
+- A doctoral workshop opens the event, the day before the main program in 2026
+- Best papers are invited to extend their work for journals such as the International Journal of Product Lifecycle Management
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 23rd edition
+  start: 2026-07-06
+  end: 2026-07-08
+  location: Lecce, Italy
+  url: https://www.plm-conference.org/call-for-papers-2026/
+  deadlines:
+  - kind: abstract
+    date: 2026-01-23
+    tz: AoE
+    label: Optional abstract (extended from 2026-01-16)
+  - kind: submission
+    date: 2026-04-03
+    tz: AoE
+    label: Full papers (extended from 2026-03-20)
+  - kind: notification
+    date: 2026-05-01
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-05-29
+    tz: AoE
+- year: 2027
+  label: 24th edition
+  start: 2027-07-04
+  end: 2027-07-07
+  location: Samarkand, Uzbekistan
+  url: https://www.plm-conference.org/
+sources:
+- https://www.plm-conference.org/
+- https://www.plm-conference.org/call-for-papers-2026/
+- https://www.plm-conference.org/plm26/
+- https://www.plm-conference.org/plm25/
+- https://www.plm-conference.org/registration-2026-v1/
+- https://portal.core.edu.au/conf-ranks/?search=PLM&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- PLM 2027 paper deadlines are still blank placeholders on the official page, which calls its dates provisional until the call for papers is out
+- The 2026 page gives both July 6 to 8 and July 5 to 8; July 5 was the doctoral workshop

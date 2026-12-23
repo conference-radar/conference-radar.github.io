@@ -1,0 +1,75 @@
+id: epts
+name: EPTS
+full_name: International Conference on Production Technologies and Systems for E-Mobility
+type: conference
+tier: minor
+areas: [communications, general]
+region: europe
+language: english
+frequency: annual
+organizer: FAPS (FAU Erlangen-Nuernberg), PEM (RWTH Aachen University) and wbk (KIT), with Ultima Media Germany
+organizer_country: [europe]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+fee: 899 EUR (2027, speaker including one paper)
+typical:
+  deadline_months: [4, 5]
+  conference_months: [12]
+links:
+  website: https://www.epts-conference.com/
+notes:
+- Formed in 2025 by merging the Electric Drives Production Conference (E|DPC), E|PTS (FAPS) and EPT (PEM, RWTH Aachen)
+- Rotates between the organizing institutes in Germany (Nuremberg 2026, Aachen 2027)
+- "Topics: production of electric machines, power electronics, batteries and fuel cells, wireless power transfer, life cycle assessment, smart factories"
+- Scientific track takes a 300-word abstract first, then a reviewed full paper of 4 to 8 pages
+- Proceedings with all accepted scientific papers are submitted to IEEE Xplore, subject to its scope and quality requirements
+- Mixed audience with a separate industrial track (abstract and slides only, no paper) and an exhibition
+editions:
+- year: 2026
+  start: 2026-12-08
+  end: 2026-12-09
+  location: Nuremberg, Germany
+  url: https://www.epts-conference.com/event-info/location/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-04-30
+    label: Scientific abstracts
+  - kind: submission
+    date: 2026-06-30
+    label: Scientific full papers
+  - kind: camera_ready
+    date: 2026-09-14
+- year: 2027
+  start: 2027-12-07
+  end: 2027-12-08
+  location: Aachen, Germany
+  url: https://www.epts-conference.com/call-for-papers/
+  status: tentative
+  deadlines:
+  - kind: abstract
+    date: 2027-05-31
+    label: Scientific abstracts
+  - kind: submission
+    date: 2027-08-15
+    label: Scientific full papers
+  - kind: camera_ready
+    date: 2027-10-29
+  - kind: notification
+    date: 2027-11-12
+    label: Final acceptance
+sources:
+- https://www.epts-conference.com/
+- https://www.epts-conference.com/call-for-papers/
+- https://www.epts-conference.com/event-info/location/
+- https://www.epts-conference.com/event-info/our-team/
+- https://www.epts-conference.com/fileadmin/user_upload/epts-conference/2027/epts_2027_call_for_papers.pdf
+- https://www.epts-conference.com/fileadmin/user_upload/epts-conference/2025/2026/CFP/epts_2026_A4_call_for_papers.pdf
+- https://portal.core.edu.au/conf-ranks/?search=EPTS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- "2027 dates conflict: the website says December 7 and 8, the call for papers PDF says December 8 and 9"
+- The 2027 call for papers PDF names Urban Village in Aachen as the venue, while the website says the exact location will be announced
+- Time and time zone of the deadlines not stated

@@ -1,0 +1,53 @@
+id: accessviz
+name: AccessViz
+full_name: Workshop on Accessible Data Visualization
+type: workshop
+tier: minor
+areas: [data, vision]
+region: worldwide
+language: english
+frequency: annual
+organizer: AccessViz organizing committee (University of Notre Dame, University of Maryland and others), held with IEEE VIS
+organizer_country: [usa]
+proceedings: IEEE Xplore (archival option)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [10, 11]
+links:
+  website: https://accessviz.github.io/
+notes:
+- Half-day IEEE VIS workshop on making data visualization accessible to people with disabilities (alt text, sonification, tactile graphics)
+- Held every year since 2024; 2025 was in Vienna, 2026 in Boston
+- Short or position papers of 2 to 4 pages and pictorials of 4 pages
+- The 2024 and 2025 editions have their own proceedings volumes in IEEE Xplore
+- Authors choose archival (IEEE Xplore) or non-archival after acceptance
+- Each submission is reviewed by two members of the organizing team
+editions:
+- year: 2026
+  label: 3rd AccessViz
+  start: 2026-11-09
+  end: 2026-11-09
+  location: Boston, Massachusetts, USA (with IEEE VIS 2026)
+  url: https://accessviz.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-07-21
+    time: "23:59"
+    tz: AoE
+    label: Papers and pictorials (extended)
+sources:
+- https://accessviz.github.io/
+- https://accessviz.github.io/docs/report_2025.pdf
+- https://ieeevis.org/year/2026/info/program/workshops
+- https://ieeevis.org/year/2025/info/program/workshops
+- https://ieeevis.org/year/2024/info/workshops
+- https://doi.org/10.1109/accessviz64636.2024.00001
+- https://doi.org/10.1109/accessviz68666.2025.00003
+- https://portal.core.edu.au/conf-ranks/?search=AccessViz&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2026 notification and camera-ready dates not on the website
+- No 2027 edition announced as of 2026-12-23

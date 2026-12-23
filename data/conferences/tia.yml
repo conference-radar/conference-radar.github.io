@@ -1,0 +1,55 @@
+id: tia
+name: TIA
+full_name: International Workshop on Thoracic Image Analysis
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: worldwide
+language: english
+frequency: irregular
+organizer: TIA workshop organizers (MICCAI satellite workshop)
+organizer_country: [international]
+proceedings: Springer LNCS
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [9, 10]
+links:
+  website: https://www.lungworkshop.org/
+notes:
+- MICCAI satellite workshop on lung and heart imaging (segmentation, registration, quantification, AI-based assessment and clinical validation)
+- Continues the Pulmonary Image Analysis (PIA) workshops, held between 2008 and 2016; TIA editions were in 2018, 2020 and 2026
+- Double-blind review via OpenReview
+- Full papers of 8 pages plus 2 pages of references, or short papers of 4 pages including references
+- 2026 papers go into the MICCAI 2026 Satellite Events proceedings (Springer LNCS); the 2020 proceedings are LNCS 12502
+- At least one author must register for on-site participation
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-10-01
+  end: 2026-10-01
+  location: Strasbourg, France
+  url: https://www.lungworkshop.org/2026/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-07-15
+    time: "23:59"
+    tz: UTC
+  - kind: notification
+    date: 2026-08-05
+  - kind: camera_ready
+    date: 2026-08-21
+    time: "23:59"
+    tz: UTC
+sources:
+- https://www.lungworkshop.org/2026/
+- https://www.lungworkshop.org/2020/
+- https://www.lungworkshop.org/2020/styled/
+- https://portal.core.edu.au/conf-ranks/?search=Thoracic&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2026 proceedings volume not yet seen
+- Next edition not announced yet

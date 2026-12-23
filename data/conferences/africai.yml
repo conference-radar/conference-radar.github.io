@@ -1,0 +1,53 @@
+id: africai
+name: AFRICAI
+full_name: MICCAI Workshop on Advancing African Medical AI through Global Integration
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: worldwide
+language: english
+organizer: MICCAI Special Interest Group on African Medical Imaging AI (SIG AFRICAI)
+organizer_country: [international]
+proceedings: Springer LNCS (joint MICCAI Satellite Events proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [9, 10]
+links:
+  website: https://africai.org/
+notes:
+- MICCAI satellite workshop on medical imaging AI for African health systems (clinical validation, multi-site evaluation, low-resource deployment)
+- Annual meeting of the MICCAI special interest group AFRICAI; 2026 was the first official AFRICAI workshop
+- The same community ran the MICCAI Meets Africa workshop at MICCAI 2024 in Marrakesh
+- Papers of 8 pages plus 2 in LNCS style, submitted through OpenReview
+- Double-blind review with at least three reviewers per paper
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st AFRICAI workshop
+  start: 2026-09-27
+  end: 2026-09-27
+  location: Strasbourg, France (with MICCAI 2026)
+  url: https://africai.org/africai-2026/
+  deadlines:
+  - kind: submission
+    date: 2026-07-15
+    time: "23:59"
+    tz: AoE
+    label: Full papers (first announced as 2026-07-01)
+  - kind: notification
+    date: 2026-07-31
+  - kind: camera_ready
+    date: 2026-08-15
+sources:
+- https://africai.org/africai-2026/
+- https://openreview.net/group?id=MICCAI.org/2026/Workshop/AFRICAI
+- https://conferences.miccai.org/2026/en/workshops.asp
+- https://portal.core.edu.au/conf-ranks/?search=AFRICAI&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The dates list on the workshop page still says July 1 for papers; the page header says July 15 and OpenReview shows July 16 11:59 UTC (July 15 AoE)
+- The published proceedings volume has not been checked
+- No 2027 edition announced yet

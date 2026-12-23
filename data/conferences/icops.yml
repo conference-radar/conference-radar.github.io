@@ -1,0 +1,62 @@
+id: icops
+name: IEEE ICOPS
+full_name: IEEE International Conference on Plasma Science
+type: conference
+tier: minor
+areas: [communications, general]
+region: worldwide
+language: english
+frequency: annual
+organizer: Plasma Science and Application Committee (PSAC) of the IEEE Nuclear and Plasma Sciences Society (NPSS)
+organizer_country: [international]
+proceedings: IEEE Xplore (1-page abstracts only)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1, 2]
+  conference_months: [5, 6]
+links:
+  website: https://icops.ieee.org/
+notes:
+- Main IEEE conference on plasma science and engineering, organized and sponsored by the PSAC of IEEE NPSS
+- Annual; first held in 1974
+- Usually in the USA, sometimes abroad (Beijing 2024, Berlin 2025)
+- Submission is a 1-page abstract; accepted and presented abstracts appear in the IEEE Xplore proceedings
+- Full papers are optional and go to the journal IEEE Transactions on Plasma Science
+- In-person presentation only, no remote option
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-06-22
+  end: 2026-06-26
+  location: Lake Tahoe, NV, USA
+  url: https://icops.ieee.org/icops2026/
+  deadlines:
+  - kind: submission
+    date: 2026-02-18
+    label: 1-page abstracts (extended from 2026-02-04)
+  - kind: notification
+    date: 2026-03-31
+- year: 2027
+  start: 2027-05-16
+  end: 2027-05-20
+  location: Long Beach, CA, USA
+  url: https://icops.ieee.org/icops2027/
+  deadlines:
+  - kind: submission
+    date: 2027-01-11
+    time: "23:59"
+    tz: PST
+    label: 1-page abstracts
+  - kind: notification
+    date: 2027-03-16
+sources:
+- https://icops.ieee.org/icops2027/
+- https://icops.ieee.org/icops2027-abstract-submission/
+- https://icops.ieee.org/icops2026/
+- https://icops.ieee.org/icops2026-important-dates/
+- https://icops.ieee.org/about-us/
+- https://icops.ieee.org/conferences/past-and-future-icops/
+- https://portal.core.edu.au/conf-ranks/?search=ICOPS&by=all&source=ICORE2026
+last_verified: 2026-12-23

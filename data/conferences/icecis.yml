@@ -1,0 +1,71 @@
+id: icecis
+name: ECIS (Electronics)
+full_name: IEEE International Conference on Electronics, Communications and Intelligent Science
+type: conference
+tier: minor
+areas: [communications, networking, ai, vision]
+region: china
+language: english
+frequency: annual
+organizer: Lanzhou Jiaotong University, co-sponsored by Guilin University of Electronic Technology
+organizer_country: [china]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+fee: 520 USD per paper, 490 USD per student paper (2027)
+typical:
+  deadline_months: [3]
+  conference_months: [5]
+links:
+  website: https://www.icecis.org/
+notes:
+- Held every May in a different Chinese city (Yueyang 2025, Nanning 2026, Lanzhou 2027); 4th edition in 2027
+- Covers electronics, communications and networks, and AI, with network and information security among the topics
+- 2025 and 2026 papers are in IEEE Xplore; the 2024 edition appeared with IOP Publishing
+- Double-blind review; papers of at least 4 pages, with a charge from page 6
+- Not the European Conference on Information Systems (also ECIS)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 3rd edition
+  start: 2026-05-22
+  end: 2026-05-24
+  location: Nanning, China
+  url: https://www.icecis.org/ecis-2026/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-03-12
+  - kind: notification
+    date: 2026-04-15
+  - kind: camera_ready
+    date: 2026-04-30
+- year: 2027
+  label: 4th edition
+  start: 2027-05-21
+  end: 2027-05-23
+  location: Lanzhou, China
+  url: https://www.icecis.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-03-14
+    label: Full papers
+  - kind: notification
+    date: 2027-04-15
+  - kind: camera_ready
+    date: 2027-04-30
+sources:
+- https://www.icecis.org/
+- https://www.icecis.org/cfps/
+- https://www.icecis.org/author/
+- https://www.icecis.org/registration/
+- https://www.icecis.org/sponsors-2-2/
+- https://www.icecis.org/ecis-2026/
+- https://www.icecis.org/ecis-2025/
+- https://portal.core.edu.au/conf-ranks/?search=Intelligent+Science&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- IEEE Xplore inclusion of the 2027 papers is a submission for inclusion, not a guarantee
+- No deadline time or time zone stated

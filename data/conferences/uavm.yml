@@ -1,0 +1,72 @@
+id: uavm
+name: UAVM
+full_name: "Workshop on UAVs in Multimedia: Capturing the World from a New Perspective"
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: University of Macau, University of the Bundeswehr Munich and partners; co-located with ACM Multimedia
+organizer_country: [china, europe]
+proceedings: ACM DL (ACM Multimedia workshop proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [10, 11]
+links:
+  website: https://www.zdzheng.xyz/ACMMM2026Workshop-UAV/
+notes:
+- Workshop on drone images and video, covering navigation, geo-localization, detection, tracking and mapping
+- Held with ACM Multimedia every year since 2023; 4th edition in 2026 (Rio de Janeiro)
+- Runs a challenge with its own paper track; the 2026 task is relative pose estimation for UAVs (PairUAV)
+- Papers up to 4 pages plus references in ACM format, submitted through OpenReview
+- Single-blind review is recommended, double-blind papers are also accepted
+- 13 papers accepted in 2025 and 7 in 2024
+- On-site presentation is required to stay in the proceedings (2026)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 3rd UAVM, with ACM Multimedia 2025
+  start: 2025-10-27
+  end: 2025-10-27
+  location: Dublin, Ireland
+  url: https://www.zdzheng.xyz/ACMMM2025Workshop-UAV/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-07-07
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2025-07-24
+  - kind: camera_ready
+    date: 2025-08-03
+- year: 2026
+  label: 4th UAVM, with ACM Multimedia 2026
+  start: 2026-11-14
+  end: 2026-11-14
+  location: Rio de Janeiro, Brazil
+  url: https://www.zdzheng.xyz/ACMMM2026Workshop-UAV/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-07-16
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-08-06
+  - kind: camera_ready
+    date: 2026-08-20
+sources:
+- https://www.zdzheng.xyz/ACMMM2026Workshop-UAV/
+- https://www.zdzheng.xyz/ACMMM2025Workshop-UAV/
+- https://www.zdzheng.xyz/ACMMM2024Workshop-UAV/
+- https://www.zdzheng.xyz/ACMMM2023Workshop/
+- https://2026.acmmm.org/site/workshops.html
+- https://portal.core.edu.au/conf-ranks/?search=UAVM&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2027 edition not yet announced

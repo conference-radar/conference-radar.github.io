@@ -1,0 +1,55 @@
+id: ieee-is
+name: IEEE IS
+full_name: IEEE International Conference on Intelligent Systems
+type: conference
+tier: minor
+areas: [ai, data, general]
+region: europe
+language: english
+frequency: biennial
+organizer: IICT of the Bulgarian Academy of Sciences and the John Atanasoff Society of Automatics and Informatics, sponsored by IEEE chapters in Bulgaria
+organizer_country: [europe]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: C
+typical:
+  deadline_months: [6, 7]
+  conference_months: [9, 10]
+links:
+  website: https://ieee-is-2026.blockchain2.uni-plovdiv.net/
+  dblp: https://dblp.org/db/conf/is/
+notes:
+- Biennial conference on intelligent systems, fuzzy logic, machine learning and intelligent control, held since 2002
+- Mostly held in Bulgaria (Sofia or Varna), also in London, Warsaw and Funchal
+- Hybrid format; 99 papers were presented in 2026, 27 on site and 72 online
+- Double-blind review; papers up to 8 pages in IEEE format
+- The 2026 proceedings appeared in IEEE Xplore in October 2026
+- The next edition is planned as IS'28
+editions:
+- year: 2026
+  label: 13th (IS'26)
+  start: 2026-09-03
+  end: 2026-09-05
+  location: Varna, Bulgaria (hybrid)
+  url: https://ieee-is-2026.blockchain2.uni-plovdiv.net/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-07-05
+    label: Extended from 2026-06-22
+  - kind: notification
+    date: 2026-07-31
+    label: Moved from 2026-07-20
+  - kind: camera_ready
+    date: 2026-08-10
+    label: Moved from 2026-08-06
+sources:
+- https://ieee-is-2026.blockchain2.uni-plovdiv.net/
+- https://easychair.org/cfp/IS26
+- https://ieee-is-2022.ibspan.waw.pl/
+- https://portal.core.edu.au/conf-ranks/?search=conference+on+intelligent+systems&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadline time and time zone not stated
+- Dates and place of IS'28 not announced yet

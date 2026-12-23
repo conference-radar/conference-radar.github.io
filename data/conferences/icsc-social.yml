@@ -1,0 +1,73 @@
+id: icsc-social
+name: ICSC (Social Computing)
+full_name: International Conference on Social Computing
+type: conference
+tier: minor
+areas: [data, ai, nlp]
+region: china
+language: english
+frequency: annual
+organizer: ICSC committee (Tsinghua University, Fudan University, University of Oxford and others)
+organizer_country: [china, europe]
+proceedings: Springer CCIS
+archival: true
+rank:
+  core: Unranked
+acceptance_rate: 30% (2025, 22/73 full papers)
+fee: 150 GBP student, 200 GBP regular (2026)
+typical:
+  deadline_months: [6, 10]
+  conference_months: [9, 12]
+links:
+  website: https://icsc-conf.ai/
+notes:
+- Links big data analytics with social science theory; computational demography, social media analytics and social uses of LLMs
+- Grew out of the Conference on Online Social Behaviour (2016 to 2018); called ICSC since 2019
+- Held in China until 2025 (no event in 2022); the 2026 edition was at the University of Oxford
+- Proceedings in Springer CCIS are optional in 2026 (papers of 12 to 15 pages); 2-page extended abstracts and already published papers can also be presented
+- At least three blind reviews, managed on OpenReview
+- Selected papers are fast-tracked to ACM Transactions on Social Computing or the Journal of Social Computing
+- Different from IEEE ICSC (Semantic Computing) and IEEE SocialCom
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-12-12
+  end: 2025-12-13
+  location: Shanghai, China
+  url: https://icsc-conf.ai/past_conferences/2025/index.html
+  deadlines:
+  - kind: submission
+    date: 2025-10-31
+    label: Full papers (extended from 2025-10-20)
+  - kind: notification
+    date: 2025-11-24
+  - kind: camera_ready
+    date: 2025-12-08
+- year: 2026
+  start: 2026-09-02
+  end: 2026-09-04
+  location: Oxford, UK
+  url: https://icsc-conf.ai/2026/index.html
+  deadlines:
+  - kind: submission
+    date: 2026-06-01
+    time: "23:59"
+    tz: UTC+1
+    label: Extended
+  - kind: notification
+    date: 2026-06-22
+  - kind: camera_ready
+    date: 2026-08-17
+sources:
+- https://icsc-conf.ai/2026/call.html
+- https://icsc-conf.ai/2026/index.html
+- https://icsc-conf.ai/2026/oc.html
+- https://icsc-conf.ai/past-conferences.html
+- https://icsc-conf.ai/past_conferences/2025/index.html
+- https://icsc-conf.ai/past_conferences/2025/call.html
+- https://link.springer.com/book/9789819598762
+- https://portal.core.edu.au/conf-ranks/?search=ICSC&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Both the 2025 and the 2026 edition are called the 6th on official pages
+- 2027 edition not announced yet

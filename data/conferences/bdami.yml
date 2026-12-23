@@ -1,0 +1,66 @@
+id: bdami
+name: BDAMI
+full_name: Workshop on Big Data Analytics for Medical Imaging
+type: workshop
+tier: minor
+areas: [ai, vision, data]
+region: online
+language: english
+frequency: annual
+organizer: Workshop chairs from the University of Salerno, UESTC Shenzhen and the University of Salento; co-located with IEEE BigData
+organizer_country: [europe, china]
+proceedings: IEEE Xplore (IEEE BigData proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [10]
+  conference_months: [12]
+links:
+  website: https://sites.google.com/unisa.it/bdami2026
+notes:
+- Workshop on big data analytics and AI for medical images, including synthetic images, deepfake detection, explainable and privacy-preserving AI
+- Held every year since 2024 with IEEE BigData, but the workshop itself is always fully online
+- Papers up to 10 pages including references in the IEEE two-column format
+- At least one author needs a full IEEE BigData registration for the paper to be published in the proceedings
+- Deadline was extended from Oct 1 to Oct 30 in both 2025 and 2026
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: BDAMI 2025 (2nd), with IEEE BigData 2025
+  start: 2025-12-09
+  end: 2025-12-09
+  location: Online (IEEE BigData 2025 was in Macau)
+  url: https://sites.google.com/unisa.it/bdami2025
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-10-30
+    label: Extended from 2025-10-01
+  - kind: notification
+    date: 2025-11-15
+  - kind: camera_ready
+    date: 2025-11-23
+- year: 2026
+  label: BDAMI 2026 (3rd), with IEEE BigData 2026
+  start: 2026-12-14
+  end: 2026-12-14
+  location: Online (IEEE BigData 2026 was in Phoenix, Arizona, USA)
+  url: https://sites.google.com/unisa.it/bdami2026
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-10-30
+    label: Extended from 2026-10-01
+  - kind: notification
+    date: 2026-11-09
+  - kind: camera_ready
+    date: 2026-11-26
+sources:
+- https://sites.google.com/unisa.it/bdami2026
+- https://sites.google.com/unisa.it/bdami2025
+- https://sites.google.com/unisa.it/bdami2024
+- https://bigdataieee.org/BigData2026/
+- https://bigdataieee.org/BigData2026/calls/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=BDAMI&by=all&source=ICORE2026
+last_verified: 2026-12-23

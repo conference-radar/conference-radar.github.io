@@ -1,0 +1,69 @@
+id: cablecon
+name: CableCon
+full_name: International Conference on Cable-Driven Parallel Robots
+type: conference
+tier: minor
+areas: [ai, systems]
+region: worldwide
+language: english
+frequency: biennial
+organizer: University of Duisburg-Essen and University of Stuttgart with a local host (University of Bologna in 2027)
+organizer_country: [europe]
+proceedings: Springer Mechanisms and Machine Science
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [6, 7]
+links:
+  website: https://cablecon2027.sciencesconf.org/
+notes:
+- Specialist robotics conference on cable-driven parallel robots; 8th edition in 2027
+- Held in Stuttgart, Duisburg, Quebec City, Krakow, Montpellier (online, 2021), Nantes (2023) and Hong Kong (2025)
+- Topics include kinematics, workspace analysis, dynamics, motion planning and control, calibration, hardware and applications
+- Proceedings in the Springer Mechanisms and Machine Science series (volume 182 for 2025, 32 papers)
+- Full papers of up to 12 pages, not anonymized (author names must be included)
+- The 2025 edition is listed on the IFToMM conference calendar
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 7th edition
+  start: 2025-07-08
+  end: 2025-07-11
+  location: Hong Kong
+  url: https://cablecon-2025.sciencesconf.org/
+  deadlines:
+  - kind: submission
+    date: 2025-01-27
+    label: Extended from 2025-01-20
+  - kind: notification
+    date: 2025-03-01
+  - kind: camera_ready
+    date: 2025-03-15
+- year: 2027
+  label: 8th edition
+  start: 2027-07-04
+  end: 2027-07-07
+  location: Bologna, Italy
+  url: https://cablecon2027.sciencesconf.org/
+  deadlines:
+  - kind: submission
+    date: 2027-01-15
+  - kind: notification
+    date: 2027-03-05
+  - kind: camera_ready
+    date: 2027-03-19
+sources:
+- https://cablecon2027.sciencesconf.org/
+- https://cablecon2027.sciencesconf.org/page/submission
+- https://cablecon2027.sciencesconf.org/data/pages/CfP_cablecon_2027_v3.pdf
+- https://cablecon-2025.sciencesconf.org/
+- https://link.springer.com/conference/cablecon
+- https://link.springer.com/book/10.1007/978-3-031-94608-0
+- https://iftomm-world.org/conferences/cablecon-2025/
+- https://portal.core.edu.au/conf-ranks/?search=CableCon&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2027 fees not published yet
+- Deadline time and time zone not stated

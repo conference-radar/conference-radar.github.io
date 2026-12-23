@@ -1,0 +1,67 @@
+id: southern-ais
+name: SAIS (Southern AIS)
+full_name: Southern Association for Information Systems Conference
+type: conference
+tier: minor
+areas: [general, data]
+region: north-america
+language: english
+frequency: annual
+organizer: Southern Association for Information Systems (SAIS), a chapter of the Association for Information Systems
+organizer_country: [usa]
+proceedings: AIS eLibrary
+archival: true
+rank:
+  core: Unranked
+fee: 175 USD student, 500 USD researcher (early registration, listed on the conference page)
+typical:
+  deadline_months: [1]
+  conference_months: [3]
+links:
+  website: https://communities.aisnet.org/southernusa/annual-conference
+notes:
+- Regional information systems conference of the Southern chapter of AIS; 29th edition in 2027
+- Held in the southeastern USA (Gulf Shores 2024, Tampa 2025, Asheville 2026, Birmingham 2027)
+- Small event of about 100 participants, with an invitation-only doctoral consortium
+- Completed and research-in-progress papers up to 6 pages, abstracts of 400 to 500 words, panels, tutorials and workshops
+- Blind review; accepted papers and abstracts are published in the AIS eLibrary
+- Selected papers can be fast-tracked to the Journal of the Southern Association for Information Systems (JSAIS)
+- A limited number of student papers can be given in a virtual track
+- Not related to the USENIX Conference on Secure Agentic-AI Systems, which also uses the name SAIS
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 28th edition
+  start: 2026-03-12
+  end: 2026-03-14
+  location: Asheville, North Carolina, USA
+  url: https://communities.aisnet.org/southernusa/annual-conference
+  deadlines:
+  - kind: submission
+    date: 2026-01-05
+  - kind: notification
+    date: 2026-02-02
+  - kind: camera_ready
+    date: 2026-02-23
+- year: 2027
+  label: 29th edition
+  start: 2027-03-18
+  end: 2027-03-20
+  location: Birmingham, Alabama, USA (University of Alabama at Birmingham)
+  url: https://communities.aisnet.org/southernusa/annual-conference
+  deadlines:
+  - kind: submission
+    date: 2027-01-15
+  - kind: notification
+    date: 2027-02-05
+  - kind: camera_ready
+    date: 2027-02-26
+sources:
+- https://communities.aisnet.org/southernusa/annual-conference
+- https://higherlogicdownload.s3.amazonaws.com/AISNET/4c141bbb-706a-41f5-909f-1f08d2e78552/UploadedImages/SAIS_2027_Call_for_Papers_v3.pdf
+- https://higherlogicdownload.s3.amazonaws.com/AISNET/4c141bbb-706a-41f5-909f-1f08d2e78552/UploadedImages/2026_Call_for_Papers_-_Asheville.docx
+- https://aisel.aisnet.org/sais/
+- https://portal.core.edu.au/conf-ranks/?search=SAIS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Time and time zone of the submission deadline are not stated

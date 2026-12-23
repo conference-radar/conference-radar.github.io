@@ -1,0 +1,72 @@
+id: ppam-agca
+name: AGCA
+full_name: Workshop on Advancements of Global Challenges Applications
+type: workshop
+tier: minor
+areas: [systems, ai]
+region: europe
+language: english
+frequency: biennial
+organizer: Poznan Supercomputing and Networking Center and Czestochowa University of Technology, held with PPAM
+organizer_country: [europe]
+proceedings: Springer LNCS (PPAM post-proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5]
+  conference_months: [8, 9]
+links:
+  website: https://users.man.poznan.pl/lawenda/ppam-agca/
+notes:
+- Workshop on large-scale simulation, data analytics and AI applications on HPC systems for global challenges
+- Held with the biennial PPAM conference; first edition at PPAM 2024 in Ostrava, second at PPAM 2026 in Poznan
+- Full papers up to 15 pages in LNCS style, double-blind review
+- Extended abstracts of 4 pages are also considered, but only full papers are published
+- Chaired by Marcin Lawenda (Poznan Supercomputing and Networking Center) and Lukasz Szustak (Czestochowa University of Technology)
+- Linked to the EuroHPC project HiDALGO2
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 1st edition
+  start: 2024-09-10
+  end: 2024-09-10
+  location: Ostrava, Czech Republic (with PPAM 2024)
+  url: https://users.man.poznan.pl/lawenda/ppam-agca/2024/
+  deadlines:
+  - kind: submission
+    date: 2024-05-22
+    label: Extended from 2024-05-05
+  - kind: notification
+    date: 2024-07-03
+    label: Moved from 2024-06-17
+  - kind: camera_ready
+    date: 2024-11-03
+- year: 2026
+  label: 2nd edition
+  start: 2026-08-31
+  end: 2026-09-01
+  location: Poznan, Poland (with PPAM 2026)
+  url: https://users.man.poznan.pl/lawenda/ppam-agca/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-05-19
+    label: Extended from 2026-05-05
+  - kind: notification
+    date: 2026-07-08
+    label: Moved from 2026-06-17
+  - kind: camera_ready
+    date: 2026-11-03
+sources:
+- https://users.man.poznan.pl/lawenda/ppam-agca/2026/
+- https://users.man.poznan.pl/lawenda/ppam-agca/2024/
+- https://users.man.poznan.pl/lawenda/ppam-agca/
+- https://ppam.edu.pl/workshops
+- https://ppam.edu.pl/program
+- https://ppam.edu.pl/prev/ppam2024/program
+- https://ppam.edu.pl/
+- https://portal.core.edu.au/conf-ranks/?search=AGCA&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadline time zone not stated
+- The PPAM main page moved the conference camera-ready date to 2026-10-16, while the workshop page still says 2026-11-03

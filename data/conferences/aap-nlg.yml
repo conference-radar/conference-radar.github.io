@@ -1,0 +1,48 @@
+id: aap-nlg
+name: AAP (NLG)
+full_name: Workshop on Alternative Architectures and Paradigms for NLG
+type: workshop
+tier: minor
+areas: [nlp, ai]
+region: worldwide
+language: english
+organizer: NLP@Utrecht community (Utrecht University and UMC Utrecht); co-located with INLG
+organizer_country: [europe]
+proceedings: ACL Anthology
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [8]
+  conference_months: [10]
+links:
+  website: https://aap-inlg.github.io
+notes:
+- Half-day workshop on language generation beyond autoregressive transformers (diffusion models, state space models, encoder-decoders, recursive models)
+- 1st edition with INLG 2026 in Utrecht; small, with 7 papers in the proceedings including the invited keynote paper
+- Proceedings published in the ACL Anthology as 2026.aap-1
+- Unrelated to the AAP workshop on automated assessment of pain at ICMI
+editions:
+- year: 2026
+  label: 1st AAP
+  start: 2026-10-18
+  end: 2026-10-18
+  location: Utrecht, Netherlands (with INLG 2026)
+  url: https://aap-inlg.github.io
+  deadlines:
+  - kind: submission
+    date: 2026-08-09
+  - kind: notification
+    date: 2026-09-15
+  - kind: camera_ready
+    date: 2026-09-23
+sources:
+- https://aap-inlg.github.io
+- https://aap-inlg.github.io/program/
+- https://aap-inlg.github.io/organizers/
+- https://aclanthology.org/volumes/2026.aap-1/
+- https://portal.core.edu.au/conf-ranks/?search=AAP&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No second edition announced as of 2026-12-23, so the frequency is unknown
+- Time and time zone of the deadlines not stated

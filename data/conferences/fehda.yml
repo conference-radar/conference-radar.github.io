@@ -1,0 +1,64 @@
+id: fehda
+name: FEHDA
+full_name: International Workshop on Fairness Exploration in Heterogeneous Data and Algorithms
+type: workshop
+tier: minor
+areas: [data, ai]
+region: europe
+language: english
+frequency: annual
+organizer: Organizers from the University of Verona and Tampere University; co-located with ADBIS
+organizer_country: [europe]
+proceedings: Springer CCIS
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6]
+  conference_months: [9]
+links:
+  website: https://sites.google.com/view/fehda26
+notes:
+- One-day workshop of ADBIS, the European database conference; first held in 2025
+- Topics include fairness metrics and ontologies, bias in heterogeneous data, imputation and augmentation, and fairness-aware algorithms
+- Long papers of up to 16 pages and short papers of up to 10 pages in LNCS style, including references
+- Accepted papers are published in Springer CCIS; submission through Microsoft CMT
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st edition
+  start: 2025-09-23
+  end: 2025-09-23
+  location: Tampere, Finland (with ADBIS 2025)
+  url: https://sites.google.com/view/fehda
+  deadlines:
+  - kind: submission
+    date: 2025-06-20
+    label: Papers (extended from 2025-06-11)
+  - kind: notification
+    date: 2025-07-10
+  - kind: camera_ready
+    date: 2025-07-16
+- year: 2026
+  label: 2nd edition
+  start: 2026-09-28
+  end: 2026-09-28
+  location: Orleans, France (with ADBIS 2026)
+  url: https://sites.google.com/view/fehda26
+  deadlines:
+  - kind: submission
+    date: 2026-06-12
+    tz: AoE
+  - kind: notification
+    date: 2026-06-26
+  - kind: camera_ready
+    date: 2026-07-03
+sources:
+- https://sites.google.com/view/fehda26
+- https://sites.google.com/view/fehda26/call-for-papers
+- https://sites.google.com/view/fehda26/organization-committee
+- https://sites.google.com/view/fehda/call-for-papers
+- https://portal.core.edu.au/conf-ranks/?search=FEHDA&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- A 2027 edition is not announced yet

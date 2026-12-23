@@ -1,0 +1,59 @@
+id: jsik
+name: JSIK Annual Meeting
+full_name: Annual Meeting of the Japan Society of Information and Knowledge
+name_local: 情報知識学会 年次大会
+type: conference
+tier: domestic
+areas: [data, general]
+region: japan
+language: japanese
+frequency: annual
+organizer: Japan Society of Information and Knowledge (JSIK)
+organizer_country: [japan]
+proceedings: J-STAGE (Journal of Japan Society of Information and Knowledge, issue No. 2 of each volume)
+archival: false
+rank:
+  core: Unranked
+fee: Free (2026)
+typical:
+  deadline_months: [3]
+  conference_months: [5, 6]
+links:
+  website: https://www.jsik.jp/?kenkyu
+notes:
+- Small annual meeting of JSIK held every May, with research talks and the general assembly
+- "Topics: knowledge modeling and discovery, information retrieval, digital libraries, terminology, linked data and data publishing"
+- The meeting papers are printed as an issue of the society journal and later put online on J-STAGE
+- Papers of up to 6 pages; extra pages cost 2,000 JPY per 2 pages
+- Presenters must be JSIK members and may give only one talk; 30 minutes per talk including questions
+- The call does not describe peer review of the papers, so it is marked non-archival here
+- Student session with a student award
+- Held at Keio University in 2024, University of Tsukuba in 2025 and Hakodate in 2026
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 34th meeting (hybrid)
+  start: 2026-05-23
+  end: 2026-05-24
+  location: Hakodate Community Plaza G Square, Hakodate, Japan
+  url: https://www.jsik.jp/?2026cfp
+  deadlines:
+  - kind: submission
+    date: 2026-03-09
+    label: Presentation application
+  - kind: notification
+    date: 2026-03-16
+    label: Planned
+  - kind: camera_ready
+    date: 2026-04-20
+    time: "12:00"
+    tz: JST
+    label: Manuscript
+sources:
+- https://www.jsik.jp/?2026cfp
+- https://www.jsik.jp/?kenkyu
+- https://www.jsik.jp/
+- https://portal.core.edu.au/conf-ranks/?search=JSIK&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2027 edition not announced yet

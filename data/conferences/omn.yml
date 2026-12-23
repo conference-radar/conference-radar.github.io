@@ -1,0 +1,58 @@
+id: omn
+name: OMN
+full_name: International Conference on Optical MEMS and Nanophotonics
+type: conference
+tier: minor
+areas: [communications]
+region: worldwide
+language: english
+frequency: annual
+organizer: OMN International Steering Committee with a local host (KTH Royal Institute of Technology in 2027); technically co-sponsored by the IEEE Photonics Society
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2, 5]
+  conference_months: [6, 8]
+links:
+  website: https://omn2027.org/
+notes:
+- Conference on micro-optical electromechanical systems and nanophotonics; first held in 1996
+- Topics include MEMS scanners, tunable optics, metasurfaces, silicon photonics and quantum photonics
+- Submission is a 2-page paper
+- Rotates between Europe, the Americas and Asia (San Sebastian 2024, Quebec 2026, Stockholm 2027)
+- In 2027 it runs in parallel with Transducers at the same venue; attendees of either have access to both programs
+- Work already accepted to Transducers 2027 is not considered for OMN 2027
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-08-02
+  end: 2026-08-06
+  location: Saint-Alexis-des-Monts, Quebec, Canada
+  url: https://event.fourwaves.com/omn2026/pages/
+- year: 2027
+  start: 2027-06-20
+  end: 2027-06-24
+  location: Stockholm, Sweden (in parallel with Transducers 2027)
+  url: https://omn2027.org/
+  deadlines:
+  - kind: submission
+    date: 2027-02-15
+    time: "23:59"
+    tz: PST
+    label: 2-page paper
+  - kind: notification
+    date: 2027-03-15
+sources:
+- https://omn2027.org/
+- https://event.fourwaves.com/omn2026/pages/
+- https://event.fourwaves.com/omn2026/pages/7e16eedc-75f5-47dd-8366-87c2fb85cc64
+- https://www.nanogune.eu/en/nanogune/newsroom/events/international-conference-optical-mems-nanophotonics-omn-2024/omn-2024-call-papers
+- https://www.proceedings.com/content/086/086889webtoc.pdf
+- https://portal.core.edu.au/conf-ranks/?search=OMN&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 page does not state the proceedings; IEEE Xplore is taken from the 2024 call and the IEEE catalog number of the 2026 proceedings
+- The 2026 call page is offline, so its submission deadline is not recorded

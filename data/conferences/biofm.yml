@@ -1,0 +1,64 @@
+id: biofm
+name: BioFM
+full_name: International Workshop on Foundation Models for Biology and Bioinnovation
+type: workshop
+tier: minor
+areas: [ai, data]
+region: worldwide
+language: english
+frequency: annual
+organizer: Macquarie University, co-located with IEEE ICDM
+organizer_country: [australia]
+proceedings: IEEE ICDM workshop proceedings
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [9]
+  conference_months: [11]
+links:
+  website: https://data-science-group.github.io/BioFM/2026/
+notes:
+- Workshop on foundation models for genomics, proteomics, drug discovery, personalized medicine and healthcare
+- Held with IEEE ICDM (Washington DC 2025, Shenyang 2026); 2026 is the 2nd edition
+- Papers up to 10 pages in the IEEE two-column format including references and appendices, triple-blind review
+- All accepted papers are published in the proceedings; non-archival submissions are not allowed
+- Every accepted paper needs a paid registration, also when presented by video
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st edition
+  start: 2025-11-12
+  end: 2025-11-12
+  location: Washington DC, USA (with ICDM 2025)
+  url: https://data-science-group.github.io/BioFM/2025/
+  deadlines:
+  - kind: submission
+    date: 2025-09-08
+    label: Extended from 2025-08-29
+  - kind: notification
+    date: 2025-09-19
+  - kind: camera_ready
+    date: 2025-09-25
+- year: 2026
+  label: 2nd edition
+  start: 2026-11-12
+  end: 2026-11-12
+  location: Shenyang, China (with ICDM 2026)
+  url: https://data-science-group.github.io/BioFM/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-09-05
+  - kind: notification
+    date: 2026-09-18
+  - kind: camera_ready
+    date: 2026-10-05
+sources:
+- https://data-science-group.github.io/BioFM/2026/
+- https://data-science-group.github.io/BioFM/2025/
+- http://icdm2026.neu.edu.cn/Workshops/list.htm
+- https://portal.core.edu.au/conf-ranks/?search=BioFM&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2025 workshop day (November 12) is given as tentative on the 2025 page
+- Deadline time and time zone not stated

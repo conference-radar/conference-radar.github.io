@@ -1,0 +1,64 @@
+id: itest
+name: ITEST
+full_name: International Scientific and Practical Conference "Information Technology for Education, Science, and Technics"
+type: conference
+tier: minor
+areas: [general, ai, security, software]
+region: europe
+language: mixed
+frequency: biennial
+organizer: Cherkasy State Technological University, with Ukrainian and foreign partner universities
+organizer_country: [other]
+proceedings: Springer LNNS (LNDECT for 2024)
+archival: true
+rank:
+  core: Unranked
+fee: Free for participants from outside Ukraine; 300 UAH plus 500 UAH per full paper for participants from Ukraine (2026)
+typical:
+  deadline_months: [5, 6]
+  conference_months: [5, 6]
+links:
+  website: https://itest.chdtu.edu.ua/
+notes:
+- Ukrainian conference on information technology in engineering, AI, cloud, information security, modelling and higher education
+- Recent editions in June 2022, May 2024 and June 2026
+- Short papers of 2 to 3 pages (English or Ukrainian) go into the book of abstracts; full papers in English go to Springer
+- The 2024 proceedings are two Springer LNDECT volumes; the first 2026 call also named LNDECT, but Springer moved the 2026 volume to LNNS
+- Held in mixed format in 2026 with online sessions on MS Teams
+- Full papers for the 2026 volume were collected again in December 2026, with double-blind review in the Springer Meteor system
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 7th edition
+  start: 2024-05-23
+  end: 2024-05-24
+  location: Cherkasy, Ukraine
+  url: https://itest.chdtu.edu.ua/itest_2024.html
+- year: 2026
+  label: 8th edition
+  start: 2026-06-24
+  end: 2026-06-25
+  location: Cherkasy, Ukraine (hybrid)
+  url: https://itest.chdtu.edu.ua/
+  deadlines:
+  - kind: submission
+    date: 2026-05-10
+    label: Short papers (extended from 1 May)
+  - kind: submission
+    date: 2026-06-10
+    label: Full papers (extended from 20 May)
+  - kind: other
+    date: 2026-12-15
+    label: Upload of full papers for the Springer volume
+sources:
+- https://itest.chdtu.edu.ua/
+- https://knsa.chdtu.edu.ua/wp-content/uploads/2026/03/ITEST-2026_1_eng_07_03_2026.pdf
+- https://itest.chdtu.edu.ua/itest_2024.html
+- https://itest.chdtu.edu.ua/itest_2022.html
+- https://link.springer.com/book/10.1007/978-3-031-71801-4
+- https://portal.core.edu.au/conf-ranks/?search=ITEST&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2026 Springer volume is still in review
+- The biennial rhythm is inferred from the 2022, 2024 and 2026 editions
+- Deadline times and time zones not stated

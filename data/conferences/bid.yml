@@ -1,0 +1,67 @@
+id: bid
+name: BID
+full_name: Benchmarking in the Data Center Workshop
+type: workshop
+tier: minor
+areas: [systems]
+region: worldwide
+language: english
+frequency: annual
+organizer: BID organizing committee, led from KAUST (King Abdullah University of Science and Technology)
+organizer_country: [other]
+proceedings: ACM DL (workshop track of the host conference)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2, 7]
+  conference_months: [5, 9]
+links:
+  website: https://parallel.computer/
+notes:
+- Workshop on benchmarking, performance and energy evaluation of HPC, data center and cloud systems
+- The host conference changes; HPC Asia in 2019, PPoPP from 2020 to 2023, ICPE in 2024 and 2025, and ICPP in 2026
+- Papers up to 8 pages including references in the ACM format; peer reviewed by the program committee
+- Accepted papers go to the ACM Digital Library as part of the workshop track of the host conference
+- Half-day program that mixes papers with invited talks and a panel
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-05-05
+  end: 2025-05-05
+  location: Toronto, Canada (with ICPE 2025)
+  url: https://parallel.computer/icpe2025.html
+  deadlines:
+  - kind: submission
+    date: 2025-02-01
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2025-02-15
+  - kind: camera_ready
+    date: 2025-02-26
+- year: 2026
+  start: 2026-09-28
+  end: 2026-09-28
+  location: NTU@one-north, Singapore (with ICPP 2026)
+  url: https://parallel.computer/
+  deadlines:
+  - kind: submission
+    date: 2026-07-15
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-07-20
+  - kind: camera_ready
+    date: 2026-07-30
+sources:
+- https://parallel.computer/
+- https://parallel.computer/icpe2025.html
+- https://parallel.computer/ppopp2024.html
+- https://icpp2026.github.io/workshops/
+- https://icpp2026.github.io/call-for-workshops/
+- https://portal.core.edu.au/conf-ranks/?search=BID&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2026 call says both single blind and double blind for the review process
+- The 2026 papers were not looked up in the ACM Digital Library

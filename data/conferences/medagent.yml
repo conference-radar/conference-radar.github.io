@@ -1,0 +1,53 @@
+id: medagent
+name: MedAgent
+full_name: Agentic AI for Medicine Workshop
+type: workshop
+tier: minor
+areas: [ai, vision]
+region: worldwide
+language: english
+frequency: annual
+organizer: Workshop organizers from University of Liverpool, MBZUAI, Vanderbilt University, Hong Kong Institute of Science and Innovation, UCL and Case Western Reserve University; co-located with MICCAI
+organizer_country: [europe, usa, china, other]
+proceedings: Springer LNCS (MICCAI Satellite Events proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [9, 10]
+links:
+  website: https://agentic-ai-for-medicine.github.io/agentic-ai-for-medicine/
+notes:
+- MICCAI workshop on AI agents for medical imaging, diagnosis, clinical decisions, surgery and robotics
+- 2nd edition at MICCAI 2026; the 1st (Agentic AI 2025) was at MICCAI 2025 in Daejeon
+- 2026 has 38 papers in Springer LNCS 17263 (shared with other MICCAI 2026 workshops), also open access on the MICCAI Satellite Events site
+- 2025 papers are in Springer LNCS 16147, shared with two other workshops
+- Up to 8 pages plus 2 pages of references in the MICCAI template, submitted on OpenReview
+- Not listed in ICORE2026
+acceptance_rate: 75% (2025, 12/16)
+editions:
+- year: 2026
+  label: 2nd, with MICCAI 2026
+  start: 2026-10-01
+  end: 2026-10-01
+  location: Strasbourg, France
+  url: https://agentic-ai-for-medicine.github.io/agentic-ai-for-medicine/
+  deadlines:
+  - kind: submission
+    date: 2026-07-31
+  - kind: notification
+    date: 2026-08-15
+  - kind: camera_ready
+    date: 2026-08-20
+sources:
+- https://agentic-ai-for-medicine.github.io/agentic-ai-for-medicine/
+- https://papers.miccai.org/miccai-2026-sat/
+- https://conferences.miccai.org/2026/en/OPEN-ACCESS-AND-PROCEEDINGS.html
+- https://conferences.miccai.org/2026/files/downloads/MICCAI2026-Satellite-Events-Program.pdf
+- https://link.springer.com/book/9783032060044
+- https://portal.core.edu.au/conf-ranks/?search=MedAgent&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Time and time zone of the 2026 deadlines not stated
+- 2027 edition not announced yet

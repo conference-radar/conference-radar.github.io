@@ -1,0 +1,67 @@
+id: dls-mass
+name: DLS@MASS
+full_name: IEEE MASS Workshop on Data Security and LLM Safety in Smart Systems
+type: workshop
+tier: minor
+areas: [security, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Shandong University and The Hong Kong Polytechnic University (general chairs); co-located with IEEE MASS
+organizer_country: [china]
+proceedings: IEEE Xplore (IEEE MASS proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7, 8]
+  conference_months: [10]
+links:
+  website: https://bds-sdu.github.io/DLS-2026/
+notes:
+- Workshop of IEEE MASS on data security and safety of large language models in mobile, edge and IoT systems
+- Held with MASS 2025 (Chicago) and MASS 2026 (Hong Kong, 2nd edition)
+- Papers up to 6 pages in IEEE two-column format, submitted via EDAS; single-blind review
+- Accepted papers appear in the conference proceedings in IEEE Xplore; papers not presented may be removed
+- The submission deadline was extended by two weeks in both editions
+- Not the Dynamic Languages Symposium, which uses the same acronym in CORE
+editions:
+- year: 2025
+  label: 1st DLS, with IEEE MASS 2025
+  start: 2025-10-08
+  end: 2025-10-08
+  location: Chicago, USA
+  url: https://bds-sdu.github.io/DLS-2025/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-07-15
+    label: Extended from 2025-06-30
+  - kind: notification
+    date: 2025-08-07
+  - kind: camera_ready
+    date: 2025-08-15
+- year: 2026
+  label: 2nd DLS, with IEEE MASS 2026
+  start: 2026-10-23
+  end: 2026-10-23
+  location: Hong Kong SAR, China
+  url: https://bds-sdu.github.io/DLS-2026/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-08-15
+    label: Extended from 2026-07-31
+  - kind: notification
+    date: 2026-08-31
+  - kind: camera_ready
+    date: 2026-09-15
+sources:
+- https://bds-sdu.github.io/DLS-2026/
+- https://bds-sdu.github.io/DLS-2025/
+- https://mass-conf.github.io/2026/listofworkshops.html
+- https://portal.core.edu.au/conf-ranks/?search=DLS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadline time and time zone not stated
+- 2027 edition not yet announced

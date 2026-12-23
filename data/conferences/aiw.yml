@@ -1,0 +1,52 @@
+id: aiw
+name: AIW
+full_name: 'Agent in World: Living Worlds with Interactive Agents'
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: europe
+language: english
+organizer: Alaya Lab and Institute of Science Tokyo, with ECCV
+organizer_country: [japan]
+proceedings: ECCV Workshops proceedings (proceedings track only)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [9]
+links:
+  website: https://interactive-intelligence-lab.github.io/eccv26-aiw-page/
+notes:
+- Half-day workshop at ECCV 2026 on generative world models, embodied agents, games and simulation
+- Three tracks (proceedings, non-proceedings and already published work)
+- Only the proceedings track gives a formal publication; papers there are limited to 8 pages
+- The non-proceedings track takes short papers, position papers, benchmarks, datasets, demos and early-stage work
+- Submission through OpenReview
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: with ECCV 2026
+  start: 2026-09-08
+  end: 2026-09-08
+  location: Malmö, Sweden (with ECCV 2026)
+  url: https://interactive-intelligence-lab.github.io/eccv26-aiw-page/
+  deadlines:
+  - kind: submission
+    date: 2026-07-29
+    time: "23:59"
+    tz: AoE
+    label: Extended deadline
+  - kind: notification
+    date: 2026-08-05
+  - kind: camera_ready
+    date: 2026-08-12
+sources:
+- https://interactive-intelligence-lab.github.io/eccv26-aiw-page/
+- https://eccv.ecva.net/Conferences/2026/Workshops
+- https://portal.core.edu.au/conf-ranks/?search=AIW&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The series of the workshop proceedings (usually Springer LNCS for ECCV Workshops) is not named on the workshop page
+- The country of Alaya Lab is not stated on the workshop page, so only Japan (Institute of Science Tokyo) is given as organizer country
+- No later edition announced yet

@@ -1,0 +1,65 @@
+id: ukais
+name: UKAIS
+full_name: UK Academy for Information Systems Conference
+type: conference
+tier: minor
+areas: [general, data]
+region: europe
+language: english
+frequency: annual
+organizer: UK Academy for Information Systems (UKAIS) with a host university
+organizer_country: [europe]
+proceedings: AIS eLibrary (selected full papers)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [10, 11]
+  conference_months: [4]
+links:
+  website: https://www.ukais.org/ukais-2027/
+notes:
+- Annual information systems conference of the UK academic society, with a doctoral consortium the day before
+- Held at a UK university (Sheffield in 2026, Bath in 2027)
+- Tracks include AI and big data, responsible AI, digital transformation, human-centered interaction and IS education
+- Full papers of 5,000 to 7,000 words and developmental papers of 1,500 to 2,000 words
+- Selected full papers go to the AIS eLibrary, which has yearly volumes since 2009; developmental papers are not uploaded
+- Submissions are anonymous, and one person may be an author on at most 3 papers
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-04-09
+  end: 2026-04-10
+  location: Sheffield, UK
+  url: https://www.ukais.org/2026-conference-and-consortium
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-11-21
+    label: Extended from 2025-10-31
+- year: 2027
+  start: 2027-04-01
+  end: 2027-04-02
+  location: Bath, UK
+  url: https://www.ukais.org/ukais-2027/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-11-06
+    label: Extended from 2026-10-30
+  - kind: other
+    date: 2027-01-05
+    label: Doctoral consortium submission (extended)
+sources:
+- https://www.ukais.org/ukais-2027/
+- https://www.ukais.org/2026-conference-and-consortium
+- https://www.ukais.org/submission-guidelines
+- https://www.bath.ac.uk/events/the-uk-academy-for-information-systems-conference-ukais-2027/
+- https://sheffield.ac.uk/ijc/events/ukais-2026
+- https://aisel.aisnet.org/ukais/
+- https://portal.core.edu.au/conf-ranks/?search=UKAIS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadline time and time zone not stated
+- The 2027 notification is given only as the week of 14 December 2026
+- The University of Bath page still shows the original 2027 deadline of 2026-10-30

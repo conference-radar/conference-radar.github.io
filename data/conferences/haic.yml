@@ -1,0 +1,60 @@
+id: haic
+name: HAIC
+full_name: Human-AI Interaction Conference
+type: conference
+tier: minor
+areas: [ai, general]
+region: north-america
+language: english
+organizer: HAIC organizing committee (general chairs from Johns Hopkins University, University of Notre Dame and Carnegie Mellon University)
+organizer_country: [usa]
+proceedings: HAIC website (independent archival proceedings, not in ACM DL or IEEE Xplore)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [6]
+links:
+  website: https://haic.cc/
+notes:
+- New conference on how people and AI systems work together, covering design, systems, evaluation and societal impact; first edition in 2027
+- Steering committee from Notre Dame, Johns Hopkins, Microsoft, University of Washington, MIT, Google DeepMind and Ai2
+- Accepted papers are published in archival proceedings on the conference website; the organizers state they will not be in the ACM or IEEE digital libraries
+- Papers up to 15 pages excluding references and appendices, double-blind review on OpenReview with a rebuttal period
+- Industry and practice track with single-blind review, up to 10 pages
+- In-person only; one author of each accepted paper must present on site
+- Different from HAXD and from the MICCAI workshop that is also called HAIC
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: 1st edition
+  start: 2027-06-27
+  end: 2027-06-30
+  location: Washington, DC, USA (Hopkins Bloomberg Center)
+  url: https://haic.cc/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2027-01-21
+  - kind: submission
+    date: 2027-01-28
+    label: Papers and Industry & Practice Track
+  - kind: other
+    date: 2027-03-25
+    label: First-round reviews released (rebuttal until 2027-04-01)
+  - kind: notification
+    date: 2027-04-15
+  - kind: camera_ready
+    date: 2027-04-29
+sources:
+- https://haic.cc/
+- https://haic.cc/#/cfp
+- https://haic.cc/#/committee
+- https://haic.cc/#/venue
+- https://portal.core.edu.au/conf-ranks/?search=HAIC&by=all&source=ICORE2026
+unverified:
+- Demo and doctoral consortium deadlines to be announced
+- Deadline time zone not stated
+- Frequency of later editions not stated
+last_verified: 2026-12-23

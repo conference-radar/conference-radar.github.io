@@ -1,0 +1,69 @@
+id: e2a
+name: E2A
+full_name: International Conference on Emerging Electronics and Automation
+type: conference
+tier: minor
+areas: [communications, ai, vision, general]
+region: south-asia
+language: english
+frequency: annual
+organizer: Department of Electronics and Instrumentation Engineering, National Institute of Technology Silchar
+organizer_country: [india]
+proceedings: Springer LNEE
+archival: true
+rank:
+  core: Unranked
+fee: 350 USD foreign academic, 250 USD foreign student (E2A 2027, early)
+typical:
+  deadline_months: [10]
+  conference_months: [12, 1]
+links:
+  website: https://e2a.nits.ac.in/
+notes:
+- Run by NIT Silchar in Assam, India; 6th edition in January 2027, in person only (the 2025 edition was hybrid)
+- Seven tracks covering control and robotics, signal and image processing, communication systems, sensors, MEMS and VLSI, AI, and power systems
+- Papers of the 2021 to 2024 editions are in Springer Lecture Notes in Electrical Engineering
+- Review is not double-blind; papers up to 10 to 12 pages in Springer format; similarity must be below 15%
+- Submission via Microsoft CMT
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 5th edition
+  start: 2025-12-17
+  end: 2025-12-19
+  location: Silchar, India (hybrid)
+  url: https://endearing-duckanoo-cef30f.netlify.app/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-10-21
+    label: Extended from 2025-09-22 and 2025-10-08
+  - kind: camera_ready
+    date: 2025-12-08
+- year: 2027
+  label: 6th edition
+  start: 2027-01-20
+  end: 2027-01-22
+  location: Silchar, India
+  url: https://e2a.nits.ac.in/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-10-30
+    time: "23:59"
+    tz: IST
+    label: Extended from 2026-10-26
+  - kind: notification
+    date: 2026-11-25
+  - kind: camera_ready
+    date: 2026-12-31
+sources:
+- https://e2a.nits.ac.in/
+- https://e2a.nits.ac.in/call-for-papers/
+- https://e2a.nits.ac.in/registration/
+- https://endearing-duckanoo-cef30f.netlify.app/important-dates
+- https://portal.core.edu.au/conf-ranks/?search=E2A&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Springer approval of the 2025 and 2027 proceedings is listed as pending on the official site
+- The call page allows 10 to 12 pages, but the registration page limits camera-ready papers to 8 pages

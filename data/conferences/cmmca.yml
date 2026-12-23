@@ -1,0 +1,79 @@
+id: cmmca
+name: CMMCA
+full_name: Workshop on Computational Mathematics Modeling in Cancer Analysis
+type: workshop
+tier: minor
+areas: [ai, vision]
+region: worldwide
+language: english
+frequency: annual
+organizer: Shenzhen Institutes of Advanced Technology (Chinese Academy of Sciences), United Arab Emirates University and partners (held with MICCAI)
+organizer_country: [china, other]
+proceedings: Springer LNCS (joint MICCAI Satellite Events proceedings in 2026)
+archival: true
+acceptance_rate: 71% (2025, 17/24)
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6, 7]
+  conference_months: [9, 10]
+links:
+  website: https://cmmca.github.io/CMMCA2026/
+notes:
+- MICCAI workshop on mathematical and machine learning methods for multimodal cancer data (radiology, pathology, genomics)
+- Held with MICCAI every year since 2022; 5th edition in 2026
+- Own Springer LNCS volume each year from 2022 to 2025 (17 papers in 2025, LNCS 16178)
+- The 2026 papers (11) are in the joint MICCAI 2026 satellite events proceedings (LNCS 17278)
+- Full papers of 8 pages plus 2 pages of references, double-blind review
+- Extended abstracts of 4 pages are presentation only and not in the proceedings
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 4th edition
+  start: 2025-09-27
+  end: 2025-09-27
+  location: Daejeon, Korea (with MICCAI 2025)
+  url: https://miccai-workshop.github.io/CMMCA2025/
+  deadlines:
+  - kind: submission
+    date: 2025-07-06
+    time: "23:59"
+    tz: PDT
+    label: Extended
+  - kind: notification
+    date: 2025-07-26
+  - kind: camera_ready
+    date: 2025-08-03
+    time: "23:59"
+    tz: PDT
+- year: 2026
+  label: 5th edition
+  start: 2026-09-27
+  end: 2026-09-27
+  location: Strasbourg, France (with MICCAI 2026)
+  url: https://cmmca.github.io/CMMCA2026/
+  deadlines:
+  - kind: submission
+    date: 2026-06-29
+    time: "23:59"
+    tz: PDT
+    label: Extended
+  - kind: notification
+    date: 2026-07-25
+  - kind: camera_ready
+    date: 2026-08-10
+    time: "23:59"
+    tz: PDT
+sources:
+- https://cmmca.github.io/CMMCA2026/
+- https://cmmca.github.io/CMMCA2026/submission/index.html
+- https://miccai-workshop.github.io/CMMCA2025/submission/index.html
+- https://link.springer.com/conference/cmmca
+- https://link.springer.com/book/10.1007/978-3-032-06624-4
+- https://conferences.miccai.org/2026/en/workshops.asp
+- https://papers.miccai.org/miccai-2026-sat/
+- https://portal.core.edu.au/conf-ranks/?search=CMMCA&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The site states Pacific Time for all deadlines, recorded as PDT
+- No 2027 edition announced as of 2026-12-23

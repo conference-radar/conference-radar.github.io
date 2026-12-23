@@ -1,0 +1,58 @@
+id: cosmic
+name: COSMIC
+full_name: International Conference on Computing, Semiconductor, Mechatronics, Intelligent Systems and Communications
+type: conference
+tier: minor
+areas: [general, ai, systems, communications, networking]
+region: south-asia
+language: english
+frequency: annual
+organizer: Sahyadri College of Engineering and Management, with the IEEE Bangalore Section and IEEE Mangalore Subsection
+organizer_country: [india]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+fee: 200 to 300 USD for foreign authors, 5,500 to 9,000 INR for Indian authors (2026)
+typical:
+  deadline_months: [7]
+  conference_months: [11]
+links:
+  website: https://cosmic.sahyadri.edu.in/
+notes:
+- Held every November since 2024 on the college campus in Mangaluru, India
+- The 2024 and 2025 proceedings are in IEEE Xplore; accepted and presented 2026 papers are submitted for possible publication there
+- Double-blind review; papers up to 6 pages in IEEE format
+- At least one author has to present in person
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: COSMIC 2025 (2nd)
+  start: 2025-11-21
+  end: 2025-11-22
+  location: Mangaluru, India
+- year: 2026
+  label: COSMIC 2026 (3rd)
+  start: 2026-11-27
+  end: 2026-11-28
+  location: Mangaluru, India
+  url: https://cosmic.sahyadri.edu.in/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-07-20
+    label: Papers (extended from 2026-07-10)
+  - kind: notification
+    date: 2026-09-20
+  - kind: camera_ready
+    date: 2026-10-20
+sources:
+- https://cosmic.sahyadri.edu.in/
+- https://cosmic.sahyadri.edu.in/submission
+- https://cosmic.sahyadri.edu.in/registration
+- https://cosmic.sahyadri.edu.in/committee
+- https://api.crossref.org/works/10.1109/cosmic67569.2025.11380922
+- https://portal.core.edu.au/conf-ranks/?search=COSMIC&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Whether the 2026 proceedings are in IEEE Xplore yet

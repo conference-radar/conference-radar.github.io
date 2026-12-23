@@ -1,0 +1,82 @@
+id: switch-miccai
+name: SWITCH
+full_name: Stroke and neurovascular diseases Workshop on Imaging and Treatment CHallenges
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: SWITCH workshop organizers (MICCAI satellite workshop; Erasmus MC, TU Eindhoven, FAU Erlangen-Nuremberg, Charite and others)
+organizer_country: [international]
+proceedings: Springer LNCS
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6, 7]
+  conference_months: [9, 10]
+links:
+  website: https://switchmiccai.github.io/
+notes:
+- MICCAI satellite workshop on imaging and computational methods for stroke and neurovascular diseases
+- Called Stroke Workshop on Imaging and Treatment Challenges until 2025; branded SWITCH+ in 2026 with the wider neurovascular scope
+- Springer lists volumes for 2017, 2023, 2024 and 2025
+- Full papers up to 8 pages plus 2 pages of references; one-page abstracts are also reviewed but not published
+- At least two reviewers per paper; submission via OpenReview in 2026
+- The 2026 edition was a joint full-day event with the ISLES, TopBrain and TopAneu challenges
+- Location follows MICCAI (Daejeon 2025, Strasbourg 2026)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-09-23
+  end: 2025-09-23
+  location: Daejeon, Korea
+  url: https://switchmiccai.github.io/switch-2025/
+  deadlines:
+  - kind: submission
+    date: 2025-06-30
+    time: "23:59"
+    tz: PST
+    label: Extended from 2025-06-25
+  - kind: notification
+    date: 2025-07-16
+  - kind: camera_ready
+    date: 2025-07-30
+    time: "23:59"
+    tz: PST
+- year: 2026
+  label: SWITCH+ 2026
+  start: 2026-09-27
+  end: 2026-09-27
+  location: Strasbourg, France
+  url: https://switchmiccai.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-07-17
+    time: "23:59"
+    tz: AoE
+    label: Workshop track
+  - kind: submission
+    date: 2026-08-07
+    time: "23:59"
+    tz: AoE
+    label: Challenge track (long abstracts)
+  - kind: notification
+    date: 2026-08-11
+    label: Workshop track
+  - kind: notification
+    date: 2026-08-14
+    label: Challenge track (long abstracts)
+  - kind: camera_ready
+    date: 2026-08-19
+sources:
+- https://switchmiccai.github.io/
+- https://switchmiccai.github.io/switch-2025/
+- https://link.springer.com/conference/switch
+- https://portal.core.edu.au/conf-ranks/?search=SWITCH&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2026 Springer volume not yet listed on the Springer conference page
+- 2027 edition not announced yet

@@ -1,0 +1,67 @@
+id: mhsm
+name: MHSM
+full_name: Workshop on Mental Health Disorder Detection on Social Media
+type: workshop
+tier: minor
+areas: [data, ai, nlp]
+region: worldwide
+language: english
+frequency: annual
+organizer: Workshop chairs from The Hong Kong Polytechnic University, with City University of Hong Kong; co-located workshop of IEEE ICDM
+organizer_country: [china]
+proceedings: IEEE Xplore (ICDM workshop proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [9]
+  conference_months: [11]
+links:
+  website: https://cmhsm.my.canva.site/mhsm-2026
+notes:
+- Workshop on detecting early signs of cognitive and mental health disorders from social media data; 2nd edition in 2026
+- Topics include LLMs for mental health, risk assessment, emotion analysis, social network analysis, datasets and annotation
+- Held with the IEEE International Conference on Data Mining (ICDM), so the location rotates with ICDM
+- Papers of 3 to 6 pages in IEEE two-column format including references; triple-blind review
+- Accepted papers go to the ICDMW proceedings, separate from the ICDM main proceedings
+- Half-day workshop; the 2026 program had seven papers, most of them presented online
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-11-12
+  end: 2025-11-12
+  location: Washington DC, USA (with ICDM 2025)
+  url: https://cmhsm.my.canva.site/mhsm-workshop
+  deadlines:
+  - kind: submission
+    date: 2025-09-18
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2025-08-29
+- year: 2026
+  label: 2nd edition
+  start: 2026-11-12
+  end: 2026-11-12
+  location: Shenyang, China (with ICDM 2026)
+  url: https://cmhsm.my.canva.site/mhsm-2026
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-09-15
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-09-20
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-10-05
+    tz: AoE
+sources:
+- https://cmhsm.my.canva.site/mhsm-2026
+- https://cmhsm.my.canva.site/mhsm-workshop
+- http://icdm2026.neu.edu.cn/Workshops/list.htm
+- https://www3.cs.stonybrook.edu/~icdm2025/workshops.html
+- https://portal.core.edu.au/conf-ranks/?search=MHSM&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2027 edition not announced

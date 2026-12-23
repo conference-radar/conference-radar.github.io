@@ -1,0 +1,46 @@
+id: endolina
+name: EndoLINA
+full_name: International Workshop on EndoLuminal Intervention Navigation and Autonomy
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: worldwide
+language: english
+organizer: Researchers from Shanghai Jiao Tong University, TU Munich, University of Torino, Politecnico di Milano and University of Twente, as a workshop of MICCAI 2026
+organizer_country: [china, europe]
+proceedings: Springer LNCS (MICCAI Satellite Events joint proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [9]
+links:
+  website: https://endoluminalintervention.github.io/
+notes:
+- Half-day MICCAI 2026 workshop held jointly with the ATM26 Airway Tree Modeling challenge
+- "Topics: navigation in bronchoscopy, colonoscopy and other endoscopy, visual localization, multimodal fusion and registration, uncertainty-aware decision making, benchmarks"
+- Papers up to 8 pages plus references in LNCS format; double-blind review with at least two reviewers per paper; submission through OpenReview
+- Top papers are invited to submit extended versions to IEEE Transactions on Medical Robotics and Bionics and related journals
+editions:
+- year: 2026
+  start: 2026-09-27
+  end: 2026-09-27
+  location: Strasbourg, France (with MICCAI 2026)
+  url: https://endoluminalintervention.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-07-15
+    time: "23:59"
+    tz: PDT
+  - kind: notification
+    date: 2026-07-22
+sources:
+- https://endoluminalintervention.github.io/
+- https://portal.core.edu.au/conf-ranks/?search=EndoLINA&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Camera-ready date not stated on the workshop page
+- The page gives the deadline time in Pacific Time (PT); recorded as PDT because the date is in July
+- No later edition announced yet

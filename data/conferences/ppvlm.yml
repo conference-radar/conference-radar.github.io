@@ -1,0 +1,48 @@
+id: ppvlm
+name: PPVLM
+full_name: Workshop on Privacy-Preserving Visual Localization and Mapping
+type: workshop
+tier: minor
+areas: [vision, security]
+region: europe
+language: english
+organizer: Workshop organizers from Ericsson, NAVER LABS Europe, Chalmers University of Technology and Czech Technical University in Prague; co-located with ECCV
+organizer_country: [europe]
+proceedings: ECCV Workshops proceedings
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [8]
+  conference_months: [9]
+links:
+  website: https://sites.google.com/view/ppvlm2026/home
+notes:
+- Half-day ECCV workshop on visual localization and 3D mapping that hides private image and scene content
+- Original papers of up to 14 pages in ECCV format, blind peer review on OpenReview
+- Already published papers can be presented but are not reviewed or published again
+- Very short review period in 2026 (three days from deadline to notification)
+- The 2026 program was mostly invited talks, with one contributed paper and one extended abstract
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: with ECCV 2026
+  start: 2026-09-08
+  end: 2026-09-08
+  location: Malmo, Sweden (with ECCV 2026, Malmomassan K3)
+  url: https://sites.google.com/view/ppvlm2026/home
+  deadlines:
+  - kind: submission
+    date: 2026-08-07
+  - kind: notification
+    date: 2026-08-10
+  - kind: camera_ready
+    date: 2026-08-15
+sources:
+- https://sites.google.com/view/ppvlm2026/home
+- https://sites.google.com/view/ppvlm2026/organizers
+- https://portal.core.edu.au/conf-ranks/?search=PPVLM&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The site says ECCV 2026 workshop proceedings without naming the publisher
+- No earlier edition found, and no next edition announced yet

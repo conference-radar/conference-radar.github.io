@@ -1,0 +1,56 @@
+id: mwais
+name: MWAIS
+full_name: Midwest Association for Information Systems Conference
+type: conference
+tier: minor
+areas: [general, data]
+region: north-america
+language: english
+frequency: annual
+organizer: Midwest chapter of the Association for Information Systems (MWAIS) with a host university
+organizer_country: [usa]
+proceedings: AIS eLibrary
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [5]
+links:
+  website: https://sites.ohio.edu/mwais/
+notes:
+- Regional information systems conference of the Midwest chapter of AIS; 21st edition in 2026
+- Held every year since 2006 at a host university in the US Midwest region
+- Full papers, research-in-progress papers, panel and workshop proposals; double-blind review
+- Presented papers, including research in progress, are published in the AIS eLibrary
+- Small event of nearly 100 participants, with a doctoral consortium
+- Best papers can be fast-tracked to the Journal of the Midwest AIS
+- Student presenters had free registration in 2026
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-05-21
+  end: 2026-05-22
+  location: Athens, Ohio, USA (Ohio University)
+  url: https://sites.ohio.edu/mwais/
+  deadlines:
+  - kind: submission
+    date: 2026-03-14
+    time: "23:59"
+    tz: EST
+    label: Papers (extended from Mar 7)
+  - kind: notification
+    date: 2026-04-24
+- year: 2027
+  start: 2027-05-20
+  end: 2027-05-21
+  location: Springfield, Illinois, USA (University of Illinois Springfield)
+sources:
+- https://sites.ohio.edu/mwais/call-for-submissions/
+- https://sites.ohio.edu/mwais/about-mwais/
+- https://aisel.aisnet.org/mwais2026/
+- https://higherlogicdownload.s3.amazonaws.com/AISNET/89fad1a6-fa26-421b-8adb-8bc89684ef10/UploadedImages/MWAISNewsletter_Spring_2026.pdf
+- https://portal.core.edu.au/conf-ranks/?search=MWAIS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2027 dates and host are from the Spring 2026 MWAIS newsletter; no 2027 website or call for papers found yet

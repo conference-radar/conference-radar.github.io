@@ -1,0 +1,60 @@
+id: r2pm
+name: R2PM
+full_name: International Workshop on Robust and Resilient Process Mining
+type: workshop
+tier: minor
+areas: [data]
+region: worldwide
+language: english
+organizer: Workshop organizers from Hasselt University, University of Vienna, KU Leuven, Eindhoven University of Technology and University of Queensland, held with ICPM
+organizer_country: [europe, australia]
+proceedings: Springer LNBIP (post-workshop proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [11]
+  conference_months: [2]
+links:
+  website: https://r2pm-workshop.github.io/
+notes:
+- First edition, held with the process mining conference ICPM 2027
+- Topics include event data quality, robust algorithms, validity of analysis, reproducibility, benchmarks and the use of LLMs and agents in process mining
+- Papers up to 12 pages including references in Springer LNCS/LNBIP format, submitted through the ICPM EasyChair
+- Springer publishes all workshop papers in a post-workshop LNBIP volume
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: 1st edition
+  start: 2027-02-08
+  end: 2027-02-08
+  location: Rende, Italy (with ICPM 2027)
+  url: https://r2pm-workshop.github.io/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-11-15
+    tz: AoE
+    label: Extended from 2026-11-11
+  - kind: submission
+    date: 2026-11-22
+    tz: AoE
+    label: Extended from 2026-11-18
+  - kind: notification
+    date: 2026-12-21
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-01-21
+    tz: AoE
+    label: Pre-workshop version
+  - kind: camera_ready
+    date: 2027-02-22
+    label: Post-workshop version
+sources:
+- https://r2pm-workshop.github.io/
+- https://icpmconference.org/2027/
+- https://portal.core.edu.au/conf-ranks/?search=R2PM&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Workshop program not published yet
+- Whether it will be repeated after the first edition is not known

@@ -1,0 +1,78 @@
+id: pesw
+name: PESW
+full_name: Prague Embedded Systems Workshop
+type: workshop
+tier: minor
+areas: [systems, security]
+region: europe
+language: english
+frequency: annual
+organizer: Department of Digital Design, Faculty of Information Technology, Czech Technical University in Prague
+organizer_country: [europe]
+proceedings: PESW proceedings (electronic, ISBN, PDF on the workshop site)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6]
+  conference_months: [6, 7]
+links:
+  website: https://pesw.fit.cvut.cz/
+notes:
+- Annual research meeting for students' results in embedded systems design, testing, security and applications; 15th edition in 2027
+- Three submission types are full papers (up to 10 pages, reviewed), abstracts of work already published elsewhere (up to 4 pages, not reviewed) and student posters on defended bachelor and master theses
+- Full papers and abstracts go into electronic proceedings with an ISBN; student posters do not
+- Embedded security topics include side-channel attacks and efficient or post-quantum cryptographic implementations
+- The student poster contest is run by the IEEE Student Branch at CTU; poster authors pay no registration fee
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 14th edition
+  start: 2026-06-25
+  end: 2026-06-27
+  location: Praha-Vinoř, Czechia
+  url: https://pesw.fit.cvut.cz/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-06-08
+    label: Full papers (extended from 2026-05-25)
+  - kind: submission
+    date: 2026-06-12
+    label: Abstracts of published work (extended from 2026-06-01)
+  - kind: notification
+    date: 2026-06-15
+  - kind: camera_ready
+    date: 2026-06-22
+- year: 2027
+  label: 15th edition
+  start: 2027-07-01
+  end: 2027-07-03
+  location: Praha-Vinoř, Czechia
+  url: https://pesw.fit.cvut.cz/2027/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-06-01
+    label: Full papers
+  - kind: submission
+    date: 2027-06-11
+    label: Abstracts of published work
+  - kind: notification
+    date: 2027-06-14
+  - kind: camera_ready
+    date: 2027-06-21
+  - kind: submission
+    date: 2027-06-28
+    label: Student poster abstracts
+sources:
+- https://pesw.fit.cvut.cz/2027/index.php?page=Deadlines
+- https://pesw.fit.cvut.cz/2027/index.php?page=Submission
+- https://pesw.fit.cvut.cz/2027/index.php?page=Committees
+- https://pesw.fit.cvut.cz/2027/index.php?page=History
+- https://pesw.fit.cvut.cz/2026/index.php?page=Deadlines
+- https://pesw.fit.cvut.cz/2026/index.php?page=main
+- https://pesw.fit.cvut.cz/2026/index.php?page=Proceedings
+- https://portal.core.edu.au/conf-ranks/?search=PESW&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadline time zone not stated

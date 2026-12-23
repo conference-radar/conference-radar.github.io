@@ -1,0 +1,64 @@
+id: cress
+name: IEEE CRESS
+full_name: IEEE International Conference on Cyber Resilience and Endogenous Safety & Security
+type: conference
+tier: minor
+areas: [security, networking, ai]
+region: china
+language: english
+frequency: annual
+organizer: Purple Mountain Laboratories, with the IEEE Nanjing Section
+organizer_country: [china]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+fee: 250 USD (1,500 CNY) early bird, 300 USD (2,000 CNY) regular, 350 USD (2,500 CNY) on site (2026)
+typical:
+  deadline_months: [10]
+  conference_months: [11, 12]
+links:
+  website: https://www.ieeecress.com/
+notes:
+- Security conference on network resilience and endogenous security (security built into the system design), held in Nanjing since 2025
+- Topics include AI for cyber attack and defense, cyber-physical, cloud, 5G/6G and satellite security, and multi-agent system security
+- The 2025 proceedings are in IEEE Xplore and all papers are indexed in EI Compendex
+- Selected papers are invited to extend for partner journals such as Security & Safety
+- Not related to IEEE CSR or ICCR, which have similar names
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-11-27
+  end: 2025-11-29
+  location: Nanjing, China
+  url: https://www.ieeecress.com/2025/index.html
+  deadlines:
+  - kind: submission
+    date: 2025-10-25
+  - kind: notification
+    date: 2025-11-10
+- year: 2026
+  start: 2026-12-04
+  end: 2026-12-06
+  location: Nanjing, China
+  url: https://www.ieeecress.com/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-10-31
+  - kind: notification
+    date: 2026-11-15
+  - kind: camera_ready
+    date: 2026-11-25
+sources:
+- https://www.ieeecress.com/
+- https://www.ieeecress.com/submission.html
+- https://www.ieeecress.com/registration.html
+- https://www.ieeecress.com/news3.html
+- https://www.ieeecress.com/IEEE_CRESS_2026_huiyitongzhi.pdf
+- https://www.ieeecress.com/2025/index.html
+- https://api.crossref.org/works/10.1109/cress68073.2025
+- https://portal.core.edu.au/conf-ranks/?search=CRESS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Acceptance rate

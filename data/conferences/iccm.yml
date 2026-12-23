@@ -1,0 +1,69 @@
+id: iccm
+name: ICCM
+full_name: International Conference on Cognitive Modeling
+type: conference
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: International Computational Cognitive Modeling (ICCM) Society
+organizer_country: [international]
+proceedings: ICCM Conference Proceedings (Applied Cognitive Science Lab, Penn State)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2, 3]
+  conference_months: [7]
+links:
+  website: https://iccmsociety.org/
+notes:
+- Long-running specialist meeting on computational models of cognition, 24th edition in 2026
+- Held jointly with the annual meeting of the Society for Mathematical Psychology (MathPsych)
+- Peer-reviewed full papers of up to 6 pages plus one page of references appear in the ICCM proceedings, which have an ISBN and are free online
+- One-page publication-supported abstracts and poster abstracts are not published
+- An ACT-R workshop is held on the last day
+- Abstracts are due first; the full manuscript could be uploaded until two weeks later in 2026
+editions:
+- year: 2025
+  start: 2025-07-25
+  end: 2025-07-29
+  location: Columbus, Ohio, USA
+  url: https://iccmsociety.org/2025_meeting/
+  deadlines:
+  - kind: submission
+    date: 2025-02-28
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2025-04-30
+- year: 2026
+  start: 2026-07-17
+  end: 2026-07-21
+  location: Montreal, Canada
+  url: https://iccmsociety.org/2026_meeting/
+  deadlines:
+  - kind: abstract
+    date: 2026-02-28
+    time: "23:59"
+    tz: AoE
+    label: All submissions (abstract and author information for full papers)
+  - kind: submission
+    date: 2026-03-13
+    label: Full paper manuscript upload
+  - kind: notification
+    date: 2026-04-30
+  - kind: camera_ready
+    date: 2026-06-30
+sources:
+- https://iccmsociety.org/
+- https://iccmsociety.org/AboutUs/
+- https://iccmsociety.org/2026_meeting/
+- https://iccmsociety.org/submission-types-2026/
+- https://iccmsociety.org/2025_meeting/
+- https://acs.ist.psu.edu/papers/iccm-proceedings.html
+- https://portal.core.edu.au/conf-ranks/?search=ICCM&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2027 dates and place (the society site says information will follow)

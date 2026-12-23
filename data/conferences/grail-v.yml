@@ -1,0 +1,58 @@
+id: grail-v
+name: GRAIL-V
+full_name: Workshop on Grounded Retrieval and Agentic Intelligence for Vision-Language
+type: workshop
+tier: minor
+areas: [vision, ai, nlp]
+region: north-america
+language: english
+organizer: Oracle AI, Arizona State University, University of Utah, KAIST and others, held with CVPR
+organizer_country: [usa, korea]
+proceedings: CVF Open Access and IEEE Xplore (CVPR workshop proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [6]
+links:
+  website: https://grailworkshops.github.io/
+notes:
+- Workshop on multimodal retrieval, reranking, agentic planning and verification for vision-language systems
+- Held with CVPR 2026 as a half-day workshop
+- Papers up to 8 pages plus references, short papers, demos and benchmark papers; accepted archival papers go into the CVPR workshop proceedings
+- Double-blind review on OpenReview with three reviews per paper
+- Some accepted papers are non-archival
+- Different from GRAIL (graphs in biomedical image analysis, held with MICCAI)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-06-03
+  end: 2026-06-03
+  location: Denver, Colorado, USA (with CVPR 2026)
+  url: https://grailworkshops.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-03-08
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2026-03-07
+  - kind: notification
+    date: 2026-03-18
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-04-05
+    tz: AoE
+sources:
+- https://grailworkshops.github.io/
+- https://grailworkshops.github.io/cfp/
+- https://grailworkshops.github.io/faq/
+- https://grailworkshops.github.io/updates/
+- https://grailworkshops.github.io/papers/
+- https://grailworkshops.github.io/speakers/
+- https://openaccess.thecvf.com/CVPR2026_workshops/GRAIL-V
+- https://portal.core.edu.au/conf-ranks/?search=GRAIL-V&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Earlier editions not found; no next edition announced as of December 2026

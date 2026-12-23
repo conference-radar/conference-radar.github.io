@@ -1,0 +1,52 @@
+id: odewm
+name: ODEWM
+full_name: Workshop on On-device Embodied World Models
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: europe
+language: english
+frequency: irregular
+organizer: Workshop organizers from Ericsson Research, AIST, CADDi and FBK Trento; co-located workshop of ECCV 2026
+organizer_country: [europe, japan]
+proceedings: ECCV 2026 Workshops proceedings (archival track only)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [8]
+  conference_months: [9]
+links:
+  website: https://odewm.github.io/
+notes:
+- Half-day workshop at ECCV 2026 on world models for embodied agents that run on phones, wearables, XR headsets and robots
+- Topics include multimodal reasoning, spatial understanding, edge deployment and privacy-preserving perception
+- "Archival track: ECCV format, up to 14 pages, published in the workshop proceedings"
+- "Non-archival track: extended abstracts up to 4 pages, shown on the workshop website only; published work is accepted"
+- Double-blind review on OpenReview
+- Hosted the Embodied Reasoning Challenge based on the UNOBench robotic grasping benchmark
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-09-08
+  end: 2026-09-08
+  location: Malmo, Sweden (with ECCV 2026)
+  url: https://odewm.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-08-03
+    label: Extended from 2026-07-27
+  - kind: notification
+    date: 2026-08-07
+  - kind: camera_ready
+    date: 2026-08-14
+sources:
+- https://odewm.github.io/
+- https://eccv.ecva.net/virtual/2026/events/workshop
+- https://eccv.ecva.net/Conferences/2026/CallForWorkshops
+- https://portal.core.edu.au/conf-ranks/?search=ODEWM&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadline time and time zone not stated
+- The published proceedings volume has not been checked
+- No other edition found; next edition not announced

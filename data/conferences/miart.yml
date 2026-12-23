@@ -1,0 +1,54 @@
+id: miart
+name: MIART
+full_name: Workshop on Medical Image AI in Radiation Therapy
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: worldwide
+language: english
+organizer: Organizing committee from the University of Bern, Universite de Rennes, Universidad Carlos III de Madrid, University of Manchester, Queen's University and others; MICCAI satellite workshop
+organizer_country: [europe, canada, other]
+proceedings: Springer (MICCAI 2026 joint workshop proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [10]
+links:
+  website: https://miart-workshop.github.io/
+notes:
+- MICCAI satellite workshop on AI for radiotherapy
+- Topics include image synthesis, contouring, dose prediction and planning, motion management and outcome modelling
+- Papers of 8 to 10 pages including references in Springer LNCS style; double-blind review on OpenReview
+- 27 papers accepted in 2026, all shown as posters and 9 also given as talks; half-day program
+- The 2026 edition was endorsed by the European Society for Radiotherapy and Oncology (ESTRO)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-10-01
+  end: 2026-10-01
+  location: Strasbourg, France (with MICCAI 2026)
+  url: https://miart-workshop.github.io/2026/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-07-17
+    time: "23:59"
+    tz: CEST
+    label: Extended from 2026-07-10
+  - kind: notification
+    date: 2026-08-21
+  - kind: camera_ready
+    date: 2026-08-27
+sources:
+- https://miart-workshop.github.io/
+- https://miart-workshop.github.io/2026/about.html
+- https://miart-workshop.github.io/2026/papers.html
+- https://github.com/miart-workshop/miart-workshop.github.io
+- https://miart-workshop.github.io/2026/committee.html
+- https://conferences.miccai.org/2026/files/downloads/MICCAI2026-Satellite-Events-Program.pdf
+- https://portal.core.edu.au/conf-ranks/?search=MIART&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The organizers plan another edition next year, but no dates are announced

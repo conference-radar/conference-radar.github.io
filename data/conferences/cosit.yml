@@ -1,0 +1,71 @@
+id: cosit
+name: COSIT
+full_name: International Conference on Spatial Information Theory
+type: conference
+tier: minor
+areas: [ai, data, general]
+region: worldwide
+language: english
+frequency: biennial
+organizer: 'COSIT steering committee with local organizers (2026: University of Leeds and University of Liverpool)'
+organizer_country: [international]
+proceedings: LIPIcs (Dagstuhl)
+archival: true
+rank:
+  core: Unranked
+  ccf: C
+fee: 400 GBP academic and 300 GBP student early bird, 450 and 350 GBP full price (2026)
+typical:
+  deadline_months: [2, 4]
+  conference_months: [9]
+links:
+  website: https://www.cosit2026.uk/
+notes:
+- Single-track conference on the theory of space and spatial information, held since 1993 (17th edition in 2026)
+- Topics include spatial cognition, wayfinding and navigation, spatial reasoning, GeoAI and geographic information science
+- Rotates between countries (Regensburg 2019, Kobe 2022, Quebec City 2024, York 2026)
+- Open access proceedings in LIPIcs (volume 315 for 2024, volume 393 for 2026)
+- Full papers of 12 to 20 pages reviewed by three committee members; short papers up to 7 pages
+- Short papers accepted for a talk can be in the proceedings; the other short papers go to a non-archival repository
+- Rank C in the CCF 2026 list; not listed in ICORE2026 (ranked C in the old ERA2010 list)
+editions:
+- year: 2024
+  label: COSIT 2024 (16th)
+  start: 2024-09-17
+  end: 2024-09-20
+  location: Quebec City, Canada
+  url: https://cosit.ca/
+- year: 2026
+  label: COSIT 2026 (17th)
+  start: 2026-09-22
+  end: 2026-09-25
+  location: York, UK
+  url: https://www.cosit2026.uk/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-02-27
+    tz: AoE
+    label: Full papers (extended from 2026-02-20)
+  - kind: notification
+    date: 2026-04-20
+    label: Full papers
+  - kind: submission
+    date: 2026-04-30
+    tz: AoE
+    label: Short papers (extended from 2026-04-17)
+  - kind: notification
+    date: 2026-05-29
+    label: Short papers
+sources:
+- https://www.cosit2026.uk/
+- https://geosensor.net/cositseries/
+- https://geosensor.net/cositseries/past-cosits
+- https://cosit.ca/
+- https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-393
+- https://portal.core.edu.au/conf-ranks/?search=COSIT&by=all&source=ICORE2026
+- https://github.com/ccfddl/ccf-deadlines/blob/main/.readme_assets/ccf_recommended_2026.pdf
+last_verified: 2026-12-23
+unverified:
+- CCF rank checked in a mirror of the CCF 2026 list PDF, not on ccf.org.cn directly (site behind a captcha)
+- Place and dates of COSIT 2028 (the series site only shows the call for hosting proposals)

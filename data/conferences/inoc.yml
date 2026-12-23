@@ -1,0 +1,70 @@
+id: inoc
+name: INOC
+full_name: International Network Optimization Conference
+type: conference
+tier: minor
+areas: [networking, general]
+region: europe
+language: english
+frequency: biennial
+organizer: European Network Optimization Group (ENOG), a working group of EURO
+organizer_country: [europe]
+proceedings: OpenProceedings.org (short papers, open access)
+archival: true
+rank:
+  core: C
+fee: 400 EUR early, 500 EUR late (2026)
+typical:
+  conference_months: [4, 10]
+links:
+  website: https://www.euro-online.org/inoc2026/
+  dblp: https://dblp.org/db/conf/inoc/
+notes:
+- Conference of the EURO working group on network optimization, held about every two years since 2003; 12th edition in 2026
+- Covers network design, routing, flows, graph algorithms, telecommunication and transportation networks, smart grids and machine learning for network optimization
+- Always held in Europe so far (Avignon 2019, Aachen 2022, Dublin 2024, Liege 2026)
+- Short papers up to 6 two-column pages are published at OpenProceedings; 2-page extended abstracts appear only at the conference
+- Peer-reviewed by the programme committee; extended papers can go to a special issue of the journal Networks
+- The EURO calendar lists the next edition already for October 2027 in Lisbon
+- CORE C (ICORE2026)
+editions:
+- year: 2026
+  label: 12th edition
+  start: 2026-04-22
+  end: 2026-04-24
+  location: Liege, Belgium
+  url: https://www.euro-online.org/inoc2026/
+  deadlines:
+  - kind: submission
+    date: 2026-01-30
+    label: Short papers
+  - kind: submission
+    date: 2026-02-07
+    label: Extended abstracts
+  - kind: notification
+    date: 2026-02-23
+    label: Short papers
+  - kind: notification
+    date: 2026-02-27
+    label: Extended abstracts
+  - kind: camera_ready
+    date: 2026-03-13
+    label: Short papers
+- year: 2027
+  start: 2027-10-13
+  end: 2027-10-15
+  location: Lisbon, Portugal
+  url: https://www.euro-online.org/web/pages/460/calendar
+sources:
+- https://www.euro-online.org/inoc2026/
+- https://www.euro-online.org/inoc2026/dates/
+- https://www.euro-online.org/inoc2026/cfp/
+- https://www.euro-online.org/inoc2026/previous/
+- https://www.euro-online.org/inoc2026/registration/
+- https://openproceedings.org/html/pages/2026_inoc.html
+- https://www.euro-online.org/web/pages/460/calendar
+- https://portal.core.edu.au/conf-ranks/?search=Network+Optimization&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- INOC 2027 has no website or deadlines yet (dates and place from the EURO calendar only)
+- Deadline time zone not stated

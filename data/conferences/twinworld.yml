@@ -1,0 +1,50 @@
+id: twinworld
+name: TwinWorld
+full_name: Workshop on Visual Intelligence for Built Environment Digital Twins
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: worldwide
+language: english
+frequency: irregular
+organizer: University of Cambridge (CV4DT) with organizers from KIT, TU Munich, ETH Zurich, UCLA and others; 2026 edition co-located with ECCV
+organizer_country: [europe]
+proceedings: ECCV 2026 Workshops proceedings
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [9]
+links:
+  website: https://twin-world.github.io/
+notes:
+- Half-day workshop at ECCV 2026 on large-scale 3D and 4D reconstruction and scene understanding for digital twins of buildings and cities
+- Topics include neural representations, semantic segmentation, scene graphs, construction monitoring, mapping and robotics
+- Papers follow the ECCV guidelines and template and are submitted on OpenReview
+- The site says accepted papers are published in the ECCV proceedings
+- Hosts the TwinWorld Challenge on large-scale semantic Gaussian splatting reconstruction
+- 2026 program was mostly invited talks and a panel, with one-minute pitches for selected papers
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-09-08
+  end: 2026-09-08
+  location: Malmo, Sweden (with ECCV 2026)
+  url: https://twin-world.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-07-31
+  - kind: notification
+    date: 2026-08-09
+  - kind: camera_ready
+    date: 2026-08-15
+sources:
+- https://twin-world.github.io/
+- https://eccv.ecva.net/Conferences/2026/Workshops
+- https://eccv.ecva.net/virtual/2026/events/workshop
+- https://portal.core.edu.au/conf-ranks/?search=TwinWorld&by=all&source=ICORE2026
+unverified:
+- No earlier edition and no plan for a next edition found on the workshop site
+- Deadline time zone not stated
+last_verified: 2026-12-23

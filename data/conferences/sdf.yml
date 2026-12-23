@@ -1,0 +1,53 @@
+id: sdf
+name: SDF
+full_name: "Symposium Sensor Data Fusion: Trends, Solutions, and Applications"
+type: conference
+tier: minor
+areas: [ai, communications]
+region: europe
+language: english
+frequency: annual
+organizer: Fraunhofer FKIE, with ISIF and IEEE AESS
+organizer_country: [europe]
+proceedings: IEEE (accepted and presented papers are submitted to IEEE for publication)
+archival: true
+rank:
+  core: Unranked
+fee: 499 EUR regular, 449 EUR ISIF or AESS members, 399 EUR students (2026)
+typical:
+  deadline_months: [8, 9]
+  conference_months: [11]
+links:
+  website: https://www.fkie.fraunhofer.de/en/events/sdf2026.html
+notes:
+- Symposium on sensor data and information fusion, tracking, state estimation and sensor management
+- Run by Fraunhofer FKIE in Bonn, Germany; 18th edition in 2026
+- Full draft papers of 6 to 8 pages in IEEE format, peer-reviewed by the technical program committee
+- Accepted and presented papers are submitted to IEEE for publication
+- One registration covers one paper only
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 18th SDF
+  start: 2026-11-23
+  end: 2026-11-25
+  location: Bonn, Germany
+  url: https://www.fkie.fraunhofer.de/en/events/sdf2026.html
+  deadlines:
+  - kind: submission
+    date: 2026-09-07
+    label: Full draft papers, extended from 2026-08-24
+  - kind: notification
+    date: 2026-10-14
+  - kind: camera_ready
+    date: 2026-11-03
+sources:
+- https://www.fkie.fraunhofer.de/en/events/sdf2026.html
+- https://www.fkie.fraunhofer.de/content/dam/fkie/en/documents/sdf-symposium-2026/IEEE_ISIF_CfP_SDF_2026-v2.pdf
+- https://www.fkie.fraunhofer.de/en/events/sdf2025.html
+- https://portal.core.edu.au/conf-ranks/?search=SDF&by=all&source=ICORE2026
+unverified:
+- The call for papers PDF gives 2026-10-06 for the notification; the event page gives 2026-10-14, which is used here
+- Deadline time zone not stated
+- No 2027 edition announced as of 2026-12-23
+last_verified: 2026-12-23

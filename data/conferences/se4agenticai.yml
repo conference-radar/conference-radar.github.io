@@ -1,0 +1,52 @@
+id: se4agenticai
+name: SE4AgenticAI
+full_name: IEEE Big Data International Workshop on Software Engineering for Agentic AI
+type: workshop
+tier: minor
+areas: [software, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: University of Waterloo; co-located with IEEE BigData
+organizer_country: [canada]
+proceedings: IEEE Computer Society Press (IEEE BigData workshop proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [10]
+  conference_months: [12]
+links:
+  website: https://cs.uwaterloo.ca/~palencar/se4agenticai/
+notes:
+- Workshop on software engineering for LLM agents and multi-agent systems (requirements, architecture, testing, observability)
+- 2nd edition in 2026, held with IEEE BigData 2026 as a short on-site session
+- Regular papers of 8 to 10 pages and short papers of 3 to 4 pages, IEEE two-column format, references included
+- Accepted workshop papers go into the IEEE BigData workshop proceedings published by the IEEE Computer Society Press
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 2nd edition
+  start: 2026-12-15
+  end: 2026-12-15
+  location: Phoenix, Arizona, USA (with IEEE BigData 2026)
+  url: https://cs.uwaterloo.ca/~palencar/se4agenticai/
+  deadlines:
+  - kind: submission
+    date: 2026-10-10
+  - kind: notification
+    date: 2026-11-05
+    label: Postponed from 2026-10-31
+  - kind: camera_ready
+    date: 2026-11-26
+    label: Extended from 2026-11-14
+sources:
+- https://cs.uwaterloo.ca/~palencar/se4agenticai/
+- https://bigdataieee.org/BigData2026/calls/workshops/
+- https://bigdataieee.org/BigData2026/assets/docs/ieee-bigdata-2026-program-schedule.pdf
+- https://portal.core.edu.au/conf-ranks/?search=SE4AgenticAI&by=all&source=ICORE2026
+unverified:
+- Deadline time zone not stated
+- Details of the 1st edition not checked
+- No 2027 edition announced as of 2026-12-23
+last_verified: 2026-12-23

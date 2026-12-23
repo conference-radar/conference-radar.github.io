@@ -1,0 +1,46 @@
+id: urvis
+name: URVIS
+full_name: Workshop on Unified Robotic Vision with Cross-Modal Sensing and Alignment
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: north-america
+language: english
+organizer: University of Würzburg, ETH Zurich, INSAIT and partners (CVPR workshop)
+organizer_country: [europe]
+proceedings: CVPR Workshops proceedings (CVF Open Access, IEEE Xplore)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [6]
+links:
+  website: https://urvis-workshop.github.io/
+notes:
+- Half-day CVPR 2026 workshop on robot perception that combines RGB, depth, LiDAR, event cameras, audio and touch
+- Papers follow the CVPR workshop format, submitted through OpenReview; double-blind review
+- Accepted papers are published in the CVPR 2026 workshop proceedings
+- Also ran challenges on panoptic segmentation in adverse conditions and multimodal object tracking
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-06-04
+  end: 2026-06-04
+  location: Denver, Colorado, USA (with CVPR 2026)
+  url: https://urvis-workshop.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-03-20
+    time: "23:59"
+    tz: UTC
+sources:
+- https://urvis-workshop.github.io/
+- https://cvpr.thecvf.com/Conferences/2026/Workshops
+- https://openaccess.thecvf.com/CVPR2026_workshops/URVIS
+- https://portal.core.edu.au/conf-ranks/?search=URVIS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2026 notification and camera-ready dates not stated
+- No earlier edition found and no next edition announced, so the frequency is unknown

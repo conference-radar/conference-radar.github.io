@@ -1,0 +1,57 @@
+id: for-bpm
+name: FOR-BPM
+full_name: International Workshop on Forgotten, Overlooked and Rejected Topics in Business Process Management
+type: workshop
+tier: minor
+areas: [software, data]
+region: europe
+language: english
+organizer: Organizers from Utrecht University, Universidad de Sevilla and the University of Copenhagen; co-located with BPM
+organizer_country: [europe]
+proceedings: OpenReview (papers and reviews are public)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6]
+  conference_months: [9]
+links:
+  website: https://forbpm2026.pages.dev/
+notes:
+- Half-day workshop of the BPM conference, first held in 2026
+- For negative or null results, forgotten topics, practitioner perspectives and vision papers on business process management
+- Regular papers of up to 12 pages and short papers of up to 8 pages in LNBIP format, excluding appendices
+- Open review on OpenReview; reviews are public but anonymous, and authors of rejected papers may opt out
+- The 2026 program had three papers and an interactive session
+- Follows BPM, which is mostly held in Europe; the first edition was in Toronto
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition
+  start: 2026-09-28
+  end: 2026-09-28
+  location: Toronto, Canada (with BPM 2026)
+  url: https://forbpm2026.pages.dev/
+  deadlines:
+  - kind: submission
+    date: 2026-06-12
+    time: "23:59"
+    tz: AoE
+    label: Papers (extended from 2026-06-05)
+  - kind: notification
+    date: 2026-07-10
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-07-31
+    time: "23:59"
+    tz: AoE
+sources:
+- https://forbpm2026.pages.dev/
+- https://www.yorku.ca/events/bpm2026/workshops/
+- https://www.yorku.ca/events/bpm2026/calls/call-for-workshop-proposals/
+- https://portal.core.edu.au/conf-ranks/?search=FOR-BPM&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The workshop page names no formal proceedings; the general BPM 2026 workshop call mentions Springer LNBIP post-proceedings, but it is not stated whether FOR-BPM papers are included
+- A 2027 edition is not announced yet

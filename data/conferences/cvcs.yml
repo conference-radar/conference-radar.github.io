@@ -1,0 +1,68 @@
+id: cvcs
+name: CVCS
+full_name: Colour and Visual Computing Symposium
+type: conference
+tier: minor
+areas: [vision]
+region: europe
+language: english
+frequency: biennial
+organizer: Colourlab, Norwegian University of Science and Technology (NTNU)
+organizer_country: [europe]
+proceedings: IEEE Xplore (2026); CEUR Workshop Proceedings (2024)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5]
+  conference_months: [9]
+links:
+  website: https://www.cvcs.no/
+notes:
+- Symposium on colour science, imaging, computer vision, image quality and material appearance
+- Run by the Colour and Visual Computing Laboratory of NTNU in Gjøvik, Norway; 2026 was the 13th event in a line that began as the Gjøvik Colour Imaging Symposium in 2003
+- Biennial since 2018 (2018, 2020, 2022, 2024, 2026)
+- Full papers get double-blind review; 2026 papers are in IEEE Xplore and 2024 papers are in CEUR-WS Vol-3766
+- Abstract-only and student session submissions are presented but not published in the proceedings
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 12th edition
+  start: 2024-09-05
+  end: 2024-09-06
+  location: Gjøvik, Norway
+  url: https://cvcs2024.cvcs.no/
+  deadlines:
+  - kind: submission
+    date: 2024-05-31
+    label: Full papers
+  - kind: notification
+    date: 2024-07-01
+  - kind: camera_ready
+    date: 2024-08-10
+- year: 2026
+  label: 13th edition
+  start: 2026-09-24
+  end: 2026-09-25
+  location: Gjøvik, Norway
+  url: https://www.cvcs.no/
+  deadlines:
+  - kind: submission
+    date: 2026-05-05
+    label: Full papers (extended)
+  - kind: notification
+    date: 2026-06-10
+  - kind: camera_ready
+    date: 2026-07-15
+sources:
+- https://www.cvcs.no/
+- https://www.cvcs.no/calls/call-for-papers/
+- https://www.cvcs.no/authors/paper_submission/
+- https://www.cvcs.no/conference-proceedings/
+- https://cvcs2024.cvcs.no/
+- https://cvcs2024.cvcs.no/programme/conference-programme/conference-proceedings/
+- https://ceur-ws.org/Vol-3766/
+- https://portal.core.edu.au/conf-ranks/?search=CVCS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2026 deadline for abstract-only submissions differs between the home page (September 10) and the call for papers (July 15), so it is not listed

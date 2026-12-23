@@ -1,0 +1,49 @@
+id: genrecon3d
+name: GenRecon3D
+full_name: Workshop on Generative 3D Reconstruction
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: north-america
+language: english
+organizer: ETH Zurich, Google, TU Munich and Microsoft researchers, held with CVPR
+organizer_country: [europe, usa]
+proceedings: CVF Open Access and IEEE Xplore (CVPR workshop proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [6]
+links:
+  website: https://genrecon3d.github.io/
+notes:
+- Workshop on generative models for faithful 3D and 4D reconstruction, with a focus on metric accuracy and uncertainty; 1st edition in 2026
+- Held with CVPR 2026 as a half-day workshop
+- New full papers of 8 pages go into the CVPR workshop proceedings
+- Extended abstracts of 4 pages and full papers can also be submitted without appearing in the proceedings
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition
+  start: 2026-06-04
+  end: 2026-06-04
+  location: Denver, Colorado, USA (with CVPR 2026)
+  url: https://genrecon3d.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-03-20
+  - kind: notification
+    date: 2026-03-31
+  - kind: camera_ready
+    date: 2026-04-11
+sources:
+- https://genrecon3d.github.io/
+- https://openaccess.thecvf.com/CVPR2026_workshops/menu
+- https://openaccess.thecvf.com/CVPR2026_workshops/GenRecon3d
+- https://portal.core.edu.au/conf-ranks/?search=GenRecon3D&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadline time zone not stated
+- No next edition announced as of December 2026

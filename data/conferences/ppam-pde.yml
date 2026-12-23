@@ -1,0 +1,55 @@
+id: ppam-pde
+name: PPAM-PDE
+full_name: Workshop on Applied High Performance Numerical Algorithms for PDEs
+type: workshop
+tier: minor
+areas: [systems, general]
+region: europe
+language: english
+frequency: biennial
+organizer: Organizers from the University of Warsaw, Western Norway University of Applied Sciences and UTIA (Czech Republic), held with PPAM
+organizer_country: [europe]
+proceedings: Springer LNCS (PPAM post-proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5]
+  conference_months: [8, 9]
+links:
+  website: https://www.mimuw.edu.pl/~lmarcin/ppam2026/
+notes:
+- Workshop on parallel algorithms and numerical methods for partial differential equations, including machine learning approaches
+- Held with the biennial PPAM conference; 2026 is the 6th edition
+- The workshop has no official acronym; PPAM-PDE is a label used on this site
+- Full papers up to 15 pages in LNCS style, reviewed under the PPAM rules
+- Only papers presented at the conference are included in the Springer LNCS volume
+- Two-page abstracts can be presented without publication in the proceedings
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 6th edition
+  start: 2026-09-01
+  end: 2026-09-01
+  location: Poznan, Poland (with PPAM 2026)
+  url: https://www.mimuw.edu.pl/~lmarcin/ppam2026/
+  deadlines:
+  - kind: submission
+    date: 2026-05-11
+    label: Extended
+  - kind: notification
+    date: 2026-06-15
+    label: Moved
+  - kind: camera_ready
+    date: 2026-11-02
+sources:
+- https://www.mimuw.edu.pl/~lmarcin/ppam2026/
+- https://ppam.edu.pl/workshops
+- https://ppam.edu.pl/program
+- https://ppam.edu.pl/
+- https://portal.core.edu.au/conf-ranks/?search=Numerical+Algorithms&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The workshop day comes from the PPAM 2026 program; the workshop page only gives the PPAM dates (August 30 to September 2)
+- The workshop page still shows an old line with a May 20, 2022 deadline; the dates here come from its important dates list
+- The PPAM main page moved the conference camera-ready date to 2026-10-16, while the workshop page still says 2026-11-02

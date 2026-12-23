@@ -1,0 +1,71 @@
+id: isdeiv
+name: ISDEIV
+full_name: International Symposium on Discharges and Electrical Insulation in Vacuum
+type: conference
+tier: minor
+areas: [communications, general]
+region: worldwide
+language: english
+frequency: biennial
+organizer: Permanent International Scientific Committee of ISDEIV with a local organizing committee (Technische Universität Braunschweig in 2027)
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1, 5]
+  conference_months: [9]
+links:
+  website: https://isdeiv2027.org/
+notes:
+- Specialist electrical engineering symposium on vacuum breakdown, vacuum arcs, vacuum interrupters, pulsed power and accelerator applications
+- Runs since 1964, every two years; the 2025 edition was hosted by Sichuan University in Chengdu with nearly 300 participants
+- The 2027 edition asks for a one-page abstract first, then a paper of up to four pages, with a decision on each
+- The 2025 proceedings were published by IEEE with IEEE DOIs, and the bylaws call the proceedings an official IEEE document
+- The series website describes the proceedings papers as short, non-reviewed manuscripts for the participants
+- Expanded papers can be submitted to a special issue of IEEE Transactions on Plasma Science, with a separate peer review
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 31st edition
+  start: 2025-09-21
+  end: 2025-09-26
+  location: Chengdu, China
+  url: https://eie.scu.edu.cn/ceeiten/info/1031/1293.htm
+- year: 2027
+  label: 32nd edition
+  start: 2027-09-12
+  end: 2027-09-17
+  location: Braunschweig, Germany
+  url: https://isdeiv2027.org/
+  deadlines:
+  - kind: abstract
+    date: 2027-01-15
+  - kind: notification
+    date: 2027-02-25
+    label: Abstract decision
+  - kind: submission
+    date: 2027-05-14
+    label: Papers (accepted abstracts only)
+  - kind: notification
+    date: 2027-07-02
+    label: Paper decision
+  - kind: camera_ready
+    date: 2027-07-23
+sources:
+- https://isdeiv2027.org/
+- https://isdeiv2027.org/submission/
+- https://isdeiv2027.org/conference/
+- https://isdeiv2027.org/commitee/
+- https://isdeiv.events/publications
+- https://isdeiv.events/bylaws
+- https://eie.scu.edu.cn/ceeiten/info/1031/1293.htm
+- https://scholar.xjtu.edu.cn/en/publications/evolutionary-law-of-contact-condition-and-prestrike-characteristi/
+- https://portal.core.edu.au/conf-ranks/?search=ISDEIV&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 site does not say where the proceedings will be published (IEEE is taken from the 2025 edition and the bylaws)
+- How strictly proceedings papers are reviewed (the series website says non-reviewed, the 2027 site has a paper decision step)
+- Deadline times and time zones not stated
+- 2027 registration fee not announced

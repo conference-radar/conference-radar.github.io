@@ -1,0 +1,83 @@
+id: lamir
+name: LAMIR
+full_name: Latin American Music Information Retrieval Workshop
+type: workshop
+tier: minor
+areas: [ai, data]
+region: latin-america
+language: english
+frequency: biennial
+organizer: Universidade Federal de Minas Gerais (UFMG) and New York University, supported by ISMIR
+organizer_country: [other, usa]
+proceedings: LAMIR workshop proceedings (Zenodo, open access)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [9]
+  conference_months: [12]
+links:
+  website: https://lamir-workshop.github.io/
+notes:
+- Workshop on music information retrieval for the Latin American community (machine learning, signal processing, computational musicology)
+- Open to everyone, but work by Latin American authors or on Latin American music is prioritized
+- The first edition (Rio de Janeiro 2024) was a satellite event of ISMIR 2024
+- Papers of up to 4 pages plus references, in English, double-blind review
+- Accepted papers are published open access (CC BY 4.0); the 2024 proceedings are on Zenodo with an ISBN
+- The 2026 program starts with a one-day MIR school for students on December 14; the workshop itself is December 15 to 17
+- Travel awards for Latin American students
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 1st LAMIR
+  start: 2024-12-09
+  end: 2024-12-11
+  location: Rio de Janeiro, Brazil (UFRJ)
+  url: https://lamir-workshop.github.io/2024_workshop/
+  deadlines:
+  - kind: abstract
+    date: 2024-09-06
+    time: "23:59"
+    tz: AoE
+  - kind: submission
+    date: 2024-09-20
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2024-10-18
+  - kind: camera_ready
+    date: 2024-11-01
+- year: 2026
+  label: 2nd LAMIR
+  start: 2026-12-14
+  end: 2026-12-17
+  location: Belo Horizonte, Brazil (UFMG)
+  url: https://lamir-workshop.github.io/
+  deadlines:
+  - kind: abstract
+    date: 2026-08-28
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2026-08-21
+  - kind: submission
+    date: 2026-09-04
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2026-08-28
+  - kind: notification
+    date: 2026-10-02
+sources:
+- https://lamir-workshop.github.io/
+- https://lamir-workshop.github.io/call4papers/
+- https://lamir-workshop.github.io/schedule/
+- https://lamir-workshop.github.io/committee/
+- https://lamir-workshop.github.io/proceedings/
+- https://lamir-workshop.github.io/sponsors/
+- https://lamir-workshop.github.io/2024_workshop/
+- https://lamir-workshop.github.io/2024_workshop/call4papers/
+- https://portal.core.edu.au/conf-ranks/?search=LAMIR&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2026 call for papers page still shows the original deadlines; the extended ones are from the home page
+- The two-year rhythm is inferred from the 2024 and 2026 editions and a 2026 program item on planning LAMIR 2028; no 2028 dates announced yet
+- The 2026 proceedings were not online yet when checked

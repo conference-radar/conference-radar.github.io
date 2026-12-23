@@ -1,0 +1,70 @@
+id: ieee-ppc
+name: IEEE PPC
+full_name: IEEE Pulsed Power Conference
+type: conference
+tier: minor
+areas: [communications]
+region: worldwide
+language: english
+frequency: biennial
+organizer: IEEE Nuclear and Plasma Sciences Society (Pulsed Power Science and Technology Committee)
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2]
+  conference_months: [6]
+links:
+  website: https://indico.global/event/18408/
+notes:
+- Biennial IEEE NPSS conference on pulsed power science, components and applications (high-voltage switching, solid-state pulsed power, accelerators, high-power microwaves)
+- 2027 is the 26th PPC, held jointly with the Symposium on Fusion Engineering (SOFE), another biennial IEEE NPSS conference
+- Joins with ICOPS every six years as PPPS (last in Berlin in 2025)
+- Selection is by abstract (500 words maximum in 2027); a paper is not required in order to present
+- In 2025, PPC authors were encouraged to submit a paper of up to two pages for the conference proceedings
+- A special issue of IEEE Transactions on Plasma Science accompanies each PPC
+- For 2027, authors who need a US visa should submit by 2026-12-20 for early acceptance
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 25th edition, joint with ICOPS as PPPS 2025
+  start: 2025-06-15
+  end: 2025-06-20
+  location: Berlin, Germany
+  url: https://www.ppps2025.kit.edu/
+  deadlines:
+  - kind: abstract
+    date: 2025-03-02
+    label: Extended from 2025-01-30
+- year: 2027
+  label: 26th edition, joint with SOFE
+  start: 2027-06-20
+  end: 2027-06-24
+  location: San Diego, USA (Town and Country Resort)
+  url: https://indico.global/event/18408/
+  deadlines:
+  - kind: abstract
+    date: 2026-12-20
+    label: Early acceptance for visa applicants
+  - kind: abstract
+    date: 2027-02-01
+  - kind: notification
+    date: 2027-03-15
+  - kind: other
+    date: 2027-08-31
+    label: Proceedings paper submission
+sources:
+- https://indico.global/event/18408/
+- https://indico.global/event/18408/page/5961-conference-overview
+- https://indico.global/event/18408/page/5970-key-dates
+- https://indico.global/event/18408/page/5974-abstract-submission
+- https://ieee-npss.org/technical-committees/pulsed-power-science-and-technology/
+- https://www.ppps2025.kit.edu/
+- https://icops.ieee.org/wp-content/uploads/2024/10/CFP-PPPS-2025-in-Berlin-Flyer.pdf
+- https://doi.org/10.1109/PPC47928.2023.10310810
+- https://portal.core.edu.au/conf-ranks/?search=PPC&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 site gives a proceedings deadline but does not say where the papers appear; IEEE Xplore is taken from the 2023 proceedings

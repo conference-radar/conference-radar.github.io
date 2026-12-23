@@ -1,0 +1,67 @@
+id: wocc-hpc
+name: WOCC (HPC)
+full_name: International Workshop on HPC-Cloud Converged Computing
+type: workshop
+tier: minor
+areas: [systems]
+region: europe
+language: english
+frequency: irregular
+organizer: Workshop chairs from Lawrence Livermore National Laboratory, FORTH-ICS and Tor Vergata University of Rome
+organizer_country: [usa, europe]
+proceedings: ACM proceedings (2026, with ACM ICS)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [5, 7]
+links:
+  website: https://carv-ics-forth.github.io/wocc/
+notes:
+- Workshop on combining HPC and cloud, including schedulers, containers, storage and resource management
+- Called International Workshop on Converged Computing in 2023 and 2024, when it was held with ISC High Performance
+- Third edition in 2026, a half-day workshop with ACM ICS in Belfast; no edition in 2025
+- Short papers 6 pages and long papers 8 pages, without references
+- Double-blind review, at least 3 reviews per paper
+- Two papers and several invited talks on the 2026 program
+- Different from WOCC, the Wireless and Optical Communications Conference
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 2nd edition, with ISC 2024
+  start: 2024-05-16
+  end: 2024-05-16
+  location: Hamburg, Germany (with ISC 2024)
+  url: https://kth-scalab.github.io/events/wocc24
+  deadlines:
+  - kind: submission
+    date: 2024-03-11
+    label: Papers (extended)
+  - kind: notification
+    date: 2024-04-01
+  - kind: camera_ready
+    date: 2024-06-17
+- year: 2026
+  label: 3rd edition, with ACM ICS 2026
+  start: 2026-07-06
+  end: 2026-07-06
+  location: Belfast, UK (with ACM ICS 2026)
+  url: https://carv-ics-forth.github.io/wocc/
+  deadlines:
+  - kind: submission
+    date: 2026-03-31
+    label: Papers (extended from 20 March)
+  - kind: notification
+    date: 2026-04-21
+  - kind: camera_ready
+    date: 2026-05-06
+sources:
+- https://carv-ics-forth.github.io/wocc/
+- https://kth-scalab.github.io/events/wocc24
+- https://portal.core.edu.au/conf-ranks/?search=WOCC&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The site says ACM proceedings without giving the volume
+- Deadline time and time zone not stated
+- No next edition announced yet

@@ -1,0 +1,55 @@
+id: waml-hpc
+name: WAML-HPC
+full_name: Workshop on Applications of Machine Learning and Artificial Intelligence in High Performance Computing
+type: workshop
+tier: minor
+areas: [systems, ai]
+region: europe
+language: english
+frequency: biennial
+organizer: Krzysztof Rojek (Czestochowa University of Technology) and Sergio Iserte (Barcelona Supercomputing Center); held with PPAM
+organizer_country: [europe]
+proceedings: Springer LNCS (PPAM post-proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4, 5]
+  conference_months: [9]
+links:
+  website: https://sites.google.com/uji.es/waml-hpc26
+notes:
+- Workshop on AI and machine learning methods that speed up or improve HPC applications and tools
+- Held with the biennial PPAM conference; 2026 is the 3rd edition
+- Regular papers up to 15 pages in LNCS style, or abstracts of 500 to 800 words for presentation only
+- Papers presented at PPAM 2026 are planned to appear in the proceedings, published by Springer in LNCS after the conference
+- Best papers may be invited to journal special issues
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 3rd edition, with PPAM 2026
+  start: 2026-09-02
+  end: 2026-09-02
+  location: Poznan, Poland
+  url: https://sites.google.com/uji.es/waml-hpc26
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-05-11
+    label: Extended from 2026-04-28
+  - kind: notification
+    date: 2026-06-01
+  - kind: camera_ready
+    date: 2026-10-31
+sources:
+- https://sites.google.com/uji.es/waml-hpc26
+- https://ppam.edu.pl/workshops
+- https://ppam.edu.pl/program
+- https://portal.core.edu.au/conf-ranks/?search=WAML&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The workshop page (last updated November 2025) gave August 31 as the workshop day; the PPAM 2026 program lists it on September 2
+- Dates of the first two editions were not found on an official page
+- Biennial frequency is taken from the PPAM schedule
+- Time and time zone of the submission deadline are not stated
+- Next edition not announced

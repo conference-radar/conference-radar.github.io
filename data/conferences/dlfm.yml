@@ -1,0 +1,80 @@
+id: dlfm
+name: DLfM
+full_name: International Conference on Digital Libraries for Musicology
+type: conference
+tier: minor
+areas: [data, general]
+region: worldwide
+language: english
+frequency: annual
+organizer: DLfM Steering Committee; 2027 hosted by the University of Oxford e-Research Centre
+organizer_country: [international]
+proceedings: ACM DL (ICPS)
+archival: true
+rank:
+  core: Unranked
+fee: 85 USD per paper presentation plus 50 EUR attendance (2026)
+typical:
+  deadline_months: [1, 4, 5]
+  conference_months: [6, 7, 9, 11]
+links:
+  website: https://dlfm.info/
+notes:
+- One-day conference on digital library systems, music data and computational musicology; started as a workshop in 2014, a conference since 2018
+- Satellite of ISMIR or of the music libraries conference IAML, so the month and deadline change from year to year
+- Every edition so far has proceedings in the ACM Digital Library (ICPS)
+- Full papers (8 pages) and short papers (4 pages), at least three reviews per paper, double-blind
+- Posters have a later deadline
+- 2027 takes place in Oxford the day after ISMIR 2027 ends in London
+editions:
+- year: 2026
+  label: 13th DLfM, with IAML 2026
+  start: 2026-07-02
+  end: 2026-07-02
+  location: Thessaloniki, Greece
+  url: https://dlfm.info/2026/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-01-23
+    time: "23:59"
+    tz: AoE
+  - kind: submission
+    date: 2026-01-27
+    time: "23:59"
+    tz: AoE
+    label: Full and short papers
+  - kind: notification
+    date: 2026-03-15
+  - kind: camera_ready
+    date: 2026-04-15
+- year: 2027
+  label: 14th DLfM, satellite of ISMIR 2027
+  start: 2027-09-11
+  end: 2027-09-11
+  location: Oxford, UK
+  url: https://dlfm.info/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-04-09
+    time: "23:59"
+    tz: AoE
+    label: Full and short papers
+  - kind: notification
+    date: 2027-06-04
+  - kind: camera_ready
+    date: 2027-06-25
+    label: Revised papers and poster abstracts
+sources:
+- https://dlfm.info/
+- https://dlfm.info/about/
+- https://dlfm.info/previous/
+- https://dlfm.info/2026/
+- https://dlfm.info/2026/call-for-papers/
+- https://dlfm.info/2026/proceedings/
+- https://dlfm.info/2025/
+- https://portal.core.edu.au/conf-ranks/?search=DLfM&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2027 call for papers (expected in January 2027) and the 2027 proceedings publisher; ACM ICPS is taken from the earlier editions

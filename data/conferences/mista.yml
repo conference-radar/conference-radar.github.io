@@ -1,0 +1,66 @@
+id: mista
+name: MISTA
+full_name: "Multidisciplinary International Scheduling Conference: Theory and Applications"
+type: conference
+tier: minor
+areas: [general, ai]
+region: worldwide
+language: english
+frequency: biennial
+organizer: University of Tours (Polytech Tours) for 2027; run by the University of Nottingham and Queen's University Belfast until 2019
+organizer_country: [europe]
+proceedings: Springer Lecture Notes in Operations Research (full papers)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [12, 1]
+  conference_months: [6]
+links:
+  website: https://mistaconference.net/
+notes:
+- International conference on scheduling, timetabling, rostering, vehicle routing and related optimization and AI methods
+- Held every two years from 2003 to 2019, then paused; the 10th edition is in 2027
+- Full papers up to 8 pages are published by Springer in Lecture Notes in Operations Research; extended abstracts are up to 4 pages
+- At least two reviewers per submission; both paper types can be extended for a special issue of the Journal of Scheduling
+- Best Student Paper award for full papers with a PhD student as first author
+- The International Workshop on Dynamic Scheduling Problems (IWDSP) is a satellite event on 2027-06-07
+- Not listed in ICORE2026
+editions:
+- year: 2019
+  label: 9th edition
+  start: 2019-12-12
+  end: 2019-12-15
+  location: Ningbo, China
+  url: https://mistaconference.net/previous/?year=2019
+- year: 2027
+  label: 10th edition
+  start: 2027-06-08
+  end: 2027-06-10
+  location: Tours, France
+  url: https://mistaconference.net/cfp/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-12-30
+    label: Full papers, extended from 2026-12-15
+  - kind: submission
+    date: 2027-01-15
+    label: Extended abstracts, extended from 2026-12-30
+  - kind: notification
+    date: 2027-03-01
+  - kind: camera_ready
+    date: 2027-04-01
+sources:
+- https://mistaconference.net/
+- https://mistaconference.net/dates/
+- https://mistaconference.net/cfp/
+- https://mistaconference.net/submission/
+- https://mistaconference.net/venue/
+- https://mistaconference.net/committees/chairs.php
+- https://mistaconference.net/previous/?year=2019
+- https://portal.core.edu.au/conf-ranks/?search=MISTA&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadline time and time zone not stated
+- Registration fees not announced

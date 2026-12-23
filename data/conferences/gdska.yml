@@ -1,0 +1,51 @@
+id: gdska
+name: GDSKA
+full_name: International Workshop on Graph Data Science-Driven Knowledge Analysis
+type: workshop
+tier: minor
+areas: [data, systems, ai]
+region: worldwide
+language: english
+organizer: Organizers from the University of Messina, University Carlos III of Madrid and the University of Crete; co-located with IEEE eScience
+organizer_country: [europe]
+proceedings: IEEE (eScience 2026 workshop proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [9]
+links:
+  website: https://gdska.github.io/
+notes:
+- Half-day workshop of the IEEE eScience conference, first held in 2026
+- Covers knowledge graphs, ontologies, graph databases and graph learning for scientific data and workflows on HPC, cloud and edge systems
+- Papers of up to 8 pages in IEEE format, including figures and references
+- Up to three reviews per paper, no rebuttal; submission through EasyChair
+- Accepted papers are published in the IEEE eScience 2026 Workshop Proceedings, a dedicated volume published by the IEEE
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition
+  start: 2026-09-28
+  end: 2026-09-28
+  location: Naples, Italy (with IEEE eScience 2026)
+  url: https://gdska.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-07-25
+    tz: AoE
+    label: Papers (extended from 2026-07-14)
+  - kind: notification
+    date: 2026-08-01
+  - kind: camera_ready
+    date: 2026-08-07
+sources:
+- https://gdska.github.io/
+- https://www.escience-conference.org/2026/workshops
+- https://www.escience-conference.org/2026/call-for-workshops
+- https://portal.core.edu.au/conf-ranks/?search=GDSKA&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The page does not say whether the workshop proceedings appear in IEEE Xplore
+- A 2027 edition is not announced yet

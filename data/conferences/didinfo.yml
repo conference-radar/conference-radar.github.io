@@ -1,0 +1,75 @@
+id: didinfo
+name: DidInfo
+full_name: "DidInfo: International Conference on Computer Science Education"
+name_local: Mezinárodní konference o vyučování informatiky
+type: conference
+tier: minor
+areas: [general]
+region: europe
+language: mixed
+frequency: annual
+organizer: Matej Bel University in Banska Bystrica and Technical University of Liberec
+organizer_country: [europe]
+proceedings: DidInfo website (open-access proceedings with ISBN)
+archival: true
+rank:
+  core: Unranked
+fee: 90 EUR (2027)
+typical:
+  deadline_months: [1, 2]
+  conference_months: [4]
+links:
+  website: https://www.didinfo.net/
+notes:
+- Czech and Slovak conference on teaching informatics and computing in schools and universities
+- Hosted in turn by Matej Bel University (Slovakia) and Technical University of Liberec (Czech Republic); no edition in 2022
+- Papers and talks in Czech, Slovak or English
+- Two reviewers per paper from other institutions, single-blind
+- Since 2024 selected papers go to an international volume and the others to a regional volume, both free on the conference site
+- Full papers, extended abstracts and workshops are accepted
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-04-15
+  end: 2026-04-17
+  location: Liberec, Czech Republic
+  url: https://www.didinfo.net/en/the-program
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-02-13
+  - kind: notification
+    date: 2026-03-06
+  - kind: camera_ready
+    date: 2026-03-20
+- year: 2027
+  start: 2027-04-21
+  end: 2027-04-23
+  location: Banska Bystrica, Slovakia
+  url: https://www.didinfo.net/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-20
+    label: Papers and extended abstracts
+  - kind: notification
+    date: 2027-02-01
+  - kind: other
+    date: 2027-03-01
+    label: Workshop proposals
+  - kind: camera_ready
+    date: 2027-03-20
+sources:
+- https://www.didinfo.net/
+- https://www.didinfo.net/pokyny
+- https://www.didinfo.net/en/
+- https://www.didinfo.net/en/instruction
+- https://www.didinfo.net/en/the-program
+- https://www.didinfo.net/predchozi-rocniky
+- https://www.didinfo.net/images/sablony/Didinfo_etika.pdf
+- https://www.didinfo.net/images/DidInfo/files/Didinfo_2026_inter.pdf
+- https://portal.core.edu.au/conf-ranks/?search=DidInfo&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The English instructions page still showed the 2026 dates; the 2027 dates come from the Czech page
+- Deadline time and time zone not stated on the official page

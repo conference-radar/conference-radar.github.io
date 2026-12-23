@@ -1,0 +1,72 @@
+id: adsd
+name: ADSD
+full_name: Workshop on AI-Ready Data for Science Discovery
+type: workshop
+tier: minor
+areas: [data, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Researchers from the Chinese Academy of Sciences, Arizona State University, University of Macau and Jilin University; co-located workshop of IEEE ICDM
+organizer_country: [china, usa]
+proceedings: IEEE Xplore (ICDM workshop proceedings, IEEE Computer Society)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [8, 9]
+  conference_months: [11]
+links:
+  website: https://cnicds.github.io/ICDM2026/
+notes:
+- Workshop on building, curating and benchmarking scientific datasets that are ready for AI, held with IEEE ICDM since 2025
+- Topics include data acquisition and integration, quality control, benchmarks, and AI and agentic workflows for science
+- Regular papers of 4 to 10 pages including references in IEEE format (6 to 10 pages in 2025); anonymized submissions
+- All accepted papers are published in the ICDM workshop proceedings (ICDMW) by the IEEE Computer Society Press
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st ADSD, with IEEE ICDM 2025
+  start: 2025-11-13
+  end: 2025-11-13
+  location: Washington DC, USA
+  url: https://cnicds.github.io/ICDM2025/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-08-28
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2025-09-14
+    label: Extended from 2025-09-10
+  - kind: camera_ready
+    date: 2025-09-17
+    time: "23:59"
+    tz: AoE
+- year: 2026
+  label: 2nd ADSD, with IEEE ICDM 2026
+  start: 2026-11-12
+  end: 2026-11-12
+  location: Shenyang, China
+  url: https://cnicds.github.io/ICDM2026/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-09-08
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-09-20
+  - kind: camera_ready
+    date: 2026-10-05
+    time: "23:59"
+    tz: AoE
+sources:
+- https://cnicds.github.io/ICDM2026/
+- https://cnicds.github.io/ICDM2025/
+- http://icdm2026.neu.edu.cn/Workshops/list.htm
+- https://portal.core.edu.au/conf-ranks/?search=ADSD&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2027 edition not announced yet

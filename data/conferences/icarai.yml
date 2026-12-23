@@ -1,0 +1,67 @@
+id: icarai
+name: IEEE ICARAI
+full_name: IEEE International Conference Automatics, Robotics and Artificial Intelligence
+type: conference
+tier: minor
+areas: [ai, general]
+region: europe
+language: english
+frequency: annual
+organizer: Faculty of Automatics, Technical University of Sofia, with the IEEE Bulgaria Section
+organizer_country: [europe]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+fee: 280 EUR regular, 140 EUR PhD student, 200 EUR online (one paper, listed on the site in Dec 2026)
+typical:
+  deadline_months: [4]
+  conference_months: [6]
+links:
+  website: https://icarai.tu-sofia.bg/
+notes:
+- Continues the older conference "Automatics" of the Technical University of Sofia; 5th edition under the current name in 2027
+- Held in June in Sozopol on the Black Sea, hybrid; the 2026 venue was the recreational hotel Lazur
+- The 2025 and 2026 proceedings are in IEEE Xplore; 2024 papers appeared in an IOP conference series
+- The site says the best papers are submitted to IEEE Xplore, so inclusion is not automatic
+- 4 to 6 page papers in IEEE format, single-blind review by two reviewers (2026 call)
+- Topics are control, robotics, applied AI, measurement, electrical drives and industrial automation
+editions:
+- year: 2026
+  start: 2026-06-12
+  end: 2026-06-15
+  location: Sozopol, Bulgaria
+  url: https://easychair.org/cfp/IEEE_ICARAI_2026
+  deadlines:
+  - kind: submission
+    date: 2026-04-15
+  - kind: notification
+    date: 2026-04-30
+  - kind: camera_ready
+    date: 2026-05-15
+- year: 2027
+  start: 2027-06-11
+  end: 2027-06-14
+  location: Sozopol, Bulgaria (hybrid)
+  url: https://icarai.tu-sofia.bg/
+  deadlines:
+  - kind: submission
+    date: 2027-04-15
+    tz: AoE
+    label: Full paper
+  - kind: notification
+    date: 2027-05-20
+  - kind: camera_ready
+    date: 2027-05-31
+    tz: AoE
+    label: Revised paper
+sources:
+- https://icarai.tu-sofia.bg/
+- https://icarai.tu-sofia.bg/?p=deadlines
+- https://icarai.tu-sofia.bg/?p=proceedings
+- https://icarai.tu-sofia.bg/?p=indexing
+- https://icarai.tu-sofia.bg/?p=fees
+- https://easychair.org/cfp/IEEE_ICARAI_2026
+- https://iopscience.iop.org/issue/1757-899X/1317/1
+- https://portal.core.edu.au/conf-ranks/?search=ICARAI&by=all&source=ICORE2026
+last_verified: 2026-12-23

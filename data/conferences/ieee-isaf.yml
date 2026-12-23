@@ -1,0 +1,74 @@
+id: ieee-isaf
+name: IEEE ISAF
+full_name: IEEE International Symposium on Applications of Ferroelectrics
+type: conference
+tier: minor
+areas: [general]
+region: worldwide
+language: english
+frequency: annual
+organizer: IEEE UFFC Society
+organizer_country: [international]
+proceedings: IEEE Xplore (optional paper of 2 to 4 pages)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1, 2]
+  conference_months: [7]
+links:
+  website: https://ieee-isaf.org/2027
+notes:
+- Symposium on ferroelectric and piezoelectric materials and devices, run by the IEEE Ultrasonics, Ferroelectrics, and Frequency Control Society
+- "Often joint with other events: the 2027 edition is held with ISIF (integrated functionalities) and the PFM workshop (piezoresponse force microscopy)"
+- Hosts rotate worldwide, for example Cleveland 2023, Taipei 2024 (as UFFC-JS), Graz 2025, Montreal 2026 and Busan 2027
+- Selection is based on a 1-page abstract; the proceedings paper is optional and due shortly before the event
+- The site says proceedings papers are checked for plagiarism and describes no full-paper peer review
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: ISAF-PFM 2026
+  start: 2026-07-06
+  end: 2026-07-09
+  location: Montreal, Canada
+  url: https://2026.ieee-isaf.org/
+  deadlines:
+  - kind: submission
+    date: 2026-02-20
+    label: 1-page abstract (extended)
+  - kind: notification
+    date: 2026-04-10
+  - kind: camera_ready
+    date: 2026-07-04
+    label: Proceedings paper (optional)
+- year: 2027
+  label: ISAF-ISIF-PFM 2027
+  start: 2027-07-19
+  end: 2027-07-23
+  location: Busan, Korea
+  url: https://ieee-isaf.org/2027
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-15
+    label: 1-page abstract
+  - kind: notification
+    date: 2027-03-12
+  - kind: other
+    date: 2027-04-30
+    label: Author registration
+  - kind: camera_ready
+    date: 2027-07-09
+    label: Proceedings paper (optional)
+sources:
+- https://ieee-isaf.org/2027
+- https://ieee-isaf.org/2027/authors/call-for-papers
+- https://ieee-isaf.org/2027/authors/initial-author-instructions
+- https://ieee-isaf.org/2027/authors/full-paper-authors-instructions
+- https://ieee-isaf.org/2027/about/history
+- https://2026.ieee-isaf.org/
+- https://2026.ieee-isaf.org/2026/authors/call-for-papers
+- https://portal.core.edu.au/conf-ranks/?search=ISAF&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadline time and time zone not stated

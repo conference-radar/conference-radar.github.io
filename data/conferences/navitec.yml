@@ -1,0 +1,67 @@
+id: navitec
+name: NAVITEC
+full_name: ESA Workshop on Satellite Navigation Technologies
+type: conference
+tier: minor
+areas: [communications]
+region: europe
+language: english
+frequency: biennial
+organizer: European Space Agency (ESA)
+organizer_country: [europe]
+proceedings: IEEE Xplore (IEEE track), workshop proceedings (non-IEEE track)
+archival: true
+rank:
+  core: Unranked
+fee: 330 EUR early, 440 EUR late, without VAT (2026)
+typical:
+  deadline_months: [11]
+  conference_months: [5]
+links:
+  website: https://navitec.esa.int/
+notes:
+- ESA workshop on positioning, navigation and timing (GNSS receivers, LEO-PNT, jamming and spoofing, authentication, 5G and 6G fusion)
+- 12th edition in 2026, held at ESA ESTEC in Noordwijk
+- IEEE track has an abstract of at least 1000 words, then a peer-reviewed full paper of 6 to 8 pages for IEEE Xplore
+- Non-IEEE track has an abstract of at least 800 words; its papers are not peer reviewed and are not in IEEE Xplore
+- Registration for 2026 closed early because the maximum capacity was reached
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-05-20
+  end: 2026-05-22
+  location: Noordwijk, Netherlands (ESA ESTEC)
+  url: https://atpi.eventsair.com/navitec2026/
+  deadlines:
+  - kind: abstract
+    date: 2025-11-23
+    time: "23:59"
+    tz: CET
+    label: Abstracts, both tracks
+  - kind: notification
+    date: 2025-12-08
+    label: Abstract acceptance
+  - kind: submission
+    date: 2026-02-07
+    time: "23:59"
+    tz: CET
+    label: Full IEEE papers (extended from Jan 15)
+  - kind: notification
+    date: 2026-03-22
+    label: IEEE papers
+  - kind: camera_ready
+    date: 2026-04-22
+    label: Final IEEE papers
+  - kind: other
+    date: 2026-05-18
+    label: Final non-IEEE papers
+sources:
+- https://atpi.eventsair.com/navitec2026/
+- https://atpi.eventsair.com/navitec2026/calendar-of-events
+- https://atpi.eventsair.com/navitec2026/submission-guidelines
+- https://atpi.eventsair.com/navitec2026/registrations
+- https://airdrive.eventsair.com/eventsairwesteuprod/production-atpi-public/aee18c0acb9d4d7f8200d6eb1260f394
+- https://portal.core.edu.au/conf-ranks/?search=NAVITEC&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Next edition (expected in 2028) not announced yet

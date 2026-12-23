@@ -1,0 +1,50 @@
+id: ern
+name: ERN
+full_name: Workshop on Experimental Research on Networking
+type: workshop
+tier: minor
+areas: [networking, communications]
+region: worldwide
+language: english
+organizer: Researchers from the University of L'Aquila, IIT Dharwad and TU Dresden, as a workshop of NoF (organized by DNAC)
+organizer_country: [europe, india]
+proceedings: NoF conference proceedings (IEEE Xplore)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [9]
+links:
+  website: https://andreamarotta.github.io/ern-workshop/
+notes:
+- First edition with NoF 2026 as a full-day workshop with 10 papers and 3 keynotes
+- "Topics: experiments and testbeds for 5G/6G, O-RAN, optical, quantum, satellite and programmable networks, network security on real traffic, reproducibility"
+- Papers up to 6 pages in IEEE two-column format, submitted through EDAS; single-blind review
+- Accepted and presented papers are published in the NoF proceedings and submitted to IEEE Xplore, subject to quality review
+editions:
+- year: 2026
+  label: 1st ERN
+  start: 2026-09-29
+  end: 2026-09-29
+  location: Rome, Italy (with NoF 2026)
+  url: https://andreamarotta.github.io/ern-workshop/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-07-24
+    time: "23:59"
+    tz: AoE
+    label: Papers (extended from 2026-07-11)
+  - kind: notification
+    date: 2026-08-15
+  - kind: camera_ready
+    date: 2026-08-25
+    tz: AoE
+sources:
+- https://andreamarotta.github.io/ern-workshop/
+- https://nof.dnac.org/2026/ern/
+- https://portal.core.edu.au/conf-ranks/?search=Experimental+Research&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No 2027 edition announced yet

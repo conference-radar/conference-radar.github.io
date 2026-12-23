@@ -1,0 +1,67 @@
+id: apl-lightning
+name: APL (Lightning)
+full_name: Asia-Pacific International Conference on Lightning
+type: conference
+tier: minor
+areas: [communications]
+region: asia-pacific
+language: english
+frequency: biennial
+organizer: Wuhan University and China Electrotechnical Society (2027 hosts)
+organizer_country: [china]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1, 3]
+  conference_months: [5, 6]
+links:
+  website: https://apl2027.com/
+notes:
+- Lightning physics, detection and warning, lightning protection of power and renewable energy systems, and grounding
+- Rotates in Asia since Beijing 2003 (recently Hong Kong 2019, Langkawi 2023, Bali 2025, Wuhan 2027); the local organizer changes each time
+- Two steps for 2027, a one-page abstract first and the full paper after acceptance
+- The 2025 papers are published by IEEE (2025 13th APL)
+- The 2027 organizers state that all papers submitted and presented are sent to IEEE Xplore after peer review
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: APL 2025 (13th)
+  start: 2025-06-17
+  end: 2025-06-20
+  location: Bali, Indonesia
+  url: https://apl.ugm.ac.id/home/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-03-10
+    label: Full paper, extended from 2025-01-17
+  - kind: notification
+    date: 2025-04-19
+  - kind: camera_ready
+    date: 2025-05-19
+- year: 2027
+  label: APL 2027 (14th)
+  start: 2027-05-11
+  end: 2027-05-14
+  location: Wuhan, China
+  url: https://apl2027.com/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2027-01-30
+    label: One-page abstract
+  - kind: notification
+    date: 2027-02-15
+  - kind: submission
+    date: 2027-03-15
+    label: Full paper
+sources:
+- https://doi.org/10.1109/apl65034.2025.11108914
+- https://apl2027.com/
+- https://apl.ugm.ac.id/home/
+- https://portal.core.edu.au/conf-ranks/?search=APL&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Whether the 2027 proceedings are already approved for IEEE Xplore (the site says papers will be sent there)

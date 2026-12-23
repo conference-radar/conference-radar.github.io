@@ -1,0 +1,73 @@
+id: forum-acusticum
+name: Forum Acusticum
+full_name: Forum Acusticum, Annual European Conference on Acoustics and Noise Control Engineering
+type: conference
+tier: minor
+areas: [communications]
+region: europe
+language: english
+frequency: annual
+organizer: European Acoustics Association (EAA), hosted by a national member society each year
+organizer_country: [europe]
+proceedings: Proceedings of Forum Acusticum (EAA, open access in the DAEL library)
+archival: true
+rank:
+  core: Unranked
+fee: "700 EUR EAA/ASA/SFA member, 880 EUR non-member, 350 EUR student (2027, early bird, VAT included)"
+typical:
+  deadline_months: [1, 3]
+  conference_months: [6, 9]
+links:
+  website: https://forum-acusticum.org/
+notes:
+- Flagship conference of the European Acoustics Association, covering all of acoustics from audio, speech and signal processing to building, underwater and environmental acoustics
+- Held every three years at first, annual since 2025 (Turin 2023, Malaga 2025, Graz 2026, Brussels 2027)
+- "The 2027 edition is Acoustics '27, a joint meeting with the Acoustical Society of America, the Belgian Acoustics Association and the French acoustics congress CFA"
+- An abstract is enough to present; an optional paper of 4 to 6 pages is reviewed by two reviewers for the Forum Acusticum 2027 proceedings
+- Authors may instead publish in the ASA Proceedings of Meetings on Acoustics (POMA) after the 2027 conference, but not in both
+- The 2026 edition had 192 peer-reviewed papers in the proceedings (211 submitted for full review) and 275 papers reviewed by abstract only in the separate Documenta volume
+- The 2028 edition is joint with ICA 2028 in Funchal, Madeira, Portugal, on 11 to 14 September 2028
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-09-08
+  end: 2026-09-12
+  location: Graz, Austria
+  url: https://forum-acusticum.org/fa2026
+  deadlines:
+  - kind: submission
+    date: 2026-03-31
+    label: Peer-reviewed full papers
+  - kind: abstract
+    date: 2026-05-13
+    label: Non-reviewed papers (extended from 2026-04-30)
+  - kind: notification
+    date: 2026-06-11
+  - kind: camera_ready
+    date: 2026-07-31
+- year: 2027
+  label: Acoustics '27
+  start: 2027-06-21
+  end: 2027-06-25
+  location: Brussels, Belgium
+  url: https://acoustics27.com/
+  deadlines:
+  - kind: abstract
+    date: 2027-01-25
+  - kind: submission
+    date: 2027-01-25
+    label: Optional peer-reviewed papers for the FA 2027 proceedings
+sources:
+- https://forum-acusticum.org/
+- https://forum-acusticum.org/index.php/past-editions
+- https://forum-acusticum.org/index.php/fa2027
+- https://forum-acusticum.org/fa2026
+- https://dael.euracoustics.org/confs/fa2026/index.html
+- https://acoustics27.com/
+- https://acoustics27.com/index.php/important-information/
+- https://acoustics27.com/index.php/paper-submission-to-forum-acusticum-2027-proceedings/
+- https://acoustics27.com/index.php/registration-and_fees/
+- https://portal.core.edu.au/conf-ranks/?search=Forum+Acusticum&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Time and time zone of the 2027 deadlines are not stated

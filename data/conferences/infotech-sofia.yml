@@ -1,0 +1,54 @@
+id: infotech-sofia
+name: InfoTech
+full_name: International Conference on Information Technologies (InfoTech)
+type: conference
+tier: minor
+areas: [general, security, networking]
+region: online
+language: english
+frequency: annual
+organizer: Technical University of Sofia
+organizer_country: [europe]
+proceedings: IEEE Xplore
+archival: true
+indexing: [Scopus]
+rank:
+  core: Unranked
+fee: "250 EUR with one report, 100 EUR per additional report (2026, VAT included)"
+typical:
+  deadline_months: [5]
+  conference_months: [9]
+links:
+  website: https://e-university.tu-sofia.bg/e-conf/?konf=246
+notes:
+- Run by the Technical University of Sofia, Bulgaria; 40th edition in 2026, successor of the SAER conference established in 1987
+- Virtual forum; accepted presentations are posted on the conference website and discussed online and by e-mail
+- Topics include information security, networking and communication technologies, intelligent systems, system design, and e-governance and privacy
+- Blind review with a similarity check; full articles are sent by e-mail together with an application form
+- Accepted and presented reports are published in IEEE Xplore and indexed in Scopus according to the call for papers; a separate abstract volume has ISSN 1314-1023
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 40th edition
+  start: 2026-09-10
+  end: 2026-09-11
+  location: Online (Bulgaria)
+  url: https://e-university.tu-sofia.bg/e-conf/files/246/InfoTech-2026-CFP.pdf
+  deadlines:
+  - kind: submission
+    date: 2026-05-15
+    label: Registration and full article
+  - kind: notification
+    date: 2026-06-15
+  - kind: camera_ready
+    date: 2026-07-15
+sources:
+- https://e-university.tu-sofia.bg/e-conf/files/246/InfoTech-2026-CFP.pdf
+- https://e-university.tu-sofia.bg/e-conf/files/232/InfoTech-2025_SECOND_FORM.pdf
+- https://api.crossref.org/works?query.container-title=International+Conference+on+Information+Technologies+InfoTech&filter=from-pub-date:2026
+- https://portal.core.edu.au/conf-ranks/?search=InfoTech&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- All 2026 dates are from the first announcement; the 2026 conference page no longer shows its content, so later deadline changes could not be checked (the conference dates match the published IEEE volume)
+- Deadline time zone not stated
+- 2027 edition not announced yet

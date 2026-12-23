@@ -1,0 +1,73 @@
+id: pnc
+name: PNC
+full_name: Pacific Neighborhood Consortium Annual Conference and Joint Meetings
+type: conference
+tier: minor
+areas: [general, ai, data]
+region: asia-pacific
+language: english
+frequency: annual
+organizer: Pacific Neighborhood Consortium (office at Academia Sinica, Taiwan) with a host university each year
+organizer_country: [taiwan]
+proceedings: IEEE Xplore (full papers only)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4, 5]
+  conference_months: [8, 9]
+links:
+  website: https://www.pnclink.org/
+notes:
+- Interdisciplinary conference on digital humanities, digital archives, spatial data, AI and society, and learning technology
+- The consortium has been active since 1993; the Electronic Cultural Atlas Initiative (ECAI) co-hosts and runs workshops at the conference
+- Rotates around the Pacific (Tucson 2022, Okinawa 2023, Seoul 2024, Hanoi 2025, New Taipei City 2026)
+- Authors send a 1-page abstract or a full paper of 6 to 8 pages without references; only full papers go to IEEE Xplore
+- Double-blind review; poster session
+- In person only in 2026
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-09-20
+  end: 2025-09-22
+  location: Hanoi, Vietnam
+  url: https://sites.google.com/view/pnc2025
+  deadlines:
+  - kind: submission
+    date: 2025-05-16
+    tz: UTC+8
+  - kind: camera_ready
+    date: 2025-08-08
+    tz: UTC+8
+- year: 2026
+  start: 2026-09-09
+  end: 2026-09-11
+  location: New Taipei City, Taiwan
+  url: https://sites.google.com/view/pnc2026
+  deadlines:
+  - kind: submission
+    date: 2026-05-15
+    tz: UTC+8
+    label: Abstracts, full papers and posters
+  - kind: notification
+    date: 2026-07-15
+    tz: UTC+8
+    label: Moved from 2026-07-06
+  - kind: camera_ready
+    date: 2026-07-31
+    tz: UTC+8
+    label: IEEE full papers
+sources:
+- https://sites.google.com/view/pnc2026
+- https://sites.google.com/view/pnc2026/cfp-announcemnet/paper-submission
+- https://sites.google.com/view/pnc2026/ieee
+- https://sites.google.com/view/pnc2026/about-pnc
+- https://sites.google.com/view/pnc2025
+- https://sites.google.com/view/pnc2024
+- https://sites.google.com/view/pnc2023
+- https://sites.google.com/view/pnc-2022/conference-info
+- https://www.pnclink.org/
+- https://portal.core.edu.au/conf-ranks/?search=PNC&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- PNC 2027 not yet announced on the consortium website

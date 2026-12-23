@@ -1,0 +1,56 @@
+id: incrlearn
+name: IncrLearn
+full_name: ICDM Workshop on Incremental and Continual Learning in the Age of Large-Scale AI
+type: workshop
+tier: minor
+areas: [ai, data]
+region: worldwide
+language: english
+frequency: annual
+organizer: Workshop chairs led by the University of Strasbourg and LORIA (France), with IEEE ICDM
+organizer_country: [europe]
+proceedings: IEEE Xplore (ICDM Workshops proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [8]
+  conference_months: [11, 12]
+links:
+  website: https://jc-lamirel.github.io/incrlearn2026/
+notes:
+- Workshop on incremental classification and clustering, concept drift, novelty detection and continual learning, with a 2026 emphasis on LLMs and foundation models
+- Co-located with IEEE ICDM (first in 2020); the 2026 page counts it as the 10th edition, including the earlier IClaNov (ICDM 2013 and 2014) and EvoLearn (CEC 2019) workshops
+- The page lists editions at ICDM 2020 to 2024 and 2026 but none for ICDM 2025, and it is not in the ICDM 2025 workshop list
+- Triple-blind review following the ICDM workshop guidelines
+- Accepted papers appear in the ICDM workshops proceedings in IEEE Xplore; best papers are invited to a journal special issue
+- Half-day afternoon program in 2026 with two invited talks and two paper presentations
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 10th edition, with IEEE ICDM 2026
+  start: 2026-11-12
+  end: 2026-11-12
+  location: Shenyang, China (with IEEE ICDM 2026)
+  url: https://jc-lamirel.github.io/incrlearn2026/
+  deadlines:
+  - kind: submission
+    date: 2026-08-20
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-09-18
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-10-06
+    time: "23:59"
+    tz: AoE
+sources:
+- https://jc-lamirel.github.io/incrlearn2026/
+- https://icdm2026.neu.edu.cn/Workshops/list.htm
+- https://www3.cs.stonybrook.edu/~icdm2025/workshops.html
+- https://portal.core.edu.au/conf-ranks/?search=Continual&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2027 edition not announced yet

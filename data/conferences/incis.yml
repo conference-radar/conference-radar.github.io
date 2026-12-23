@@ -1,0 +1,65 @@
+id: incis
+name: InCIS
+full_name: India Conference on Information Systems
+type: conference
+tier: minor
+areas: [general, data]
+region: south-asia
+language: english
+frequency: annual
+organizer: AIS India Chapter (INAIS), with Department of Management Studies, IIT Madras (2027 host)
+organizer_country: [india]
+proceedings: AIS eLibrary
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [9, 10]
+  conference_months: [3]
+links:
+  website: https://doms.iitm.ac.in/incis2027/
+notes:
+- Information systems research, including digital platforms, AI, data governance and cybersecurity
+- "Earlier editions: IIM Calcutta (first) and IIM Ahmedabad (2026)"
+- Double-blind review; completed papers up to 10 pages, short papers up to 5 pages
+- The AIS eLibrary has a proceedings series for InCIS 2027 under the India chapter
+- Doctoral consortium the day before the 2027 conference, at IIM Bangalore
+- Not the AIS flagship ICIS; not listed in ICORE2026
+editions:
+- year: 2026
+  label: 2nd edition
+  start: 2026-03-05
+  end: 2026-03-07
+  location: Ahmedabad, India (IIM Ahmedabad)
+  url: https://conference.iima.ac.in/incis2026/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-10-15
+  - kind: notification
+    date: 2025-12-22
+- year: 2027
+  label: 3rd edition
+  start: 2027-03-12
+  end: 2027-03-14
+  location: Chennai, India (IIT Madras)
+  url: https://doms.iitm.ac.in/incis2027/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-09-30
+  - kind: notification
+    date: 2026-11-15
+sources:
+- https://doms.iitm.ac.in/incis2027/
+- https://aisel.aisnet.org/incis2027/
+- https://aisel.aisnet.org/inais
+- https://inais.org.in/
+- https://conference.iima.ac.in/incis2026/
+- https://conference.iima.ac.in/incis2026/call-for-submissions/
+- https://portal.core.edu.au/conf-ranks/?search=InCIS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The InCIS 2027 page in the AIS eLibrary has no papers yet, and no page for the 2026 papers was found there
+- The conference site does not describe the proceedings
+- Deadline time and time zone not stated

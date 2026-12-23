@@ -1,0 +1,59 @@
+id: datamfm
+name: DataMFM
+full_name: Workshop on Emerging Directions in Data for Multimodal Foundation Models
+type: workshop
+tier: minor
+areas: [vision, ai, data]
+region: north-america
+language: english
+organizer: Workshop organizers from MIT-IBM Watson AI Lab, Stanford University, Northwestern University, University of Waterloo, Abaka AI and 2077AI Foundation; co-located with CVPR
+organizer_country: [usa, canada]
+proceedings: IEEE Xplore and CVF Open Access (CVPR Workshops)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [6]
+links:
+  website: https://datamfm.github.io/
+notes:
+- CVPR workshop on data for multimodal foundation models (curation, synthetic data, provenance, contamination, benchmark design)
+- Half-day workshop at CVPR 2026 with invited talks, orals, posters and a document parsing and chart understanding challenge
+- Full papers up to 8 pages are archival in the CVPR workshop proceedings; short papers up to 4 pages and accepted CVPR papers are non-archival
+- Double-blind review through OpenReview
+- 10 papers listed in the proceedings track in 2026
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: With CVPR 2026
+  start: 2026-06-03
+  end: 2026-06-03
+  location: Denver, Colorado, USA (with CVPR 2026)
+  url: https://datamfm.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-03-10
+    label: Archival track
+  - kind: notification
+    date: 2026-03-25
+    label: Archival track
+  - kind: camera_ready
+    date: 2026-04-07
+    label: Archival track
+  - kind: submission
+    date: 2026-04-13
+    label: Non-archival track
+  - kind: notification
+    date: 2026-04-21
+    label: Non-archival track
+sources:
+- https://datamfm.github.io/
+- https://openaccess.thecvf.com/CVPR2026_workshops/DataMFM
+- https://openaccess.thecvf.com/CVPR2026_workshops/menu
+- https://portal.core.edu.au/conf-ranks/?search=DataMFM&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Whether a 2027 edition is planned; no earlier edition is mentioned on the official page
+- Deadline time and time zone not stated on the official page

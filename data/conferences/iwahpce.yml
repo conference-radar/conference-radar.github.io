@@ -1,0 +1,63 @@
+id: iwahpce
+name: IWAHPCE
+full_name: "International Workshop on Arm-based HPC: Practice and Experience"
+type: workshop
+tier: minor
+areas: [systems, ai]
+region: asia-pacific
+language: english
+frequency: annual
+organizer: Chairs from RIKEN R-CCS, NVIDIA and Shanghai Jiao Tong University
+organizer_country: [japan, usa, china]
+proceedings: ACM DL (SCA/HPCAsia proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [12, 1]
+  conference_months: [1, 2, 3]
+links:
+  website: https://iwahpce.github.io/
+notes:
+- Workshop on Arm-based supercomputers and servers, covering application porting, SVE vectorization, performance analysis, system software, accelerators and AI
+- Held with HPC Asia from 2022 to 2025 (Kobe, Singapore, Nagoya, Hsinchu), with SCA/HPCAsia 2026 in Osaka and with SupercomputingAsia 2027 in Singapore
+- The 2026 papers are in the ACM Digital Library, in the common workshop proceedings of SCA/HPCAsia 2026
+- The SCA2027 calls accept workshop papers in the conference proceedings and name ACM as the publisher
+- Double-blind, one-pass review with no rebuttal; up to 16 pages in the ACM single-column format
+- Six papers in the 2026 programme
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-01-26
+  end: 2026-01-26
+  location: Osaka, Japan (with SCA/HPCAsia 2026)
+  url: https://iwahpce.github.io/2026/
+- year: 2027
+  start: 2027-03-01
+  end: 2027-03-01
+  location: Singapore (with SupercomputingAsia 2027)
+  url: https://iwahpce.github.io/
+  deadlines:
+  - kind: submission
+    date: 2027-01-03
+    tz: AoE
+    label: Extended from 23 December 2026
+  - kind: notification
+    date: 2027-01-13
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-01-27
+    tz: AoE
+sources:
+- https://iwahpce.github.io/
+- https://iwahpce.github.io/past-editions/
+- https://iwahpce.github.io/2026/
+- https://iwahpce.github.io/2025/
+- https://sca27.sc-asia.org/arm-based-hpc-workshop/
+- https://sca27.sc-asia.org/submit/call-for-workshops/
+- https://sca27.sc-asia.org/submit/call-for-papers/
+- https://portal.core.edu.au/conf-ranks/?search=IWAHPCE&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The workshop page only says that papers are expected in the SCA2027 workshop proceedings
+- 2026 deadlines were not found on the archived page

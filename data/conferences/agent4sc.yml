@@ -1,0 +1,53 @@
+id: agent4sc
+name: AGENT4SC
+full_name: Workshop on Agentic AI for Large-scale Science
+type: workshop
+tier: minor
+areas: [ai, systems]
+region: worldwide
+language: english
+organizer: Argonne National Laboratory and Oak Ridge National Laboratory; workshop of IEEE eScience
+organizer_country: [usa]
+proceedings: IEEE eScience workshop proceedings
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [9, 10]
+links:
+  website: https://agent4sc.github.io
+notes:
+- Half-day workshop of IEEE eScience on AI agents for scientific computing across edge, cloud and HPC
+- New workshop, first held in 2026; the organizers plan to make it a recurring event
+- Full papers up to 8 pages and short papers up to 4 pages without references, in IEEE format
+- At least three peer reviews per paper
+- Accepted papers go into the official eScience workshop proceedings
+- Very short review time (about 10 days in 2026)
+- Not listed in ICORE2026 (IEEE eScience itself is CORE B)
+editions:
+- year: 2026
+  label: 1st AGENT4SC
+  start: 2026-09-28
+  end: 2026-09-28
+  location: Naples, Italy (with IEEE eScience 2026)
+  url: https://agent4sc.github.io
+  deadlines:
+  - kind: submission
+    date: 2026-07-31
+    tz: AoE
+    label: Papers (extended from 2026-07-21)
+  - kind: notification
+    date: 2026-08-10
+  - kind: camera_ready
+    date: 2026-08-14
+sources:
+- https://agent4sc.github.io
+- https://www.escience-conference.org/2026/workshops
+- https://www.escience-conference.org/2026/timetable
+- https://www.escience-conference.org/2026/call-for-papers
+- https://portal.core.edu.au/conf-ranks/?search=AGENT4SC&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The workshop page does not say explicitly that the workshop proceedings are in IEEE Xplore (the main conference proceedings are)
+- No 2027 edition announced yet

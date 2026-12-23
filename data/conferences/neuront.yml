@@ -1,0 +1,61 @@
+id: neuront
+name: NeuroNT
+full_name: International Conference on Neural Networks and Neurotechnologies
+type: conference
+tier: minor
+areas: [ai]
+region: europe
+language: mixed
+frequency: annual
+organizer: IEEE Russia North West Section and Saint Petersburg Electrotechnical University LETI
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4]
+  conference_months: [6]
+links:
+  website: https://neuront.etu.ru/2027/en/
+notes:
+- Small conference on neural networks, AI technologies, hybrid intelligence, neuromorphic computing and AI hardware
+- Held every June in Saint Petersburg, Russia; the 2027 edition is the 8th
+- Russian and English are the official languages
+- Papers up to 4 pages, sent by e-mail after registering for the conference
+- Proceedings are submitted to IEEE Xplore and IEEE makes the final decision; the 2021 to 2026 editions have IEEE DOIs
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 7th NeuroNT
+  start: 2026-06-03
+  end: 2026-06-04
+  location: Saint Petersburg, Russia
+  url: https://neuront.etu.ru/2026/en/
+  status: confirmed
+  deadlines:
+  - kind: other
+    date: 2026-04-01
+    label: Registration of participants
+  - kind: submission
+    date: 2026-04-14
+  - kind: notification
+    date: 2026-05-04
+  - kind: camera_ready
+    date: 2026-05-16
+- year: 2027
+  label: 8th NeuroNT
+  start: 2027-06-03
+  end: 2027-06-04
+  location: Saint Petersburg, Russia
+  url: https://neuront.etu.ru/2027/en/
+  status: confirmed
+sources:
+- https://neuront.etu.ru/2027/en/
+- https://neuront.etu.ru/2026/en/
+- https://neuront.etu.ru/2026/en/for-participants
+- https://neuront.etu.ru/2025/en/
+- https://portal.core.edu.au/conf-ranks/?search=NeuroNT&by=all&source=ICORE2026
+unverified:
+- 2027 paper deadline not announced yet
+last_verified: 2026-12-23

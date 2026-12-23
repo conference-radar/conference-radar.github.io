@@ -1,0 +1,84 @@
+id: aaate
+name: AAATE
+full_name: International Conference of the Association for the Advancement of Assistive Technology in Europe
+type: conference
+tier: minor
+areas: [general]
+region: europe
+language: english
+frequency: biennial
+organizer: Association for the Advancement of Assistive Technology in Europe (AAATE), with Thomas More University of Applied Sciences in 2027
+organizer_country: [europe]
+proceedings: Springer LNCS (full papers); AAATE Short Papers Collection (short papers)
+archival: true
+rank:
+  core: Unranked
+fee: 580 EUR regular, 480 EUR AAATE members, 270 EUR students and persons with disabilities (2027, early bird)
+typical:
+  deadline_months: [1, 2]
+  conference_months: [9]
+links:
+  website: https://aaate2027.eu/
+notes:
+- Conference on assistive technology and accessibility, held every two years (first edition 1990, with an irregular gap in 2019 to 2023); 2027 is the 19th edition
+- Research Strand submissions are extended abstracts of 2 to 3 pages, blind reviewed by at least two members of the scientific committee
+- Authors choose at submission between a full paper (8 to 10 pages, Springer LNCS) and a short paper (2 to 3 pages, published by AAATE itself)
+- A separate Inclusion Forum hosts policy sessions, educational sessions and an innovation area
+- Best papers are invited to a special issue of the journal Technology and Disability
+- "Held around Europe: Bologna 2019, Lecco 2022 (joint ICCHP-AAATE), Paris 2023, Nicosia 2025, Mechelen 2027"
+editions:
+- year: 2025
+  label: 18th AAATE
+  start: 2025-09-10
+  end: 2025-09-12
+  location: Nicosia, Cyprus
+  url: https://aaate2025.eu/
+  deadlines:
+  - kind: submission
+    date: 2025-02-10
+    time: "23:59"
+    tz: CET
+    label: Research Strand extended abstracts (extended from Jan 31)
+  - kind: notification
+    date: 2025-03-31
+- year: 2027
+  label: 19th AAATE
+  start: 2027-09-08
+  end: 2027-09-10
+  location: Mechelen, Belgium
+  url: https://aaate2027.eu/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-31
+    time: "23:59"
+    tz: CET
+    label: Research Strand extended abstracts
+  - kind: notification
+    date: 2027-03-16
+    label: Research Strand
+  - kind: camera_ready
+    date: 2027-05-16
+    time: "23:59"
+    tz: CET
+    label: Research Strand
+  - kind: other
+    date: 2027-05-16
+    time: "23:59"
+    tz: CET
+    label: Inclusion Forum contributions
+sources:
+- https://aaate2027.eu/
+- https://aaate2027.eu/about/important-dates/
+- https://aaate2027.eu/cfp/
+- https://aaate2027.eu/cfp/research-strand/
+- https://aaate2027.eu/about/organisers/
+- https://aaate2027.eu/registration-information/
+- https://aaate2025.eu/
+- https://aaate2025.eu/about/important-dates/
+- https://aaate2025.eu/scientific-publications/
+- https://aaate.net/activities/conferences/
+- https://portal.core.edu.au/conf-ranks/?search=AAATE&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Acceptance rate not found

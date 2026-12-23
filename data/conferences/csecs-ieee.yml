@@ -1,0 +1,58 @@
+id: csecs-ieee
+name: CSECS (IEEE)
+full_name: International Conference on Software Engineering and Computer Science
+type: conference
+tier: minor
+areas: [software, general]
+region: china
+language: english
+organizer: Zhejiang Sci-Tech University (2027 host), sponsored by the IEEE Nanjing Section
+organizer_country: [china]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+fee: 550 USD regular and 520 USD student before January 9, 2027; 600 and 550 USD after (2027)
+typical:
+  deadline_months: [1]
+  conference_months: [3, 4]
+links:
+  website: https://www.csecs.net/
+notes:
+- Software engineering and computer science conference held in China; 2027 is the 9th edition
+- Called CSSE from 2018 to 2022, with ACM proceedings from 2019 to 2022
+- IEEE proceedings since the 2023 edition; no 2024 edition is listed on the site
+- Double-blind review by 2 or 3 reviewers; extra charge for each page over 6
+- Not the same as the EAI CSECS (Computer Science and Education in Computer Science)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: CSECS 2026 (8th)
+  start: 2026-04-17
+  end: 2026-04-19
+  location: Hangzhou, China
+  url: https://www.csecs.net/CSECS%202026.html
+- year: 2027
+  label: CSECS 2027 (9th)
+  start: 2027-04-09
+  end: 2027-04-11
+  location: Hangzhou, China
+  url: https://www.csecs.net/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-10
+  - kind: notification
+    date: 2027-02-10
+  - kind: other
+    date: 2027-03-20
+    label: Paper registration
+sources:
+- https://www.csecs.net/
+- https://www.csecs.net/Registration.html
+- https://www.csecs.net/CSECS%202026.html
+- https://api.crossref.org/works/10.1109/csecs69124.2026.11541588
+- https://portal.core.edu.au/conf-ranks/?search=CSECS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The IEEE conference list entry linked from the site could not be opened to confirm the IEEE sponsorship type

@@ -1,0 +1,67 @@
+id: ccmi
+name: CCMI
+full_name: International Workshop on Cross-Cultural Multimodal Interaction
+type: workshop
+tier: minor
+areas: [ai, vision, nlp]
+region: worldwide
+language: english
+frequency: annual
+organizer: Researchers from Kyoto University, JAIST, Seikei University, CUHK-Shenzhen and A*STAR
+organizer_country: [japan]
+proceedings: ACM DL (ICMI adjunct proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [10]
+links:
+  website: https://sites.google.com/view/ccmi2026/home
+notes:
+- Workshop at ACM ICMI on how language and culture shape gestures, facial expressions, turn-taking and other nonverbal behavior
+- Held with ICMI since 2025 (Canberra 2025, Naples 2026)
+- Long papers up to 8 pages and short papers up to 4 pages without references, double-blind review
+- "Small half-day event: 6 papers accepted in 2026 (3 long, 3 short), plus an invited talk and group discussion"
+- The 2026 themes were multi-site data collection and evaluating multimodal language models in cultural contexts
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st edition
+  start: 2025-10-13
+  end: 2025-10-13
+  location: Canberra, Australia (with ICMI 2025)
+  url: https://sites.google.com/view/ccmi2025/home
+  deadlines:
+  - kind: submission
+    date: 2025-07-12
+    label: Papers (extended from 2025-07-07)
+  - kind: notification
+    date: 2025-08-07
+  - kind: camera_ready
+    date: 2025-08-24
+- year: 2026
+  label: 2nd edition
+  start: 2026-10-09
+  end: 2026-10-09
+  location: Naples, Italy (with ICMI 2026)
+  url: https://sites.google.com/view/ccmi2026/home
+  deadlines:
+  - kind: submission
+    date: 2026-07-12
+    label: Papers (extended)
+  - kind: notification
+    date: 2026-07-24
+  - kind: camera_ready
+    date: 2026-07-31
+sources:
+- https://sites.google.com/view/ccmi2026/home
+- https://sites.google.com/view/ccmi2025/home
+- https://icmi.acm.org/2026/call-for-workshops/
+- https://portal.core.edu.au/conf-ranks/?search=CCMI&by=all&source=ICORE2026
+unverified:
+- Adjunct proceedings are stated in the ICMI 2026 call for workshops, not on the workshop page; the 2026 volume was not opened in the ACM DL
+- Deadline time and time zone not stated
+- The 2025 dates were marked tentative on the workshop page
+- No 2027 edition announced yet
+last_verified: 2026-12-23

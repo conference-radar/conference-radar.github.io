@@ -1,0 +1,78 @@
+id: pods4h
+name: PODS4H
+full_name: International Workshop on Process-Oriented Data Science for Healthcare
+type: workshop
+tier: minor
+areas: [data, ai]
+region: europe
+language: english
+frequency: annual
+organizer: Process-Oriented Data Science for Healthcare Alliance (chapter of the IEEE Task Force on Process Mining), held with ICPM
+organizer_country: [international]
+proceedings: Springer LNBIP (post-workshop proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [11]
+  conference_months: [2]
+links:
+  website: https://www.pods4h.com/
+notes:
+- Workshop on process mining and process-centric data analysis for healthcare
+- Held since 2018; with the BPM conference in 2018 and 2019 and with ICPM since 2020
+- Mostly in Europe (Padua 2020 online, Eindhoven 2021, Bolzano 2022, Rome 2023, Copenhagen 2024), Montevideo 2025
+- No 2026 edition, because ICPM moved from October to February
+- Full papers up to 12 pages, as research papers or case studies, in a Springer LNBIP post-workshop volume
+- Abstracts up to 250 words lead to a poster and are not part of the proceedings
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 8th edition
+  start: 2025-10-20
+  end: 2025-10-20
+  location: Montevideo, Uruguay (with ICPM 2025)
+  url: https://www.pods4h.com/pods4h-workshop/prior-editions
+- year: 2027
+  label: 9th edition
+  start: 2027-02-08
+  end: 2027-02-08
+  location: Rende, Italy (with ICPM 2027)
+  url: https://www.pods4h.com/pods4h-workshop/2027
+  deadlines:
+  - kind: abstract
+    date: 2026-11-15
+    tz: AoE
+    label: Full papers (extended from 2026-11-11)
+  - kind: submission
+    date: 2026-11-22
+    tz: AoE
+    label: Full papers (extended from 2026-11-18)
+  - kind: notification
+    date: 2026-12-21
+    tz: AoE
+    label: Full papers
+  - kind: submission
+    date: 2027-01-06
+    tz: AoE
+    label: Abstracts and posters (non-archival)
+  - kind: notification
+    date: 2027-01-13
+    tz: AoE
+    label: Abstracts and posters (at the latest)
+  - kind: camera_ready
+    date: 2027-01-21
+    tz: AoE
+    label: Pre-workshop version
+  - kind: camera_ready
+    date: 2027-02-22
+    tz: AoE
+    label: Post-workshop version
+sources:
+- https://www.pods4h.com/pods4h-workshop/2027
+- https://www.pods4h.com/pods4h-workshop/prior-editions
+- https://icpmconference.org/2027/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=PODS4H&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2025 deadlines are not shown on the prior editions page

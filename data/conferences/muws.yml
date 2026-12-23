@@ -1,0 +1,57 @@
+id: muws
+name: MUWS
+full_name: International Workshop on Multimodal Human Understanding for the Web and Social Media
+type: workshop
+tier: minor
+areas: [ai, vision, nlp, data]
+region: worldwide
+language: english
+frequency: annual
+organizer: MUWS organizing committee (University of Potsdam, TIB Hannover, Hiroshima City University, Nagoya University, TU Berlin); co-located with ACM Multimedia
+organizer_country: [europe, japan]
+proceedings: ACM DL
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [10, 11]
+links:
+  website: https://muws-workshop.github.io/
+notes:
+- Workshop on multimodal analysis of web and social media content (sentiment, hate speech, misinformation, news framing, cultural bias)
+- The host conference has changed over the years (The Web Conference 2022, CIKM 2023, ICMR 2024, ACM Multimedia 2025 and 2026)
+- Long papers of 8 pages and short papers of 2 to 4 pages, references not counted, ACM format
+- Double-blind review by at least three reviewers, submitted through OpenReview
+- ACM Multimedia 2026 publishes the papers of all its workshops in the ACM Digital Library
+- All deadlines are AoE
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 5th edition, with ACM Multimedia 2026
+  start: 2026-11-10
+  end: 2026-11-10
+  location: Rio de Janeiro, Brazil
+  url: https://muws-workshop.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-07-20
+    tz: AoE
+    label: Papers (extended from Jul 16)
+  - kind: notification
+    date: 2026-08-06
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-08-20
+    tz: AoE
+sources:
+- https://muws-workshop.github.io/
+- https://muws-workshop.github.io/submission/
+- https://muws-workshop.github.io/program/
+- https://muws-workshop.github.io/organization/
+- https://muws-workshop.github.io/previous/
+- https://2026.acmmm.org/site/call-workshops.html
+- https://portal.core.edu.au/conf-ranks/?search=MUWS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No 2027 edition announced yet

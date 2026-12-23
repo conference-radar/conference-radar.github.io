@@ -1,0 +1,53 @@
+id: icaigc
+name: ICAIGC
+full_name: International Conference on Artificial Intelligence and Green Computing
+type: conference
+tier: minor
+areas: [ai, networking, communications, general]
+region: africa
+language: english
+frequency: biennial
+organizer: National School of Applied Sciences (ENSA) of Kenitra with Sultan Moulay Slimane University, Morocco
+organizer_country: [other]
+proceedings: Springer LNNS
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [12]
+  conference_months: [3, 4, 5]
+links:
+  website: https://icaigc.com/
+notes:
+- Moroccan university conference; 3rd edition in 2027, previous editions in 2023 and 2025 in Beni Mellal
+- All accepted and presented papers are published in Springer Lecture Notes in Networks and Systems (LNNS)
+- Earlier proceedings are LNNS volumes 806 (2023) and 1589 (2025)
+- Double-blind review, submission through Microsoft CMT
+- Tracks cover multimedia, distributed computing and networking, green computing, telecommunications, quantum algorithms and data science
+- The 2027 deadline was extended twice, from Oct 31 to Nov 30 and then to Dec 31, 2026
+editions:
+- year: 2025
+  start: 2025-05-14
+  end: 2025-05-16
+  location: Beni Mellal, Morocco
+  url: https://link.springer.com/book/10.1007/978-3-032-02312-4
+- year: 2027
+  start: 2027-04-21
+  end: 2027-04-22
+  location: Kenitra, Morocco (ENSA Kenitra)
+  url: https://icaigc.com/
+  deadlines:
+  - kind: submission
+    date: 2026-12-31
+    label: Full paper (extended from 2026-11-30)
+  - kind: notification
+    date: 2027-01-31
+  - kind: camera_ready
+    date: 2027-02-21
+sources:
+- https://icaigc.com/
+- https://icaigc.com/wp-content/uploads/CALL-FOR-PAPERS-Extended-2.pdf
+- https://link.springer.com/book/10.1007/978-3-031-46584-0
+- https://link.springer.com/book/10.1007/978-3-032-02312-4
+- https://portal.core.edu.au/conf-ranks/?search=ICAIGC&by=all&source=ICORE2026
+last_verified: 2026-12-23

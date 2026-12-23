@@ -1,0 +1,65 @@
+id: prigm
+name: PriGM
+full_name: Workshop on Principles of Generative Modeling
+type: workshop
+tier: minor
+areas: [ai]
+region: europe
+language: english
+organizer: Workshop organizers from ENS and CNRS, Bocconi University, KTH and Nordita, Harvard Kempner Institute, Google DeepMind and Simplex; co-located with EurIPS (2025) and NeurIPS (2026)
+organizer_country: [europe, usa]
+proceedings: None (non-archival)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [9, 10]
+  conference_months: [12]
+links:
+  website: https://sites.google.com/view/prigmneurips2026/home
+notes:
+- Theory-oriented workshop on how generative models learn, generalize and compute at inference time
+- First held at EurIPS 2025 in Copenhagen, then at NeurIPS 2026 in Paris
+- Non-archival, no official proceedings; papers under review elsewhere are welcome
+- Papers of up to 4 single-column pages plus references and appendices, double-blind review on OpenReview
+- In-person posters, with a few papers chosen for 15-minute talks
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st edition, with EurIPS 2025
+  start: 2025-12-07
+  end: 2025-12-07
+  location: Copenhagen, Denmark (with EurIPS 2025, Bella Center)
+  url: https://sites.google.com/view/prigm-eurips-2025/home
+  deadlines:
+  - kind: submission
+    date: 2025-10-17
+    tz: AoE
+  - kind: notification
+    date: 2025-10-31
+    tz: AoE
+- year: 2026
+  label: 2nd edition, with NeurIPS 2026
+  start: 2026-12-12
+  end: 2026-12-12
+  location: Paris, France (with NeurIPS 2026, Palais des Congres)
+  url: https://sites.google.com/view/prigmneurips2026/home
+  deadlines:
+  - kind: submission
+    date: 2026-09-09
+    tz: AoE
+    label: Extended from 2026-09-05
+  - kind: notification
+    date: 2026-09-29
+    tz: AoE
+sources:
+- https://sites.google.com/view/prigmneurips2026/home
+- https://sites.google.com/view/prigmneurips2026/call-for-papers
+- https://sites.google.com/view/prigmneurips2026/organizing-committee
+- https://neurips.cc/virtual/2026/workshop/137635
+- https://sites.google.com/view/prigm-eurips-2025/home
+- https://sites.google.com/view/prigm-eurips-2025/call-for-papers
+- https://portal.core.edu.au/conf-ranks/?search=PRIGM&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- A 2027 edition is not announced yet

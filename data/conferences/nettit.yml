@@ -1,0 +1,81 @@
+id: nettit
+name: NeTTIT
+full_name: International Conference on New Trends in Translation and Interpreting Technology
+type: conference
+tier: minor
+areas: [nlp]
+region: europe
+language: english
+frequency: biennial
+organizer: Bulgarian Association for Computational Linguistics, Croatian Language Technologies Society, University of Zagreb and HR-CLARIN
+organizer_country: [europe]
+proceedings: Open-access e-proceedings with ISBN and DOI (ACL Bulgaria website)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4]
+  conference_months: [6, 7]
+links:
+  website: https://nettt-conference.com/2026/
+notes:
+- Conference on machine translation, NLP and technology for translators and interpreters, for both academia and industry
+- Called NeTTT (New Trends in Translation and Technology) in 2022 (Rhodes) and 2024 (Varna)
+- Every two years so far; the 2028 edition is planned for Corfu, Greece
+- Long papers up to 8 pages, short papers up to 4, user papers 2 to 4, in the ACL format
+- Not anonymous; each submission is reviewed by three programme committee members
+- The organizers say they will seek inclusion of the 2026 proceedings in the ACL Anthology
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 2nd edition, as NeTTT
+  start: 2024-07-03
+  end: 2024-07-06
+  location: Varna, Bulgaria
+  url: https://nettt-conference.com/2024/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2024-04-30
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2024-06-05
+  - kind: camera_ready
+    date: 2024-06-20
+    time: "23:59"
+    tz: AoE
+- year: 2026
+  label: 3rd edition
+  start: 2026-06-24
+  end: 2026-06-27
+  location: Dubrovnik, Croatia
+  url: https://nettt-conference.com/2026/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-04-27
+    label: Extended deadline
+  - kind: notification
+    date: 2026-05-20
+  - kind: camera_ready
+    date: 2026-06-05
+- year: 2028
+  start: 2028-06-21
+  end: 2028-06-23
+  location: Corfu, Greece
+  url: https://nettt-conference.com/2026/
+  status: tentative
+sources:
+- https://nettt-conference.com/2026/
+- https://nettt-conference.com/2026/important-dates/
+- https://nettt-conference.com/2026/submissions-and-publication/
+- https://nettt-conference.com/2024/
+- https://nettt-conference.com/2024/important-dates/
+- https://nettt-conference.com/2024/27278-2/
+- https://nettt-conference.com/2022/
+- https://portal.core.edu.au/conf-ranks/?search=NeTTIT&by=all&source=ICORE2026
+unverified:
+- Whether the 2026 proceedings entered the ACL Anthology
+- 2028 dates are provisional and no deadline is announced yet
+last_verified: 2026-12-23

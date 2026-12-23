@@ -1,0 +1,81 @@
+id: eivn
+name: EIVN
+full_name: International Workshop on Edge Intelligence and Vehicular Networks
+type: workshop
+tier: minor
+areas: [networking, communications, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Workshop chairs from Beijing University of Technology and the University of Central Oklahoma; workshop of IEEE MASS
+organizer_country: [china, usa]
+proceedings: IEEE Xplore (IEEE MASS proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7, 8]
+  conference_months: [10]
+links:
+  website: https://ieee-mass-eivn.github.io/EIVN2026/index.html
+notes:
+- Workshop on vehicular networks, V2X communication, edge intelligence and autonomous vehicles
+- Held with IEEE MASS; 2026 was the 3rd edition
+- Papers up to 6 pages in IEEE two-column format, submitted through EDAS
+- Single-blind review, following the common IEEE MASS workshop rules
+- Accepted papers appear in the IEEE MASS proceedings published by IEEE
+- Not listed in ICORE2026 (IEEE MASS itself is CORE B)
+editions:
+- year: 2025
+  label: 2nd edition
+  start: 2025-10-06
+  end: 2025-10-08
+  location: Chicago, USA (with IEEE MASS 2025)
+  url: https://ieee-mass-eivn.github.io/EIVN2025/index.html
+  deadlines:
+  - kind: submission
+    date: 2025-07-22
+    time: "23:59"
+    tz: EST
+    label: Extended from 2025-06-30
+  - kind: notification
+    date: 2025-08-07
+    time: "23:59"
+    tz: EST
+  - kind: camera_ready
+    date: 2025-08-15
+    time: "23:59"
+    tz: EST
+- year: 2026
+  label: 3rd edition
+  start: 2026-10-21
+  end: 2026-10-23
+  location: The Hong Kong Polytechnic University, Hong Kong SAR, China (with IEEE MASS 2026)
+  url: https://ieee-mass-eivn.github.io/EIVN2026/index.html
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-08-31
+    label: Extended from 2026-07-31
+  - kind: notification
+    date: 2026-09-20
+    label: MASS-wide date, moved from 2026-08-15
+  - kind: camera_ready
+    date: 2026-09-20
+    label: MASS-wide date, moved from 2026-08-31
+sources:
+- https://ieee-mass-eivn.github.io/EIVN2026/index.html
+- https://ieee-mass-eivn.github.io/EIVN2026/dates.html
+- https://ieee-mass-eivn.github.io/EIVN2026/submission.html
+- https://ieee-mass-eivn.github.io/EIVN2026/committees.html
+- https://ieee-mass-eivn.github.io/EIVN2025/index.html
+- https://ieee-mass-eivn.github.io/EIVN2025/dates.html
+- https://mass-conf.github.io/2026/listofworkshops.html
+- https://mass-conf.github.io/2026/callforworkshopproposals.html
+- https://mass-conf.github.io/2026/callforpapers.html
+- https://portal.core.edu.au/conf-ranks/?search=EIVN&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The EIVN page lists the 2026 notification and camera-ready dates as to be confirmed; the dates here are the IEEE MASS dates for all workshops
+- The day of the workshop within IEEE MASS 2026 (October 21 to 23) is not stated
+- No 2027 edition announced yet
