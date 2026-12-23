@@ -371,7 +371,7 @@ def llms_txt(meta: dict, base: str, areas: list[str], summaries: list[dict], fil
         "",
         f"> Deadlines, notification dates, CORE ({meta.get('core_edition')}) and CCF ({meta.get('ccf_edition')}) "
         f"ranks for {len(summaries)} security, AI, networking and general EECS conferences. Curated by Claude, "
-        "governed by Jongmin Lee, rebuilt every week (Friday~Saturday). Static files, no key, no rate limit, CORS open "
+        "governed by Jongmin Lee, rebuilt every week (usually Friday~Saturday). Static files, no key, no rate limit, CORS open "
         "(GitHub Pages).",
         "",
         f"Data built {meta['generated_at']}. Dates marked estimated are projected from the previous edition (never for venues marked paused or irregular); "
