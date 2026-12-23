@@ -1,0 +1,68 @@
+id: basarim
+name: BASARIM
+full_name: National High Performance Computing Conference (Turkey)
+name_local: Ulusal Yüksek Başarımlı Hesaplama Konferansı (BAŞARIM)
+type: conference
+tier: domestic
+areas: [systems, ai]
+region: middle-east
+language: mixed
+frequency: biennial
+organizer: TUBITAK ULAKBIM, Istanbul Technical University (UHeM), Middle East Technical University and Sabanci University
+organizer_country: [other]
+proceedings: BASARIM conference proceedings book (electronic)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [8]
+  conference_months: [5, 10]
+links:
+  website: https://indico.truba.gov.tr/event/237/
+notes:
+- National conference on high performance computing in Turkey, also covering AI, data science and quantum computing
+- Full papers of up to 8 pages in IEEE format, refereed by the evaluation committee
+- Turkish is the recommended language; English papers are accepted
+- Accepted papers appear electronically in the conference's own proceedings book
+- Extended versions of the best papers are invited to a special issue of Wiley Concurrency and Computation, Practice and Experience
+- Posters need only a 2-page extended abstract
+- Recent editions in 2020, 2022, 2024 and 2026
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 8th edition
+  start: 2024-05-15
+  end: 2024-05-17
+  location: Middle East Technical University, Ankara, Turkey
+  url: https://indico.truba.gov.tr/event/140/
+- year: 2026
+  label: 9th edition
+  start: 2026-10-14
+  end: 2026-10-16
+  location: ITU Suleyman Demirel Cultural Center, Istanbul, Turkey
+  url: https://indico.truba.gov.tr/event/237/
+  deadlines:
+  - kind: submission
+    date: 2026-08-28
+    label: Papers
+  - kind: submission
+    date: 2026-09-17
+    label: Posters
+  - kind: notification
+    date: 2026-09-21
+    label: Papers
+  - kind: notification
+    date: 2026-09-25
+    label: Posters
+sources:
+- https://indico.truba.gov.tr/event/237/
+- https://indico.truba.gov.tr/event/237/page/60-oenemli-tarihler
+- https://indico.truba.gov.tr/event/237/page/55-bildiriler-ve-posterler
+- https://indico.truba.gov.tr/event/140/
+- https://portal.core.edu.au/conf-ranks/?search=BASARIM&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Marked non-archival because no ISBN or digital library was found for the proceedings book
+- Deadline time and time zone not stated
+- The series site basarim.org.tr returned a server error when checked
+- Region set to middle-east for Turkey, as for other Turkish venues

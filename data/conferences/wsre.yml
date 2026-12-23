@@ -1,0 +1,68 @@
+id: wsre
+name: WSRE
+full_name: Workshop Software-Reengineering und -Evolution
+type: workshop
+tier: domestic
+areas: [software]
+region: europe
+language: mixed
+frequency: annual
+organizer: GI Fachgruppe Software-Reengineering (SRE)
+organizer_country: [europe]
+proceedings: Softwaretechnik-Trends (GI)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [5]
+links:
+  website: https://fg-sre.gi.de/veranstaltung/29-workshop-software-reengineering-evolution
+notes:
+- German-speaking forum on software reengineering, maintenance and evolution, for research and industry; held since 1999
+- Traditionally held at Physikzentrum Bad Honnef near Bonn, where participants also stay
+- Extended abstracts of at most 2 pages in German or English; tool demos are also accepted
+- The workshop volume appears in the GI periodical Softwaretechnik-Trends; the 2026 proceedings are also free online
+- Best Student Paper Award for bachelor, master and student projects, with a separate call and travel support for finalists
+- Run as a low-cost workshop
+editions:
+- year: 2026
+  start: 2026-05-06
+  end: 2026-05-08
+  location: Bad Honnef, Germany
+  url: https://fg-sre.gi.de/veranstaltung/28-workshop-software-reengineering-evolution
+  deadlines:
+  - kind: submission
+    date: 2026-03-10
+    label: Extended abstracts
+  - kind: notification
+    date: 2026-04-10
+  - kind: camera_ready
+    date: 2026-04-27
+- year: 2027
+  start: 2027-05-19
+  end: 2027-05-21
+  location: Bad Honnef, Germany
+  url: https://fg-sre.gi.de/veranstaltung/29-workshop-software-reengineering-evolution
+  deadlines:
+  - kind: other
+    date: 2027-01-28
+    label: Student paper award, round 1
+  - kind: submission
+    date: 2027-03-12
+    label: Extended abstracts
+  - kind: other
+    date: 2027-03-18
+    label: Student paper award, round 2
+  - kind: notification
+    date: 2027-04-12
+  - kind: camera_ready
+    date: 2027-05-03
+sources:
+- https://fg-sre.gi.de/veranstaltung/29-workshop-software-reengineering-evolution
+- https://fg-sre.gi.de/aktivitaeten/call-for-student-papers/2027
+- https://fg-sre.gi.de/veranstaltung/28-workshop-software-reengineering-evolution
+- https://portal.core.edu.au/conf-ranks/?search=WSRE&by=all&source=ICORE2026
+unverified:
+- How contributions are reviewed is not described on the call page
+last_verified: 2026-12-23

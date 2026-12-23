@@ -1,0 +1,54 @@
+id: ieit
+name: IEIT
+full_name: International Conference on Electrical and Information Technology
+type: conference
+tier: minor
+areas: [general, ai, communications]
+region: southeast-asia
+language: english
+frequency: annual
+organizer: Politeknik Negeri Malang (Polinema)
+organizer_country: [indonesia]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+fee: 300 USD onsite or 250 USD online (2026, international non-IEEE member, early)
+typical:
+  deadline_months: [8]
+  conference_months: [10]
+links:
+  website: https://ieit.polinema.ac.id/
+notes:
+- Small broad electrical engineering and computing conference run by a state polytechnic in Malang, Indonesia
+- Topics include power electronics, renewable energy, computer networks, AI, IoT and image processing
+- Accepted and presented papers are submitted for inclusion in IEEE Xplore; the site links the 2021 to 2024 proceedings there
+- The site calls it annual, but the 5th edition is in 2026 and no 2025 proceedings are linked
+- One-day hybrid event in 2026; submission through EDAS
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 5th edition
+  start: 2026-10-15
+  end: 2026-10-15
+  location: Malang, Indonesia (hybrid)
+  url: https://ieit.polinema.ac.id/
+  deadlines:
+  - kind: submission
+    date: 2026-08-15
+    label: Full papers
+  - kind: notification
+    date: 2026-09-15
+  - kind: camera_ready
+    date: 2026-10-01
+sources:
+- https://ieit.polinema.ac.id/
+- https://ieit.polinema.ac.id/event-schedule/
+- https://ieit.polinema.ac.id/registration/
+- https://ieit.polinema.ac.id/topics/
+- https://portal.core.edu.au/conf-ranks/?search=IEIT&by=all&source=ICORE2026
+unverified:
+- One paragraph on the home page says October 10, 2026; the header, the date list and the event schedule all say October 15
+- Deadline time zone not stated
+- Whether a 2025 edition took place
+last_verified: 2026-12-23

@@ -1,0 +1,66 @@
+id: iwsbp
+name: IWSBP
+full_name: International Workshop on Boolean Problems
+type: workshop
+tier: minor
+areas: [general, systems]
+region: europe
+language: english
+frequency: biennial
+organizer: University of Bremen, Group of Computer Architecture (AGRA)
+organizer_country: [europe]
+proceedings: None (participants only); or IEEE Embedded Systems Letters for papers accepted in the journal track
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6]
+  conference_months: [9]
+links:
+  website: https://www.informatik.uni-bremen.de/iwsbp/
+notes:
+- Small workshop on Boolean logic and algebra with applications in verification, digital circuit design and quantum or reversible logic
+- Held every two years since 1994, by TU Bergakademie Freiberg until 2016 and by the University of Bremen since 2018
+- "Two tracks in 2026: 4-page papers reviewed and published by the journal IEEE Embedded Systems Letters, or up to 16 pages in LNCS format"
+- LNCS-format papers appear only in an informal handout for participants, so that track is non-archival
+- All papers must be presented in person
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 16th edition
+  start: 2024-09-19
+  end: 2024-09-20
+  location: Bremen, Germany
+  url: https://www.informatik.uni-bremen.de/iwsbp/2024/
+  deadlines:
+  - kind: submission
+    date: 2024-06-16
+    label: Extended
+  - kind: notification
+    date: 2024-07-14
+  - kind: camera_ready
+    date: 2024-08-11
+- year: 2026
+  label: 17th edition
+  start: 2026-09-17
+  end: 2026-09-18
+  location: Bremen, Germany
+  url: https://www.informatik.uni-bremen.de/iwsbp/
+  deadlines:
+  - kind: submission
+    date: 2026-06-30
+    label: Extended from 2026-06-16
+  - kind: notification
+    date: 2026-07-30
+  - kind: camera_ready
+    date: 2026-08-11
+sources:
+- https://www.informatik.uni-bremen.de/iwsbp/
+- https://www.informatik.uni-bremen.de/iwsbp/submissiondetails.php
+- https://www.informatik.uni-bremen.de/iwsbp/preved.php
+- https://www.informatik.uni-bremen.de/iwsbp/2024/
+- https://ieee-ceda.org/files/ieeeceda/2026-03/cfp-international-workshop-on-boolean-problems-iwsbp-2026.pdf
+- https://portal.core.edu.au/conf-ranks/?search=Boolean+Problems&by=all&source=ICORE2026
+unverified:
+- Deadline time zone not stated
+last_verified: 2026-12-23

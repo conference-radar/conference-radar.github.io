@@ -1,0 +1,62 @@
+id: icosci
+name: ICoSCI
+full_name: International Conference on Cognitive Systems and Computer Interaction
+type: conference
+tier: minor
+areas: [ai, data, general]
+region: online
+language: english
+frequency: biennial
+organizer: Faculty of Computer and Mathematical Sciences, Universiti Teknologi MARA Terengganu Branch; technical co-sponsor IEEE SMC Society Malaysia Chapter
+organizer_country: [malaysia]
+proceedings: IEEE Xplore
+archival: true
+indexing: [Scopus]
+rank:
+  core: Unranked
+fee: 280 USD (IEEE member author), 330 USD (non-member), 250 USD (student IEEE member) (2028)
+typical:
+  deadline_months: [7]
+  conference_months: [1]
+links:
+  website: https://icosci.com/2028/
+notes:
+- Cognitive computing, human-computer interaction and information systems
+- Fully virtual, every two years; the first edition ran in January 2026
+- The 2026 proceedings are in IEEE Xplore; publication of the 2028 papers there is pending IEEE approval
+- Double-blind review; papers up to 6 pages in IEEE two-column format
+editions:
+- year: 2026
+  label: 1st edition
+  start: 2026-01-15
+  end: 2026-01-16
+  location: Online
+  url: https://icosci.com/2028/past-icosci.html
+- year: 2028
+  label: 2nd edition
+  start: 2028-01-11
+  end: 2028-01-12
+  location: Online
+  url: https://icosci.com/2028/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-07-01
+    time: "23:59"
+    tz: UTC+8
+  - kind: notification
+    date: 2027-08-15
+  - kind: camera_ready
+    date: 2027-10-30
+    time: "23:59"
+    tz: UTC+8
+sources:
+- https://icosci.com/2028/
+- https://icosci.com/2028/important-date.html
+- https://icosci.com/2028/submission.html
+- https://icosci.com/2028/fee.html
+- https://icosci.com/2028/past-icosci.html
+- https://portal.core.edu.au/conf-ranks/?search=ICoSCI&by=all&source=ICORE2026
+unverified:
+- IEEE approval of the 2028 proceedings was still pending when checked
+last_verified: 2026-12-23

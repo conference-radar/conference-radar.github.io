@@ -1,0 +1,66 @@
+id: compdes
+name: COMPDES
+full_name: Congreso Iberoamericano de Computación para el Desarrollo (Ibero-American Conference on Computing for Development)
+type: conference
+tier: minor
+areas: [general]
+region: latin-america
+language: mixed
+frequency: annual
+organizer: Red COMPDES (network of public universities in Central America and Spain) with a member university as host
+organizer_country: [other, europe]
+proceedings: COMPDES conference proceedings (submitted for inclusion in IEEE Xplore for the first time in 2027)
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3, 6]
+  conference_months: [7]
+links:
+  website: https://www.compdes.org/
+notes:
+- Annual conference of the COMPDES network, held since 2008 at member universities in Central America; the 2027 edition is the 20th
+- Members are public universities in Costa Rica, El Salvador, Guatemala, Honduras, Nicaragua and Spain (University of Alcalá)
+- Technical papers of 6 to 8 pages in IEEE conference format, in Spanish or English; there is also a poster track
+- Double-blind peer review
+- Accepted papers appear in the conference proceedings; for 2027 they are also submitted to IEEE Xplore, which the site says is not guaranteed
+- Authors of accepted papers must present in person
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 19th
+  start: 2026-07-22
+  end: 2026-07-24
+  location: University of El Salvador, San Salvador, El Salvador
+  url: https://www.compdes.org/compdes2026/index.html
+  deadlines:
+  - kind: submission
+    date: 2026-06-30
+    label: Extended
+- year: 2027
+  label: 20th
+  start: 2027-07-21
+  end: 2027-07-23
+  location: Instituto Tecnológico de Costa Rica, San Carlos campus, Santa Clara, Costa Rica
+  url: https://www.compdes.org/compdes2027/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-03-31
+    label: Technical papers and posters
+  - kind: notification
+    date: 2027-05-03
+  - kind: camera_ready
+    date: 2027-05-30
+sources:
+- https://compdes.org/
+- https://www.compdes.org/compdes2027/en/
+- https://www.compdes.org/compdes2027/cronograma
+- https://www.compdes.org/compdes2027/llamado-contribuciones
+- https://www.compdes.org/compdes2027/organizacion
+- https://www.compdes.org/compdes2026/index.html
+- https://www.compdes.org/compdes2026/pages/agenda.html
+- https://portal.core.edu.au/conf-ranks/?search=COMPDES&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Inclusion of the 2027 papers in IEEE Xplore depends on IEEE and is not guaranteed
+- Time and time zone of the deadlines are not stated

@@ -1,0 +1,60 @@
+id: paain
+name: PAAIn
+full_name: Workshop on Pain Assessment and Affective Intelligence
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+organizer: Researchers from University College London, University of Canberra, University of Sussex, University of Oxford and University of New South Wales, co-located with ACII
+organizer_country: [europe, australia]
+proceedings: ACII Companion Proceedings
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6]
+  conference_months: [9]
+links:
+  website: https://sites.google.com/view/paainworkshop/home
+notes:
+- Workshop at ACII 2026 on AI methods for objective pain assessment from physiological, behavioral and movement signals
+- Hosts the AI4Pain 2026 challenge, with one track on physiological signals and one on body movement
+- Double-blind review, ACII author guidelines, submission through EasyChair
+- ACII 2026 states that papers accepted by its workshops are published in the companion proceedings of the conference
+- Different from the AAP workshop on automated assessment of pain, which is usually held with ACM ICMI
+- Not listed in ICORE2026 (the host ACII is ranked B)
+editions:
+- year: 2026
+  label: With ACII 2026
+  start: 2026-09-07
+  end: 2026-09-07
+  location: Puebla, Mexico
+  url: https://sites.google.com/view/paainworkshop/home
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-06-13
+    tz: AoE
+    label: Papers (extended from 2026-05-30)
+  - kind: notification
+    date: 2026-07-07
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-07-20
+    tz: AoE
+sources:
+- https://sites.google.com/view/paainworkshop/home
+- https://sites.google.com/view/paainworkshop/submission
+- https://sites.google.com/view/paainworkshop/programme
+- https://sites.google.com/view/paainworkshop/organising-team
+- https://sites.google.com/view/ai4pain2026/home
+- https://acii-conf.net/2026/index.php/call-for-workshops/
+- https://acii-conf.net/2026/index.php/workshops/
+- https://acii-conf.net/2026/index.php/submission-guidelines/
+- https://portal.core.edu.au/conf-ranks/?search=PAAIn&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The publisher of the ACII 2026 Companion Proceedings is not named directly; the ACII submission guidelines, which also cover workshop papers, say the conference proceedings go to IEEE Xplore
+- No earlier edition under this name found; the AI4Pain challenge itself is in its third edition
+- Next edition not announced yet

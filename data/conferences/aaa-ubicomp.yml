@@ -1,0 +1,58 @@
+id: aaa-ubicomp
+name: AAA (UbiComp)
+full_name: Assistive Agents for All Workshop
+type: workshop
+tier: minor
+areas: [ai, general]
+region: worldwide
+language: english
+organizer: Hunan University and Karlsruhe Institute of Technology, at ACM UbiComp/ISWC
+organizer_country: [china, europe]
+proceedings: ACM DL (UbiComp proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [10]
+links:
+  website: https://insailab.org/ubicomp2026-aaa-workshop/
+notes:
+- Workshop at UbiComp/ISWC on AI agents that assist people in everyday life, including accessibility, wearables, robotics and healthcare
+- Short papers of up to 4 pages and full papers of up to 6 pages in ACM format, excluding references and appendix
+- Anonymous submission on OpenReview with at least two independent reviewers
+- Accepted papers are archived in the ACM Digital Library as part of the UbiComp proceedings; authors can ask to opt out
+- All accepted papers are shown as posters and the top three also get a talk
+- The 2026 edition is half a day, 14:00 to 17:30
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: With UbiComp/ISWC 2026
+  start: 2026-10-11
+  end: 2026-10-11
+  location: Shanghai, China (with UbiComp/ISWC 2026)
+  url: https://insailab.org/ubicomp2026-aaa-workshop/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-07-25
+    tz: AoE
+    label: Extended from 2026-07-18
+  - kind: submission
+    date: 2026-07-30
+    tz: AoE
+    label: Full paper (extended from 2026-07-23)
+  - kind: notification
+    date: 2026-08-13
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-08-20
+    tz: AoE
+sources:
+- https://insailab.org/ubicomp2026-aaa-workshop/
+- https://www.ubicomp.org/ubicomp-iswc-2026/workshops-and-tutorials-2026/
+- https://portal.core.edu.au/conf-ranks/?search=AAA&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The workshop page gives October 11 in its schedule, October 11/12 in its header and October 10-11 in its date list; the schedule date is used here
+- Only the 2026 edition was found; frequency and next edition not announced

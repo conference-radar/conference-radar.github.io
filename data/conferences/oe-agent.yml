@@ -1,0 +1,52 @@
+id: oe-agent
+name: OE-Agent
+full_name: Workshop on Open and Efficient Agentic AI for Resource-Constrained Environments
+type: workshop
+tier: minor
+areas: [ai, nlp]
+region: asia-pacific
+language: english
+organizer: Workshop organizers from Deakin University (A2I2), University of Manchester and Posts and Telecommunications Institute of Technology, co-located with ACML
+organizer_country: [australia, europe, vietnam]
+proceedings: None (non-archival; accepted papers posted on the workshop website)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [10]
+  conference_months: [12]
+links:
+  website: https://acml2026-oeagent.github.io/
+notes:
+- Half-day workshop at ACML 2026 on agentic AI with open-weight and small models under limited compute budgets
+- Topics include efficient reasoning, memory, retrieval, tool use, multi-agent collaboration, edge agents and privacy-preserving AI
+- Non-archival, with no formal proceedings; accepted papers are made available on the workshop website
+- Full papers up to 8 pages and short papers up to 4 pages in the ACML template, excluding references
+- Submissions are anonymized and get at least two reviews through OpenReview
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: With ACML 2026
+  start: 2026-12-01
+  end: 2026-12-01
+  location: Melbourne, Australia
+  url: https://acml2026-oeagent.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-10-23
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2026-10-18
+  - kind: notification
+    date: 2026-11-06
+    label: Extended from 2026-10-30
+  - kind: camera_ready
+    date: 2026-11-13
+sources:
+- https://acml2026-oeagent.github.io/
+- https://www.acml-conf.org/2026/program/workshops-tutorials/
+- https://portal.core.edu.au/conf-ranks/?search=OE-Agent&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Only the 2026 edition was found; frequency and next edition not announced

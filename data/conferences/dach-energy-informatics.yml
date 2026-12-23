@@ -1,0 +1,83 @@
+id: dach-energy-informatics
+name: DACH+ Energy Informatics
+full_name: DACH+ Conference on Energy Informatics
+type: conference
+tier: minor
+areas: [systems, ai, data]
+region: europe
+language: english
+frequency: annual
+organizer: DACH+ Energy Informatics steering committee (Germany, Austria, Switzerland) with a local host each year (HSLU Lucerne in 2027)
+organizer_country: [europe]
+proceedings: ACM SIGEnergy Energy Informatics Review (ACM)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3, 4]
+  conference_months: [8, 9]
+links:
+  website: https://energy-informatics2027.org/
+notes:
+- Conference on ICT for energy systems (smart grids, energy data, machine learning, energy management, smart grid security)
+- Rotates among Germany, Austria and Switzerland (Vienna 2023, Lugano 2024, Aachen 2025, Linz 2026, Lucerne 2027)
+- Accepted papers are published open access in ACM SIGEnergy Energy Informatics Review
+- Double-blind review of full and short papers, handled through HotCRP in 2026
+- About 80 participants, 21 full papers and 5 short papers in 2026
+- Comes with technical workshops, a doctoral workshop and a poster session
+- Different from the Energy Informatics.Academy conferences (EI.A)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 15th
+  start: 2026-09-21
+  end: 2026-09-23
+  location: Linz, Austria
+  url: https://energy-informatics2026.org/
+  deadlines:
+  - kind: submission
+    date: 2026-04-24
+    label: Research papers
+  - kind: other
+    date: 2026-04-10
+    label: Doctoral workshop
+- year: 2027
+  label: 16th
+  start: 2027-08-30
+  end: 2027-09-01
+  location: HSLU, Lucerne, Switzerland
+  url: https://energy-informatics2027.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-03-19
+    time: "23:59"
+    tz: AoE
+    label: Research papers and doctoral workshop papers
+  - kind: notification
+    date: 2027-04-30
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-06-25
+    time: "23:59"
+    tz: AoE
+  - kind: other
+    date: 2027-06-25
+    time: "23:59"
+    tz: AoE
+    label: Poster abstracts
+sources:
+- https://energy-informatics2027.org/
+- https://energy-informatics2027.org/submission/important-dates/
+- https://energy-informatics2027.org/submission/
+- https://energy-informatics2027.org/about-the-conference/
+- https://energy-informatics2027.org/organizers/
+- https://energy-informatics2026.org/
+- https://energy-informatics2026.org/submissions/call-research-papers/
+- https://energy-informatics2026.org/conference/review-pictures-2026/
+- https://energieinstitut-linz.at/en/15th-dach-conference-on-energy-informatics/
+- https://portal.core.edu.au/conf-ranks/?search=Energy+Informatics&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2026 paper deadline comes from the host institute's announcement; whether it was extended later is not known

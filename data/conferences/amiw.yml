@@ -1,0 +1,51 @@
+id: amiw
+name: AMIW
+full_name: Asia-Pacific Music Intelligence Workshop
+type: workshop
+tier: minor
+areas: [ai]
+region: asia-pacific
+language: english
+organizer: Nihon University and Asia University (Japan), as a satellite workshop of ACML
+organizer_country: [japan]
+proceedings: Workshop website (papers on Zenodo with DOIs)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [10]
+  conference_months: [12]
+links:
+  website: https://amiw.kthrlab.jp/amiw2026/
+notes:
+- Workshop on music and machine learning, including music generation, music information retrieval and human-AI co-creation
+- First edition in 2026 as a satellite workshop of ACML 2026
+- Papers of up to 4 pages excluding references, anonymized, in the ACML template through OpenReview; at least two reviewers
+- Accepted papers are presented as posters with 2-minute spotlight talks; 14 papers in 2026
+- Papers are posted on Zenodo with DOIs and listed on the workshop site; there is no formal proceedings series, so it is marked non-archival here
+- Needs an ACML registration; a one-day pass is enough, also for presenters
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition, with ACML 2026
+  start: 2026-12-01
+  end: 2026-12-01
+  location: Melbourne, Australia (with ACML 2026)
+  url: https://amiw.kthrlab.jp/amiw2026/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-10-18
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-10-30
+  - kind: camera_ready
+    date: 2026-11-13
+sources:
+- https://amiw.kthrlab.jp/amiw2026/
+- https://amiw.kthrlab.jp/amiw2026-proc
+- https://portal.core.edu.au/conf-ranks/?search=AMIW&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Frequency and next edition not announced

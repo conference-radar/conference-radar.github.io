@@ -1,0 +1,70 @@
+id: adsn
+name: ADSN
+full_name: International Workshop on Assurance in Distributed Systems and Networks
+type: workshop
+tier: minor
+areas: [systems, networking, security]
+region: worldwide
+language: english
+frequency: annual
+organizer: Tokyo Metropolitan University and Hiroshima City University (2025 chairs); co-located with IEEE DASC
+organizer_country: [japan]
+proceedings: IEEE Computer Society proceedings (with IEEE DASC)
+archival: true
+indexing: [EI]
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7, 8]
+  conference_months: [10, 11]
+links:
+  website: https://adsn-workshop.github.io/
+notes:
+- Long-running workshop on dependability, security, timeliness and adaptability in distributed systems and networks; the 2026 edition is the 24th
+- Workshop of IEEE DASC, part of the CyberSciTech/DASC/PICom/CBDCom joint congress
+- Workshop papers of up to 6 pages in IEEE style, submitted through EDAS
+- DASC publishes its workshop papers in the IEEE Computer Society proceedings (IEEE digital library, EI indexed according to the DASC site)
+- Small workshop; one session in 2026, and the two DASC workshops had 8 papers together
+- Moves with DASC, for example Hakodate 2025 and Melbourne 2026
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 23rd edition, with IEEE DASC 2025
+  start: 2025-10-21
+  end: 2025-10-24
+  location: Hakodate, Japan (with IEEE DASC 2025)
+  url: https://cyber-science.org/2025/assets/files/ws-ss/dasc/ADSN2025_CFP.pdf
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-07-31
+    label: DASC workshop papers (extended from 2025-06-20)
+- year: 2026
+  label: 24th edition, with IEEE DASC 2026
+  start: 2026-11-12
+  end: 2026-11-12
+  location: Melbourne, Australia (with IEEE DASC 2026)
+  url: https://cyber-science.org/2026/dasc/acceptworkshops/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-08-25
+    label: DASC workshop papers (extended from 2026-08-15)
+  - kind: notification
+    date: 2026-09-01
+  - kind: camera_ready
+    date: 2026-10-01
+sources:
+- https://adsn-workshop.github.io/
+- https://cyber-science.org/2026/dasc/
+- https://cyber-science.org/2026/dasc/acceptworkshops/
+- https://cyber-science.org/2026/dasc/papersubmissions/
+- https://cyber-science.org/2026/assets/files/program/CyberSciTech_DASC_PICom_CBDCom_2026_Detailed_Program.pdf
+- https://cyber-science.org/2025/assets/files/ws-ss/dasc/ADSN2025_CFP.pdf
+- https://cyber-science.org/2025/dasc/
+- https://portal.core.edu.au/conf-ranks/?search=ADSN&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No separate 2026 call was found; the 2026 deadlines are those of the DASC 2026 site for all its workshops
+- The 2025 workshop day was not found; the dates shown are those of the whole congress
+- 2027 edition not announced yet

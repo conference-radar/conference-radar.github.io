@@ -1,0 +1,69 @@
+id: dtda
+name: IEEE DTDA
+full_name: IEEE International Conference on Device Technologies for Diversified Applications
+type: conference
+tier: minor
+areas: [communications, general]
+region: japan
+language: english
+frequency: annual
+organizer: IEEE Electron Devices Society (EDS)
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7, 8]
+  conference_months: [10]
+links:
+  website: https://ieee-dtda.org/
+notes:
+- Electron device conference organized by application area (MEMS, biosensors, robotics, mobility, environment and energy, agriculture)
+- Sponsored by the IEEE Electron Devices Society; held in Sendai in 2025 and Sapporo in 2026
+- Two-page papers; accepted and presented papers are submitted for inclusion in IEEE Xplore
+- One-page abstract-only submissions are also possible but are not published
+- Authors can send a full paper to the IEEE Journal of the Electron Devices Society after the conference
+- "2026: 219 participants from 12 regions, 37 oral and 48 poster papers"
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-10-20
+  end: 2025-10-22
+  location: Sendai, Japan
+  url: https://ieee-dtda.org/2025/
+  deadlines:
+  - kind: submission
+    date: 2025-07-18
+    label: Two-page abstract (extended from 2025-06-27)
+  - kind: notification
+    date: 2025-08-01
+- year: 2026
+  start: 2026-10-11
+  end: 2026-10-14
+  location: Sapporo, Japan
+  url: https://ieee-dtda.org/
+  deadlines:
+  - kind: submission
+    date: 2026-08-17
+    time: "23:59"
+    tz: JST
+    label: Two-page abstract (extended from 2026-07-31; the site says 24:00)
+  - kind: notification
+    date: 2026-08-28
+  - kind: other
+    date: 2026-12-25
+    time: "23:59"
+    tz: JST
+    label: Full paper for the journal J-EDS (the site says 24:00)
+sources:
+- https://ieee-dtda.org/
+- https://ieee-dtda.org/call-for-papers/
+- https://ieee-dtda.org/abstract-submission/
+- https://ieee-dtda.org/committees/
+- https://ieee-dtda.org/2025/
+- https://ieee-dtda.org/2025/abstract-submission/
+- https://portal.core.edu.au/conf-ranks/?search=DTDA&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 edition is not announced yet

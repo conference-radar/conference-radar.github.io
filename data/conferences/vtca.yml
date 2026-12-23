@@ -1,0 +1,59 @@
+id: vtca
+name: VTCA
+full_name: International Conference on Smart Vehicular Technology, Transportation, Communication and Applications
+type: conference
+tier: minor
+areas: [communications, networking, ai]
+region: asia-pacific
+language: english
+frequency: annual
+organizer: VTCA Organizing Committee (2026 host University of Miyazaki, with chairs from Taiwan and China)
+organizer_country: [japan, taiwan, china]
+proceedings: Springer SIST (Smart Innovation, Systems and Technologies)
+archival: true
+indexing: [Scopus, EI]
+rank:
+  core: Unranked
+fee: 75,000 JPY early / 80,000 JPY regular; student 55,000 / 65,000 JPY (2026, full paper)
+typical:
+  deadline_months: [8, 9]
+  conference_months: [11]
+links:
+  website: https://vtca2026.com/
+notes:
+- Covers vehicular networks, V2X, intelligent transportation, vehicle security and AI applications
+- "Rotates in East Asia: Kaohsiung 2017 and 2024, Mount Emei 2018, Fuzhou 2025, Miyazaki 2026"
+- Full papers up to 10 pages go into the Springer proceedings
+- One-page abstracts can be presented but are not included in the proceedings
+- Notifications are sent on a rolling basis in order of submission
+- The 2026 site announces a VTCA 2027
+editions:
+- year: 2026
+  start: 2026-11-25
+  end: 2026-11-27
+  location: University of Miyazaki, Miyazaki, Japan
+  url: https://vtca2026.com/
+  deadlines:
+  - kind: submission
+    date: 2026-09-16
+    time: "23:59"
+    tz: JST
+    label: Full papers and abstracts (final extension from Aug 20)
+  - kind: notification
+    date: 2026-09-14
+    tz: JST
+    label: Rolling from this date
+  - kind: camera_ready
+    date: 2026-10-20
+    time: "23:59"
+    tz: JST
+sources:
+- https://vtca2026.com/
+- https://vtca2026.com/submission.html
+- https://vtca2026.com/committee.html
+- https://vtca2026.com/registration.html
+- https://link.springer.com/conference/vtca
+- https://portal.core.edu.au/conf-ranks/?search=VTCA&by=all&source=ICORE2026
+unverified:
+- Dates and place of VTCA 2027 not announced as of 2026-12-23
+last_verified: 2026-12-23

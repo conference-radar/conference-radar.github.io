@@ -1,0 +1,70 @@
+id: qudis
+name: QuDiS
+full_name: International Workshop on Quantum Computing for Distributed Systems
+type: workshop
+tier: minor
+areas: [systems, networking, software]
+region: worldwide
+language: english
+frequency: annual
+organizer: ICAR-CNR (Italy) and King's College London, co-located with IEEE PICom
+organizer_country: [europe]
+proceedings: IEEE Xplore (PICom proceedings)
+archival: true
+indexing: [EI]
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7, 8]
+  conference_months: [10, 11]
+links:
+  website: https://qudis.icar.cnr.it/
+notes:
+- Workshop on using quantum computing in distributed systems, including quantum software, resource management, quantum networking and security
+- Held with IEEE PICom, part of the CyberSciTech/DASC/PICom/CBDCom joint congress
+- Papers of 4 to 6 pages in IEEE format, submitted through EDAS
+- Single-blind review by at least two reviewers
+- PICom 2026 publishes workshop papers in the IEEE Computer Society proceedings (IEEE digital library, EI indexed)
+- Small workshop, with 7 papers in 2025 and 4 in 2026; the 2026 session was held online
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st edition, with IEEE PICom 2025
+  start: 2025-10-23
+  end: 2025-10-23
+  location: Hakodate, Japan
+  url: https://qudis.icar.cnr.it/qudis2025/index.html
+  deadlines:
+  - kind: submission
+    date: 2025-07-10
+  - kind: notification
+    date: 2025-07-30
+  - kind: camera_ready
+    date: 2025-09-12
+- year: 2026
+  label: 2nd edition, with IEEE PICom 2026
+  start: 2026-11-13
+  end: 2026-11-13
+  location: Melbourne, Australia
+  url: https://qudis.icar.cnr.it/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-08-25
+    label: Extended from 2026-08-15
+  - kind: notification
+    date: 2026-09-07
+    label: Extended from 2026-09-01
+  - kind: camera_ready
+    date: 2026-10-01
+sources:
+- https://qudis.icar.cnr.it/
+- https://qudis.icar.cnr.it/qudis2025/index.html
+- https://cyber-science.org/2026/picom/
+- https://cyber-science.org/2026/picom/papersubmissions/
+- https://cyber-science.org/2026/picom/acceptworkshops/
+- https://portal.core.edu.au/conf-ranks/?search=QuDiS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadline time and time zone not stated
+- 2027 edition not announced yet
