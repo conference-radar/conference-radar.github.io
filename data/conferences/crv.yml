@@ -19,7 +19,7 @@ links:
   dblp: https://dblp.org/db/conf/crv/index.html
 notes:
 - Formerly the Conference on Computer and Robot Vision; annual Canadian vision and robotics conference sponsored by CIPPRS
-- Held in Canada every year (Montreal 2023, Guelph 2024, Calgary 2025, Burnaby 2026)
+- Held in Canada every year (Montreal 2023, Guelph 2024, Calgary 2025, Burnaby 2026, Toronto 2027)
 - Co-located with the Canadian AI conference as the joint AI/CRV conference
 - 4 to 8 page papers excluding references (IEEE-based template); single-blind review
 - 2026 proceedings published open access on PubPub (CC BY 4.0, authors keep copyright)
@@ -42,13 +42,26 @@ editions:
     date: 2026-05-08
     time: "23:59"
     tz: PST
+- year: 2027
+  label: 24th CRV
+  start: 2027-06-14
+  end: 2027-06-18
+  location: Toronto, Ontario, Canada (co-located with Canadian AI 2027)
+  url: https://computerrobotvision.org/
+  deadlines:
+  - kind: submission
+    date: 2027-02-20
+  - kind: notification
+    date: 2027-04-16
+  - kind: camera_ready
+    date: 2027-05-13
 sources:
 - https://computerrobotvision.org/
 - https://computerrobotvision.org/submission.html
 - https://computerrobotvision.org/archive.html
 - https://www.ai-crv.ca/
+- https://crv.pubpub.org/2026
 - https://portal.core.edu.au/conf-ranks/?search=CRV&by=all&source=ICORE2026
 unverified:
-- CRV 2027 is announced on the official site but dates and location are not given yet
-- Proceedings page crv.pubpub.org/2026 could not be opened (blocked)
-last_verified: 2026-10-11
+- CRV 2027 deadline times and time zone not stated yet (the submission page says details coming soon)
+last_verified: 2026-12-23
