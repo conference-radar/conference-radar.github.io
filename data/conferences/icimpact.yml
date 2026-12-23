@@ -11,6 +11,7 @@ organizer: Telkom University (HUMIC Engineering research center, Bandung)
 organizer_country: [indonesia]
 proceedings: IEEE Xplore
 indexing: [IEEE Xplore]
+fee: 200 USD IEEE member, 260 USD non-member, 180/230 USD student (2027)
 typical:
   deadline_months: [10]
   conference_months: [2]
@@ -20,6 +21,7 @@ notes:
 - New conference; 2027 is the first edition, held in hybrid mode in Bandung, Indonesia
 - Run by Telkom University; technical sponsor is the IEEE Indonesia Section
 - Strong emphasis on healthcare and biomedical multimedia
+- Papers up to 6 pages in IEEE format (extra pages 40 USD each), blind review, submission via EDAS
 - "Four tracks: multimodal and generative media, biomedical multimedia and digital health, digital platform governance
   and responsible AI, cyber-technologies for trustworthy AI (deepfake forensics, watermarking, adversarial ML)"
 editions:
@@ -30,17 +32,22 @@ editions:
   url: https://icimpact.telkomuniversity.ac.id/
   deadlines:
   - kind: submission
-    date: 2026-10-01
+    date: 2026-12-31
+    label: Papers (extended from 2026-10-01)
+  - kind: camera_ready
+    date: 2027-01-16
+  - kind: other
+    date: 2027-01-24
+    label: Registration deadline
 sources:
 - https://icimpact.telkomuniversity.ac.id/
 - https://icimpact.telkomuniversity.ac.id/history/
 - https://edas.info/N35057
 - https://cmanis.ieee.id/showsallconference
 - https://portal.core.edu.au/conf-ranks/?search=ICIMPACT&by=all&source=ICORE2026
-last_verified: 2026-10-19
+last_verified: 2026-12-23
 unverified:
-- Notification and camera-ready dates (official site returned 403 on re-check; not confirmed)
+- The site prints the notification date as 8 January 2026 (the year looks like a typo), so it is left out
 - Official site also appears under the name IMPACT 2027
-- IEEE Xplore conference record number, page limit, review process and fees (not re-checked)
-- Whether the submission deadline has been extended
+- IEEE Xplore conference record number not checked
 - Not found on the ICORE2026 portal; no CORE rank recorded

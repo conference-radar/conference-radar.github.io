@@ -11,6 +11,7 @@ organizer: International Association for Safe and Ethical AI (IASEAI)
 organizer_country: [international]
 proceedings: Proceedings of IASEAI Conference (AAAI Press, AAAI OJS)
 archival: true
+acceptance_rate: 31% (2026, 92/300, of which 57 archival papers)
 typical:
   deadline_months: [10]
   conference_months: [2]
@@ -41,7 +42,11 @@ editions:
     tz: AoE
     label: Papers, workshops and model policy proposals
   - kind: notification
-    date: 2026-11-20
+    date: 2026-12-04
+    label: Papers and workshops
+  - kind: notification
+    date: 2026-12-23
+    label: Model policy proposals
   - kind: other
     date: 2027-01-08
     label: Talk proposals (rolling)
@@ -54,7 +59,6 @@ sources:
 - https://portal.core.edu.au/conf-ranks/?search=IASEAI&by=all&source=ICORE2026
 unverified:
 - Not listed in ICORE2026 or the CCF 2026 list
-- dblp page could not be checked (dblp blocked automated access)
-- IASEAI'26 acceptance numbers could not be checked (the AAAI OJS issue page blocked automated access)
 - The IASEAI'27 timeline gives 8 January 2027 for talk proposals, while another passage on the same page says 9 January
-last_verified: 2026-11-07
+- The IASEAI'27 page prints the camera-ready deadline as 5 January 2026 (the year looks like a typo), so it is left out
+last_verified: 2026-12-23

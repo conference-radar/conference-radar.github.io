@@ -34,11 +34,17 @@ editions:
 - year: 2026
   label: 6th ICICyTA
   start: 2026-12-01
-  location: Bali, Indonesia (hybrid)
+  end: 2026-12-03
+  location: Denpasar, Bali, Indonesia (hybrid)
   url: https://icicyta.telkomuniversity.ac.id/2026/
   deadlines:
   - kind: submission
-    date: 2026-08-10
+    date: 2026-10-30
+    label: Papers (final date on the site; the IEEE Indonesia Section list gave 2026-08-10)
+  - kind: notification
+    date: 2026-11-10
+  - kind: camera_ready
+    date: 2026-11-23
 sources:
 - https://cmanis.ieee.id/showsallconference
 - https://icicyta.telkomuniversity.ac.id/2026/
@@ -49,8 +55,6 @@ sources:
 - https://api.crossref.org/works/10.1109/icicyta53712.2021.9689154
 - https://portal.core.edu.au/conf-ranks/?search=ICICyTA&by=all&source=ICORE2026
 unverified:
-- 2026 end date, venue, notification and camera-ready dates (the official site blocked automated access; start date
-  and submission deadline are from the IEEE Indonesia Section conference list)
-- Whether the 2026 submission deadline was extended
 - Acceptance rate and fees not checked
-last_verified: 2026-11-14
+- ICICyTA 2027 not announced as of 2026-12-23
+last_verified: 2026-12-23
