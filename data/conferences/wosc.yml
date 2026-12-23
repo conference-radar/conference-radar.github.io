@@ -20,7 +20,7 @@ notes:
 - Long-running serverless computing workshop, held with ACM/IFIP Middleware since 2019 (WoSC 1 and 2 in 2017, WoSC 3 and 4 in 2018)
 - Renamed Workshop on AI and Serverless (WoAIS) in 2026; WoAIS 1 ran with ACM DEBS 2026 in Lisbon and WoAIS 2 runs with Middleware 2026 in Tarragona
 - Papers up to 6 pages in ACM SIGPLAN format, double-blind, at least 3 reviews; demos and other non-paper talks are not published
-- Each edition has its own proceedings volume in the ACM Digital Library (WoSC 11 in 2025, DOI 10.1145/3774899); the 2026 call says workshop papers go into Middleware companion proceedings in the ACM DL
+- Each edition has its own proceedings volume in the ACM Digital Library (WoSC 11 in 2025, DOI 10.1145/3774899); the 2026 calls say workshop papers go into the DEBS (WoAIS 1) and Middleware (WoAIS 2) companion proceedings in the ACM DL
 - Hybrid workshop (in person and online); a separate online WoSCx series takes talks only, with no proceedings
 - Not listed in CORE ICORE2026 or the CCF list
 editions:
@@ -40,6 +40,21 @@ editions:
   - kind: camera_ready
     date: 2025-11-10
 - year: 2026
+  label: WoAIS 1
+  start: 2026-06-23
+  end: 2026-06-23
+  location: Lisbon, Portugal and online (with ACM DEBS 2026)
+  url: https://www.serverlesscomputing.org/woais1/
+  deadlines:
+  - kind: submission
+    date: 2026-05-06
+    tz: AoE
+    label: Extended
+  - kind: notification
+    date: 2026-05-12
+  - kind: camera_ready
+    date: 2026-05-15
+- year: 2026
   label: WoAIS 2
   start: 2026-12-14
   end: 2026-12-14
@@ -53,11 +68,13 @@ editions:
   - kind: notification
     date: 2026-10-27
   - kind: camera_ready
-    date: 2026-10-30
+    date: 2026-11-06
+    label: Extended from 2026-10-30
 sources:
 - https://www.serverlesscomputing.org/woais2/
 - https://www.serverlesscomputing.org/woais2/cfp
 - https://www.serverlesscomputing.org/woais1/
+- https://www.serverlesscomputing.org/woais1/cfp/index.html
 - https://www.serverlesscomputing.org/wosc11/
 - https://www.serverlesscomputing.org/wosc11/cfp
 - https://www.serverlesscomputing.org/wosc11/program
@@ -67,6 +84,6 @@ sources:
 - https://portal.core.edu.au/conf-ranks/?search=WoSC&by=all&source=ICORE2026&sort=atitle&page=1
 unverified:
 - WoSC 11 notification and camera-ready dates differ between the home page news (Nov 3 and Nov 10, 2025, marked updated) and the call for papers (Oct 23 and Oct 27, 2025); the updated home page dates are used
-- WoAIS 1 at DEBS 2026 not recorded as an edition here; its publication route not checked
+- Published ACM DL volumes of the two 2026 editions not located yet
 - Acceptance rate and fee not published (registration goes through Middleware)
-last_verified: 2026-10-17
+last_verified: 2026-12-23

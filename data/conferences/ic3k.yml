@@ -14,7 +14,7 @@ proceedings: SCITEPRESS
 indexing: [DBLP]
 rank:
   core: C
-fee: 535 EUR INSTICC member, 595 EUR non-member (2026, early speaker registration)
+fee: 580 EUR INSTICC member, 640 EUR non-member (2027, early speaker registration)
 typical:
   deadline_months: [6, 7]
   conference_months: [10]
@@ -24,9 +24,10 @@ notes:
 - Joint INSTICC conference of KDIR (knowledge discovery and IR), KEOD (knowledge engineering and ontologies) and
   KMIS (knowledge management); 18th edition in 2026
 - Proceedings in SCITEPRESS; IC3K and KEOD are CORE C
-- 2026 edition co-located with ICINCO, CoopIS, WEBIST, IJCCI and IN4PL with free cross access
+- 2026 edition co-located with ICINCO, CoopIS, WEBIST, IJCCI and IN4PL with free cross access; 2027 edition with
+  WEBIST, IJCCI and IN4PL
 - Two submission stages plus a late-breaking track in July; all deadlines AoE
-- Held in Europe (Marbella 2025, Angers 2026)
+- Held in Europe (Marbella 2025, Angers 2026, Porto 2027)
 editions:
 - year: 2025
   start: 2025-10-22
@@ -62,7 +63,7 @@ editions:
   start: 2026-10-28
   end: 2026-10-30
   location: Angers, France
-  url: https://ic3k.scitevents.org/
+  url: https://ic3k.scitevents.org/?y=2026
   deadlines:
   - kind: submission
     date: 2026-06-09
@@ -96,16 +97,53 @@ editions:
     date: 2026-09-10
     tz: AoE
     label: Stage 2 camera-ready and registration
+- year: 2027
+  start: 2027-10-27
+  end: 2027-10-29
+  location: Porto, Portugal
+  url: https://ic3k.scitevents.org/
+  deadlines:
+  - kind: submission
+    date: 2027-04-27
+    tz: AoE
+    label: Regular papers, stage 1
+  - kind: submission
+    date: 2027-06-03
+    tz: AoE
+    label: Position/regular papers, stage 2
+  - kind: notification
+    date: 2027-06-18
+    tz: AoE
+    label: Stage 1
+  - kind: camera_ready
+    date: 2027-06-30
+    tz: AoE
+    label: Stage 1 camera-ready and registration
+  - kind: notification
+    date: 2027-07-26
+    tz: AoE
+    label: Stage 2
+  - kind: other
+    date: 2027-07-29
+    tz: AoE
+    label: Abstracts track submission (not published)
+  - kind: camera_ready
+    date: 2027-09-06
+    tz: AoE
+    label: Stage 2 camera-ready and registration
 sources:
 - https://ic3k.scitevents.org/
 - https://ic3k.scitevents.org/ImportantDates.aspx
 - https://ic3k.scitevents.org/ConferenceVenue.aspx
 - https://ic3k.scitevents.org/RegistrationFees.aspx
+- https://ic3k.scitevents.org/?y=2026
+- https://ic3k.scitevents.org/ImportantDates.aspx?y=2026
 - https://ic3k.scitevents.org/?y=2025
 - https://ic3k.scitevents.org/ImportantDates.aspx?y=2025
 - https://portal.core.edu.au/conf-ranks/?search=IC3K&by=all&source=ICORE2026&sort=atitle&page=1
 unverified:
 - KDIR and KMIS are not listed separately in ICORE2026 (only IC3K and KEOD)
 - Acceptance rate not found on official pages
-- IC3K 2027 not yet announced (ic3k.scitevents.org/?y=2027 returns an error page)
-last_verified: 2026-09-28
+- 2027 venue building not announced yet; the 2027 dates and city are from the header of the official site
+- No late-breaking paper dates on the 2027 important dates page yet
+last_verified: 2026-12-23

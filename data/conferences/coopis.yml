@@ -14,7 +14,7 @@ archival: true
 rank:
   core: B
   ccf: C
-fee: 580 EUR (2026, INSTICC member, early), 640 EUR non-member
+fee: 580 EUR (2027, INSTICC member, early), 640 EUR non-member
 typical:
   deadline_months: [7]
   conference_months: [10, 11]
@@ -30,8 +30,8 @@ notes:
   information systems
 - Tracks besides regular papers include ERA (early research), tool demos, doctoral symposium and panels (the 2026 tutorials
   and journal first tracks were cancelled)
-- Held in European cities (Porto 2024, Marbella 2025, Angers 2026), co-located with ICINCO, WEBIST, IJCCI, IC3K and
-  other INSTICC conferences
+- Held in European cities (Porto 2024, Marbella 2025, Angers 2026, Porto 2027), co-located with other INSTICC conferences
+  (ICINCO, icSPORTS and CHIRA in 2027; also WEBIST, IJCCI and IC3K in 2026)
 - All deadlines AoE
 editions:
 - year: 2025
@@ -60,7 +60,7 @@ editions:
   start: 2026-10-26
   end: 2026-10-28
   location: Angers, France
-  url: https://coopis.scitevents.org/
+  url: https://coopis.scitevents.org/?y=2026
   deadlines:
   - kind: submission
     date: 2026-07-03
@@ -81,12 +81,35 @@ editions:
     date: 2026-09-14
     tz: AoE
     label: Panel proposals
+- year: 2027
+  start: 2027-10-24
+  end: 2027-10-26
+  location: Porto, Portugal
+  url: https://coopis.scitevents.org/
+  deadlines:
+  - kind: other
+    date: 2027-06-11
+    tz: AoE
+    label: Tutorial / demo / panel proposals
+  - kind: submission
+    date: 2027-07-01
+    tz: AoE
+    label: Regular papers
+  - kind: notification
+    date: 2027-09-10
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-09-21
+    tz: AoE
+    label: With registration
 sources:
 - https://coopis.scitevents.org/
 - https://coopis.scitevents.org/ImportantDates.aspx
 - https://coopis.scitevents.org/CallForPapers.aspx
 - https://coopis.scitevents.org/ConferenceVenue.aspx
 - https://coopis.scitevents.org/RegistrationFees.aspx
+- https://coopis.scitevents.org/?y=2026
+- https://coopis.scitevents.org/ImportantDates.aspx?y=2026
 - https://coopis.scitevents.org/?y=2025
 - https://coopis.scitevents.org/ImportantDates.aspx?y=2025
 - https://coopis.scitevents.org/CallForPapers.aspx?y=2025
@@ -95,6 +118,7 @@ sources:
 - https://raw.githubusercontent.com/WenyanLiu/CCFrank4dblp/master/data/ccfRankUrl.js (CCF list mirror)
 unverified:
 - CCF rank checked via the CCFrank4dblp mirror of the CCF list, not on ccf.org.cn directly
-- CoopIS 2027 not yet announced
+- 2027 venue building not announced yet; the 2027 dates and city are from the header of the official site
+- 2027 dates for ERA and doctoral symposium papers not listed yet
 - Acceptance rate not found on official pages
-last_verified: 2026-10-17
+last_verified: 2026-12-23

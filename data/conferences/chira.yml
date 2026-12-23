@@ -28,7 +28,7 @@ notes:
   whose abstracts are presented but not published; double-blind review; all deadlines AoE
 - Two-day event co-located with other INSTICC conferences (2026 with ICINCO, CoopIS, icSPORTS and WEBIST) with free
   cross access; remote presentation allowed exceptionally
-- Held in European cities (Budapest 2020, Valletta 2022, Rome 2023, Porto 2024, Marbella 2025, Angers 2026)
+- Held in European cities (Budapest 2020, Valletta 2022, Rome 2023, Porto 2024, Marbella 2025, Angers 2026, Porto 2027)
 editions:
 - year: 2025
   start: 2025-10-20
@@ -68,7 +68,7 @@ editions:
   start: 2026-10-26
   end: 2026-10-27
   location: ESEO campus, Angers, France
-  url: https://chira.scitevents.org/
+  url: https://chira.scitevents.org/?y=2026
   deadlines:
   - kind: other
     date: 2026-05-27
@@ -110,11 +110,51 @@ editions:
     date: 2026-09-11
     tz: AoE
     label: Late-breaking papers, with registration
+- year: 2027
+  start: 2027-10-25
+  end: 2027-10-26
+  location: Porto, Portugal
+  url: https://chira.scitevents.org/
+  deadlines:
+  - kind: submission
+    date: 2027-04-27
+    tz: AoE
+    label: Regular papers (1st stage)
+  - kind: submission
+    date: 2027-06-03
+    tz: AoE
+    label: Position/regular papers (2nd stage)
+  - kind: other
+    date: 2027-06-11
+    tz: AoE
+    label: Workshop / special session / tutorial / demo / panel proposals
+  - kind: notification
+    date: 2027-06-18
+    tz: AoE
+    label: Regular papers (1st stage)
+  - kind: camera_ready
+    date: 2027-06-30
+    tz: AoE
+    label: Regular papers (1st stage), with registration
+  - kind: notification
+    date: 2027-07-26
+    tz: AoE
+    label: Position/regular papers (2nd stage)
+  - kind: other
+    date: 2027-07-29
+    tz: AoE
+    label: Abstracts track submission (not published)
+  - kind: camera_ready
+    date: 2027-09-06
+    tz: AoE
+    label: Position/regular papers (2nd stage), with registration
 sources:
 - https://chira.scitevents.org/
 - https://chira.scitevents.org/ImportantDates.aspx
 - https://chira.scitevents.org/CallForPapers.aspx
 - https://chira.scitevents.org/ConferenceVenue.aspx
+- https://chira.scitevents.org/?y=2026
+- https://chira.scitevents.org/ImportantDates.aspx?y=2026
 - https://chira.scitevents.org/?y=2025
 - https://chira.scitevents.org/ImportantDates.aspx?y=2025
 - https://chira.scitevents.org/?y=2024
@@ -124,10 +164,11 @@ sources:
 - https://portal.core.edu.au/conf-ranks/?search=CHIRA&by=all&source=ICORE2026&sort=atitle&page=1
 - https://github.com/ccfddl/ccf-deadlines/blob/main/.readme_assets/ccf_recommended_2026.pdf (CCF 2026 list mirror)
 unverified:
-- CHIRA 2027 not yet announced (chira.scitevents.org/?y=2027 not available as of 2026-10-17)
+- 2027 venue building not announced yet; the 2027 dates and city are from the header of the official site
+- No late-breaking paper dates on the 2027 important dates page yet
 - Indexing not stated as confirmed (the CFP lists DBLP, Google Scholar, EI-Compendex, INSPEC, Scopus and others
   for the CCIS series, and Web of Science CPCI as submitted for evaluation)
 - CCF absence checked in the ccfddl mirror of the CCF 2026 list PDF, not on ccf.org.cn directly (site behind a captcha)
 - 2021 edition location not shown on the official page
 - Acceptance rate not found on official pages
-last_verified: 2026-10-17
+last_verified: 2026-12-23
