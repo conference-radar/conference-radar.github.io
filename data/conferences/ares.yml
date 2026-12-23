@@ -13,7 +13,7 @@ proceedings: Springer LNCS
 indexing: [Scopus, DBLP]
 rank:
   core: B
-acceptance_rate: 19.7% (2025, full and SoK papers)
+acceptance_rate: 18.8% (2026, full papers); 19.7% (2025, full and SoK papers)
 fee: SEK 9,500 (2026, early-bird regular, incl. VAT)
 typical:
   deadline_months: [2, 3]
@@ -51,6 +51,34 @@ editions:
   - kind: other
     date: 2026-06-13
     label: Author registration
+- year: 2027
+  label: 22nd ARES
+  start: 2027-08-24
+  end: 2027-08-27
+  location: Venice, Italy (Ca' Foscari University of Venice)
+  url: https://www.ares-conference.eu/
+  deadlines:
+  - kind: other
+    date: 2027-02-21
+    label: Workshop proposals
+  - kind: abstract
+    date: 2027-03-04
+    label: Abstract registration
+  - kind: submission
+    date: 2027-03-11
+    tz: AoE
+    label: Full papers (no extension)
+  - kind: notification
+    date: 2027-05-13
+  - kind: submission
+    date: 2027-05-16
+    label: Workshop papers (latest date, each workshop may set its own)
+  - kind: camera_ready
+    date: 2027-06-13
+    tz: AoE
+  - kind: other
+    date: 2027-06-13
+    label: Author registration
 sources:
 - https://www.ares-conference.eu/
 - https://www.ares-conference.eu/open-calls
@@ -60,6 +88,5 @@ sources:
 - https://portal.core.edu.au/conf-ranks/?search=ARES&by=all&source=ICORE2026
 - http://www.wikicfp.com/cfp/program?id=216
 unverified:
-- ARES 2027 location, dates and deadlines not yet announced
-- The CFP page says 19.5% for 2025 while the archive page says 19.7%
-last_verified: 2026-09-28
+- The CFP page said 19.5% for 2025 while the archive page says 19.7%
+last_verified: 2026-12-23

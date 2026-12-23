@@ -12,6 +12,7 @@ organizer_country: [other]
 proceedings: ACL Anthology
 archival: true
 typical:
+  deadline_months: [2]
   conference_months: [1, 5]
 links:
   website: https://sina.birzeit.edu/nakba-nlp/2026/
@@ -28,13 +29,23 @@ editions:
   end: 2026-05-11
   location: Palma, Mallorca, Spain (hybrid)
   url: https://sina.birzeit.edu/nakba-nlp/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-02-27
+    label: Papers (extended from 2026-02-20)
+  - kind: notification
+    date: 2026-03-20
+    label: Moved from 2026-03-11
+  - kind: camera_ready
+    date: 2026-03-30
+    label: Hard deadline
 sources:
+- https://sina.birzeit.edu/nakba-nlp/2026/
 - https://aclanthology.org/venues/nakbanlp/
 - https://aclanthology.org/volumes/2026.nakbanlp-1/
 - https://aclanthology.org/2026.nakbanlp-1.0.pdf
 - https://aclanthology.org/2025.nakbanlp-1.0.pdf
 - https://portal.core.edu.au/conf-ranks/?search=NakbaNLP&by=all&source=ICORE2026
 unverified:
-- Submission deadlines (the workshop site sina.birzeit.edu could not be reached)
-- No third edition announced yet
-last_verified: 2026-11-07
+- No third edition announced as of 2026-12-23
+last_verified: 2026-12-23
