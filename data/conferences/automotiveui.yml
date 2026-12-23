@@ -74,7 +74,27 @@ editions:
     tz: AoE
     label: Doctoral colloquium
 - year: 2027
+  start: 2027-09-20
+  end: 2027-09-23
   location: Guangzhou, China
+  url: https://www.auto-ui.org/27/
+  deadlines:
+  - kind: abstract
+    date: 2027-04-01
+    tz: AoE
+    label: Full papers
+  - kind: submission
+    date: 2027-04-08
+    tz: AoE
+    label: Full papers (no extension)
+  - kind: notification
+    date: 2027-06-10
+    tz: AoE
+    label: Full papers
+  - kind: camera_ready
+    date: 2027-07-19
+    tz: AoE
+    label: Full papers
 sources:
 - https://www.auto-ui.org/
 - https://www.auto-ui.org/26/
@@ -83,7 +103,9 @@ sources:
 - https://www.auto-ui.org/25/
 - https://www.auto-ui.org/conference-series/conferences/
 - https://portal.core.edu.au/conf-ranks/?search=Automotive+User&by=all&source=ICORE2026&sort=atitle&page=1
+- https://www.auto-ui.org/27/
+- https://www.auto-ui.org/27/authors/papers/
 unverified:
-- AutomotiveUI 2027 is announced only as Guangzhou, China, September 2027; exact dates and deadlines not yet published
 - Acceptance rate not found on official pages
-last_verified: 2026-10-17
+- AutomotiveUI 2027 deadlines of the other tracks not announced as of 2026-12-23
+last_verified: 2026-12-23

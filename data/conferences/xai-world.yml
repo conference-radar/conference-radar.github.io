@@ -51,12 +51,39 @@ editions:
     tz: AoE
     label: Late-breaking work and demos
 - year: 2027
+  start: 2027-07-07
+  end: 2027-07-09
+  location: Bari, Italy
   url: https://xaiworldconference.com/2027/
   deadlines:
   - kind: other
     date: 2026-11-06
     tz: AoE
     label: Special session proposals
+  - kind: submission
+    date: 2027-02-01
+    tz: AoE
+    label: Main track and special session papers
+  - kind: notification
+    date: 2027-03-07
+    tz: AoE
+    label: Main track and special session papers
+  - kind: submission
+    date: 2027-03-20
+    tz: AoE
+    label: Late-breaking work
+  - kind: camera_ready
+    date: 2027-03-29
+    tz: AoE
+    label: Main track and special session papers
+  - kind: submission
+    date: 2027-04-07
+    tz: AoE
+    label: Doctoral consortium
+  - kind: submission
+    date: 2027-04-10
+    tz: AoE
+    label: Demos
 sources:
 - https://xaiworldconference.com/2026/
 - https://xaiworldconference.com/2026/important-dates/
@@ -71,6 +98,4 @@ sources:
 - https://xaiworldconference.com/2024/
 - https://xaiworldconference.com/2023/
 - https://portal.core.edu.au/conf-ranks/?search=xAI&by=all&source=ICORE2026&sort=atitle&page=1
-last_verified: 2026-10-17
-unverified:
-- 2027 dates and location are to be announced; the 2027 important dates page still lists 2026 dates for papers, so only the special session deadline is recorded
+last_verified: 2026-12-23

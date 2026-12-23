@@ -29,8 +29,16 @@ editions:
   location: Biomedical Translation Research Center, Academia Sinica, Taipei, Taiwan
   url: https://opensourcecryptowork.shop/2026/index.html
 - year: 2027
+  start: 2027-04-09
+  end: 2027-04-09
   location: Seattle, WA, USA
   url: https://opensourcecryptowork.shop/2027/index.html
+  deadlines:
+  - kind: submission
+    date: 2027-01-31
+    time: "23:59"
+    tz: UTC
+    label: Session proposals
 sources:
 - https://opensourcecryptowork.shop/2026/index.html
 - https://opensourcecryptowork.shop/2027/index.html
@@ -39,9 +47,8 @@ sources:
 - https://opensourcecryptowork.shop/2023/index.html
 - https://realworldcrypto.iacr.org/2026/affiliated.php
 - https://portal.core.edu.au/conf-ranks/?search=OSCW&by=all&source=ICORE2026
-last_verified: 2026-10-31
+last_verified: 2026-12-23
 unverified:
-- OSCW 2027 date and call for proposals deadline not announced yet; the page only says it will coincide with RWC 2027 in Seattle
 - The site does not state explicitly that there are no proceedings; the call is for session proposals and the past editions publish only videos and slides
 - No proposal deadlines were found for past editions
 - organizer_country is inferred from the 2026 organizers' affiliations (US based companies and ISRG)

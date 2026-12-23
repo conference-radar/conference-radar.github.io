@@ -41,14 +41,17 @@ editions:
     date: 2026-01-05
 - year: 2027
   label: 8th edition, with AAAI-27
+  start: 2027-02-23
+  end: 2027-02-23
   location: Montreal, Canada
   url: https://wo-mapf.github.io/aaai27/
   deadlines:
   - kind: submission
     date: 2026-11-25
+    tz: AoE
     label: Moved from 2026-11-20
   - kind: notification
-    date: 2026-12-02
+    date: 2026-12-14
 sources:
 - https://wo-mapf.github.io/aaai27/
 - https://wo-mapf.github.io/aaai27/call/
@@ -57,6 +60,5 @@ sources:
 - https://aaai.org/conference/aaai/aaai-27/aaai-27-workshop-program-list/
 - https://portal.core.edu.au/conf-ranks/?search=WoMAPF&by=all&source=ICORE2026
 unverified:
-- WoMAPF 2027 workshop day not announced; AAAI-27 workshops are on February 22 to 23, 2027
 - Camera-ready deadline for 2027 not announced
-last_verified: 2026-11-20
+last_verified: 2026-12-23

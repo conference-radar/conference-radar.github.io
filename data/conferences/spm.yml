@@ -56,8 +56,33 @@ editions:
   - kind: camera_ready
     date: 2026-06-02
 - year: 2027
+  start: 2027-06-21
+  end: 2027-06-25
   location: Singapore (International Geometry Summit 2027, Suntec Singapore Convention and Exhibition Centre)
-  url: https://igs2027singapore.github.io/
+  url: https://spmconf2027.github.io/
+  deadlines:
+  - kind: abstract
+    date: 2027-01-31
+    tz: AoE
+  - kind: submission
+    date: 2027-02-07
+    tz: AoE
+    label: Full papers
+  - kind: notification
+    date: 2027-03-26
+    tz: AoE
+    label: First review
+  - kind: other
+    date: 2027-04-23
+    tz: AoE
+    label: Revised papers
+  - kind: notification
+    date: 2027-05-10
+    tz: AoE
+    label: Final decision
+  - kind: camera_ready
+    date: 2027-05-24
+    tz: AoE
 sources:
 - https://spmconf2026.github.io/
 - https://spmconf2026.github.io/cfp.html
@@ -65,7 +90,7 @@ sources:
 - https://igs2027singapore.github.io/
 - https://portal.core.edu.au/conf-ranks/?search=SPM&by=all&source=ICORE2026
 - https://github.com/ccfddl/ccf-deadlines (CCF 2026 list PDF)
+- https://spmconf2027.github.io/
 unverified:
-- SPM 2027 exact days within IGS 2027 (June 21 to 25, 2027) and deadlines not yet published; no SPM 2027 website or call for papers yet
 - CCF rank checked in a mirror of the CCF 2026 list PDF, not on ccf.org.cn directly
-last_verified: 2026-11-07
+last_verified: 2026-12-23

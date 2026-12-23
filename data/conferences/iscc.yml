@@ -47,17 +47,26 @@ editions:
     date: 2026-05-07
     label: Posters and demos
 - year: 2027
-  location: Kefalonia, Greece
+  start: 2027-06-22
+  end: 2027-06-25
+  location: Argostoli, Kefalonia, Greece
+  url: https://ieee-iscc.computer.org/2027/
   status: tentative
-  deadlines: []
+  deadlines:
+  - kind: submission
+    date: 2027-02-01
+    label: Papers (firm)
+  - kind: notification
+    date: 2027-03-20
 sources:
 - https://ieee-iscc.computer.org/2026/
 - https://ieee-iscc.computer.org/2026/call-for-papers/
 - https://ieee-iscc.computer.org/2026/registration/
 - https://ieee-iscc.computer.org/
 - https://portal.core.edu.au/conf-ranks/?search=ISCC&by=all&source=ICORE2026
+- https://ieee-iscc.computer.org/2027/
+- https://ieee-iscc.computer.org/2027/call-for-papers-2/
 unverified:
-- ISCC 2027 dates and deadlines (only the location, Kefalonia, is announced on the 2026 site)
 - Camera-ready date for ISCC 2026 main track papers
 - Sponsoring IEEE society
-last_verified: 2026-09-28
+last_verified: 2026-12-23

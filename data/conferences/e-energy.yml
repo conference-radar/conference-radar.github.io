@@ -48,23 +48,49 @@ editions:
     tz: EST
     label: Winter cycle
 - year: 2027
-  url: https://eenergy27fall.hotcrp.com/
+  location: Hyatt Regency Atlanta, Atlanta, USA (part of ACM Sustainability Week, June 5 to 11, 2027)
+  url: https://energy.acm.org/conferences/eenergy/2027/
   deadlines:
   - kind: abstract
-    date: 2026-09-12
-    time: "07:59"
-    tz: EDT
-    label: Fall cycle registration
+    date: 2026-09-11
+    time: "23:59"
+    tz: AoE
+    label: Fall cycle
   - kind: submission
-    date: 2026-09-19
-    time: "07:59"
-    tz: EDT
+    date: 2026-09-18
+    time: "23:59"
+    tz: AoE
+    label: Fall cycle
+  - kind: notification
+    date: 2026-11-06
     label: Fall cycle
   - kind: other
     date: 2026-11-20
-    time: "00:00"
-    tz: EST
-    label: Fall cycle resubmission
+    time: "23:59"
+    tz: AoE
+    label: Fall cycle revision
+  - kind: abstract
+    date: 2027-01-08
+    time: "23:59"
+    tz: AoE
+    label: Winter cycle
+  - kind: submission
+    date: 2027-01-15
+    time: "23:59"
+    tz: AoE
+    label: Winter cycle
+  - kind: notification
+    date: 2027-03-05
+    label: Winter cycle
+  - kind: other
+    date: 2027-03-19
+    time: "23:59"
+    tz: AoE
+    label: Winter cycle revision
+  - kind: camera_ready
+    date: 2027-04-30
+    time: "23:59"
+    tz: AoE
 sources:
 - https://eenergy26fall.hotcrp.com/deadlines
 - https://eenergy26winter.hotcrp.com/deadlines
@@ -74,9 +100,9 @@ sources:
 - https://energysp.github.io/
 - https://energysp.github.io/past25.html
 - https://portal.core.edu.au/conf-ranks/?search=e-Energy&by=all&source=ICORE2026
-last_verified: 2026-11-14
+- https://energy.acm.org/conferences/eenergy/2027/
+last_verified: 2026-12-23
 unverified:
-- The official site energy.acm.org blocks automated access, so the 2026 conference dates, notification dates and the 2027 location could not be checked
-- The ACM DL proceedings call 2026 the 17th edition; the 2027 fall HotCRP site also says 17th, likely a copy error
-- ACM e-Energy 2027 winter cycle deadlines not yet posted
 - Acceptance rate not checked
+- e-Energy 2027 days within the Sustainability Week (June 5 to 11, 2027) not stated
+- 2026 conference and notification dates not checked on the official site

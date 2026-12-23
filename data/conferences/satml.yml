@@ -47,9 +47,10 @@ editions:
     date: 2025-12-10
     tz: AoE
 - year: 2027
+  start: 2027-05-03
+  end: 2027-05-06
   location: Reykjavik, Iceland
   url: https://satml.org/
-  status: tentative
   deadlines:
   - kind: abstract
     date: 2026-09-22
@@ -79,6 +80,10 @@ editions:
     date: 2027-02-01
     tz: AoE
     label: Revision notification
+  - kind: other
+    date: 2027-01-14
+    tz: AoE
+    label: Final artifacts due
 sources:
 - https://satml.org/
 - https://satml.org/call-for-papers/
@@ -87,8 +92,8 @@ sources:
 - https://satml.org/past/
 - https://portal.core.edu.au/conf-ranks/?search=SaTML&by=all&source=all&sort=atitle&page=1
 - https://github.com/ccfddl/ccf-deadlines
+- https://satml.org/attend/
 unverified:
-- SaTML 2027 exact dates (site says 'Early May, 2027') and camera-ready date (mid-February 2027, exact date TBC)
-  not fixed
 - Acceptance rate and fees not found on official pages
-last_verified: 2026-09-29
+- SaTML 2027 camera-ready date (the call for papers says mid-February 2027, exact date TBC; the attendance page says March 19)
+last_verified: 2026-12-23

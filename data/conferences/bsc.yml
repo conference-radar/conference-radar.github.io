@@ -40,8 +40,16 @@ editions:
   - kind: notification
     date: 2025-04-20
 - year: 2027
-  location: Edmonton, Alberta, Canada
+  start: 2027-06-06
+  end: 2027-06-09
+  location: University of Alberta, Edmonton, Canada
   url: https://infotheory.ca/bsc2027/
+  deadlines:
+  - kind: abstract
+    date: 2027-02-01
+    label: Two-page extended abstracts
+  - kind: notification
+    date: 2027-04-05
 sources:
 - https://infotheory.ca/
 - http://infotheory.ca/bsc2025/
@@ -53,7 +61,6 @@ sources:
 - https://infotheory.ca/bsc2027/
 - https://infotheory.ca/bsc2027/index.php/call-for-papers/
 - https://portal.core.edu.au/conf-ranks/?search=BSC&by=all&source=ICORE2026
-last_verified: 2026-10-31
+last_verified: 2026-12-23
 unverified:
-- BSC 2027 dates, deadlines and proceedings format not announced (site only says Edmonton, summer 2027)
 - Deadline times and time zones are not stated on the 2025 site

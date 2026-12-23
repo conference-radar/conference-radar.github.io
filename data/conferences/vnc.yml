@@ -74,9 +74,25 @@ editions:
     date: 2026-04-30
     label: Final papers and author registration
 - year: 2027
+  start: 2027-05-12
+  end: 2027-05-14
   location: Fukuoka, Japan
-  url: https://vnc2026.ieee-vnc.org/
-  deadlines: []
+  url: https://vnc2027.ieee-vnc.org/
+  deadlines:
+  - kind: submission
+    date: 2027-01-10
+    label: Full and short papers
+  - kind: submission
+    date: 2027-02-28
+    label: Posters and demos
+  - kind: notification
+    date: 2027-03-10
+    label: Full and short papers
+  - kind: notification
+    date: 2027-03-20
+    label: Posters and demos
+  - kind: camera_ready
+    date: 2027-04-15
 sources:
 - https://vnc2026.ieee-vnc.org/
 - https://vnc2026.ieee-vnc.org/call-papers
@@ -87,9 +103,10 @@ sources:
 - https://portal.core.edu.au/conf-ranks/?search=VNC&by=all&source=ICORE2026&sort=atitle&page=1
 - https://www.ccf.org.cn/Academic_Evaluation/By_category/
 - https://dblp.org/db/conf/vnc/index.html
+- https://vnc2027.ieee-vnc.org/
+- https://vnc2027.ieee-vnc.org/authors
 unverified:
-- VNC 2027 dates and deadlines (only the Fukuoka location announced on the 2026 site; no 2027 site yet)
 - Original 2026 full paper deadline before the first extension (not shown on the 2026 site)
 - CCF absence checked via the ccfddl mirror of the CCF 2026 list PDF, not on ccf.org.cn directly
 - Acceptance rate not published on the official sites
-last_verified: 2026-10-04
+last_verified: 2026-12-23

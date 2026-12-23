@@ -57,8 +57,21 @@ editions:
     date: 2025-07-18
 - year: 2027
   label: 3rd ECE
+  start: 2027-08-18
+  end: 2027-08-19
   location: Johor Bahru, Malaysia
   url: https://fke.utm.my/ece2027/
+  deadlines:
+  - kind: submission
+    date: 2027-03-15
+    label: Full papers
+  - kind: notification
+    date: 2027-05-15
+  - kind: other
+    date: 2027-05-30
+    label: Early bird registration
+  - kind: camera_ready
+    date: 2027-06-15
 sources:
 - https://fke.utm.my/ece2025/
 - https://fke.utm.my/ece2025/callpaper/
@@ -66,6 +79,4 @@ sources:
 - https://www.utm.my/ece2023/
 - https://fke.utm.my/ece2027/
 - https://portal.core.edu.au/conf-ranks/?search=ECE&by=all&source=ICORE2026
-unverified:
-- ECE2027 dates and deadlines (the site only shows a call for papers in July 2027)
-last_verified: 2026-10-11
+last_verified: 2026-12-23

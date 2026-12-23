@@ -48,9 +48,21 @@ editions:
     tz: AoE
 - year: 2027
   label: 3rd edition, with ACL 2027 (August 2027; workshop day TBA)
+  start: 2027-08-18
+  end: 2027-08-18
   location: Kyoto, Japan
   url: https://www.ancientnlp.com/alp2027/
   status: tentative
+  deadlines:
+  - kind: submission
+    date: 2027-04-01
+    label: Preliminary date
+  - kind: notification
+    date: 2027-04-20
+    label: Preliminary date
+  - kind: camera_ready
+    date: 2027-05-15
+    label: Preliminary date
 sources:
 - https://www.ancientnlp.com/
 - https://www.ancientnlp.com/alp2025/
@@ -61,7 +73,6 @@ sources:
 - https://www.ancientnlp.com/alp2027/organization/
 - https://aclanthology.org/venues/alp/
 - https://portal.core.edu.au/conf-ranks/?search=ALP&by=all&source=ICORE2026
-last_verified: 2026-10-31
+last_verified: 2026-12-23
 unverified:
-- "ALP 2027 dates are preliminary: submission March 2027, notification April 2027, camera-ready May 2027 (exact days TBA)"
-- Exact day of ALP 2027 within ACL 2027
+- ALP 2027 deadlines are from a preliminary call; the final ones come with the second call

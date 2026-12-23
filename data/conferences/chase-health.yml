@@ -52,8 +52,29 @@ editions:
     tz: PDT
     label: Regular and short papers (extended from 2026-05-04)
 - year: 2027
+  start: 2027-08-02
+  end: 2027-08-05
   location: Chapel Hill, North Carolina, USA
   url: https://conferences.computer.org/chase2027/
+  deadlines:
+  - kind: submission
+    date: 2027-01-31
+    label: Papers
+  - kind: notification
+    date: 2027-03-20
+    label: Papers
+  - kind: submission
+    date: 2027-04-06
+    label: Posters and demos
+  - kind: camera_ready
+    date: 2027-05-01
+    label: Papers
+  - kind: notification
+    date: 2027-05-01
+    label: Posters and demos
+  - kind: camera_ready
+    date: 2027-05-31
+    label: Posters and demos
 sources:
 - https://conferences.computer.org/chase2026/
 - https://conferences.computer.org/chase2026/call_for_paper.html
@@ -66,7 +87,6 @@ sources:
 - https://conferences.computer.org/chase2022/
 - https://portal.core.edu.au/conf-ranks/?search=CHASE&by=all&source=ICORE2026
 unverified:
-- CHASE 2027 is announced for early August 2027 in Chapel Hill; exact dates and deadlines not yet published
 - The official pages do not name the digital library for the proceedings (IEEE Xplore or ACM DL)
 - Acceptance rate and registration fee not published on the official site
-last_verified: 2026-10-17
+last_verified: 2026-12-23

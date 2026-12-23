@@ -28,22 +28,21 @@ notes:
   - Not listed in ICORE2026 or the CCF list
 editions:
   - year: 2027
+    start: 2027-02-23
+    end: 2027-02-23
     location: Montreal, Canada (with AAAI-27)
     url: https://loyalagents.github.io/aaai27/
     deadlines:
-      - kind: submission
-        date: 2026-11-27
-        tz: AoE
-        label: Papers (extended from Nov 20)
-      - kind: notification
-        date: 2026-12-09
-        tz: AoE
-      - kind: camera_ready
-        date: 2027-01-15
-        tz: AoE
+    - kind: submission
+      date: 2026-11-27
+      tz: AoE
+      label: Papers (extended from Nov 20)
+    - kind: notification
+      date: 2026-12-10
+    - kind: camera_ready
+      date: 2027-01-15
+      tz: AoE
 sources:
   - https://loyalagents.github.io/aaai27/
   - https://portal.core.edu.au/conf-ranks/?search=Loyal&by=all&source=ICORE2026
-last_verified: 2026-11-27
-unverified:
-  - Workshop day not fixed yet (February 22 or 23, 2027, assigned by AAAI), so no start date is recorded
+last_verified: 2026-12-23

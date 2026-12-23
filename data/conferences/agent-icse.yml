@@ -42,6 +42,8 @@ editions:
     date: 2026-01-26
     tz: AoE
 - year: 2027
+  start: 2027-04-26
+  end: 2027-04-26
   location: Dublin, Ireland (with ICSE 2027, 2027-04-25 to 2027-05-01)
   url: https://conf.researchr.org/home/icse-2027/agent-2027
   deadlines:
@@ -50,7 +52,7 @@ editions:
     tz: AoE
     label: Extended from 2026-11-13 (firm, no further extension)
   - kind: notification
-    date: 2026-12-11
+    date: 2026-12-21
     tz: AoE
   - kind: camera_ready
     date: 2027-01-29
@@ -61,5 +63,5 @@ sources:
 - https://conf.researchr.org/series/agent
 - https://portal.core.edu.au/conf-ranks/?search=AGENT&by=all&source=ICORE2026
 unverified:
-- Exact AGENT 2027 workshop day within ICSE 2027 (2027-04-25 to 2027-05-01) not announced
-last_verified: 2026-11-20
+- AGENT 2027 notification (the call text says 2026-12-11, the important dates box says 2026-12-21; the later date is recorded)
+last_verified: 2026-12-23

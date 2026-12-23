@@ -45,11 +45,14 @@ editions:
   - kind: camera_ready
     date: 2026-04-30
 - year: 2027
-  label: JSSPP 2027 with IPDPS 2027 (June 2027, pending approval)
+  label: JSSPP 2027 (30th), with IPDPS 2027 (June 1 to 5, 2027)
   location: Seattle, USA (with IPDPS 2027)
   url: https://jsspp.org/
-  status: tentative
-  deadlines: []
+  deadlines:
+  - kind: submission
+    date: 2027-02-07
+  - kind: notification
+    date: 2027-02-28
 sources:
 - https://jsspp.org/
 - https://jsspp.org/index.php?page=deadlines
@@ -59,6 +62,6 @@ sources:
 - https://portal.core.edu.au/conf-ranks/?search=JSSPP&by=all&source=ICORE2026
 - https://github.com/ccfddl/ccf-deadlines (CCF 2026 list mirror)
 unverified:
-- JSSPP 2027 deadlines not yet announced; the site lists the workshop with IPDPS 2027 in Seattle as pending approval
 - CCF rank checked via a mirror of the CCF 2026 list, not on ccf.org.cn directly
-last_verified: 2026-10-17
+- JSSPP 2027 workshop day within IPDPS 2027 and the camera-ready date are TBA as of 2026-12-23
+last_verified: 2026-12-23
