@@ -17,7 +17,7 @@ indexing: [Scopus, EI, DBLP]
 rank:
   core: Unranked
 acceptance_rate: 48% (2025, 12/25)
-fee: 560 USD / 3,900 CNY paper author registration (2025, joint NSS-SocialSec)
+fee: 600 USD / 4,000 CNY paper author, 300 USD / 2,000 CNY attendee (2026, joint NSS-SocialSec)
 typical:
   deadline_months: [7, 8, 9]
   conference_months: [10, 11, 12]
@@ -49,7 +49,6 @@ editions:
   end: 2026-11-01
   location: Hangzhou, China
   url: https://nsclab.org/nss2026/
-  status: tentative
   deadlines:
   - kind: submission
     date: 2026-09-30
@@ -58,9 +57,11 @@ editions:
   - kind: notification
     date: 2026-10-20
   - kind: camera_ready
-    date: 2026-10-27
+    date: 2026-10-29
+    label: Moved from 2026-10-27
 sources:
 - https://nsclab.org/nss2026/
+- https://nsclab.org/nss2026/registration.html
 - https://nsclab.org/nss2026/committees.html
 - https://nsclab.org/nss-socialsec2025/
 - https://nsclab.org/nss-socialsec2024/
@@ -70,7 +71,6 @@ sources:
 unverified:
 - '2026 dates conflict: nsclab.org/nss2026 says Oct 30 to Nov 1, 2026; the Springer LNCS forthcoming list (Aug 19,
   2026) says Oct 24 to 26, 2026'
-- 2026 registration fee not announced (page says TBD and shows 490 USD / 3,500 CNY carried over from the ML4CS 2025
-  template)
-- 2026 journal special issue list appears to be template text
-last_verified: 2026-09-29
+- 2026 journal special issues and publication details (the call says TBD)
+- 2027 edition not announced on the 2026 site as of 2026-12-23
+last_verified: 2026-12-23

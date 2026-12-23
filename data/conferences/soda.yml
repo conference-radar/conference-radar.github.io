@@ -23,25 +23,40 @@ notes:
 - Jointly sponsored by SIAM and ACM SIGACT; the flagship conference on discrete algorithms and, with STOC and FOCS, one of the main theory venues
 - Proceedings published by SIAM (SODA 2025 and SODA 2026 volumes on SIAM epubs)
 - Submissions through HotCRP with a single deadline in early July; the conference is held in January
-- SODA 2027 is the 38th edition
+- SODA 2027 is the 38th edition, held jointly with ALENEX (January 24 to 25) and SOSA (January 25 to 27) in Philadelphia
+- Lightweight double-blind review with a rebuttal phase; no page limit, but the merits must be clear in the first ten pages; in person only
 - CORE A* (ICORE2026), CCF A
 editions:
 - year: 2026
-  url: https://www.siam.org/conferences-events/siam-conferences/soda26/
+  start: 2026-01-11
+  end: 2026-01-14
+  location: Vancouver, Canada (Hyatt Regency Vancouver)
+  url: https://www.siam.org/conferences-events/past-event-archive/soda26/
   deadlines:
   - kind: submission
     date: 2025-07-15
     time: "07:59"
     tz: EDT
 - year: 2027
+  start: 2027-01-24
+  end: 2027-01-27
+  location: Philadelphia, Pennsylvania, USA (Sheraton Philadelphia Downtown)
   url: https://www.siam.org/conferences-events/siam-conferences/soda27/
   deadlines:
   - kind: submission
-    date: 2026-07-10
-    time: "07:59"
-    tz: EDT
+    date: 2026-07-09
+    time: "23:59"
+    tz: AoE
+  - kind: other
+    date: 2026-09-04
+    label: Author responses (initial reviews released by 2026-09-01)
+  - kind: other
+    date: 2026-12-21
+    label: Early registration
 sources:
 - https://www.siam.org/conferences-events/siam-conferences/soda27/
+- https://www.siam.org/conferences-events/siam-conferences/soda27/submissions/
+- https://www.siam.org/conferences-events/past-event-archive/soda26/
 - https://soda27.hotcrp.com/
 - https://soda27.hotcrp.com/deadlines
 - https://soda26.hotcrp.com/deadlines
@@ -50,7 +65,5 @@ sources:
 - https://portal.core.edu.au/conf-ranks/?search=SODA&by=all&source=ICORE2026&sort=atitle&page=1
 - https://www.ccf.org.cn/Academic_Evaluation/By_category/
 unverified:
-- SODA 2026 and SODA 2027 conference dates and locations (siam.org blocks direct fetch, so they could not be read from the official page)
-- Notification date and any rebuttal phase for SODA 2027
-- Co-located events (SOSA, ALENEX) and their deadlines
-last_verified: 2026-10-17
+- SODA 2027 notification date (the official page says only October 2026)
+last_verified: 2026-12-23

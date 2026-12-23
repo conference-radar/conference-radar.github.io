@@ -11,16 +11,19 @@ organizer: Telkom University Center of Excellence for Advanced Intelligent Commu
 organizer_country: [indonesia]
 proceedings: IEEE Xplore
 archival: true
+fee: 439 USD IEEE member, 514 USD non-member, 399 to 414 USD students (2026, non-Indonesian); 3.75 to 4.75 million IDR for Indonesian authors
 typical:
-  deadline_months: [7]
+  deadline_months: [7, 10]
   conference_months: [8, 11, 12]
 links:
   website: https://softt.telkomuniversity.ac.id/
 notes:
 - 2026 edition run by the University Center of Excellence for Advanced Intelligent Communications (AICOMS), Telkom
   University, with the IEEE Indonesia Section as sponsor
-- Proceedings in IEEE Xplore (2019, 2021, 2022, 2025 editions)
-- Held in Malaysia and Indonesia (Kuala Lumpur 2019, Bandung 2021, Johor Bahru 2022, Lombok 2025, Yogyakarta 2026)
+- Started in 2017; proceedings in IEEE Xplore (2019, 2021, 2022, 2025 editions)
+- Held in Malaysia and Indonesia (Bandung 2017 and 2018, Kuala Lumpur 2019, Bandung 2020 and 2021, both virtual, Johor
+  Bahru 2022, Lombok 2025, Yogyakarta 2026)
+- Papers are 4 to 7 pages in IEEE format; one registration covers one paper
 - Topics cover telecommunication, signal processing, electromagnetics and networking
 - 2026 edition is hybrid; not listed in the ICORE2026 CORE portal
 editions:
@@ -30,23 +33,31 @@ editions:
   location: Lombok, Indonesia
   url: https://doi.org/10.1109/softt67007.2025.11213483
 - year: 2026
-  start: 2026-11-30
+  label: 8th SOFTT
+  start: 2026-12-01
+  end: 2026-12-02
   location: Yogyakarta, Indonesia (hybrid)
   url: https://softt.telkomuniversity.ac.id/
   deadlines:
   - kind: submission
-    date: 2026-07-20
+    date: 2026-10-30
+    label: Extended from 2026-07-20
+  - kind: notification
+    date: 2026-11-10
+    label: Moved from 2026-09-20
+  - kind: camera_ready
+    date: 2026-11-20
+    label: Moved from 2026-10-20
 sources:
 - https://cmanis.ieee.id/showsallconference
 - https://softt.telkomuniversity.ac.id/
+- https://softt.telkomuniversity.ac.id/cfp.html
 - https://api.crossref.org/works/10.1109/softt67007.2025.11213483
 - https://api.crossref.org/works/10.1109/softt56880.2022.10010039
 - https://api.crossref.org/works/10.1109/softt54252.2021.9673144
 - https://api.crossref.org/works/10.1109/softt48120.2019.9068632
 - https://portal.core.edu.au/conf-ranks/?search=SOFTT&by=all&source=ICORE2026
 unverified:
-- 2026 end date, notification and camera-ready dates (the official site blocked automated access; start date and
-  submission deadline are from the IEEE Indonesia Section conference list)
-- Organizers of the editions held in Malaysia (2019, 2022), and whether editions took place in 2020, 2023 or 2024
-- Acceptance rate and fees not checked
-last_verified: 2026-11-14
+- Editions in 2023 and 2024 (the history table on the official site goes from 2022 to 2025, although 2025 is called the 7th)
+- Acceptance rate not checked
+last_verified: 2026-12-23
