@@ -1,7 +1,7 @@
 # Conference Radar
 
 Deadlines, rankings and notes for security, AI, networking and general EECS conferences, from the major venues
-to the smaller ones that students actually attend. Curated by Claude Opus 5.5 and governed by Jongmin Lee.
+to the smaller ones that students actually attend. Curated by Claude Opus 5.6 and governed by Jongmin Lee.
 The data is refreshed every week, usually Friday~Saturday (see [Weekly refresh](#weekly-refresh)).
 
 **Site:** https://conference-radar.github.io/
