@@ -12,12 +12,13 @@ organizer_country: [australia, new-zealand]
 proceedings: IEEE Xplore
 archival: true
 typical:
+  deadline_months: [7, 8, 9]
   conference_months: [9, 11]
 links:
-  website: https://attend.ieee.org/aupec/
+  website: https://attend.ieee.org/aupec-2026/
 notes:
 - Annual power engineering conference of Australian and New Zealand universities, hosted by a different university each year
-- Held in Australia in recent editions (2020 Hobart, 2021 virtual, 2023 Ballarat)
+- Held in Australia in recent editions (2020 Hobart, 2021 virtual, 2023 Ballarat, 2025 Brisbane, 2026 Hobart); 2026 was the 36th edition
 - Proceedings published by IEEE (IEEE Xplore, print on demand via Curran)
 - Student-friendly regional venue for power and energy research
 - Not listed in the CORE ICORE2026 portal
@@ -25,16 +26,37 @@ editions:
 - year: 2026
   start: 2026-11-02
   end: 2026-11-06
+  location: Hobart, Tasmania, Australia (University of Tasmania)
   url: https://attend.ieee.org/aupec-2026/
+  deadlines:
+  - kind: submission
+    date: 2026-09-12
+    time: "23:59"
+    tz: AEST
+    label: Full papers and abstract-only submissions (extended from 2026-07-31 and 2026-08-31)
+  - kind: other
+    date: 2026-08-31
+    time: "23:59"
+    tz: AEST
+    label: Tutorial and exhibition proposals (extended from 2026-07-31)
+  - kind: notification
+    date: 2026-09-30
+    label: Moved from 2026-08-28
+  - kind: camera_ready
+    date: 2026-10-09
+    time: "17:00"
+    tz: AEDT
+    label: Final full papers
 sources:
+- https://attend.ieee.org/aupec-2026/
+- https://attend.ieee.org/aupec-2026/aupec-key-dates/
+- https://attend.ieee.org/aupec/
 - https://ieee-pes.org/calendar/
 - https://www.proceedings.com/74449.html
 - https://www.proceedings.com/61167.html
 - https://www.proceedings.com/57909.html
 - https://portal.core.edu.au/conf-ranks/?search=AUPEC&by=all&source=ICORE2026
 unverified:
-- Official site attend.ieee.org/aupec-2026 could not be loaded on 2026-11-14 (blocked); 2026 host city and deadlines not confirmed
-- 2026 dates taken from the IEEE PES calendar
-- AUPEC 2027 host and dates not announced as of 2026-11-14
+- AUPEC 2027 host and dates not announced as of 2026-12-23
 - rank.ccf left out (power and energy venue, not expected in the CCF CS list)
-last_verified: 2026-11-14
+last_verified: 2026-12-23
