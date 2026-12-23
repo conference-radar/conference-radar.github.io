@@ -13,6 +13,7 @@ proceedings: 'Forensic Science International: Digital Investigation (Elsevier)'
 archival: true
 rank:
   ccf: C
+fee: 695 GBP (2027, in-person, early bird); 625 GBP for students and law enforcement
 typical:
   deadline_months: [9, 10]
   conference_months: [3, 4]
@@ -30,6 +31,24 @@ editions:
   end: 2026-03-27
   location: Linkoping, Sweden
   url: https://dfrws.org/conferences/dfrws-eu-2026/
+  deadlines:
+  - kind: abstract
+    date: 2025-10-03
+    label: Main track
+  - kind: submission
+    date: 2025-10-10
+    label: Main track
+  - kind: submission
+    date: 2025-11-14
+    label: Multimedia track
+  - kind: notification
+    date: 2025-11-28
+    label: Main track
+  - kind: notification
+    date: 2025-12-08
+    label: Multimedia track
+  - kind: camera_ready
+    date: 2025-12-17
 - year: 2027
   start: 2027-03-30
   end: 2027-04-02
@@ -48,7 +67,14 @@ editions:
     date: 2026-12-04
   - kind: camera_ready
     date: 2026-12-11
+  - kind: other
+    date: 2026-12-18
+    label: Workshops and presentations (rolling)
+  - kind: other
+    date: 2027-02-26
+    label: Posters (rolling)
 sources:
+- https://dfrws.org/conferences/dfrws-eu-2026/
 - https://groups.google.com/a/dfrws.org/g/dfsci/c/7kfytPeOjwk
 - https://groups.google.com/a/dfrws.org/g/dfsci/c/RqKUZ2OzB4c
 - https://groups.google.com/a/dfrws.org/g/dfsci/c/jN8Eva3p8_s/m/SNbkWf69AQAJ
@@ -56,8 +82,5 @@ sources:
 - https://dfrws.org/conferences/dfceurope2027/
 - https://portal.core.edu.au/conf-ranks/?search=DFRWS&by=all&source=ICORE2026
 unverified:
-- Official site blocks direct access (HTTP 403); dates and deadlines taken from the official DFRWS mailing-list announcements
-- DFRWS EU 2026 paper deadlines not confirmed
 - 'CCF C: the 2026 CCF list names ''DFRWS'' (dblp conf/dfrws), assumed to cover the European edition as for DFRWS USA and APAC'
-- Registration fees not confirmed
-last_verified: 2026-11-27
+last_verified: 2026-12-23

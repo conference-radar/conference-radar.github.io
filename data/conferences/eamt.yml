@@ -14,6 +14,7 @@ archival: true
 rank:
   core: C
 typical:
+  deadline_months: [1, 3]
   conference_months: [5, 6]
 links:
   website: https://eamt.org/eamt-annual-conference/
@@ -22,22 +23,54 @@ notes:
 - Annual conference of the European Association for Machine Translation; tracks for technical research, translators and users, implementations and case studies, and products and projects
 - Proceedings published by EAMT in the ACL Anthology (two volumes in 2024 and 2026)
 - Skipped in years when EAMT hosts MT Summit instead (2019, 2025)
-- Held in Europe every year (Ghent 2022, Tampere 2023, Sheffield 2024, Tilburg 2026)
+- Held in Europe every year (Ghent 2022, Tampere 2023, Sheffield 2024, Tilburg 2026, Barcelona 2027)
+- Research papers up to 10 pages, implementation papers 4 to 6 pages, product and project papers 2 pages (2027)
+- The old domain eamt2026.org is no longer run by the organizers, according to EAMT
 - CORE C (ICORE2026)
 editions:
 - year: 2026
   start: 2026-06-15
   end: 2026-06-18
   location: Tilburg, Netherlands
-  url: https://eamt2026.org/
+  url: https://eamt2026.ismt-csai.nl/
+  deadlines:
+  - kind: submission
+    date: 2026-03-27
+    time: "23:59"
+    tz: CEST
+    label: Papers (extended from 2026-03-18)
+  - kind: notification
+    date: 2026-04-24
+  - kind: camera_ready
+    date: 2026-05-11
+    time: "23:59"
+    tz: CEST
+- year: 2027
+  label: 27th edition
+  start: 2027-05-03
+  end: 2027-05-06
+  location: Barcelona, Spain
+  url: https://www.eamt2027.org/
+  deadlines:
+  - kind: submission
+    date: 2027-01-31
+    time: "23:59"
+    tz: AoE
+    label: Papers
+  - kind: notification
+    date: 2027-03-24
+  - kind: camera_ready
+    date: 2027-04-05
+    time: "23:59"
+    tz: AoE
 sources:
+- https://www.eamt2027.org/
+- https://www.eamt2027.org/calls/
+- https://eamt2026.ismt-csai.nl/calls-for-papers
 - https://eamt.org/
 - https://eamt.org/eamt-annual-conference/
 - https://eamt.org/eamt-annual-conference-peer-review-policy/
 - https://aclanthology.org/venues/eamt/
 - https://aclanthology.org/volumes/2026.eamt-1/
 - https://portal.core.edu.au/conf-ranks/?search=EAMT&by=all&source=ICORE2026
-unverified:
-- EAMT 2026 deadlines (eamt2026.org could not be reached on 2026-10-11)
-- EAMT 2027 dates and location not announced as of 2026-10-11
-last_verified: 2026-10-11
+last_verified: 2026-12-23

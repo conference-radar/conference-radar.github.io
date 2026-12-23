@@ -40,11 +40,18 @@ editions:
   url: https://hub.imt-atlantique.fr/fps2025/
   deadlines:
   - kind: submission
-    date: 2025-09-15
+    date: 2025-09-30
+    time: "23:59"
+    tz: AoE
+    label: Abstract and full paper (firm, extended from September 15)
   - kind: notification
-    date: 2025-10-15
+    date: 2025-10-22
+    tz: AoE
+    label: Moved from October 15
   - kind: camera_ready
-    date: 2025-11-10
+    date: 2025-11-15
+    time: "23:59"
+    tz: AoE
 - year: 2026
   start: 2026-10-13
   end: 2026-10-16
@@ -76,6 +83,8 @@ editions:
     date: 2026-10-05
     label: Posters
 sources:
+- https://hub.imt-atlantique.fr/fps2025/
+- https://hub.imt-atlantique.fr/fps2025/authors/important-dates/
 - https://fps2026.uqo.ca/
 - https://fps2026.uqo.ca/?page_id=66
 - https://fps2026.uqo.ca/?page_id=56
@@ -88,7 +97,6 @@ sources:
 - http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=188518
 - http://www.wikicfp.com/cfp/program?id=1085
 unverified:
-- FPS 2025 deadlines taken from the WikiCFP entry posted by the organizers; the official site returns HTTP 403
 - FPS 2027 location (expected France by alternation) and dates not announced
 - Whether Université de Bretagne Occidentale co-hosted FPS 2025 could not be confirmed
-last_verified: 2026-09-28
+last_verified: 2026-12-23
