@@ -1,0 +1,79 @@
+id: ai4sc
+name: AI4SC (AAAI)
+full_name: AAAI Bridge on Artificial Intelligence for Scholarly Communication
+type: workshop
+tier: minor
+areas: [ai, nlp, data]
+region: worldwide
+language: english
+frequency: annual
+organizer: Organizers from FIZ Karlsruhe, TIB Hannover, University of Yaounde I, Temple University, Kansas State University, Louisiana State University and Cape Breton University; part of the AAAI Bridge Program
+organizer_country: [europe, usa, canada, other]
+proceedings: CEUR-WS (planned for 2027); TIB Open Conference Proceedings (2026)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [11, 12]
+  conference_months: [1, 2]
+links:
+  website: https://sites.google.com/view/ai4sc/home
+notes:
+- Bridge program event at the AAAI conference on AI for scholarly work, such as research assistants, literature analysis, scholarly knowledge graphs and research integrity
+- Held with AAAI 2025 (Philadelphia), 2026 (Singapore) and 2027 (Montreal)
+- Long papers of 10 to 15 pages, short papers of 5 to 9 pages and poster or demo papers below 5 pages, in CEUR style
+- 2027 proceedings go to CEUR-WS only if enough papers are accepted; the 2026 papers are in TIB Open Conference Proceedings
+- Proposed talks and lightning talk abstracts are non-archival and shared in a Zenodo community
+- Single-blind review by at least three program committee members
+- Attendance requires AAAI registration
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 2nd edition
+  start: 2026-01-20
+  end: 2026-01-20
+  location: Singapore (with AAAI 2026)
+  url: https://sites.google.com/view/ai4sc/edition/ai4sc-2026-40th-aaai
+  deadlines:
+  - kind: submission
+    date: 2025-11-10
+    tz: AoE
+    label: Extended from 2025-10-31
+  - kind: notification
+    date: 2025-11-15
+  - kind: camera_ready
+    date: 2025-11-30
+    tz: AoE
+- year: 2027
+  label: 3rd edition
+  start: 2027-02-16
+  end: 2027-02-17
+  location: Montreal, Canada (with AAAI 2027)
+  url: https://sites.google.com/view/ai4sc/edition/ai4sc-2027
+  deadlines:
+  - kind: submission
+    date: 2026-12-06
+    tz: AoE
+    label: Papers and proposed talks (extended from 2026-12-03)
+  - kind: notification
+    date: 2026-12-22
+  - kind: camera_ready
+    date: 2027-01-25
+    tz: AoE
+    label: Extended from 2027-01-14
+  - kind: other
+    date: 2027-02-09
+    tz: AoE
+    label: Lightning talk abstracts (extended from 2027-01-14)
+sources:
+- https://sites.google.com/view/ai4sc/edition/ai4sc-2027
+- https://sites.google.com/view/ai4sc/edition/ai4sc-2027/2027-submissions
+- https://sites.google.com/view/ai4sc/edition/ai4sc-2027/2027-important-dates
+- https://sites.google.com/view/ai4sc/edition/ai4sc-2026-40th-aaai/2026-important-dates
+- https://sites.google.com/view/ai4sc/edition/ai4sc-2026-40th-aaai/2026-proceedings
+- https://sites.google.com/view/ai4sc/edition/ai4sc-AAAI2025
+- https://aaai.org/conference/aaai/aaai-27/bridge-program-list/
+- https://portal.core.edu.au/conf-ranks/?search=AI4SC&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- CEUR-WS publication of the 2027 papers depends on the number of accepted papers

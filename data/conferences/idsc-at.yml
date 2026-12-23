@@ -1,0 +1,68 @@
+id: idsc-at
+name: iDSC
+full_name: Interdisciplinary Data Science Conference
+type: conference
+tier: minor
+areas: [data, ai, security]
+region: europe
+language: english
+frequency: biennial
+organizer: Salzburg University of Applied Sciences with a network of Austrian universities and AIT; hosted by Carinthia University of Applied Sciences in 2027
+organizer_country: [europe]
+proceedings: Springer (Data Science - Analytics and Applications)
+archival: true
+rank:
+  core: Unranked
+fee: 520 EUR early / 620 EUR regular, students 320 / 370 EUR (2027)
+typical:
+  deadline_months: [2]
+  conference_months: [5]
+links:
+  website: https://idsc.at/
+notes:
+- Austrian data science conference with research, industry and workshop tracks; formerly the International Data Science Conference
+- Small event, 14 to 18 papers per volume from 2017 to 2025
+- Held in 2017, 2019 and 2020, and every two years since 2021
+- Research papers of 10 to 12 pages are published by Springer Nature; industry and workshop submissions are 1 to 2 pages
+- The 2027 topics include data spaces, trustworthy AI, media forensics and cybersecurity
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 6th edition
+  start: 2025-05-26
+  end: 2025-05-28
+  location: Puch/Salzburg, Austria
+  url: https://idsc.at/recap-2025/
+- year: 2027
+  label: 7th edition
+  start: 2027-05-19
+  end: 2027-05-21
+  location: Carinthia University of Applied Sciences, Villach, Austria
+  url: https://idsc.at/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2027-02-08
+    time: "23:59"
+    tz: CET
+    label: Pre-registration (title and abstract)
+  - kind: submission
+    date: 2027-02-15
+    time: "23:59"
+    tz: CET
+    label: Research papers, industry contributions and workshop proposals
+  - kind: notification
+    date: 2027-03-31
+  - kind: camera_ready
+    date: 2027-04-30
+    time: "23:59"
+    tz: CEST
+sources:
+- https://idsc.at/
+- https://idsc.at/calls/c4p27/
+- https://idsc.at/proceedings/
+- https://idsc.at/registration-27/
+- https://idsc.at/wp-content/uploads/2026/10/2025_IDSC_Conference_Programme_A5hoch.pdf
+- https://link.springer.com/conference/idsc
+- https://portal.core.edu.au/conf-ranks/?search=iDSC&by=all&source=ICORE2026
+last_verified: 2026-12-23

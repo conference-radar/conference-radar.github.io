@@ -1,0 +1,47 @@
+id: arti
+name: ARTI
+full_name: Workshop on Agentic Reasoning for Trustworthy Imagery
+type: workshop
+tier: minor
+areas: [vision, ai, security]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Workshop chairs (Singapore Institute of Technology, University of Glasgow, University of Toronto); satellite workshop of IEEE ICIP
+organizer_country: [singapore, europe, canada]
+proceedings: IEEE Xplore (ICIP 2026 Satellite Workshop Proceedings)
+archival: true
+typical:
+  deadline_months: [5]
+  conference_months: [9]
+links:
+  website: https://arti-icip.github.io/
+notes:
+- Half-day satellite workshop of IEEE ICIP 2026 in Tampere (two afternoon sessions on the last day)
+- "Scope: agentic systems that verify image authenticity and robustness, including visual forensics, watermarking, adversarial robustness and image restoration"
+- ICIP states that satellite workshop papers go through double-anonymous review and are included in IEEE Xplore
+- Papers follow the ICIP 2026 author kit and are submitted through the main conference system
+- Not listed in ICORE2026 or the CCF list
+editions:
+- year: 2026
+  label: With IEEE ICIP 2026
+  start: 2026-09-17
+  end: 2026-09-17
+  location: Tampere, Finland
+  url: https://arti-icip.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-05-20
+    label: Extended from 2026-05-13
+  - kind: notification
+    date: 2026-06-10
+  - kind: camera_ready
+    date: 2026-07-01
+sources:
+- https://arti-icip.github.io/
+- https://2026.ieeeicip.org/satellite-workshops/
+- https://2026.ieeeicip.org/ieee-icip-2026-daily-program/
+- https://portal.core.edu.au/conf-ranks/?search=ARTI&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No next edition found

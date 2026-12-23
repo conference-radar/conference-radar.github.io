@@ -1,0 +1,99 @@
+id: ieee-sustech
+name: IEEE SusTech
+full_name: IEEE Conference on Technologies for Sustainability
+type: conference
+tier: minor
+areas: [general, systems]
+region: north-america
+language: english
+frequency: annual
+organizer: IEEE Region 6, IEEE-USA, IEEE SSIT and the IEEE Oregon, San Fernando Valley, Foothill and Orange County Sections
+organizer_country: [usa]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [11, 1]
+  conference_months: [4]
+links:
+  website: https://ieee-sustech.org/
+notes:
+- IEEE conference on technology for sustainability (energy, smart grid, sustainable electronics, water, smart communities)
+- Technical co-sponsors include IEEE IAS, PES, TEMS and the IEEE Standards Association
+- Held every April on the US West Coast (Portland in 2023, 2024 and 2027; Santa Ana, California in 2025 and 2026); virtual
+  from 2020 to 2022
+- Two paper rounds, regular papers in November and late papers in January
+- Hybrid event in 2026 and 2027
+- Papers of 4 to 8 pages; a 2-page extended abstract is possible for an oral-only talk without publication
+- Papers that are not presented may be excluded from IEEE Xplore
+- Separate student poster contest
+- Started in 2013; not held in 2019 when it moved from November to April
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 13th edition
+  start: 2026-04-19
+  end: 2026-04-22
+  location: Santa Ana, California, USA
+  url: https://ieee-sustech.org/archives/home-2026/
+  deadlines:
+  - kind: submission
+    date: 2025-11-15
+    label: Regular papers (extended from 2025-11-01)
+  - kind: notification
+    date: 2025-12-15
+    label: Regular papers
+  - kind: camera_ready
+    date: 2026-01-31
+    label: Regular papers
+- year: 2027
+  label: 14th edition
+  start: 2027-04-18
+  end: 2027-04-21
+  location: Portland, Oregon, USA
+  url: https://ieee-sustech.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-11-15
+    tz: PST
+    label: Regular papers
+  - kind: notification
+    date: 2026-12-15
+    tz: PST
+    label: Regular papers
+  - kind: camera_ready
+    date: 2027-01-31
+    tz: PST
+    label: Regular papers
+  - kind: submission
+    date: 2027-01-10
+    tz: PST
+    label: Late papers
+  - kind: notification
+    date: 2027-02-09
+    tz: PST
+    label: Late papers
+  - kind: camera_ready
+    date: 2027-03-01
+    tz: PST
+    label: Late papers
+  - kind: other
+    date: 2027-02-16
+    tz: PST
+    label: Student poster abstracts
+sources:
+- https://ieee-sustech.org/
+- https://ieee-sustech.org/call-for-papers/
+- https://ieee-sustech.org/2026/sustech-2027-call-for-later-papers/
+- https://ieee-sustech.org/authors/
+- https://ieee-sustech.org/venue/
+- https://ieee-sustech.org/archives/
+- https://ieee-sustech.org/archives/home-2026/
+- https://ieee-sustech.org/archives/home-2026/call-for-papers-2026/
+- https://portal.core.edu.au/conf-ranks/?search=SusTech&by=all&source=ICORE2026
+unverified:
+- Deadline time of day not stated; the site says all dates and times are in Pacific Time but prints it as UTC-7
+- Acceptance rate not found on official pages
+last_verified: 2026-12-23

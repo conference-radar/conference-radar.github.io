@@ -1,0 +1,64 @@
+id: spirit-aixia
+name: SPIRIT
+full_name: Workshop on Strategies, Prediction, Interaction, and Reasoning in Italy
+type: workshop
+tier: minor
+areas: [ai]
+region: europe
+language: english
+frequency: irregular
+organizer: Steering committee from University of Naples Federico II and Politecnico di Milano, held with the AIxIA conference
+organizer_country: [europe]
+proceedings: CEUR-WS
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [10, 11]
+links:
+  website: https://sites.google.com/unical.it/spirit2026/home
+notes:
+- Workshop on algorithmic game theory, multi-agent systems, strategic reasoning and learning in games
+- Co-located with the AIxIA conference in Udine 2022, Rome 2023, Bolzano 2024 and Perugia 2026; no 2025 edition is listed
+- "Proceedings in joint CEUR-WS volumes: Vol-3345 (2022), Vol-3585 (2023), Vol-3883 (2024)"
+- Papers of 5 to 12 pages excluding references, CEUR one-column style, peer-reviewed
+- Also takes blue-skies papers, project descriptions and extended abstracts of papers published at major AI conferences
+- Very small; 5 accepted papers in 2026
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: SPIRIT 2024 (at AIxIA 2024)
+  start: 2024-11-27
+  end: 2024-11-27
+  location: Bolzano, Italy
+  url: https://sites.google.com/view/spirit2024/
+- year: 2026
+  label: SPIRIT 2026 (at AIxIA 2026)
+  start: 2026-10-08
+  end: 2026-10-08
+  location: Perugia, Italy
+  url: https://sites.google.com/unical.it/spirit2026/home
+  deadlines:
+  - kind: submission
+    date: 2026-07-13
+    tz: AoE
+    label: Extended from 2026-07-07
+  - kind: notification
+    date: 2026-08-07
+  - kind: camera_ready
+    date: 2026-10-01
+    tz: AoE
+sources:
+- https://sites.google.com/unical.it/spirit2026/home
+- https://sites.google.com/unical.it/spirit2026/call-for-papers
+- https://sites.google.com/unical.it/spirit2026/program
+- https://sites.google.com/unical.it/spirit2026/committees
+- https://sites.google.com/view/spirit2024/
+- https://ceur-ws.org/Vol-3883/
+- https://ceur-ws.org/Vol-3585/
+- https://ceur-ws.org/Vol-3345/
+- https://portal.core.edu.au/conf-ranks/?search=SPIRIT&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2026 page asks for CEUR-WS format but does not name the publisher; no 2026 volume was listed on CEUR-WS when checked

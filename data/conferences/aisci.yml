@@ -1,0 +1,59 @@
+id: aisci
+name: AISCI
+full_name: International Conference on Artificial Intelligence for Sustainability and Community Impact
+type: conference
+tier: minor
+areas: [ai, security, general]
+region: middle-east
+language: english
+organizer: Jadara University
+organizer_country: [other]
+proceedings: IEEE Xplore (accepted papers submitted for possible inclusion)
+archival: true
+rank:
+  core: Unranked
+fee: 150 USD IEEE member, 200 USD non-member, 100 to 125 USD student (2027, in-person author, normal registration)
+typical:
+  deadline_months: [4]
+  conference_months: [6]
+links:
+  website: https://jadara.edu.jo/aisci2027/
+notes:
+- Hosted by Jadara University in Irbid, Jordan; technically co-sponsored by the IEEE Jordan Section
+- Seven tracks on applied AI, including sustainable development, computing and cybersecurity, smart systems and healthcare
+- Standard length 6 pages in IEEE format, up to 8 with an extra charge of 25 USD per page
+- Double-blind review via Microsoft CMT; papers with a similarity index of 25% or higher are rejected without review
+- Virtual participation only for authors who cannot travel to Jordan
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  start: 2027-06-22
+  end: 2027-06-23
+  location: Irbid, Jordan
+  url: https://jadara.edu.jo/aisci2027/
+  deadlines:
+  - kind: submission
+    date: 2027-04-30
+    time: "23:59"
+    tz: UTC+3
+  - kind: notification
+    date: 2027-05-15
+  - kind: camera_ready
+    date: 2027-05-25
+    time: "23:59"
+    tz: UTC+3
+  - kind: other
+    date: 2027-06-05
+    time: "23:59"
+    tz: UTC+3
+    label: Registration
+sources:
+- https://jadara.edu.jo/aisci2027/
+- https://jadara.edu.jo/aisci2027/main.php?page=deadlines
+- https://jadara.edu.jo/aisci2027/main.php?page=cfp
+- https://jadara.edu.jo/aisci2027/main.php?page=fees
+- https://portal.core.edu.au/conf-ranks/?search=AISCI&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Publication in IEEE Xplore is announced as possible inclusion, subject to IEEE requirements
+- No earlier edition found; edition number and frequency not stated

@@ -1,0 +1,70 @@
+id: bibe
+name: IEEE BIBE
+full_name: IEEE International Conference on Bioinformatics and Bioengineering
+type: conference
+tier: minor
+areas: [ai, data]
+region: worldwide
+language: english
+frequency: annual
+organizer: IEEE BIBE steering committee
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: C
+fee: 560 USD (2026, regular), 540 USD (student)
+typical:
+  deadline_months: [8, 9, 10]
+  conference_months: [11, 12]
+links:
+  website: https://www.bibeconference.com/
+notes:
+- IEEE conference series on bioinformatics and bioengineering, founded in 2000; 26th edition in 2026
+- Accepted papers are submitted for inclusion in IEEE Xplore; in-person presentation was required in 2026
+- Recent editions were online (2023), in Kragujevac (2024), Athens (2025) and Shanghai (2026)
+- Papers up to 8 pages in IEEE format, submitted through EasyChair
+- Topics include computational biology, biomedical imaging, medical AI, wearable devices and brain-computer interfaces
+- Submission deadlines were extended in 2023, 2025 and 2026
+- CORE C (ICORE2026), not on the CCF 2026 list; not to be confused with IEEE BIBM
+editions:
+- year: 2025
+  start: 2025-11-06
+  end: 2025-11-08
+  location: Athens, Greece
+  url: https://easyconferences.eu/bibe2025/
+  deadlines:
+  - kind: submission
+    date: 2025-08-31
+    label: Extended from 2025-07-15
+  - kind: notification
+    date: 2025-09-30
+  - kind: camera_ready
+    date: 2025-10-25
+- year: 2026
+  start: 2026-11-27
+  end: 2026-11-29
+  location: Shanghai, China
+  url: https://www.bibeconference.com/
+  deadlines:
+  - kind: submission
+    date: 2026-10-01
+    label: Extended from 2026-08-22
+  - kind: notification
+    date: 2026-10-21
+sources:
+- https://www.bibeconference.com/
+- https://www.bibeconference.com/dates-fees.html
+- https://www.bibeconference.com/organization.html
+- https://easychair.org/cfp/BIBE2026
+- https://easyconferences.eu/bibe2025/
+- https://easychair.org/cfp/BIBE2024
+- https://bibe.conferences.computer.org/2023/
+- https://portal.core.edu.au/conf-ranks/?search=BIBE&by=all&source=ICORE2026
+- https://github.com/ccfddl/ccf-deadlines (CCF 2026 list PDF)
+last_verified: 2026-12-23
+unverified:
+- The EasyChair page for 2026 shows a later submission deadline (2026-10-31) than the conference site (2026-10-01)
+- No time zone given for the deadlines
+- Next edition (2027) not announced yet
+- CCF 2026 list checked in the PDF mirrored by ccfddl, not on ccf.org.cn directly

@@ -1,0 +1,73 @@
+id: gccce
+name: GCCCE
+full_name: Global Chinese Conference on Computers in Education
+name_local: 全球華人計算機教育應用大會
+type: conference
+tier: minor
+areas: [ai, general]
+region: asia-pacific
+language: mixed
+frequency: annual
+organizer: Global Chinese Society for Computers in Education (GCSCE), with a local host university
+organizer_country: [international]
+proceedings: GCCCE proceedings (published online by GCSCE, open access, ISSN)
+archival: true
+rank:
+  core: Unranked
+acceptance_rate: 74% (2026, 318/432)
+typical:
+  deadline_months: [1]
+  conference_months: [5, 6]
+links:
+  website: https://gcsce.net/
+notes:
+- Annual conference of the Global Chinese Society for Computers in Education on educational technology and AI in education; founded in 1997
+- Papers for the nine sub-conferences must be written in Chinese; all English papers go to the English Paper Track
+- "Chinese paper lengths: long 8 pages, short 4 pages, poster 2 pages, with title and abstract also in English"
+- Double-blind review; full manuscripts only, no abstract submissions
+- Proceedings are published by GCSCE itself as open access PDFs with ISSN, not by a commercial publisher
+- "2026: 318 of 432 papers accepted in the nine sub-conferences and the English track, including 95 long papers, 191 short papers and 32 posters"
+- Also has workshops, a doctoral student forum and a school teacher forum
+- Moves around the Chinese-speaking region (Beijing 2023, Wuxi and Hong Kong 2025, Hong Kong 2026, Singapore 2027)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-05-30
+  end: 2026-06-03
+  location: Hong Kong (The Chinese University of Hong Kong)
+  url: https://clst.fed.cuhk.edu.hk/gccce2026/en/
+  deadlines:
+  - kind: submission
+    date: 2026-01-23
+    label: Main conference (extended from 2026-01-08)
+  - kind: notification
+    date: 2026-03-06
+  - kind: camera_ready
+    date: 2026-03-31
+- year: 2027
+  start: 2027-05-31
+  end: 2027-06-03
+  location: Singapore (Singapore University of Social Sciences)
+  url: https://www.suss.edu.sg/gccce2027
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-06
+    label: Main conference (extended from 2026-12-15)
+  - kind: notification
+    date: 2027-02-25
+  - kind: camera_ready
+    date: 2027-03-31
+sources:
+- https://easychair.org/cfp/gccce2027
+- https://clst.fed.cuhk.edu.hk/gccce2026/en/
+- https://clst.fed.cuhk.edu.hk/gccce2026/wp-content/uploads/2026/10/Conference-Proceedings-CHIN-r1.pdf
+- https://gcsce.net/
+- https://gcsce.net/%E8%AB%96%E6%96%87%E9%9B%86/
+- http://gccce2025.jiangnan.edu.cn/index_en.htm
+- https://portal.core.edu.au/conf-ranks/?search=GCCCE&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2027 dates come from the organizers' EasyChair call; the 2027 website blocked automated access
+- The 2027 call does not name the proceedings publisher
+- Time and time zone of the deadlines are not stated

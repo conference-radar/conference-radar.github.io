@@ -1,0 +1,83 @@
+id: wims
+name: WIMS
+full_name: International Conference on Web Intelligence, Machine Intelligence and Semantics
+type: conference
+tier: minor
+areas: [data, ai]
+region: europe
+language: english
+frequency: irregular
+organizer: WIMS conference series, with an international committee; site and payments run by ACM SIGAPP French Chapter (SIGAPP.FR) in 2026
+organizer_country: [europe]
+proceedings: Springer CCIS
+archival: true
+rank:
+  core: Unranked
+fee: 400 EUR regular, 350 EUR online (2026)
+typical:
+  deadline_months: [5, 7]
+  conference_months: [10]
+links:
+  website: https://conferences.sigappfr.org/wims2026/
+notes:
+- Conference on web intelligence, agentic AI, knowledge graphs and semantic technologies
+- Formerly the International Conference on Web Intelligence, Mining and Semantics, with proceedings in the ACM Digital Library
+- The 10th edition was in 2020 and the 11th in 2026
+- The 2026 edition ran in parallel with BCI 2026 (Balkan Conference in Informatics) and IDC 2026
+- Full papers up to 15 pages, short papers up to 10 pages, posters up to 4 pages in Springer format
+- At least three reviewers, with a rebuttal step before the final decision
+- Two submission rounds in 2026
+- Online attendance possible for authors who cannot travel
+- Not the IEEE/WIC/ACM conference on Web Intelligence (WI)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 11th edition
+  start: 2026-10-12
+  end: 2026-10-14
+  location: Thessaloniki, Greece
+  url: https://conferences.sigappfr.org/wims2026/
+  deadlines:
+  - kind: submission
+    date: 2026-05-27
+    time: "23:59"
+    tz: AoE
+    label: Round 1 (extended from 2026-04-27)
+  - kind: notification
+    date: 2026-06-27
+    time: "23:59"
+    tz: AoE
+    label: Round 1
+  - kind: camera_ready
+    date: 2026-07-19
+    time: "23:59"
+    tz: AoE
+    label: Round 1
+  - kind: submission
+    date: 2026-07-05
+    time: "23:59"
+    tz: AoE
+    label: Round 2
+  - kind: notification
+    date: 2026-08-23
+    time: "23:59"
+    tz: AoE
+    label: Round 2
+  - kind: camera_ready
+    date: 2026-09-06
+    time: "23:59"
+    tz: AoE
+    label: Round 2
+sources:
+- https://conferences.sigappfr.org/wims2026/
+- https://conferences.sigappfr.org/wims2026/call-for-papers/
+- https://conferences.sigappfr.org/wims2026/proceedings/
+- https://conferences.sigappfr.org/wims2026/registration-fees-2/
+- https://conferences.sigappfr.org/wims2026/conference-chairs/
+- https://doi.org/10.1145/3405962
+- https://portal.core.edu.au/conf-ranks/?search=WIMS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The PDF call for papers gives October 11 to 14; the home page gives October 12 to 14, which is recorded
+- The separate important dates page still shows 2025 dates of another conference; the call for papers page is used
+- Next edition not announced yet

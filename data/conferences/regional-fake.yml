@@ -1,0 +1,85 @@
+id: regional-fake
+name: Regional-FAKE
+full_name: Workshop on Fake News Detection in Low-Resource Languages
+type: workshop
+tier: minor
+areas: [nlp, ai]
+region: south-asia
+language: english
+frequency: annual
+organizer: Workshop organizing committee (SSN College of Engineering, Kongu Engineering College and others); co-located with SPELLL
+organizer_country: [india]
+proceedings: Springer CCIS (SPELLL proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1, 8, 10]
+  conference_months: [5, 12]
+links:
+  website: https://spell-nine.vercel.app/
+notes:
+- Workshop on detecting fake news in low-resource languages such as Tamil, Malayalam and Kannada
+- Held with SPELLL since 2022, in India through December 2026 (Kottayam 2025, Coimbatore 2026) and in Galway, Ireland in 2027
+- The SPELLL workshop page says accepted and presented papers are published in Springer CCIS
+- Double-blind review on OpenReview; regular papers 12 to 16 pages and short papers 6 to 8 pages including references
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 4th edition, with SPELLL 2025
+  start: 2025-12-18
+  end: 2025-12-20
+  location: Kottayam, India (IIIT Kottayam)
+  url: https://spelll.org/SPELLL2025/workshop.html
+  deadlines:
+  - kind: submission
+    date: 2025-10-10
+    time: "23:59"
+    tz: IST
+    label: Date on the SPELLL page (the workshop site says 2025-09-20)
+- year: 2026
+  label: 5th edition, with SPELLL 2026
+  start: 2026-12-17
+  end: 2026-12-19
+  location: Coimbatore, India (Amrita Vishwa Vidyapeetham)
+  url: https://spelll.org/workshop.html
+  deadlines:
+  - kind: submission
+    date: 2026-08-17
+  - kind: notification
+    date: 2026-09-20
+  - kind: camera_ready
+    date: 2026-10-03
+- year: 2027
+  label: 6th edition, with SPELLL 2027
+  start: 2027-05-31
+  end: 2027-06-02
+  location: Galway, Ireland (University of Galway)
+  url: https://spelll.org/2027/workshop.html
+  deadlines:
+  - kind: submission
+    date: 2027-01-10
+    time: "23:59"
+    tz: IST
+    label: Time from the OpenReview form
+  - kind: notification
+    date: 2027-02-17
+  - kind: camera_ready
+    date: 2027-03-08
+sources:
+- https://spelll.org/2027/workshop.html
+- https://spelll.org/2027/index.html
+- https://spelll.org/2027/imp-dates.html
+- https://openreview.net/group?id=SPELLL.org/2027/Workshop/Regional-FAKE
+- https://spell-nine.vercel.app/
+- https://spelll.org/workshop.html
+- https://spelll.org/imp-dates.html
+- https://openreview.net/group?id=SPELLL.org/2026/Workshop/Regional-FAKE
+- https://spelll.org/SPELLL2025/workshop.html
+- https://portal.core.edu.au/conf-ranks/?search=Regional-FAKE&by=all&source=ICORE2026
+unverified:
+- The workshop's own site still shows the 2025 edition, so the 2027 dates come from the SPELLL pages
+- The SPELLL dates page says all submission deadlines are AoE, while the OpenReview form closes at 23:59 IST; the earlier one is shown
+- The 2027 edition is the sixth on OpenReview; the SPELLL 2027 page still says fifth, which was the 2026 edition
+- Exact workshop day within SPELLL not stated for 2026 and 2027
+last_verified: 2026-12-23

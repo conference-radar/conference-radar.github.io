@@ -1,0 +1,65 @@
+id: sa4me
+name: SA4ME
+full_name: International Workshop on Spatial Audio for Multisensory Experiences
+type: workshop
+tier: minor
+areas: [ai, vision, general]
+region: worldwide
+language: english
+organizer: ETRI and Pukyong National University (primary organizers); IEEE VR workshop
+organizer_country: [korea]
+proceedings: IEEE Xplore (archival track)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [12, 1]
+  conference_months: [2, 3]
+links:
+  website: https://sites.google.com/view/sa4me/home
+notes:
+- First edition in 2027, a half-day workshop at IEEE VR 2027
+- How scene understanding and sensor data can inform spatial audio for extended reality, telepresence and multi-user interaction
+- Round 1 is archival (IEEE Xplore, double-blind review); round 2 is non-archival (single-blind review) and also takes already published work
+- Research, position and demo papers of 2 to 6 pages without references
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: 1st SA4ME
+  start: 2027-02-27
+  end: 2027-02-27
+  location: Melbourne, Australia (with IEEE VR 2027)
+  url: https://sites.google.com/view/sa4me/home
+  deadlines:
+  - kind: submission
+    date: 2026-12-04
+    tz: AoE
+    label: Round 1 (archival)
+  - kind: notification
+    date: 2026-12-10
+    tz: AoE
+    label: Round 1 (archival)
+  - kind: camera_ready
+    date: 2027-01-10
+    tz: AoE
+    label: Round 1 (archival)
+  - kind: submission
+    date: 2027-01-21
+    tz: AoE
+    label: Round 2 (non-archival)
+  - kind: notification
+    date: 2027-01-30
+    tz: AoE
+    label: Round 2 (non-archival)
+  - kind: camera_ready
+    date: 2027-02-06
+    tz: AoE
+    label: Round 2 (non-archival)
+sources:
+- https://sites.google.com/view/sa4me/home
+- https://sites.google.com/view/sa4me/submission
+- https://ieeevr.org/2027/program/workshop/
+- https://portal.core.edu.au/conf-ranks/?search=SA4ME&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Whether the workshop will be repeated; the region follows IEEE VR

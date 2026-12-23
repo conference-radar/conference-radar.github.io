@@ -1,0 +1,68 @@
+id: llm4ecommerce
+name: LLM4ECommerce
+full_name: Workshop on Large Language Models for E-Commerce
+type: workshop
+tier: minor
+areas: [ai, nlp, data]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Workshop organizing committee (Michigan State University, Airbnb, Meta, Amazon, Pinterest)
+organizer_country: [usa]
+proceedings: WSDM Companion Proceedings (2027, authors may opt out)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5, 11]
+  conference_months: [2, 4, 8]
+links:
+  website: https://llm4ecommerce.github.io/
+notes:
+- Workshop on large language models for e-commerce (search, recommendation, advertising, customer service); the 2027 focus is shopping agents and multi-agent systems
+- Host conference changes; The Web Conference 2025 (Sydney), KDD 2025 (Toronto) and WSDM 2027 (Hong Kong)
+- Accepted 2027 papers go into the WSDM 2027 Companion Proceedings by default
+- Papers up to 5 pages including references in the ACM two-column format; double-blind review via Microsoft CMT
+- Accepted papers are posters and selected ones also get a 10-minute talk; in-person presentation required
+- Separate from the GenAIECommerce workshop (with RecSys) and ECNLP (with ACL venues)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 2nd edition, with KDD 2025
+  start: 2025-08-04
+  end: 2025-08-04
+  location: Toronto, Canada
+  url: https://kdd2025llm4ecommerce.github.io/
+  deadlines:
+  - kind: submission
+    date: 2025-05-29
+    tz: AoE
+    label: Extended from 2025-05-22
+  - kind: notification
+    date: 2025-06-16
+  - kind: camera_ready
+    date: 2025-06-28
+- year: 2027
+  label: 3rd edition, with WSDM 2027
+  start: 2027-02-19
+  end: 2027-02-19
+  location: Hong Kong (Cordis)
+  url: https://llm4ecommerce.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-11-30
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-12-18
+    time: "23:59"
+    tz: AoE
+sources:
+- https://llm4ecommerce.github.io/
+- https://kdd2025llm4ecommerce.github.io/
+- https://llm4ecommerce.github.io/www2025/
+- https://wsdm-conference.org/2027/accepted-workshops.html
+- https://portal.core.edu.au/conf-ranks/?search=LLM4ECommerce&by=all&source=ICORE2026
+unverified:
+- Whether the 2025 editions had formal proceedings is not stated on their pages
+last_verified: 2026-12-23

@@ -1,0 +1,68 @@
+id: lngai
+name: LNGAI
+full_name: International Workshop on Logics and Argumentation for New-Generation Artificial Intelligence
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: ZLAIRE (Zhejiang University and University of Luxembourg joint lab)
+organizer_country: [china, europe]
+proceedings: College Publications
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4, 7, 10]
+  conference_months: [6, 9, 12]
+links:
+  website: https://www.zlaire.net/lngai2027/index.html
+notes:
+- Workshop series on logical foundations of AI, formal argumentation and neuro-symbolic reasoning; recent calls focus on language models and agents
+- Grew out of the Chinese key project Research on Logics for New-Generation Artificial Intelligence (2021 to 2025)
+- Called Logics for New-Generation Artificial Intelligence up to 2025
+- Month and place change each year (Luxembourg in December 2025, Barcelona with COMMA in September 2026, Hangzhou in June 2027)
+- Full papers up to 16 pages and extended abstracts up to 6 pages without references, via EasyChair
+- Selected papers of earlier editions appeared in special issues of the Journal of Logic and Computation
+- The 2027 edition is part of AI Week in Hangzhou, directly before DEON 2027
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 6th edition, with COMMA 2026
+  start: 2026-09-14
+  end: 2026-09-14
+  location: Barcelona, Spain (with COMMA 2026)
+  url: https://www.zlaire.net/lngai2026/index.html
+  deadlines:
+  - kind: submission
+    date: 2026-07-15
+  - kind: notification
+    date: 2026-08-12
+  - kind: camera_ready
+    date: 2026-08-30
+- year: 2027
+  label: 7th edition
+  start: 2027-06-27
+  end: 2027-06-28
+  location: Hangzhou, China
+  url: https://www.zlaire.net/lngai2027/index.html
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-04-23
+  - kind: notification
+    date: 2027-05-30
+  - kind: camera_ready
+    date: 2027-06-13
+sources:
+- https://www.zlaire.net/lngai2027/index.html
+- https://www.zlaire.net/lngai2027/submissions.html
+- https://www.zlaire.net/lngai2026/index.html
+- https://www.zlaire.net/lngai2025/index.html
+- https://www.zlaire.net/deon2027/
+- https://portal.core.edu.au/conf-ranks/?search=LNGAI&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadline time zone not stated on the official site
+- Acceptance rate not found

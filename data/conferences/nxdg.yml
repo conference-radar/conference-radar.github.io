@@ -1,0 +1,59 @@
+id: nxdg
+name: NXDG
+full_name: NeXt-generation Data Governance Workshop
+type: workshop
+tier: minor
+areas: [data, security, ai]
+region: europe
+language: english
+frequency: annual
+organizer: Ghent University (imec) and the ADAPT Centre, Trinity College Dublin
+organizer_country: [europe]
+proceedings: CEUR-WS
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [9]
+links:
+  website: https://nxdg-workshop.github.io/2026/
+notes:
+- Workshop on data governance, data spaces, privacy and policy enforcement, with technical and legal researchers
+- Held every year with SEMANTiCS since 2024 (Amsterdam 2024, Vienna 2025, Ghent 2026)
+- Proceedings are CEUR-WS Vol-3891 (2024), Vol-4064 (2025, joint SEMANTiCS volume) and Vol-4327 (2026)
+- Full papers of 8 to 16 pages and short or demo papers of 5 to 7 pages, references not counted
+- Open review on OpenReview; papers need not be anonymous
+- "Acceptance: 8 of 11 submissions (2026), 7 of 8 (2024)"
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 3rd NXDG
+  start: 2026-09-15
+  end: 2026-09-15
+  location: Ghent, Belgium (with SEMANTiCS 2026)
+  url: https://nxdg-workshop.github.io/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-07-09
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2026-06-25
+  - kind: notification
+    date: 2026-07-30
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-08-28
+    time: "23:59"
+    tz: AoE
+sources:
+- https://nxdg-workshop.github.io/2026/
+- https://nxdg-workshop.github.io/2025/
+- https://ceur-ws.org/Vol-4327/
+- https://ceur-ws.org/Vol-4064/
+- https://ceur-ws.org/Vol-3891/
+- https://portal.core.edu.au/conf-ranks/?search=NXDG&by=all&source=ICORE2026
+unverified:
+- NXDG 2027 not announced as of 2026-12-23
+last_verified: 2026-12-23

@@ -1,0 +1,76 @@
+id: icvl
+name: ICVL
+full_name: International Conference on Virtual Learning
+type: conference
+tier: minor
+areas: [general]
+region: europe
+language: english
+frequency: annual
+organizer: National Institute for Research and Development in Informatics (ICI Bucharest)
+organizer_country: [europe]
+proceedings: Proceedings of the International Conference on Virtual Learning (ICI Bucharest, open access, ISSN 2971-9291)
+archival: true
+indexing: [Scopus, Index Copernicus]
+rank:
+  core: Unranked
+fee: 100 EUR for one paper, 150 EUR for two (2027)
+typical:
+  deadline_months: [2, 12]
+  conference_months: [3, 4]
+links:
+  website: https://icvl.eu/
+notes:
+- E-learning conference on educational software, virtual laboratories, AI in education and instructional design
+- Run every year since 2006 by the Romanian national informatics institute; online in 2020 to 2023 and again in 2026 and 2027
+- Own open access proceedings, online and in print; peer reviewed, at most 2 papers per author
+- The site says the proceedings are indexed in Scopus; the 2021 to 2023 editions were not included in Clarivate databases
+- Small event, 23 of 25 received papers published in 2023
+- Two submission rounds for 2027
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 21st edition
+  start: 2026-03-12
+  end: 2026-03-12
+  location: Online (Bucharest, Romania)
+  url: https://icvl.eu/icvl-agenda/
+- year: 2027
+  label: 22nd edition
+  start: 2027-04-22
+  end: 2027-04-22
+  location: Online (Bucharest, Romania)
+  url: https://icvl.eu/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-12-20
+    label: Round 1
+  - kind: notification
+    date: 2026-12-30
+    label: Round 1
+  - kind: camera_ready
+    date: 2027-01-07
+    label: Round 1
+  - kind: submission
+    date: 2027-02-20
+    label: Round 2
+  - kind: notification
+    date: 2027-03-03
+    label: Round 2
+  - kind: camera_ready
+    date: 2027-03-09
+    label: Round 2
+sources:
+- https://icvl.eu/
+- https://icvl.eu/important-dates/
+- https://icvl.eu/call-for-papers/
+- https://icvl.eu/conference-information/
+- https://icvl.eu/publications/
+- https://icvl.eu/proceedings/
+- https://icvl.eu/payment/
+- https://icvl.eu/icvl-agenda/
+- https://portal.core.edu.au/conf-ranks/?search=ICVL&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Scopus indexing is as stated on the conference site and was not checked in Scopus

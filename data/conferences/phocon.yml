@@ -1,0 +1,55 @@
+id: phocon
+name: PHOCON
+full_name: International Workshop on Petri Nets, Higher-Dimensional Automata, Partial Orders, and Concurrency
+type: workshop
+tier: minor
+areas: [software, systems]
+region: europe
+language: english
+organizer: Workshop chairs from Universite Paris-Saclay, Inria Rennes, Telecom SudParis and University of Warsaw, with the Petri Nets conference
+organizer_country: [europe]
+proceedings: CEUR-WS
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4]
+  conference_months: [6]
+links:
+  website: https://phocon.github.io/
+notes:
+- Workshop of the Petri Nets conference on concurrency theory, partial-order semantics, unfoldings and higher-dimensional automata
+- Original contributions are published in the joint Petri Nets 2026 workshop proceedings at CEUR-WS (Vol-4236)
+- Short contributions (posters, abstracts, already published work, tool demos) are for presentation
+- "Very small: 1 full paper and 5 abstract-only submissions in 2026, with 1 paper in the proceedings"
+- Selected best papers are invited to the journal ToPNoC after another review round
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-06-23
+  end: 2026-06-23
+  location: Hamburg, Germany (with Petri Nets 2026)
+  url: https://phocon.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-04-12
+    label: Contributions (extended from 2026-03-30)
+  - kind: notification
+    date: 2026-05-04
+    label: Contributions
+  - kind: submission
+    date: 2026-05-06
+    label: Short contributions
+  - kind: notification
+    date: 2026-05-09
+    label: Short contributions
+sources:
+- https://phocon.github.io/
+- https://ceur-ws.org/Vol-4236/
+- https://petrinets2026.informatik.uni-hamburg.de/pages/conference/workshops.html
+- https://petrinets2026.informatik.uni-hamburg.de/pages/conference/program.html
+- https://portal.core.edu.au/conf-ranks/?search=PHOCON&by=all&source=ICORE2026
+unverified:
+- No earlier edition found; the official page does not give an edition number
+- Whether PHOCON returns with Petri Nets 2027
+last_verified: 2026-12-23

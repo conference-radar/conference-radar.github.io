@@ -1,0 +1,66 @@
+id: citi-ecuador
+name: CITI (Ecuador)
+full_name: International Conference on Technologies and Innovation
+type: conference
+tier: minor
+areas: [ai, software, systems]
+region: latin-america
+language: english
+frequency: annual
+organizer: Universidad Agraria del Ecuador
+organizer_country: [other]
+proceedings: Springer CCIS
+archival: true
+rank:
+  core: Unranked
+fee: "280 USD national author, 300 USD foreign author, 25 USD student attendee (2027)"
+typical:
+  deadline_months: [8, 9]
+  conference_months: [1, 12]
+links:
+  website: https://congresos.uagraria.edu.ec/
+notes:
+- Run by Universidad Agraria del Ecuador, with a general chair from Universidad de Murcia, Spain
+- Three themes, which are artificial intelligence, software engineering and cloud computing
+- Papers of 12 to 15 pages in English, published in Springer Communications in Computer and Information Science (CCIS)
+- "Acceptance: 17 of 43 submissions in 2025"
+- At least three program committee reviews per paper; submission through OpenReview
+- The 11th edition was in December 2025 and the 12th is in January 2027, so there is none in 2026
+- Not the CITI on Industry 4.0 held in Ternopil, Ukraine (citi-tntu)
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2025
+  label: 11th CITI
+  start: 2025-12-08
+  end: 2025-12-11
+  location: Guayaquil, Ecuador
+  url: https://congresos.uagraria.edu.ec/citi2025/index.html
+  deadlines:
+  - kind: submission
+    date: 2025-08-21
+  - kind: notification
+    date: 2025-09-12
+  - kind: camera_ready
+    date: 2025-09-22
+- year: 2027
+  label: 12th CITI
+  start: 2027-01-18
+  end: 2027-01-21
+  location: Ecuador (city not stated)
+  url: https://congresos.uagraria.edu.ec/
+  deadlines:
+  - kind: submission
+    date: 2026-09-25
+  - kind: notification
+    date: 2026-10-16
+  - kind: camera_ready
+    date: 2026-10-30
+sources:
+- https://congresos.uagraria.edu.ec/
+- https://congresos.uagraria.edu.ec/citi2025/index.html
+- https://link.springer.com/book/10.1007/978-3-032-11494-5
+- https://portal.core.edu.au/conf-ranks/?search=CITI&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The site does not state the venue of the 2027 edition; Ecuador is assumed from the organizer and the 2025 edition in Guayaquil
+- Deadline times and time zones not stated

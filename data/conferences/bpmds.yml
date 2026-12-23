@@ -1,0 +1,65 @@
+id: bpmds
+name: BPMDS
+full_name: International Working Conference on Business Process Modeling, Development and Support
+type: conference
+tier: minor
+areas: [software, data]
+region: europe
+language: english
+frequency: annual
+organizer: BPMDS steering committee, sponsored by IFIP WG 8.1; co-located with CAiSE
+organizer_country: [europe]
+proceedings: Springer LNBIP (joint volume with EMMSAD)
+archival: true
+acceptance_rate: 44% (2026, 14/32 including 3 short papers)
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2, 3]
+  conference_months: [6]
+links:
+  website: https://www.bpmds.org/
+notes:
+- Two-day working conference attached to CAiSE since 2011; it started as a workshop in 1998
+- Business process modeling, process mining, AI and agents in business process management, process automation
+- Proceedings in Springer LNBIP, shared with the EMMSAD working conference (LNBIP 594 in 2026)
+- Single-blind review; up to 14 pages excluding references
+- Selected papers invited to a special collection of the Process Science journal (2027)
+- Held where CAiSE is held (Limassol 2024, Vienna 2025, Verona 2026, Seville 2027)
+- Not listed in ICORE2026 or on the CCF 2026 list
+editions:
+- year: 2027
+  label: 28th BPMDS
+  start: 2027-06-07
+  end: 2027-06-08
+  location: Seville, Spain
+  url: https://www.bpmds.org/
+  deadlines:
+  - kind: abstract
+    date: 2027-02-23
+    time: "23:59"
+    tz: AoE
+  - kind: submission
+    date: 2027-02-27
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-04-09
+  - kind: camera_ready
+    date: 2027-04-16
+    time: "23:59"
+    tz: AoE
+- year: 2026
+  label: 27th BPMDS
+  start: 2026-06-08
+  end: 2026-06-09
+  location: Verona, Italy
+  url: https://link.springer.com/book/10.1007/978-3-032-28274-3
+sources:
+- https://www.bpmds.org/
+- https://sites.google.com/view/bpmds/bpmds2027/previous-editions
+- https://link.springer.com/book/10.1007/978-3-032-28274-3
+- https://portal.core.edu.au/conf-ranks/?search=BPMDS&by=all&source=ICORE2026
+unverified:
+- 2026 submission deadlines not found (the 2026 page is no longer online)
+last_verified: 2026-12-23

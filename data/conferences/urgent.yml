@@ -1,0 +1,54 @@
+id: urgent
+name: URGENT
+full_name: International Workshop on Agentic AI for Urban Data Science
+type: workshop
+tier: minor
+areas: [data, ai]
+region: worldwide
+language: english
+organizer: Workshop chairs (HKUST, HKUST Guangzhou, University of Sheffield); co-located with IEEE ICDE
+organizer_country: [china, europe]
+proceedings: ICDE 2027 workshop proceedings (published jointly with the IEEE ICDE proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [5]
+links:
+  website: https://www.citymind.top/urgent-2027/
+notes:
+- Half-day workshop of IEEE ICDE 2027 on AI agents that find, integrate, query and analyze urban data; the name comes from "Urban Agent"
+- Topics include spatial and temporal databases, agent workflows for city analytics, privacy and access control, and benchmarks
+- Long papers of 12 pages and short papers of 6 pages without references, in IEEE format (limits still to be confirmed)
+- Single-blind review with at least three reviews planned per paper; submission via OpenReview
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: With ICDE 2027
+  start: 2027-05-17
+  end: 2027-05-17
+  location: Copenhagen, Denmark
+  url: https://www.citymind.top/urgent-2027/
+  deadlines:
+  - kind: submission
+    date: 2027-01-22
+    tz: AoE
+    label: Provisional
+  - kind: notification
+    date: 2027-03-03
+    tz: AoE
+    label: Provisional
+  - kind: camera_ready
+    date: 2027-03-10
+    tz: AoE
+    label: Provisional
+sources:
+- https://www.citymind.top/urgent-2027/
+- https://icde2027.github.io/workshops.html
+- https://icde2027.github.io/cf-workshop-proposals.html
+- https://portal.core.edu.au/conf-ranks/?search=URGENT&by=all&source=ICORE2026
+unverified:
+- The workshop page calls its paper deadlines provisional and says accepted papers are planned for the joint ICDE workshop proceedings
+- Earlier editions not mentioned on the site
+last_verified: 2026-12-23

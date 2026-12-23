@@ -1,0 +1,52 @@
+id: spacechi
+name: SpaceCHI
+full_name: International Conference on Human-Computer Interaction for Space Exploration
+type: conference
+tier: minor
+areas: [general]
+region: worldwide
+language: english
+organizer: SpaceCHI organizers (website at the MIT Media Lab)
+organizer_country: [usa]
+proceedings: Springer (dedicated SpaceCHI volume, 2026); OASIcs (Schloss Dagstuhl, 2025)
+archival: true
+fee: 325 USD regular on site, 250 USD student, 175 USD remote author (2026)
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [9]
+links:
+  website: https://spacechi.media.mit.edu/
+notes:
+- Small conference on human-computer interaction for space exploration (wearables, robots, XR, crew autonomy, habitats)
+- Started as a workshop (2021, 2022, 2023) and became a standalone conference in 2025; no 2024 edition is listed on the site
+- Held at space centers -> ESA European Astronaut Centre in Cologne (2025), NASA Ames (2026)
+- 2026 papers go to a dedicated Springer Nature volume; 2025 papers are in OASIcs volume 130
+- Double-blind review in one round, no strict page limit (usually 5-15 pages); posters are selected from a one-page abstract
+- Hybrid, remote presentation allowed
+- The host site may restrict access by nationality (NASA Ames security screening in 2026)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-09-24
+  end: 2026-09-25
+  location: NASA Ames Research Center, California, USA (hybrid)
+  url: https://spacechi.media.mit.edu/
+  deadlines:
+  - kind: submission
+    date: 2026-07-17
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-07-27
+  - kind: camera_ready
+    date: 2026-09-18
+sources:
+- https://spacechi.media.mit.edu/
+- https://spacechi.media.mit.edu/spacechi-2025/
+- https://portal.core.edu.au/conf-ranks/?search=SpaceCHI&by=all&source=ICORE2026
+unverified:
+- Next edition not announced yet
+- The Springer series name for the 2026 volume is not stated
+last_verified: 2026-12-23

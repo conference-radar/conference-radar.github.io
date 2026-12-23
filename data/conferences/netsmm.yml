@@ -1,0 +1,73 @@
+id: netsmm
+name: NetSMM
+full_name: International Workshop on Network Security, Monitoring and Management
+type: workshop
+tier: minor
+areas: [networking, security]
+region: worldwide
+language: english
+frequency: annual
+organizer: Universidad Galileo, Guatemala (workshop chair); co-located with AINA
+organizer_country: [other]
+proceedings: Springer LNDECT (with AINA)
+archival: true
+indexing: [EI, Scopus]
+rank:
+  core: Unranked
+typical:
+  deadline_months: [12]
+  conference_months: [3, 4]
+links:
+  website: https://netsmm.ugresearch.gt/
+notes:
+- Workshop of AINA on network operations, covering measurement, telemetry, observability, automation and security monitoring
+- Listed as Network and System Management and Monitoring at AINA-2025 and AINA-2026; the 2027 site uses both names
+- 9th edition at AINA-2026 (Wellington), 10th at AINA-2027 (Tirana); the location follows AINA
+- The 2027 theme is AI-driven operations, deep observability and trustworthy telemetry
+- Papers up to 10 pages in Springer Lecture Notes style, up to 2 more for an extra fee; work-in-progress and survey papers are welcome
+- The 2027 edition is hybrid; accepted papers may be presented virtually
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 9th NetSMM, with AINA-2026
+  start: 2026-04-08
+  end: 2026-04-10
+  location: Wellington, New Zealand (with AINA-2026)
+  url: https://voyager.ce.fit.ac.jp/conf/aina/2026/Workshops
+  status: confirmed
+- year: 2027
+  label: 10th NetSMM, with AINA-2027
+  start: 2027-03-24
+  end: 2027-03-26
+  location: Tirana, Albania (with AINA-2027)
+  url: https://netsmm.ugresearch.gt/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-12-25
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-01-10
+  - kind: camera_ready
+    date: 2027-01-25
+    time: "23:59"
+    tz: AoE
+    label: Final manuscript and author registration
+sources:
+- https://netsmm.ugresearch.gt/
+- https://netsmm.ugresearch.gt/?page_id=35
+- https://netsmm.ugresearch.gt/?page_id=18
+- https://netsmm.ugresearch.gt/?page_id=20
+- https://netsmm.ugresearch.gt/wp-content/themes/netsmm-2027/assests/files/NetSMM_2027_CFP.pdf
+- https://voyager.ce.fit.ac.jp/conf/aina/2027/Workshops
+- https://voyager.ce.fit.ac.jp/conf/aina/2027/Papersummit
+- https://voyager.ce.fit.ac.jp/conf/aina/2026/
+- https://voyager.ce.fit.ac.jp/conf/aina/2026/Workshops
+- https://voyager.ce.fit.ac.jp/conf/aina/2025/Workshops
+- https://portal.core.edu.au/conf-ranks/?search=NetSMM&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Exact workshop day within the AINA week not stated; the AINA dates are shown as start and end
+- The CFP PDF still gives 10 December 2026 as the submission deadline; the workshop web pages say 25 December, which is used here
+- The 2026 workshop deadlines were not found

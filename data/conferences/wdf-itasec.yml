@@ -1,0 +1,54 @@
+id: wdf-itasec
+name: WDF (ITASEC)
+full_name: Workshop on Digital Forensics (at ITASEC)
+type: workshop
+tier: minor
+areas: [security]
+region: europe
+language: english
+paused: Not in the ITASEC 2027 workshop list (checked 2026-12-23)
+organizer: University of Cagliari, University of Catania and European Forensics Institute; co-located with ITASEC
+organizer_country: [europe]
+proceedings: CEUR-WS
+archival: true
+rank:
+  core: Unranked
+acceptance_rate: 57% (2026, 4/7)
+typical:
+  deadline_months: [12]
+  conference_months: [2]
+links:
+  website: https://dfwitasec.github.io/
+notes:
+- Half-day workshop at ITASEC, the Italian conference on cybersecurity; first edition in 2026
+- Covers mobile, memory, disk, cloud, IoT and blockchain forensics, deepfake detection, AI forensics and anti-forensics
+- Puts weight on practical problems in real investigations and brings together academia, forensic consultants, law enforcement and the judiciary
+- Peer-reviewed papers appear in CEUR-WS Vol-4329, joint with the WHISPER and SAI4CSS workshops
+- Not the WSDF workshop (International Workshop on Digital Forensics) held with ARES
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition
+  start: 2026-02-09
+  end: 2026-02-09
+  location: University of Cagliari, Cagliari, Italy (with ITASEC 2026)
+  url: https://dfwitasec.github.io/
+  deadlines:
+  - kind: submission
+    date: 2025-12-18
+    label: Extended from 2025-12-05
+  - kind: notification
+    date: 2026-01-10
+  - kind: camera_ready
+    date: 2026-01-20
+sources:
+- https://dfwitasec.github.io/
+- https://dfwitasec.github.io/CFP/
+- https://dfwitasec.github.io/Program/
+- https://ceur-ws.org/Vol-4329/
+- https://itasec.it/workshops-tutorials/
+- https://portal.core.edu.au/conf-ranks/?search=WDF&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The home page still shows the dates before the extension (submission 2025-12-05, notification 2025-12-20, final paper 2026-01-10); the dates here are from the call page
+- The call page prints the notification date as 10 January 2025, read here as 2026

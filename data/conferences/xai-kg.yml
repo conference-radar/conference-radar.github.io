@@ -1,0 +1,70 @@
+id: xai-kg
+name: XAI-KG
+full_name: International Workshop on eXplainable AI and Knowledge Graphs
+type: workshop
+tier: minor
+areas: [ai, data]
+region: europe
+language: english
+frequency: annual
+organizer: XAI-KG program chairs (University of Bari, University of Padova, City St George's University of London in 2026)
+organizer_country: [europe]
+proceedings: CEUR-WS
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3, 7]
+  conference_months: [6, 10]
+links:
+  website: https://sites.google.com/view/xaikg2026/home-page
+notes:
+- Workshop on combining explainable AI with knowledge graphs (interpretable models, causality, explanations from knowledge graphs, evaluation)
+- Host conference changes; ESWC 2025 (Portoroz) for the 1st edition, ISWC 2026 (Bari) for the 2nd
+- 2026 proceedings in CEUR-WS Vol-4318 with 6 regular and 2 short papers
+- Regular papers up to 12 pages and short papers up to 6 pages in CEUR-ART one-column style; single-blind review by 2 or 3 reviewers
+- Selected 2026 papers invited to a special issue of the Neurosymbolic Artificial Intelligence journal
+- In-person presentation required
+- Not listed in CORE ICORE2026
+editions:
+- year: 2025
+  label: 1st XAI-KG, with ESWC 2025
+  start: 2025-06-02
+  end: 2025-06-02
+  location: Portoroz, Slovenia
+  url: https://xaikg2025.demacs.unical.it/
+  deadlines:
+  - kind: submission
+    date: 2025-03-15
+    label: Extended from 2025-03-06
+  - kind: notification
+    date: 2025-04-03
+  - kind: camera_ready
+    date: 2025-04-17
+- year: 2026
+  label: 2nd XAI-KG, with ISWC 2026
+  start: 2026-10-26
+  end: 2026-10-26
+  location: Bari, Italy
+  url: https://sites.google.com/view/xaikg2026/home-page
+  deadlines:
+  - kind: submission
+    date: 2026-07-29
+    label: Extended from 2026-07-22
+  - kind: notification
+    date: 2026-08-21
+  - kind: camera_ready
+    date: 2026-09-22
+sources:
+- https://sites.google.com/view/xaikg2026/home-page
+- https://sites.google.com/view/xaikg2026/call-for-papers
+- https://sites.google.com/view/xaikg2026/organizers
+- https://ceur-ws.org/Vol-4318/
+- https://xaikg2025.demacs.unical.it/
+- https://xaikg2025.demacs.unical.it/call-for-papers
+- https://ceur-ws.org/Vol-3977/
+- https://portal.core.edu.au/conf-ranks/?search=XAI-KG&by=all&source=ICORE2026
+unverified:
+- No 2027 edition announced yet
+- Deadline time zones not stated
+last_verified: 2026-12-23

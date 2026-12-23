@@ -1,0 +1,55 @@
+id: rsc
+name: RSC
+full_name: International Conference on Reliable and Secure Computing
+type: conference
+tier: minor
+areas: [security, crypto, systems]
+region: china
+language: english
+organizer: University of Electronic Science and Technology of China (UESTC)
+organizer_country: [china]
+proceedings: Springer CCIS
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7, 8]
+  conference_months: [12]
+links:
+  website: https://rsc2026.github.io/
+notes:
+- Organized by UESTC with Nanjing University of Aeronautics and Astronautics and the National Key Laboratory of Security Communication
+- Reliable computing, system and network security, applied cryptography, trustworthy AI
+- Two submission rounds in 2026; double-blind review
+- Full papers of 12-15 pages, short and poster papers of at least 6 pages in Springer format
+- The site also lists related journal special issues
+editions:
+- year: 2026
+  start: 2026-12-11
+  end: 2026-12-13
+  location: Chengdu, China
+  url: https://rsc2026.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-07-15
+    label: First round
+  - kind: notification
+    date: 2026-08-15
+    label: First round
+  - kind: submission
+    date: 2026-08-30
+    label: Second round
+  - kind: notification
+    date: 2026-09-30
+    label: Second round
+  - kind: camera_ready
+    date: 2026-10-15
+sources:
+- https://rsc2026.github.io/
+- https://easychair.org/cfp/rsc2026
+- https://portal.core.edu.au/conf-ranks/?search=RSC&by=all&source=ICORE2026
+unverified:
+- The CCIS series is stated in the EasyChair call; the conference site only mentions the Springer LNCS/CCIS format
+- The EasyChair call gives 2026-08-31 for the second round, the conference site 2026-08-30
+- No earlier edition or published volume found as of 2026-12-23
+last_verified: 2026-12-23

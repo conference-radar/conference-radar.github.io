@@ -1,0 +1,65 @@
+id: pervehicle
+name: PerVehicle
+full_name: International Workshop on Pervasive Computing for Vehicular Systems
+type: workshop
+tier: minor
+areas: [networking, communications, systems]
+region: worldwide
+language: english
+frequency: annual
+organizer: Co-located with IEEE PerCom; chaired by Shizuoka University, the University of Twente, Keio University and the University of Osaka
+organizer_country: [japan, europe]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [11, 12]
+  conference_months: [3]
+links:
+  website: https://www.pervehicle.org/
+notes:
+- Workshop on pervasive and mobile computing for vehicles (V2X, vehicular networks, ITS, edge computing, drones, safety of vulnerable road users); 9th edition in 2027, held yearly since 2019
+- Papers are included in IEEE Xplore with the PerCom workshop proceedings
+- Double-blind review; 6 pages plus 1 optional extra page in IEEE format
+- Each accepted paper needs a full PerCom registration (no workshop-only or student rate) and in-person presentation
+- Location follows PerCom (Atlanta 2023, Biarritz 2024, Washington DC 2025, Pisa 2026, Goa 2027)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-03-16
+  end: 2026-03-16
+  location: Pisa, Italy (PerCom 2026)
+  url: https://www.pervehicle.org/2026/
+  deadlines:
+  - kind: submission
+    date: 2025-12-01
+    tz: AoE
+    label: Extended from Nov 17
+  - kind: notification
+    date: 2026-01-15
+  - kind: camera_ready
+    date: 2026-02-02
+- year: 2027
+  start: 2027-03-08
+  end: 2027-03-12
+  location: Goa, India (PerCom 2027)
+  url: https://www.pervehicle.org/
+  deadlines:
+  - kind: submission
+    date: 2026-11-30
+    tz: AoE
+    label: Extended from Nov 17
+  - kind: notification
+    date: 2027-01-08
+  - kind: camera_ready
+    date: 2027-02-02
+sources:
+- https://www.pervehicle.org/
+- https://www.pervehicle.org/2026/
+- https://percom.org/list-of-accepted-workshops/
+- https://portal.core.edu.au/conf-ranks/?search=PerVehicle&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 workshop day is not announced; the PerCom 2027 week is shown as start and end
+- Acceptance rate not published

@@ -1,0 +1,64 @@
+id: cari
+name: CARI
+full_name: African Conference on Research in Computer Science and Applied Mathematics
+type: conference
+tier: minor
+areas: [general, ai, networking, security]
+region: africa
+language: english
+frequency: biennial
+organizer: ASDS (African Society in Digital Science) with a local host (University of Abomey-Calavi in 2026)
+organizer_country: [other]
+proceedings: Springer CCIS (computer science) and Springer Trends in Mathematics (mathematics)
+archival: true
+fee: 250 EUR (2026, early, non-student), 150 EUR for non-students living in Africa, 40 EUR for African students living in Africa
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3, 4]
+  conference_months: [10, 11]
+links:
+  website: https://asds.africa/cari2026/
+notes:
+- Flagship event of ASDS, a society based at the University of Dschang, Cameroon; held every two years since 1992 in a different African country
+- Two tracks, computer science and applied mathematics
+- CARI 2024 papers appeared in Springer CCIS and Trends in Mathematics; the 2026 call names the same two series
+- Selected papers invited to submit extended versions to the ARIMA journal
+- Single-blind review; full papers up to 14 pages, short and position papers up to 7 pages, LNCS format
+- 210 submissions from 28 countries in 2024
+- Not listed in ICORE2026 or on the CCF 2026 list
+editions:
+- year: 2026
+  label: 18th CARI
+  start: 2026-10-21
+  end: 2026-10-24
+  location: Cotonou, Benin
+  url: https://cari-conf.bj/
+  deadlines:
+  - kind: submission
+    date: 2026-04-10
+    time: "23:59"
+    tz: UTC
+    label: Extended from 2026-03-30
+  - kind: notification
+    date: 2026-06-22
+  - kind: camera_ready
+    date: 2026-07-06
+    time: "23:59"
+    tz: UTC
+- year: 2024
+  label: 17th CARI
+  start: 2024-11-23
+  end: 2024-11-26
+  location: Bejaia, Algeria
+  url: https://asds.africa/cari2024/
+sources:
+- https://cari-conf.bj/call/papers
+- https://cari-conf.bj/proceedings
+- https://cari-conf.bj/registration
+- https://asds.africa/cari2026/
+- https://asds.africa/cari2024/
+- https://portal.core.edu.au/conf-ranks/?search=CARI&by=all&source=ICORE2026
+unverified:
+- CARI 2026 Springer volumes not yet seen online
+last_verified: 2026-12-23

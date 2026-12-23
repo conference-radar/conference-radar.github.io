@@ -1,0 +1,74 @@
+id: ieee-isec
+name: IEEE ISEC
+full_name: IEEE Integrated STEM Education Conference
+type: conference
+tier: minor
+areas: [general]
+region: north-america
+language: english
+frequency: annual
+organizer: IEEE Princeton/Central Jersey Section (technical co-sponsors IEEE Baltimore Section, IEEE Regions 1 and 2, IEEE Education Society)
+organizer_country: [usa]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [3]
+links:
+  website: https://ewh.ieee.org/conf/stem/
+notes:
+- One-day conference on integrated science, technology, engineering and mathematics education, held on a Saturday in March
+- Alternates between Princeton University and Johns Hopkins University; hybrid, virtual presentations are welcome
+- Full papers of 5 to 8 pages and work-in-progress papers of 2 to 4 pages, both submitted to IEEE Xplore; Word template, no LaTeX
+- Many participants are school teachers and students; there is a K-12 student poster track
+- Workshop documents are not submitted to IEEE Xplore
+- Different from ISEC, the Indian software engineering conference
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 16th edition
+  start: 2026-03-14
+  end: 2026-03-14
+  location: Princeton, USA
+  url: https://ewh.ieee.org/conf/stem/program.html
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-01-30
+    label: Papers, K-12 poster abstracts and workshop proposals
+  - kind: notification
+    date: 2026-02-20
+  - kind: camera_ready
+    date: 2026-03-02
+- year: 2027
+  label: 17th edition
+  start: 2027-03-13
+  end: 2027-03-13
+  location: Baltimore, USA (Johns Hopkins University)
+  url: https://ewh.ieee.org/conf/stem/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-10
+    label: Full and work-in-progress papers
+  - kind: submission
+    date: 2027-01-31
+    label: K-12 poster abstracts and workshop proposals
+  - kind: notification
+    date: 2027-02-22
+  - kind: camera_ready
+    date: 2027-03-01
+sources:
+- https://ewh.ieee.org/conf/stem/
+- https://ewh.ieee.org/conf/stem/author.html
+- https://ewh.ieee.org/conf/stem/sponsor.html
+- https://ewh.ieee.org/conf/stem/CFPs/ISEC2026_CFP_V2.pdf
+- https://ewh.ieee.org/conf/stem/program.html
+- https://ewh.ieee.org/conf/stem/awards.html
+- https://portal.core.edu.au/conf-ranks/?search=ISEC&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2026 call gives 2026-01-30 in its list of dates but 2026-01-23 in its introduction
+- Registration fee for 2027 not found

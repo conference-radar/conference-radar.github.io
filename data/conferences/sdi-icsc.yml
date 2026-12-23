@@ -1,0 +1,61 @@
+id: sdi-icsc
+name: SDI
+full_name: International Workshop on Semantic Data Integration
+type: workshop
+tier: minor
+areas: [data, ai]
+region: north-america
+language: english
+frequency: annual
+organizer: Arizona State University (IEEE ICSC workshop)
+organizer_country: [usa]
+proceedings: IEEE Computer Society Press (IEEE ICSC proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [12]
+  conference_months: [2]
+links:
+  website: https://vidyaks.github.io/sdi2027/
+notes:
+- Co-located workshop of the IEEE International Conference on Semantic Computing (ICSC); 9th edition in 2027
+- Covers schema and ontology alignment, entity resolution, knowledge graphs, and LLMs combined with symbolic methods
+- Accepted papers appear in the ICSC conference proceedings by IEEE Computer Society Press
+- Papers up to 8 pages, all included (6 pages in 2026); peer reviewed, submission through EasyChair
+- Hybrid event in Laguna Hills, California
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 8th SDI
+  start: 2026-02-04
+  end: 2026-02-04
+  location: Laguna Hills, California, USA
+  url: https://faculty.engineering.asu.edu/sbansal/sdi2026/
+  deadlines:
+  - kind: submission
+    date: 2025-12-15
+    time: "23:59"
+    tz: PST
+  - kind: camera_ready
+    date: 2025-12-31
+    time: "23:59"
+    tz: PST
+- year: 2027
+  label: 9th SDI
+  start: 2027-02-03
+  end: 2027-02-03
+  location: The Hills Hotel, Laguna Hills, California, USA (hybrid)
+  url: https://vidyaks.github.io/sdi2027/
+  deadlines:
+  - kind: submission
+    date: 2026-12-15
+  - kind: camera_ready
+    date: 2026-12-31
+sources:
+- https://vidyaks.github.io/sdi2027/
+- https://faculty.engineering.asu.edu/sbansal/sdi2026/
+- https://portal.core.edu.au/conf-ranks/?search=SDI&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Notification date and 2027 deadline time zone are not stated

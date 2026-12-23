@@ -1,0 +1,83 @@
+id: sims
+name: SIMS
+full_name: International Conference of Scandinavian Simulation Society
+type: conference
+tier: minor
+areas: [general, systems]
+region: europe
+language: english
+frequency: annual
+organizer: SIMS (Scandinavian Simulation Society), hosted by a Nordic university; co-sponsored by IFAC
+organizer_country: [europe]
+proceedings: IFAC-PapersOnLine
+archival: true
+rank:
+  core: Unranked
+acceptance_rate: 71% (2026, 93 submissions)
+typical:
+  deadline_months: [4, 5]
+  conference_months: [9]
+links:
+  website: https://www.scansims.org/
+notes:
+- Annual conference of the Nordic simulation society; modelling, simulation, control and optimization in engineering, with much work on energy and process industry
+- Held in a Nordic country each September (Oulu 2024, Stavanger 2025, Eskilstuna 2026)
+- Every third year it is run jointly as the SIMS EUROSIM conference (2021, 2024, 2027), which is separate from the EUROSIM Congress
+- Proceedings in IFAC-PapersOnLine since 2025; the 2024 volume is in Linköping Electronic Conference Proceedings no. 212
+- In 2027 a 250-word abstract comes first, then a 6-page full paper
+- The 2026 edition had 65 scientific papers and 1 discussion paper
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 67th edition
+  start: 2026-09-16
+  end: 2026-09-17
+  location: Eskilstuna, Sweden
+  url: https://www.scansims.org/events.php?udpview=show-conference&src=db1557571001&sid=41
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-05-17
+    label: Full papers (extended)
+  - kind: submission
+    date: 2026-05-21
+    label: Discussion papers (2 pages, not in the proceedings)
+  - kind: notification
+    date: 2026-06-26
+  - kind: camera_ready
+    date: 2026-08-21
+- year: 2027
+  label: 68th edition, joint with SIMS EUROSIM 2027
+  start: 2027-09-22
+  end: 2027-09-23
+  location: Oulu, Finland
+  url: https://www.automaatioseura.fi/simseurosim2027/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2027-02-01
+  - kind: notification
+    date: 2027-03-15
+    label: Abstract acceptance
+  - kind: submission
+    date: 2027-04-30
+    label: Full papers
+  - kind: notification
+    date: 2027-06-23
+    label: Full papers
+  - kind: camera_ready
+    date: 2027-08-27
+sources:
+- https://www.scansims.org/
+- https://www.scansims.org/events.php
+- https://www.scansims.org/events.php?udpview=show-conference&src=db1557571001&sid=41
+- https://www.scansims.org/events.php?sid=41&src=db1557571001&udpview=show-past-conference
+- https://www.scansims.org/events.php?sid=40&src=db1557571001&udpview=show-past-conference
+- https://www.scansims.org/events.php?sid=39&src=db1557571001&udpview=show-past-conference
+- https://www.automaatioseura.fi/simseurosim2027/
+- https://www.automaatioseura.fi/simseurosim2027/scope-and-topics/
+- https://www.automaatioseura.fi/simseurosim2027/important-dates-submission-and-proceedings/
+- https://portal.core.edu.au/conf-ranks/?search=SIMS&by=all&source=ICORE2026
+unverified:
+- Time zone of the 2026 and 2027 deadlines not stated
+last_verified: 2026-12-23

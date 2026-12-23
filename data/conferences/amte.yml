@@ -1,0 +1,66 @@
+id: amte
+name: AMTE++
+full_name: Workshop on Asynchronous Many-Task Systems and Productive Parallel Programming in the Era of AI Coding Agents
+type: workshop
+tier: minor
+areas: [systems, software]
+region: europe
+language: english
+frequency: annual
+organizer: Fulda University of Applied Sciences, Los Alamos National Laboratory, University of Kassel and University of Stuttgart, held with ISC High Performance in 2027
+organizer_country: [europe, usa]
+proceedings: Elsevier Future Generation Computer Systems (ISC 2027 workshop proceedings); Springer LNCS until 2026
+archival: true
+typical:
+  deadline_months: [2]
+  conference_months: [6]
+links:
+  website: https://amte-workshop.github.io/
+notes:
+- Workshop on asynchronous many-task runtime systems and higher-level parallel programming for HPC; the 2027 scope adds AI assistants and coding agents
+- Formerly Asynchronous Many-Task Systems for Exascale (AMTE); 2027 is the sixth edition and the first with ISC High Performance
+- Held with Euro-Par from 2021 to 2024 and with PPAM 2026 in Poznan; no 2025 edition
+- Regular papers 7 to 10 pages, short papers 4 to 6 pages, references not counted; two-column FGCS LaTeX template
+- Double-blind review with at least three reviews per paper; on-site presentation required
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-08-30
+  end: 2026-09-02
+  location: Poznan, Poland (with PPAM 2026)
+  url: https://amte-workshop.github.io/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-05-08
+    tz: AoE
+    label: Extended from 2026-04-24
+  - kind: notification
+    date: 2026-06-08
+    tz: AoE
+    label: Extended from 2026-05-25
+  - kind: camera_ready
+    date: 2026-10-31
+    tz: AoE
+- year: 2027
+  start: 2027-06-11
+  end: 2027-06-11
+  location: Hamburg, Germany (with ISC High Performance 2027)
+  url: https://amte-workshop.github.io/
+  deadlines:
+  - kind: submission
+    date: 2027-02-19
+    tz: AoE
+  - kind: notification
+    date: 2027-04-02
+  - kind: camera_ready
+    date: 2027-04-23
+sources:
+- https://amte-workshop.github.io/
+- https://amte-workshop.github.io/2026/
+- https://amte-workshop.github.io/2026/call-for-papers
+- https://isc-hpc.com/
+- https://portal.core.edu.au/conf-ranks/?search=AMTE&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The exact 2026 workshop day is not stated on the workshop page; the dates shown are those of PPAM 2026
+- Acceptance rate not published

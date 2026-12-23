@@ -1,0 +1,64 @@
+id: aigctrustdetect
+name: AIGCTrustDetect
+full_name: Workshop on AI-Generated Content Detection and Trustworthy Governance
+type: workshop
+tier: minor
+areas: [nlp, ai, security]
+region: worldwide
+language: english
+organizer: Workshop committee led by the University of Macau (NLP2CT Lab); co-located with COLING
+organizer_country: [china]
+proceedings: COLING 2027 workshop proceedings
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [5]
+links:
+  website: https://nlp2ct.github.io/COLING-2027-Workshop-AIGCTrustDetect/
+notes:
+- Workshop on detecting AI-generated text and other media, and on provenance, factuality and governance of generated content
+- First edition is with COLING 2027 in Macau, held in hybrid form
+- Long papers up to 8 pages and short papers up to 4 pages in ACL format, double-anonymous review on OpenReview
+- Both archival and non-archival submissions; only archival papers go into the workshop proceedings
+- Two shared tasks on multilingual and archaic LLM-generated text detection; a planned third task was cancelled
+editions:
+- year: 2027
+  label: 1st edition, with COLING 2027 (May 13 or 14)
+  start: 2027-05-13
+  end: 2027-05-14
+  location: Macau, China (hybrid, with COLING 2027)
+  url: https://nlp2ct.github.io/COLING-2027-Workshop-AIGCTrustDetect/
+  status: tentative
+  deadlines:
+  - kind: other
+    date: 2026-12-25
+    time: "23:59"
+    tz: AoE
+    label: Shared task results submission (Task 2)
+  - kind: submission
+    date: 2027-01-10
+    time: "23:59"
+    tz: AoE
+    label: Direct submission and shared task system papers
+  - kind: notification
+    date: 2027-02-10
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-03-05
+    time: "23:59"
+    tz: AoE
+sources:
+- https://nlp2ct.github.io/COLING-2027-Workshop-AIGCTrustDetect/
+- https://nlp2ct.github.io/COLING-2027-Workshop-AIGCTrustDetect/call-for-papers
+- https://nlp2ct.github.io/COLING-2027-Workshop-AIGCTrustDetect/organizers
+- https://2027.coling-iccl.org/program/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=AIGCTrustDetect&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The workshop is one day, either May 13 or May 14, 2027; the exact day is not fixed yet
+- ARR commitment deadline not announced yet
+- The site does not name the ACL Anthology as the publisher of the workshop proceedings
+- First edition, so it is not known whether the workshop will repeat every year

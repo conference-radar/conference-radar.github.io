@@ -1,0 +1,56 @@
+id: slate-pt
+name: SLATE (Portugal)
+full_name: Symposium on Languages, Applications and Technologies
+type: conference
+tier: minor
+areas: [nlp, software, data]
+region: europe
+language: english
+frequency: annual
+organizer: SLATE organizers (Portuguese universities and polytechnics; 2026 edition run by Iscte-IUL, ISTAR and INESC-ID)
+organizer_country: [europe]
+proceedings: OASIcs (Schloss Dagstuhl)
+archival: true
+indexing: [DBLP]
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4]
+  conference_months: [6, 7]
+links:
+  website: https://slate-conf.org/
+  dblp: https://dblp.org/db/conf/slate
+notes:
+- Small annual symposium on languages, recent editions all in Portugal (Agueda 2024, Faro 2025, Lisbon 2026); 2026 was the 15th edition
+- Three tracks -> human-human languages (NLP), human-computer languages (programming languages, compilers) and computer-computer languages (mark-up and interchange formats)
+- Peer-reviewed proceedings in the open-access OASIcs series (volume 144 for 2026)
+- Full papers 8-14 pages, short papers 6-8 pages, OASIcs template, submission via Microsoft CMT
+- Not the ISCA SLaTE workshop on speech and language technology in education
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-06-25
+  end: 2026-06-26
+  location: Lisbon, Portugal (Iscte-IUL)
+  url: https://slate-conf.org/2026/home
+  deadlines:
+  - kind: submission
+    date: 2026-04-24
+    label: Extended from 2026-04-17
+  - kind: notification
+    date: 2026-05-17
+  - kind: camera_ready
+    date: 2026-05-30
+sources:
+- https://slate-conf.org/2026/home
+- https://slate-conf.org/2026/dates
+- https://slate-conf.org/2026/submissions
+- https://slate-conf.org/2026/cfp
+- https://slate-conf.org/2025/home
+- https://slate-conf.org/2024/home
+- https://drops.dagstuhl.de/entities/volume/OASIcs-volume-144
+- https://portal.core.edu.au/conf-ranks/?search=SLATE&by=all&source=ICORE2026
+unverified:
+- 2027 edition not announced yet
+- No time zone given for the deadlines
+last_verified: 2026-12-23

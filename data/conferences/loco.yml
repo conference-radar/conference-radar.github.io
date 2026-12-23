@@ -1,0 +1,56 @@
+id: loco
+name: LOCO
+full_name: International Workshop on Low Carbon Computing
+type: workshop
+tier: minor
+areas: [systems, software, general]
+region: europe
+language: english
+frequency: irregular
+organizer: Lancaster University (2026); started by the Scottish Programming Languages Institute with SICSA (2024)
+organizer_country: [europe]
+proceedings: Workshop website and arXiv (open access, authors keep copyright)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6]
+  conference_months: [9]
+links:
+  website: https://lancaster-university.github.io/loco2026/
+notes:
+- Workshop on reducing the greenhouse gas emissions of computing, such as carbon-aware systems, energy efficiency, long-lived hardware and frugal computing
+- First held in Glasgow on 3 December 2024; the second edition was at Lancaster University in September 2026
+- Always hybrid by charter, so talks can be given online
+- Papers of up to 5 pages including references, or 1-page abstracts for lightning talks
+- Peer reviewed, non-blind (authors and reviewers are both named)
+- Proceedings are a list on the workshop website that mostly links to arXiv papers, so non-archival
+- Stand-alone event; the second day in 2026 had tutorials
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 2nd edition
+  start: 2026-09-10
+  end: 2026-09-11
+  location: Lancaster, UK (hybrid)
+  url: https://lancaster-university.github.io/loco2026/
+  deadlines:
+  - kind: submission
+    date: 2026-06-30
+    tz: AoE
+    label: Papers and lightning talk abstracts (extended from May 29)
+  - kind: notification
+    date: 2026-07-29
+  - kind: camera_ready
+    date: 2026-08-19
+sources:
+- https://lancaster-university.github.io/loco2026/
+- https://lancaster-university.github.io/loco2026/call/
+- https://lancaster-university.github.io/loco2026/proceedings/
+- https://lancaster-university.github.io/loco2026/programme/
+- https://lancaster-university.github.io/loco2026/charter/
+- https://sicsa.ac.uk/events/loco-2024/
+- https://portal.core.edu.au/conf-ranks/?search=LOCO&by=all&source=ICORE2026
+unverified:
+- Next edition not announced yet
+last_verified: 2026-12-23

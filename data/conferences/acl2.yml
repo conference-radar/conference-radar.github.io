@@ -1,0 +1,55 @@
+id: acl2
+name: ACL2 Workshop
+full_name: International Workshop on the ACL2 Theorem Prover and Its Applications
+type: workshop
+tier: minor
+areas: [software]
+region: north-america
+language: english
+frequency: irregular
+organizer: ACL2 community (program chairs from Kestrel Institute and North Dakota State University in 2026)
+organizer_country: [usa]
+proceedings: EPTCS
+archival: true
+rank:
+  core: Unranked
+fee: 350 USD early or 400 USD regular, students 200 or 250 USD, online free (2026)
+typical:
+  deadline_months: [9]
+  conference_months: [11]
+links:
+  website: https://www.cs.utexas.edu/users/moore/acl2/workshop-2026/index.html
+notes:
+- Main technical forum for users of the ACL2 theorem prover; also welcomes work on other provers and formal methods
+- Held about every 18 months; 20th edition in November 2026, the previous one in Austin in May 2025
+- Proceedings are published open access in EPTCS (volume 459 for 2026)
+- Regular papers up to 16 pages and extended abstracts up to 3 pages, both excluding references and both fully refereed
+- Authors are expected to provide their ACL2 proof scripts as supporting material
+- Hybrid format; speakers can present in person or remotely
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-11-16
+  end: 2026-11-18
+  location: Menlo Park, USA (SRI International, hybrid)
+  url: https://www.cs.utexas.edu/users/moore/acl2/workshop-2026/index.html
+  deadlines:
+  - kind: abstract
+    date: 2026-08-30
+    label: Extended from 2026-08-23
+  - kind: submission
+    date: 2026-09-06
+    label: Extended from 2026-08-30
+  - kind: notification
+    date: 2026-10-12
+  - kind: camera_ready
+    date: 2026-11-02
+sources:
+- https://www.cs.utexas.edu/users/moore/acl2/workshop-2026/index.html
+- https://cgi.cse.unsw.edu.au/~eptcs/content.cgi?ACL22026
+- https://www.cs.utexas.edu/users/moore/acl2/workshop-2025/index.html
+- https://portal.core.edu.au/conf-ranks/?search=ACL2&by=all&source=ICORE2026
+unverified:
+- Deadline time zone not stated
+- Date and place of the next edition
+last_verified: 2026-12-23

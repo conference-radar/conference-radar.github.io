@@ -1,0 +1,63 @@
+id: robontics
+name: RobOntics
+full_name: International Workshop on Ontologies for Autonomous Robotics
+type: workshop
+tier: minor
+areas: [ai, data]
+region: europe
+language: english
+frequency: annual
+organizer: RobOntics co-chairs (Vrije Universiteit Amsterdam, University of Bremen, KU Leuven)
+organizer_country: [europe]
+proceedings: CEUR-WS
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [10]
+  conference_months: [12]
+links:
+  website: https://robontics.org/
+notes:
+- Ontologies, knowledge graphs and neuro-symbolic methods for autonomous robots
+- Changes host event each time (FOIS, JOWO, IEEE RO-MAN 2023, IEEE RoboticCC 2025, TriCoLore 2026); no 2024 edition is listed
+- 2025 papers are in CEUR-WS Vol-4169 (9 submitted, 7 accepted)
+- 2026 papers go to a TriCoLore joint volume in the CEUR-WS IAOA series
+- Papers of 6-14 pages including references in CEUR format; position and survey papers also welcome
+- At least two reviews per paper
+editions:
+- year: 2025
+  start: 2025-12-10
+  end: 2025-12-10
+  location: Naples, Italy (IEEE RoboticCC 2025)
+  url: https://robontics.github.io/robontics2025/
+  deadlines:
+  - kind: submission
+    date: 2025-10-29
+  - kind: notification
+    date: 2025-11-21
+  - kind: camera_ready
+    date: 2025-12-19
+- year: 2026
+  start: 2026-12-03
+  end: 2026-12-03
+  location: Bressanone, Italy (TriCoLore 2026)
+  url: https://robontics.org/
+  deadlines:
+  - kind: submission
+    date: 2026-10-12
+  - kind: notification
+    date: 2026-10-25
+  - kind: camera_ready
+    date: 2026-11-16
+sources:
+- https://robontics.org/
+- https://robontics.github.io/previous/
+- https://robontics.github.io/robontics2025/
+- https://easychair.org/cfp/RobOntics2026
+- https://tricolore.inf.unibz.it/
+- https://ceur-ws.org/Vol-4169/
+- https://portal.core.edu.au/conf-ranks/?search=RobOntics&by=all&source=ICORE2026
+unverified:
+- CEUR-WS volume number of the 2026 joint proceedings not found
+last_verified: 2026-12-23

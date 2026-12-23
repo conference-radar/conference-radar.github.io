@@ -1,0 +1,71 @@
+id: icmc
+name: ICMC
+full_name: International Computer Music Conference
+type: conference
+tier: minor
+areas: [ai, general]
+region: worldwide
+language: english
+frequency: annual
+organizer: International Computer Music Association (ICMA)
+organizer_country: [international]
+proceedings: ICMC Proceedings (ICMA, on Fulcrum)
+archival: true
+rank:
+  core: Unranked
+fee: 325 EUR ICMA member, 425 EUR non-member, 175 EUR student member (2026, early bird, on site)
+typical:
+  deadline_months: [1, 3]
+  conference_months: [5, 7]
+links:
+  website: https://www.computermusic.org/
+notes:
+- Annual conference of the ICMA, held since 1974, combining paper presentations with concerts of new computer music
+- Double-blind peer-reviewed papers; ICMA proceedings from 2019 on are hosted on Fulcrum and older ones by the University of Michigan
+- Topics include AI and machine learning in music, music information retrieval, audio signal processing, sound synthesis, spatial audio and musical interfaces
+- Also takes music works, installations and workshops
+- 2027 edition hosted by Kainan University with the Taiwan Computer Music Association
+- 2026 edition was hybrid, with full papers up to 8 pages and short papers up to 4 pages
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: ICMC 2027 Taiwan
+  start: 2027-07-02
+  end: 2027-07-08
+  location: Kainan University, Taoyuan, Taiwan
+  url: https://icmc2027-taiwan.pages.dev/
+  deadlines:
+  - kind: submission
+    date: 2027-03-02
+    label: Papers
+- year: 2026
+  label: ICMC Hamburg 2026
+  start: 2026-05-10
+  end: 2026-05-16
+  location: Hamburg, Germany
+  url: https://icmc2026.ligeti-zentrum.de/
+  deadlines:
+  - kind: submission
+    date: 2026-01-04
+    tz: AoE
+    label: All categories
+  - kind: notification
+    date: 2026-03-01
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-04-01
+    tz: AoE
+sources:
+- https://www.computermusic.org/
+- https://www.computermusic.org/about-the-icma/
+- https://www.computermusic.org/media-2/
+- https://icmc2027-taiwan.pages.dev/
+- https://icmc2027-taiwan.pages.dev/call-papers
+- https://icmc2026.ligeti-zentrum.de/call-for-submissions/
+- https://icmc2026.ligeti-zentrum.de/registration/
+- https://www.fulcrum.org/icmc
+- https://portal.core.edu.au/conf-ranks/?search=ICMC&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Notification date and music works deadline for 2027 not announced yet
+- Proceedings details for 2027 not announced yet; the 2026 site offers preliminary proceedings

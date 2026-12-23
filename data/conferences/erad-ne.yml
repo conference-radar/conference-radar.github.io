@@ -1,0 +1,53 @@
+id: erad-ne
+name: ERAD-NE
+full_name: Escola Regional de Alto Desempenho da Região Nordeste (Regional School of High Performance Computing, Northeast Brazil)
+type: conference
+tier: domestic
+areas: [systems]
+region: latin-america
+language: mixed
+frequency: annual
+organizer: SBC (Sociedade Brasileira de Computação) and its regional HPC committee CRAD/NE
+organizer_country: [other]
+proceedings: SBC OpenLib (SOL)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4, 5]
+  conference_months: [7]
+links:
+  website: "https://eradne2026.cesar.school/in%C3%ADcio"
+notes:
+- Regional high performance computing school of northeast Brazil with talks, short courses and an HPC bootcamp; 7th edition in 2026
+- Two student forums, undergraduate research (up to 4 pages) and graduate (up to 5 pages), reviewed by the program committee
+- Papers in Portuguese or English, SBC template, submitted via JEMS
+- Proceedings published in SBC OpenLib (SOL) since 2025; 16 papers in 2025 and 20 in 2026
+- Sister events are ERAD-RS, ERAD-SE, ERAD-CO, ERAD-SP and ERAD/ERAMIA-NO2 in other regions of Brazil
+editions:
+- year: 2026
+  start: 2026-07-08
+  end: 2026-07-10
+  location: Recife, Brazil
+  url: "https://eradne2026.cesar.school/in%C3%ADcio"
+  deadlines:
+  - kind: submission
+    date: 2026-05-03
+    time: "23:59"
+    tz: UTC-3
+    label: Extended from Apr 19
+  - kind: notification
+    date: 2026-05-25
+  - kind: camera_ready
+    date: 2026-06-14
+    time: "23:59"
+    tz: UTC-3
+sources:
+- "https://eradne2026.cesar.school/in%C3%ADcio"
+- "https://eradne2026.cesar.school/submiss%C3%B5es/chamada-de-trabalhos"
+- https://sol.sbc.org.br/index.php/erad-ne/issue/archive
+- https://portal.core.edu.au/conf-ranks/?search=ERAD&by=all&source=ICORE2026
+unverified:
+- ERAD-NE 2027 dates and location
+- Acceptance rate
+last_verified: 2026-12-23

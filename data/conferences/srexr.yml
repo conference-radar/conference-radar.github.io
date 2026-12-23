@@ -1,0 +1,67 @@
+id: srexr
+name: SREXR
+full_name: Workshop on Stress and Restorative Experiences in Extended Reality
+type: workshop
+tier: minor
+areas: [vision, general]
+region: worldwide
+language: english
+organizer: Workshop organizers led from Colorado State University, with IEEE VR
+organizer_country: [usa]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [12]
+  conference_months: [2]
+links:
+  website: https://sites.google.com/view/srexr-2027/
+notes:
+- First edition in 2027, a half-day workshop at IEEE VR in Melbourne on XR environments that induce or reduce stress (virtual nature, biofeedback, health applications)
+- Short papers of up to 6 pages (excluding references) in the VGTC format are published in the IEEE Digital Library
+- Anonymous submission through EasyChair with two reviews per paper, followed by a revision round before the final decision
+- Lightning talks need only an abstract of up to 500 words and are not published
+- One author per accepted contribution must register for IEEE VR and present
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: 1st edition, with IEEE VR 2027
+  start: 2027-02-27
+  end: 2027-02-27
+  location: Melbourne, Australia
+  url: https://sites.google.com/view/srexr-2027/
+  deadlines:
+  - kind: submission
+    date: 2026-12-11
+    time: "23:59"
+    tz: AoE
+    label: Papers
+  - kind: notification
+    date: 2026-12-17
+    label: Initial notification
+  - kind: other
+    date: 2027-01-05
+    time: "23:59"
+    tz: AoE
+    label: Revised paper
+  - kind: notification
+    date: 2027-01-07
+    label: Final notification
+  - kind: camera_ready
+    date: 2027-01-12
+    time: "23:59"
+    tz: AoE
+  - kind: submission
+    date: 2027-01-27
+    time: "23:59"
+    tz: AoE
+    label: Lightning talk proposals (not published)
+sources:
+- https://sites.google.com/view/srexr-2027/
+- https://ieeevr.org/2027/program/workshop/
+- https://portal.core.edu.au/conf-ranks/?search=SREXR&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The workshop site still gives its day as TBD; the IEEE VR workshop list gives Saturday afternoon, 27 February (used here)
+- Whether a second edition is planned

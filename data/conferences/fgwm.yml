@@ -1,0 +1,68 @@
+id: fgwm
+name: FGWM
+full_name: Workshop SIG Knowledge Management (Fachgruppe Wissensmanagement, FG WM)
+type: workshop
+tier: minor
+areas: [ai, data]
+region: europe
+language: english
+frequency: annual
+organizer: GI (Gesellschaft für Informatik), Special Interest Group on Knowledge Management
+organizer_country: [europe]
+proceedings: CEUR-WS
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6]
+  conference_months: [8, 9]
+links:
+  website: https://fg-wm.wi2.uni-trier.de/
+notes:
+- Annual workshop of the knowledge management special interest group of the German Informatics Society (GI)
+- Held in Germany with the KI conference in 2025 and 2026
+- "Topics: knowledge and experience management, case-based reasoning, semantic technologies, knowledge graphs combined with LLMs"
+- Short papers up to 6 pages, full papers or PhD proposals from 6 to 12 pages (CEUR-WS format)
+- One-page summaries of papers published elsewhere are also accepted but are not part of the proceedings
+- Work in progress and papers by young researchers are explicitly welcome
+- "2025 proceedings: CEUR-WS Vol-4209, 6 of 11 submissions accepted"
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-09-16
+  end: 2025-09-16
+  location: Potsdam, Germany (KI 2025)
+  url: https://fg-wm.wi2.uni-trier.de/previous-workshops/fg-wm-2025
+  deadlines:
+  - kind: submission
+    date: 2025-06-27
+  - kind: notification
+    date: 2025-08-08
+  - kind: camera_ready
+    date: 2025-09-01
+- year: 2026
+  start: 2026-08-12
+  end: 2026-08-12
+  location: Bremen, Germany (KI 2026)
+  url: https://fg-wm.wi2.uni-trier.de/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-06-14
+    label: Papers (extended from 2026-06-07)
+  - kind: notification
+    date: 2026-07-12
+  - kind: camera_ready
+    date: 2026-08-02
+sources:
+- https://fg-wm.wi2.uni-trier.de/
+- https://fg-wm.wi2.uni-trier.de/important-dates
+- https://fg-wm.wi2.uni-trier.de/submission-details
+- https://fg-wm.wi2.uni-trier.de/previous-workshops/fg-wm-2025
+- https://fg-wm.wi2.uni-trier.de/previous-workshops/fg-wm-2025/important-dates
+- https://ceur-ws.org/Vol-4209/
+- https://portal.core.edu.au/conf-ranks/?search=FGWM&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- CEUR-WS volume of the 2026 edition not confirmed (the call announces CEUR-WS)
+- 2027 edition not yet announced

@@ -1,0 +1,77 @@
+id: bdxcs
+name: BDXCS
+full_name: International Workshop on Big Data eXploration, Compression and Systems
+type: workshop
+tier: minor
+areas: [data, systems]
+region: asia-pacific
+language: english
+frequency: annual
+organizer: Workshop chairs from RIKEN R-CCS and Argonne National Laboratory; co-located with HPC Asia
+organizer_country: [japan, usa]
+proceedings: ACM DL (SCA/HPCAsia 2026 Workshops proceedings); 2027 publisher not announced
+archival: true
+typical:
+  deadline_months: [11, 12]
+  conference_months: [1, 2]
+links:
+  website: https://sites.google.com/view/bdxcs2027/home
+notes:
+- Half-day workshop on big data analytics, data compression and big data systems for HPC
+- 1st edition with SCA/HPCAsia 2026 in Osaka, 2nd with HPC Asia 2027 in Seoul
+- 2027 regular papers are 8 to 10 pages in ACM two-column format with double-blind review
+- One-page extended abstracts for short talks are accepted later and are not in the formal proceedings
+- Not listed in ICORE2026 or the CCF list
+editions:
+- year: 2026
+  label: 1st edition, with SCA/HPCAsia 2026
+  start: 2026-01-26
+  end: 2026-01-26
+  location: Osaka, Japan
+  url: https://sites.google.com/view/bdxcs2026/home
+  deadlines:
+  - kind: submission
+    date: 2025-11-11
+    tz: AoE
+    label: Extended from 2025-10-21
+  - kind: notification
+    date: 2025-11-19
+  - kind: camera_ready
+    date: 2025-12-15
+- year: 2027
+  label: 2nd edition, with HPC Asia 2027
+  start: 2027-02-18
+  end: 2027-02-18
+  location: Seoul, Korea
+  url: https://sites.google.com/view/bdxcs2027/home
+  deadlines:
+  - kind: submission
+    date: 2026-12-01
+    tz: AoE
+    label: Regular papers (extended from 2026-11-10)
+  - kind: notification
+    date: 2026-12-08
+    label: Regular papers
+  - kind: camera_ready
+    date: 2027-01-08
+    label: Regular papers
+  - kind: submission
+    date: 2027-01-12
+    label: Extended abstracts (not in the formal proceedings)
+  - kind: notification
+    date: 2027-01-19
+    label: Extended abstracts
+sources:
+- https://sites.google.com/view/bdxcs2026/home
+- https://sites.google.com/view/bdxcs2026/committee
+- https://sites.google.com/view/bdxcs2027/home
+- https://sites.google.com/view/bdxcs2027/committee
+- https://hpcasia2027.org/2027/pages_program/workshops.vm
+- https://hpcasia2027.org/2027/pages_submission/call_for_workshops.vm
+- https://www.sc-asia.org/2026/program.html
+- https://api.crossref.org/works/10.1145/3784828
+- https://portal.core.edu.au/conf-ranks/?search=BDXCS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 home page and the HPC Asia program say February 18, while the workshop program page says February 19
+- The 2027 publisher is not named; the workshop page mentions formal proceedings, while the HPC Asia 2027 call for workshops says the conference proceedings will not include workshop papers

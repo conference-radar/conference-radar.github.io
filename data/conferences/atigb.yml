@@ -1,0 +1,60 @@
+id: atigb
+name: ATiGB
+full_name: International Conference on Applying New Technology in Green Buildings
+type: conference
+tier: minor
+areas: [general, ai, communications]
+region: southeast-asia
+language: english
+frequency: annual
+organizer: The University of Danang, University of Technology and Education (UTE)
+organizer_country: [vietnam]
+proceedings: IEEE Xplore (selected papers; others in UD-JST, the journal of the University of Danang)
+archival: true
+rank:
+  core: Unranked
+fee: '250 USD for IEEE Xplore papers, 150 USD for UD-JST papers (2027, international)'
+typical:
+  deadline_months: [3]
+  conference_months: [7]
+links:
+  website: https://atigb.ute.udn.vn/
+notes:
+- University conference in Danang; 12th edition in 2027
+- "Broad engineering scope despite the name: AI, IoT and digital twins, automation and robotics, electrical and electronics engineering, semiconductors, energy, mechanical and civil engineering"
+- The site links IEEE Xplore proceedings for the 2021 to 2026 editions
+- Accepted papers may go to IEEE Xplore, to UD-JST or to other proceedings, depending on scope and quality
+- Papers of 4 to 6 pages in IEEE format, at least two reviewers, submitted through EasyChair
+- Not listed in ICORE2026 or the CCF list
+editions:
+- year: 2026
+  label: 11th edition
+  start: 2026-07-10
+  end: 2026-07-11
+  location: Danang, Vietnam
+  url: https://ieeexplore.ieee.org/xpl/conhome/11627315/proceeding
+- year: 2027
+  label: 12th edition
+  start: 2027-07-09
+  end: 2027-07-10
+  location: Danang, Vietnam
+  url: https://atigb.ute.udn.vn/
+  deadlines:
+  - kind: submission
+    date: 2027-03-30
+  - kind: notification
+    date: 2027-04-30
+  - kind: other
+    date: 2027-05-30
+    label: Registration
+sources:
+- https://atigb.ute.udn.vn/
+- https://atigb.ute.udn.vn/CallPaper/call-for-papers
+- https://atigb.ute.udn.vn/submission/submission-methods
+- https://atigb.ute.udn.vn/registration/registration-fee
+- https://api.crossref.org/works?query.container-title=Applying+New+Technology+in+Green+Buildings&filter=type:proceedings-article,from-pub-date:2026
+- https://portal.core.edu.au/conf-ranks/?search=ATiGB&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2026 dates come from the IEEE proceedings record (Crossref); the 2026 deadlines were not found
+- Deadline time zone is not stated on the official page

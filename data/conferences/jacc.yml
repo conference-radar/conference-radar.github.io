@@ -1,0 +1,61 @@
+id: jacc
+name: JACC (Rengo)
+full_name: Japan Joint Automatic Control Conference
+name_local: 自動制御連合講演会
+type: conference
+tier: domestic
+areas: [systems, ai]
+region: japan
+language: japanese
+frequency: annual
+organizer: SICE (lead society for 2026), JSME, ISCIE, SCEJ, JSPE, IEEJ and JSASS
+organizer_country: [japan]
+proceedings: J-STAGE
+archival: false
+rank:
+  core: Unranked
+fee: 12,000 JPY member of an organizing or cooperating society, 4,000 JPY student member, 23,000 JPY non-member,
+  10,000 JPY non-member student, plus 5,000 JPY per talk (2026, early)
+typical:
+  deadline_months: [8, 9]
+  conference_months: [10, 11]
+links:
+  website: https://rengo69.sice.jp/
+notes:
+- Domestic joint conference on automatic control and its applications, held since 1958 by seven Japanese societies
+- Topics include control, measurement, robotics, cyber-physical systems, IoT, AI, production systems and modeling
+- Two steps, first a talk application, then a 2 to 8 page paper in Japanese or English
+- Papers are published openly on J-STAGE after the conference; no peer review is mentioned
+- Presentation award for speakers under 30, and talks also count for young researcher awards of SICE and ISCIE
+- Deadlines were extended in 2024 and 2026
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 69th
+  start: 2026-11-07
+  end: 2026-11-08
+  location: Tokyo City University, Setagaya Campus, Tokyo, Japan
+  url: https://rengo69.sice.jp/
+  deadlines:
+  - kind: other
+    date: 2026-07-24
+    label: Organized session proposals (extended from 2026-07-13)
+  - kind: abstract
+    date: 2026-08-31
+    label: Talk application (extended from 2026-07-31)
+  - kind: submission
+    date: 2026-09-24
+    label: Paper (extended from 2026-09-07)
+sources:
+- https://rengo69.sice.jp/
+- https://rengo69.sice.jp/submission/
+- https://rengo69.sice.jp/manuscript/
+- https://rengo69.sice.jp/registration/
+- https://rengo67.iscie.or.jp/
+- https://rengo66.sice.jp/
+- https://www.jstage.jst.go.jp/browse/jacc/-char/en
+- https://portal.core.edu.au/conf-ranks/?search=JACC&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Dates and place of the 70th conference in 2027 (not found)
+- Whether papers get any screening (the site does not mention review)

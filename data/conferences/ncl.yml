@@ -1,0 +1,64 @@
+id: ncl
+name: NCL
+full_name: International Conference on Non-Classical Logics. Theory and Applications
+type: conference
+tier: minor
+areas: [general]
+region: europe
+language: english
+frequency: biennial
+organizer: University of Lodz and Nicolaus Copernicus University in Torun
+organizer_country: [europe]
+proceedings: EPTCS
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6]
+  conference_months: [9, 10]
+links:
+  website: https://easychair.org/smart-program/NCL26/home.html
+notes:
+- Conference on non-classical logics and their applications in computer science, philosophy and mathematics; started in Lodz in 2008
+- Alternates between Lodz and Torun in Poland; recent editions in 2018, 2022, 2024 and 2026 (12th)
+- Full papers up to 12 pages without references, in EPTCS format; short abstracts up to 2 pages get light review
+- 2026 proceedings are open access as EPTCS volume 455
+- Extended versions of selected papers invited to the Bulletin of the Section of Logic or Logic and Logical Philosophy
+- Not listed in ICORE2026
+fee: 200 EUR (2026)
+editions:
+- year: 2026
+  label: 12th NCL
+  start: 2026-10-26
+  end: 2026-10-28
+  location: Torun, Poland (Nicolaus Copernicus University)
+  url: https://easychair.org/smart-program/NCL26/home.html
+  deadlines:
+  - kind: abstract
+    date: 2026-06-22
+    label: Abstracts of full papers, extended from 2026-05-26 and 2026-06-10
+  - kind: submission
+    date: 2026-06-25
+    label: Full papers, extended from 2026-05-31 and 2026-06-15
+  - kind: submission
+    date: 2026-08-31
+    label: Short abstracts, extended from 2026-08-25
+  - kind: notification
+    date: 2026-08-13
+    label: Full papers
+  - kind: notification
+    date: 2026-09-10
+    label: Short abstracts
+  - kind: camera_ready
+    date: 2026-08-31
+sources:
+- https://easychair.org/smart-program/NCL26/home.html
+- https://easychair.org/smart-program/NCL26/dates.html
+- https://easychair.org/smart-program/NCL26/submissions.html
+- https://easychair.org/smart-program/NCL26/proceedings.html
+- https://easychair.org/smart-program/NCL26/committees.html
+- https://cgi.cse.unsw.edu.au/~eptcs/content.cgi?NCL26
+- https://portal.core.edu.au/conf-ranks/?search=NCL&by=all&source=ICORE2026
+unverified:
+- Next edition not announced; the two-year rhythm is inferred from 2022, 2024 and 2026
+last_verified: 2026-12-23

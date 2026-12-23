@@ -1,0 +1,54 @@
+id: pronet4hai
+name: PRONET4HAI
+full_name: Workshop on Open, Programmable, and Emerging Networking Technologies for HPC and AI
+type: workshop
+tier: minor
+areas: [networking, systems, ai]
+region: asia-pacific
+language: english
+organizer: Co-located with SupercomputingAsia (SCA); co-chairs from Leibniz Supercomputing Centre and Georgia Tech
+organizer_country: [europe, usa]
+proceedings: ACM DL (SCA conference proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [3]
+links:
+  website: https://pronet4hai.github.io/2027/
+notes:
+- First edition in 2027, held with SupercomputingAsia 2027 in Singapore
+- Topics are SmartNICs, DPUs, programmable switches, in-network computing, RDMA and collective communication for HPC and AI
+- Accepted papers are prepared for the SCA conference proceedings, which have ACM as the designated publisher
+- Double-blind review; full papers up to 18 pages and short papers up to 10 pages in ACM style, including references
+- SCA2027 workshops are open to SCA attendees at no extra cost; there is no workshop-only registration
+- Presenters must attend in person
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: 1st edition, with SCA2027
+  start: 2027-03-01
+  end: 2027-03-04
+  location: Singapore (SupercomputingAsia 2027)
+  url: https://pronet4hai.github.io/2027/
+  deadlines:
+  - kind: submission
+    date: 2027-01-04
+    tz: AoE
+    label: Extended
+  - kind: notification
+    date: 2027-01-13
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-01-31
+    tz: AoE
+sources:
+- https://pronet4hai.github.io/2027/
+- https://sca27.sc-asia.org/submit/call-for-workshops/
+- https://sca27.sc-asia.org/submit/call-for-papers/
+- https://portal.core.edu.au/conf-ranks/?search=PRONET4HAI&by=all&source=ICORE2026
+unverified:
+- The exact workshop day is not announced (SCA2027 workshops run on March 1 and March 4, 2027); the SCA2027 dates are shown as start and end
+- First edition, so frequency is unknown
+last_verified: 2026-12-23

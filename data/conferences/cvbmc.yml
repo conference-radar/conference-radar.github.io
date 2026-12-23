@@ -1,0 +1,54 @@
+id: cvbmc
+name: CVBMC
+full_name: Workshop on Computer Vision for Biodiversity Monitoring and Conservation
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: europe
+language: english
+frequency: irregular
+organizer: Workshop chairs (University of Catania, University of Thessaly, University of Lincoln); co-located with ICPR
+organizer_country: [europe]
+proceedings: Springer LNCS
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5]
+  conference_months: [8]
+links:
+  website: https://cvbmc.github.io/
+notes:
+- First edition in 2026 as a workshop of ICPR 2026 in Lyon
+- Covers species identification, animal tracking and behavior analysis, habitat monitoring, remote sensing and population counting
+- Double-blind review without a rebuttal; papers up to 15 pages including references, submitted via Microsoft CMT
+- All accepted papers are shown as posters and some also get an oral talk (2026 program); one author must attend in person
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition, with ICPR 2026
+  start: 2026-08-21
+  end: 2026-08-21
+  location: Lyon, France
+  url: https://cvbmc.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-05-15
+    time: "23:59"
+    tz: AoE
+    label: Extended
+  - kind: notification
+    date: 2026-06-05
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-06-15
+    time: "23:59"
+    tz: AoE
+sources:
+- https://cvbmc.github.io/
+- https://icpr2026.org/workshops.html
+- https://portal.core.edu.au/conf-ranks/?search=CVBMC&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Next edition not announced yet

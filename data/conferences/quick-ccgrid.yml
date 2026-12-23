@@ -1,0 +1,63 @@
+id: quick-ccgrid
+name: QUICK
+full_name: Workshop on Urgent Analytics for the Computing Continuum
+type: workshop
+tier: minor
+areas: [systems]
+region: worldwide
+language: english
+frequency: annual
+organizer: Workshop chairs from Inria, University of Messina and University of Utah; co-located with IEEE CCGrid
+organizer_country: [europe, usa]
+proceedings: IEEE Xplore (CCGrid Workshops proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1, 2]
+  conference_months: [5]
+links:
+  website: https://quick-workshop.gitlabpages.inria.fr/
+notes:
+- Workshop on time-critical analytics across edge, fog, cloud and HPC resources, for example for disaster response
+- First held with Euro-Par 2023 in Limassol as QuickPar, then with CCGrid every year since 2024
+- Papers of up to 8 pages including references in IEEE format
+- Accepted papers go into the CCGrid Workshops proceedings, which IEEE has published in IEEE Xplore
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-05-18
+  end: 2026-05-18
+  location: Sydney, Australia (with CCGrid 2026)
+  url: https://quick-workshop.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-02-22
+    tz: AoE
+  - kind: notification
+    date: 2026-03-08
+  - kind: camera_ready
+    date: 2026-03-13
+- year: 2027
+  label: 5th edition, with CCGrid 2027
+  start: 2027-05-24
+  end: 2027-05-24
+  location: Dallas-Fort Worth, Texas, USA (with CCGrid 2027)
+  url: https://quick-workshop.gitlabpages.inria.fr/
+  deadlines:
+  - kind: abstract
+    date: 2027-01-15
+  - kind: submission
+    date: 2027-01-21
+  - kind: notification
+    date: 2027-03-08
+sources:
+- https://quick-workshop.gitlabpages.inria.fr/
+- https://quick-workshop.github.io/
+- https://quick-workshop.github.io/cfp
+- https://quickpar.github.io/
+- https://hpcclab.org/ccgrid-2027-workshops-and-tutorials/
+- https://portal.core.edu.au/conf-ranks/?search=QUICK&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2027 submission link and camera-ready date not announced as of 2026-12-23

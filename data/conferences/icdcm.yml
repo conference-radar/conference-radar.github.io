@@ -1,0 +1,79 @@
+id: icdcm
+name: IEEE ICDCM
+full_name: IEEE International Conference on DC Microgrids
+type: conference
+tier: minor
+areas: [communications, systems]
+region: worldwide
+language: english
+frequency: annual
+organizer: IEEE Power Electronics Society (PELS), Technical Committee 1 (Control and Modeling of Power Electronics)
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1, 2]
+  conference_months: [6, 7]
+links:
+  website: https://attend.ieee.org/icdcm-2027/
+notes:
+- Power electronics and DC grid conference of IEEE PELS; 9th edition in 2027
+- Covers DC converters, DC system architecture, control, stability and protection, data centres, EV charging and ship or aircraft power systems
+- Every two years from 2015 to 2023, every year since then
+- Rotates worldwide (2023 Auckland, 2024 Columbia, 2025 Tallinn, 2026 Xi'an, 2027 Christchurch)
+- Submission is a 2-page digest with author names; accepted digests become full papers of up to 6 pages
+- Proceedings are submitted to IEEE Xplore; papers not presented at the conference can be left out
+- 2027 edition is hosted at the University of Canterbury and co-located with the final conference of the FAN research programme
+editions:
+- year: 2026
+  label: 8th ICDCM
+  start: 2026-06-12
+  end: 2026-06-14
+  location: Xi'an, China
+  url: https://attend.ieee.org/icdcm-2026/
+  deadlines:
+  - kind: submission
+    date: 2026-02-10
+    label: Digest (extended from 2026-01-11)
+  - kind: notification
+    date: 2026-03-27
+  - kind: camera_ready
+    date: 2026-04-30
+    time: "23:59"
+    tz: UTC+8
+    label: Final paper
+- year: 2027
+  label: 9th ICDCM
+  start: 2027-06-30
+  end: 2027-07-02
+  location: University of Canterbury, Christchurch, New Zealand
+  url: https://attend.ieee.org/icdcm-2027/
+  deadlines:
+  - kind: submission
+    date: 2027-01-15
+    time: "23:59"
+    tz: AoE
+    label: 2-page digest
+  - kind: notification
+    date: 2027-03-15
+  - kind: camera_ready
+    date: 2027-04-30
+    time: "23:59"
+    tz: AoE
+    label: Final paper and author registration
+sources:
+- https://attend.ieee.org/icdcm-2027/
+- https://attend.ieee.org/icdcm-2027/important-dates/
+- https://attend.ieee.org/icdcm-2027/call-for-papers/
+- https://attend.ieee.org/icdcm-2027/venue-travel/
+- https://easychair.org/cfp/ICDCM-2027
+- https://attend.ieee.org/icdcm-2026/
+- https://2026-ieee-icdcm.pages.dev/authors/call-for-papers
+- https://2026-ieee-icdcm.pages.dev/about/conference-history
+- https://portal.core.edu.au/conf-ranks/?search=ICDCM&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Registration fees for 2027 not yet published
+- The conference site allows references on a third digest page, while the EasyChair call counts them within the two pages

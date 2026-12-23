@@ -1,0 +1,78 @@
+id: wamta
+name: WAMTA
+full_name: Workshop on Asynchronous Many-Task Systems and Applications
+type: workshop
+tier: minor
+areas: [systems, software]
+region: north-america
+language: english
+frequency: annual
+organizer: Steering committee from Los Alamos National Laboratory, Stanford, UIUC, Max Planck Computing and Data Facility and others; hosted by MIT in 2027
+organizer_country: [usa, europe]
+proceedings: Springer LNCS
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [1, 2]
+links:
+  website: https://wamta-workshop.github.io/2027/
+notes:
+- Standalone workshop on task-based programming models and runtime systems for high-performance computing
+- Held every winter since 2023 (Baton Rouge 2023, Knoxville 2024, St. Louis 2025, Garching 2026, Cambridge MA 2027)
+- Two-step submission; an abstract in autumn, then the short or full paper in January shortly before the event
+- Full papers 10 to 12 pages, short papers up to 6 pages, references included
+- Double-blind review by at least three reviewers
+- Abstracts for talks and posters are notified separately from proceedings papers
+- In person only
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-02-16
+  end: 2026-02-18
+  location: Garching near Munich, Germany
+  url: https://wamta-workshop.github.io/2026/
+  deadlines:
+  - kind: abstract
+    date: 2025-10-10
+    label: Abstracts and posters (extended)
+  - kind: submission
+    date: 2026-01-16
+    label: Proceedings papers
+  - kind: notification
+    date: 2026-02-09
+    label: Proceedings papers
+  - kind: camera_ready
+    date: 2026-02-20
+- year: 2027
+  start: 2027-01-26
+  end: 2027-01-28
+  location: MIT, Cambridge, Massachusetts, USA
+  url: https://wamta-workshop.github.io/2027/
+  deadlines:
+  - kind: abstract
+    date: 2026-11-29
+    label: Abstracts and posters
+  - kind: submission
+    date: 2027-01-12
+    label: Proceedings papers
+  - kind: notification
+    date: 2027-01-19
+    label: Proceedings papers
+  - kind: camera_ready
+    date: 2027-02-01
+sources:
+- https://wamta-workshop.github.io/2027/
+- https://wamta-workshop.github.io/2027/cfp
+- https://wamta-workshop.github.io/2027/organization
+- https://wamta-workshop.github.io/2027/venue
+- https://wamta-workshop.github.io/2026/
+- https://wamta-workshop.github.io/2026/cfp
+- https://wamta-workshop.github.io/2025/
+- https://link.springer.com/book/10.1007/978-3-032-27676-6
+- https://portal.core.edu.au/conf-ranks/?search=WAMTA&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadline time zone not stated
+- For 2026 the home page gives February 9 (notification) and February 20 (camera-ready), the call for papers gives January 30 and February 13; the home page dates are recorded

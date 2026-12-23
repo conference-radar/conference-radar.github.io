@@ -1,0 +1,76 @@
+id: peg
+name: PEG
+full_name: Prolog Education Workshop
+type: workshop
+tier: minor
+areas: [ai, software]
+region: worldwide
+language: english
+frequency: annual
+organizer: Prolog Education Group (Association for Logic Programming), held as a workshop of ICLP
+organizer_country: [international]
+proceedings: CEUR-WS (joint proceedings of the ICLP workshops and doctoral consortium)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5, 6]
+  conference_months: [7, 9]
+links:
+  website: https://prolog-lang.org/Education/Workshops.html
+notes:
+- Workshop on teaching Prolog and logic programming, and on teaching other subjects through logic programming
+- Held every year with ICLP since 2023; 2026 was the 4th edition, at FLoC in Lisbon
+- Full papers of 10 to 12 pages and short papers of 5 to 9 pages in single-column CEUR style
+- Papers appear in the joint CEUR-WS proceedings of the ICLP workshops (Vol-4117 for 2025, Vol-4311 for 2026)
+- 2026 program chairs were Stefania Costantini (University of L'Aquila) and Gopal Gupta (University of Texas at Dallas)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-09-13
+  end: 2025-09-13
+  location: Rende, Italy (with ICLP 2025)
+  url: https://prolog-lang.org/Education/PrologEducationWS2025.html
+  deadlines:
+  - kind: submission
+    date: 2025-06-29
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2025-07-18
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2025-08-20
+    time: "23:59"
+    tz: AoE
+- year: 2026
+  start: 2026-07-19
+  end: 2026-07-19
+  location: Lisbon, Portugal (with ICLP 2026 at FLoC 2026)
+  url: https://prolog-lang.org/Education/PrologEducationWS2026.html
+  deadlines:
+  - kind: submission
+    date: 2026-05-10
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-05-20
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-06-15
+    time: "23:59"
+    tz: AoE
+sources:
+- https://prolog-lang.org/Education/Workshops.html
+- https://prolog-lang.org/Education/PrologEducationWS2026.html
+- https://prolog-lang.org/Education/PrologEducationWS2026CFP.html
+- https://prolog-lang.org/Education/PrologEducationWS2025.html
+- https://prolog-lang.org/Education/PrologEducationWS2025CFP.html
+- https://ceur-ws.org/Vol-4311/
+- https://ceur-ws.org/Vol-4117/
+- https://portal.core.edu.au/conf-ranks/?search=PEG&by=all&source=ICORE2026
+unverified:
+- PEG 2027 is not announced yet
+last_verified: 2026-12-23

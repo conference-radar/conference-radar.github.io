@@ -1,0 +1,64 @@
+id: opal-odrl
+name: OPAL
+full_name: "OPAL Workshop: ODRL and Beyond, Practical Applications and Challenges for Policy-Based Access and Usage Control"
+type: workshop
+tier: minor
+areas: [security, data]
+region: europe
+language: english
+frequency: annual
+organizer: Organizers from Universidad Politecnica de Madrid, Universita della Svizzera italiana (USI) and Ghent University, held with ESWC
+organizer_country: [europe]
+proceedings: EasyChair EPiC Series in Computing
+archival: true
+rank:
+  core: Unranked
+acceptance_rate: 60% (2026, 9/15)
+typical:
+  deadline_months: [3]
+  conference_months: [5]
+links:
+  website: https://opal-workshop.github.io/2026-2nd-edition/
+notes:
+- Workshop on policy languages for access and usage control, centered on the W3C Open Digital Rights Language (ODRL)
+- Topics include policy enforcement, data spaces, privacy and compliance, and LLM support for writing policies
+- 2026 papers are in EPiC Series in Computing volume 113, published in October 2026
+- First edition on 1 June 2025 in Portoroz, Slovenia, with ESWC 2025; its papers are in CEUR-WS Vol-3977 (joint ESWC workshop volume)
+- Double-blind review; regular papers of 15 pages, short and use case papers of 8 pages, CEUR template
+- Full-day event at ESWC 2026
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 2nd edition
+  start: 2026-05-11
+  end: 2026-05-11
+  location: Dubrovnik, Croatia (with ESWC 2026)
+  url: https://opal-workshop.github.io/2026-2nd-edition/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-02-24
+    time: "23:59"
+    tz: AoE
+    label: Optional but recommended
+  - kind: submission
+    date: 2026-03-13
+    time: "23:59"
+    tz: AoE
+    label: Extended
+  - kind: notification
+    date: 2026-03-31
+  - kind: camera_ready
+    date: 2026-04-01
+    time: "23:59"
+    tz: AoE
+sources:
+- https://opal-workshop.github.io/2026-2nd-edition/
+- https://opal-workshop.github.io/2025/
+- https://ceur-ws.org/Vol-3977/
+- https://easychair.org/publications/volume/OPAL2026
+- https://easychair.org/publications/volume/OPAL2026/preface
+- https://portal.core.edu.au/conf-ranks/?search=OPAL&by=all&source=ICORE2026
+unverified:
+- Next edition (2027) not announced when checked
+last_verified: 2026-12-23

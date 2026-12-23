@@ -1,0 +1,52 @@
+id: erad-se
+name: ERAD-SE
+full_name: Escola Regional de Alto Desempenho da Região Sudeste (Regional School of High Performance Computing, Southeast Brazil)
+type: conference
+tier: domestic
+areas: [systems]
+region: latin-america
+language: mixed
+frequency: annual
+organizer: SBC (Sociedade Brasileira de Computação) with CE-ACPAD and its regional HPC committee CRAD/SE
+organizer_country: [other]
+proceedings: SBC OpenLib (SOL)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [8, 11]
+links:
+  website: https://crad-se.github.io/erad-se2026/
+notes:
+- Regional high performance computing school of southeast Brazil; called ERAD-RJ (Rio de Janeiro) until 2024, 11th edition in 2026
+- Two student forums, undergraduate research (up to 4 pages) and graduate (up to 5 pages), plus a contest for final-year projects and master theses (up to 6 pages)
+- Papers in Portuguese or English, SBC template, submitted via JEMS
+- Also has short courses, talks and a parallel programming contest
+- Proceedings published in SBC OpenLib (SOL), in the same series as ERAD-RJ; 21 papers in 2026
+- Sister events are ERAD-RS, ERAD-NE, ERAD-CO, ERAD-SP and ERAD/ERAMIA-NO2 in other regions of Brazil
+editions:
+- year: 2026
+  start: 2026-08-12
+  end: 2026-08-14
+  location: Juiz de Fora, Brazil
+  url: https://crad-se.github.io/erad-se2026/
+  deadlines:
+  - kind: submission
+    date: 2026-07-06
+    label: Extended from Jun 15
+  - kind: notification
+    date: 2026-07-31
+  - kind: camera_ready
+    date: 2026-08-07
+sources:
+- https://crad-se.github.io/erad-se2026/
+- https://crad-se.github.io/erad-se2026/submissoes
+- https://crad-se.github.io/erad-se2026/edicoes-anteriores
+- https://crad-se.github.io/erad-se2025/
+- https://sol.sbc.org.br/index.php/eradrj/issue/archive
+- https://portal.core.edu.au/conf-ranks/?search=ERAD&by=all&source=ICORE2026
+unverified:
+- ERAD-SE 2027 dates and location
+- Acceptance rate
+last_verified: 2026-12-23

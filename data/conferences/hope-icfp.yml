@@ -1,0 +1,62 @@
+id: hope-icfp
+name: HOPE
+full_name: ACM SIGPLAN Workshop on Higher-Order Programming with Effects
+type: workshop
+tier: minor
+areas: [software]
+region: worldwide
+language: english
+frequency: annual
+organizer: ACM SIGPLAN (workshop of ICFP)
+organizer_country: [international]
+proceedings: None
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6]
+  conference_months: [8, 9, 10]
+links:
+  website: https://icfp26.sigplan.org/series/hope
+notes:
+- Informal workshop on design, semantics, implementation and verification of higher-order programs with effects, co-located with ICFP
+- Invited talks, contributed talks on work in progress and open discussion
+- No published proceedings; working documents and slides may be put online
+- Talk proposals of at most 2 pages are recommended, reviewed by a program committee; talks are 30 minutes by default
+- Work submitted to other conferences can also be proposed as a talk
+- First held in 2012; 14th edition in 2026
+- The 2026 edition ran at two events, with ICFP in Indianapolis and with FPW in Paris; presenters could choose either or present remotely
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-10-12
+  end: 2025-10-12
+  location: Singapore (with ICFP/SPLASH 2025)
+  url: https://conf.researchr.org/home/icfp-splash-2025/hope-2025
+  deadlines:
+  - kind: submission
+    date: 2025-06-19
+    tz: AoE
+  - kind: notification
+    date: 2025-07-17
+- year: 2026
+  start: 2026-08-24
+  end: 2026-08-24
+  location: Indianapolis, Indiana, USA (with ICFP 2026)
+  url: https://icfp26.sigplan.org/home/hope-2026
+  deadlines:
+  - kind: submission
+    date: 2026-06-12
+    tz: AoE
+    label: Extended
+  - kind: notification
+    date: 2026-07-03
+sources:
+- https://icfp26.sigplan.org/home/hope-2026
+- https://icfp26.sigplan.org/series/hope
+- https://conf.researchr.org/home/icfp-splash-2025/hope-2025
+- https://icfp27.sigplan.org
+- https://portal.core.edu.au/conf-ranks/?search=HOPE&by=all&source=ICORE2026
+unverified:
+- HOPE 2027 not announced yet (ICFP 2027 is in Nijmegen, 26 September to 1 October 2027)
+last_verified: 2026-12-23

@@ -1,0 +1,73 @@
+id: ceidp
+name: IEEE CEIDP
+full_name: IEEE Conference on Electrical Insulation and Dielectric Phenomena
+type: conference
+tier: minor
+areas: [general]
+region: north-america
+language: english
+frequency: biennial
+organizer: IEEE Dielectrics and Electrical Insulation Society (DEIS)
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1, 2, 3]
+  conference_months: [9]
+links:
+  website: https://ceidp.org/
+notes:
+- Long-running conference on dielectrics and electrical insulation, established in 1920
+- Dielectric materials, high voltage, partial discharge, energy storage and power electronics insulation
+- One-page abstract first, then a full paper of up to 4 pages for accepted abstracts
+- Papers that are not presented by an author are not published in IEEE Xplore
+- Annual until 2025; the site lists no 2026 edition and now calls the conference biennial
+- Mostly in the USA and Canada (Denver 2022, East Rutherford 2023, Auburn 2024, Ottawa 2027), with Manchester in 2025
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2025
+  start: 2025-09-14
+  end: 2025-09-17
+  location: Manchester, UK
+  url: https://ieeeceidp.wpengine.com/?page_id=5682
+  deadlines:
+  - kind: abstract
+    date: 2025-02-14
+  - kind: submission
+    date: 2025-05-04
+    label: Full papers, as first published
+  - kind: notification
+    date: 2025-06-14
+- year: 2027
+  start: 2027-09-19
+  end: 2027-09-22
+  location: Ottawa, Canada (Rogers Centre Ottawa)
+  url: https://ceidp.org/
+  deadlines:
+  - kind: abstract
+    date: 2027-01-10
+    label: Second extension, from 2026-12-01 and 2026-12-18
+  - kind: notification
+    date: 2027-01-15
+    label: Abstracts
+  - kind: submission
+    date: 2027-03-01
+    label: Full papers
+  - kind: notification
+    date: 2027-04-15
+    label: Full papers
+sources:
+- https://ceidp.org/
+- https://ieeeceidp.wpengine.com/?page_id=2360
+- https://ieeeceidp.wpengine.com/?page_id=2375
+- https://ieeeceidp.wpengine.com/?page_id=5682
+- https://ieeeceidp.wpengine.com/wp-content/uploads/2026/06/CFP-CEIDP-2027.pdf
+- https://ieeeceidp.wpengine.com/wp-content/uploads/2025/02/CEIDP-2025-CFP.pdf
+- https://portal.core.edu.au/conf-ranks/?search=CEIDP&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The home page still says annually, but the committee page says biennial and the list of past conferences has no 2026 entry
+- 2025 deadlines are from the call for papers; later extensions were not checked
+- No time zone given for the deadlines

@@ -1,0 +1,68 @@
+id: cait
+name: CAIT
+full_name: International Conference on Computers and Artificial Intelligence Technology
+type: conference
+tier: minor
+areas: [ai, vision, general]
+region: china
+language: english
+frequency: annual
+organizer: Chinese universities with IEEE sponsorship; 2027 host is Lanzhou Institute of Technology
+organizer_country: [china]
+proceedings: IEEE Xplore
+archival: true
+indexing: [EI, Scopus]
+fee: 600 USD (2027, regular, full paper); 550 USD IEEE member; 520 USD student
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4]
+  conference_months: [9, 12]
+links:
+  website: https://www.cait.net/
+notes:
+- General AI and computing conference hosted by a different Chinese university each time, with Macau University of Science and Technology as a regular partner
+- Held in Quzhou 2022, Macau 2023, Hangzhou 2024 and Huizhou 2025; Lanzhou in 2027
+- The 2022 to 2025 proceedings are in IEEE Xplore, according to the conference site
+- Presentation-only participation with an abstract is possible; those are not published
+- Full papers of at least 4 pages, up to 10 or 11 (the submission page gives both limits); extra fee for each page over 6
+- Selected papers may be recommended to CAAI Transactions on Intelligence Technology after extension
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 6th edition
+  start: 2025-12-12
+  end: 2025-12-14
+  location: Huizhou, Guangdong, China
+  url: https://www.cait.net/2025.html
+- year: 2027
+  label: 8th edition
+  start: 2027-09-17
+  end: 2027-09-20
+  location: Lanzhou, Gansu, China
+  url: https://www.cait.net/
+  deadlines:
+  - kind: submission
+    date: 2027-04-25
+    label: Abstracts and full papers
+  - kind: notification
+    date: 2027-05-25
+    label: Full papers
+  - kind: other
+    date: 2027-06-15
+    label: Registration deadline
+  - kind: camera_ready
+    date: 2027-09-05
+sources:
+- https://www.cait.net/
+- https://www.cait.net/reg.html
+- https://www.cait.net/sub.html
+- https://www.cait.net/2025.html
+- https://www.cait.net/2024.html
+- https://www.cait.net/2023.html
+- https://www.cait.net/2022.html
+- https://portal.core.edu.au/conf-ranks/?search=CAIT&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Dates and place of the 7th edition (2026) not found; the 2026 history page repeats the 2025 text
+- Deadline times and time zones not stated

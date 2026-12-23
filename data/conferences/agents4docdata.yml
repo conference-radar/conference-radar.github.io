@@ -1,0 +1,55 @@
+id: agents4docdata
+name: Agents4DocData
+full_name: Workshop on Agentic Intelligence and Grounded Reasoning over Documents and Structured Data
+type: workshop
+tier: minor
+areas: [nlp, ai, data]
+region: worldwide
+language: english
+organizer: Joint organizers of the DocAgents and AgentDM communities; co-located with COLING 2027
+organizer_country: [international]
+proceedings: ACL Anthology (archival option)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [5]
+links:
+  website: https://agents4docdata-workshop.github.io/coling-2027/
+notes:
+- First edition, at COLING 2027 in Macau; joint workshop of DocAgents and AgentDM
+- The COLING 2027 workshop list shows it as W5 under the name First Workshop on Structured Data Mining with LLM Agents (AgentDM)
+- Document understanding agents, evidence attribution, and agents that analyse tables, databases, graphs and time series
+- Authors choose between an archival option (ACL Anthology) and a non-archival option (presentation only)
+- Long papers up to 8 pages, short papers up to 4 pages; double-blind review via OpenReview; ARR-reviewed papers can be committed
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  start: 2027-05-13
+  end: 2027-05-14
+  location: Macau, China (with COLING 2027)
+  url: https://agents4docdata-workshop.github.io/coling-2027/
+  status: tentative
+  deadlines:
+  - kind: submission
+    date: 2027-01-05
+    time: "23:59"
+    tz: AoE
+    label: Direct submission
+  - kind: notification
+    date: 2027-02-06
+  - kind: camera_ready
+    date: 2027-03-05
+  - kind: other
+    date: 2027-04-15
+    label: Pre-recorded video due
+sources:
+- https://agents4docdata-workshop.github.io/coling-2027/
+- https://2027.coling-iccl.org/program/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=Agents4DocData&by=all&source=ICORE2026
+unverified:
+- Workshop day is 13 or 14 May 2027 (tentative), not fixed yet
+- ARR commitment deadline not announced yet
+- Whether the workshop will be held every year
+last_verified: 2026-12-23

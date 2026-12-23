@@ -1,0 +1,64 @@
+id: nexus-aamas
+name: NEXUS
+full_name: International Workshop on Neurosymbolic eXplainable Trustworthy Systems
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Workshop organizers from Institut Polytechnique de Paris, UT Dallas, UIUC, Purdue and others, held with AAMAS
+organizer_country: [europe, usa, canada]
+proceedings: None (2026 papers posted on the workshop website)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1, 2]
+  conference_months: [5]
+links:
+  website: https://nexus.telecom-paris.fr/
+notes:
+- AAMAS workshop on neurosymbolic reasoning for trustworthy autonomous agents and multi-agent systems
+- Topics include causal inference, physics-informed learning, strategic reasoning, and planning with hard constraints
+- First edition at AAMAS 2026 in Paphos, second at AAMAS 2027 in Hanoi; follows AAMAS around the world
+- Papers up to 8 pages in the AAMAS format via OpenReview, at least two reviews; shorter work-in-progress papers go to the poster session
+- No formal proceedings are named in the call
+- In person only; one author per paper must register and present
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition
+  start: 2026-05-25
+  end: 2026-05-25
+  location: Paphos, Cyprus (with AAMAS 2026)
+  url: https://nexus.telecom-paris.fr/2026/index.html
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-02-27
+  - kind: notification
+    date: 2026-04-03
+- year: 2027
+  label: 2nd edition, one day on May 3 or 4
+  start: 2027-05-03
+  end: 2027-05-04
+  location: Hanoi, Vietnam (with AAMAS 2027)
+  url: https://nexus.telecom-paris.fr/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-24
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-02-28
+sources:
+- https://nexus.telecom-paris.fr/
+- https://nexus.telecom-paris.fr/2026/index.html
+- https://warwick.ac.uk/fac/sci/dcs/aamas2027/conference/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=NEXUS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Exact day of the 2027 workshop (May 3 or May 4) not fixed yet
+- The 2027 call does not say whether papers are archival

@@ -1,0 +1,72 @@
+id: iccnc
+name: ICCNC
+full_name: International Conference on Cloud and Network Computing
+type: conference
+tier: minor
+areas: [networking, systems, ai, security]
+region: china
+language: english
+organizer: Ocean University of China (2027 host)
+organizer_country: [china]
+proceedings: Springer CCIS
+archival: true
+rank:
+  core: Unranked
+acceptance_rate: 35% (2025, 31/88)
+typical:
+  deadline_months: [2, 4]
+  conference_months: [5]
+links:
+  website: https://iccnc2027.com/
+notes:
+- 2027 edition is hosted by Ocean University of China in Qingdao
+- The second edition was held in Fuzhou in June 2025 and published as Springer CCIS volume 2539
+- Steering committee chaired by Jie Wu (Temple University) and Minglu Li (Zhejiang Normal University)
+- Tracks on cloud and edge computing, networking, big data and AI, and security and privacy
+- Two submission rounds with a decision about two weeks after each deadline
+- Up to 16 pages of main text (20 in total), submitted via EasyChair
+- Selected papers are recommended to CMC or an MDPI Topic
+- Not IEEE ICNC (Computing, Networking and Communications)
+editions:
+- year: 2025
+  start: 2025-06-20
+  end: 2025-06-22
+  location: Fuzhou, China
+- year: 2027
+  start: 2027-05-15
+  end: 2027-05-16
+  location: Qingdao, China (Haitian Financial Center Hotel)
+  url: https://iccnc2027.com/
+  deadlines:
+  - kind: submission
+    date: 2027-02-28
+    label: Round 1
+  - kind: notification
+    date: 2027-03-14
+    label: Round 1
+  - kind: camera_ready
+    date: 2027-03-21
+    label: Round 1
+  - kind: submission
+    date: 2027-04-15
+    label: Round 2
+  - kind: notification
+    date: 2027-04-29
+    label: Round 2
+  - kind: camera_ready
+    date: 2027-05-06
+    label: Round 2
+sources:
+- https://iccnc2027.com/
+- https://iccnc2027.com/cfp.html
+- https://iccnc2027.com/committees.html
+- https://iccnc2027.com/venue.html
+- https://easychair.org/cfp/ICCNC2027
+- https://link.springer.com/book/10.1007/978-981-95-0129-8
+- https://portal.core.edu.au/conf-ranks/?search=ICCNC&by=all&source=ICORE2026
+unverified:
+- Whether an edition took place in 2026 (none found), and the 2025 deadlines
+- 2027 proceedings series (the website says Springer CCIS, the EasyChair call says Springer LNCS)
+- Review type (the website says single-blind, the EasyChair call asks for anonymous papers)
+- Registration fee (not announced yet)
+last_verified: 2026-12-23

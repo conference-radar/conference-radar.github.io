@@ -1,0 +1,53 @@
+id: gnb
+name: GNB
+full_name: National Congress of Bioengineering (GNB Congress)
+name_local: Congresso Nazionale di Bioingegneria
+type: conference
+tier: minor
+areas: [general]
+region: europe
+language: english
+frequency: biennial
+organizer: Gruppo Nazionale di Bioingegneria (Italian National Bioengineering Group)
+organizer_country: [europe]
+proceedings: Patron Editore, Bologna
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [6]
+links:
+  website: https://2027.congressognb.it/
+notes:
+- National congress of the Italian bioengineering community, open to international participants
+- Held every two years since 2008; 10th edition in 2027, together with the ESB-ITA 2027 congress
+- Tracks include biomedical signal and image processing, e-health, neural engineering, biorobotics, biomechanics and bioinformatics
+- Papers are limited to 4 pages, for oral or poster presentation
+- The publisher handles Scopus indexing, with no guaranteed timing
+- One registration covers at most two papers
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: 10th edition
+  start: 2027-06-21
+  end: 2027-06-23
+  location: Bologna, Italy
+  url: https://2027.congressognb.it/
+  deadlines:
+  - kind: submission
+    date: 2027-01-17
+  - kind: notification
+    date: 2027-03-31
+  - kind: camera_ready
+    date: 2027-04-17
+sources:
+- https://2027.congressognb.it/
+- https://2027.congressognb.it/guidelines
+- https://easychair.org/cfp/GNB2027
+- https://www.grupponazionalebioingegneria.it/en/gnb-2027-10th-national-congress-of-bioengineering-call-for-papers/
+- https://portal.core.edu.au/conf-ranks/?search=GNB&by=all&source=ICORE2026
+unverified:
+- Dates of the previous edition not found on an official page
+- Presentation language not stated (the call and site are in English)
+last_verified: 2026-12-23

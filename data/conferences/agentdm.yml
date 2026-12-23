@@ -1,0 +1,60 @@
+id: agentdm
+name: AgentDM
+full_name: Workshop on Structured Data Mining with LLM Agents
+type: workshop
+tier: minor
+areas: [data, ai]
+region: worldwide
+language: english
+organizer: Workshop organizers (MBZUAI, University of Tokyo, City University of Hong Kong, RIKEN AIP and others), at The Web Conference
+organizer_country: [international]
+proceedings: ACM DL (The Web Conference Companion Proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1, 2]
+  conference_months: [5]
+links:
+  website: https://agentdm-workshop.github.io/
+notes:
+- First edition in 2027, in-person workshop at The Web Conference 2027
+- Topics are LLM agents that plan, use tools and check results over tables, databases, graphs and time series
+- Archival track in the WWW 2027 Companion proceedings; a separate non-archival track may be offered
+- Double-blind review with about three reviews per paper, ACM sigconf format
+- The Web Conference sets January 4, 2027 as the deadline for workshop papers, while the workshop page shows February 5 as tentative; plan for the earlier date
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: 1st edition
+  start: 2027-05-10
+  end: 2027-05-11
+  location: Dublin, Ireland (with The Web Conference 2027)
+  url: https://agentdm-workshop.github.io/
+  status: tentative
+  deadlines:
+  - kind: submission
+    date: 2027-01-04
+    tz: AoE
+    label: Web Conference deadline for workshop papers
+  - kind: submission
+    date: 2027-02-05
+    time: "23:59"
+    tz: AoE
+    label: Tentative date on the workshop page
+  - kind: notification
+    date: 2027-02-01
+    label: Web Conference date (workshop page says 2027-03-01, tentative)
+  - kind: camera_ready
+    date: 2027-02-16
+    label: Web Conference date (workshop page says 2027-03-08, tentative)
+sources:
+- https://agentdm-workshop.github.io/
+- https://www2027.thewebconf.org/workshops/
+- https://www2027.thewebconf.org/important-dates/
+- https://portal.core.edu.au/conf-ranks/?search=AgentDM&by=all&source=ICORE2026
+unverified:
+- Which submission deadline applies; the workshop page and The Web Conference page disagree and the submission portal is not open yet
+- Workshop day (May 10 or 11, 2027) and length; the workshop page says full day, The Web Conference page says half day
+- Page limits are not announced yet
+last_verified: 2026-12-23

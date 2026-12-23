@@ -1,0 +1,69 @@
+id: i-coste
+name: IEEE i-COSTE
+full_name: IEEE International Conference on Sustainable Technology and Engineering
+type: conference
+tier: minor
+areas: [general, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: NPS Australia; Bangladesh University of Business and Technology (2026 host)
+organizer_country: [australia, other]
+proceedings: IEEE Xplore
+archival: true
+indexing: [Scopus]
+fee: 936 USD non-member / 780 USD IEEE member / 660 USD student non-member / 546 USD IEEE student member onsite, 600 USD virtual (2026, international)
+typical:
+  deadline_months: [9]
+  conference_months: [11, 12]
+links:
+  website: https://i-coste.org/
+notes:
+- Sister event of IEEE CSDE with the same 2026 dates, venue and submission system
+- Accepted and presented papers are submitted for inclusion in IEEE Xplore; top papers are considered for SCIE and Scopus journals
+- Covers renewable energy, smart grids, IoT and cyber security in energy systems, robotics and smart farming
+- Recent editions in Nadi, Fiji (2023), Perth (2024), the Washington DC area (2025) and Cox's Bazar (2026)
+- 2026 was hybrid with a virtual first day and two onsite days
+- Not in ICORE2026 or the CCF list
+editions:
+- year: 2025
+  label: 11th i-COSTE
+  start: 2025-12-02
+  end: 2025-12-04
+  location: Alexandria, VA, USA
+  url: https://i-coste.org/2025/
+  deadlines:
+  - kind: submission
+    date: 2025-09-30
+    label: Final extension
+- year: 2026
+  label: 12th i-COSTE
+  start: 2026-11-01
+  end: 2026-11-03
+  location: Cox's Bazar, Bangladesh
+  url: https://i-coste.org/
+  deadlines:
+  - kind: submission
+    date: 2026-09-05
+    label: Papers and tutorials
+  - kind: notification
+    date: 2026-09-20
+  - kind: camera_ready
+    date: 2026-10-10
+    label: Camera ready and registration
+sources:
+- https://i-coste.org/
+- https://i-coste.org/importantdates.html
+- https://i-coste.org/callfordigest.html
+- https://i-coste.org/registrationpackage.html
+- https://i-coste.org/ieee_icoste_2026_schedule.html
+- https://i-coste.org/generalchair.html
+- https://i-coste.org/2025/
+- https://i-coste.org/2024/
+- https://api.crossref.org/works?query.container-title=Sustainable+Technology+and+Engineering+(i-COSTE) (IEEE metadata for the 2023 and 2025 locations)
+- https://portal.core.edu.au/conf-ranks/?search=i-COSTE&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The site also writes the name as International Conference on Sustainable Technologies for Engineering; the name here follows the site header and the IEEE proceedings titles
+- The 2025 site names only Washington University of Science and Technology and Washington, D.C.; Alexandria, VA comes from the IEEE Crossref record
+- "2026 venue: the home page and the schedule say Best Western Heritage, Cox's Bazar, while the General Chair message says BUBT, Dhaka"

@@ -1,0 +1,53 @@
+id: sremuav
+name: SReMUAV
+full_name: International Workshop on Security and Resilience of Multi-UAV Systems
+type: workshop
+tier: minor
+areas: [security, networking, systems]
+region: worldwide
+language: english
+organizer: Co-located with IEEE PerCom; organizers from Jadavpur University, Cranfield University and NIT Karnataka
+organizer_country: [india, europe]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [11]
+  conference_months: [3]
+links:
+  website: https://dp457.github.io/sremuav2027/
+notes:
+- On the official list of IEEE PerCom 2027 workshops
+- Covers security and resilience of drone teams (GPS spoofing and jamming, Byzantine behavior, intrusion detection, trustworthy perception, secure federated learning)
+- PerCom workshop papers are included in IEEE Xplore
+- 6 pages plus 1 extra page in IEEE format
+- Every accepted paper needs a full registration and in-person presentation, otherwise it is left out of the proceedings
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  start: 2027-03-08
+  end: 2027-03-12
+  location: Goa, India (PerCom 2027)
+  url: https://dp457.github.io/sremuav2027/
+  deadlines:
+  - kind: submission
+    date: 2026-11-30
+    tz: AoE
+    label: Extended from 2026-11-17
+  - kind: notification
+    date: 2027-01-08
+  - kind: camera_ready
+    date: 2027-01-24
+    tz: AoE
+    label: Moved from 2027-02-02
+sources:
+- https://dp457.github.io/sremuav2027/
+- https://percom.org/
+- https://percom.org/list-of-accepted-workshops/
+- https://percom.org/call-for-workshop-proposals/
+- https://portal.core.edu.au/conf-ranks/?search=SReMUAV&by=all&source=ICORE2026
+unverified:
+- Whether earlier editions exist is not stated on the workshop page
+- The workshop page only says March 2027; the PerCom 2027 week is shown as start and end
+last_verified: 2026-12-23

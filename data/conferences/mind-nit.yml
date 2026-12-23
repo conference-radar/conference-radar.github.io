@@ -1,0 +1,71 @@
+id: mind-nit
+name: MIND
+full_name: International Conference on Machine Learning, Image Processing, Network Security and Data Sciences
+type: conference
+tier: minor
+areas: [ai, vision, security, data]
+region: south-asia
+language: english
+frequency: annual
+organizer: Samarkand State University with faculty of Indian National Institutes of Technology (2026); earlier editions hosted
+  by the Indian institutes
+organizer_country: [india, other]
+proceedings: Springer CCIS (2020 and 2022 to 2025), Springer LNEE (2021)
+archival: true
+rank:
+  core: Unranked
+fee: 350 USD international academics, 250 USD international students, 150 USD local and lower-income countries (2026)
+typical:
+  deadline_months: [4, 9, 10]
+  conference_months: [6, 12]
+links:
+  website: https://mind2026.uz/
+notes:
+- Conference series started at NIT Kurukshetra in 2019 and hosted by a different Indian technical institute each time until
+  2025
+- First edition outside India in 2026 (Samarkand State University, Uzbekistan, hybrid), with tracks centred on geospatial
+  technology, remote sensing and GeoAI
+- The 2026 site says a reputed international publisher will publish the proceedings in line with earlier editions, and asks
+  for the Springer CCIS template
+- Papers of 10 to 12 pages, submitted through Microsoft CMT
+- Not related to the MIND workshop on middleware for MLOps
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-12-12
+  end: 2025-12-14
+  location: Jaipur, India (MNIT Jaipur, hybrid)
+  url: https://mind2025.mind-society.org/
+  deadlines:
+  - kind: submission
+    date: 2025-10-30
+    label: Extended from 2025-09-30
+  - kind: notification
+    date: 2025-11-15
+  - kind: camera_ready
+    date: 2025-11-22
+- year: 2026
+  start: 2026-06-19
+  end: 2026-06-21
+  location: Samarkand, Uzbekistan (hybrid)
+  url: https://mind2026.uz/
+  deadlines:
+  - kind: submission
+    date: 2026-04-20
+    label: Extended from 2026-03-31
+  - kind: notification
+    date: 2026-05-02
+  - kind: camera_ready
+    date: 2026-05-10
+sources:
+- https://mind2026.uz/
+- https://mind2026.uz/callforpapers
+- https://mind2026.uz/cameraready
+- https://mind2026.uz/committee
+- https://mind2026.uz/registration
+- https://mind2025.mind-society.org/
+- https://portal.core.edu.au/conf-ranks/?search=MIND&by=all&source=ICORE2026
+unverified:
+- Publisher of the 2026 proceedings not named on the site
+- Deadline time zone not stated
+last_verified: 2026-12-23

@@ -1,0 +1,71 @@
+id: wil
+name: WiL
+full_name: Women in Logic Workshop
+type: workshop
+tier: minor
+areas: [software, general]
+region: worldwide
+language: english
+frequency: annual
+organizer: Women in Logic steering committee
+organizer_country: [international]
+proceedings: Informal proceedings (PDF on the workshop website)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5]
+  conference_months: [7]
+links:
+  website: https://womeninlogic.org/
+notes:
+- Workshop that promotes research by women in logic in computer science and builds a community for early-career researchers
+- Held every year since 2017 as a satellite event of a logic conference (FSCD 2025, FLoC 2026)
+- Topics include automated deduction, type theory, model checking, proof theory, formal methods and logic in AI
+- Submissions are abstracts of up to 2 pages; informal proceedings only
+- Travel grants for students and young researchers
+- Recent locations are Haifa 2022, Rome 2023, Tallinn 2024, Birmingham 2025 and Lisbon 2026
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-07-14
+  end: 2025-07-14
+  location: Birmingham, UK (with FSCD 2025)
+  url: https://womeninlogic.org/workshops/2025/
+  deadlines:
+  - kind: submission
+    date: 2025-05-10
+    tz: AoE
+    label: Abstracts (extended from 2025-05-05)
+  - kind: notification
+    date: 2025-05-21
+  - kind: camera_ready
+    date: 2025-06-25
+    label: Contribution for informal proceedings
+- year: 2026
+  start: 2026-07-24
+  end: 2026-07-25
+  location: Lisbon, Portugal (with FLoC 2026)
+  url: https://womeninlogic.org/workshops/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-05-10
+    tz: AoE
+    label: Abstracts (extended from 2026-05-07)
+  - kind: notification
+    date: 2026-05-18
+  - kind: camera_ready
+    date: 2026-06-25
+    label: Contribution for informal proceedings
+sources:
+- https://womeninlogic.org/workshops/
+- https://womeninlogic.org/workshops/2026/
+- https://womeninlogic.org/workshops/2026/call-for-papers/
+- https://womeninlogic.org/workshops/2026/committees/
+- https://womeninlogic.org/workshops/2026/program/
+- https://womeninlogic.org/workshops/2025/
+- https://womeninlogic.org/workshops/2025/call-for-papers/
+- https://portal.core.edu.au/conf-ranks/?search=Women+in+Logic&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- WiL 2027 not announced on the official site as of 2026-12-23

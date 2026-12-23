@@ -1,0 +1,51 @@
+id: pesquisa-nuvem
+name: Pesquisa@Nuvem
+full_name: Simpósio de Infraestrutura Digital/Nuvem para Pesquisa (Symposium on Digital Infrastructure and Cloud for Research)
+type: workshop
+tier: domestic
+areas: [systems]
+region: latin-america
+language: mixed
+organizer: SBC (Sociedade Brasileira de Computação), held within CSBC, with coordinators from UFSJ, RNP, UPE and AWS
+organizer_country: [other]
+proceedings: SBC OpenLib (SOL)
+archival: true
+rank:
+  core: Unranked
+acceptance_rate: "69% full papers (2026, 11/16), 50% short papers (5/10)"
+typical:
+  deadline_months: [3]
+  conference_months: [7]
+links:
+  website: https://csbc.sbc.org.br/2026/pesquisa-nuvem
+notes:
+- First edition in 2026; satellite event of CSBC, the annual congress of the Brazilian Computer Society (SBC), on cloud computing for research
+- Papers must make real use of AWS services; others are not considered for review
+- Long papers up to 8 pages and short papers up to 4 pages (references excluded), in Portuguese or English, submitted via JEMS
+- Single-blind review by a program committee
+- Proceedings published in SBC OpenLib (SOL) with a DOI per paper; in-person presentation and CSBC registration required
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-07-21
+  end: 2026-07-22
+  location: Gramado, Brazil (with CSBC 2026)
+  url: https://csbc.sbc.org.br/2026/pesquisa-nuvem
+  deadlines:
+  - kind: submission
+    date: 2026-03-30
+    label: Final deadline
+  - kind: notification
+    date: 2026-05-04
+  - kind: camera_ready
+    date: 2026-05-18
+sources:
+- https://csbc.sbc.org.br/2026/pesquisa-nuvem
+- https://csbc.sbc.org.br/2026/
+- https://sol.sbc.org.br/index.php/pesquisanuvem/issue/view/1701
+- https://portal.core.edu.au/conf-ranks/?search=Pesquisa&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Whether it returns with CSBC 2027
+- The English name is a translation; the official pages give only the Portuguese name
+- Deadline time zone (not stated)

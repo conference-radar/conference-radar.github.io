@@ -1,0 +1,67 @@
+id: sta-tunisia
+name: STA
+full_name: International Conference on Sciences and Techniques of Automatic Control and Computer Engineering
+type: conference
+tier: minor
+areas: [general, ai, communications]
+region: africa
+language: english
+frequency: irregular
+organizer: Lab-STA (Sfax, Tunisia), with ATTNA and the IEEE Tunisia Section
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3, 10]
+  conference_months: [6, 12]
+links:
+  website: https://www.sta-tn.com/
+notes:
+- Tunisian conference on automatic control, power and energy systems, electronics, signal processing, telecommunications and computer engineering
+- Financially sponsored by the ATTNA association and the IEEE Tunisia Section, with several IEEE Tunisia chapters as technical co-sponsors
+- Presented papers go into the conference proceedings, which are submitted to IEEE Xplore; IEEE keeps the right to decline them
+- Selected papers appear in special issues of IJ-STA, JES and IJAC
+- "Held at uneven intervals: 21st edition in December 2022, 22nd in December 2025, 23rd in June 2027"
+- Not the same as the IEEE STA workshop on software test automation at COMPSAC
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 22nd STA
+  start: 2025-12-20
+  end: 2025-12-22
+  location: Hammamet, Tunisia
+  url: https://www.sta-tn.com/site/papiers/Call_for_Papers_STA2025.pdf
+  deadlines:
+  - kind: submission
+    date: 2025-10-30
+    label: Extended deadline
+  - kind: notification
+    date: 2025-11-15
+  - kind: camera_ready
+    date: 2025-11-25
+- year: 2027
+  label: 23rd STA
+  start: 2027-06-18
+  end: 2027-06-20
+  location: Sousse, Tunisia
+  url: https://www.sta-tn.com/
+  deadlines:
+  - kind: submission
+    date: 2027-03-20
+    label: Papers, invited session and workshop proposals
+  - kind: notification
+    date: 2027-05-06
+  - kind: camera_ready
+    date: 2027-05-20
+sources:
+- https://www.sta-tn.com/
+- https://www.sta-tn.com/site/papiers/Call_for_Papers_STA2027.pdf
+- https://www.sta-tn.com/site/papiers/Call_for_Papers_STA2025.pdf
+- https://www.sta-tn.com/site/papiers/Call_for_Papers_STA2022.pdf
+- https://portal.core.edu.au/conf-ranks/?search=STA&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Time zone of the deadlines not stated
+- Publication of the 2025 papers in IEEE Xplore not checked; the call only says they are submitted to it

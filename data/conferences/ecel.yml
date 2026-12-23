@@ -1,0 +1,71 @@
+id: ecel
+name: ECEL
+full_name: European Conference on e-Learning
+type: conference
+tier: minor
+areas: [general]
+region: europe
+language: english
+frequency: annual
+organizer: Academic Conferences and Publishing International (ACPI), UK, with a host university (Charles University in 2027)
+organizer_country: [europe]
+proceedings: ACPI open-access proceedings (ISSN and ISBN, papers.academic-conferences.org)
+archival: true
+indexing: [Scopus]
+rank:
+  core: Unranked
+fee: "450 GBP early, 570 GBP standard; students 325 / 390 GBP (2027, on site with paper)"
+typical:
+  deadline_months: [4, 5]
+  conference_months: [10]
+links:
+  website: https://www.academic-conferences.org/conferences/ecel/
+notes:
+- Run by ACPI, a commercial academic conference organizer (also runs ECGBL, ECCWS, ICCWS and ICAIR)
+- Held every year for 25 years; covers educational technology, AI in education, learning analytics, blended, mobile and distance learning
+- Attracts education researchers and teachers as well as computer scientists
+- Abstract first, then full paper under double-blind peer review
+- Publication requires author registration and payment; proceedings are open access since 2022
+- The organizer says the proceedings are indexed in Scopus and submitted to the Web of Science CPCI
+- Hosts the e-Learning Excellence Awards
+- Recent hosts are DTU near Copenhagen (2025), Lund University (2026) and Charles University in Prague (2027); virtual presentation is possible
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 25th edition
+  start: 2026-10-22
+  end: 2026-10-23
+  location: Lund, Sweden
+  url: https://papers.academic-conferences.org/index.php/ecel/issue/current
+- year: 2027
+  label: 26th edition
+  start: 2027-10-28
+  end: 2027-10-29
+  location: Prague, Czech Republic
+  url: https://www.academic-conferences.org/conferences/ecel/
+  deadlines:
+  - kind: abstract
+    date: 2027-04-07
+  - kind: other
+    date: 2027-04-21
+    label: Notification of abstract acceptance
+  - kind: submission
+    date: 2027-05-27
+    label: Full paper for review
+  - kind: notification
+    date: 2027-08-05
+    label: Paper acceptance
+  - kind: camera_ready
+    date: 2027-09-02
+    label: Final paper
+sources:
+- https://www.academic-conferences.org/conferences/ecel/
+- https://www.academic-conferences.org/conferences/ecel/ecel-call-for-papers
+- https://www.academic-conferences.org/conferences/ecel/ecel-registration
+- https://www.academic-conferences.org/conferences/ecel/ecel-future-and-past/
+- https://papers.academic-conferences.org/index.php/ecel
+- https://papers.academic-conferences.org/index.php/ecel/issue/current
+- https://portal.core.edu.au/conf-ranks/?search=ECEL&by=all&source=ICORE2026
+unverified:
+- No time zone is stated for the 2027 deadlines
+last_verified: 2026-12-23

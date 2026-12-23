@@ -1,0 +1,71 @@
+id: ihpces
+name: IHPCES
+full_name: "International Workshop on Advances in High-Performance Computational Earth Sciences: Numerical Methods, Frameworks & Applications"
+type: workshop
+tier: minor
+areas: [systems, general]
+region: europe
+language: english
+frequency: annual
+organizer: Workshop chairs (contact at The University of Tokyo); co-located with ICCS
+organizer_country: [japan]
+proceedings: Springer LNCS (ICCS workshops volumes)
+archival: true
+indexing: [Scopus, DBLP, EI, CPCI]
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2]
+  conference_months: [6, 7]
+links:
+  website: https://www.cspp.cc.u-tokyo.ac.jp/IHPCES2027/
+notes:
+- Long-running thematic workshop of ICCS (17th edition in 2027)
+- Covers numerical methods, large-scale simulation, GPU and parallel optimization, and data analytics for earth sciences
+- Papers appear in the Springer LNCS volumes of the ICCS workshops, separate from the main track volumes
+- Submission through the ICCS EasyChair site; full papers of 12 to 15 pages or short papers of 6 to 8 pages, single-blind review
+- An abstract only option at ICCS is presented but not published
+- Not listed in ICORE2026 (ICCS itself is a Multiconference there)
+editions:
+- year: 2026
+  label: With ICCS 2026
+  start: 2026-06-29
+  end: 2026-07-01
+  location: Hamburg, Germany
+  url: https://www.cspp.cc.u-tokyo.ac.jp/IHPCES2026/
+  deadlines:
+  - kind: submission
+    date: 2026-02-20
+    tz: AoE
+    label: ICCS papers (final extension)
+  - kind: notification
+    date: 2026-03-23
+  - kind: camera_ready
+    date: 2026-04-10
+- year: 2027
+  label: 17th IHPCES, with ICCS 2027
+  start: 2027-07-12
+  end: 2027-07-14
+  location: Krakow, Poland
+  url: https://www.cspp.cc.u-tokyo.ac.jp/IHPCES2027/
+  deadlines:
+  - kind: submission
+    date: 2027-02-05
+    tz: AoE
+  - kind: notification
+    date: 2027-04-05
+  - kind: camera_ready
+    date: 2027-04-23
+sources:
+- https://www.cspp.cc.u-tokyo.ac.jp/IHPCES2027/Rdate.html
+- https://www.cspp.cc.u-tokyo.ac.jp/IHPCES2027/Rcfp.html
+- https://www.iccs-meeting.org/iccs2027/workshops/
+- https://www.iccs-meeting.org/iccs2027/important-dates/
+- https://www.iccs-meeting.org/iccs2027/call-for-papers/
+- https://www.iccs-meeting.org/iccs2026/workshops/
+- https://www.iccs-meeting.org/iccs2026/important-dates/
+- https://www.cspp.cc.u-tokyo.ac.jp/IHPCES2026/
+- https://portal.core.edu.au/conf-ranks/?search=IHPCES&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Workshop day within ICCS not stated; the dates are those of the whole conference

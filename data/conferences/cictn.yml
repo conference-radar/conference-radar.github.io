@@ -1,0 +1,68 @@
+id: cictn
+name: CICTN
+full_name: International Conference on Computational Intelligence, Communication Technology and Networking
+type: conference
+tier: minor
+areas: [ai, communications, networking, security]
+region: south-asia
+language: english
+frequency: biennial
+organizer: Department of Computer Science and Engineering, ABES Engineering College, co-sponsored by the IEEE UP Section
+organizer_country: [india]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+fee: 6,400 to 12,000 INR (2027, Indian authors); 250 USD IEEE member or 350 USD non-member (foreign authors)
+typical:
+  deadline_months: [12]
+  conference_months: [2, 4]
+links:
+  website: https://cictn.abes.ac.in/
+notes:
+- Held at ABES Engineering College in Ghaziabad, near Delhi; editions in 2023, 2025 and 2027
+- The 2023 and 2025 proceedings are in IEEE Xplore
+- In person only; at least one author must register and present
+- Double-blind review through Microsoft CMT
+- Papers are up to 6 pages, plus up to 2 extra pages at 500 INR (Indian) or 25 USD (international) each
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 2nd CICTN
+  start: 2025-02-06
+  end: 2025-02-07
+  location: Ghaziabad, India
+  url: https://cictn2025.abes.ac.in/
+  deadlines:
+  - kind: submission
+    date: 2024-12-08
+    label: Extended from 2024-11-30
+  - kind: notification
+    date: 2024-12-30
+  - kind: camera_ready
+    date: 2025-01-20
+- year: 2027
+  label: 3rd CICTN
+  start: 2027-04-08
+  end: 2027-04-09
+  location: Ghaziabad, India
+  url: https://cictn.abes.ac.in/
+  deadlines:
+  - kind: abstract
+    date: 2026-09-30
+  - kind: submission
+    date: 2026-12-31
+  - kind: notification
+    date: 2027-02-02
+  - kind: camera_ready
+    date: 2027-02-05
+sources:
+- https://cictn.abes.ac.in/
+- https://cictn.abes.ac.in/callforpaper.html
+- https://cictn.abes.ac.in/papersubmission.html
+- https://cictn.abes.ac.in/registration.html
+- https://cictn2025.abes.ac.in/
+- https://portal.core.edu.au/conf-ranks/?search=CICTN&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Whether a full paper can be submitted without the September abstract

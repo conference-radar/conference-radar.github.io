@@ -1,0 +1,61 @@
+id: itng
+name: ITNG
+full_name: International Conference on Information Technology - New Generations
+type: conference
+tier: minor
+areas: [general, ai, security, networking, software]
+region: north-america
+language: english
+frequency: annual
+organizer: ITNG organizing committee (general chair at the University of Nevada, Las Vegas)
+organizer_country: [usa]
+proceedings: Springer AISC
+archival: true
+indexing: [Scopus, DBLP, EI]
+rank:
+  core: Unranked
+typical:
+  deadline_months: [10]
+  conference_months: [4]
+links:
+  website: https://www.itng.info
+notes:
+- Broad information technology conference held every April in Las Vegas; 24th edition in 2027
+- Proceedings in Springer Advances in Intelligent Systems and Computing (AISC); 66 papers in the 2025 volume and 61 in the 2026 volume
+- Papers of about 6 pages submitted to a track through EasyChair; author names removed; at least two reviewers
+- Abstracts (4 to 8 pages) have a later deadline and appear only in an online Book of Abstracts on the ITNG site, not in the Springer volume
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2026
+  label: 23rd ITNG
+  location: Las Vegas, NV, USA
+  url: https://link.springer.com/book/10.1007/978-3-032-27214-0
+- year: 2027
+  label: 24th ITNG
+  start: 2027-04-11
+  end: 2027-04-13
+  location: Las Vegas, NV, USA (Tuscany Hotel)
+  url: https://www.itng.info
+  deadlines:
+  - kind: submission
+    date: 2026-10-30
+    label: Full papers
+  - kind: notification
+    date: 2026-12-11
+  - kind: camera_ready
+    date: 2027-01-15
+  - kind: other
+    date: 2027-03-12
+    label: Abstracts (online Book of Abstracts only)
+sources:
+- https://www.itng.info
+- https://www.itng.info/submission
+- https://easychair.org/cfp/itng2027
+- https://link.springer.com/conference/itng
+- https://link.springer.com/book/10.1007/978-3-032-27214-0
+- https://portal.core.edu.au/conf-ranks/?search=ITNG&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The full paper deadline comes from the organizers' EasyChair call; the date table on the official site now shows only the abstract deadline in its submission column
+- Exact dates of ITNG 2026 (April 2026) not found on an official page
+- Deadline time zone not stated

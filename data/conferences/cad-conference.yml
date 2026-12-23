@@ -1,0 +1,73 @@
+id: cad-conference
+name: CAD Conference
+full_name: International CAD Conference
+type: conference
+tier: minor
+areas: [vision, software]
+region: worldwide
+language: english
+frequency: annual
+organizer: U-turn Press LLC (founder and general chair Leslie A. Piegl) with a local host
+  university
+organizer_country: [usa]
+proceedings: CAD Conference Proceedings (U-turn Press, online, extended abstracts); selected full papers in the journal
+  Computer-Aided Design and Applications
+archival: true
+rank:
+  core: Unranked
+fee: 620 USD on site, 600 USD online (2027)
+typical:
+  deadline_months: [1]
+  conference_months: [6, 7]
+links:
+  website: https://www.cad-conference.net/
+notes:
+- Conference on computer-aided design, geometric modeling, virtual reality in CAD and digital manufacturing; 24th edition in 2027
+- Not the same event as ICCAD (circuit design) or the Chinese CAD/Graphics conference
+- Extended abstracts of 5 to 6 pages are archived in the online proceedings (ISSN 2769-8440) with DOIs
+- Authors of accepted abstracts are invited to submit a full paper to Computer-Aided Design and Applications, run by the same publisher
+- The registration fee covers open access for both the proceedings and the journal paper
+- Rotates worldwide (Mexico City 2023, Eger 2024, Shenzhen 2025, Athens 2026, Sapporo 2027); online attendance possible
+- Not listed in ICORE2026 or as a conference on the CCF 2026 list
+editions:
+- year: 2026
+  start: 2026-07-06
+  end: 2026-07-08
+  location: Athens, Greece
+  url: https://www.cad-conference.net/files/CAD26/CAD26-athens.html
+- year: 2027
+  start: 2027-07-06
+  end: 2027-07-08
+  location: Sapporo, Japan
+  url: https://www.cad-conference.net/about.html
+  deadlines:
+  - kind: submission
+    date: 2027-01-15
+    label: Extended abstracts
+  - kind: notification
+    date: 2027-02-28
+    label: Extended abstracts
+  - kind: other
+    date: 2027-03-31
+    label: Full journal papers
+  - kind: notification
+    date: 2027-04-30
+    label: Journal papers
+  - kind: camera_ready
+    date: 2027-05-01
+    label: Revised extended abstracts
+  - kind: other
+    date: 2027-05-15
+    label: Final journal papers and early registration
+sources:
+- https://www.cad-conference.net/about.html
+- https://www.cad-conference.net/submissions.html
+- https://www.cad-conference.net/organization.html
+- https://www.cad-conference.net/conference.html
+- https://www.cad-conference.net/proceedings.html
+- https://portal.core.edu.au/conf-ranks/?search=CAD&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2026 deadlines not found on the official site
+- Acceptance rate not published
+- Deadline time and time zone not stated

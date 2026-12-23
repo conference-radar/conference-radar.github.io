@@ -1,0 +1,54 @@
+id: iai
+name: IAI
+full_name: International Conference on Industrial Artificial Intelligence
+type: conference
+tier: minor
+areas: [ai, general]
+region: china
+language: mixed
+frequency: annual
+organizer: Northeastern University (Shenyang, China)
+organizer_country: [china]
+proceedings: IEEE Xplore
+archival: true
+indexing: [EI]
+fee: 500 USD online, 1,000 USD onsite, non-IEEE member (2026)
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6]
+  conference_months: [8]
+links:
+  website: http://iai.neu.edu.cn/
+notes:
+- AI-driven modeling, control, monitoring and optimization of industrial processes
+- Held in Shenyang every year since 2019
+- Accepted English regular papers go to IEEE Xplore; earlier proceedings are indexed in EI Compendex
+- Long abstracts and papers in Chinese are presented but not included in the IEEE publication
+- Drafts up to 8 double-column pages, final papers up to 6 pages (200 USD per extra page)
+- Selected papers are recommended to IEEE journals and the Springer journal Industrial Artificial Intelligence
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 8th IAI
+  start: 2026-08-19
+  end: 2026-08-22
+  location: Shenyang, China
+  url: http://iai.neu.edu.cn/
+  deadlines:
+  - kind: submission
+    date: 2026-06-01
+  - kind: notification
+    date: 2026-06-15
+  - kind: camera_ready
+    date: 2026-08-01
+sources:
+- http://iai.neu.edu.cn/
+- http://iai.neu.edu.cn/SUBMITPAPERS/list.htm
+- http://iai.neu.edu.cn/REGISTRATION/list.htm
+- https://api.crossref.org/works?query.event-name=International+Conference+on+Industrial+Artificial+Intelligence (dates and places of the 2019 to 2026 proceedings)
+- https://portal.core.edu.au/conf-ranks/?search=IAI&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- "The official page says Thursday through Sunday, August 19-22, 2026, but August 19 is a Wednesday; the calendar dates are used"
+- Dates of the 2027 edition are not announced

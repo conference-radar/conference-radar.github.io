@@ -1,0 +1,55 @@
+id: aoci
+name: AOCI
+full_name: International Workshop on Agent-Oriented Compiler Infrastructure
+type: workshop
+tier: minor
+areas: [software, systems, ai]
+region: worldwide
+language: english
+organizer: Researchers from Peking University, Fudan University and Singapore Management University; co-located with ACM FSE
+organizer_country: [china, singapore]
+proceedings: ACM DL (FSE 2027 companion proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2]
+  conference_months: [7]
+links:
+  website: https://aoci-workshop.github.io/2027/
+notes:
+- First edition in 2027, on the accepted workshop list of ACM FSE 2027
+- LLM agents for compiler testing, construction and optimization, and compiler infrastructure for agent-written code
+- Full papers up to 8 pages, extended abstracts up to 5 pages, tool demonstrations up to 4 pages, references included
+- Single-blind review by at least three committee members; submission through HotCRP
+- In person only (remote talks only in emergencies); extended abstracts are free of article processing charges
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  start: 2027-07-13
+  end: 2027-07-13
+  location: Shenzhen, China (with ACM FSE 2027)
+  url: https://aoci-workshop.github.io/2027/
+  deadlines:
+  - kind: submission
+    date: 2027-02-11
+    time: "23:59"
+    tz: AoE
+    label: Tentative
+  - kind: notification
+    date: 2027-03-18
+    time: "23:59"
+    tz: AoE
+    label: Tentative
+  - kind: camera_ready
+    date: 2027-04-08
+    time: "23:59"
+    tz: AoE
+sources:
+- https://aoci-workshop.github.io/2027/
+- https://conf.researchr.org/track/fse-2027/fse-2027-workshops
+- https://portal.core.edu.au/conf-ranks/?search=AOCI&by=all&source=ICORE2026
+unverified:
+- The submission and notification dates are marked tentative on the workshop site
+- Whether the workshop will be held again after 2027
+last_verified: 2026-12-23

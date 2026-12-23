@@ -1,0 +1,75 @@
+id: laccei
+name: LACCEI
+full_name: LACCEI International Multi-Conference for Engineering, Education and Technology
+type: conference
+tier: minor
+areas: [general, software, ai]
+region: worldwide
+language: mixed
+frequency: annual
+organizer: LACCEI (Latin American and Caribbean Consortium of Engineering Institutions)
+organizer_country: [international]
+proceedings: LACCEI proceedings (own series with ISSN, ISBN and DOI)
+archival: true
+rank:
+  core: Unranked
+fee: 500 USD author non-member, 350 USD author from a member institution (2027, early)
+typical:
+  deadline_months: [1, 2]
+  conference_months: [7]
+links:
+  website: https://laccei.org/
+notes:
+- Broad engineering conference of a consortium of more than 270 institutions; tracks include computer science, AI and software, cybersecurity, electrical engineering, IoT and engineering education
+- Accepts papers in English, Spanish, Portuguese and French
+- Full papers get double-blind review, are published with a DOI and are submitted for Scopus evaluation
+- Work-in-progress papers get single-blind review and are presented as posters; they are in the proceedings but not indexed in Scopus
+- Hybrid (in person and virtual); held in the Americas (Mexico City 2025, Santiago 2026, Boca Raton 2027)
+- Limit of 3 papers per author and 7 authors per paper
+- The main deadline was extended by about two weeks in 2025 and 2026
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-07-15
+  end: 2026-07-17
+  location: Santiago, Chile (hybrid)
+  url: https://laccei.org/laccei2026/
+  deadlines:
+  - kind: submission
+    date: 2026-02-16
+    tz: EDT
+    label: Full papers and work in progress (extended from 2026-01-31)
+  - kind: notification
+    date: 2026-04-13
+  - kind: camera_ready
+    date: 2026-05-06
+- year: 2027
+  label: 25th LACCEI
+  start: 2027-07-21
+  end: 2027-07-23
+  location: Boca Raton, Florida, USA (Florida Atlantic University, hybrid)
+  url: https://laccei.org/laccei2027/
+  deadlines:
+  - kind: submission
+    date: 2027-01-29
+    tz: EDT
+    label: Full papers and work in progress
+  - kind: other
+    date: 2027-02-27
+    tz: EDT
+    label: Student paper competition
+  - kind: notification
+    date: 2027-04-12
+  - kind: camera_ready
+    date: 2027-05-03
+sources:
+- https://laccei.org/laccei2027/
+- https://laccei.org/laccei2027/call-for-papers/
+- https://laccei.org/laccei2027/registration/
+- https://laccei.org/laccei2026/
+- https://laccei.org/laccei2025/
+- https://portal.core.edu.au/conf-ranks/?search=LACCEI&by=all&source=ICORE2026
+unverified:
+- The official page writes Eastern Daylight Time (EDT) for deadlines in January and February, when Eastern Standard Time applies
+- Acceptance rate not found
+last_verified: 2026-12-23

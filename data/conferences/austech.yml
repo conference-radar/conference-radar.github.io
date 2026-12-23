@@ -1,0 +1,50 @@
+id: austech
+name: AUSTech
+full_name: "Workshop on Advances in Underwater Surveillance: Technologies, Challenges and Future Directions"
+type: workshop
+tier: minor
+areas: [vision, ai, communications]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Workshop chairs (Indian Institute of Technology Jammu, La Rochelle Université); co-located with ICPR
+organizer_country: [india, europe]
+proceedings: Springer LNCS (ICPR 2026 Workshops proceedings)
+archival: true
+typical:
+  deadline_months: [5]
+  conference_months: [8]
+links:
+  website: https://austechworkshop.github.io/icpr
+notes:
+- Half-day workshop of ICPR 2026 in Lyon, listed there as AUSTech 2.0
+- "Scope: underwater imaging, sensor fusion, underwater communication and networking, and autonomous underwater vehicles"
+- Papers up to 15 pages in LNCS format including references, submitted through Microsoft CMT
+- Small workshop; 4 paper talks and 2 invited talks in the 2026 program
+- Not listed in ICORE2026 or the CCF list
+editions:
+- year: 2026
+  label: AUSTech 2.0, with ICPR 2026
+  start: 2026-08-22
+  end: 2026-08-22
+  location: Lyon, France
+  url: https://austechworkshop.github.io/icpr
+  deadlines:
+  - kind: submission
+    date: 2026-05-31
+    label: Extended from 2026-05-01
+  - kind: notification
+    date: 2026-06-16
+  - kind: camera_ready
+    date: 2026-06-18
+sources:
+- https://austechworkshop.github.io/icpr
+- https://austechworkshop.github.io/icpr/Authors/
+- https://austechworkshop.github.io/icpr/organisers/
+- https://austechworkshop.github.io/icpr/program/
+- https://icpr2026.org/workshops.html
+- https://portal.core.edu.au/conf-ranks/?search=AUSTech&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Date and venue of the first edition not found on an official page
+- No next edition found

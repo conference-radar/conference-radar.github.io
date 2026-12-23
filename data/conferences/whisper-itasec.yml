@@ -1,0 +1,53 @@
+id: whisper-itasec
+name: WHISPER
+full_name: Workshop on Hidden Information, Steganography, Privacy, and Emerging Risks
+type: workshop
+tier: minor
+areas: [security, ai]
+region: europe
+language: english
+paused: Not in the ITASEC 2027 workshop list (checked 2026-12-23)
+organizer: ICAR-CNR, IMATI-CNR and Ca' Foscari University of Venice; co-located with ITASEC & SERICS
+organizer_country: [europe]
+proceedings: CEUR-WS
+archival: true
+rank:
+  core: Unranked
+acceptance_rate: 33% (2026, 2/6 papers accepted for the proceedings)
+typical:
+  deadline_months: [12]
+  conference_months: [2]
+links:
+  website: https://whisper-workshop.github.io/
+notes:
+- Workshop at ITASEC & SERICS, the Italian joint conference on cybersecurity; first edition in 2026
+- Covers steganography, digital watermarking, covert channels, privacy leakage and watermarking of AI models and AI-generated content
+- Papers up to 10 pages excluding references, reviewed by at least two program committee members
+- Already published papers can be submitted for oral presentation only
+- Original papers appear in CEUR-WS Vol-4329, joint with the WDF and SAI4CSS workshops
+- Supported by the Italian national project WHAM! on watermarking and adversarial machine learning
+- Not the WHISPERS workshop on hyperspectral imaging
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition
+  start: 2026-02-09
+  end: 2026-02-09
+  location: Cagliari, Italy (with ITASEC & SERICS 2026)
+  url: https://whisper-workshop.github.io/
+  deadlines:
+  - kind: submission
+    date: 2025-12-18
+    label: Extended from 2025-12-05
+  - kind: notification
+    date: 2026-01-12
+  - kind: camera_ready
+    date: 2026-02-23
+sources:
+- https://whisper-workshop.github.io/
+- https://whisper-workshop.github.io/cfp
+- https://whisper-workshop.github.io/organizers
+- https://ceur-ws.org/Vol-4329/
+- https://itasec.it/workshops-tutorials/
+- https://portal.core.edu.au/conf-ranks/?search=WHISPER&by=all&source=ICORE2026
+last_verified: 2026-12-23

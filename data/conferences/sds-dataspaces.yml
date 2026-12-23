@@ -1,0 +1,73 @@
+id: sds-dataspaces
+name: SDS (Dataspaces)
+full_name: International Workshop on Semantics in Dataspaces
+type: workshop
+tier: minor
+areas: [data]
+region: europe
+language: english
+frequency: annual
+organizer: Workshop chairs from RWTH Aachen University, Ghent University and other groups; held with ESWC
+organizer_country: [europe]
+proceedings: CEUR-WS
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [5, 6]
+links:
+  website: https://dbis.rwth-aachen.de/SDS26/
+notes:
+- Workshop on ontologies, linked data, semantic interoperability and data sharing for dataspaces, held with the Extended Semantic Web Conference (ESWC)
+- The workshop series led to the W3C Dataspaces Community Group, and submissions should address one of the challenges listed by that group
+- 2026 took research papers (10 to 15 pages), short, position and use case papers (5 to 9 pages) and extended abstracts of published work (about 2 pages)
+- Peer-reviewed; submissions need not be anonymous
+- The 2024 and 2025 proceedings are on CEUR-WS (Vol-3705, Vol-4007)
+- Not related to the Swiss Conference on Data Science, which is also called SDS
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 3rd edition
+  start: 2025-06-01
+  end: 2025-06-01
+  location: Portorož, Slovenia (with ESWC 2025)
+  url: https://dbis.rwth-aachen.de/SDS25/
+  deadlines:
+  - kind: submission
+    date: 2025-03-13
+    tz: AoE
+    label: Extended from 2025-03-06
+  - kind: notification
+    date: 2025-04-08
+  - kind: camera_ready
+    date: 2025-04-30
+- year: 2026
+  label: 4th edition
+  start: 2026-05-10
+  end: 2026-05-10
+  location: Dubrovnik, Croatia (with ESWC 2026)
+  url: https://dbis.rwth-aachen.de/SDS26/
+  deadlines:
+  - kind: abstract
+    date: 2026-03-03
+    tz: AoE
+  - kind: submission
+    date: 2026-03-16
+    tz: AoE
+    label: Extended from 2026-03-03
+  - kind: notification
+    date: 2026-04-16
+  - kind: camera_ready
+    date: 2026-04-28
+sources:
+- https://dbis.rwth-aachen.de/SDS26/
+- https://dbis.rwth-aachen.de/SDS25/
+- https://dbis.rwth-aachen.de/SDS24/
+- https://ceur-ws.org/Vol-4007/
+- https://ceur-ws.org/Vol-3705/
+- https://portal.core.edu.au/conf-ranks/?search=SDS&by=all&source=ICORE2026
+unverified:
+- The 2026 papers were prepared for CEUR-WS, but no 2026 volume was found there on 2026-12-23
+- No 2027 edition found yet
+last_verified: 2026-12-23

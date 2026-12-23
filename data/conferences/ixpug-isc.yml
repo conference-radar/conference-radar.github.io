@@ -1,0 +1,67 @@
+id: ixpug-isc
+name: IXPUG@ISC
+full_name: Workshop on Communication, I/O, and Storage at Scale on Next-Generation Platforms - Scalable Infrastructures
+type: workshop
+tier: minor
+areas: [systems, networking]
+region: europe
+language: english
+frequency: annual
+organizer: IXPUG, held with ISC High Performance
+organizer_country: [international]
+proceedings: Future Generation Computer Systems (Elsevier), ISC 2027 workshop proceedings
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [6]
+links:
+  website: https://ixpug-hpc.github.io/isc27/
+notes:
+- IXPUG workshop at ISC High Performance in Hamburg, 7th edition in 2027
+- Covers HPC fabrics, DPUs and IPUs, object stores, I/O and storage, and performance on heterogeneous platforms
+- Regular papers of 7 to 10 pages and short papers of 4 to 6 pages, excluding references; papers under 4 pages are not in the proceedings
+- Single-blind peer review by the program committee
+- ISC moves its workshop proceedings to Future Generation Computer Systems (Elsevier) in 2027; the 2026 call asked for LNCS format
+- The program has a keynote, 30-minute talks and lightning talks; in-person presentation is preferred
+- Separate from the IXPUG workshop at HPC Asia
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 6th edition
+  start: 2026-06-26
+  end: 2026-06-26
+  location: Hamburg, Germany (with ISC High Performance 2026)
+  url: https://ixpug-hpc.github.io/events/isc26-ixpug-workshop/
+  deadlines:
+  - kind: submission
+    date: 2026-03-27
+    label: Extended from 2026-03-13
+  - kind: camera_ready
+    date: 2026-05-26
+- year: 2027
+  label: 7th edition
+  start: 2027-06-11
+  end: 2027-06-11
+  location: Hamburg, Germany (with ISC High Performance 2027)
+  url: https://ixpug-hpc.github.io/isc27/
+  deadlines:
+  - kind: submission
+    date: 2027-03-13
+    tz: AoE
+  - kind: notification
+    date: 2027-04-09
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-04-23
+sources:
+- https://ixpug-hpc.github.io/isc27/
+- https://ixpug-hpc.github.io/events/isc26-ixpug-workshop/
+- https://isc-hpc.com/submissions/workshop/
+- https://isc-hpc.com/submissions/
+- https://portal.core.edu.au/conf-ranks/?search=IXPUG&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Morning or afternoon slot on 2027-06-11 is not fixed yet
+- The extended 2026 notification date is printed as 2026-03-15 on the workshop page, before the deadline, so it is left out

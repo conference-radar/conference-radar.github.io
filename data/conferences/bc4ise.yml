@@ -1,0 +1,71 @@
+id: bc4ise
+name: BC4ISE
+full_name: International Workshop on Blockchain for Information Systems Engineering
+type: workshop
+tier: minor
+areas: [security, software, data]
+region: europe
+language: english
+frequency: annual
+organizer: Organizers from University of Camerino, EM Normandie and FHNW; co-located with CAiSE
+organizer_country: [europe]
+proceedings: Springer LNBIP (CAiSE workshops volume)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2, 3]
+  conference_months: [6]
+links:
+  website: https://bc4ise.github.io/
+notes:
+- Workshop of the CAiSE conference on designing and engineering blockchain-based information systems
+- Merges two earlier workshops, BC4IS (Blockchain for Information Systems) and B4TDS (Blockchain for Trusted Data Sharing)
+- Topics include smart contracts, blockchain data management, privacy, access control, oracles, layer-two and cross-chain solutions
+- Full papers up to 12 pages, short papers up to 6 pages, including references
+- Held where CAiSE is held (Vienna 2025, Verona 2026, Seville 2027)
+- The 2026 CAiSE workshops volume (LNBIP 586) took 25 full and 8 short papers from 67 submissions over all workshops
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 2nd edition
+  start: 2026-06-08
+  end: 2026-06-08
+  location: Verona, Italy
+  url: https://bc4ise.github.io/2026.html
+  deadlines:
+  - kind: submission
+    date: 2026-03-13
+    tz: AoE
+    label: Extended from 2026-03-08
+  - kind: notification
+    date: 2026-03-31
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-04-07
+    tz: AoE
+- year: 2027
+  label: 3rd edition
+  start: 2027-06-07
+  end: 2027-06-08
+  location: Seville, Spain
+  url: https://bc4ise.github.io/
+  deadlines:
+  - kind: submission
+    date: 2027-02-26
+    tz: AoE
+  - kind: notification
+    date: 2027-04-02
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-04-12
+    tz: AoE
+sources:
+- https://bc4ise.github.io/
+- https://bc4ise.github.io/2026.html
+- https://bc4ise.github.io/2025.html
+- https://link.springer.com/book/10.1007/978-3-032-28160-9
+- https://portal.core.edu.au/conf-ranks/?search=BC4ISE&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Workshop acceptance rate not found

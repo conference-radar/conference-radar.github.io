@@ -1,0 +1,70 @@
+id: icce-apsce
+name: ICCE (APSCE)
+full_name: International Conference on Computers in Education
+type: conference
+tier: minor
+areas: [ai, general]
+region: asia-pacific
+language: english
+frequency: annual
+organizer: Asia-Pacific Society for Computers in Education (APSCE)
+organizer_country: [international]
+proceedings: APSCE Digital Library
+archival: true
+rank:
+  core: C
+typical:
+  deadline_months: [5]
+  conference_months: [11, 12]
+links:
+  website: https://apsce.net/
+notes:
+- Main annual conference of APSCE; 34th edition in 2026
+- Not IEEE ICCE (consumer electronics), which has the same acronym
+- Seven sub-conferences, including AI in education and intelligent tutoring, collaborative learning, learning analytics and game-based learning
+- Full papers (8 to 10 pages), short papers (5 to 6 pages) and posters (2 to 3 pages)
+- Proceedings published by APSCE with ISSN and ISBN, and submitted to Elsevier for possible inclusion in Scopus
+- Extended versions of distinguished full papers are invited to the APSCE journal RPTEL
+- Moves around Asia and Oceania (Matsue 2023, Quezon City 2024, Chennai 2025, Christchurch 2026)
+editions:
+- year: 2025
+  start: 2025-12-01
+  end: 2025-12-05
+  location: Chennai, India (IIT Madras)
+  url: https://icce2025.study.iitm.ac.in/
+  deadlines:
+  - kind: submission
+    date: 2025-05-26
+    time: "23:59"
+    tz: UTC
+    label: Main conference
+  - kind: notification
+    date: 2025-07-21
+  - kind: camera_ready
+    date: 2025-08-18
+- year: 2026
+  start: 2026-11-30
+  end: 2026-12-04
+  location: Christchurch, New Zealand (Rydges Latimer)
+  url: https://icce2026.csse.canterbury.ac.nz/
+  deadlines:
+  - kind: submission
+    date: 2026-05-12
+    time: "23:59"
+    tz: UTC
+    label: Main conference
+  - kind: notification
+    date: 2026-07-21
+  - kind: camera_ready
+    date: 2026-08-18
+sources:
+- https://easychair.org/cfp/ICCE2026
+- https://apsce.net/conferences/past-conferences
+- https://icce2025.study.iitm.ac.in/
+- https://icce2025.study.iitm.ac.in/important-dates
+- https://library.apsce.net/index.php/ICCE/issue/archive
+- https://portal.core.edu.au/conf-ranks/?search=ICCE&by=all&source=ICORE2026
+unverified:
+- 2026 paper dates come from the organizers' EasyChair call; the 2026 website was offline until January 2027 when checked
+- Next edition (no 2027 announcement found)
+last_verified: 2026-12-23

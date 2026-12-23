@@ -1,0 +1,65 @@
+id: idaa
+name: IDAA
+full_name: International Conference on Intelligent Data Analysis and Applications
+type: conference
+tier: minor
+areas: [ai, data, vision, nlp]
+region: south-asia
+language: english
+organizer: Department of Computer Science and Engineering, Daffodil International University
+organizer_country: [other]
+proceedings: IEEE Xplore (planned for 2027, approval pending); Atlantis Press (2025)
+archival: true
+rank:
+  core: Unranked
+fee: 9000 to 11000 BDT (2027, local non-IEEE authors); 200 to 250 USD (international non-IEEE authors)
+typical:
+  deadline_months: [12]
+  conference_months: [6, 12]
+links:
+  website: https://idaa.diu.edu.bd/
+notes:
+- Young conference on machine learning, data analytics, vision and language processing, health data, IoT and trustworthy AI
+- First edition in December 2025, second in June 2027, both at Daffodil International University in Dhaka
+- 2025 proceedings published by Atlantis Press in Advances in Intelligent Systems Research
+- For 2027, papers that meet the criteria are to be submitted to IEEE Xplore; the site marks the IEEE conference record as approval pending
+- Double-blind review by at least three reviewers, papers of 4 to 6 pages in IEEE format
+- Not the same series as the Symposium on Intelligent Data Analysis (IDA)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st edition
+  start: 2025-12-12
+  end: 2025-12-13
+  location: Dhaka, Bangladesh
+  url: https://idaa.diu.edu.bd/archive/2025
+- year: 2027
+  label: 2nd edition
+  start: 2027-06-11
+  end: 2027-06-12
+  location: Daffodil Smart City, Dhaka, Bangladesh
+  url: https://idaa.diu.edu.bd/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-12-31
+    time: "23:59"
+    tz: UTC+6
+    label: Papers (hard deadline)
+  - kind: notification
+    date: 2027-03-31
+  - kind: camera_ready
+    date: 2027-05-10
+    time: "23:59"
+    tz: UTC+6
+sources:
+- https://idaa.diu.edu.bd/
+- https://idaa.diu.edu.bd/author/important-dates
+- https://idaa.diu.edu.bd/author/call-for-papers
+- https://idaa.diu.edu.bd/author/registration
+- https://idaa.diu.edu.bd/archive/2025
+- https://www.atlantis-press.com/proceedings/idaa-25
+- https://portal.core.edu.au/conf-ranks/?search=IDAA&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- IEEE approval of the 2027 edition (conference record 72997) is still marked as pending on the site

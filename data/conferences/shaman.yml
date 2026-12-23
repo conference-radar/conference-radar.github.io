@@ -1,0 +1,54 @@
+id: shaman
+name: SHAMAN
+full_name: "International Workshop on Software-defined veHicles: towArds Mixed-criticality AssuraNce"
+type: workshop
+tier: minor
+areas: [systems, security, software]
+region: europe
+language: english
+organizer: Workshop chairs from the University of Florence, Harokopio University of Athens, Spindox Labs and DTU; held with EDCC
+organizer_country: [europe]
+proceedings: Springer (EDCC supplemental proceedings, 2027)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [4]
+links:
+  website: https://spindoxlabs.github.io/shaman-workshop/
+notes:
+- Half-day workshop on dependability, safety and security of software-defined vehicles, first held in 2027 with the European Dependable Computing Conference (EDCC)
+- Topics include mixed-criticality systems, real-time scheduling, deterministic in-vehicle networking, intrusion detection and trustworthy AI
+- Full papers of 10 pages, short papers and industrial experience reports of 8 pages, excluding references
+- Single-blind review with at least three reviews per paper; accepted papers must be presented in person
+- Supported by the EU Chips JU project Shift2SDV
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: 1st edition
+  start: 2027-04-06
+  end: 2027-04-06
+  location: Trondheim, Norway (with EDCC 2027)
+  url: https://spindoxlabs.github.io/shaman-workshop/
+  deadlines:
+  - kind: submission
+    date: 2027-01-04
+    label: Extended from 2026-12-18
+  - kind: notification
+    date: 2027-01-20
+  - kind: camera_ready
+    date: 2027-02-26
+sources:
+- https://spindoxlabs.github.io/shaman-workshop/
+- https://spindoxlabs.github.io/shaman-workshop/call-for-papers/
+- https://spindoxlabs.github.io/shaman-workshop/important-dates/
+- https://spindoxlabs.github.io/shaman-workshop/organization/
+- https://edcc2027.idi.ntnu.no/workshops/
+- https://edcc2027.idi.ntnu.no/call-for-papers/
+- https://sites.google.com/view/ai4rails2027/submission
+- https://portal.core.edu.au/conf-ranks/?search=SHAMAN&by=all&source=ICORE2026
+unverified:
+- The workshop site says EDCC 2027 supplemental proceedings without naming the publisher; the EDCC site says its companion proceedings are published by Springer (CCIS), and the sister workshop AI4RAILS 2027 names the Springer companion proceedings of EDCC
+- Deadline time and time zone not stated
+last_verified: 2026-12-23

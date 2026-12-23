@@ -1,0 +1,61 @@
+id: verifai-laser
+name: VERIFAI (LASER)
+full_name: "VERIFAI: The Interplay between Artificial Intelligence and Formal Verification"
+type: workshop
+tier: minor
+areas: [software, ai]
+region: europe
+language: english
+frequency: annual
+organizer: LASER Foundation, with program chairs from the University of Toulouse, Eiffel Software and HES-SO; sponsored by CNRS
+organizer_country: [europe]
+proceedings: Springer LNCS (post-proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [3]
+links:
+  website: https://www.laser-foundation.org/verifai-2027/
+notes:
+- Small residential workshop on using AI with verification and testing, and on checking AI-generated software
+- First held in March 2026; the 2027 edition is the second
+- Held at the LASER Center in Villebrumier near Toulouse, chaired by Bertrand Meyer
+- Two-step process; a full paper (up to 18 pages) or an extended abstract (2 to 5 pages) to take part, then a version for Springer LNCS after the event
+- Acceptance for the workshop does not guarantee acceptance in the proceedings
+- In person only; at least one author must attend
+- Not the VerifAI workshop on AI Verification in the Wild, which has the same acronym
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-03-08
+  end: 2026-03-11
+  location: Villebrumier, France
+  url: https://www.laser-foundation.org/verifai-26/
+- year: 2027
+  start: 2027-03-21
+  end: 2027-03-24
+  location: Villebrumier, France
+  url: https://www.laser-foundation.org/verifai-2027/
+  deadlines:
+  - kind: submission
+    date: 2027-01-15
+    tz: AoE
+    label: Full papers or extended abstracts to take part (firm)
+  - kind: notification
+    date: 2027-02-07
+  - kind: other
+    date: 2027-05-15
+    label: Paper for the LNCS post-proceedings
+sources:
+- https://www.laser-foundation.org/verifai-2027/
+- https://www.laser-foundation.org/
+- https://www.laser-foundation.org/verifai-26/
+- https://www.laser-foundation.org/author-rules/
+- https://easychair.org/cfp/verifai-27
+- https://portal.core.edu.au/conf-ranks/?search=VERIFAI&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadlines of the 2026 edition
+- Publication of the 2026 LNCS volume (authors were preparing their papers when the page was last updated)

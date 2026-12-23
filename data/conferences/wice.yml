@@ -1,0 +1,56 @@
+id: wice
+name: WICE
+full_name: Workshop on Incentives and Contribution Evaluation
+type: workshop
+tier: minor
+areas: [ai, security]
+region: worldwide
+language: english
+organizer: Budapest University of Technology and Economics, University of Calgary, Luxembourg Institute of Science and Technology and University of La Laguna, held with IEEE SaTML
+organizer_country: [europe, canada]
+proceedings: Workshop proceedings published alongside the IEEE SaTML proceedings
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [5]
+links:
+  website: https://wice-satml.github.io/
+notes:
+- Half-day workshop at IEEE SaTML on incentives and contribution evaluation in collaborative and federated learning
+- First edition in 2027, one of four SaTML 2027 workshops
+- 'Topics: Shapley-based data valuation, manipulation of contribution scores, free-riding, mechanism design, credit assignment in multi-agent systems'
+- Short papers up to 6 pages excluding references in the IEEE two-column format, submitted through OpenReview
+- Double-blind review with at least two reviews per paper; one author must present in person
+- Extended versions are invited to a related Research Topic in Frontiers in Computer Science
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: 1st edition
+  start: 2027-05-03
+  end: 2027-05-03
+  location: Reykjavik, Iceland (with IEEE SaTML 2027)
+  url: https://wice-satml.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-03
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-01-31
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-03-31
+    time: "23:59"
+    tz: AoE
+sources:
+- https://wice-satml.github.io/
+- https://satml.org/workshops/
+- https://satml.org/call-for-workshops/
+- https://portal.core.edu.au/conf-ranks/?search=WICE&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The official pages do not name the digital library that will host the workshop proceedings

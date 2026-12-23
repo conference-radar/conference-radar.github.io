@@ -1,0 +1,81 @@
+id: gdn
+name: GDN
+full_name: International Conference on Group Decision and Negotiation
+type: conference
+tier: minor
+areas: [ai, general]
+region: worldwide
+language: english
+frequency: annual
+organizer: Group Decision and Negotiation community (INFORMS GDN Section) with a local host university
+organizer_country: [international]
+proceedings: Springer LNBIP
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [6]
+links:
+  website: https://gdnconference.org/
+notes:
+- Conference on group decision making and negotiation, including negotiation support systems, game theory, social choice and AI agents
+- Held since 2000, moving between cities worldwide (Tokyo 2023, Porto 2024, Zaragoza 2025, Katowice 2026, Chengdu 2027)
+- Selected full papers are published in Springer LNBIP; full papers were 8 to 12 pages in 2026
+- Separate local proceedings take abstracts, extended abstracts and full papers, and authors keep the copyright
+- Selected papers are considered for the Springer journal Group Decision and Negotiation
+- Also has a doctoral consortium with its own deadline
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 26th edition
+  start: 2026-06-28
+  end: 2026-07-01
+  location: Katowice, Poland
+  url: https://gdnconference.org/gdn2026/
+  deadlines:
+  - kind: submission
+    date: 2026-01-31
+    label: Springer proceedings (extended from Dec 19)
+  - kind: notification
+    date: 2026-03-13
+    label: Springer proceedings
+  - kind: camera_ready
+    date: 2026-04-17
+    label: Springer proceedings
+  - kind: submission
+    date: 2026-03-15
+    label: Local proceedings (extended from Jan 31)
+  - kind: notification
+    date: 2026-04-19
+    label: Local proceedings
+- year: 2027
+  label: 27th edition
+  start: 2027-06-06
+  end: 2027-06-09
+  location: Chengdu, China
+  url: https://gdn2027.github.io/
+  status: tentative
+  deadlines:
+  - kind: submission
+    date: 2027-01-24
+    label: Springer proceedings
+  - kind: submission
+    date: 2027-02-21
+    label: Local proceedings
+  - kind: submission
+    date: 2027-03-14
+    label: Doctoral consortium
+sources:
+- https://gdn2027.github.io/
+- https://gdnconference.org/next-and-past-conferences/
+- https://gdnconference.org/gdn2026/
+- https://gdnconference.org/gdn2026/important-dates-2/
+- https://gdnconference.org/gdn2026/paper-submission-2/
+- https://gdnconference.org/gdn2026/springer-proceedings/
+- https://portal.core.edu.au/conf-ranks/?search=GDN&by=all&source=ICORE2026
+unverified:
+- The 2027 page is a preliminary announcement and says final arrangements will be confirmed later
+- 2027 notification and camera-ready dates are not published yet
+- Deadline time zone not stated on the official pages
+last_verified: 2026-12-23

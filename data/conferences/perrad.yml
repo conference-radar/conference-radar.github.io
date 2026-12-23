@@ -1,0 +1,72 @@
+id: perrad
+name: PerRad
+full_name: International Workshop on Pervasive Radars
+type: workshop
+tier: minor
+areas: [communications, systems]
+region: worldwide
+language: english
+frequency: annual
+organizer: Co-located with IEEE PerCom; organized by CSIRO, the University of Maryland Baltimore County and IIT Jodhpur
+organizer_country: [australia, usa, india]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [11, 12]
+  conference_months: [3]
+links:
+  website: https://perradar.github.io/
+notes:
+- Workshop on radar sensing for pervasive computing (mmWave, UWB and acoustic radars, sensor fusion, privacy of radar data); second edition in 2027
+- Accepted papers are published in IEEE Xplore
+- Double-blind review; at most 6 pages in IEEE format, references included
+- Accepted papers need a full registration and in-person presentation
+- Location follows PerCom (Pisa 2026, Goa 2027)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-03-16
+  end: 2026-03-16
+  location: Pisa, Italy (PerCom 2026)
+  url: https://perradar.github.io/Archive/2025/index.html
+  deadlines:
+  - kind: submission
+    date: 2025-12-07
+    tz: AoE
+    label: Extended from Dec 1
+  - kind: notification
+    date: 2026-01-05
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-02-02
+    tz: AoE
+- year: 2027
+  start: 2027-03-08
+  end: 2027-03-12
+  location: Goa, India (PerCom 2027)
+  url: https://perradar.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-11-30
+    tz: AoE
+    label: Extended from Nov 17 (final)
+  - kind: notification
+    date: 2027-01-08
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-02-02
+    tz: AoE
+sources:
+- https://perradar.github.io/
+- https://perradar.github.io/imp_dates.html
+- https://perradar.github.io/CallForPapers.html
+- https://perradar.github.io/Archive/2025/index.html
+- https://perradar.github.io/Archive/2025/imp_dates.html
+- https://percom.org/list-of-accepted-workshops/
+- https://portal.core.edu.au/conf-ranks/?search=PerRad&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 workshop day is not announced; the PerCom 2027 week is shown as start and end
+- Acceptance rate not published

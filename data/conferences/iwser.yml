@@ -1,0 +1,97 @@
+id: iwser
+name: IWSER
+full_name: International Workshop on Systems Engineering Research
+type: workshop
+tier: minor
+areas: [systems, software]
+region: europe
+language: english
+frequency: annual
+organizer: AFIS (French chapter of INCOSE)
+organizer_country: [europe]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [9, 10, 11]
+  conference_months: [1]
+links:
+  website: https://ieee-serw.sciencesconf.org/
+notes:
+- One-day workshop held with the AFIS annual congress in Toulouse; first held in January 2026, 2027 is the 2nd edition
+- Technical co-sponsors include IEEE, the IEEE Systems Council, the IEEE France Section and SAGIP
+- Covers model-based systems engineering, digital twins, requirements, verification, systems of systems and AI for systems engineering
+- Papers of up to 8 pages, double-anonymous review by two committee members and one PhD student over two cycles
+- Accepted papers go to IEEE Xplore, subject to IEEE quality standards
+- The page uses no short name; IWSER is an abbreviation used here
+- Not the same event as IEEE ISSE; not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-01-14
+  end: 2026-01-14
+  location: Toulouse, France
+  url: https://www.afis.fr/congres-2026/
+  deadlines:
+  - kind: abstract
+    date: 2025-09-15
+    time: "23:59"
+    tz: AoE
+  - kind: submission
+    date: 2025-10-06
+    time: "23:59"
+    tz: AoE
+    label: Full papers, 1st review cycle
+  - kind: notification
+    date: 2025-11-03
+    label: Initial notification
+  - kind: submission
+    date: 2025-11-17
+    time: "23:59"
+    tz: AoE
+    label: Full papers, 2nd review cycle
+  - kind: notification
+    date: 2025-12-01
+    label: Final notification
+  - kind: camera_ready
+    date: 2025-12-08
+    time: "23:59"
+    tz: AoE
+- year: 2027
+  start: 2027-01-13
+  end: 2027-01-13
+  location: Toulouse, France
+  url: https://ieee-serw.sciencesconf.org/
+  deadlines:
+  - kind: submission
+    date: 2026-09-11
+    time: "23:59"
+    tz: AoE
+    label: Full papers, 1st review cycle
+  - kind: notification
+    date: 2026-10-09
+    label: Initial notification
+  - kind: submission
+    date: 2026-10-30
+    time: "23:59"
+    tz: AoE
+    label: Full papers, 2nd review cycle
+  - kind: notification
+    date: 2026-11-20
+    label: Final notification
+  - kind: camera_ready
+    date: 2026-12-11
+    time: "23:59"
+    tz: AoE
+sources:
+- https://ieee-serw.sciencesconf.org/
+- https://ieee-serw.sciencesconf.org/page/deadline
+- https://ieee-serw.sciencesconf.org/page/guidelines
+- https://ieee-serw.sciencesconf.org/data/pages/IEEE_Workshop_Call_for_submission_VF_1.pdf
+- https://www.afis.fr/congres-2027/
+- https://www.afis.fr/congres-2026/
+- https://portal.core.edu.au/conf-ranks/?search=systems+engineering&by=all&source=ICORE2026
+unverified:
+- Publication of the 2026 papers in IEEE Xplore not confirmed
+- Registration fee and acceptance rate not found in an official source
+last_verified: 2026-12-23

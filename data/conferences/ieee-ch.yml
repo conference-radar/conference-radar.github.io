@@ -1,0 +1,61 @@
+id: ieee-ch
+name: IEEE CH
+full_name: IEEE International Conference on Cyber Humanities
+type: conference
+tier: minor
+areas: [general, ai, data, security]
+region: europe
+language: english
+frequency: annual
+organizer: University of Roma Tre and DARIAH-IT (CNR), co-sponsored by the IEEE SMC Society
+organizer_country: [europe]
+proceedings: IEEE Xplore
+archival: true
+indexing: [Scopus]
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5]
+  conference_months: [9]
+links:
+  website: https://www.ieee-ch.org/
+notes:
+- Annual forum on advanced technologies applied to the social sciences and humanities, with a focus on digital heritage
+- Tracks cover digitization, processing, preservation, protection and security, retrieval and analysis, and ethical and legal aspects
+- Held in Italy so far (Florence 2025, Venice 2026, Rome 2027); hybrid event
+- Papers of up to 6 pages plus 2 extra pages at 100 EUR each; single-blind review by at least two reviewers
+- Takes regular research, systematization of knowledge (SoK) and industrial papers, and has many co-located workshops
+- Main conference and workshop papers are both published by IEEE in IEEE Xplore
+- 2026 paper deadline was moved twice (2026-04-12 -> 2026-05-10 -> 2026-05-20)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-09-07
+  end: 2026-09-09
+  location: Venice, Italy (hybrid)
+  url: https://www.ieee-ch.org/archive/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-05-20
+    tz: CEST
+    label: Extended from 2026-04-12 and 2026-05-10
+  - kind: notification
+    date: 2026-05-30
+  - kind: camera_ready
+    date: 2026-06-13
+- year: 2027
+  start: 2027-09-06
+  end: 2027-09-08
+  location: Rome, Italy (hybrid)
+  url: https://www.ieee-ch.org/
+sources:
+- https://www.ieee-ch.org/
+- https://www.ieee-ch.org/archive/2026/
+- https://www.ieee-ch.org/archive/2025/
+- https://www.ieee-ch.org/authors-instructions/
+- https://portal.core.edu.au/conf-ranks/?search=Cyber%20Humanities&by=all&source=ICORE2026
+unverified:
+- 2027 paper deadlines not announced as of 2026-12-23; the call on the home page still shows the 2026 dates
+- The page lists a workshop proposal deadline of 2026-12-20, but the same date is on the archived 2026 page, so it is not recorded here
+- The deadline zone (local time of the conference location) comes from the author instructions
+last_verified: 2026-12-23

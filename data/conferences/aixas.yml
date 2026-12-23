@@ -1,0 +1,59 @@
+id: aixas
+name: AIxAS
+full_name: Italian Workshop on Artificial Intelligence for an Ageing Society
+type: workshop
+tier: minor
+areas: [ai]
+region: europe
+language: english
+frequency: irregular
+organizer: AI and Ageing Society working group of the Italian Association for Artificial Intelligence (AIxIA)
+organizer_country: [europe]
+proceedings: CEUR-WS (AIxIA series)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [8]
+  conference_months: [10, 11]
+links:
+  website: https://aixas.it/
+notes:
+- Workshop on AI for older adults (ambient assisted living, activity recognition, assistive robotics), held with the AIxIA conference in Italy
+- 2026 was the fifth edition under the AIxAS name and the twelfth event of the working group; the site lists no edition for 2024 or 2025
+- Papers go to the AIxIA series of CEUR-WS (2023 -> Vol-3623)
+- Regular papers of 10 to 16 pages and short papers of 5 to 7 pages plus references, CEUR-ART single-column style
+- "Acceptance: 10 of 11 submissions in 2023"
+- Not listed in ICORE2026
+editions:
+- year: 2023
+  start: 2023-11-09
+  end: 2023-11-09
+  location: Rome, Italy (co-located with AIxIA 2023)
+  url: https://aixas.it/2023-edition/
+- year: 2026
+  start: 2026-10-08
+  end: 2026-10-08
+  location: Perugia, Italy (co-located with AIxIA 2026)
+  url: https://aixas.it/
+  deadlines:
+  - kind: submission
+    date: 2026-08-05
+    tz: AoE
+    label: Extended from 24 July
+  - kind: notification
+    date: 2026-08-30
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-09-15
+    tz: AoE
+sources:
+- https://aixas.it/
+- https://aixas.it/important-dates/
+- https://aixas.it/call-for-papers/instruction-for-authors/
+- https://ceur-ws.org/Vol-3623/
+- https://ceur-ws.org/aixia.html
+- https://portal.core.edu.au/conf-ranks/?search=AIxAS&by=all&source=ICORE2026
+unverified:
+- 2026 CEUR-WS volume not yet listed in the AIxIA series (checked 2026-12-23)
+last_verified: 2026-12-23

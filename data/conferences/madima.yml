@@ -1,0 +1,67 @@
+id: madima
+name: MADiMa
+full_name: Workshop on Multimodal AI for Dietary Intelligence, Management, and Assessment
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Organizers from University of Bern, University of Electro-Communications, University of Catania, University of Tokyo and others; co-located with a host conference
+organizer_country: [europe, japan]
+proceedings: Springer LNCS (ACCV 2026 workshops), CVF Open Access
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [9, 10]
+  conference_months: [12]
+links:
+  website: https://madima.org/
+notes:
+- Workshop on food image recognition, portion and nutrition estimation, and AI support for diet management
+- Moves between host conferences (ACM Multimedia 2022 and 2023, ICPR 2024, ACCV 2026); no 2021 or 2025 edition in the site archive
+- 2026 archival papers are in the ACCV 2026 workshop proceedings, on CVF Open Access and in Springer LNCS
+- 2026 archival track up to 14 pages plus references, double-blind review on OpenReview
+- Also a non-archival track (4 to 6 page extended abstracts) and a nectar track for published work
+- A Springer special issue with selected extended papers is planned (2026)
+- Not listed in CORE ICORE2026
+editions:
+- year: 2026
+  label: With ACCV 2026
+  start: 2026-12-14
+  end: 2026-12-14
+  location: Osaka, Japan (ACCV 2026)
+  url: https://madima.org/
+  deadlines:
+  - kind: submission
+    date: 2026-10-02
+    time: "23:59"
+    tz: AoE
+    label: Archival full papers (extended from September 22)
+  - kind: notification
+    date: 2026-10-19
+    label: Archival full papers
+  - kind: camera_ready
+    date: 2026-10-24
+    time: "23:59"
+    tz: AoE
+    label: Archival full papers
+  - kind: submission
+    date: 2026-10-26
+    time: "23:59"
+    tz: AoE
+    label: Non-archival extended abstracts (extended from October 18)
+  - kind: notification
+    date: 2026-11-02
+    label: Non-archival extended abstracts
+sources:
+- https://madima.org/
+- https://madima.org/past-events
+- https://madima.org/past-events/2024
+- https://accv2026.org/workshops/
+- https://openaccess.thecvf.com/ACCV2026_workshops/MADiMa
+- https://portal.core.edu.au/conf-ranks/?search=MADiMa&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Full name used by the earlier editions (believed to be Multimedia Assisted Dietary Management) not confirmed on the official site

@@ -1,0 +1,62 @@
+id: iemdc
+name: IEMDC
+full_name: IEEE International Electric Machines and Drives Conference
+type: conference
+tier: minor
+areas: [communications]
+region: north-america
+language: english
+frequency: biennial
+organizer: IEEE (PELS, IAS, IES and PES)
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [11]
+  conference_months: [5]
+links:
+  website: https://www.iemdc.org/
+notes:
+- Electrical engineering venue on the design, operation, analysis and applications of electric machines and drives
+- Sponsored by four IEEE societies (Power Electronics, Industry Applications, Industrial Electronics, Power and Energy)
+- Held in odd years since 1997; the 16th edition in 2027 returns to Milwaukee, the first host city
+- Digest of up to 5 pages is reviewed first, then the final paper (6 pages, extra pages cost more)
+- Papers published in IEEE Xplore
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 15th edition
+  start: 2025-05-18
+  end: 2025-05-21
+  location: Houston, USA
+  url: https://www.iemdc.org/
+- year: 2027
+  label: 16th edition
+  start: 2027-05-17
+  end: 2027-05-20
+  location: Milwaukee, USA
+  url: https://www.iemdc.org/
+  deadlines:
+  - kind: submission
+    date: 2026-11-22
+    label: Digests
+  - kind: other
+    date: 2026-11-30
+    label: Special session and tutorial proposals
+  - kind: notification
+    date: 2027-01-15
+    label: Digest acceptance
+  - kind: camera_ready
+    date: 2027-03-15
+    label: Final papers
+sources:
+- https://www.iemdc.org/
+- https://www.iemdc.org/authors-2027/call-for-papers/
+- https://enotice.vtools.ieee.org/public/160502
+- https://enotice.vtools.ieee.org/public/171451
+- https://portal.core.edu.au/conf-ranks/?search=IEMDC&by=all&source=ICORE2026
+unverified:
+- Digest deadline of the 2025 edition not found on an official page
+last_verified: 2026-12-23

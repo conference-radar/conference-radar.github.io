@@ -1,0 +1,50 @@
+id: mic
+name: MIC
+full_name: Metaheuristics International Conference
+type: conference
+tier: minor
+areas: [ai, general]
+region: worldwide
+language: english
+frequency: biennial
+organizer: MIC conference series (2026 site hosted by the University of Naples Federico II)
+organizer_country: [international]
+proceedings: Springer LNCS (2022 and 2024)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1, 2]
+  conference_months: [6, 7]
+links:
+  website: https://www.mic2026.unina.it/
+notes:
+- Conference dedicated to metaheuristics (tabu search, simulated annealing, evolutionary and memetic algorithms, ant colony
+  and swarm methods) and their applications
+- Held in Syracuse, Italy (2022), Lorient, France (2024) and Ischia, Italy (2026, 16th edition)
+- Springer LNCS proceedings in 2022 (49 papers) and 2024 (70 papers in two volumes)
+- Regular papers up to 15 pages and short papers of 6 pages in LNCS format; oral presentations of recent journal work also
+  accepted
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-06-08
+  end: 2026-06-11
+  location: Ischia (Naples), Italy
+  url: https://www.mic2026.unina.it/
+  deadlines:
+  - kind: submission
+    date: 2026-01-26
+    label: Date on the EasyChair call; a later extension is possible
+sources:
+- https://easychair.org/cfp/MIC2026
+- https://easychair.org/smart-program/MIC2026/
+- https://link.springer.com/conference/metic
+- https://link.springer.com/book/10.1007/978-3-031-62912-9
+- https://link.springer.com/book/10.1007/978-3-031-26504-4
+- https://portal.core.edu.au/conf-ranks/?search=Metaheuristics&by=all&source=ICORE2026
+unverified:
+- The 2026 conference site could not be opened (checked 2026-12-23), so a deadline extension could not be confirmed
+- Publisher of the 2026 proceedings not stated on the EasyChair call (it only asks for LNCS format)
+- Region judged without the locations of editions before 2022
+last_verified: 2026-12-23

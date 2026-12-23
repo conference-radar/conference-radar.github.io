@@ -1,0 +1,90 @@
+id: recomb-seq
+name: RECOMB-Seq
+full_name: RECOMB Satellite Conference on Biological Sequence Analysis
+type: conference
+tier: minor
+areas: [general, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: RECOMB-Seq Steering Committee
+organizer_country: [international]
+proceedings: Journal of Computational Biology special issue (selected proceedings track papers); preprints
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2, 3]
+  conference_months: [4, 5]
+links:
+  website: https://recomb-seq.github.io/
+notes:
+- Satellite meeting held just before the main RECOMB conference; 17th edition in 2027
+- Founded in 2011 as the RECOMB Satellite Workshop on Massively Parallel Sequencing; renamed in 2022
+- Algorithms for genome assembly, alignment, variant calling, single-cell data, metagenomics and pangenomes
+- Three tracks -> proceedings, overlay (paper already on a preprint server) and abstracts for short talks or posters
+- Proceedings track papers are considered for a special issue of the Journal of Computational Biology, free of charge
+- Authors must post a preprint and should not assume that a formal proceedings volume will be published (final decision still pending)
+- Main paper up to 10 pages without references
+- Not listed in ICORE2026 (RECOMB itself is CORE B)
+editions:
+- year: 2026
+  start: 2026-05-24
+  end: 2026-05-25
+  location: Thessaloniki, Greece (before RECOMB 2026)
+  url: https://recomb-seq.github.io/seq2026/
+  deadlines:
+  - kind: abstract
+    date: 2026-03-12
+    time: "23:59"
+    tz: AoE
+    label: Proceedings and overlay tracks
+  - kind: submission
+    date: 2026-03-15
+    time: "23:59"
+    tz: AoE
+    label: Full papers (proceedings and overlay tracks)
+  - kind: notification
+    date: 2026-04-12
+  - kind: other
+    date: 2026-04-20
+    time: "23:59"
+    tz: AoE
+    label: Abstracts for short talks and posters
+- year: 2027
+  start: 2027-05-15
+  end: 2027-05-16
+  location: Toronto, Canada (before RECOMB 2027)
+  url: https://recomb-seq.github.io/seq2027/
+  deadlines:
+  - kind: abstract
+    date: 2027-01-25
+    time: "23:59"
+    tz: AoE
+    label: Proceedings and overlay tracks (mandatory)
+  - kind: submission
+    date: 2027-02-01
+    time: "23:59"
+    tz: AoE
+    label: Full papers (updates to registered submissions only)
+  - kind: notification
+    date: 2027-03-08
+  - kind: other
+    date: 2027-04-05
+    time: "23:59"
+    tz: AoE
+    label: Abstracts for short talks and posters
+sources:
+- https://recomb-seq.github.io/
+- https://recomb-seq.github.io/history/
+- https://recomb-seq.github.io/seq2027/keydates_and_deadlines
+- https://recomb-seq.github.io/seq2027/call_for_papers
+- https://recomb-seq.github.io/seq2027/committees
+- https://recomb-seq.github.io/seq2026/keydates_and_deadlines
+- https://recomb-seq.github.io/seq2026/call_for_papers
+- https://portal.core.edu.au/conf-ranks/?search=RECOMB&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The key dates page of the 2027 subsite prints the conference dates as 15-16 May 2026; the series home page and the call for papers text say May 15-16, 2027, which is used here
+- Final version deadline not announced
+- Archival status judged from the call (no proceedings volume promised, journal special issue only)

@@ -1,0 +1,71 @@
+id: ieee-ias-am
+name: IEEE IAS Annual Meeting
+full_name: IEEE Industry Applications Society Annual Meeting
+type: conference
+tier: minor
+areas: [general]
+region: worldwide
+language: english
+frequency: annual
+organizer: IEEE Industry Applications Society (IAS)
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: "National: USA"
+typical:
+  deadline_months: [5, 12]
+  conference_months: [6, 10]
+links:
+  website: https://ias-am.ieee.org/2027/
+notes:
+- Main yearly conference of the IEEE Industry Applications Society, with peer-reviewed papers despite the name Annual Meeting
+- Covers industrial power systems, electric machines and drives, power electronics, automation, data centers and electrical safety
+- Held in New Taipei City (2025), Vancouver (2026) and Rome (2027)
+- Authors first submit a digest of 3 to 5 pages for double-blind review, then a final paper of 6 to 8 pages (2027)
+- Papers must be presented in person to be eligible for IEEE Xplore
+- Presented papers can also be considered for IEEE Transactions on Industry Applications
+- The 2027 edition includes the Industrial and Commercial Power Systems (I&CPS) Europe Conference
+- The time of year changes, June in 2025 and 2027 but October in 2026
+- Listed in ICORE2026 as IEEE Industry Applications Society Annual Conference
+editions:
+- year: 2026
+  start: 2026-10-04
+  end: 2026-10-08
+  location: Vancouver, Canada
+  url: https://ias-am.ieee.org/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-05-01
+    label: Digest
+  - kind: notification
+    date: 2026-06-01
+  - kind: camera_ready
+    date: 2026-07-25
+    label: Final paper (extended)
+- year: 2027
+  start: 2027-06-27
+  end: 2027-07-01
+  location: Rome, Italy
+  url: https://ias-am.ieee.org/2027/
+  deadlines:
+  - kind: submission
+    date: 2026-12-21
+    label: Digest (extended from Dec 14)
+  - kind: notification
+    date: 2027-02-15
+  - kind: camera_ready
+    date: 2027-04-15
+    label: Final paper with IEEE copyright
+sources:
+- https://ias-am.ieee.org/2027/
+- https://ias-am.ieee.org/2027/call-for-papers/
+- https://ias-am.ieee.org/2027/wp-content/uploads/sites/13/2026/12/IAS_AM2027_CallForPapersextension2.pdf
+- https://ias-am.ieee.org/2026/
+- https://ias-am.ieee.org/2026/call-for-papers/
+- https://ias-am.ieee.org/2025/
+- https://portal.core.edu.au/conf-ranks/?search=IAS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No time zone is given for the digest deadlines
+- The 2026 About page still shows June 4 to 8, but the home page and the call for papers give October 4 to 8, 2026

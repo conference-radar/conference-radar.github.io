@@ -1,0 +1,53 @@
+id: sc-square
+name: SC-Square
+full_name: International Workshop on Satisfiability Checking and Symbolic Computation
+type: workshop
+tier: minor
+areas: [general, software]
+region: worldwide
+language: english
+frequency: annual
+organizer: SC-Square Steering Committee
+organizer_country: [international]
+proceedings: CEUR-WS
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4, 5]
+  conference_months: [7, 8]
+links:
+  website: https://www.sc-square.org/workshops.html
+notes:
+- Brings together the SAT/SMT solving and computer algebra communities
+- Grew out of the EU H2020 project SC-Square (2016 to 2018) and has been held every year since 2016
+- Co-located with a larger conference each year; ISSAC in 2026
+- Proceedings on CEUR-WS with full papers and extended abstracts
+- Full papers up to 16 pages, short surveys up to 8, extended abstracts 5, references excluded; LNCS style
+- Presentation-only submissions (up to 4 pages) are not in the proceedings
+- "Recent hosts: Haifa 2022, Tromso 2023, Nancy 2024, Stuttgart 2025, Oldenburg 2026"
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 11th SC-Square
+  start: 2026-07-13
+  end: 2026-07-13
+  location: Carl von Ossietzky University, Oldenburg, Germany
+  url: https://www.sc-square.org/CSA/workshop11.html
+  deadlines:
+  - kind: submission
+    date: 2026-05-10
+    tz: AoE
+    label: Abstracts and papers (extended)
+  - kind: notification
+    date: 2026-05-30
+  - kind: camera_ready
+    date: 2026-06-20
+sources:
+- https://www.sc-square.org/CSA/workshop11.html
+- https://www.sc-square.org/workshops.html
+- https://groups.google.com/g/constraints/c/8Hv6aJCAjSY
+- https://portal.core.edu.au/conf-ranks/?search=Satisfiability&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 edition is not announced yet

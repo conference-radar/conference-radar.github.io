@@ -1,0 +1,72 @@
+id: amcai
+name: IEEE AMCAI
+full_name: IEEE Afro-Mediterranean Conference on Artificial Intelligence
+type: conference
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: biennial
+organizer: ATIA (Association Tunisienne pour l'Intelligence Artificielle) with a local university (2027 -> Faculty of Business, Alexandria University)
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3, 4]
+  conference_months: [10]
+links:
+  website: https://amcai-atia.tn/
+notes:
+- Run by the Tunisian AI association ATIA together with a local university
+- 3rd edition in 2027 (Cairo); the first two were in Hammamet, Tunisia (2023) and Valenciennes, France (2025)
+- Accepted and presented regular papers are submitted to IEEE Xplore for inclusion
+- Papers of 6 to 8 pages in IEEE two-column format; blind review by at least three reviewers
+- The 2027 edition is planned as hybrid
+editions:
+- year: 2025
+  start: 2025-10-14
+  end: 2025-10-16
+  location: Valenciennes, France
+  url: https://amcai-atia.tn/2025/
+  deadlines:
+  - kind: submission
+    date: 2025-04-30
+    label: Extended from 2025-03-31
+  - kind: notification
+    date: 2025-05-31
+  - kind: camera_ready
+    date: 2025-06-30
+- year: 2027
+  start: 2027-10-11
+  end: 2027-10-13
+  location: Cairo, Egypt
+  url: https://amcai-atia.tn/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-03-31
+    label: Regular and special session papers
+  - kind: notification
+    date: 2027-06-18
+  - kind: camera_ready
+    date: 2027-06-29
+  - kind: submission
+    date: 2027-06-05
+    label: Doctoral consortium
+  - kind: submission
+    date: 2027-09-02
+    label: Demos and posters
+sources:
+- https://amcai-atia.tn/
+- https://amcai-atia.tn/calls/important-dates/
+- https://easychair.org/cfp/AMCAI-2027
+- https://amcai-atia.tn/2025/
+- https://easychair.org/cfp/AMCAI-2025
+- https://easychair.org/cfp/AMCAI-2023
+- https://portal.core.edu.au/conf-ranks/?search=AMCAI&by=all&source=ICORE2026
+unverified:
+- The 2027 call says IEEE sponsorship is in progress
+- No time zone given for the deadlines
+last_verified: 2026-12-23

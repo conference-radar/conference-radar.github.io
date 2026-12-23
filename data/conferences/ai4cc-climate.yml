@@ -1,0 +1,69 @@
+id: ai4cc-climate
+name: AI4CC (Climate Change)
+full_name: International Workshop on Artificial Intelligence for Climate Change
+type: workshop
+tier: minor
+areas: [ai]
+region: europe
+language: english
+frequency: irregular
+organizer: Workshop organizers from University of Brescia and Universitat Politecnica de Valencia, held with AIxIA
+organizer_country: [europe]
+proceedings: CEUR-WS
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [8, 9]
+  conference_months: [10, 11]
+links:
+  website: https://sites.google.com/unibs.it/ai4cc2026
+notes:
+- Workshop on AI and machine learning for climate change mitigation, adaptation and climate science
+- Held with the conference of the Italian Association for Artificial Intelligence (AIxIA), 1st edition in Bolzano 2024, 2nd in Perugia 2026
+- 2024 papers are in CEUR-WS Vol-3883, a joint volume with other AIxIA workshops
+- Full papers over 10 pages, short papers up to 9 pages and extended abstracts up to 2 pages, single-blind review
+- Already published work can be presented but is not included as an original paper
+- Different from the AI for Content Creation workshop, which is also called AI4CC
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  start: 2024-11-28
+  end: 2024-11-28
+  location: Bolzano, Italy (with AIxIA 2024)
+  url: https://ai4cc-2024.unibs.it/
+  status: confirmed
+- year: 2026
+  label: 2nd edition
+  start: 2026-10-06
+  end: 2026-10-06
+  location: Perugia, Italy (with AIxIA 2026)
+  url: https://sites.google.com/unibs.it/ai4cc2026
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-08-26
+    tz: AoE
+    label: Extended
+  - kind: notification
+    date: 2026-08-30
+    tz: AoE
+    label: Workshop participation
+  - kind: notification
+    date: 2026-09-30
+    tz: AoE
+    label: Inclusion in the proceedings
+  - kind: camera_ready
+    date: 2026-10-30
+    tz: AoE
+sources:
+- https://sites.google.com/unibs.it/ai4cc2026
+- https://sites.google.com/unibs.it/ai4cc2026/committees
+- https://ai4cc-2024.unibs.it/
+- https://ceur-ws.org/Vol-3883/
+- https://aixia2026.unipg.it/workshops.html
+- https://portal.core.edu.au/conf-ranks/?search=AI4CC&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2026 proceedings were to be submitted to CEUR-WS; no 2026 volume was listed there when checked
+- Next edition not announced

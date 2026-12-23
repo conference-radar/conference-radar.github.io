@@ -1,0 +1,75 @@
+id: baltic-hlt
+name: Baltic HLT
+full_name: International Conference "Human Language Technologies - the Baltic Perspective"
+type: conference
+tier: minor
+areas: [nlp, ai]
+region: europe
+language: english
+frequency: biennial
+organizer: Mykolas Romeris University and Vytautas Magnus University (2027); the host rotates among the Baltic countries
+organizer_country: [europe]
+proceedings: Baltic Journal of Modern Computing (conference proceedings issue)
+archival: true
+indexing: [Scopus, ESCI, DBLP]
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4]
+  conference_months: [10]
+links:
+  website: https://baltic-hlt-2027.mruni.eu/
+notes:
+- Language technology conference rotating among Estonia, Latvia and Lithuania since 2004; twelfth edition in 2027
+- Usually every two years (2018, 2020, 2022, 2025, 2027); the 2025 edition was held jointly with NoDaLiDa in Tallinn
+- 2027 proceedings are open access in the Baltic Journal of Modern Computing; 2010 to 2020 volumes were published by IOS Press
+- Long papers 8 to 12 pages and short papers 6 to 8 pages including references; blind review by at least two reviewers
+- Hybrid format in 2027, but at least one author of each paper must present on site
+- CLARIN-LT and Citizen Science workshops are co-located in 2027
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 11th, joint with NoDaLiDa 2025
+  start: 2025-03-02
+  end: 2025-03-05
+  location: Tallinn, Estonia
+  url: https://sites.google.com/view/nodalida-bhlt2025/conference
+  deadlines:
+  - kind: submission
+    date: 2024-10-27
+    time: "23:59"
+    tz: AoE
+    label: Extended
+  - kind: notification
+    date: 2024-12-09
+  - kind: camera_ready
+    date: 2025-01-13
+    time: "23:59"
+    tz: AoE
+- year: 2027
+  label: 12th Baltic HLT
+  start: 2027-10-21
+  end: 2027-10-22
+  location: Vilnius, Lithuania
+  url: https://baltic-hlt-2027.mruni.eu/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-04-12
+  - kind: notification
+    date: 2027-05-31
+  - kind: camera_ready
+    date: 2027-06-30
+sources:
+- https://baltic-hlt-2027.mruni.eu/
+- https://baltic-hlt-2027.mruni.eu/call-for-papers/
+- https://baltic-hlt-2027.mruni.eu/proceedings/
+- https://baltic-hlt-2027.mruni.eu/previous-conferences/
+- https://easychair.org/cfp/baltichlt-27
+- https://sites.google.com/view/nodalida-bhlt2025/conference
+- https://sites.google.com/view/nodalida-bhlt2025/important-dates
+- https://portal.core.edu.au/conf-ranks/?search=Baltic&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Time zone of the 2027 deadlines (not stated)
+- 2027 registration fees not published yet

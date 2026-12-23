@@ -1,0 +1,67 @@
+id: bdms
+name: BDMS
+full_name: International Workshop on Big Data Management and Service
+type: workshop
+tier: minor
+areas: [data]
+region: asia-pacific
+language: english
+frequency: annual
+organizer: Organizers from UESTC and partner universities; co-located with DASFAA
+organizer_country: [china]
+proceedings: Springer LNCS (DASFAA workshops volume)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1, 3]
+  conference_months: [4, 5]
+links:
+  website: https://liweideng0830.github.io/BDMS2027-DASFAA-Workshop/
+notes:
+- Long-running workshop of the DASFAA database conference; 2027 is the 13th edition
+- Big data theory, platforms, mining, streaming algorithms, vector databases, foundation models and big data as a service
+- Accepts research papers, industrial experience reports, work in progress and vision papers of 10 to 15 pages
+- Papers appear in the separate Springer LNCS volume of the DASFAA workshops
+- Held where DASFAA is held (Gifu 2024, Jeju 2026, Shenyang 2027)
+- The DASFAA 2024 workshops volume took 26 full and 9 short papers from 43 submissions over all four workshops
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 12th edition
+  start: 2026-04-27
+  end: 2026-04-27
+  location: Jeju, South Korea
+  url: https://yan20191113.github.io/DASFAA_2026.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-03-01
+  - kind: notification
+    date: 2026-03-20
+  - kind: camera_ready
+    date: 2026-03-25
+- year: 2027
+  label: 13th edition
+  start: 2027-05-27
+  end: 2027-05-30
+  location: Shenyang, China
+  url: https://liweideng0830.github.io/BDMS2027-DASFAA-Workshop/
+  status: tentative
+  deadlines:
+  - kind: submission
+    date: 2027-01-30
+  - kind: notification
+    date: 2027-03-01
+  - kind: camera_ready
+    date: 2027-03-15
+sources:
+- https://liweideng0830.github.io/BDMS2027-DASFAA-Workshop/
+- https://dasfaa2027.github.io/
+- https://dasfaa2027.github.io/CallforWorkshops/list.htm
+- https://yan20191113.github.io/DASFAA_2026.github.io/
+- https://link.springer.com/book/10.1007/978-981-96-0914-7
+- https://portal.core.edu.au/conf-ranks/?search=BDMS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 workshop page gives April 27 as the workshop date, but the DASFAA 2027 site says May 27 to 30; the DASFAA dates are used here and the exact workshop day is not confirmed
+- The 2027 paper dates are marked tentative on the workshop page

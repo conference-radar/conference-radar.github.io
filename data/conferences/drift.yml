@@ -1,0 +1,50 @@
+id: drift
+name: DRIFT
+full_name: Workshop on Language Models in Nonstationary Environments
+type: workshop
+tier: minor
+areas: [nlp, ai]
+region: europe
+language: english
+organizer: NoDaLiDa workshop; organizers from University of Southern Denmark and Aarhus University
+organizer_country: [europe]
+proceedings: ACL Anthology (NEALT Proceedings Series)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [5]
+links:
+  website: https://drift-workshop.github.io/
+notes:
+- First edition in 2027, a morning workshop at NoDaLiDa 2027 in Copenhagen
+- Covers language models that keep changing after release, in three parts (learning, measuring and aligning over time)
+- Long papers up to 8 pages and short papers up to 4 pages in ACL style, references and appendices excluded
+- Short papers can be position papers, work in progress or negative results
+- Submission via OpenReview
+- Work on smaller languages is explicitly welcome
+- Not listed in CORE ICORE2026
+editions:
+- year: 2027
+  start: 2027-05-28
+  end: 2027-05-28
+  location: Copenhagen, Denmark (with NoDaLiDa 2027)
+  url: https://drift-workshop.github.io/
+  deadlines:
+  - kind: submission
+    date: 2027-03-15
+    tz: AoE
+    label: Long and short papers
+  - kind: notification
+    date: 2027-04-12
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-04-26
+    tz: AoE
+sources:
+- https://drift-workshop.github.io/
+- https://portal.core.edu.au/conf-ranks/?search=DRIFT&by=all&source=ICORE2026
+unverified:
+- First edition, so it is not known whether the workshop will repeat
+last_verified: 2026-12-23

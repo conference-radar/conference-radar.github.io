@@ -1,0 +1,87 @@
+id: iconference
+name: iConference
+full_name: iConference (annual conference of the iSchools organization)
+type: conference
+tier: minor
+areas: [data, ai, general]
+region: worldwide
+language: mixed
+frequency: annual
+organizer: iSchools
+organizer_country: [international]
+proceedings: Information Research (open access journal)
+archival: true
+indexing: [Scopus, Web of Science, DBLP]
+acceptance_rate: 25% full papers, 42% short papers (2026)
+fee: 690 USD on site, 290 USD virtual only (2027, regular early bird); PhD students 350 and 150 USD
+typical:
+  deadline_months: [9]
+  conference_months: [3, 4]
+links:
+  website: https://www.ischools.org/iconference
+notes:
+- Annual conference of the iSchools organization (information schools worldwide); 2027 is the 22nd edition and iSchools affiliation is not required
+- Accepted full and short papers are published in the journal Information Research since 2025; papers from 2018 to 2024 were published by Springer
+- Covers information science, data science, information retrieval, human-AI collaboration, digital humanities and archives
+- Virtual program first, then an on-site program; all accepted papers are presented virtually and an on-site slot is optional
+- Double-blind review with at least two reviewers; full papers up to 6000 words
+- Has a separate track for papers in Chinese
+- Not in ICORE2026 or the CCF list
+editions:
+- year: 2026
+  start: 2026-03-23
+  end: 2026-04-02
+  location: Online (March 23 to 26) and Edinburgh, UK (March 29 to April 2)
+  url: https://www.ischools.org/past-conferences/2026
+- year: 2027
+  label: 22nd iConference
+  start: 2027-03-22
+  end: 2027-04-09
+  location: Online (March 22 to 25) and Wellington, New Zealand (April 5 to 9)
+  url: https://www.ischools.org/iconference
+  deadlines:
+  - kind: submission
+    date: 2026-09-15
+    time: "23:59"
+    tz: UTC-11
+    label: Full papers, short papers and posters
+  - kind: submission
+    date: 2026-10-20
+    time: "23:59"
+    tz: UTC-11
+    label: Indigenous and Chinese papers, workshops and panels
+  - kind: notification
+    date: 2026-11-19
+    time: "23:59"
+    tz: UTC-11
+    label: Full and short papers, posters, workshops and panels
+  - kind: notification
+    date: 2026-12-17
+    time: "23:59"
+    tz: UTC-11
+    label: Indigenous and Chinese papers
+  - kind: camera_ready
+    date: 2027-01-11
+    time: "23:59"
+    tz: UTC-11
+    label: Full, short, Indigenous and Chinese papers
+  - kind: camera_ready
+    date: 2027-02-09
+    time: "23:59"
+    tz: UTC-11
+    label: Posters
+sources:
+- https://www.ischools.org/iconference
+- https://www.ischools.org/post/iconference-2027-call-for-papers
+- https://www.ischools.org/full-papers
+- https://www.ischools.org/short-papers
+- https://www.ischools.org/posters
+- https://www.ischools.org/indigenous-research-papers
+- https://www.ischools.org/chinese-papers
+- https://www.ischools.org/workshops
+- https://www.ischools.org/registration-and-access
+- https://www.ischools.org/proceedings
+- https://www.ischools.org/past-conferences
+- https://www.ischools.org/past-conferences/2026
+- https://portal.core.edu.au/conf-ranks/?search=iConference&by=all&source=ICORE2026
+last_verified: 2026-12-23

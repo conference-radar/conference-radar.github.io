@@ -1,0 +1,73 @@
+id: jsst
+name: JSST
+full_name: JSST International Conference on Simulation Technology
+name_local: 日本シミュレーション学会大会
+type: conference
+tier: minor
+areas: [general, systems]
+region: japan
+language: english
+frequency: annual
+organizer: Japan Society for Simulation Technology (JSST)
+organizer_country: [japan]
+proceedings: JSST Proceedings (JSST website, open the year after the conference); full journal versions can go to JASSE
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6, 7]
+  conference_months: [8, 9, 10]
+links:
+  website: https://jsst.jp/home/conference/
+notes:
+- Annual conference of the Japan Society for Simulation Technology on simulation methods and applications, including networks, IoT and high performance computing
+- Main text up to 4 pages plus 1 page of references; all research papers in the proceedings are peer reviewed
+- Proceedings are open to participants only at first; the 2026 volume opens on the JSST website after June 2027
+- Presenters can submit a full journal paper to JASSE (Journal of Advanced Simulation in Science and Engineering); special issue deadline for 2026 is 2027-03-15
+- 2026 edition was held jointly with a conference of the National Institute for Fusion Science (NIFS)
+- Student session with posters and an award; student papers are 2 to 4 pages
+- "Recent places: Niigata (2023), Kobe (2024, with AsiaSim), Aomori (2025), Tajimi (2026)"
+editions:
+- year: 2025
+  label: 44th edition
+  start: 2025-09-01
+  end: 2025-09-04
+  location: Aomori, Japan
+  url: https://jsst-conf.jp/2025/
+  deadlines:
+  - kind: submission
+    date: 2025-06-27
+    label: Extended from 2025-06-13
+  - kind: notification
+    date: 2025-07-11
+  - kind: camera_ready
+    date: 2025-07-21
+- year: 2026
+  label: 45th edition, joint with the NIFS Conference
+  start: 2026-10-27
+  end: 2026-10-29
+  location: Tajimi, Japan
+  url: https://jsst-conf.jp/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-07-24
+    label: Extended from 2026-06-26 and 2026-07-10
+  - kind: notification
+    date: 2026-08-31
+  - kind: camera_ready
+    date: 2026-09-14
+sources:
+- https://jsst-conf.jp/2026/
+- https://jsst-conf.jp/2026/important-dates/
+- https://jsst-conf.jp/2026/paper-submission/
+- https://jsst-conf.jp/2026/topics/
+- https://jsst-conf.jp/2026/post-conference-papers/
+- https://jsst-conf.jp/2026/student-session/
+- https://jsst-conf.jp/2026/conference-venue/
+- https://jsst-conf.jp/2025/important-dates/
+- https://jsst-conf.jp/2025/conference-venue/
+- https://jsst.jp/home/conference/
+- https://portal.core.edu.au/conf-ranks/?search=JSST&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2027 edition not announced on the pages checked

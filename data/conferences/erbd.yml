@@ -1,0 +1,55 @@
+id: erbd
+name: ERBD
+full_name: Escola Regional de Banco de Dados (Regional School on Databases)
+type: conference
+tier: domestic
+areas: [data]
+region: latin-america
+language: mixed
+frequency: annual
+organizer: SBC (Brazilian Computer Society) and its database committee (CEBD)
+organizer_country: [other]
+proceedings: SBC OpenLib (SOL)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [4, 5]
+links:
+  website: https://erbd.sbc.org.br/2027/
+notes:
+- Annual regional database school of the Brazilian Computer Society (SBC); 22nd edition in 2027, organized by UFSM
+- Two tracks, research papers (up to 10 pages) and applications and experience papers (up to 4 pages)
+- Papers in Portuguese or English; accepted papers must be presented in person
+- Single-blind review
+- Proceedings published in SBC OpenLib (SOL)
+- "Acceptance rate 2026: 15 of 26 research papers (57.7%) and 5 of 8 applications and experience papers (62.5%)"
+- Topics include big data, NoSQL and cloud databases, data mining, query processing and information retrieval
+editions:
+- year: 2026
+  start: 2026-04-22
+  end: 2026-04-24
+  location: Dois Vizinhos, Brazil
+- year: 2027
+  start: 2027-05-05
+  end: 2027-05-07
+  location: Santa Maria, Brazil (UFSM)
+  url: https://erbd.sbc.org.br/2027/
+  deadlines:
+  - kind: submission
+    date: 2027-03-12
+  - kind: notification
+    date: 2027-04-09
+  - kind: camera_ready
+    date: 2027-04-23
+sources:
+- https://erbd.sbc.org.br/2027/
+- https://erbd.sbc.org.br/2027/chamada-trabalhos
+- https://sol.sbc.org.br/index.php/erbd
+- https://sol.sbc.org.br/index.php/erbd/issue/archive
+- https://portal.core.edu.au/conf-ranks/?search=ERBD&by=all&source=ICORE2026
+unverified:
+- 2026 submission deadline not found
+- Time and time zone of the 2027 deadline not stated in the call
+last_verified: 2026-12-23

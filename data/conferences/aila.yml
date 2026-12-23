@@ -1,0 +1,79 @@
+id: aila
+name: AILA
+full_name: International Conference on Artificial Intelligence Logic and Applications
+type: conference
+tier: minor
+areas: [ai]
+region: china
+language: english
+organizer: AILA steering committee; 2027 edition by Queen's University Belfast and Ulster University
+organizer_country: [china]
+proceedings: Springer CCIS
+archival: true
+indexing: [EI]
+rank:
+  core: Unranked
+acceptance_rate: 53% (2025, 18/34 including 6 short papers)
+typical:
+  conference_months: [4, 8]
+links:
+  website: http://ailasym.com/index.html
+notes:
+- Conference on logic in AI, automated reasoning, knowledge representation and neuro-symbolic AI
+- First five editions were in China (Dalian 2021, Shanghai 2022, Changchun 2023, Lanzhou 2024, Xi'an 2025); the 6th in Belfast is the first abroad
+- No 2026 edition; the series moved from August to April for 2027
+- 12 full and 6 short papers selected from 34 submissions in 2025, 16 full and 11 short papers from 45 in 2024
+- Papers up to 15 pages in LNCS format, excluding references and appendices (2027)
+- Papers without a substantial logic component may be desk rejected
+editions:
+- year: 2025
+  label: 5th edition
+  start: 2025-08-16
+  end: 2025-08-17
+  location: Xi'an, China
+  url: http://ailasym.com/AILA2025/AILA2025.html
+  deadlines:
+  - kind: submission
+    date: 2025-05-25
+    tz: AoE
+    label: Extended from 2025-04-30
+  - kind: notification
+    date: 2025-07-01
+    tz: AoE
+  - kind: camera_ready
+    date: 2025-07-15
+    tz: AoE
+- year: 2027
+  label: 6th edition
+  start: 2027-04-08
+  end: 2027-04-10
+  location: Belfast, UK
+  url: http://ailasym.com/AILA2027/AILA2027.html
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-11-15
+    tz: AoE
+    label: Extended
+  - kind: submission
+    date: 2026-11-15
+    tz: AoE
+    label: Extended
+  - kind: notification
+    date: 2027-01-10
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-01-25
+    tz: AoE
+sources:
+- http://ailasym.com/AILA2027/AILA2027.html
+- http://ailasym.com/AILA2025/AILA2025.html
+- http://ailasym.com/history.html
+- http://ailasym.com/proceeding.html
+- https://link.springer.com/conference/aila
+- https://link.springer.com/book/9789819582617
+- https://portal.core.edu.au/conf-ranks/?search=AILA&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Springer CCIS publication for 2027 is described on the site as anticipated, not confirmed
+- The schedule after 2027 is not announced

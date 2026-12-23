@@ -1,0 +1,66 @@
+id: perconai
+name: PeRConAI
+full_name: IEEE Workshop on Pervasive and Resource-constrained Artificial Intelligence
+type: workshop
+tier: minor
+areas: [ai, systems]
+region: worldwide
+language: english
+frequency: annual
+organizer: Co-located with IEEE PerCom; organized by CNR (Italy), CTTC (Spain), Lancaster University, the University of Sannio and eCampus University
+organizer_country: [europe]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [11, 12]
+  conference_months: [3]
+links:
+  website: https://perconai.iit.cnr.it/
+notes:
+- Workshop on machine learning under limited resources at the edge (federated and decentralized learning, TinyML, model compression); 6th edition in 2027
+- Held every year since 2022; location follows PerCom (Pisa 2026, Goa 2027)
+- Accepted papers go into the PerCom workshop proceedings in IEEE Xplore
+- Double-blind review; 6 pages plus 1 extra page in IEEE format
+- Every accepted paper needs a full PerCom registration (no student or workshop-only rate) and in-person presentation
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-03-20
+  end: 2026-03-20
+  location: Pisa, Italy (PerCom 2026)
+  url: https://2026.perconai.iit.cnr.it/
+  deadlines:
+  - kind: submission
+    date: 2025-12-07
+    tz: AoE
+    label: Extended from 2025-11-17
+  - kind: notification
+    date: 2026-01-15
+- year: 2027
+  start: 2027-03-08
+  end: 2027-03-12
+  location: Goa, India (PerCom 2027)
+  url: https://perconai.iit.cnr.it/
+  deadlines:
+  - kind: submission
+    date: 2026-11-30
+    tz: AoE
+  - kind: notification
+    date: 2027-01-08
+  - kind: camera_ready
+    date: 2027-01-24
+    tz: AoE
+sources:
+- https://perconai.iit.cnr.it/
+- https://perconai.iit.cnr.it/call-for-papers/
+- https://perconai.iit.cnr.it/important-dates/
+- https://perconai.iit.cnr.it/committee/
+- https://2026.perconai.iit.cnr.it/call-for-papers/
+- https://percom.org/list-of-accepted-workshops/
+- https://portal.core.edu.au/conf-ranks/?search=PerConAI&by=all&source=ICORE2026
+unverified:
+- The 2027 workshop day is TBA; the PerCom 2027 week is shown as start and end
+- Acceptance rate not published
+last_verified: 2026-12-23

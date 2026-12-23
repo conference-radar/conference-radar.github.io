@@ -1,0 +1,61 @@
+id: creare
+name: CreaRE
+full_name: International Workshop on Creativity in Requirements Engineering
+type: workshop
+tier: minor
+areas: [software, ai]
+region: europe
+language: english
+frequency: irregular
+organizer: Workshop chairs (Kennesaw State University, University of Twente, Herrmann & Ehrlich, Fraunhofer IESE); co-located with REFSQ
+organizer_country: [europe, usa]
+proceedings: CEUR-WS (Joint Proceedings of REFSQ Co-Located Events)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2]
+  conference_months: [4]
+links:
+  website: https://creare27.vercel.app/
+notes:
+- One-day workshop co-located with REFSQ on creativity techniques for finding requirements, now with a strong focus on generative AI
+- Held 12 times since 2010, not every year (the latest were 2020, 2021, 2024 and 2025); 13th edition in 2027
+- Accepts full papers (8 to 10 pages), position papers (3 to 6 pages) and proposals for interactive sessions (1 to 3 pages), in one-column CEUR style
+- Each submission is reviewed by three program committee members
+- The 2025 papers are in the joint REFSQ volume CEUR-WS Vol-3959; the 2027 proceedings are planned for CEUR-WS
+- Not listed in ICORE2026 (REFSQ itself is CORE B)
+editions:
+- year: 2025
+  label: 12th CreaRE, with REFSQ 2025 (joint sessions with ViVa RE!)
+  start: 2025-04-07
+  end: 2025-04-07
+  location: Barcelona, Spain
+  url: https://creare27.vercel.app/static/past2025/
+- year: 2027
+  label: 13th CreaRE, with REFSQ 2027
+  start: 2027-04-12
+  end: 2027-04-12
+  location: Basel, Switzerland
+  url: https://creare27.vercel.app/
+  deadlines:
+  - kind: submission
+    date: 2027-02-04
+    label: Papers and interactive session proposals
+  - kind: notification
+    date: 2027-02-23
+  - kind: camera_ready
+    date: 2027-03-04
+sources:
+- https://creare27.vercel.app/
+- https://creare27.vercel.app/static/submissions/
+- https://creare27.vercel.app/static/organization/
+- https://creare27.vercel.app/static/past2025/
+- https://ceur-ws.org/Vol-3959/
+- https://2027.refsq.org/
+- https://2025.refsq.org/track/refsq-2025-workshops
+- https://portal.core.edu.au/conf-ranks/?search=CreaRE&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Submission dates of the 2025 edition not found
+- Deadline time zone not stated

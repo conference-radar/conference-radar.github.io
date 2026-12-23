@@ -1,0 +1,68 @@
+id: hfia
+name: HFIA
+full_name: Workshop on Human Factors in Immersive Analytics
+type: workshop
+tier: minor
+areas: [vision, general]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Workshop organizers (Monash University, UNSW Sydney, Simon Fraser University, University of British Columbia), at IEEE VR 2027
+organizer_country: [australia, canada]
+proceedings: IEEE Xplore (selected papers, authors opt in)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [8, 12]
+  conference_months: [2, 11]
+links:
+  website: https://sites.google.com/monash.edu/hfia-workshop-2027
+notes:
+- Half-day workshop on cognitive and physical human factors in immersive (VR/AR) data analytics
+- Held at IEEE VIS 2025 in Vienna, then at IEEE VR 2027 in Melbourne
+- Papers of 2 to 4 pages without references in the TVCG format, anonymous submission, reviewed by the organizers
+- Selected papers are published in IEEE Xplore after the workshop if the authors opt in; the others are only shared with participants
+- At least one author of each accepted submission must register and attend
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-11-03
+  end: 2025-11-03
+  location: Vienna, Austria (with IEEE VIS 2025)
+  url: https://sites.google.com/monash.edu/hfia-workshop-2025/home
+  deadlines:
+  - kind: submission
+    date: 2025-08-11
+    tz: AoE
+    label: Extended from 2025-08-01
+  - kind: notification
+    date: 2025-08-18
+    tz: AoE
+  - kind: camera_ready
+    date: 2025-08-25
+    tz: AoE
+- year: 2027
+  start: 2027-02-28
+  end: 2027-02-28
+  location: Melbourne, Australia (with IEEE VR 2027)
+  url: https://sites.google.com/monash.edu/hfia-workshop-2027
+  deadlines:
+  - kind: submission
+    date: 2026-12-11
+    tz: PST
+    label: Extended from 2026-12-04
+  - kind: notification
+    date: 2026-12-21
+    tz: PST
+  - kind: camera_ready
+    date: 2027-01-12
+    tz: PST
+sources:
+- https://sites.google.com/monash.edu/hfia-workshop-2027
+- https://sites.google.com/monash.edu/hfia-workshop-2025/home
+- https://ieeevr.org/2027/program/workshop/
+- https://portal.core.edu.au/conf-ranks/?search=HFIA&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No 2026 edition was found, so the interval between editions is not clear

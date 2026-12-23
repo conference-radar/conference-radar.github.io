@@ -1,0 +1,70 @@
+id: hmds
+name: HMDS
+full_name: International Symposium on Heterogeneous and Multi-Domain Systems
+type: conference
+tier: minor
+areas: [general, systems]
+region: japan
+language: english
+organizer: Tokyo Metropolitan University, with support from IFToMM communities
+organizer_country: [japan]
+proceedings: Springer Mechanisms and Machine Science
+archival: true
+indexing: [Scopus, EI]
+rank:
+  core: Unranked
+fee: 400 EUR regular early, 500 EUR regular; students 150 EUR early, 200 EUR regular (2027)
+typical:
+  deadline_months: [12]
+  conference_months: [3, 4]
+links:
+  website: https://hmds2027.org/
+notes:
+- Symposium on robotics, autonomous and cyber-physical systems, control and digital twins that span several engineering domains
+- 2nd edition in 2027; listed on the IFToMM conference page
+- A two-page abstract is due first; full papers of 6 to 10 pages are due from accepted oral presentations
+- Papers selected for the Springer volume go through peer review and are revised after the symposium; publication is free for authors
+- Early-bird registration runs through 2027-02-02 (AoE)
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: 2nd edition
+  start: 2027-03-30
+  end: 2027-04-02
+  location: Tokyo, Japan (Tokyo Metropolitan University)
+  url: https://hmds2027.org/
+  deadlines:
+  - kind: abstract
+    date: 2026-12-05
+    time: "23:59"
+    tz: AoE
+    label: Two-page abstract (required)
+  - kind: notification
+    date: 2026-12-20
+    label: Abstracts
+  - kind: submission
+    date: 2027-03-16
+    tz: AoE
+    label: Full paper (accepted oral presentations only)
+  - kind: other
+    date: 2027-04-16
+    tz: AoE
+    label: Revised full papers (Springer track)
+  - kind: notification
+    date: 2027-04-30
+    label: Final proceedings acceptance
+  - kind: camera_ready
+    date: 2027-05-07
+    tz: AoE
+sources:
+- https://hmds2027.org/
+- https://hmds2027.org/authors
+- https://hmds2027.org/committees
+- https://hmds2027.org/history
+- https://easychair.org/cfp/hmds2027
+- https://iftomm-world.org/conferences/hmds-2027/
+- https://portal.core.edu.au/conf-ranks/?search=HMDS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The EasyChair call and the IFToMM event page still give 2027-01-31 for full papers; the symposium site says 2027-03-16
+- Exact date of the 1st edition (the site only says it was held in Tokyo) and how often the symposium runs

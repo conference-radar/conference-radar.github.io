@@ -1,0 +1,64 @@
+id: wmac
+name: WMAC
+full_name: Workshop on Multi-Agent Collaboration
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: WMAC organizing committee (workshop chair Raphael Shu), at AAAI
+organizer_country: [usa]
+proceedings: None (papers on OpenReview and the workshop website only)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [11]
+  conference_months: [1, 2, 3]
+links:
+  website: https://multiagents.org/
+notes:
+- Workshop on collaboration among LLM-based agents, held with AAAI every year since 2025
+- "Non-archival: accepted papers can still be published elsewhere"
+- Ran as a workshop at AAAI-25 (Philadelphia), as a bridge program at AAAI-26 (Singapore) and as workshop W47 at AAAI-27 (Montreal)
+- Theme of 2027 is measuring collective intelligence in agentic systems
+- Full papers up to 8 pages; short, demo and position papers up to 4 pages; AAAI format, double-blind review on OpenReview
+- "Submissions: 33 (2025), 42 (2026), 124 (2027); 30 papers accepted for 2027"
+- Best student paper award
+- Not listed in CORE ICORE2026
+editions:
+- year: 2026
+  label: 2nd WMAC, AAAI-26 bridge program
+  start: 2026-01-20
+  end: 2026-01-20
+  location: Singapore
+  url: https://multiagents.org/2026/
+  deadlines:
+  - kind: submission
+    date: 2025-11-03
+    tz: AoE
+    label: Extended from 2025-10-31
+  - kind: notification
+    date: 2025-11-18
+    label: Moved from 2025-11-14
+- year: 2027
+  label: 3rd WMAC, with AAAI-27
+  start: 2027-02-23
+  end: 2027-02-23
+  location: Montreal, Canada (Palais des congrès)
+  url: https://multiagents.org/2027/
+  deadlines:
+  - kind: submission
+    date: 2026-11-20
+  - kind: notification
+    date: 2026-12-10
+sources:
+- https://multiagents.org/2027/
+- https://multiagents.org/2026/
+- https://multiagents.org/2025-cfp/
+- https://aaai.org/conference/aaai/aaai-27/workshop-program/
+- https://portal.core.edu.au/conf-ranks/?search=WMAC&by=all&source=ICORE2026
+unverified:
+- Time zone of the 2027 deadline not stated
+last_verified: 2026-12-23

@@ -1,0 +1,56 @@
+id: precede
+name: IEEE PRECEDE
+full_name: IEEE International Conference on Predictive Control of Electrical Drives and Power Electronics
+type: conference
+tier: minor
+areas: [communications, general]
+region: china
+language: english
+frequency: biennial
+organizer: Tsinghua University and North China Electric Power University (2027), sponsored by the IEEE Power Electronics Society (PELS), with an international steering committee
+organizer_country: [china]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [6]
+links:
+  website: https://www.precede2027.com/
+notes:
+- Specialist conference on model predictive control for electrical drives and power electronics
+- Held every two years since 2011; first in Munich, then Valparaiso and Pilsen, and always in China since 2019
+- Reviewed on a single-column digest of up to 5 pages, double-anonymous; final papers run up to 8 pages in two-column IEEE format
+- Presented papers are submitted to IEEE Xplore
+- Topics include robust and data-driven predictive control, AI in predictive control, and FPGA or DSP implementation
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: 9th edition
+  start: 2027-06-03
+  end: 2027-06-06
+  location: Beijing, China
+  url: https://www.precede2027.com/
+  deadlines:
+  - kind: submission
+    date: 2027-01-15
+    tz: AoE
+    label: Digest (extended from 2026-11-30 and 2026-12-15)
+  - kind: notification
+    date: 2027-02-28
+    label: Extended from 2027-01-31
+  - kind: camera_ready
+    date: 2027-03-31
+sources:
+- https://www.precede2027.com/
+- https://www.precede2027.com/welcome.html
+- https://www.precede2027.com/call-for-papers.html
+- https://www.precede2027.com/image/eb1edba7c2ac49e28b4f541fcc148dc9.pdf
+- https://www.precede2027.com/paper-submission.html
+- https://www.precede2027.com/committee.html
+- https://portal.core.edu.au/conf-ranks/?search=PRECEDE&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Extended dates come from the official flyer; the full paper page still shows the earlier notification date of 2027-01-31
+- Registration fees not published yet as of 2026-12-23

@@ -1,0 +1,71 @@
+id: lfa
+name: LFA
+full_name: Rencontres francophones sur la Logique Floue et ses Applications
+type: conference
+tier: domestic
+areas: [ai, data]
+region: europe
+language: mixed
+frequency: annual
+organizer: French-speaking fuzzy logic community; hosted in 2026 by LEMMA, Universite Paris-Pantheon-Assas
+organizer_country: [europe]
+proceedings: HAL (open access volume with ISBN and DOI)
+archival: true
+indexing: [DBLP]
+rank:
+  core: Unranked
+fee: 280 EUR regular, 250 EUR EUSFLAT member, 150 EUR student (2026, early registration)
+typical:
+  deadline_months: [5, 6]
+  conference_months: [10, 11]
+links:
+  website: https://lfa2026.sciencesconf.org/
+  dblp: https://dblp.org/db/conf/lfa/lfa2026.html
+notes:
+- Yearly meeting of the French-speaking fuzzy logic community, held under the LFA name since 1995, almost always in France
+- Topics include fuzzy control, belief functions, preference handling, multicriteria decision, machine learning and explainability
+- Long papers up to 10 pages and short papers of 4 to 6 pages, in French or English
+- Work already submitted or published elsewhere can be presented but is not included in the proceedings
+- Best student paper award; supported by EUSFLAT
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-11-06
+  end: 2025-11-07
+  location: Clermont-Ferrand (Aubiere), France
+  url: https://lfa2025.sciencesconf.org/
+  deadlines:
+  - kind: submission
+    date: 2025-06-13
+  - kind: notification
+    date: 2025-07-21
+- year: 2026
+  start: 2026-10-01
+  end: 2026-10-02
+  location: Paris, France
+  url: https://lfa2026.sciencesconf.org/
+  deadlines:
+  - kind: submission
+    date: 2026-06-08
+    time: "23:55"
+    label: Extended from 2026-05-22
+  - kind: notification
+    date: 2026-07-16
+    label: Postponed from 2026-06-29
+  - kind: camera_ready
+    date: 2026-07-23
+    label: Extended from 2026-07-06
+sources:
+- https://lfa2026.sciencesconf.org/
+- https://lfa2026.sciencesconf.org/page/dates_importantes
+- https://lfa2026.sciencesconf.org/page/appel_communication
+- https://lfa2026.sciencesconf.org/page/actes
+- https://lfa2026.sciencesconf.org/page/comites
+- https://lfa2026.sciencesconf.org/page/inscription
+- https://lfa2025.sciencesconf.org/
+- https://portal.core.edu.au/conf-ranks/?search=LFA&by=all&source=ICORE2026
+unverified:
+- LFA 2027 dates and host not found
+- 'The 2025 final version date is inconsistent on the official page ("lundi 22 août 2025" was a Friday) and is left out'
+- Time zone of the 2026 submission deadline not stated
+last_verified: 2026-12-23

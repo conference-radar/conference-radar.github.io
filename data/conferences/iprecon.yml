@@ -1,0 +1,58 @@
+id: iprecon
+name: IPRECON
+full_name: IEEE International Power and Renewable Energy Conference
+type: conference
+tier: minor
+areas: [communications, general]
+region: south-asia
+language: english
+frequency: irregular
+organizer: IEEE Student Branch, College of Engineering Karunagappally (technical co-sponsors IEEE Industry Applications Society and IEEE Power & Energy Society)
+organizer_country: [india]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2]
+  conference_months: [9, 12]
+links:
+  website: https://iprecon.org/
+notes:
+- Power systems and renewable energy conference run by the IEEE student branch of a government engineering college in Kerala
+- 4th edition in 2026; earlier ones include 2021 and 2022, then a gap until 2026
+- Held in the Kollam district of Kerala, hybrid format in 2026
+- Papers up to 6 pages, double-blind review
+- Presented papers are in IEEE Xplore
+- About 20% of the presented papers are eligible for further review in IEEE IAS periodicals
+- Very long review cycle in 2026 (submission in February, notification at the end of June)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 4th edition
+  start: 2026-09-04
+  end: 2026-09-06
+  location: Karunagappally, Kerala, India
+  url: https://iprecon.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-02-15
+  - kind: notification
+    date: 2026-06-30
+  - kind: camera_ready
+    date: 2026-08-18
+    tz: IST
+sources:
+- https://iprecon.org/
+- https://iprecon.org/important-dates.html
+- https://iprecon.org/cfp.html
+- https://iprecon.org/submissions.html
+- https://iprecon.org/about-iprecon.html
+- https://iprecon.org/organizers.html
+- https://api.crossref.org/works?query.container-title=International+Power+and+Renewable+Energy+Conference+IPRECON
+- https://portal.core.edu.au/conf-ranks/?search=IPRECON&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Date of the next edition not announced when checked
+- Whether the 2026 submission deadline was extended before 2026-02-15

@@ -1,0 +1,71 @@
+id: continuumri
+name: ContinuumRI
+full_name: Workshop on Research Infrastructures for Experimenting across the HPC-Cloud-Edge Continuum
+type: workshop
+tier: minor
+areas: [systems, networking]
+region: worldwide
+language: english
+frequency: annual
+organizer: Workshop chairs (Universidad Industrial de Santander and Inria, Lawrence Berkeley National Laboratory, UFRGS, Argonne National Laboratory, Barcelona Supercomputing Center); co-located with IEEE CCGrid
+organizer_country: [europe, usa, other]
+proceedings: IEEE Xplore (CCGrid Workshops proceedings, CCGridW)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2]
+  conference_months: [5]
+links:
+  website: https://sites.google.com/view/continuumri/home
+notes:
+- Half-day workshop held with IEEE CCGrid on testbeds and research infrastructures such as Chameleon, SLICES, FABRIC and PAWR
+- Topics include reproducible experiments, testbed federation, telemetry, artifact sharing and hybrid HPC and quantum testbeds
+- Full papers up to 8 pages, short and work-in-progress papers up to 4 to 5 pages, IEEE two-column format, via EasyChair
+- In cooperation with ACM SIGHPC Computing Continuum in 2027
+- Small workshop; 5 accepted papers in 2025
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st edition, with CCGrid 2025
+  start: 2025-05-19
+  end: 2025-05-19
+  location: Tromso, Norway (with IEEE CCGrid 2025)
+  url: https://sites.google.com/view/continuumri2025
+  deadlines:
+  - kind: submission
+    date: 2025-02-19
+    tz: AoE
+    label: Extended from February 14
+  - kind: notification
+    date: 2025-03-03
+  - kind: camera_ready
+    date: 2025-03-14
+- year: 2027
+  label: 3rd edition, with CCGrid 2027
+  start: 2027-05-24
+  end: 2027-05-27
+  location: Dallas-Fort Worth, Texas, USA (with IEEE CCGrid 2027)
+  url: https://sites.google.com/view/continuumri/home
+  status: tentative
+  deadlines:
+  - kind: submission
+    date: 2027-02-15
+    tz: AoE
+  - kind: notification
+    date: 2027-03-15
+  - kind: camera_ready
+    date: 2027-03-29
+sources:
+- https://sites.google.com/view/continuumri/home
+- https://sites.google.com/view/continuumri/call-for-papers
+- https://sites.google.com/view/continuumri/previous-editions
+- https://sites.google.com/view/continuumri2025
+- https://sites.google.com/view/continuumri2025/call-for-papers
+- https://hpcclab.org/?page_id=1961
+- https://portal.core.edu.au/conf-ranks/?search=ContinuumRI&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 call for papers page labels its dates as tentative
+- Exact workshop day in 2027 not announced; the dates shown are those of CCGrid 2027
+- Details of the 2026 edition could not be opened (its page asks for a sign-in)

@@ -1,0 +1,69 @@
+id: intelec
+name: INTELEC
+full_name: IEEE International Telecommunications Energy Conference
+type: conference
+tier: minor
+areas: [communications]
+region: worldwide
+language: english
+frequency: annual
+organizer: IEEE Power Electronics Society (PELS)
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+fee: JPY 110,000 IEEE member, JPY 130,000 non-member, JPY 45,000 IEEE student member, early bird (2027)
+typical:
+  deadline_months: [2, 10]
+  conference_months: [4, 9, 10]
+links:
+  website: https://intelec2027.org/
+notes:
+- IEEE PELS conference on power systems for telecom networks and data centers; 44th edition in 2027
+- Topics include power converters, data center power, energy storage, semiconductors and resilient infrastructure
+- Rotates worldwide (Bengaluru 2024, Houston 2025, Nuremberg 2026, Fukuoka 2027)
+- The month changes from year to year (August 2024, October 2025, September 2026, April 2027)
+- Regular papers start as a 2 to 5 page digest with blind peer review (2027)
+- A separate commercial paper stream is not peer reviewed and does not go to IEEE Xplore
+- Some editions used the name International Communications Energy Conference (2024 and 2025)
+editions:
+- year: 2026
+  start: 2026-09-20
+  end: 2026-09-23
+  location: Nuremberg, Germany
+  url: https://www.intelec2026.org/
+  deadlines:
+  - kind: abstract
+    date: 2026-02-28
+  - kind: submission
+    date: 2026-08-21
+    label: Full papers
+- year: 2027
+  start: 2027-04-18
+  end: 2027-04-21
+  location: Fukuoka, Japan
+  url: https://intelec2027.org/
+  deadlines:
+  - kind: other
+    date: 2026-09-25
+    label: Special session proposals (extended from 2026-09-11)
+  - kind: submission
+    date: 2026-10-25
+    label: Digests (extended from 2026-10-11)
+  - kind: notification
+    date: 2026-12-20
+  - kind: camera_ready
+    date: 2027-01-20
+    label: Final manuscript and author registration
+sources:
+- https://intelec2027.org/
+- https://intelec2027.org/registration/
+- https://www.intelec2026.org/
+- https://www.vde.com/resource/blob/2453990/8c1565027fab4b28647c6a7b4b56595d/call-for-papers-data.pdf
+- https://api.crossref.org/works?query.container-title=Telecommunications+Energy+Conference+INTELEC&filter=prefix:10.1109,from-pub-date:2021&rows=300&select=container-title,event,DOI
+- https://portal.core.edu.au/conf-ranks/?search=INTELEC&by=all&source=ICORE2026
+unverified:
+- Deadline times and time zones are not stated
+- The 2026 site called its dates preliminary
+last_verified: 2026-12-23

@@ -1,0 +1,61 @@
+id: cbeb
+name: CBEB
+full_name: Congresso Brasileiro de Engenharia Biomédica (Brazilian Congress on Biomedical Engineering)
+name_local: Congresso Brasileiro de Engenharia Biomédica
+type: conference
+tier: domestic
+areas: [general]
+region: latin-america
+language: mixed
+frequency: biennial
+organizer: SBEB (Sociedade Brasileira de Engenharia Biomédica)
+organizer_country: [other]
+proceedings: IEEE Xplore (selected English papers); SBEB proceedings on Zenodo (Portuguese papers, extended abstracts and other
+  English papers)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [9, 10]
+links:
+  website: https://sbeb.org.br/cbeb2026/
+notes:
+- Main Brazilian conference on biomedical engineering, held since 1973 and every even year since 1992; 30th edition in 2026
+- English papers of 4 to 8 pages that pass peer review with merit go to the IEEE proceedings; the rest go to the SBEB proceedings
+- Extended abstracts of 2 to 4 pages are also accepted; all submissions use the IEEE template
+- Topics include biomedical signal and image processing, neuroengineering, medical robotics and health informatics
+- 'Moves between Brazilian cities: Ribeirao Preto 2024, Fortaleza 2026; remote in 2020 and 2022'
+- Only approved and presented papers are included in the proceedings
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: XXX CBEB
+  start: 2026-09-28
+  end: 2026-10-02
+  location: Hotel Praia Centro, Fortaleza, Brazil
+  url: https://sbeb.org.br/cbeb2026/
+  deadlines:
+  - kind: submission
+    date: 2026-07-30
+    label: Extended from 2026-07-15
+  - kind: notification
+    date: 2026-08-22
+    label: Moved from 2026-08-07
+  - kind: camera_ready
+    date: 2026-09-14
+    label: Moved from 2026-08-30
+sources:
+- https://sbeb.org.br/cbeb2026/
+- https://sbeb.org.br/cbeb2026/datas-importantes/
+- https://sbeb.org.br/cbeb2026/submissoes/
+- https://sbeb.org.br/cbeb2026/historico-do-cbeb/
+- https://sbeb.org.br/anais-cbeb
+- https://zenodo.org/communities/cbeb2026papers
+- https://sbeb.org.br/cbeb-2028/
+- https://portal.core.edu.au/conf-ranks/?search=CBEB&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- CBEB 2028 dates and city; the official page only names the coordinators
+- Whether the 2026 IEEE proceedings are already online in IEEE Xplore
+- Deadline time zone not stated

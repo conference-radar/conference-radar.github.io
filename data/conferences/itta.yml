@@ -1,0 +1,69 @@
+id: itta
+name: ITTA
+full_name: International Conference on Information Technologies and Their Applications
+type: conference
+tier: minor
+areas: [general, ai, security]
+region: europe
+language: english
+frequency: biennial
+organizer: Azerbaijan University of Architecture and Construction and the Ministry of Science and Education of Azerbaijan, with partner institutes
+organizer_country: [other]
+proceedings: Springer CCIS
+archival: true
+rank:
+  core: Unranked
+acceptance_rate: 37% (2026, 80 full and 9 short papers of 240)
+fee: 150 EUR (2026, foreign speakers in person); online participation free for foreign participants
+typical:
+  deadline_months: [2, 3]
+  conference_months: [4]
+links:
+  website: https://itta.cyber.az/
+notes:
+- Held in Baku, Azerbaijan, in 2024 and 2026; co-organizers include institutes from the USA, Poland, Türkiye, Ukraine, Kazakhstan and Greece
+- Two-volume proceedings in Springer Communications in Computer and Information Science (CCIS)
+- Topics are ICT and AI in control and decision systems, pattern recognition, modeling, and cybersecurity
+- Papers are 12 to 15 pages in Springer format, reviewed by three reviewers
+- Foreign participants can join online; authors from Azerbaijan must attend in person
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 2nd ITTA
+  start: 2024-04-23
+  end: 2024-04-25
+  location: Baku, Azerbaijan
+  url: https://itta.cyber.az/2024
+  deadlines:
+  - kind: abstract
+    date: 2024-02-15
+  - kind: submission
+    date: 2024-02-20
+    label: Full papers
+  - kind: notification
+    date: 2024-03-10
+- year: 2026
+  label: 3rd ITTA
+  start: 2026-04-22
+  end: 2026-04-24
+  location: Baku, Azerbaijan
+  url: https://itta.cyber.az/2026
+  deadlines:
+  - kind: abstract
+    date: 2026-03-05
+  - kind: submission
+    date: 2026-03-10
+    label: Full papers
+  - kind: notification
+    date: 2026-03-25
+sources:
+- https://itta.cyber.az/
+- https://itta.cyber.az/2024
+- https://itta.cyber.az/2026/topics.html
+- https://link.springer.com/book/9783032339171
+- https://portal.core.edu.au/conf-ranks/?search=ITTA&by=all&source=ICORE2026
+unverified:
+- Date and place of the first edition not found; the biennial rhythm is taken from the 2024 and 2026 editions
+- Deadline time and time zone not stated
+- CCF 2026 list not checked directly (ccf.org.cn blocks automated access); no CCF rank recorded
+last_verified: 2026-12-23

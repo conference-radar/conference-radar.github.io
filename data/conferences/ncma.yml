@@ -1,0 +1,70 @@
+id: ncma
+name: NCMA
+full_name: International Workshop on Non-Classical Models of Automata and Applications
+type: workshop
+tier: minor
+areas: [general]
+region: europe
+language: english
+frequency: annual
+organizer: NCMA Steering Committee (chaired from the University of Potsdam), with a local host institution
+organizer_country: [europe]
+proceedings: EPTCS
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4, 5]
+  conference_months: [6, 7]
+links:
+  website: https://dlt-ncma-2026.sciencesconf.org/page/about_ncma?lang=en
+notes:
+- Workshop series on unusual models of automata and grammars, theory and applications, running since 2009 (no editions in 2020 and 2021)
+- Usually held in Europe; Loughborough 2025 (with DCFS), Rouen 2026 (with DLT)
+- Full papers up to 16 pages, reviewed by at least three referees; short papers up to 8 pages, reviewed by at least two
+- Full papers are open access in EPTCS (2026 is volume 446); 2026 short papers are on HAL
+- Also takes informal presentations of recent or ongoing work
+- Extended versions of selected 2026 full papers invited to a special issue of Acta Informatica
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 15th NCMA
+  start: 2025-07-21
+  end: 2025-07-22
+  location: Loughborough, UK (with DCFS 2025)
+  url: https://www.lboro.ac.uk/departments/compsci/events/ncma-2025/
+  deadlines:
+  - kind: submission
+    date: 2025-05-23
+    label: Extended from 2025-05-02
+  - kind: notification
+    date: 2025-06-23
+  - kind: camera_ready
+    date: 2025-07-06
+- year: 2026
+  label: 16th NCMA
+  start: 2026-06-29
+  end: 2026-06-30
+  location: Rouen, France (with DLT 2026)
+  url: https://dlt-ncma-2026.sciencesconf.org/page/ncma_cfp?lang=en
+  deadlines:
+  - kind: submission
+    date: 2026-04-20
+    label: Extended from 2026-04-06
+  - kind: notification
+    date: 2026-05-18
+  - kind: camera_ready
+    date: 2026-06-08
+sources:
+- https://dlt-ncma-2026.sciencesconf.org/page/ncma_cfp?lang=en
+- https://dlt-ncma-2026.sciencesconf.org/page/about_ncma?lang=en
+- https://dlt-ncma-2026.sciencesconf.org/page/ncma_committees?lang=en
+- https://dlt-ncma-2026.sciencesconf.org/page/proceedings?lang=en
+- https://cgi.cse.unsw.edu.au/~eptcs/content.cgi?NCMA2026
+- https://www.lboro.ac.uk/departments/compsci/events/ncma-2025/
+- https://easychair.org/cfp/ncma-2025
+- https://portal.core.edu.au/conf-ranks/?search=NCMA&by=all&source=ICORE2026
+unverified:
+- NCMA 2027 not announced as of 2026-12-23
+- The series site at the University of Potsdam could not be reached
+last_verified: 2026-12-23

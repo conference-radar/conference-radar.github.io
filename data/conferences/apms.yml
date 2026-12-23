@@ -1,0 +1,93 @@
+id: apms
+name: APMS
+full_name: International Conference on Advances in Production Management Systems
+type: conference
+tier: minor
+areas: [systems, general]
+region: worldwide
+language: english
+frequency: annual
+organizer: IFIP Working Group 5.7; 2027 organized by Heriot-Watt University with the University of Strathclyde
+organizer_country: [international]
+proceedings: Springer IFIP AICT
+archival: true
+indexing: [Scopus, Web of Science]
+typical:
+  deadline_months: [3, 4]
+  conference_months: [9]
+links:
+  website: https://www.apms-conference.org/
+notes:
+- Official conference of IFIP WG 5.7 on production management; covers smart manufacturing, digital twins, AI in manufacturing, supply networks and human-centric production
+- Yearly since 2005 (every three years before that)
+- Mostly in Europe with some editions in Asia; recent and next venues are Gyeongju 2022, Trondheim 2023, Chemnitz/Zwickau 2024, Kamakura 2025, Bergamo 2026 and Edinburgh 2027
+- Full papers of 12 to 15 pages in the Springer format; two review rounds with a revised version in between
+- Selected papers are invited to submit extended versions to journals
+- Includes a doctoral workshop for PhD research proposals and many special sessions
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-09-13
+  end: 2026-09-17
+  location: Bergamo, Italy
+  url: https://www.apms-conference.org/past-conferences/apms-2026/
+  deadlines:
+  - kind: submission
+    date: 2026-04-10
+    time: "23:59"
+    tz: CET
+    label: Full papers (extended from 2026-03-28)
+  - kind: notification
+    date: 2026-05-08
+    tz: CET
+    label: Round 1 (postponed from 2026-04-30)
+  - kind: other
+    date: 2026-05-24
+    tz: CET
+    label: Revised papers
+  - kind: notification
+    date: 2026-06-05
+    tz: CET
+    label: Final
+  - kind: camera_ready
+    date: 2026-06-14
+    tz: CET
+- year: 2027
+  start: 2027-09-05
+  end: 2027-09-09
+  location: Edinburgh, United Kingdom
+  url: https://www.apms-conference.org/
+  deadlines:
+  - kind: other
+    date: 2027-02-19
+    label: Special session proposals
+  - kind: submission
+    date: 2027-03-19
+    label: Full papers
+  - kind: notification
+    date: 2027-04-16
+    label: Round 1
+  - kind: other
+    date: 2027-05-14
+    label: Revised papers
+  - kind: notification
+    date: 2027-05-28
+    label: Final
+  - kind: camera_ready
+    date: 2027-06-04
+  - kind: other
+    date: 2027-06-11
+    label: PhD research proposals
+sources:
+- https://www.apms-conference.org/
+- https://www.apms-conference.org/apms-2027/submission/
+- https://www.apms-conference.org/apms-2027/proceedings/
+- https://www.apms-conference.org/apms-2027/committees/
+- https://www.apms-conference.org/past-conferences/
+- https://www.apms-conference.org/past-conferences/apms-2026/
+- https://portal.core.edu.au/conf-ranks/?search=APMS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 home page calls the Springer IFIP AICT publication planned, while the submission page states it as fixed
+- 2027 deadline time zone not stated
+- Acceptance rate not published

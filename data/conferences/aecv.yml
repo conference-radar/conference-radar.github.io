@@ -1,0 +1,77 @@
+id: aecv
+name: AECV
+full_name: Workshop on Advances in Event-based Computer Vision
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: japan
+language: english
+organizer: Workshop organizers from Keio University, Kyoto University and Kyoto Institute of Technology; supported by IEICE-PRMU and IPSJ-CVIM
+organizer_country: [japan]
+proceedings: Springer LNCS (ACCV 2026 Workshop Proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [9]
+  conference_months: [12]
+links:
+  website: https://hs-keio.github.io/aecv2026/
+notes:
+- Workshop on event cameras (neuromorphic sensors), from tracking and 3D reconstruction to spiking neural networks and sensor fusion
+- First edition in 2026, a half-day in-person workshop at ACCV 2026 in Osaka; first event-based vision workshop at ACCV
+- "Three tracks: full papers, papers not accepted at the ACCV main conference (sent with their reviews), and co-review with IEICE Transactions"
+- Track 1 and 2 papers follow the ACCV author guidelines with double-blind review on OpenReview and appear in the ACCV workshop proceedings
+- Track 3 papers go through the IEICE Transactions review and are not in the ACCV proceedings; IEICE publication charges apply
+- Small workshop, 8 papers and 3 keynotes in 2026
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-12-15
+  end: 2026-12-15
+  location: Osaka, Japan (with ACCV 2026)
+  url: https://hs-keio.github.io/aecv2026/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-09-15
+    time: "23:59"
+    tz: JST
+    label: Track 3 (IEICE Transactions co-review)
+  - kind: submission
+    date: 2026-09-19
+    time: "23:59"
+    tz: JST
+    label: Track 1 (full papers)
+  - kind: submission
+    date: 2026-09-30
+    time: "23:59"
+    tz: JST
+    label: Track 2 (from the ACCV main conference)
+  - kind: notification
+    date: 2026-10-15
+    time: "23:59"
+    tz: JST
+    label: Tracks 1 and 2
+  - kind: camera_ready
+    date: 2026-10-27
+    time: "23:59"
+    tz: JST
+    label: Tracks 1 and 2
+  - kind: notification
+    date: 2026-11-20
+    time: "23:59"
+    tz: JST
+    label: Track 3
+  - kind: camera_ready
+    date: 2026-12-10
+    time: "23:59"
+    tz: JST
+    label: Track 3
+sources:
+- https://hs-keio.github.io/aecv2026/
+- https://accv2026.org/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=AECV&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Whether a further edition is planned is not announced

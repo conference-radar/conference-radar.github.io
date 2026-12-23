@@ -1,0 +1,66 @@
+id: cfm
+name: IEEE CFM
+full_name: IEEE Workshop on Coding for Machines
+type: workshop
+tier: minor
+areas: [vision, ai, communications]
+region: worldwide
+language: english
+frequency: annual
+organizer: Workshop organizers from universities and InterDigital, as a satellite workshop of IEEE ICIP (IEEE Signal Processing Society)
+organizer_country: [international]
+proceedings: IEEE Xplore (ICIP Satellite Workshop Proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4, 5, 6]
+  conference_months: [7, 9]
+links:
+  website: https://www.ieeecfm.org/
+notes:
+- Workshop on compressing images, video, features and 3D data for machine analysis instead of human viewing
+- Held with IEEE ICME in 2023 (Brisbane) and 2024 (Niagara Falls), then with IEEE ICIP in 2025 (Anchorage) and 2026 (Tampere)
+- The 2026 edition was joint with the Visual Coding for Intelligence workshop
+- Double-blind review; up to 5 pages plus an optional 6th page for references, in the ICIP format
+- Accepted papers of ICIP 2026 satellite workshops are included in IEEE Xplore
+- Paper deadline was extended by one week in both 2025 and 2026
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-09-14
+  end: 2025-09-14
+  location: Anchorage, USA (with IEEE ICIP 2025)
+  url: https://www.ieeecfm.org/home/2025
+  deadlines:
+  - kind: submission
+    date: 2025-06-04
+    label: Extended from 2025-05-28
+  - kind: notification
+    date: 2025-07-02
+  - kind: camera_ready
+    date: 2025-07-09
+- year: 2026
+  start: 2026-09-17
+  end: 2026-09-17
+  location: Tampere, Finland (with IEEE ICIP 2026)
+  url: https://www.ieeecfm.org/
+  deadlines:
+  - kind: submission
+    date: 2026-05-20
+    label: Extended from 2026-05-13
+  - kind: notification
+    date: 2026-06-24
+  - kind: camera_ready
+    date: 2026-07-08
+sources:
+- https://www.ieeecfm.org/
+- https://www.ieeecfm.org/home/2025
+- https://www.ieeecfm.org/home/2024
+- https://www.ieeecfm.org/home/2023
+- https://2026.ieeeicip.org/satellite-workshops/
+- https://portal.core.edu.au/conf-ranks/?search=CFM&by=all&source=ICORE2026
+unverified:
+- No 2027 edition or host conference announced as of 2026-12-23; ICIP 2027 is in late November, so the usual months may shift
+- Deadline time zone not stated
+last_verified: 2026-12-23

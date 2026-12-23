@@ -1,0 +1,64 @@
+id: ieee-biosensors
+name: IEEE BioSensors
+full_name: IEEE BioSensors Conference
+type: conference
+tier: minor
+areas: [communications]
+region: worldwide
+language: english
+frequency: annual
+organizer: IEEE Sensors Council
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2]
+  conference_months: [7, 8]
+links:
+  website: https://ieee-biosensors.org/2027
+notes:
+- IEEE Sensors Council conference on biosensors and biosensing systems, held every year since 2023
+- Sister event of IEEE SENSORS, IEEE FLEPS and IEEE INERTIAL
+- Past editions in London 2023, Cambridge (UK) 2024, San Diego 2025 and Bangkok 2026; Prague in 2027
+- "Submission options: A, 3-page paper plus 1 page of references for the proceedings; B, 4-page paper to IEEE Sensors Letters; C, short abstract"
+- Short abstracts (option C) are mostly posters and are not in IEEE Xplore
+- EE sensors venue outside the usual CS rankings, not listed in ICORE2026
+editions:
+- year: 2026
+  label: 4th edition
+  start: 2026-08-02
+  end: 2026-08-04
+  location: Bangkok, Thailand
+  url: https://ieee-biosensors.org/2026
+- year: 2027
+  label: 5th edition
+  start: 2027-07-25
+  end: 2027-07-27
+  location: Prague, Czech Republic
+  url: https://ieee-biosensors.org/2027
+  deadlines:
+  - kind: submission
+    date: 2027-02-06
+    label: Option B (IEEE Sensors Letters)
+  - kind: submission
+    date: 2027-02-28
+    label: Option A (standard paper)
+  - kind: notification
+    date: 2027-04-15
+    label: All options
+  - kind: camera_ready
+    date: 2027-05-01
+    label: Option A final paper and author registration
+sources:
+- https://ieee-biosensors.org/2027
+- https://ieee-biosensors.org/2027/authors/call-for-papers
+- https://ieee-biosensors.org/2027/about/history
+- https://ieee-biosensors.org/2026
+- https://portal.core.edu.au/conf-ranks/?search=BioSensors&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadline times and time zones not stated
+- No deadline is listed for option C (short abstract)
+- 2026 submission deadlines not found

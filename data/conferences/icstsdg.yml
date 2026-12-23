@@ -1,0 +1,60 @@
+id: icstsdg
+name: ICSTSDG
+full_name: International Conference on Smart Technologies for Sustainable Development Goals
+type: conference
+tier: minor
+areas: [general, ai]
+region: south-asia
+language: english
+organizer: S.A. Engineering College, Chennai, with IEEE Madras Section and its Computer Society and Professional Communication Society chapters
+organizer_country: [india]
+proceedings: IEEE Xplore (earlier editions; 2027 inclusion not guaranteed)
+archival: true
+rank:
+  core: Unranked
+fee: 8500 to 10500 INR (2027, students and research scholars); 250 to 325 USD (foreign delegates)
+typical:
+  deadline_months: [5]
+  conference_months: [8, 11]
+links:
+  website: https://www.saec.ac.in/ieeeicstsdg2027/
+notes:
+- Broad engineering and computing conference (machine learning, IoT, cloud and edge computing, robotics, renewable energy) tied to the UN Sustainable Development Goals
+- Held in Chennai; earlier editions in November 2024 and August 2026
+- Papers of the earlier editions are on IEEE Xplore; the 2027 site says inclusion in IEEE Xplore is not guaranteed
+- Papers up to 8 pages in IEEE format, submitted through Microsoft CMT
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 2nd edition
+  start: 2026-08-19
+  end: 2026-08-21
+  location: Chennai, India
+- year: 2027
+  label: 3rd edition
+  start: 2027-08-04
+  end: 2027-08-06
+  location: S.A. Engineering College, Chennai, India
+  url: https://www.saec.ac.in/ieeeicstsdg2027/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-05-04
+    label: Full papers
+  - kind: notification
+    date: 2027-06-04
+  - kind: camera_ready
+    date: 2027-07-04
+    label: With early-bird registration
+  - kind: camera_ready
+    date: 2027-07-14
+    label: With standard registration
+sources:
+- https://www.saec.ac.in/ieeeicstsdg2027/
+- https://api.crossref.org/works?query.container-title=2024+International+Conference+on+Smart+Technologies+for+Sustainable+Development+Goals&filter=type:proceedings-article&rows=5
+- https://api.crossref.org/works?query.container-title=2026+2nd+International+Conference+on+Smart+Technologies+for+Sustainable+Development+Goals&filter=type:proceedings-article&rows=5
+- https://portal.core.edu.au/conf-ranks/?search=ICSTSDG&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Publication of the 2027 papers in IEEE Xplore is not guaranteed by the organizers
+- Dates of the 2024 and 2026 editions come from the IEEE proceedings metadata, not from the conference site

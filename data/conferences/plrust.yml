@@ -1,0 +1,45 @@
+id: plrust
+name: PLRust
+full_name: Workshop on Programming Language Exploration into Rust
+type: workshop
+tier: minor
+areas: [software, systems]
+region: worldwide
+language: english
+organizer: Co-located with the ‹Programming› conference; organizers from Kyoto University, MPI-SWS and Imperial College London
+organizer_country: [japan, europe]
+proceedings: None (non-archival, accepted abstracts posted on the website)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [12]
+  conference_months: [3]
+links:
+  website: https://2027.programmingconference.org/home/plrust-2027
+notes:
+- Workshop on programming language research around Rust, such as ownership types, borrow checking, formal methods, translation and tooling
+- 1st edition in 2027, held with the ‹Programming› conference
+- Talk proposals are extended abstracts of up to 3 pages without references (ACM sigconf format)
+- Accepted proposals are posted on the website but not officially published; work already published elsewhere is welcome
+- Single-blind review by the program committee
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: 1st edition
+  start: 2027-03-15
+  end: 2027-03-15
+  location: Kyoto University, Kyoto, Japan
+  url: https://2027.programmingconference.org/home/plrust-2027
+  deadlines:
+  - kind: submission
+    date: 2026-12-14
+    tz: AoE
+    label: Talk proposals
+  - kind: notification
+    date: 2027-01-15
+    tz: AoE
+sources:
+- https://2027.programmingconference.org/home/plrust-2027
+- https://portal.core.edu.au/conf-ranks/?search=PLRust&by=all&source=ICORE2026
+last_verified: 2026-12-23

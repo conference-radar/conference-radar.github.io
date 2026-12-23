@@ -1,0 +1,54 @@
+id: lmda-isbi
+name: LMDA
+full_name: Workshop on Longitudinal Medical Data Analysis
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: worldwide
+language: english
+organizer: Organizers from HES-SO Valais-Wallis, CHUV and EPFL, at IEEE ISBI
+organizer_country: [europe]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [5]
+links:
+  website: https://medgift.github.io/longitudinal-medical-data-isbi/
+notes:
+- Workshop at IEEE ISBI 2027 on AI for medical images and data that follow patients over time
+- Accepted papers are published in IEEE Xplore
+- Papers up to 4 pages including references in the IEEE ISBI format
+- Single-blind review on OpenReview; the submission portal opens on January 8, 2027
+- The paper deadline is set by ISBI for all its workshops, with no extensions
+- At least one author must register for ISBI 2027 and present in person
+- Not listed in CORE ICORE2026
+editions:
+- year: 2027
+  label: With ISBI 2027
+  start: 2027-05-25
+  end: 2027-05-25
+  location: Lausanne, Switzerland (IEEE ISBI 2027)
+  url: https://medgift.github.io/longitudinal-medical-data-isbi/
+  status: tentative
+  deadlines:
+  - kind: submission
+    date: 2027-01-26
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-02-23
+  - kind: camera_ready
+    date: 2027-03-09
+    time: "23:59"
+    tz: AoE
+sources:
+- https://medgift.github.io/longitudinal-medical-data-isbi/
+- https://biomedicalimaging.org/2027/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=LMDA&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The workshop page marks May 25, 2027 as to be confirmed, while the ISBI 2027 workshops page gives May 25 for all workshops
+- No earlier edition is mentioned

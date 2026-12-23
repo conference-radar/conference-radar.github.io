@@ -1,0 +1,68 @@
+id: isabelle-workshop
+name: Isabelle Workshop
+full_name: Isabelle Workshop
+type: workshop
+tier: minor
+areas: [software, ai]
+region: worldwide
+language: english
+frequency: biennial
+organizer: Isabelle community (2026 chairs Jasmin Blanchette, Dmitriy Traytel and Makarius Wenzel)
+organizer_country: [europe]
+proceedings: Workshop website (informal, no formal proceedings)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4, 5, 6]
+  conference_months: [7, 8, 9]
+links:
+  website: https://sketis.net/isabelle/isabelle-workshop-2026
+notes:
+- Informal meeting of users and developers of the Isabelle proof assistant, held every two years with the ITP or IJCAR conference
+- Papers or extended abstracts of 2 to 20 pages, including work in progress
+- Reviews are informal and mainly check that a paper is on topic
+- No formal proceedings; accepted papers and slides are posted on the workshop website
+- Oxford 2018, online 2020, Haifa 2022, Tbilisi 2024, Lisbon 2026
+- The 2026 edition took two full days for the 40th anniversary of Isabelle
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  start: 2024-09-14
+  end: 2024-09-14
+  location: Tbilisi, Georgia (with ITP 2024, hybrid)
+  url: https://sketis.net/isabelle/isabelle-workshop-2024
+  deadlines:
+  - kind: submission
+    date: 2024-06-16
+    tz: AoE
+  - kind: notification
+    date: 2024-07-02
+  - kind: camera_ready
+    date: 2024-08-11
+    tz: AoE
+- year: 2026
+  start: 2026-07-24
+  end: 2026-07-25
+  location: Lisbon, Portugal (FLoC 2026, with ITP 2026 and IJCAR 2026, hybrid)
+  url: https://sketis.net/isabelle/isabelle-workshop-2026
+  deadlines:
+  - kind: submission
+    date: 2026-05-09
+    tz: AoE
+  - kind: notification
+    date: 2026-06-01
+    tz: UTC
+  - kind: camera_ready
+    date: 2026-06-15
+    tz: AoE
+sources:
+- https://sketis.net/isabelle/isabelle-workshop-2026
+- https://sketis.net/isabelle/isabelle-workshop-2024
+- https://sketis.net/isabelle/isabelle-workshop-2022
+- https://sketis.net/isabelle/isabelle-workshop-2020
+- https://sketis.net/isabelle/isabelle-workshop-2018
+- https://portal.core.edu.au/conf-ranks/?search=Isabelle&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Next edition (expected 2028) not announced on the workshop pages

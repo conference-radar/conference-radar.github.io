@@ -1,0 +1,81 @@
+id: green-ai
+name: GREEN-AI
+full_name: "GREEN-AI: Workshop on Grounding Research on Energy- and resource-Efficient Networks for sustainable AI"
+type: workshop
+tier: minor
+areas: [ai, systems]
+region: europe
+language: english
+frequency: irregular
+organizer: Sapienza University of Rome, with Amazon (ECML PKDD edition) and ISTI-CNR (CIKM edition)
+organizer_country: [europe]
+proceedings: CEUR-WS (planned, subject to enough submissions)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6, 9]
+  conference_months: [9, 11]
+links:
+  website: https://sites.google.com/uniroma1.it/green-ai-workshop/
+notes:
+- Half-day workshop on energy-efficient algorithms, resource-aware AI systems, and sustainability metrics and benchmarks
+- Two editions in 2026, first at ECML PKDD in Naples, then at CIKM in Rome
+- Full papers up to 12 pages and short papers up to 6 pages without references, in the CEUR-WS template
+- The ECML PKDD edition also took non-archival extended abstracts of 2 to 4 pages
+- Double-blind review
+- In person only, no remote presentation
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: ECML PKDD 2026
+  start: 2026-09-07
+  end: 2026-09-07
+  location: Naples, Italy (ECML PKDD 2026)
+  url: https://sites.google.com/uniroma1.it/green-ai-workshop/editions/ecml-pkdd-2026
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-06-15
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-07-15
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-07-22
+    time: "23:59"
+    tz: AoE
+- year: 2026
+  label: CIKM 2026
+  start: 2026-11-08
+  end: 2026-11-08
+  location: Rome, Italy (CIKM 2026)
+  url: https://sites.google.com/uniroma1.it/green-ai-workshop/editions/cikm-2026
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-09-04
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-09-23
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-10-30
+    time: "23:59"
+    tz: AoE
+sources:
+- https://sites.google.com/uniroma1.it/green-ai-workshop/
+- https://sites.google.com/uniroma1.it/green-ai-workshop/editions/ecml-pkdd-2026
+- https://sites.google.com/uniroma1.it/green-ai-workshop/editions/ecml-pkdd-2026/call-for-papers
+- https://sites.google.com/uniroma1.it/green-ai-workshop/editions/cikm-2026
+- https://sites.google.com/uniroma1.it/green-ai-workshop/editions/cikm-2026/call-for-papers
+- https://cikm2026.diag.uniroma1.it/accepted-workshops/
+- https://portal.core.edu.au/conf-ranks/?search=GREEN-AI&by=all&source=ICORE2026
+unverified:
+- No CEUR-WS volume for the 2026 editions found on ceur-ws.org (checked 2026-12-23)
+- No 2027 edition announced
+last_verified: 2026-12-23

@@ -1,0 +1,66 @@
+id: iconica
+name: ICONICA
+full_name: International Conference on Next-Gen Intelligent Computing and Applications
+type: conference
+tier: minor
+areas: [ai, systems, data]
+region: south-asia
+language: english
+organizer: Department of Computer Science and Centre for Artificial Intelligence, CHRIST (Deemed to be University), Bengaluru
+organizer_country: [india]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+fee: INR 7000 to 8500 (Indian authors); USD 150 to 300 (international authors), plus GST (2027)
+typical:
+  deadline_months: [5]
+  conference_months: [8, 11]
+links:
+  website: https://iconica.christuniversity.in/
+notes:
+- Run by CHRIST (Deemed to be University) in Bengaluru, with technical co-sponsorship from the IEEE Bangalore Section and the IEEE Computational Intelligence Society
+- Technical University of Applied Sciences Wuerzburg-Schweinfurt (Germany) is the academic partner
+- Covers AI and machine learning, computational intelligence, big data, cloud and edge computing, IoT, trustworthy AI and healthcare
+- First edition in August 2026, second in November 2027
+- Proceedings of the 2026 edition are in IEEE Xplore
+- Double-blind review with the IEEE conference template; the 2026 edition asked for 4 to 6 pages
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition
+  start: 2026-08-28
+  end: 2026-08-29
+  location: Bengaluru, India
+  url: https://iconica.christuniversity.in/iconica-2026/
+- year: 2027
+  label: 2nd edition
+  start: 2027-11-25
+  end: 2027-11-26
+  location: Bengaluru, India
+  url: https://iconica.christuniversity.in/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-05-31
+    label: Full papers
+  - kind: notification
+    date: 2027-07-15
+  - kind: camera_ready
+    date: 2027-10-15
+sources:
+- https://iconica.christuniversity.in/
+- https://iconica.christuniversity.in/important-dates/
+- https://iconica.christuniversity.in/call-for-papers/
+- https://iconica.christuniversity.in/about/
+- https://iconica.christuniversity.in/registration/
+- https://iconica.christuniversity.in/submission-guidelines/
+- https://iconica.christuniversity.in/iconica-2026/
+- https://ieeexplore.ieee.org/xpl/conhome/11736170/proceeding
+- https://api.crossref.org/works?query.container-title=Next-Gen+Intelligent+Computing+and+Applications+ICONICA&filter=type:proceedings-article&rows=4
+- https://portal.core.edu.au/conf-ranks/?search=ICONICA&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 pages do not state explicitly that the 2027 papers go to IEEE Xplore; this is taken from the 2026 edition and the IEEE co-sponsorship
+- Dates of the 2026 edition come from the IEEE proceedings metadata
+- Page limit for 2027 not announced

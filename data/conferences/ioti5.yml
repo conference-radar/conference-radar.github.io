@@ -1,0 +1,61 @@
+id: ioti5
+name: IoTI5
+full_name: International Workshop on IoT Applications and Industry 5.0
+type: workshop
+tier: minor
+areas: [networking, systems, ai, security]
+region: worldwide
+language: english
+frequency: annual
+organizer: Workshop chairs from Democritus University of Thrace, University of Western Macedonia and Netcompany-Intrasoft, with DCOSS-IoT
+organizer_country: [europe]
+proceedings: IEEE Xplore (with DCOSS-IoT)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4]
+  conference_months: [6]
+links:
+  website: http://ioti5-2027.cs.duth.gr/
+notes:
+- Co-located workshop of IEEE DCOSS-IoT (8th edition in 2026, 9th in 2027)
+- Accepted papers are published in the DCOSS-IoT conference proceedings and submitted to IEEE Xplore
+- Industrial IoT, cyber-physical production systems, digital twins, IoT security, smart grids, farming and cities
+- IEEE two-column format, up to 8 pages including references plus up to 2 appendix pages at 100 USD per page
+- Registration goes through the main conference
+- Not listed in ICORE2026 (DCOSS itself is CORE B)
+editions:
+- year: 2026
+  label: 8th
+  start: 2026-06-22
+  end: 2026-06-24
+  location: Reykjavik, Iceland (with DCOSS-IoT 2026)
+  url: http://ioti5-2026.cs.duth.gr/
+  deadlines:
+  - kind: submission
+    date: 2026-04-27
+    label: Extended
+  - kind: notification
+    date: 2026-05-12
+    label: Extended
+  - kind: camera_ready
+    date: 2026-05-15
+    label: Extended
+- year: 2027
+  label: 9th
+  start: 2027-06-21
+  end: 2027-06-23
+  location: Montreal, Canada (with DCOSS-IoT 2027)
+  url: http://ioti5-2027.cs.duth.gr/
+sources:
+- http://ioti5-2027.cs.duth.gr/
+- http://ioti5-2026.cs.duth.gr/
+- http://ioti5-2026.cs.duth.gr/forauthors
+- https://dcoss.org/workshops/
+- https://dcoss.org/dcoss2026/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=IoTI5&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2027 deadlines are still marked TBA on the workshop site
+- Exact workshop day not stated; the dates are those of the whole DCOSS-IoT conference

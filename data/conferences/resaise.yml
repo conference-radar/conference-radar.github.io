@@ -1,0 +1,76 @@
+id: resaise
+name: ReSAISE
+full_name: IEEE International Workshop on Reliable and Secure AI for Software Engineering
+type: workshop
+tier: minor
+areas: [software, ai, security]
+region: worldwide
+language: english
+frequency: annual
+organizer: Chairs from University of Naples Federico II and KTH; co-located with IEEE ISSRE
+organizer_country: [europe]
+proceedings: IEEE Xplore (ISSRE supplemental proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7, 8]
+  conference_months: [10]
+links:
+  website: https://resaise.github.io/2026/
+notes:
+- Workshop of IEEE ISSRE (International Symposium on Software Reliability Engineering); 4th edition in 2026
+- Topics include LLM-based code generation, vulnerability detection, testing, AI coding assistants and multi-agent software engineering systems
+- Research papers up to 8 pages; short, dataset, tool and position papers up to 4 pages, all including references
+- Single-blind review; accepted papers must be presented in person
+- 2025 papers went into the ISSRE supplemental proceedings (IEEE Computer Society, IEEE Xplore)
+- Workshop not listed in ICORE2026
+editions:
+- year: 2025
+  label: 3rd edition
+  start: 2025-10-21
+  end: 2025-10-21
+  location: São Paulo, Brazil
+  url: https://resaise.github.io/2025/
+  deadlines:
+  - kind: submission
+    date: 2025-08-04
+    tz: AoE
+    label: Extended from 2025-07-21
+  - kind: notification
+    date: 2025-08-22
+    tz: AoE
+  - kind: camera_ready
+    date: 2025-08-29
+    tz: AoE
+- year: 2026
+  label: 4th edition
+  start: 2026-10-20
+  end: 2026-10-20
+  location: Limassol, Cyprus
+  url: https://resaise.github.io/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-07-27
+    tz: AoE
+    label: Extended from 2026-07-20
+  - kind: notification
+    date: 2026-08-10
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-08-17
+    tz: AoE
+sources:
+- https://resaise.github.io/2026/
+- https://resaise.github.io/2026/html/papers.html
+- https://resaise.github.io/2026/html/committee.html
+- https://cyprusconferences.org/issre2026/program/
+- https://cyprusconferences.org/issre2026/call-for-workshops-papers/
+- https://resaise.github.io/2025/
+- https://resaise.github.io/2025/html/papers.html
+- https://resaise.github.io/2025/html/program.html
+- https://portal.core.edu.au/conf-ranks/?search=ReSAISE&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2026 call only says that publication follows the ISSRE 2026 workshop instructions; IEEE Xplore is based on the earlier editions
+- 2027 edition not yet announced

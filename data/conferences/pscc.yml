@@ -1,0 +1,70 @@
+id: pscc
+name: PSCC
+full_name: Power Systems Computation Conference
+type: conference
+tier: minor
+areas: [general, systems]
+region: europe
+language: english
+frequency: biennial
+organizer: PSCC Executive Board, with a local host university each time
+organizer_country: [europe]
+proceedings: Electric Power Systems Research special issue (Elsevier); papers also open on the PSCC website
+archival: true
+acceptance_rate: Around 35% at recent conferences (PSCC website)
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6, 10]
+  conference_months: [6]
+links:
+  website: https://pscc-central.epfl.ch/
+notes:
+- Computational methods for electric power systems (modelling, simulation, optimization, control, machine learning, grid cyber security)
+- Running since 1963 in Europe; every two years since 2016
+- Two-step submission; a one-page abstract about a year ahead, then the full paper in autumn
+- All accepted and presented papers go into a special issue of Electric Power Systems Research and are posted openly on the PSCC website
+- About 220 papers and 300 participants from about 50 countries at recent editions, according to the PSCC website
+- The legal domicile is Zurich, Switzerland; EPFL hosts the series website
+- Next edition is in Delft in June 2028, hosted by TU Delft
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 24th edition
+  start: 2026-06-08
+  end: 2026-06-12
+  location: Limassol, Cyprus (St. Raphael Resort)
+  url: https://pscc2026.cy/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2025-06-15
+    label: One-page abstract (extended from 2025-06-01)
+  - kind: submission
+    date: 2025-10-15
+    label: Full paper (extended from 2025-10-01)
+  - kind: notification
+    date: 2026-02-08
+  - kind: camera_ready
+    date: 2026-03-22
+    label: Extended from 2026-03-15
+- year: 2028
+  label: 25th edition
+  start: 2028-06-26
+  end: 2028-06-30
+  location: Delft, Netherlands (TU Delft)
+  url: https://pscc2028.nl/
+  status: confirmed
+sources:
+- https://pscc2026.cy/
+- https://pscc2026.cy/call-for-papers/
+- https://pscc2026.cy/committees/
+- https://pscc2028.nl/
+- https://pscc-central.epfl.ch/
+- https://pscc-central.epfl.ch/next-pscc
+- https://pscc-central.epfl.ch/history-of-pscc
+- https://portal.core.edu.au/conf-ranks/?search=PSCC&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadline time zone not stated
+- PSCC 2028 submission deadlines are still to be announced

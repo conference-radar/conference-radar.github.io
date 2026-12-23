@@ -1,0 +1,60 @@
+id: icrcicn
+name: IEEE ICRCICN
+full_name: IEEE International Conference on Research in Computational Intelligence and Communication Networks
+type: conference
+tier: minor
+areas: [ai, networking, communications, security]
+region: south-asia
+language: english
+frequency: irregular
+organizer: Kalyani Government Engineering College; technical co-sponsors include the IEEE Kolkata Section
+organizer_country: [india]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+fee: 300 USD for non-IEEE academic authors outside India, 200 USD for students (2027, early bird)
+typical:
+  deadline_months: [11, 12]
+  conference_months: [2, 12]
+links:
+  website: https://icrcicn.in/
+notes:
+- Eighth edition in 2027, organized by Kalyani Government Engineering College in West Bengal, India
+- Broad scope over computational intelligence, vision, information security, sensor and wireless networks, IoT, cloud and
+  quantum computing
+- Accepted and presented papers are submitted to IEEE Xplore (IEEE conference record 73691)
+- Technical co-sponsors include the IEEE Kolkata Section and the CIS and SMC chapters in Kolkata
+- Held in 2015 to 2018, 2020, December 2025 (seventh) and February 2027 (eighth), so years are skipped; mostly in or near Kolkata
+- Hybrid format in 2027
+- Not the same series as IEEE CICN
+editions:
+- year: 2025
+  start: 2025-12-20
+  end: 2025-12-21
+  location: Kalyani, India
+  url: https://doi.org/10.1109/icrcicn68210.2025
+- year: 2027
+  start: 2027-02-27
+  end: 2027-02-28
+  location: Kalyani, West Bengal, India (Kalyani Government Engineering College; hybrid)
+  url: https://icrcicn.in/
+  deadlines:
+  - kind: submission
+    date: 2026-12-07
+    label: Extended from 2026-11-30; the page says 12 pm
+  - kind: notification
+    date: 2027-02-01
+  - kind: camera_ready
+    date: 2027-02-14
+sources:
+- https://icrcicn.in/
+- https://icrcicn.in/call-for-papers.html
+- https://icrcicn.in/registration.html
+- https://icrcicn.in/venue.html
+- https://api.crossref.org/works?query.bibliographic=ICRCICN&filter=type:proceedings
+- https://portal.core.edu.au/conf-ranks/?search=ICRCICN&by=all&source=ICORE2026
+unverified:
+- Date of the sixth edition, and the 2025 deadlines (2025 dates are from the IEEE proceedings record, not the 2027 site)
+- Whether "12 pm" in the deadline means noon or midnight, and the time zone
+last_verified: 2026-12-23

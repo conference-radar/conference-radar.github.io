@@ -1,0 +1,73 @@
+id: igs
+name: IGS
+full_name: Conference of the International Graphonomics Society
+type: conference
+tier: minor
+areas: [vision, ai]
+region: worldwide
+language: english
+frequency: biennial
+organizer: International Graphonomics Society (IGS) with a local host each time
+organizer_country: [international]
+proceedings: Springer LNCS (full papers), open-access books of abstracts
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2, 3]
+  conference_months: [6]
+links:
+  website: https://igs2027.com/
+notes:
+- Multidisciplinary conference on handwriting, drawing and related movements, including handwriting and signature recognition, biometrics, motor control, health and robotics
+- Every two years since 1985, single track; 23rd edition in 2027
+- 2027 is organized by Brno University of Technology and the Czech Academy of Sciences
+- Short abstracts (3,500 characters), extended abstracts (4 pages) or full papers (12 to 15 pages); single-blind review by three reviewers
+- In 2027 only full papers go to Springer LNCS, after the conference; abstracts appear in open-access books with ISBN and DOI
+- Springer LNCS also used for the 2021 and 2023 editions; the 2025 proceedings were extended abstracts from Presses Internationales Polytechnique
+- "Recent hosts: Las Palmas 2022, Evora 2023, Montreal 2025, Brno 2027"
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 22nd edition
+  start: 2025-06-02
+  end: 2025-06-05
+  location: Montreal, Canada
+  url: https://graphonomics.net/igs2025/
+  deadlines:
+  - kind: submission
+    date: 2025-03-03
+    label: Abstracts
+  - kind: notification
+    date: 2025-04-09
+  - kind: camera_ready
+    date: 2025-05-05
+- year: 2027
+  label: 23rd edition
+  start: 2027-06-21
+  end: 2027-06-24
+  location: Brno, Czech Republic
+  url: https://igs2027.com/
+  deadlines:
+  - kind: submission
+    date: 2027-02-18
+    label: Abstracts and full papers
+  - kind: notification
+    date: 2027-04-09
+  - kind: camera_ready
+    date: 2027-05-09
+  - kind: other
+    date: 2027-06-07
+    label: Special call for demonstrations
+sources:
+- https://igs2027.com/
+- https://igs2027.com/call-for-papers/
+- https://igs2027.com/proceedings-special-issues/
+- https://igs2027.com/submission-guidelines/
+- https://easychair.org/cfp/igs2027
+- https://graphonomics.net/past-conferences/
+- https://graphonomics.net/igs2025/
+- https://link.springer.com/book/10.1007/978-3-031-45461-5
+- https://link.springer.com/book/10.1007/978-3-031-19745-1
+- https://portal.core.edu.au/conf-ranks/?search=IGS&by=all&source=ICORE2026
+last_verified: 2026-12-23

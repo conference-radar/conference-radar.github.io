@@ -1,0 +1,79 @@
+id: lssc
+name: LSSC
+full_name: International Conference on Large-Scale Scientific Computations
+type: conference
+tier: minor
+areas: [systems, general]
+region: europe
+language: english
+frequency: biennial
+organizer: Institute of Information and Communication Technologies, Bulgarian Academy of Sciences, with MIV Consult Ltd.
+organizer_country: [europe]
+proceedings: Springer LNCS (post-proceedings)
+archival: true
+rank:
+  core: Unranked
+fee: 520 EUR regular, 340 EUR student (2027, early bird)
+typical:
+  deadline_months: [1, 3]
+  conference_months: [6]
+links:
+  website: https://parallel.bas.bg/Conferences/SciCom27/
+notes:
+- Numerical methods, parallel algorithms, high-performance computing and scientific machine learning
+- Started as a workshop in 1997; an international conference held every two years since 2001, in Bulgaria
+- One-page abstract first, then a full paper of up to 8 pages; both are sent by e-mail
+- Accepted peer-reviewed papers presented at the conference go to a Springer LNCS post-proceedings volume
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 15th edition
+  start: 2025-06-16
+  end: 2025-06-20
+  location: Sozopol, Bulgaria
+  url: https://parallel.bas.bg/Conferences/SciCom25/
+  deadlines:
+  - kind: abstract
+    date: 2025-01-15
+  - kind: notification
+    date: 2025-01-31
+    label: Abstract acceptance
+  - kind: submission
+    date: 2025-03-01
+    label: Full papers
+  - kind: notification
+    date: 2025-04-15
+    label: Full paper acceptance
+- year: 2027
+  label: 16th edition
+  start: 2027-06-14
+  end: 2027-06-18
+  location: Sozopol, Bulgaria
+  url: https://parallel.bas.bg/Conferences/SciCom27/
+  deadlines:
+  - kind: other
+    date: 2026-09-30
+    label: Special session proposals
+  - kind: abstract
+    date: 2027-01-15
+  - kind: notification
+    date: 2027-01-31
+    label: Abstract acceptance
+  - kind: submission
+    date: 2027-03-01
+    label: Full papers
+  - kind: notification
+    date: 2027-04-15
+    label: Full paper acceptance
+sources:
+- https://parallel.bas.bg/Conferences/SciCom27/
+- https://parallel.bas.bg/Conferences/SciCom27/dates.html
+- https://parallel.bas.bg/Conferences/SciCom27/submissions.html
+- https://parallel.bas.bg/Conferences/SciCom27/announcement.html
+- https://parallel.bas.bg/Conferences/SciCom27/history.html
+- https://parallel.bas.bg/Conferences/SciCom27/registration.html
+- https://parallel.bas.bg/Conferences/SciCom25/dates.html
+- https://portal.core.edu.au/conf-ranks/?search=LSSC&by=all&source=ICORE2026
+unverified:
+- No time or time zone given for the deadlines
+last_verified: 2026-12-23

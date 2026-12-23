@@ -1,0 +1,51 @@
+id: hhai-keml
+name: HHAI-KEML
+full_name: International Workshop on Informing ML with Knowledge Engineering for Hybrid Intelligent Systems
+type: workshop
+tier: minor
+areas: [ai, data]
+region: europe
+language: english
+frequency: annual
+organizer: Organizers from University of New Orleans, Oklahoma State University and Kristiania University College; co-located with HHAI
+organizer_country: [usa, europe]
+proceedings: CEUR-WS (joint HHAI workshops volume)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5]
+  conference_months: [6, 7]
+links:
+  website: https://haim-lab.github.io/hhaikeml2026
+notes:
+- Workshop of the HHAI conference on combining knowledge engineering with machine learning for trustworthy hybrid AI
+- Held with HHAI since 2025 (Pisa 2025, Brussels 2026)
+- Four papers of the 2026 edition are in the HHAI 2026 workshops volume, CEUR-WS Vol-4363
+- Regular papers of 10-12 pages and short papers of 5-9 pages, without references; double-blind review
+- In-person participation is encouraged, remote presentation is allowed in case of travel difficulties
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 2nd edition
+  start: 2026-07-07
+  end: 2026-07-07
+  location: Brussels, Belgium (with HHAI 2026)
+  url: https://haim-lab.github.io/hhaikeml2026
+  deadlines:
+  - kind: submission
+    date: 2026-05-16
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-05-23
+  - kind: camera_ready
+    date: 2026-05-29
+sources:
+- https://haim-lab.github.io/hhaikeml2026
+- https://haim-lab.github.io/hhai2025.html
+- https://ceur-ws.org/Vol-4363/
+- https://portal.core.edu.au/conf-ranks/?search=HHAI-KEML&by=all&source=ICORE2026
+unverified:
+- 2027 edition not announced yet
+last_verified: 2026-12-23

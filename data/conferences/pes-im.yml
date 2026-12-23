@@ -1,0 +1,79 @@
+id: pes-im
+name: IEEE PES IM
+full_name: IEEE Power & Energy Society International Meeting
+type: conference
+tier: minor
+areas: [communications, general]
+region: china
+language: english
+frequency: annual
+organizer: IEEE Power & Energy Society (PES) with local universities (North China Electric Power University and Tsinghua University in 2027)
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+indexing: [EI, Scopus]
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7, 9]
+  conference_months: [1]
+links:
+  website: https://www.pes-im.org/
+notes:
+- New annual power and energy meeting of IEEE PES held outside North America, a counterpart to the PES General Meeting; first held in January 2026
+- Both editions so far are in China (Hong Kong 2026, Beijing 2027)
+- Full papers of at most 5 pages, reviewed by the technical program committee
+- Accepted and presented papers are submitted to IEEE Xplore and for indexing by EI Compendex and Scopus
+- Accepted PES Transactions papers can also be presented; only their abstracts go into the proceedings
+- The 2027 theme is AI-empowered low-carbon energy transition, with topics on AI, large models and agents for power systems
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition
+  start: 2026-01-18
+  end: 2026-01-21
+  location: Hong Kong SAR, China
+  url: https://www.pes-im.org/2026-hong-kong/
+  deadlines:
+  - kind: submission
+    date: 2025-07-22
+    label: Full papers
+  - kind: notification
+    date: 2025-08-22
+    label: Provisional acceptance
+  - kind: camera_ready
+    date: 2025-09-22
+    label: Final papers
+  - kind: notification
+    date: 2025-10-07
+    label: Final acceptance
+- year: 2027
+  label: 2nd edition
+  start: 2027-01-10
+  end: 2027-01-13
+  location: China National Convention Center, Beijing, China
+  url: https://www.pes-im.org/2027-beijing/program/call-for-papers/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-09-30
+    label: Full papers
+  - kind: notification
+    date: 2026-10-15
+    label: Provisional acceptance
+  - kind: camera_ready
+    date: 2026-11-15
+    label: Final papers
+  - kind: notification
+    date: 2026-11-30
+    label: Final acceptance
+sources:
+- https://www.pes-im.org/
+- https://www.pes-im.org/2027-beijing/program/call-for-papers/
+- https://www.pes-im.org/2026-hong-kong/
+- https://www.pes-im.org/2026-hong-kong/call-for-papers/
+- https://portal.core.edu.au/conf-ranks/?search=PES&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Region is based on only two editions; the place of the 2028 edition is not announced
+- Deadline times and time zones not stated

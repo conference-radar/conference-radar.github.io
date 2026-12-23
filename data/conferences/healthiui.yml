@@ -1,0 +1,64 @@
+id: healthiui
+name: HealthIUI
+full_name: Workshop on Intelligent and Interactive Health User Interfaces
+type: workshop
+tier: minor
+areas: [ai, general]
+region: europe
+language: english
+paused: "Not among the accepted workshops of ACM IUI 2027 (checked 2026-12-23)"
+organizer: University of Pittsburgh, Stanford University and TU Delft, co-located with ACM IUI
+organizer_country: [usa, europe]
+proceedings: CEUR-WS (joint ACM IUI workshops volume)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [3, 7]
+links:
+  website: https://healthiui.github.io
+notes:
+- Workshop at ACM IUI on intelligent user interfaces for health, care and wellness applications
+- Held with IUI 2025 in Cagliari and IUI 2026 in Limassol
+- 2026 was first planned for March 23 in Paphos and took place on July 13 in Limassol
+- Full papers up to 16 pages and short papers up to 8 pages without references, in the CEUR-WS one-column template
+- Peer-reviewed; author names are included in the submission
+- Papers are in the joint IUI workshops volumes CEUR-WS Vol-3957 (2025) and Vol-4266 (2026)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-07-13
+  end: 2026-07-13
+  location: Limassol, Cyprus (ACM IUI 2026)
+  url: https://healthiui.github.io
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2025-12-19
+    time: "23:59"
+    tz: AoE
+    label: Abstract (encouraged, not required)
+  - kind: submission
+    date: 2026-01-06
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-02-02
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-02-16
+    time: "23:59"
+    tz: AoE
+sources:
+- https://healthiui.github.io
+- https://healthiui.github.io/2026/img/cfp.md
+- https://healthiui.github.io/2025/
+- https://ceur-ws.org/Vol-4266/
+- https://ceur-ws.org/Vol-3957/
+- https://iui.acm.org/2027/program/accepted-workshops/
+- https://portal.core.edu.au/conf-ranks/?search=HealthIUI&by=all&source=ICORE2026
+unverified:
+- CEUR-WS Vol-4266 still prints the original Paphos, March 2026 place and dates
+last_verified: 2026-12-23

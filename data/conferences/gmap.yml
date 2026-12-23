@@ -1,0 +1,65 @@
+id: gmap
+name: GMAP
+full_name: Workshop on Group Modeling, Adaptation and Personalization
+type: workshop
+tier: minor
+areas: [ai, data]
+region: worldwide
+language: english
+frequency: annual
+organizer: GMAP organizing committee (Maastricht University, University of Sarajevo, Charles University), co-located with ACM UMAP
+organizer_country: [europe]
+proceedings: CEUR-WS (joint ACM UMAP workshops volume)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4]
+  conference_months: [6, 7]
+links:
+  website: https://sites.google.com/view/gmap2026/home
+notes:
+- Workshop on group recommender systems, group decision support and team formation, held with ACM UMAP
+- 5th edition in 2026, after Barcelona (2022), Limassol (2023), Cagliari (2024) and New York (2025)
+- Long papers 12 pages, short papers 6 pages, demos 4 pages, all without references, in the CEUR-WS template
+- Single-blind review by at least two committee members
+- 2026 papers are in the joint UMAP workshops volume CEUR-WS Vol-4206 (3 GMAP papers)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-06-19
+  end: 2025-06-19
+  location: New York, USA (ACM UMAP 2025)
+- year: 2026
+  label: 5th edition
+  start: 2026-06-08
+  end: 2026-06-08
+  location: Gothenburg, Sweden (ACM UMAP 2026)
+  url: https://sites.google.com/view/gmap2026/home
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-04-16
+    time: "23:59"
+    tz: AoE
+    label: Papers (extended from April 9)
+  - kind: notification
+    date: 2026-04-28
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-05-07
+    time: "23:59"
+    tz: AoE
+sources:
+- https://sites.google.com/view/gmap2026/home
+- https://sites.google.com/view/gmap2026/important-dates
+- https://sites.google.com/view/gmap2026/submission
+- https://sites.google.com/view/gmap2026/previous-editions
+- https://sites.google.com/view/gmap2026/organizers
+- https://ceur-ws.org/Vol-4206/
+- https://portal.core.edu.au/conf-ranks/?search=GMAP&by=all&source=ICORE2026
+unverified:
+- The dates page prints the extended 2026 deadline as April 16, 2025; the year is read as 2026
+- 2027 edition not yet announced (ACM UMAP 2027 is in Chicago in June 2027)
+last_verified: 2026-12-23

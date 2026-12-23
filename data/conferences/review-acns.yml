@@ -1,0 +1,56 @@
+id: review-acns
+name: "RE:VIEW"
+full_name: "RE:VIEW: Rethinking the Security and Future of Peer Review"
+type: workshop
+tier: minor
+areas: [security]
+region: europe
+language: english
+organizer: Chairs from Lancaster University and Royal Holloway, University of London (ACNS workshop)
+organizer_country: [europe]
+proceedings: Springer LNCS
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2]
+  conference_months: [6, 7]
+links:
+  website: https://review2027.github.io/
+notes:
+- ACNS satellite workshop; first held with ACNS 2027 at Royal Holloway, Egham, UK
+- Chaired by Ashley Fraser (Lancaster University) and Elizabeth Quaglia (Royal Holloway)
+- Topics include anonymity, collusion, confidentiality, cryptographic approaches and AI assistance in peer review
+- Papers of at most 5 pages excluding references, sent by e-mail
+- Light-touch single-blind review for relevance, originality and discussion potential, not a full technical review
+- Full-day program built around round-table discussion with short paper presentations
+- ACNS 2027 states that post-proceedings of all its workshops are published in Springer LNCS
+- In-person presentation and one regular ACNS registration per paper required
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  start: 2027-06-28
+  end: 2027-07-01
+  location: Royal Holloway, University of London, Egham, UK
+  url: https://review2027.github.io/
+  deadlines:
+  - kind: submission
+    date: 2027-02-19
+    tz: AoE
+  - kind: notification
+    date: 2027-03-21
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-06-14
+    tz: AoE
+    label: ACNS workshop proceedings
+sources:
+- https://review2027.github.io/
+- https://acns2027.isg.rhul.ac.uk/workshops
+- https://acns2027.isg.rhul.ac.uk/calls/workshops
+- https://portal.core.edu.au/conf-ranks/?search=REVIEW&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Exact workshop day within ACNS 2027 (28 June to 1 July) not yet announced; start and end are the ACNS dates
+- The workshop page itself does not name the proceedings; Springer LNCS comes from the ACNS 2027 call for workshops
+- Whether the workshop will be held again after 2027

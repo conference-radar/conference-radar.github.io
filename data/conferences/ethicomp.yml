@@ -1,0 +1,69 @@
+id: ethicomp
+name: ETHICOMP
+full_name: International Conference on the Ethical and Social Impacts of ICT (ETHICOMP)
+type: conference
+tier: minor
+areas: [general, ai]
+region: europe
+language: english
+frequency: irregular
+organizer: ETHICOMP Steering Committee, started by the Centre for Computing and Social Responsibility (CCSR), De Montfort University
+organizer_country: [europe]
+proceedings: Springer LNCS
+archival: true
+rank:
+  core: C
+acceptance_rate: 31% (2025, 51/165)
+fee: 350 EUR early, 450 EUR regular; 200 EUR early for PhD students (2027)
+typical:
+  deadline_months: [2, 11]
+  conference_months: [6, 9]
+links:
+  website: https://www.aanmelder.nl/ethicomp2027/home
+notes:
+- Long-running conference on computer ethics and the social impact of technology, started in 1995
+- Held about every 18 months, so the time of year changes (Turku 2022, La Rioja 2024, Lisbon 2025, Maastricht 2027)
+- Submission is a peer-reviewed extended abstract of up to 1500 words, with the PDF anonymized
+- For 2027, authors of accepted abstracts may submit a full paper right after the conference for a Springer LNCS volume
+- ETHICOMP 2025 proceedings are LNCS 15939 with 51 papers
+- At least one author must attend in person (2027)
+- CORE C (ICORE2026)
+editions:
+- year: 2025
+  start: 2025-09-17
+  end: 2025-09-19
+  location: Lisbon, Portugal
+  url: https://easychair.org/cfp/ethicomp2025
+  deadlines:
+  - kind: submission
+    date: 2025-02-10
+    label: Extended abstract
+  - kind: notification
+    date: 2025-03-01
+    label: Extended abstract
+  - kind: other
+    date: 2025-05-10
+    label: Full paper submission
+- year: 2027
+  start: 2027-06-02
+  end: 2027-06-04
+  location: Maastricht, Netherlands
+  url: https://www.aanmelder.nl/ethicomp2027/home
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-11-02
+    time: "23:59"
+    tz: CET
+    label: Extended abstract (extended)
+sources:
+- https://www.aanmelder.nl/ethicomp2027/home
+- https://easychair.org/cfp/ETHICOMP2027
+- https://easychair.org/cfp/ethicomp2025
+- https://link.springer.com/conference/ethicomp
+- https://link.springer.com/book/10.1007/978-3-032-01429-0
+- https://portal.core.edu.au/conf-ranks/?search=ETHICOMP&by=all&source=ICORE2026
+unverified:
+- Notification date and full paper deadline for 2027 not stated
+- "The 2025 EasyChair page gives two full paper dates: May 1 in the header and May 10 in the timeline"
+last_verified: 2026-12-23

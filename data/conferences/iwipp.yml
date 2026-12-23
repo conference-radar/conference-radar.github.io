@@ -1,0 +1,61 @@
+id: iwipp
+name: IWIPP
+full_name: IEEE International Workshop on Integrated Power Packaging
+type: conference
+tier: minor
+areas: [general]
+region: worldwide
+language: english
+frequency: irregular
+organizer: IWIPP committee, sponsored by IEEE PELS, IEEE EPS, IEEE DEIS, PSMA and ECPE
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+fee: 110,000 JPY non-member, 100,000 JPY IEEE member, 65,000 JPY student, 55,000 JPY IEEE student member (2027, early)
+typical:
+  deadline_months: [10]
+  conference_months: [2, 3, 4]
+links:
+  website: https://iwipp.org/
+notes:
+- Small specialist meeting on packaging and integration of power electronics (die attach, substrates, magnetics, thermal management, reliability, gate drivers and EMI)
+- Final papers are published on IEEE Xplore after the workshop
+- Selection on a two-page abstract; the final paper is 4 pages
+- Held every two to three years since 2015, before that in the USA in 1998 and 2000 (2015 Chicago, 2017 Delft, 2019 Toulouse, 2022 Grenoble, 2025 Tuscaloosa); 2027 in Kitakyushu is the first edition in Asia
+- The 2027 edition has a tutorial day on February 28, with a separate fee, and workshop sessions from March 1 to 4
+- Not listed in ICORE2026 or the CCF 2026 list, which cover computing venues
+editions:
+- year: 2025
+  label: 7th IWIPP
+  start: 2025-04-08
+  end: 2025-04-10
+  location: Tuscaloosa, AL, USA
+  url: https://iwipp.org/about/history/
+- year: 2027
+  label: 8th IWIPP
+  start: 2027-02-28
+  end: 2027-03-04
+  location: Kitakyushu, Japan
+  url: https://iwipp.org/
+  deadlines:
+  - kind: submission
+    date: 2026-10-23
+    label: Two-page abstract (extended)
+  - kind: notification
+    date: 2026-11-26
+  - kind: camera_ready
+    date: 2027-01-18
+    label: Final 4-page paper and copyright form
+sources:
+- https://iwipp.org/
+- https://iwipp.org/paper-submission/
+- https://iwipp.org/about/history/
+- https://iwipp.org/registration/
+- https://iwipp.org/wp-content/uploads/2026/12/IWIPP2027_CFP_info_20261009V2.pdf
+- https://portal.core.edu.au/conf-ranks/?search=IWIPP&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Submission dates of the 2025 edition not found
+- Deadline time zone not stated

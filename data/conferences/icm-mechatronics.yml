@@ -1,0 +1,81 @@
+id: icm-mechatronics
+name: IEEE ICM (Mechatronics)
+full_name: IEEE International Conference on Mechatronics
+type: conference
+tier: minor
+areas: [systems, ai]
+region: worldwide
+language: english
+frequency: biennial
+organizer: IEEE Industrial Electronics Society (IES)
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [11]
+  conference_months: [2, 3]
+links:
+  website: https://icm2027.ieee-ies.org/
+notes:
+- Biennial mechatronics conference sponsored by the IEEE Industrial Electronics Society
+- Covers sensing, actuators, motion and force control, haptics, robotics, intelligent control, and mobility and manufacturing
+  applications
+- Regular papers up to 6 pages; single-blind review by three reviewers; submitted to IEEE Xplore
+- Work-in-progress papers (2 to 4 pages, poster) stay in the local proceedings and do not go to IEEE Xplore
+- Different from the International Conference on Microelectronics, which is also called ICM
+editions:
+- year: 2025
+  start: 2025-02-28
+  end: 2025-03-02
+  location: Wollongong, Australia (University of Wollongong)
+  url: https://icm2025.ieee-ies.org/
+  deadlines:
+  - kind: submission
+    date: 2024-11-22
+    label: Regular and special session papers (extended from 2024-11-04)
+  - kind: notification
+    date: 2025-01-06
+  - kind: camera_ready
+    date: 2025-01-20
+- year: 2027
+  start: 2027-03-07
+  end: 2027-03-09
+  location: Yokohama, Japan (Yokohama National University)
+  url: https://icm2027.ieee-ies.org/
+  deadlines:
+  - kind: other
+    date: 2026-10-19
+    label: Special session proposals
+  - kind: submission
+    date: 2026-11-23
+    label: Regular and special session papers (extended from 2026-11-02, firm)
+  - kind: notification
+    date: 2027-01-05
+    label: Regular and special session papers
+  - kind: submission
+    date: 2027-01-12
+    label: Work-in-progress papers
+  - kind: camera_ready
+    date: 2027-01-19
+    label: Regular and special session papers
+  - kind: other
+    date: 2027-01-19
+    label: Journal paper presentation track
+  - kind: notification
+    date: 2027-01-24
+    label: Work-in-progress papers
+  - kind: camera_ready
+    date: 2027-01-31
+    label: Work-in-progress papers
+sources:
+- https://icm2027.ieee-ies.org/
+- https://icm2027.ieee-ies.org/for_authors/index.html
+- https://icm2025.ieee-ies.org/
+- https://icm2025.ieee-ies.org/3_for_authors/index.html
+- https://portal.core.edu.au/conf-ranks/?search=mechatronics&by=all&source=ICORE2026
+unverified:
+- Deadline time and time zone (not stated)
+- Acceptance rate and registration fees
+last_verified: 2026-12-23

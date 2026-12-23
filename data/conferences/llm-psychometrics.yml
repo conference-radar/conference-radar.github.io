@@ -1,0 +1,51 @@
+id: llm-psychometrics
+name: LLM Psychometrics
+full_name: 'Workshop on LLM Psychometrics: Applying Assessment Theories to Evaluate LLMs and LLM-Supported Learners'
+type: workshop
+tier: minor
+areas: [ai, nlp]
+region: worldwide
+language: english
+organizer: Organizers from Weizmann Institute of Science, Educational Testing Service (ETS) and Duolingo, at LAK
+organizer_country: [usa, other]
+proceedings: CEUR-WS
+archival: true
+rank:
+  core: Unranked
+acceptance_rate: 73% (2026, 8/11)
+typical:
+  deadline_months: [12]
+  conference_months: [4]
+links:
+  website: https://llm-psychometrics-lak26-plum.vercel.app/
+notes:
+- Workshop at LAK 2026 on using educational measurement (item response theory, cognitive diagnostic models) to evaluate LLMs and learners who use them
+- 2026 papers published in CEUR-WS Vol-4330, separate from the LAK companion proceedings
+- Short empirical work-in-progress papers and short discussion papers, 4 to 6 pages without references, CEUR-WS template
+- Double-blind review; submission through EasyChair
+- Small event, 8 of 11 submissions accepted in 2026
+- Not listed in CORE ICORE2026
+editions:
+- year: 2026
+  label: With LAK26
+  start: 2026-04-27
+  end: 2026-04-27
+  location: Bergen, Norway (LAK 2026)
+  url: https://llm-psychometrics-lak26-plum.vercel.app/
+  deadlines:
+  - kind: submission
+    date: 2025-12-18
+    tz: CET
+  - kind: notification
+    date: 2026-01-15
+  - kind: camera_ready
+    date: 2026-01-22
+    tz: CET
+sources:
+- https://llm-psychometrics-lak26-plum.vercel.app/
+- https://ceur-ws.org/Vol-4330/
+- https://portal.core.edu.au/conf-ranks/?search=Psychometrics&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Only the 2026 edition was found; whether the workshop is repeated is not stated
+- The site gives deadlines in local conference time without a clock time; CET (Bergen) is used here

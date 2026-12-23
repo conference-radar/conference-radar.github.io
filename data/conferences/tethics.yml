@@ -1,0 +1,74 @@
+id: tethics
+name: TETHICS
+full_name: Conference on Technology Ethics
+type: conference
+tier: minor
+areas: [ai, software, general]
+region: europe
+language: english
+frequency: annual
+organizer: Finnish universities in turn; LUT University in 2026
+organizer_country: [europe]
+proceedings: CEUR-WS
+archival: true
+acceptance_rate: 64% (2025, 9/14)
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5]
+  conference_months: [10, 11]
+links:
+  website: https://www.lut.fi/en/TETHICS
+notes:
+- Ethics of information technology, including AI ethics, data ethics and ethics in software engineering
+- Recent venues are all in Finland; Turku 2023, Tampere 2024, Vaasa 2025, Lahti 2026
+- Started as the Seminar of Technology Ethics; the 2019 edition was the third
+- Short papers of 5 to 9 pages and long papers of 10 to 15 pages including references, in CEUR format; posters up to 4 pages
+- Double-blind review; authors are expected to review other submissions
+- PhD and undergraduate students are explicitly encouraged to submit
+- 2025 proceedings are CEUR-WS Vol-4237
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-11-11
+  end: 2026-11-12
+  location: Lahti, Finland (LUT University)
+  url: https://www.lut.fi/en/TETHICS
+  deadlines:
+  - kind: abstract
+    date: 2026-05-15
+    time: "23:59"
+    tz: AoE
+    label: Voluntary
+  - kind: submission
+    date: 2026-05-24
+    time: "23:59"
+    tz: AoE
+    label: Extended deadline
+  - kind: notification
+    date: 2026-06-25
+  - kind: submission
+    date: 2026-08-16
+    time: "23:59"
+    tz: AoE
+    label: Posters
+  - kind: notification
+    date: 2026-08-24
+    label: Posters
+  - kind: camera_ready
+    date: 2026-08-31
+    time: "23:59"
+    tz: AoE
+sources:
+- https://www.lut.fi/en/TETHICS
+- https://www.lut.fi/en/TETHICS/call-for-papers
+- https://www.lut.fi/en/TETHICS/organisation
+- https://ceur-ws.org/Vol-4237/
+- https://ceur-ws.org/Vol-3901/
+- https://ceur-ws.org/Vol-3582/
+- https://ceur-ws.org/Vol-2505/
+- https://portal.core.edu.au/conf-ranks/?search=TETHICS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The CEUR-WS volume for 2026 was not found yet
+- No 2027 edition announced yet

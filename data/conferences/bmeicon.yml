@@ -1,0 +1,69 @@
+id: bmeicon
+name: BMEiCON
+full_name: Biomedical Engineering International Conference
+type: conference
+tier: minor
+areas: [general, ai]
+region: asia-pacific
+language: english
+frequency: annual
+organizer: ThaiBMES (Thai biomedical engineering society) in cooperation with IEEJ, with a local host university (NCKU, Taiwan, in 2027)
+organizer_country: [thailand]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6, 7]
+  conference_months: [10, 11]
+links:
+  website: https://bmeicon.org/
+notes:
+- Organized annually by ThaiBMES in cooperation with IEEJ; first held in 2008, no edition in 2020
+- Biomedical signal and image processing, bioinstrumentation, bio-robotics, healthcare information systems, human machine interfaces
+- Accepted papers are submitted for inclusion in IEEE Xplore, subject to its scope and quality requirements
+- Peer-reviewed full papers; online and onsite presentation were both possible in 2026
+- Held mostly in Thailand and Japan (Pattaya 2024, Chiang Mai 2025, Fukuoka 2026); first time in Taiwan in 2027
+- Not listed in ICORE2026 or on the CCF 2026 list
+editions:
+- year: 2027
+  label: 19th BMEiCON
+  start: 2027-10-09
+  end: 2027-10-12
+  location: Tainan and Taipei, Taiwan
+  url: http://www.bmeicon.org/bmeicon2027/
+  deadlines:
+  - kind: submission
+    date: 2027-06-30
+    label: Regular papers
+  - kind: notification
+    date: 2027-08-01
+  - kind: camera_ready
+    date: 2027-09-10
+- year: 2026
+  label: 18th BMEiCON
+  start: 2026-10-10
+  end: 2026-10-13
+  location: Fukuoka, Japan
+  url: http://www.bmeicon.org/bmeicon2026/
+  deadlines:
+  - kind: submission
+    date: 2026-07-14
+    tz: EDT
+    label: Regular papers (extended from 2026-06-30)
+  - kind: notification
+    date: 2026-08-10
+  - kind: camera_ready
+    date: 2026-09-10
+sources:
+- https://bmeicon.org/
+- http://www.bmeicon.org/bmeicon2026/
+- http://www.bmeicon.org/bmeicon2026/index.php/committee
+- http://www.bmeicon.org/bmeicon2026/index.php/registration
+- http://www.bmeicon.org/bmeicon2027/index.php/cfp
+- http://www.bmeicon.org/download/BMEiCON2027CFP.pdf
+- https://portal.core.edu.au/conf-ranks/?search=BMEiCON&by=all&source=ICORE2026
+unverified:
+- The 2026 page prints the camera-ready date as "September 10, 2020"; read as 2026, which matches the registration page
+- The 2026 deadline is given as New York time without a clock time; no time zone is stated for 2027
+last_verified: 2026-12-23

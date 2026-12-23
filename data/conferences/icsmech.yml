@@ -1,0 +1,79 @@
+id: icsmech
+name: ICSMech
+full_name: International Conference on Smart Mechatronics
+type: conference
+tier: minor
+areas: [ai, systems]
+region: southeast-asia
+language: english
+frequency: biennial
+organizer: BRIN (National Research and Innovation Agency), Research Center for Smart Mechatronics; with Telkom University (2026)
+organizer_country: [indonesia]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+fee: 500 USD non-member, 350 USD IEEE member (2026, normal registration)
+typical:
+  deadline_months: [4]
+  conference_months: [6]
+links:
+  website: https://conference.brin.go.id/icsmech2026-2/
+notes:
+- Run by the Research Center for Smart Mechatronics of BRIN, Indonesia's national research agency
+- Covers robotics, autonomous vehicles, control, embedded systems, assistive devices and information systems for mechatronics
+- The 2024 proceedings are in IEEE Xplore; for 2026 the site says inclusion is not guaranteed
+- Papers of 4 to 6 pages; hybrid format
+- Two editions so far (Yogyakarta in November 2024, Bandung in June 2026), so the biennial schedule is a reading of those dates
+- Three submission batches for 2026, each one extended by weeks
+editions:
+- year: 2024
+  start: 2024-11-19
+  end: 2024-11-21
+  location: Yogyakarta, Indonesia (Eastparc Hotel; hybrid)
+  url: https://conference.brin.go.id/icsm2024/
+  deadlines:
+  - kind: submission
+    date: 2024-10-15
+    label: Final extension (first deadline 2024-06-22)
+- year: 2026
+  start: 2026-06-09
+  end: 2026-06-11
+  location: Bandung, Indonesia (The Trans Luxury Hotel; hybrid)
+  url: https://conference.brin.go.id/icsmech2026-2/
+  deadlines:
+  - kind: submission
+    date: 2025-10-31
+    label: First batch (extended from 2025-10-01)
+  - kind: notification
+    date: 2025-12-01
+    label: First batch
+  - kind: camera_ready
+    date: 2026-01-20
+    label: First batch
+  - kind: submission
+    date: 2026-01-31
+    label: Second batch (extended from 2026-01-01)
+  - kind: notification
+    date: 2026-03-30
+    label: Second batch
+  - kind: submission
+    date: 2026-04-15
+    label: Final batch (extended from 2026-04-01)
+  - kind: camera_ready
+    date: 2026-04-20
+    label: Second batch
+  - kind: notification
+    date: 2026-05-01
+    label: Final batch
+  - kind: camera_ready
+    date: 2026-05-20
+    label: Final batch
+sources:
+- https://conference.brin.go.id/icsmech2026-2/
+- https://conference.brin.go.id/icsm2024/
+- https://portal.core.edu.au/conf-ranks/?search=ICSMech&by=all&source=ICORE2026
+unverified:
+- Whether the 2026 papers are already in IEEE Xplore
+- Next edition (not announced yet)
+last_verified: 2026-12-23

@@ -1,0 +1,68 @@
+id: icmlde
+name: ICMLDE
+full_name: International Conference on Machine Learning and Data Engineering
+type: conference
+tier: minor
+areas: [ai, data, vision, nlp]
+region: south-asia
+language: english
+frequency: annual
+organizer: ICMLDE organizing committee (in association with University of Dayton and Providence University, Taiwan)
+organizer_country: [india]
+proceedings: Elsevier Procedia Computer Science
+archival: true
+indexing: [Scopus, DBLP]
+rank:
+  core: Unranked
+acceptance_rate: 31% (2025, 525/1690); 27% (2024, 400/1505)
+typical:
+  deadline_months: [8]
+  conference_months: [11]
+links:
+  website: https://icmlde.org/
+notes:
+- Yearly conference since 2022; the 2024, 2025 and 2026 editions were in Dehradun, India
+- All accepted papers are published in the open-access Procedia Computer Science (Elsevier), for example volume 283 for 2025
+- Received 2419 submissions in 2026
+- Acceptance rates here are calculated from the paper counts on the official site; the 2024 page itself states 25%
+- Past editions were sponsored by Indian government bodies (SERB, MeitY) and IBM
+- In-person presentation is expected; online presentation only in exceptional cases (2026)
+- Submission via Microsoft CMT
+editions:
+- year: 2025
+  start: 2025-11-06
+  end: 2025-11-08
+  location: Dehradun, India
+  url: https://icmlde.org/ICMLDE2025.html
+  deadlines:
+  - kind: submission
+    date: 2025-08-30
+  - kind: notification
+    date: 2025-10-05
+    label: Round 1
+  - kind: camera_ready
+    date: 2025-10-10
+    label: Round 1
+- year: 2026
+  start: 2026-11-27
+  end: 2026-11-28
+  location: Dehradun, India
+  url: https://icmlde.org/
+  deadlines:
+  - kind: submission
+    date: 2026-08-30
+    tz: PDT
+    label: Extended from 2026-08-15
+  - kind: camera_ready
+    date: 2026-10-27
+sources:
+- https://icmlde.org/
+- https://icmlde.org/ICMLDE_2026_Call_for_Papers_Letter.pdf
+- https://icmlde.org/ICMLDE2025.html
+- https://icmlde.org/ICMLDE2024.html
+- https://icmlde.org/ICMLDE2023.html
+- https://icmlde.org/ICMLDE2022.html
+- https://portal.core.edu.au/conf-ranks/?search=ICMLDE&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The host institution is not named on the official site

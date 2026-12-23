@@ -1,0 +1,54 @@
+id: synweb
+name: SynWeb
+full_name: "Workshop on Trustworthy Synthetic Data for the Web: Generation, Verification, and Governance"
+type: workshop
+tier: minor
+areas: [data, ai, nlp]
+region: worldwide
+language: english
+organizer: Workshop organizers (Texas A&M University, Hamad Bin Khalifa University, ETH Zurich), co-located with The Web Conference
+organizer_country: [usa, europe, other]
+proceedings: ACM DL (The Web Conference Companion Proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [5]
+links:
+  website: https://synweb-workshop.github.io/
+notes:
+- First edition, a half-day workshop on how synthetic web data is generated, verified, documented and evaluated
+- Accepted papers go into the TheWebConf 2027 Companion Proceedings when eligible under conference policy
+- Previously published or concurrently reviewed work can be submitted for non-archival presentation only
+- Research papers up to 8 pages; position, dataset, benchmark, tool, demo and negative-result papers up to 4 pages, excluding references
+- Double-blind review, submission via OpenReview
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  start: 2027-05-10
+  end: 2027-05-11
+  location: Dublin, Ireland (with The Web Conference 2027)
+  url: https://synweb-workshop.github.io/
+  deadlines:
+  - kind: submission
+    date: 2027-01-04
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-02-01
+  - kind: camera_ready
+    date: 2027-02-16
+    time: "23:59"
+    tz: AoE
+sources:
+- https://synweb-workshop.github.io/
+- https://synweb-workshop.github.io/cfp.html
+- https://synweb-workshop.github.io/assets/js/data.js
+- https://synweb-workshop.github.io/committee.html
+- https://www2027.thewebconf.org/workshops/
+- https://www2027.thewebconf.org/call-for-workshops/
+- https://portal.core.edu.au/conf-ranks/?search=SynWeb&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Exact workshop day; The Web Conference workshops take place on May 10 and 11, 2027

@@ -1,0 +1,66 @@
+id: xlokr-excos
+name: XLoKR & ExCoS
+full_name: Joint Workshop on Explainable Logic-Based Knowledge Representation (XLoKR) and Explanations with Constraints and Satisfiability (ExCoS)
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Researchers from KU Leuven, University of Helsinki, Imperial College London and Cardiff University (2026)
+organizer_country: [europe]
+proceedings: Informal proceedings (papers on the workshop website, authors can opt out)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5]
+  conference_months: [7]
+links:
+  website: https://sites.google.com/view/xlokrexcos2026/
+notes:
+- Joint 2026 edition of two workshops on symbolic explanations in AI
+- XLoKR was held with KR every year from 2020 to 2025; ExCoS was first held with CP/SAT 2025 in Glasgow
+- Covers explanations with answer set programming, planning, argumentation, constraint solving, description logics and satisfiability
+- Extended abstracts of 2 to 5 pages in LIPIcs style; single-blind review
+- Already published work can also be submitted
+- Informal proceedings only, so papers can be published elsewhere later
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 6th XLoKR (separate from ExCoS)
+  start: 2025-11-13
+  end: 2025-11-13
+  location: Melbourne, Australia (with KR 2025)
+  url: https://sites.google.com/view/xlokr2025
+  deadlines:
+  - kind: submission
+    date: 2025-07-31
+    label: Extended abstracts
+  - kind: notification
+    date: 2025-08-21
+  - kind: camera_ready
+    date: 2025-10-10
+- year: 2026
+  label: Joint XLoKR and ExCoS
+  start: 2026-07-24
+  end: 2026-07-24
+  location: Lisbon, Portugal (with FLoC 2026)
+  url: https://sites.google.com/view/xlokrexcos2026/
+  deadlines:
+  - kind: submission
+    date: 2026-05-10
+    label: Extended abstracts (extended)
+  - kind: notification
+    date: 2026-05-31
+    label: Extended
+  - kind: camera_ready
+    date: 2026-07-03
+sources:
+- https://sites.google.com/view/xlokrexcos2026/
+- https://sites.google.com/view/xlokr2025
+- https://sites.google.com/view/excos2025
+- https://portal.core.edu.au/conf-ranks/?search=XLoKR&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Whether the 2027 edition will be joint again or two separate workshops

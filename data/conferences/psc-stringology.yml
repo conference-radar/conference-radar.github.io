@@ -1,0 +1,54 @@
+id: psc-stringology
+name: PSC (Stringology)
+full_name: Prague Stringology Conference
+type: conference
+tier: minor
+areas: [general]
+region: europe
+language: english
+frequency: annual
+organizer: Prague Stringology Club, Department of Theoretical Computer Science, Czech Technical University in Prague
+organizer_country: [europe]
+proceedings: Czech Technical University in Prague (open access on stringology.org)
+archival: true
+indexing: [DBLP, Scopus, Web of Science]
+rank:
+  core: 'National: Czech'
+typical:
+  deadline_months: [5]
+  conference_months: [8]
+links:
+  website: http://www.stringology.org/
+  dblp: https://dblp.org/db/conf/stringology/index.html
+notes:
+- Small conference on string and sequence algorithms (pattern matching, text indexing, compression, automata), held at the Czech Technical University in Prague
+- 29th event in 2026; the series began as a workshop in 1996
+- Peer reviewed; proceedings have an ISBN, are published by the university and are free to download
+- 8 regular papers and one invited talk in 2026
+- 2026 allowed remote attendance, but speakers had to present in person
+- Not the same venue as PSC (Photonics in Switching and Computing)
+editions:
+- year: 2026
+  start: 2026-08-24
+  end: 2026-08-25
+  location: Prague, Czech Republic
+  url: http://www.stringology.org/event/2026/
+  deadlines:
+  - kind: abstract
+    date: 2026-05-10
+  - kind: submission
+    date: 2026-05-17
+  - kind: notification
+    date: 2026-06-24
+  - kind: camera_ready
+    date: 2026-07-14
+sources:
+- http://www.stringology.org/event/2026/
+- http://www.stringology.org/papers/PSC2026.pdf
+- http://www.stringology.org/papers/PSC2026.bib
+- https://fit.cvut.cz/en/life-at-fit/fit-live/events/22766-prague-stringology-conference-2026
+- https://portal.core.edu.au/conf-ranks/?search=Stringology&by=all&source=ICORE2026
+unverified:
+- PSC 2027 not announced yet
+- 2026 deadlines come from the faculty event page, which lists August 24 to 26 among its dates; the proceedings and the conference page say August 24 and 25
+last_verified: 2026-12-23

@@ -1,0 +1,62 @@
+id: robot
+name: ROBOT
+full_name: Iberian Robotics Conference
+type: conference
+tier: minor
+areas: [ai, vision, general]
+region: europe
+language: english
+frequency: annual
+organizer: SEIDROB (Spanish robotics society) and SPR (Portuguese robotics society); 2026 hosts IOC-UPC and IRI (CSIC-UPC)
+organizer_country: [europe]
+proceedings: IEEE Xplore (2024, 2026); Springer LNNS (2025)
+archival: true
+rank:
+  core: Unranked
+fee: 550 EUR regular, 400 EUR student, early rate (2026)
+typical:
+  deadline_months: [7]
+  conference_months: [11]
+links:
+  website: https://robot2026.upc.edu/
+notes:
+- Joint Spanish and Portuguese robotics conference, held in Spain or Portugal in November
+- Publisher changes by edition; 2022, 2023 and 2025 volumes are with Springer, 2024 and 2026 papers with IEEE Xplore
+- Papers of 6 pages in IEEE style, up to 2 extra pages at 100 EUR each; single-blind review
+- Poster track with 1-2 page extended abstracts, not published in IEEE Xplore
+- In person only; no remote presentations
+- "Recent hosts: Zaragoza 2022, Coimbra 2023, Madrid 2024, Porto 2025, Barcelona 2026"
+editions:
+- year: 2026
+  start: 2026-11-18
+  end: 2026-11-20
+  location: Barcelona, Spain
+  url: https://robot2026.upc.edu/
+  deadlines:
+  - kind: submission
+    date: 2026-07-09
+    label: Papers
+  - kind: notification
+    date: 2026-09-20
+    label: Papers
+  - kind: camera_ready
+    date: 2026-10-20
+    label: Papers
+  - kind: submission
+    date: 2026-10-15
+    label: Poster abstracts
+  - kind: notification
+    date: 2026-10-25
+    label: Poster abstracts
+sources:
+- https://robot2026.upc.edu/
+- https://robot2026.upc.edu/call_for_papers/
+- https://robot2026.upc.edu/registration/
+- https://link.springer.com/conference/robot
+- https://link.springer.com/book/10.1007/978-3-032-30156-7
+- https://doi.org/10.1109/ROBOT61475.2024.10797461
+- https://i3a.unizar.es/en/node/3544
+- https://portal.core.edu.au/conf-ranks/?search=ROBOT&by=all&source=ICORE2026
+unverified:
+- ROBOT 2027 not announced as of 2026-12-23
+last_verified: 2026-12-23

@@ -1,0 +1,67 @@
+id: peci
+name: IEEE PECI
+full_name: IEEE Power and Energy Conference at Illinois
+type: conference
+tier: minor
+areas: [communications]
+region: north-america
+language: english
+frequency: annual
+organizer: IEEE PES/PELS/IAS Joint Student Chapter at the University of Illinois Urbana-Champaign
+organizer_country: [usa]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [4]
+links:
+  website: https://peci.ece.illinois.edu/
+notes:
+- Student-run IEEE conference held every year since 2010 at the University of Illinois Urbana-Champaign; 18th edition in 2027
+- Technically sponsored by the IEEE Power Electronics Society, Power & Energy Society and Industry Applications Society
+- Covers power systems, power electronics, electric machines and renewable energy
+- Papers are submitted to IEEE Xplore; posters are not included
+- Review is based on a 4-page digest; submitting authors must also sign up to review at least three digests
+- Small event with approximately 150 attendees in 2026
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-04-16
+  end: 2026-04-17
+  location: Urbana, Illinois, USA
+  url: https://calendars.illinois.edu/detail/3051/33546360
+- year: 2027
+  start: 2027-04-15
+  end: 2027-04-16
+  location: Urbana, Illinois, USA
+  url: https://peci.ece.illinois.edu/
+  deadlines:
+  - kind: submission
+    date: 2027-01-22
+    time: "23:59"
+    tz: UTC-6
+    label: 4-page digest
+  - kind: notification
+    date: 2027-02-26
+  - kind: other
+    date: 2027-03-12
+    time: "23:59"
+    tz: UTC-6
+    label: Poster abstract
+  - kind: camera_ready
+    date: 2027-03-26
+    time: "23:59"
+    tz: UTC-6
+    label: Full paper
+sources:
+- https://peci.ece.illinois.edu/
+- https://peci.ece.illinois.edu/author-information.php
+- https://calendars.illinois.edu/detail/3051/33546360
+- https://ceme.ece.illinois.edu/2026/05/peci-2026-from-stability-to-sustainability/
+- https://portal.core.edu.au/conf-ranks/?search=PECI&by=all&source=ICORE2026
+unverified:
+- 2026 paper deadlines
+- Acceptance rate not published
+last_verified: 2026-12-23

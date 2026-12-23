@@ -1,0 +1,61 @@
+id: nsrec
+name: IEEE NSREC
+full_name: IEEE Nuclear and Space Radiation Effects Conference
+type: conference
+tier: minor
+areas: [communications, systems]
+region: north-america
+language: english
+frequency: annual
+organizer: IEEE Nuclear and Plasma Sciences Society (NPSS), Radiation Effects Committee
+organizer_country: [international]
+proceedings: IEEE Transactions on Nuclear Science (after separate journal review); IEEE Radiation Effects Data Workshop Record
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2]
+  conference_months: [7]
+links:
+  website: https://www.nsrec.com/
+notes:
+- Radiation effects on electronic and photonic devices, circuits and systems, including soft errors, hardening by design, FPGAs, GPUs and processors
+- First held in July 1964 and annual since then, normally in July; recent hosts are in North America (Ottawa 2024, Nashville 2025, San Juan 2026, Atlanta 2027)
+- Submission is a summary of 2 to 4 pages, not a full paper
+- Authors of accepted oral and poster papers submit a full paper to IEEE Transactions on Nuclear Science, which reviews it separately
+- Radiation Effects Data Workshop papers appear in an IEEE workshop record instead and cannot go to the journal issue
+- One-day short course before the technical sessions, plus an industrial exhibit
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-07-20
+  end: 2026-07-24
+  location: San Juan, Puerto Rico, USA
+  url: https://www.nsrec.com/archive/2026/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-02-06
+    label: Paper summary
+- year: 2027
+  start: 2027-07-19
+  end: 2027-07-23
+  location: The Westin Peachtree Plaza, Atlanta, Georgia, USA
+  url: https://www.nsrec.com/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-02-05
+    label: Paper summary
+sources:
+- https://www.nsrec.com/
+- https://www.nsrec.com/wp-content//uploads/2026/09/NSREC-2027-First-Call.pdf
+- https://www.nsrec.com/archive/2026/call-for-papers-2026/index.html
+- https://www.nsrec.com/archive/2026/publications/index.html
+- https://www.nsrec.com/archive/2026/about/index.html
+- https://www.nsrec.com/short-course-archive/
+- https://portal.core.edu.au/conf-ranks/?search=NSREC&by=all&source=ICORE2026
+unverified:
+- Notification date and acceptance rate not found on the official site
+- The 2027 call gives the deadline as 23:59 local time without naming a zone
+last_verified: 2026-12-23

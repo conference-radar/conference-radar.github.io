@@ -1,0 +1,48 @@
+id: osgar
+name: OSGAR
+full_name: International Workshop on Open Source GPGPU Architectures and Research
+type: workshop
+tier: minor
+areas: [systems]
+region: europe
+language: english
+organizer: Workshop chairs (CEA-List, Thales cortAIx Labs, UCLA); co-located with DATE
+organizer_country: [europe, usa]
+proceedings: None (non-archival; optional online proceedings prepared by the organizers)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [3]
+links:
+  website: https://www.date-conference.com/workshop/w03
+notes:
+- Half-day workshop (W03) at DATE 2027 on open-source GPUs and GPGPUs, from hardware design to compilers and benchmarking
+- First edition in 2027
+- Short papers of 2 to 4 pages in IEEE format including references; double-blind review
+- Accepted papers are given as a talk or a poster; sharing them in the online proceedings is optional
+- Authors keep the copyright and may submit the work elsewhere later
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: W03 at DATE 2027
+  start: 2027-03-23
+  end: 2027-03-23
+  location: Dresden, Germany (with DATE 2027)
+  url: https://www.date-conference.com/workshop/w03
+  deadlines:
+  - kind: submission
+    date: 2027-01-29
+  - kind: notification
+    date: 2027-02-10
+  - kind: camera_ready
+    date: 2027-02-24
+    label: Final submission and registration
+sources:
+- https://www.date-conference.com/workshop/w03
+- https://www.date-conference.com/workshop
+- https://portal.core.edu.au/conf-ranks/?search=OSGAR&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Time zone of the deadlines not stated

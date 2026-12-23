@@ -1,0 +1,66 @@
+id: cmls
+name: CMLS
+full_name: International Workshop on Conceptual Modeling for Life Sciences
+type: workshop
+tier: minor
+areas: [data, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: VRAIN, Universitat Politecnica de Valencia, with INSA Lyon and Universidad Andres Bello
+organizer_country: [europe, other]
+proceedings: Springer LNCS (ER Workshops volume)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [10]
+links:
+  website: https://purl.archive.org/cmls-2026
+notes:
+- Workshop at the ER conference on conceptual modeling (er) covering data, information systems and AI for life sciences and health
+- Papers appear in the Springer LNCS ER Workshops volume (LNCS 17125 for 2026, 5 of 9 submissions accepted across the two ER 2026 workshops)
+- 10 to 16 pages in LNCS format, submitted through EasyChair and reviewed by the program committee
+- Small workshop, with a keynote and two papers on the 2026 program
+- Workshop itself not listed in ICORE2026; the host conference ER is CORE A
+editions:
+- year: 2025
+  label: 6th CMLS, at ER 2025
+  start: 2025-10-20
+  end: 2025-10-20
+  location: Poitiers, France
+  url: https://upv-pros.gitlab.io/omics-hub/cmls-2025/
+  deadlines:
+  - kind: submission
+    date: 2025-07-11
+  - kind: notification
+    date: 2025-07-28
+  - kind: camera_ready
+    date: 2025-08-18
+- year: 2026
+  label: 7th CMLS, at ER 2026
+  start: 2026-10-05
+  end: 2026-10-08
+  location: St. John's, Newfoundland, Canada
+  url: https://upv-pros.gitlab.io/omics-hub/cmls-2026/
+  deadlines:
+  - kind: submission
+    date: 2026-07-22
+    label: Full papers (extended)
+  - kind: notification
+    date: 2026-08-03
+  - kind: camera_ready
+    date: 2026-08-13
+sources:
+- https://purl.archive.org/cmls-2026
+- https://upv-pros.gitlab.io/omics-hub/cmls-2026/
+- https://upv-pros.gitlab.io/omics-hub/cmls-2025/
+- https://er2026.org/workshops.html
+- https://link.springer.com/book/978-3-032-40377-3
+- https://portal.core.edu.au/conf-ranks/?search=CMLS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The exact day of the workshop within ER 2026 (5 to 8 October) is not stated
+- CMLS 2027 not announced as of 2026-12-23
+- Deadline times and time zones not stated

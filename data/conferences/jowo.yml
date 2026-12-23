@@ -1,0 +1,58 @@
+id: jowo
+name: JOWO
+full_name: Joint Ontology Workshops
+type: workshop
+tier: minor
+areas: [ai, data]
+region: worldwide
+language: english
+frequency: annual
+organizer: IAOA (International Association for Ontology and its Applications)
+organizer_country: [international]
+proceedings: CEUR-WS (IAOA series)
+archival: true
+indexing: [Scopus, DBLP]
+rank:
+  core: Unranked
+acceptance_rate: 49% (2026, 36/73)
+typical:
+  deadline_months: [6]
+  conference_months: [9]
+links:
+  website: https://iaoa.org/index.php/jowo/
+notes:
+- Umbrella event for several ontology workshops with one common proceedings volume; 12th edition in 2026
+- Held on the first two days of FOIS 2026, on site only
+- 2026 workshops include FOUST (foundational ontology), ONTOLLM (language models and ontologies), Semantic Shields (cybersecurity modeling), FOMI (industry) and IFOW (food)
+- Each workshop has its own call for papers and program committee
+- Open access proceedings (CEUR-WS Vol-4344 in 2026)
+- The next edition, JOWO 2027, is announced for Bratislava
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 12th edition
+  start: 2026-09-21
+  end: 2026-09-22
+  location: Vitoria, Brazil (with FOIS 2026)
+  url: https://www.foisconference.org/jowo/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-06-17
+    label: Workshop papers (extended from 2026-06-03)
+  - kind: notification
+    date: 2026-07-15
+  - kind: camera_ready
+    date: 2026-07-31
+- year: 2027
+  location: Bratislava, Slovakia
+sources:
+- https://www.foisconference.org/jowo/
+- https://www.foisconference.org/program/jowo.html
+- https://iaoa.org/index.php/jowo/jowo-history/
+- https://ceur-ws.org/Vol-4344/
+- https://portal.core.edu.au/conf-ranks/?search=JOWO&by=all&source=ICORE2026
+unverified:
+- Time zone of the 2026 deadlines not stated
+- JOWO 2027 dates and deadlines not announced yet
+last_verified: 2026-12-23

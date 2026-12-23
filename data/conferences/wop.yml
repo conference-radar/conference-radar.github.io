@@ -1,0 +1,74 @@
+id: wop
+name: WOP
+full_name: Workshop on Ontology Design and Patterns
+type: workshop
+tier: minor
+areas: [data, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Association for Ontology Design and Patterns (ODPA); co-located with ISWC
+organizer_country: [international]
+proceedings: CEUR-WS
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7, 8]
+  conference_months: [10, 11]
+links:
+  website: https://odpa.github.io/workshop-on-ontology-design-and-patterns/
+notes:
+- Workshop on ontology quality, ontology design patterns and pattern-based knowledge graph engineering, including LLM-assisted ontology engineering
+- Held with the International Semantic Web Conference (ISWC), so the location rotates with ISWC (Athens 2023, Baltimore 2024, Nara 2025, Bari 2026)
+- First held in 2009; 2026 was the 17th edition
+- Proceedings in CEUR-WS (2022 Vol-3352, 2023 Vol-3636, 2025 Vol-4093 jointly with HAIBRIDGE)
+- Research papers up to 12 pages, short papers up to 6, pattern papers up to 10, excluding references; CEUR style
+- Pattern papers must also be submitted to the ODPA pattern repository on GitHub
+- Each paper is reviewed by at least two reviewers and acceptance is conditional on the requested changes
+- "Small and not very selective: 10 of 14 submissions accepted in 2023"
+- Attending normally requires registration for the main ISWC conference as well
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 16th WOP
+  start: 2025-11-02
+  end: 2025-11-03
+  location: Nara, Japan (with ISWC 2025)
+  url: https://odpa.github.io/workshop-on-ontology-design-and-patterns/2025/
+  deadlines:
+  - kind: submission
+    date: 2025-08-12
+  - kind: notification
+    date: 2025-08-29
+    label: List of accepted papers online
+- year: 2026
+  label: 17th WOP
+  start: 2026-10-25
+  end: 2026-10-25
+  location: Bari, Italy (with ISWC 2026)
+  url: https://odpa.github.io/workshop-on-ontology-design-and-patterns/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-07-30
+    tz: AoE
+    label: Extended from 2026-07-24
+  - kind: notification
+    date: 2026-09-14
+    label: List of accepted papers online
+sources:
+- https://odpa.github.io/workshop-on-ontology-design-and-patterns/2026/
+- https://odpa.github.io/workshop-on-ontology-design-and-patterns/2025/
+- https://odpa.github.io/workshop-on-ontology-design-and-patterns/2024/
+- https://odpa.github.io/
+- https://ceur-ws.org/
+- https://ceur-ws.org/Vol-4093/
+- https://ceur-ws.org/Vol-3636/
+- https://ceur-ws.org/Vol-3352/
+- https://ceur-ws.org/Vol-516/
+- https://portal.core.edu.au/conf-ranks/?search=WOP&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No CEUR-WS volume for WOP 2026 found as of 2026-12-23; the 2026 page says post-proceedings instructions will follow
+- No CEUR-WS volume for WOP 2024 found; the 2024 page says proceedings will be published via CEUR
+- No 2027 edition announced as of 2026-12-23

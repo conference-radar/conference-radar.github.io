@@ -1,0 +1,86 @@
+id: bcra
+name: BCRA
+full_name: International Conference on Blockchain Research and Applications
+type: conference
+tier: minor
+areas: [security, crypto, systems]
+region: worldwide
+language: english
+frequency: annual
+organizer: BCRA steering committee (Zhejiang University, University of Stavanger, University of Wisconsin-Eau Claire); 2027 chairs from Guangzhou University, Beijing Institute of Technology and The Hong Kong Polytechnic University
+organizer_country: [china, europe, usa]
+proceedings: Springer CCIS
+archival: true
+indexing: [EI]
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1, 4, 5]
+  conference_months: [7, 8]
+links:
+  website: https://yiji-lin.github.io/bcra_conference_2027/
+notes:
+- Linked to the Elsevier journal Blockchain Research and Applications
+- Held in Hangzhou 2024, Hong Kong 2025, Palermo 2026 and Guangzhou 2027
+- 2027 papers appear in Springer CCIS (EI Compendex); outstanding papers are recommended to a journal instead
+- In 2026 full papers went to the journal and short papers to Springer CCIS
+- Papers up to 20 pages in Springer format including references; double-blind review; two submission rounds in 2027
+- Tracks cover blockchain theory, consensus, architectures, security, applications, AI and digital assets
+- Different from the International Congress on Blockchain and Applications (BLOCKCHAIN)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-07-10
+  end: 2026-07-15
+  location: Palermo, Italy
+  url: https://bcra-conf.seedsbit.com/
+  deadlines:
+  - kind: submission
+    date: 2026-04-03
+    tz: AoE
+    label: Extended
+  - kind: notification
+    date: 2026-05-12
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-06-05
+    tz: AoE
+- year: 2027
+  start: 2027-07-09
+  end: 2027-07-13
+  location: Guangzhou, China
+  url: https://yiji-lin.github.io/bcra_conference_2027/
+  status: tentative
+  deadlines:
+  - kind: submission
+    date: 2027-01-31
+    time: "23:59"
+    tz: AoE
+    label: Round 1
+  - kind: notification
+    date: 2027-03-31
+    tz: AoE
+    label: Round 1
+  - kind: submission
+    date: 2027-04-15
+    time: "23:59"
+    tz: AoE
+    label: Round 2
+  - kind: notification
+    date: 2027-05-15
+    tz: AoE
+    label: Round 2
+  - kind: camera_ready
+    date: 2027-06-15
+    time: "23:59"
+    tz: AoE
+sources:
+- https://yiji-lin.github.io/bcra_conference_2027/
+- https://bcra-conf.seedsbit.com/
+- https://bcra-conf.seedsbit.com/calls/research-papers
+- https://bcra-conf.github.io/2025/
+- https://conf.researchr.org/series/bcra
+- https://portal.core.edu.au/conf-ranks/?search=BCRA&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- All 2027 dates are marked tentative on the site, which still has placeholder contact details

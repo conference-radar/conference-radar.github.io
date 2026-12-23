@@ -1,0 +1,59 @@
+id: wcaisr
+name: WcAISR
+full_name: World Conference on Autonomous Intelligent Systems & Robotics
+type: conference
+tier: minor
+areas: [ai, general]
+region: south-asia
+language: english
+organizer: Department of Computer Science and Engineering, Chandigarh University
+organizer_country: [india]
+proceedings: IEEE Xplore (submitted, subject to approval)
+archival: true
+rank:
+  core: Unranked
+fee: 6,000 INR plus tax for full-time students who are IEEE members (2027, Indian authors)
+typical:
+  deadline_months: [11]
+  conference_months: [1]
+links:
+  website: https://www.cuchd.in/conference/wcaisr-2027/
+notes:
+- University-run conference on robotics, autonomous systems and AI at Chandigarh University, Mohali, India
+- The site states technical co-sponsorship by IEEE RAS and gives IEEE conference record number 72076
+- The university's earlier WcCST 2026 and InCACCT 2023 conferences are in IEEE Xplore
+- Accepted and presented papers are submitted to IEEE Xplore for possible inclusion
+- Hybrid, in person and virtual; papers up to 6 pages in IEEE two-column format
+- Double-blind review; submission through Microsoft CMT; first review results planned 5 days after the deadline
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  start: 2027-01-21
+  end: 2027-01-22
+  location: Mohali, Punjab, India (hybrid)
+  url: https://www.cuchd.in/conference/wcaisr-2027/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-11-20
+  - kind: other
+    date: 2026-11-30
+    label: Revised papers due
+  - kind: notification
+    date: 2026-12-05
+    label: Final acceptance
+  - kind: camera_ready
+    date: 2026-12-15
+sources:
+- https://www.cuchd.in/conference/wcaisr-2027/
+- https://www.cuchd.in/conference/wcaisr-2027/submission-guidelines.php
+- https://www.cuchd.in/conference/wcaisr-2027/camera-ready-submission.php
+- https://api.crossref.org/works?query.container-title=World+Conference+on+Computational+Science+and+Technology+WcCST&filter=prefix:10.1109,from-pub-date:2022&rows=15&select=container-title,event
+- https://api.crossref.org/works?query.container-title=Advancement+in+Computation+%26+Computer+Technologies+InCACCT&filter=prefix:10.1109,from-pub-date:2022&rows=15&select=container-title,event
+- https://portal.core.edu.au/conf-ranks/?search=WcAISR&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The IEEE record and the IEEE RAS co-sponsorship are stated only on the conference site; not confirmed on an IEEE page
+- No earlier edition or published proceedings found
+- WcCST and InCACCT in IEEE Xplore are taken from the publisher's Crossref records
+- Deadline times and time zones not stated; the page calls its dates proposed

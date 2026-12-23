@@ -1,0 +1,54 @@
+id: context4agents
+name: Context4Agents
+full_name: "Workshop on Contextual Intelligence for AI Agents: Retrieval, Memory, and Reasoning"
+type: workshop
+tier: minor
+areas: [ai, nlp, data]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Workshop organizers (Hippocratic AI, Xi'an Jiaotong University, UIUC, Hong Kong Polytechnic University, Stanford University, Georgia Tech, NYU Shanghai, University of Notre Dame); co-located with ACM WSDM
+organizer_country: [usa, china]
+proceedings: ACM WSDM Companion Proceedings (planned)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [12]
+  conference_months: [2]
+links:
+  website: https://context4agents.github.io/
+notes:
+- Half-day workshop with WSDM 2027 on how AI agents retrieve evidence, keep memory up to date and reason over changing context
+- Papers up to 6 pages plus references and appendices, ACM sigconf format, double-blind review on OpenReview
+- WSDM 2027 plans to include accepted workshop papers in its Companion Proceedings
+- In-person only; papers not presented in person are left out of the Companion Proceedings
+- 24 accepted papers in 2027
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: with WSDM 2027
+  start: 2027-02-19
+  end: 2027-02-19
+  location: Hong Kong, China (with WSDM 2027)
+  url: https://context4agents.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-12-03
+    tz: AoE
+    label: Extended from November 30
+  - kind: notification
+    date: 2026-12-18
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-12-29
+    tz: AoE
+sources:
+- https://context4agents.github.io/
+- https://www.wsdm-conference.org/2027/accepted-workshops.html
+- https://portal.core.edu.au/conf-ranks/?search=Context4Agents&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Inclusion in the Companion Proceedings is subject to final author instructions from WSDM
+- Not known whether there will be further editions

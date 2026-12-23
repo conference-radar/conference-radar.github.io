@@ -1,0 +1,60 @@
+id: hufpei
+name: HUFPEI
+full_name: International Workshop on Human Understanding, Future Prediction, and Embodied Intelligence
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: japan
+language: english
+organizer: Workshop organizers from Toyota Technological Institute, Kyoto Institute of Technology, University of Hyogo and partners in the USA and Switzerland; co-located with ACCV
+organizer_country: [japan, usa]
+proceedings: Springer LNCS (ACCV 2026 workshop proceedings), also on CVF Open Access
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [10]
+  conference_months: [12]
+links:
+  website: https://hufpei-workshop.github.io/accv2026/
+notes:
+- Full-day workshop at ACCV 2026 linking human pose and motion understanding, trajectory prediction and robot motion learning
+- Original papers of up to 14 pages in ACCV format (Springer LNCS), double-blind review on OpenReview
+- Accepted original papers are published in the ACCV 2026 workshop proceedings (Springer LNCS), with author versions on CVF Open Access
+- Papers already published or accepted elsewhere in 2026 can be presented without full peer review; these are not in the proceedings
+- Best paper, honorable mention and best student paper awards planned
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-12-15
+  end: 2026-12-15
+  location: Osaka, Japan (with ACCV 2026)
+  url: https://hufpei-workshop.github.io/accv2026/
+  deadlines:
+  - kind: submission
+    date: 2026-10-01
+    time: "23:59"
+    tz: UTC
+    label: Original papers
+  - kind: notification
+    date: 2026-10-15
+    time: "23:59"
+    tz: UTC
+    label: Original papers
+  - kind: camera_ready
+    date: 2026-10-24
+    time: "23:59"
+    tz: UTC
+  - kind: other
+    date: 2026-10-22
+    time: "23:59"
+    tz: UTC
+    label: Presentation requests for published papers
+sources:
+- https://hufpei-workshop.github.io/accv2026/
+- https://accv2026.org/workshops/
+- https://openaccess.thecvf.com/ACCV2026_workshops/HUFPEI
+- https://portal.core.edu.au/conf-ranks/?search=HUFPEI&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No information on earlier or later editions

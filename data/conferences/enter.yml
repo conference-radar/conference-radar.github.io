@@ -1,0 +1,80 @@
+id: enter
+name: ENTER
+full_name: ENTER eTourism Conference (International Conference on Information and Communication Technologies in Tourism)
+type: conference
+tier: minor
+areas: [general, data, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: International Federation for IT and Travel & Tourism (IFITT)
+organizer_country: [international]
+proceedings: Springer (full papers); IFITT adjunct proceedings (working papers)
+archival: true
+indexing: [Scopus]
+rank:
+  core: C
+typical:
+  deadline_months: [9, 10]
+  conference_months: [1, 2]
+links:
+  website: https://ifitt.net/enter-conference/
+notes:
+- Annual conference of IFITT on information technology in travel and tourism, including AI, recommender systems, data analytics and smart destinations
+- Running since 1994; recent hosts are Izmir (2024), Wroclaw (2025) and Breda (2026)
+- Full papers up to 12 pages go to Scopus-indexed Springer proceedings, published a few months after the event
+- Working papers up to 5 pages appear in open access adjunct proceedings by IFITT; presentations, posters and round tables are not published
+- Double-blind review for full and working papers
+- A doctoral workshop is held on the first day (12 January in 2027)
+- "CORE rank: C (ICORE2026)"
+editions:
+- year: 2025
+  start: 2025-02-17
+  end: 2025-02-21
+  location: Wroclaw, Poland
+  url: https://easychair.org/cfp/ENTER25
+  deadlines:
+  - kind: submission
+    date: 2024-10-13
+- year: 2027
+  start: 2027-01-12
+  end: 2027-01-16
+  location: Universidad Autonoma de Madrid, Madrid, Spain
+  url: https://ifitt.net/enter-conference/enter27/call-for-contributions-for-enter27/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-09-27
+    time: "23:59"
+    tz: AoE
+    label: Full papers (extended from 2026-09-13)
+  - kind: notification
+    date: 2026-10-15
+    label: Full papers, initial acceptance
+  - kind: camera_ready
+    date: 2026-10-29
+    time: "23:59"
+    tz: AoE
+    label: Full papers, revised version
+  - kind: submission
+    date: 2026-10-25
+    time: "23:59"
+    tz: AoE
+    label: Working papers
+  - kind: submission
+    date: 2026-11-11
+    time: "23:59"
+    tz: AoE
+    label: Presentations, posters, demos and research discussions (not published)
+sources:
+- https://ifitt.net/enter-conference/enter27/call-for-contributions-for-enter27/
+- https://ifitt.net/enter-conference/
+- https://ifitt.net/enter-conference/enter27/
+- https://easychair.org/cfp/ENTER27
+- https://easychair.org/cfp/ENTER25
+- https://portal.core.edu.au/conf-ranks/?search=ENTER&by=all&source=ICORE2026
+unverified:
+- Exact dates and deadlines of ENTER26 (Breda, Netherlands)
+- The EasyChair call gives 2026-10-11 for ENTER27 working papers; the IFITT page gives 2026-10-25, which is used here
+- Acceptance rate not found on official pages
+last_verified: 2026-12-23

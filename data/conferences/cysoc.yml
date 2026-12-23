@@ -1,0 +1,59 @@
+id: cysoc
+name: CySoc
+full_name: International Workshop on Cyber Social Threats
+type: workshop
+tier: minor
+areas: [data, nlp, ai, security]
+region: worldwide
+language: english
+frequency: annual
+organizer: CySoc workshop organizers; co-located with AAAI ICWSM
+organizer_country: [international]
+proceedings: ICWSM Workshop Proceedings (AAAI)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3, 4]
+  conference_months: [5, 6]
+links:
+  website: https://cy-soc.github.io/
+notes:
+- Workshop on online harms such as misinformation, hate speech, harassment, extremism and coordinated manipulation, mixing computing and social science
+- Usually held with ICWSM (Atlanta 2022, Buffalo 2024, Copenhagen 2025, Los Angeles 2026); with the ACM Web Conference in Austin in 2023
+- Papers appear in the ICWSM Workshop Proceedings with a DOI per paper
+- Full papers up to 11 pages, position and short papers up to 5, demos up to 4; AAAI format, double-blind
+- Non-archival option with a two-page extended abstract for published or under-review work
+- Not listed in ICORE2026 (ICWSM itself is CORE A)
+editions:
+- year: 2025
+  label: 6th CySoc, with ICWSM 2025
+  start: 2025-06-23
+  end: 2025-06-23
+  location: Copenhagen, Denmark
+  url: https://cy-soc.github.io/2025/
+  deadlines:
+  - kind: submission
+    date: 2025-04-10
+    tz: AoE
+- year: 2026
+  label: 7th CySoc, with ICWSM 2026
+  start: 2026-05-26
+  end: 2026-05-26
+  location: Los Angeles, CA, USA
+  url: https://cy-soc.github.io/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-03-25
+  - kind: notification
+    date: 2026-04-08
+sources:
+- https://cy-soc.github.io/
+- https://cy-soc.github.io/2026/
+- https://cy-soc.github.io/2025/
+- https://workshop-proceedings.icwsm.org/index.php?year=2026
+- https://portal.core.edu.au/conf-ranks/?search=CySoc&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2027 edition not announced yet; the ICWSM 2027 workshop list is not out
+- Deadline time zone of the 2026 edition not stated

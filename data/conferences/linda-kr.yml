@@ -1,0 +1,48 @@
+id: linda-kr
+name: LINDA (KR)
+full_name: Workshop on Logical approaches to handling INconsistent DAta
+type: workshop
+tier: minor
+areas: [data, ai]
+region: europe
+language: english
+organizer: Researchers from CNRS (University of Bordeaux and DI ENS) and Paderborn University; co-located with KR 2026
+organizer_country: [europe]
+proceedings: None (extended abstracts on the workshop website)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4]
+  conference_months: [7]
+links:
+  website: https://linda-workshop26.cs.uni-paderborn.de/
+notes:
+- Logic-based methods for inconsistent data, such as database and knowledge base repairs, inconsistency-tolerant query answering and inconsistency measures
+- Brings together the database, knowledge representation and Semantic Web communities
+- Extended abstracts of 2 to 5 pages excluding references, single-blind review; summaries of published work are welcome
+- No formal proceedings, so papers can be submitted elsewhere
+- Different from LInDA (Linguistic Information for Downstream Applications)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-07-24
+  end: 2026-07-24
+  location: Lisbon, Portugal (with KR 2026, part of FLoC 2026)
+  url: https://linda-workshop26.cs.uni-paderborn.de/
+  deadlines:
+  - kind: submission
+    date: 2026-04-25
+    tz: AoE
+    label: Extended abstracts (updated date)
+  - kind: notification
+    date: 2026-05-22
+  - kind: camera_ready
+    date: 2026-06-22
+    tz: AoE
+sources:
+- https://linda-workshop26.cs.uni-paderborn.de/
+- https://portal.core.edu.au/conf-ranks/?search=LINDA&by=all&source=ICORE2026
+unverified:
+- Whether earlier editions exist, and any plan for a next edition
+last_verified: 2026-12-23

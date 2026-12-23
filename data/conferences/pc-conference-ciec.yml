@@ -1,0 +1,73 @@
+id: pc-conference-ciec
+name: PC Conference (CIEC)
+full_name: PC Conference
+name_local: PCカンファレンス
+type: conference
+tier: domestic
+areas: [general]
+region: japan
+language: japanese
+frequency: annual
+organizer: CIEC (Council for Improvement of Education through Computers) and the National Federation of University Co-operative Associations
+organizer_country: [japan]
+proceedings: PC Conference website (open PDF)
+archival: false
+fee: 7,000 JPY (2026, non-member); 5,000 JPY for CIEC or university co-op members; 2,000 JPY for students
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4, 6]
+  conference_months: [8]
+links:
+  website: https://conference.ciec.or.jp/
+notes:
+- National conference on education with computers (programming education, teaching tools, use of data, active learning)
+- Presentation application with an abstract in April, then a 2 to 4 page paper in June
+- Presentations are accepted or rejected on the application; no peer review of the papers is described
+- The first author must be a CIEC member or a member of a university co-op in the federation (not required in the U-18 category)
+- Oral (25 minutes) and poster presentations; categories for general, student and U-18 authors, with paper awards
+- All papers are free to download from the conference website about a week before the event
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-08-21
+  end: 2025-08-23
+  location: Kagoshima University, Kagoshima, Japan
+  url: https://conference.ciec.or.jp/2025pcc/
+  deadlines:
+  - kind: abstract
+    date: 2025-04-30
+    label: Presentation application
+  - kind: submission
+    date: 2025-06-30
+    label: Papers of accepted presentations
+- year: 2026
+  start: 2026-08-17
+  end: 2026-08-19
+  location: Toyo University Akabanedai Campus, Tokyo, Japan
+  url: https://conference.ciec.or.jp/2026pcc/
+  deadlines:
+  - kind: abstract
+    date: 2026-04-30
+    time: "23:59"
+    tz: JST
+    label: Presentation application
+  - kind: notification
+    date: 2026-05-29
+  - kind: submission
+    date: 2026-06-30
+    time: "23:59"
+    tz: JST
+    label: Papers of accepted presentations
+sources:
+- https://conference.ciec.or.jp/
+- https://conference.ciec.or.jp/2026pcc/
+- https://conference.ciec.or.jp/2026pcc/overview/
+- https://conference.ciec.or.jp/2026pcc/program/subcommittee/
+- https://conference.ciec.or.jp/2026pcc/program/subcommittee/s-application.html
+- https://conference.ciec.or.jp/2025pcc/
+- https://conference.ciec.or.jp/2025pcc/overview/application.html
+- https://portal.core.edu.au/conf-ranks/?search=PC+Conference&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2027 dates and location not announced yet

@@ -1,0 +1,65 @@
+id: overture
+name: Overture
+full_name: Overture Workshop
+type: workshop
+tier: minor
+areas: [software]
+region: europe
+language: english
+frequency: annual
+organizer: Overture (VDM) community; 2026 chairs from Software Research Associates (Japan) and Newcastle University (UK)
+organizer_country: [international]
+proceedings: Technical report on the Overture website
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3, 5]
+  conference_months: [5, 6]
+links:
+  website: https://www.overturetool.org/workshops/
+notes:
+- Workshop on the Vienna Development Method (VDM), the open-source Overture tools and related formal methods; running since 2005
+- Refereed by the program committee, but the proceedings are only a technical report posted online
+- Full papers up to 15 pages and tool reports up to 8 pages (LNCS format), or extended abstracts up to 2000 words
+- Often co-located with the FM symposium (Milan 2024, Tokyo 2026); the month changes from year to year
+- 2025 was a joint summit with the INTO-CPS Association at Aarhus University
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 23rd edition (INTO-CPS Overture Summit)
+  start: 2025-06-11
+  end: 2025-06-12
+  location: Aarhus University, Denmark
+  url: https://www.overturetool.org/workshops/23rd-overture-workshop.html
+  deadlines:
+  - kind: submission
+    date: 2025-05-09
+    label: Extended from 2025-04-25
+  - kind: notification
+    date: 2025-05-19
+  - kind: camera_ready
+    date: 2025-06-08
+- year: 2026
+  label: 24th edition
+  start: 2026-05-18
+  end: 2026-05-18
+  location: National Institute of Informatics, Tokyo, Japan and online (with FM 2026)
+  url: https://www.overturetool.org/workshops/24th-overture-workshop.html
+  deadlines:
+  - kind: submission
+    date: 2026-03-09
+    label: Extended
+  - kind: notification
+    date: 2026-04-06
+  - kind: camera_ready
+    date: 2026-05-04
+sources:
+- https://www.overturetool.org/workshops/24th-overture-workshop.html
+- https://www.overturetool.org/workshops/23rd-overture-workshop.html
+- https://www.overturetool.org/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=Overture&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadline time zone not stated
+- No 2027 edition announced yet

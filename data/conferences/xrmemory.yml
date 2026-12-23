@@ -1,0 +1,93 @@
+id: xrmemory
+name: XRMemory
+full_name: International Workshop on Spatial Memory in XR
+type: workshop
+tier: minor
+areas: [general, vision]
+region: worldwide
+language: english
+frequency: multiple-per-year
+organizer: La Trobe University and KAIST with Columbia University, University of Calgary and Adelaide University
+organizer_country: [australia, korea]
+proceedings: IEEE Digital Library (IEEE VR or ISMAR workshop proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1, 7, 12]
+  conference_months: [2, 3, 10]
+links:
+  website: https://xrmemory.org/
+notes:
+- Half-day workshop on capturing, representing and replaying spatial experiences in extended reality; 5th edition in 2027
+- Held twice a year since 2025, at IEEE VR and at ISMAR
+- Papers of 2 to 6 pages excluding references, in IEEE VGTC format; position, research, survey and project papers
+- Single-blind review; at least one author is expected to attend in person
+- For 2027 the organizers intend to submit eligible accepted papers to the IEEE Digital Library, subject to IEEE requirements
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 3rd edition (IEEE VR)
+  start: 2026-03-22
+  end: 2026-03-22
+  location: Daegu, Korea (with IEEE VR 2026)
+  url: https://sites.google.com/view/xrmemory26-ieee-vr2026/main
+  deadlines:
+  - kind: submission
+    date: 2026-01-06
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-01-20
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-01-27
+    time: "23:59"
+    tz: AoE
+- year: 2026
+  label: 4th edition (ISMAR)
+  start: 2026-10-06
+  end: 2026-10-06
+  location: Bari, Italy (with ISMAR 2026)
+  url: https://xrmemory.org/workshop/ismar2026/
+  deadlines:
+  - kind: submission
+    date: 2026-07-05
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-07-17
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-07-31
+    time: "23:59"
+    tz: AoE
+- year: 2027
+  label: 5th edition (IEEE VR)
+  start: 2027-02-28
+  end: 2027-02-28
+  location: Melbourne, Australia (with IEEE VR 2027)
+  url: https://xrmemory.org/workshop/vr2027/
+  deadlines:
+  - kind: submission
+    date: 2026-12-15
+    time: "23:59"
+    tz: AoE
+    label: Extended
+  - kind: notification
+    date: 2026-12-28
+    label: Planned
+  - kind: camera_ready
+    date: 2027-01-12
+    time: "23:59"
+    tz: AoE
+sources:
+- https://xrmemory.org/workshop/vr2027/
+- https://xrmemory.org/workshop/ismar2026/
+- https://sites.google.com/view/xrmemory26-ieee-vr2026/main
+- https://xrmemory.org/archive/
+- https://ieeevr.org/2027/program/workshop/
+- https://portal.core.edu.au/conf-ranks/?search=XRMemory&by=all&source=ICORE2026
+last_verified: 2026-12-23

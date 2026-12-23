@@ -1,0 +1,54 @@
+id: seas-fse
+name: SEAS
+full_name: International Workshop on Software Engineering for Agentic Scientific Workflows
+type: workshop
+tier: minor
+areas: [software, ai]
+region: worldwide
+language: english
+organizer: Workshop chairs (Humboldt-Universitaet zu Berlin, Hasso Plattner Institute, Tencent, ICSI and UC Berkeley, University of Illinois Urbana-Champaign); co-located with ACM FSE
+organizer_country: [europe, usa, china]
+proceedings: ACM DL (extended abstracts)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2]
+  conference_months: [7]
+links:
+  website: https://seas-workshop.org/
+notes:
+- One-day workshop at ACM FSE on engineering scientific workflows driven by AI agents
+- First edition in 2027
+- All accepted papers are published as extended abstracts in the ACM Digital Library, free of article processing charges
+- Research and experience papers up to 5 pages, position papers up to 4, demo, tool and dataset papers up to 3, references included
+- Single-blind, at least three reviews per paper, submitted through HotCRP
+- On-site only; selected papers may be invited to a possible special issue of ACM TAAS
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: 1st edition, with FSE 2027
+  start: 2027-07-12
+  end: 2027-07-12
+  location: Shenzhen, China (with ACM FSE 2027)
+  url: https://seas-workshop.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-02-11
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-03-18
+  - kind: camera_ready
+    date: 2027-04-08
+    time: "23:59"
+    tz: AoE
+sources:
+- https://seas-workshop.org/
+- https://seas-workshop.org/cfp/
+- https://conf.researchr.org/track/fse-2027/fse-2027-workshops
+- https://portal.core.edu.au/conf-ranks/?search=SEAS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Region set to worldwide because it follows FSE, which rotates

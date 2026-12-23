@@ -1,0 +1,56 @@
+id: asdam
+name: ASDAM
+full_name: International Conference on Advanced Semiconductor Devices and Microsystems
+type: conference
+tier: minor
+areas: [general]
+region: europe
+language: english
+frequency: biennial
+organizer: Institute of Electrical Engineering of the Slovak Academy of Sciences, Slovak University of Technology in Bratislava (FEI STU), Slovak Chips Competence Centre
+organizer_country: [europe]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+fee: 550 EUR regular, 450 EUR student (2026, early)
+typical:
+  deadline_months: [6, 8]
+  conference_months: [10]
+links:
+  website: https://www.asdam.sk/
+notes:
+- Biennial conference on semiconductor materials, power and microwave devices, sensors, MEMS and photonics
+- Held in Slovakia, in Smolenice up to 2024 and in Bratislava in 2026
+- Earlier proceedings carry IEEE DOIs; the 2026 page says the proceedings are published by the IEEE Electron Devices Society
+- Abstract first, full paper about two months later
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  start: 2024-10-20
+  end: 2024-10-23
+  location: Smolenice, Slovakia
+- year: 2026
+  start: 2026-10-07
+  end: 2026-10-09
+  location: Bratislava, Slovakia (Radisson Blu Carlton Hotel)
+  url: https://www.asdam.sk/
+  deadlines:
+  - kind: abstract
+    date: 2026-06-22
+    label: Extended from 15 June
+  - kind: notification
+    date: 2026-07-07
+    label: Abstract confirmation
+  - kind: submission
+    date: 2026-08-21
+    label: Full papers
+sources:
+- https://www.asdam.sk/
+- https://www.asdam.sk/fees
+- https://doi.org/10.1109/asdam63148.2024
+- https://portal.core.edu.au/conf-ranks/?search=ASDAM&by=all&source=ICORE2026
+unverified:
+- The home page still lists the earlier dates (abstract 15 June, full paper 14 August 2026); the deadlines page shows the later ones used here
+- 2026 volume in IEEE Xplore
+last_verified: 2026-12-23

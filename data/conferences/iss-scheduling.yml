@@ -1,0 +1,64 @@
+id: iss-scheduling
+name: ISS (Scheduling)
+full_name: International Symposium on Scheduling
+name_local: スケジューリング国際シンポジウム
+type: conference
+tier: minor
+areas: [ai, systems, general]
+region: japan
+language: english
+frequency: biennial
+organizer: Scheduling Society of Japan
+organizer_country: [japan]
+proceedings: None (participants only)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1, 2, 3]
+  conference_months: [6, 7]
+links:
+  website: https://www.scheduling.jp/iss/2027/
+notes:
+- International symposium of the Scheduling Society of Japan on scheduling theory, optimization, AI for scheduling, production planning and logistics
+- Papers are reviewed, but the proceedings are given only to participants
+- Selected papers are recommended to a special issue of JAMDSM, a journal of the Japan Society of Mechanical Engineers
+- Papers of up to 6 pages, in English
+- Held in Japan since 2002, every odd year since 2009 (Nagoya 2017, Matsue 2019, online 2021, Tsukuba 2023, Tokyo 2025, Osaka 2027)
+- Not related to ACM ISS (Interactive Surfaces and Spaces)
+editions:
+- year: 2025
+  start: 2025-06-28
+  end: 2025-06-30
+  location: Tokyo, Japan (Waseda University)
+  url: https://www.scheduling.jp/iss/2025/
+  deadlines:
+  - kind: submission
+    date: 2025-03-21
+    label: Extended from 2025-01-31 and 2025-02-28
+  - kind: notification
+    date: 2025-05-07
+  - kind: camera_ready
+    date: 2025-05-28
+- year: 2027
+  start: 2027-07-10
+  end: 2027-07-12
+  location: Ibaraki, Osaka, Japan (Ritsumeikan University, Osaka-Ibaraki Campus)
+  url: https://www.scheduling.jp/iss/2027/
+  status: tentative
+  deadlines:
+  - kind: submission
+    date: 2027-01-31
+    tz: JST
+sources:
+- https://www.scheduling.jp/iss/2027/
+- https://www.scheduling.jp/iss/2027/wp-content/uploads/2026/09/ISS2027_CFP_ver1.0.pdf
+- https://www.scheduling.jp/iss/2027/submission-iss-2027-international-symposium-on-scheduling-2027/
+- https://www.scheduling.jp/iss/2025/
+- https://www.scheduling.jp/iss/2025/important-dates/
+- https://www.scheduling.jp/iss/2025/proceedings/
+- https://www.scheduling.jp/about/%e3%82%b9%e3%82%b1%e3%82%b8%e3%83%a5%e3%83%bc%e3%83%aa%e3%83%b3%e3%82%b0%e5%9b%bd%e9%9a%9b%e3%82%b7%e3%83%b3
+- https://portal.core.edu.au/conf-ranks/?search=Scheduling&by=all&source=ICORE2026
+unverified:
+- The 2027 call for papers labels its dates tentative; notification (mid April) and final paper (mid May) have no exact day
+last_verified: 2026-12-23

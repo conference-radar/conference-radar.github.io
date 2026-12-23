@@ -1,0 +1,52 @@
+id: osmses
+name: OSMSES
+full_name: International Workshop on Open Source Modelling and Simulation of Energy Systems
+type: workshop
+tier: minor
+areas: [general, software]
+region: europe
+language: english
+frequency: biennial
+organizer: Karlsruhe Institute of Technology (KIT), AIT Austrian Institute of Technology and Forschungszentrum Juelich
+organizer_country: [europe]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [3]
+links:
+  website: https://www.osmses2026.kit.edu/
+notes:
+- Workshop on open-source tools for modelling and simulation of power and energy systems, including co-simulation, real-time simulation and data or ML based models
+- Held in Aachen 2022 and 2023, Vienna 2024 and Karlsruhe 2026; the organizers announce the next one for 2028 in Grenoble, France
+- All four editions have proceedings in IEEE Xplore
+- Full papers up to 6 pages in IEEE conference format, plus tutorial proposals; papers must link to the open source or open data
+- Papers that are not presented are left out of IEEE Xplore
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 4th edition
+  start: 2026-03-23
+  end: 2026-03-25
+  location: Karlsruhe, Germany
+  url: https://www.osmses2026.kit.edu/
+  deadlines:
+  - kind: submission
+    date: 2026-01-18
+    label: Papers and tutorials (extended from 2025-12-19)
+  - kind: notification
+    date: 2026-02-11
+  - kind: camera_ready
+    date: 2026-03-04
+sources:
+- https://www.osmses2026.kit.edu/
+- https://www.osmses2026.kit.edu/archive.php
+- https://www.osmses2024.org/osmses-2024
+- https://portal.core.edu.au/conf-ranks/?search=OSMSES&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Exact dates of the 2028 edition in Grenoble are not announced
+- Deadline time zone not stated
+- The 2026 page gives two dates for the final paper, March 4 in the date list and February 27 in the submission guidelines

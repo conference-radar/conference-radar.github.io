@@ -1,0 +1,63 @@
+id: lovif
+name: LoViF
+full_name: Workshop on Low-Level Vision Frontiers with Generative AI, Preference Optimization, and Agentic Systems
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Workshop organizers led by University of Science and Technology of China, with Tencent, University of Texas at Austin, Nanyang Technological University, National University of Singapore and others; co-located with CVPR or ECCV
+organizer_country: [china, usa, singapore]
+proceedings: Workshop proceedings of the host conference (CVF Open Access for CVPR 2026; ECCV 2026 Workshops proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3, 7]
+  conference_months: [6, 9]
+links:
+  website: https://lovif-eccv2026-workshop.github.io/
+notes:
+- Second edition adds world models to its topics and title
+- Workshop on image and video restoration, enhancement, compression and quality assessment with generative models and agents
+- Held twice in 2026, first at CVPR in Denver and then at ECCV in Malmo
+- Runs challenges alongside the papers, such as all-in-one image restoration; challenge papers share the paper deadline (ECCV 2026)
+- 5 to 14 pages excluding references for the ECCV workshop proceedings, up to 8 pages excluding references at CVPR
+- Submission through OpenReview
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition, with CVPR 2026
+  start: 2026-06-04
+  end: 2026-06-04
+  location: Denver, Colorado, USA (with CVPR 2026)
+  url: https://lovif-cvpr2026-workshop.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-03-12
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-03-25
+- year: 2026
+  label: 2nd edition, with ECCV 2026
+  start: 2026-09-09
+  end: 2026-09-09
+  location: Malmo, Sweden (with ECCV 2026)
+  url: https://lovif-eccv2026-workshop.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-07-24
+    label: Workshop and challenge papers (extended from Jul 10)
+sources:
+- https://lovif-eccv2026-workshop.github.io/
+- https://lovif-cvpr2026-workshop.github.io/
+- https://openaccess.thecvf.com/CVPR2026_workshops/LoViF
+- https://eccv.ecva.net/Conferences/2026/Workshops
+- https://portal.core.edu.au/conf-ranks/?search=LoViF&by=all&source=ICORE2026
+unverified:
+- The ECCV 2026 page gives 2026-07-24 (extended) at the top but still 2026-07-10 in the dates section
+- Notification and camera-ready dates for ECCV 2026 were listed as TBD
+- Next edition (2027) not announced yet
+last_verified: 2026-12-23

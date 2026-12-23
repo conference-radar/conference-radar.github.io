@@ -1,0 +1,62 @@
+id: enviroinfo
+name: EnviroInfo
+full_name: International Conference on Environmental Informatics
+type: conference
+tier: minor
+areas: [general, data]
+region: europe
+language: english
+frequency: annual
+organizer: Gesellschaft für Informatik (GI) with a host university
+organizer_country: [europe]
+proceedings: Springer (Progress in IS), GI Lecture Notes in Informatics (LNI)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [9]
+links:
+  website: https://enviroinfo2026.gi.de/
+notes:
+- Long-running interdisciplinary conference on environmental informatics; 40th edition in 2026
+- Topics include environmental information systems, monitoring and modelling, GIS, green IT and green coding, AI for sustainability and energy
+- Full papers (15 pages) appear in the Springer book series Progress in IS; short and work-in-progress papers (8 pages) in GI LNI, open access
+- Full and short papers are peer reviewed; posters and talk-only contributions are not published
+- The 2026 edition was held together with the annual meeting of the Polish Association of Environmental Economists
+- Cairo in 2024, Potsdam in 2025, Lodz in 2026
+editions:
+- year: 2025
+  start: 2025-09-17
+  end: 2025-09-19
+  location: Potsdam, Germany
+  url: https://enviroinfo2025.gi.de/
+- year: 2026
+  start: 2026-09-09
+  end: 2026-09-11
+  location: Lodz, Poland
+  url: https://enviroinfo2026.gi.de/
+  deadlines:
+  - kind: submission
+    date: 2026-07-08
+    label: Full and short papers (extended)
+  - kind: submission
+    date: 2026-07-20
+    label: Posters and talk-only
+  - kind: notification
+    date: 2026-07-31
+  - kind: camera_ready
+    date: 2026-08-31
+sources:
+- https://enviroinfo2026.gi.de/
+- https://enviroinfo2026.gi.de/important-dates
+- https://enviroinfo2026.gi.de/publication-guidelines
+- https://enviroinfo2026.gi.de/call-for-papers
+- https://enviroinfo2025.gi.de/
+- https://www.springer.com/book/9783031852831
+- https://portal.core.edu.au/conf-ranks/?search=EnviroInfo&by=all&source=ICORE2026
+unverified:
+- EnviroInfo 2027 dates and location (the 2027 site still shows the 2026 text)
+- Locations before 2024 not checked on official pages
+- Acceptance rate
+last_verified: 2026-12-23

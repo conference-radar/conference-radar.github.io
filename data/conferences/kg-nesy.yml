@@ -1,0 +1,70 @@
+id: kg-nesy
+name: KG-NeSy
+full_name: Workshop on Knowledge Graphs and Neurosymbolic AI
+type: workshop
+tier: minor
+areas: [ai, data]
+region: europe
+language: english
+frequency: annual
+organizer: Workshop organizers from TU Wien, WU Vienna, University of Vienna, USTP (St. Poelten) and Wright State University
+organizer_country: [europe, usa]
+proceedings: CEUR-WS (ISWC workshops joint volume)
+archival: true
+acceptance_rate: 48% (2026, 12/25)
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [9, 10]
+links:
+  website: https://kg-nesy.github.io/
+notes:
+- Workshop on the interplay of knowledge graphs and neurosymbolic AI (embeddings, design patterns, retrieval, applications)
+- Host event changes; AIROV 2024 (Innsbruck), SEMANTiCS 2025 (Vienna) and ISWC 2026 (Bari)
+- 2026 papers are in CEUR-WS Vol-4313, a joint volume of ISWC 2026 workshops
+- Full papers 12 to 15 pages, short papers 5 to 8 pages, extended abstracts of published papers 2 to 4 pages, CEUR-ART one-column style
+- Single-blind review with at least two reviewers per paper
+- 2026 program was a full day with nine full papers, two short papers and one extended abstract accepted
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 2nd edition, with SEMANTiCS 2025
+  start: 2025-09-03
+  end: 2025-09-03
+  location: Vienna, Austria
+  url: https://sites.google.com/view/kgnesy2025
+  deadlines:
+  - kind: submission
+    date: 2025-07-04
+    time: "23:59"
+    tz: AoE
+    label: Extended deadline
+  - kind: notification
+    date: 2025-08-01
+    time: "23:59"
+    tz: AoE
+- year: 2026
+  label: 3rd edition, with ISWC 2026
+  start: 2026-10-25
+  end: 2026-10-25
+  location: Bari, Italy
+  url: https://kg-nesy.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-07-24
+  - kind: notification
+    date: 2026-08-21
+  - kind: camera_ready
+    date: 2026-09-07
+sources:
+- https://kg-nesy.github.io/
+- https://sites.google.com/view/kgnesy2025
+- https://airov.at/2024/workshop/KG-NeSy
+- https://ceur-ws.org/Vol-4313/
+- https://ceur-ws.org/Vol-4313/kgnesy-preface.pdf
+- https://portal.core.edu.au/conf-ranks/?search=KG-NeSy&by=all&source=ICORE2026
+unverified:
+- Time zone of the 2026 deadlines not stated
+- No 2027 edition announced yet
+last_verified: 2026-12-23

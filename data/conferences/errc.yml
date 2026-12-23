@@ -1,0 +1,53 @@
+id: errc
+name: ERRC
+full_name: Escola Regional de Redes de Computadores (Regional School of Computer Networks)
+type: conference
+tier: domestic
+areas: [networking, security]
+region: latin-america
+language: mixed
+frequency: annual
+organizer: SBC (Brazilian Computer Society)
+organizer_country: [other]
+proceedings: SBC OpenLib (SOL)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [9]
+  conference_months: [10]
+links:
+  website: https://crrc-rs.github.io/errc2026/
+notes:
+- Annual regional computer networks school of the Brazilian Computer Society (SBC) for southern Brazil; 23rd edition in 2026, hosted by CTISM/UFSM
+- Covers computer networks, distributed systems, network and system security, IoT, cloud and blockchain
+- Papers of 4 to 6 pages in Portuguese or English
+- Double-blind review according to the proceedings page
+- "Acceptance rate 2026: 34 of 45 full papers (75.5%)"
+- Proceedings published in SBC OpenLib (SOL)
+- Accepted papers paid an extra fee of 100 BRL in 2026
+editions:
+- year: 2026
+  start: 2026-10-21
+  end: 2026-10-22
+  location: Santa Maria, Brazil (CTISM, UFSM)
+  url: https://crrc-rs.github.io/errc2026/
+  deadlines:
+  - kind: submission
+    date: 2026-09-21
+    label: First listed date 2026-09-15
+  - kind: notification
+    date: 2026-10-09
+  - kind: camera_ready
+    date: 2026-10-13
+sources:
+- https://crrc-rs.github.io/errc2026/index.html
+- https://crrc-rs.github.io/errc2026/Chamada.html
+- https://sol.sbc.org.br/index.php/errc
+- https://sol.sbc.org.br/index.php/errc/about
+- https://portal.core.edu.au/conf-ranks/?search=ERRC&by=all&source=ICORE2026
+unverified:
+- The event site lists 15 September and then 21 September 2026 as the end of submission; the proceedings page gives 15 September
+- Review type is unclear; the proceedings page says double-blind, but the 2026 call asks for author names in submitted papers
+- ERRC 2027 dates and location not found
+last_verified: 2026-12-23

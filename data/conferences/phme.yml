@@ -1,0 +1,72 @@
+id: phme
+name: PHME
+full_name: European Conference of the Prognostics and Health Management Society
+type: conference
+tier: minor
+areas: [systems, ai]
+region: europe
+language: english
+frequency: biennial
+organizer: Prognostics and Health Management Society (PHM Society)
+organizer_country: [international]
+proceedings: PHM Society open-access proceedings (papers.phmsociety.org)
+archival: true
+rank:
+  core: Unranked
+fee: 750 EUR early, 850 EUR late; students 550 and 600 EUR, plus 25% VAT (2026)
+typical:
+  deadline_months: [3]
+  conference_months: [7]
+links:
+  website: https://phm-europe.org/
+notes:
+- European conference of the PHM Society on fault diagnosis, prognostics and predictive maintenance, with many machine learning papers
+- Held in even years since 2012, with one extra edition in 2021; 2026 was the 9th edition
+- Abstract first, then a full paper, with a second review round for papers that need major revision
+- Full papers usually have 6 to 10 pages; there is no hard page limit
+- Strong papers are also considered for the International Journal of PHM (IJPHM)
+- Also runs a doctoral symposium, a data challenge and short courses
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 9th edition
+  start: 2026-07-08
+  end: 2026-07-10
+  location: Oslo, Norway
+  url: https://phm-europe.org/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-01-18
+    label: Abstracts (originally 2026-01-04)
+  - kind: submission
+    date: 2026-03-15
+    label: Full papers (date from the original call)
+  - kind: other
+    date: 2026-03-29
+    label: Doctoral symposium submission
+  - kind: notification
+    date: 2026-04-12
+    label: First review round (date from the original call)
+  - kind: other
+    date: 2026-05-18
+    label: Revised papers after major revision
+  - kind: notification
+    date: 2026-05-30
+    label: Revised papers
+  - kind: camera_ready
+    date: 2026-06-10
+sources:
+- https://phm-europe.org/
+- https://phm-europe.org/submission-form
+- https://phm-europe.org/instructions-to-authors
+- https://phm-europe.org/fees-and-policy
+- https://phm-europe.org/wp-content/uploads/2025/09/PHME26_CFP_v1.pdf
+- https://papers.phmsociety.org/index.php/phme
+- https://papers.phmsociety.org/index.php/phme/issue/archive
+- https://portal.core.edu.au/conf-ranks/?search=PHME&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The full paper deadline and first review date come from the September 2025 call; later dates were moved by 3 to 8 days on the site, so these two may have moved as well
+- 2028 edition not yet announced
+- Deadline times and time zones not stated

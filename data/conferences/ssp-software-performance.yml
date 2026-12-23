@@ -1,0 +1,82 @@
+id: ssp-software-performance
+name: SSP
+full_name: Symposium on Software Performance
+type: conference
+tier: minor
+areas: [software, systems]
+region: europe
+language: english
+frequency: annual
+organizer: Descartes, Kieker and Palladio research groups, supported by the German Informatics Society (GI)
+organizer_country: [europe]
+proceedings: GI Softwaretechnik-Trends
+rank:
+  core: Unranked
+typical:
+  deadline_months: [8]
+  conference_months: [11]
+links:
+  website: https://www.performance-symposium.org/
+notes:
+- Community meeting of the Descartes (University of Würzburg), Kieker and Palladio groups on software performance
+- Covers performance measurement, modeling, benchmarking, monitoring and run-time management
+- Accepted papers appear in Softwaretechnik-Trends, the quarterly periodical of the GI software engineering groups, also
+  available in the GI Digital Library
+- Technical papers up to 3 pages, or extended abstracts up to 700 words for industry and experience talks
+- Contributions already partially presented or published elsewhere are explicitly welcome
+- Held every November in Germany or Austria (2023 Karlsruhe, 2024 Linz, 2025 Kiel, 2026 Würzburg)
+- Not the IEEE Statistical Signal Processing Workshop, which is also called SSP
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-11-04
+  end: 2025-11-05
+  location: Kiel, Germany
+  url: https://www.performance-symposium.org/ssp-2025/
+  deadlines:
+  - kind: abstract
+    date: 2025-08-18
+    time: "23:59"
+    tz: AoE
+  - kind: submission
+    date: 2025-08-25
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2025-10-06
+  - kind: camera_ready
+    date: 2025-10-13
+- year: 2026
+  start: 2026-11-09
+  end: 2026-11-11
+  location: Würzburg, Germany
+  url: https://www.performance-symposium.org/
+  deadlines:
+  - kind: abstract
+    date: 2026-08-21
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2026-08-17
+  - kind: submission
+    date: 2026-08-24
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-09-13
+  - kind: camera_ready
+    date: 2026-10-19
+    label: Extended from 2026-10-12
+sources:
+- https://www.performance-symposium.org/
+- https://www.performance-symposium.org/ssp-2026/important-dates/
+- https://www.performance-symposium.org/ssp-2026/call-for-papers/
+- https://www.performance-symposium.org/ssp-2025/
+- https://www.performance-symposium.org/ssp-2025/important-dates/
+- https://www.performance-symposium.org/ssp-2024/
+- https://www.performance-symposium.org/ssp-2023/
+- https://fb-swt.gi.de/publikationen/softwaretechnik-trends
+- https://portal.core.edu.au/conf-ranks/?search=Software+Performance&by=all&source=ICORE2026
+unverified:
+- Whether the short papers count as an archival publication is not stated
+- Acceptance rate not found on official pages
+last_verified: 2026-12-23

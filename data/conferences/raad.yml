@@ -1,0 +1,69 @@
+id: raad
+name: RAAD
+full_name: International Conference on Robotics in Alpe-Adria-Danube Region
+type: conference
+tier: minor
+areas: [ai, systems]
+region: europe
+language: english
+frequency: annual
+organizer: RAAD International Scientific Committee with a local host each year (University of Zagreb in 2027, Slovak Academy of Sciences in 2026), supported by IFToMM
+organizer_country: [europe]
+proceedings: Springer Mechanisms and Machine Science
+archival: true
+indexing: [Scopus]
+rank:
+  core: Unranked
+fee: 600 EUR full, 550 EUR IFToMM member, 390 EUR student (2027, early)
+typical:
+  deadline_months: [1, 2]
+  conference_months: [6]
+links:
+  website: https://raad2027.org/
+notes:
+- Annual robotics conference of the Alpe-Adria-Danube region, open to authors from anywhere; 36th edition in 2027
+- Moves between European cities (Bled 2023, Cluj-Napoca 2024, Belgrade 2025, Bratislava 2026, Dubrovnik 2027)
+- Covers robot design, control, perception, human-robot interaction, and medical, service and industrial robots
+- Proceedings in the Springer Mechanisms and Machine Science series (volume 212 for 2026)
+- Papers of up to 8 pages, presented in person
+- IFToMM offers a few travel grants for student authors
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 35th edition
+  start: 2026-06-17
+  end: 2026-06-19
+  location: Bratislava, Slovakia
+  url: https://raad2026.sav.sk/
+  deadlines:
+  - kind: submission
+    date: 2026-02-01
+    label: Extended from 2026-01-23
+  - kind: notification
+    date: 2026-02-20
+  - kind: camera_ready
+    date: 2026-03-06
+- year: 2027
+  label: 36th edition
+  start: 2027-06-02
+  end: 2027-06-04
+  location: Dubrovnik, Croatia
+  url: https://raad2027.org/
+  deadlines:
+  - kind: submission
+    date: 2027-01-18
+  - kind: notification
+    date: 2027-02-22
+  - kind: camera_ready
+    date: 2027-03-08
+sources:
+- https://raad2027.org/
+- https://raad2027.org/for-authors/
+- https://raad2027.org/registration/
+- https://raad2027.org/committees/
+- https://raad2026.sav.sk/
+- https://raad2026.sav.sk/for-authors/
+- https://raad2026.sav.sk/past-events/
+- https://link.springer.com/book/10.1007/978-3-032-29127-1
+- https://portal.core.edu.au/conf-ranks/?search=RAAD&by=all&source=ICORE2026
+last_verified: 2026-12-23

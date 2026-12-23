@@ -1,0 +1,73 @@
+id: causalnesy
+name: CausalNeSy
+full_name: Workshop on Causal Neuro-symbolic Artificial Intelligence
+type: workshop
+tier: minor
+areas: [ai, data]
+region: europe
+language: english
+frequency: annual
+organizer: University of Michigan-Dearborn, University of South Carolina and Bosch Center for AI
+organizer_country: [usa, europe]
+proceedings: CEUR-WS
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [5, 6]
+links:
+  website: https://sites.google.com/view/causalnesy2026
+notes:
+- Workshop co-located with ESWC (European Semantic Web Conference), first held in 2025
+- Causal inference combined with neural learning, symbolic reasoning, knowledge graphs, LLMs and agents
+- Research and position papers of 6 to 10 pages, short and demo papers of 4 to 6 pages (2026)
+- Double-blind review through OpenReview
+- The site states that papers are published open access in the workshop proceedings through CEUR as archival content
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2025
+  label: 1st CausalNeSy, at ESWC 2025
+  start: 2025-06-01
+  end: 2025-06-01
+  location: Portoroz, Slovenia
+  url: https://sites.google.com/view/causalnesy/
+  deadlines:
+  - kind: submission
+    date: 2025-03-15
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2025-04-13
+  - kind: camera_ready
+    date: 2025-05-16
+    time: "23:59"
+    tz: AoE
+- year: 2026
+  label: 2nd CausalNeSy, at ESWC 2026
+  start: 2026-05-11
+  end: 2026-05-11
+  location: Dubrovnik, Croatia
+  url: https://sites.google.com/view/causalnesy2026
+  deadlines:
+  - kind: submission
+    date: 2026-03-10
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2026-03-03
+  - kind: notification
+    date: 2026-03-31
+  - kind: camera_ready
+    date: 2026-04-15
+    time: "23:59"
+    tz: AoE
+sources:
+- https://sites.google.com/view/causalnesy2026
+- https://sites.google.com/view/causalnesy2026/program
+- https://sites.google.com/view/causalnesy/
+- https://ceur-ws.org/Vol-3977/
+- https://portal.core.edu.au/conf-ranks/?search=CausalNeSy&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No published CEUR-WS volume naming this workshop was found on ceur-ws.org for 2025 or 2026 (checked 2026-12-23)
+- A 2027 edition at ESWC 2027 is not announced yet

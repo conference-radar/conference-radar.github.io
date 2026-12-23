@@ -1,0 +1,54 @@
+id: sapec
+name: SAPEC
+full_name: IEEE South Asia Power Electronics Conference
+type: conference
+tier: minor
+areas: [communications]
+region: south-asia
+language: english
+organizer: IEEE Power Electronics Society (PELS), hosted by IIT Bombay in 2027
+organizer_country: [india]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+fee: 450 USD (2027, early, non-member); 225 USD (2027, early, student non-member); 45% discount for authors from countries such as India, Bangladesh and Nepal
+typical:
+  deadline_months: [12]
+  conference_months: [6]
+links:
+  website: https://www.sapec.org/
+notes:
+- Electrical engineering venue on power converters, semiconductor devices, grid integration, electric transport, drives and AI in power electronics
+- Described by the organizers as an industry-oriented flagship conference of the IEEE Power Electronics Society
+- Submission is a single-column digest of up to 5 pages; accepted authors then send a final paper of 6 to 8 pages
+- Peer review through Microsoft CMT
+- The site states that all papers presented at the conference will be included in IEEE Xplore
+- Student registration does not cover a paper
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  start: 2027-06-03
+  end: 2027-06-05
+  location: IIT Bombay, Mumbai, India
+  url: https://www.sapec.org/
+  deadlines:
+  - kind: submission
+    date: 2026-12-25
+    time: "23:59"
+    tz: IST
+    label: Digest
+  - kind: notification
+    date: 2027-02-28
+  - kind: camera_ready
+    date: 2027-03-31
+sources:
+- https://www.sapec.org/
+- https://www.sapec.org/digestsubmission
+- https://www.sapec.org/registration
+- https://www.sapec.org/_files/ugd/a4426e_af8c1b4ce5a3464e8ca8f7d88d873948.pdf
+- https://portal.core.edu.au/conf-ranks/?search=SAPEC&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The call for papers PDF still lists 2026-11-30 as the digest deadline; the website gives 2026-12-25, which is used here
+- No earlier edition is mentioned on the official site, and how often the conference will be held is not stated

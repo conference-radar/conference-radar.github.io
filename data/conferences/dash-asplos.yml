@@ -1,0 +1,52 @@
+id: dash-asplos
+name: DASH (ASPLOS)
+full_name: Workshop on Designing Adaptive Systems and Hardware for Irregular AI and Emerging Workloads
+type: workshop
+tier: minor
+areas: [systems, ai]
+region: worldwide
+language: english
+organizer: Workshop organizers (Huawei, Eindhoven University of Technology, Ruhr University Bochum, National Technical University of Athens, KU Leuven, Politecnico di Milano and others), co-located with ACM ASPLOS
+organizer_country: [europe]
+proceedings: ACM DL (workshop proceedings)
+archival: true
+rank:
+  core: Unranked
+fee: Article processing charge 500 USD ACM/SIG member, 750 USD non-member (2027), 0 USD with ACM Open coverage; registration is separate
+typical:
+  deadline_months: [1]
+  conference_months: [4]
+links:
+  website: https://dash-workshop.github.io/
+notes:
+- Full-day workshop on hardware, compilers and runtimes that adapt to irregular workloads such as sparse AI, mixture-of-experts, graph analytics and agentic AI
+- First edition in 2027, held with ASPLOS 2027 in Crete
+- Short papers of 4 to 6 pages and full papers of 8 to 10 pages, excluding references, in the ACM two-column format; double-blind review through HotCRP
+- Published in ACM-sponsored workshop proceedings in the ACM Digital Library; authors may opt out and present without archival publication
+- Different venue from DaSH (Data Science with Human-in-the-Loop)
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  start: 2027-04-11
+  end: 2027-04-12
+  location: Heraklion, Crete, Greece (with ASPLOS 2027)
+  url: https://dash-workshop.github.io/
+  deadlines:
+  - kind: submission
+    date: 2027-01-29
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-02-19
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-02-26
+    tz: AoE
+sources:
+- https://dash-workshop.github.io/
+- https://dash2027.hotcrp.com/
+- https://www.asplos-conference.org/asplos2027/workshops-and-tutorials/
+- https://portal.core.edu.au/conf-ranks/?search=DASH&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The exact workshop day (April 11 or 12, 2027) is not decided yet

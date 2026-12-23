@@ -1,0 +1,61 @@
+id: ickecs
+name: ICKECS
+full_name: International Conference on Knowledge Engineering and Communication Systems
+type: conference
+tier: minor
+areas: [ai, communications, general]
+region: south-asia
+language: english
+frequency: annual
+organizer: SJC Institute of Technology, Chickballapur
+organizer_country: [india]
+proceedings: IEEE Xplore
+archival: true
+fee: 65 to 90 USD (2027, foreign delegates); 6000 to 8500 INR (Indian delegates)
+typical:
+  deadline_months: [12]
+  conference_months: [4]
+links:
+  website: https://ickecs.sjcit.ac.in/
+notes:
+- Organized by SJC Institute of Technology (SJCIT) in Karnataka, about 50 km from Bengaluru
+- Accepted and presented papers are submitted for possible inclusion in IEEE Xplore (2022, 2024 and 2025 volumes linked from the official site)
+- Covers knowledge engineering, image processing and communication systems
+- Papers of 4 to 6 pages, each reviewed by three reviewers
+- Not in ICORE2026 or the CCF list
+editions:
+- year: 2026
+  label: 4th ICKECS
+  start: 2026-04-24
+  end: 2026-04-25
+  location: Chickballapur, India
+  url: https://ickecs.sjcit.ac.in/
+- year: 2027
+  label: 5th ICKECS
+  start: 2027-04-23
+  end: 2027-04-24
+  location: Chickballapur, India
+  url: https://ickecs.sjcit.ac.in/
+  deadlines:
+  - kind: submission
+    date: 2026-12-05
+  - kind: notification
+    date: 2027-02-28
+  - kind: camera_ready
+    date: 2027-03-15
+  - kind: other
+    date: 2027-03-20
+    label: Registration
+sources:
+- https://ickecs.sjcit.ac.in/
+- https://ickecs.sjcit.ac.in/important-dates/
+- https://ickecs.sjcit.ac.in/paper-submission-2/
+- https://ickecs.sjcit.ac.in/registration-fees/
+- https://ickecs.sjcit.ac.in/wp-content/uploads/2026/06/Brochure-of-ICKECS-2027-SJCIT.pdf
+- https://api.crossref.org/works/10.1109/ickecs70176.2026 (IEEE metadata for the 2026 dates)
+- https://portal.core.edu.au/conf-ranks/?search=ICKECS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- "The June 2026 brochure gives other deadlines (submission December 28, 2026, notification January 18, camera-ready February 15, registration February 20, 2027); the dates here follow the important dates page, which was updated in December 2026"
+- The exact conference days (April 23 and 24) appear only in the brochure; the important dates page says April 2027
+- 2026 dates come from the IEEE Crossref record

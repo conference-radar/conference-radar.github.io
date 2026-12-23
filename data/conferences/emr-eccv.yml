@@ -1,0 +1,58 @@
+id: emr-eccv
+name: EMR
+full_name: Workshop on Embodied Multimodal Reasoning in Physical Environments
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Workshop organizers from A*STAR, University of Adelaide, Fondazione Bruno Kessler, University of Tubingen, Simon Fraser University and others; 2026 edition co-located with ECCV
+organizer_country: [international]
+proceedings: ECCV 2026 Workshops proceedings (full papers only)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [9]
+links:
+  website: https://emr-workshop.github.io/
+notes:
+- Workshop on multimodal reasoning for embodied agents and robots (navigation, manipulation, tactile and force sensing, physical constraints)
+- Full-day workshop at ECCV 2026 in Malmo; no earlier edition is mentioned on the site
+- Full papers (up to 14 pages) go into the ECCV 2026 workshop proceedings; extended abstracts (up to 4 pages) are non-archival
+- Double-blind review by at least two reviewers, submitted on OpenReview
+- Hosts the VLNVerse challenge on embodied navigation
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-09-09
+  end: 2026-09-09
+  location: Malmo, Sweden (with ECCV 2026)
+  url: https://emr-workshop.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-07-19
+    time: "23:59"
+    tz: AoE
+    label: Full papers (proceedings)
+  - kind: submission
+    date: 2026-07-24
+    time: "23:59"
+    tz: AoE
+    label: Extended abstracts (non-archival)
+  - kind: notification
+    date: 2026-08-07
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-08-14
+    tz: AoE
+sources:
+- https://emr-workshop.github.io/
+- https://eccv.ecva.net/Conferences/2026/Workshops
+- https://portal.core.edu.au/conf-ranks/?search=EMR&by=all&source=ICORE2026
+unverified:
+- Publisher of the ECCV 2026 workshop proceedings not named on the workshop page
+- Next edition not announced as of 2026-12-23
+last_verified: 2026-12-23

@@ -1,0 +1,53 @@
+id: spark
+name: SPARK
+full_name: International Workshop on Spatial Intelligence and Reasoning Enabled by Knowledge Graphs and Foundation Models
+type: workshop
+tier: minor
+areas: [data, ai]
+region: worldwide
+language: english
+organizer: Workshop chairs (WU Vienna, National and Kapodistrian University of Athens, Dublin City University); co-located with ISWC
+organizer_country: [europe]
+proceedings: CEUR-WS (ISWC workshops joint volume)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7, 8]
+  conference_months: [10]
+links:
+  website: https://sparkworkshop.github.io/
+notes:
+- First edition in 2026, held at ISWC 2026 in Bari
+- Topics are geospatial knowledge graphs, spatial and spatiotemporal reasoning, and foundation models for spatial understanding
+- 2026 papers are in CEUR-WS Vol-4313, a joint volume of ISWC 2026 workshops
+- Full papers up to 12 pages; short, vision and position papers up to 6 pages; references and appendices are not counted
+- Data resource and software papers are also accepted
+- 2026 program had five papers in a morning session
+- The 2026 deadline was extended twice (July 17 -> July 31 -> August 10)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition, with ISWC 2026
+  start: 2026-10-26
+  end: 2026-10-26
+  location: Bari, Italy
+  url: https://sparkworkshop.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-08-10
+    time: "23:59"
+    tz: AoE
+    label: Extended deadline
+  - kind: notification
+    date: 2026-08-31
+  - kind: camera_ready
+    date: 2026-09-21
+sources:
+- https://sparkworkshop.github.io/
+- https://ceur-ws.org/Vol-4313/
+- https://ceur-ws.org/Vol-4313/SPARK-preface.pdf
+- https://portal.core.edu.au/conf-ranks/?search=SPARK&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Whether a second edition is planned

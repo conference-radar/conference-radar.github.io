@@ -1,0 +1,58 @@
+id: lingembed
+name: LingEmbed
+full_name: "Theories Under Pressure: Embedding Linguistic Frameworks in Neural Models"
+type: workshop
+tier: minor
+areas: [nlp, ai]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Workshop organizers (ILSP, Athena Research Centre, Greece, and The Hong Kong Polytechnic University); co-located with COLING
+organizer_country: [europe, china]
+proceedings: ACL Anthology
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [5]
+links:
+  website: https://stergioscha.github.io/LingEmbed-workshop/
+notes:
+- Workshop on building linguistic frameworks (categorial grammar, HPSG, Minimalism, type-theoretic semantics) into neural language models and comparing them
+- Held as a one-day hybrid workshop with COLING 2027 in Macau (workshop W3 on the COLING list)
+- Long papers up to 8 pages, short and position papers up to 4 pages, all archival
+- Task-design contributions (up to 2 pages) and work published elsewhere are non-archival
+- Double-blind review, direct submission through START only (no ACL Rolling Review commitment)
+- Ends with an open session to design a shared task for the next edition
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: With COLING 2027
+  start: 2027-05-13
+  end: 2027-05-14
+  location: Macau, China (hybrid, with COLING 2027)
+  url: https://stergioscha.github.io/LingEmbed-workshop/
+  status: tentative
+  deadlines:
+  - kind: submission
+    date: 2027-01-19
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-02-13
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-03-05
+    time: "23:59"
+    tz: AoE
+sources:
+- https://stergioscha.github.io/LingEmbed-workshop/
+- https://2027.coling-iccl.org/
+- https://2027.coling-iccl.org/program/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=LingEmbed&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The workshop day is not announced; the dates shown are the two COLING 2027 workshop days (May 13 and 14)
+- No earlier edition was found on the site

@@ -1,0 +1,72 @@
+id: ifac-edt
+name: EDT
+full_name: IFAC Workshop on Engineering Diabetes Technologies
+type: conference
+tier: minor
+areas: [systems, ai]
+region: europe
+language: english
+frequency: biennial
+organizer: IFAC TC 8.2 with University of Bern, Polytechnic University of Valencia and University of Virginia
+organizer_country: [international]
+proceedings: IFAC-PapersOnLine (Elsevier ScienceDirect)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [5, 6]
+links:
+  website: https://conferences.ifac-control.org/edt2027/
+notes:
+- Standalone IFAC workshop on control, modeling, sensing and machine learning for diabetes management (automated insulin delivery)
+- Main sponsor IFAC TC 8.2, co-sponsored by TC 8.4 and TC 9.4; supported by the Diabetes Center Berne
+- Regular papers (4 to 6 pages) are peer reviewed and published open access in IFAC-PapersOnLine
+- Abstracts (1 to 2 pages) are presented as posters
+- 1st edition in Valencia in 2025, 2nd in Bern in 2027
+- Biomedical control topic, at the edge of the EECS scope
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st edition
+  start: 2025-05-08
+  end: 2025-05-09
+  location: Valencia, Spain
+  url: https://conferences.ifac-control.org/edt2025/
+  deadlines:
+  - kind: submission
+    date: 2025-01-13
+    label: Draft papers (extended from 2024-12-20)
+  - kind: notification
+    date: 2025-03-01
+  - kind: camera_ready
+    date: 2025-03-15
+- year: 2027
+  label: 2nd edition
+  start: 2027-06-07
+  end: 2027-06-09
+  location: Bern, Switzerland (University of Bern)
+  url: https://conferences.ifac-control.org/edt2027/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-31
+    label: Draft papers and abstracts
+  - kind: notification
+    date: 2027-03-15
+  - kind: camera_ready
+    date: 2027-04-01
+sources:
+- https://conferences.ifac-control.org/edt2027/
+- https://conferences.ifac-control.org/edt2027/participate/
+- https://conferences.ifac-control.org/edt2027/general-information/
+- https://conferences.ifac-control.org/edt2027/program/
+- https://ifac-control.org/conferences/edt-2027/
+- https://conferences.ifac-control.org/edt2025/
+- https://conferences.ifac-control.org/edt2025/participate/
+- https://portal.core.edu.au/conf-ranks/?search=EDT&by=all&source=ICORE2026
+unverified:
+- "Last day of EDT 2027: the workshop site says 7 to 9 June, the IFAC event page says 7 to 8 June"
+- Biennial frequency is inferred from the 2025 and 2027 editions
+- No deadline time or time zone stated
+last_verified: 2026-12-23

@@ -1,0 +1,69 @@
+id: comphealth
+name: CompHealth
+full_name: Workshop on Computational Health
+type: workshop
+tier: minor
+areas: [ai, data, general]
+region: europe
+language: english
+frequency: annual
+organizer: Workshop chairs (independent researcher, RTI International, University of Westminster); co-located with ICCS
+organizer_country: [international]
+proceedings: Springer LNCS (ICCS workshops volumes)
+archival: true
+indexing: [Scopus, EI, CPCI]
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2]
+  conference_months: [6, 7]
+links:
+  website: https://sites.google.com/view/comp-health-iccs/
+notes:
+- Thematic workshop of ICCS since 2020 on modeling, simulation, data mining and AI in healthcare and medicine
+- Papers appear in the Springer LNCS volumes of the ICCS workshops, separate from the main track volumes (2026 -> LNCS 16786)
+- Submission through the ICCS EasyChair site; up to 15 pages, single-blind review
+- An abstract only option at ICCS is presented but not published
+- Follows ICCS (London 2022, Prague 2023, Malaga 2024, Singapore 2025, Hamburg 2026, Krakow 2027)
+- Not listed in ICORE2026 (ICCS itself is a Multiconference there)
+editions:
+- year: 2026
+  label: 7th CompHealth, with ICCS 2026
+  start: 2026-06-29
+  end: 2026-07-01
+  location: Hamburg, Germany
+  url: https://www.iccs-meeting.org/iccs2026/workshops/
+  deadlines:
+  - kind: submission
+    date: 2026-02-20
+    tz: AoE
+    label: ICCS papers (final extension)
+  - kind: notification
+    date: 2026-03-23
+  - kind: camera_ready
+    date: 2026-04-10
+- year: 2027
+  label: 8th CompHealth, with ICCS 2027
+  start: 2027-07-12
+  end: 2027-07-14
+  location: Krakow, Poland
+  url: https://sites.google.com/view/comp-health-iccs/
+  deadlines:
+  - kind: submission
+    date: 2027-02-05
+    tz: AoE
+  - kind: notification
+    date: 2027-04-05
+  - kind: camera_ready
+    date: 2027-04-23
+sources:
+- https://sites.google.com/view/comp-health-iccs/
+- https://www.iccs-meeting.org/iccs2027/workshops/
+- https://www.iccs-meeting.org/iccs2027/important-dates/
+- https://www.iccs-meeting.org/iccs2027/call-for-papers/
+- https://www.iccs-meeting.org/iccs2026/workshops/
+- https://www.iccs-meeting.org/iccs2026/important-dates/
+- https://portal.core.edu.au/conf-ranks/?search=CompHealth&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Workshop day within ICCS not stated; the dates are those of the whole conference

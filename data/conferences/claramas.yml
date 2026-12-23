@@ -1,0 +1,68 @@
+id: claramas
+name: CLaRAMAS
+full_name: International Workshop on Causal Learning and Reasoning in Agents and Multiagent Systems
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Workshop chairs from the University of Modena and Reggio Emilia, DFKI and Utrecht University, co-located with AAMAS
+organizer_country: [europe]
+proceedings: Springer CCIS (post-proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1, 2, 3]
+  conference_months: [5]
+links:
+  website: https://claramas-workshop.github.io/claramas2027/
+notes:
+- AAMAS workshop on causal discovery, causal inference and causal reasoning for autonomous agents and multiagent systems
+- Young series, first edition at AAMAS 2026 in Paphos; second edition at AAMAS 2027 in Hanoi
+- Accepted full and short papers go to post-proceedings in Springer CCIS after a second light review; poster abstracts are only posted on the website
+- Full papers 10 to 16 pages, short papers 6 pages, posters up to 3 pages, all excluding references; Springer LNCS format, LaTeX mandatory
+- Double-blind review with at least 3 reviewers per paper
+- At least one author must register and present in person
+- The 2026 deadline was extended twice, from February 4 to March 11
+- Not listed in CORE ICORE2026 or the CCF list
+editions:
+- year: 2026
+  start: 2026-05-26
+  end: 2026-05-26
+  location: Paphos, Cyprus (AAMAS 2026)
+  url: https://claramas-workshop.github.io/claramas2026/
+  deadlines:
+  - kind: submission
+    date: 2026-03-11
+    tz: UTC+1
+    label: Extended (previously 2026-02-04)
+  - kind: notification
+    date: 2026-03-28
+- year: 2027
+  location: Hanoi, Vietnam (AAMAS 2027)
+  url: https://claramas-workshop.github.io/claramas2027/
+  deadlines:
+  - kind: abstract
+    date: 2027-01-23
+  - kind: submission
+    date: 2027-01-24
+    tz: AoE
+  - kind: notification
+    date: 2027-02-28
+sources:
+- https://claramas-workshop.github.io/claramas2027/
+- https://claramas-workshop.github.io/claramas2027/dates/
+- https://claramas-workshop.github.io/claramas2027/submission/
+- https://claramas-workshop.github.io/claramas2027/committees/
+- https://easychair.org/cfp/CLaRAMAS-2027
+- https://claramas-workshop.github.io/claramas2026/
+- https://claramas-workshop.github.io/claramas2026/dates/
+- https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-for-workshops/
+- https://warwick.ac.uk/fac/sci/dcs/aamas2027/conference/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=CLaRAMAS&by=all&source=ICORE2026
+unverified:
+- The CLaRAMAS 2027 workshop day is still to be announced (AAMAS 2027 workshops are on May 3 and 4, 2027)
+- The workshop dates page prints the 2027 submission and notification dates with the year 2026, an apparent typo; the EasyChair call and the AAMAS 2027 recommended workshop dates give January 24 and February 28, 2027
+last_verified: 2026-12-23

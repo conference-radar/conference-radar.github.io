@@ -1,0 +1,52 @@
+id: ciis-lima
+name: CIIS (Lima)
+full_name: International Conference on Systems Engineering (Congreso Internacional de Ingeniería de Sistemas)
+type: conference
+tier: minor
+areas: [general, data, ai, software]
+region: latin-america
+language: mixed
+frequency: annual
+organizer: Systems Engineering Program, Universidad de Lima
+organizer_country: [other]
+proceedings: ACM DL (ICPS)
+archival: true
+indexing: [Scopus]
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6, 7]
+  conference_months: [9, 10]
+links:
+  website: https://events.ulima.edu.pe/ciis-2026
+notes:
+- Run every year by Universidad de Lima, Peru; data science and AI in 2026, cybersecurity and AI in 2025
+- Accepted and presented papers go to the ACM International Conference Proceedings Series (ICPS), open access, with publication charges covered by the conference
+- The organizers say the 2025 proceedings are in the ACM Digital Library and indexed in Scopus
+- Double-blind review; papers must be in English, 10 to 14 pages in ACM style; talks in English or Spanish
+- Hybrid, in person at the university and online
+- Not listed in ICORE2026 and not on the CCF list
+editions:
+- year: 2026
+  label: 9th CIIS
+  start: 2026-09-28
+  end: 2026-09-30
+  location: Universidad de Lima, Lima, Peru (hybrid)
+  url: https://events.ulima.edu.pe/ciis-2026
+  deadlines:
+  - kind: submission
+    date: 2026-07-13
+    label: Extended from 2026-06-30
+  - kind: notification
+    date: 2026-08-10
+  - kind: camera_ready
+    date: 2026-08-31
+sources:
+- https://events.ulima.edu.pe/ciis-2026
+- https://easychair.org/cfp/CIIS-2026
+- https://events.ulima.edu.pe/ciis-2025
+- https://portal.core.edu.au/conf-ranks/?search=CIIS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadline time zone not stated
+- Whether the 2026 proceedings are already in the ACM Digital Library

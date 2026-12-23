@@ -1,0 +1,58 @@
+id: capsi
+name: CAPSI
+full_name: Conference of the Portuguese Association for Information Systems
+name_local: Conferência da Associação Portuguesa de Sistemas de Informação
+type: conference
+tier: minor
+areas: [general, data]
+region: europe
+language: mixed
+frequency: annual
+organizer: APSI (Portuguese Association for Information Systems, a member of AIS) with a host institution
+organizer_country: [europe]
+proceedings: AIS eLibrary
+archival: true
+indexing: [Scopus]
+rank:
+  core: Unranked
+fee: 180 EUR early for APSI members and students, 240 EUR early for other authors (2026)
+typical:
+  deadline_months: [5, 6]
+  conference_months: [10]
+links:
+  website: https://ptais.apsi.pt/capsi/
+notes:
+- Annual information systems conference of the Portuguese association APSI; 26th edition in 2026
+- Papers in Portuguese or English, double-blind review by at least two reviewers, submitted through EasyChair
+- Full papers up to 6000 words, research in progress up to 4000 words, posters up to 1000 words; doctoral consortium
+- The site says that proceedings are published in the AIS eLibrary and that the conference is indexed by Scopus
+- Usually held in Portugal (Beja 2023, Porto 2024, Azores 2025, Coimbra 2026); 2022 was in Cape Verde
+- 2024 was a joint conference with MCIS, the Mediterranean Conference on Information Systems
+- Not listed in ICORE2026 or on the CCF 2026 list
+editions:
+- year: 2026
+  start: 2026-10-08
+  end: 2026-10-10
+  location: Coimbra, Portugal
+  url: https://capsi2026.apsi.pt/
+  deadlines:
+  - kind: submission
+    date: 2026-05-31
+    label: Papers, first deadline
+  - kind: submission
+    date: 2026-06-15
+    label: Papers, last call
+  - kind: notification
+    date: 2026-06-30
+  - kind: other
+    date: 2026-09-11
+    label: Early-bird registration
+sources:
+- https://capsi2026.apsi.pt/
+- https://capsi2026.apsi.pt/CAPSI2026-CoimbraLastCall-EN.pdf
+- https://ptais.apsi.pt/capsi/
+- https://portal.core.edu.au/conf-ranks/?search=CAPSI&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2027 edition not announced on the official site
+- Deadline time and time zone not stated

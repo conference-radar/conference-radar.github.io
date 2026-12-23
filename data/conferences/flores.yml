@@ -1,0 +1,54 @@
+id: flores
+name: FLoRes
+full_name: Workshop on Efficient NLP for Low-Resource Languages
+type: workshop
+tier: minor
+areas: [nlp, ai]
+region: worldwide
+language: english
+organizer: Workshop organizers from Multiverse Computing, the University of the Basque Country (HiTZ), Universitat Politecnica de Catalunya, King's College London and Cohere; co-located with COLING 2027
+organizer_country: [europe]
+proceedings: ACL Anthology
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [5]
+links:
+  website: https://flores-workshop.github.io/
+notes:
+- Compression, distillation, parameter-efficient adaptation and compact models for low-resource languages, and how to evaluate them beyond English
+- First edition, on the official list of COLING 2027 workshops; not the FLORES translation benchmark
+- Long papers up to 8 pages and short papers up to 4 pages, excluding references and appendices; ACL style and double-blind review via OpenReview
+- Papers with existing ARR reviews can be committed
+- Archival by default, with a non-archival option for work in progress or work published elsewhere
+- Negative results and failure analyses are welcome
+- Hybrid; talks can be given remotely, posters only in person
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: 1st edition, with COLING 2027
+  start: 2027-05-13
+  end: 2027-05-13
+  location: Macau, China (hybrid, with COLING 2027)
+  url: https://flores-workshop.github.io/
+  deadlines:
+  - kind: submission
+    date: 2027-01-19
+    tz: AoE
+    label: Direct submission
+  - kind: other
+    date: 2027-02-17
+    tz: AoE
+    label: ARR commitment
+  - kind: notification
+    date: 2027-02-24
+  - kind: camera_ready
+    date: 2027-03-05
+    tz: AoE
+sources:
+- https://flores-workshop.github.io/
+- https://2027.coling-iccl.org/program/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=FLoRes&by=all&source=ICORE2026
+last_verified: 2026-12-23

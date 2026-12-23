@@ -1,0 +1,51 @@
+id: evolveir
+name: EvolveIR
+full_name: International Workshop on Evolving Information Retrieval and Recommendation Systems
+type: workshop
+tier: minor
+areas: [data, ai, nlp]
+region: europe
+language: english
+organizer: Workshop organizing committee (Otto von Guericke University Magdeburg, University of Turin, EC Joint Research Centre); co-located with ECIR
+organizer_country: [europe]
+proceedings: CEUR-WS (planned)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [3]
+links:
+  website: https://evolveirworkshop.github.io/EvolveIR-2027/
+notes:
+- Workshop on search and recommendation under continuous change, such as evolving collections, user drift, continual learning and RAG over changing corpora
+- First edition in 2027, held with ECIR 2027 in Southampton
+- Full and reproducibility papers of 6 pages, short papers of 4 pages, position papers of 3 pages, references not counted; CEUR-ART template
+- Single-blind review by at least two reviewers
+- CEUR-WS publication is planned, subject to the number of eligible papers and CEUR requirements
+- At least one author must register and present in person
+editions:
+- year: 2027
+  start: 2027-03-25
+  end: 2027-03-25
+  location: Southampton, UK (with ECIR 2027)
+  url: https://evolveirworkshop.github.io/EvolveIR-2027/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-17
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-02-03
+  - kind: camera_ready
+    date: 2027-02-10
+    time: "23:59"
+    tz: AoE
+sources:
+- https://evolveirworkshop.github.io/EvolveIR-2027/
+- https://www.ecir2027.co.uk/accepted-tracks
+- https://portal.core.edu.au/conf-ranks/?search=EvolveIR&by=all&source=ICORE2026
+unverified:
+- CEUR-WS publication is planned but not confirmed
+last_verified: 2026-12-23

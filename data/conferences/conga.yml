@@ -1,0 +1,68 @@
+id: conga
+name: CoNGA
+full_name: Conference on Next Generation Arithmetic
+type: conference
+tier: minor
+areas: [systems, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Posit Foundation and the posithub.org community
+organizer_country: [usa, singapore]
+proceedings: Springer LNCS (revised post-proceedings)
+archival: true
+rank:
+  core: Unranked
+fee: Free (2026)
+typical:
+  deadline_months: [9]
+  conference_months: [11]
+links:
+  website: https://posithub.org/conga/2026/
+notes:
+- Small conference on computer arithmetic beyond floating point (posits, unums, AI data formats, mixed precision, energy efficient arithmetic)
+- Accepted papers appear in a Springer LNCS post-proceedings volume (LNCS 16495 for CoNGA 2025, 10 papers)
+- Held in Singapore in 2022 and 2023, virtually in 2024, in St. Louis in 2025 and in Chicago in 2026
+- Moved from February or March to mid November in 2025, when it ran in conjunction with an event at the SC25 supercomputing conference
+- Papers up to 25 pages in LNCS format
+- Not listed in CORE ICORE2026 or the CCF list
+editions:
+- year: 2025
+  start: 2025-11-14
+  end: 2025-11-15
+  location: St. Louis, USA
+  url: https://posithub.org/conga/2025/
+  deadlines:
+  - kind: abstract
+    date: 2025-08-15
+  - kind: submission
+    date: 2025-09-14
+  - kind: notification
+    date: 2025-09-30
+  - kind: camera_ready
+    date: 2025-10-14
+- year: 2026
+  start: 2026-11-14
+  end: 2026-11-14
+  location: Chicago, USA
+  url: https://posithub.org/conga/2026/
+  deadlines:
+  - kind: abstract
+    date: 2026-08-14
+  - kind: submission
+    date: 2026-09-14
+  - kind: notification
+    date: 2026-09-28
+  - kind: camera_ready
+    date: 2026-10-14
+sources:
+- https://posithub.org/conga/2026/
+- https://posithub.org/conga/2025/
+- https://posithub.org/conga/2024/
+- https://link.springer.com/conference/conga
+- https://link.springer.com/book/10.1007/978-3-032-29257-5
+- https://portal.core.edu.au/conf-ranks/?search=CoNGA&by=all&source=ICORE2026
+unverified:
+- CoNGA 2027 not announced as of 2026-12-23
+- One section of the 2026 page shows 13-14 November 2026; the header, call for papers and keynotes give 14 November
+last_verified: 2026-12-23

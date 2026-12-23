@@ -1,0 +1,65 @@
+id: laclo
+name: LACLO
+full_name: Latin American Conference on Learning Technologies
+name_local: Conferencia Latinoamericana de Tecnologías de Aprendizaje
+type: conference
+tier: minor
+areas: [general, ai]
+region: latin-america
+language: mixed
+frequency: annual
+organizer: LACLO community (steering committee from UFSC and Mackenzie, Brazil), hosted by a different institution each year
+organizer_country: [other]
+proceedings: SBC OpenLib (SOL)
+archival: true
+rank:
+  core: Unranked
+fee: "2026 early registration: 350 BRL (graduate student), 570 BRL (Latin American professor), 900 BRL (others), plus 150 BRL per paper"
+typical:
+  deadline_months: [5, 6]
+  conference_months: [10]
+links:
+  website: https://lacloconference.com/
+notes:
+- Yearly Latin American conference on educational technology, held since 2006 (21st edition in 2026)
+- Topics include learning analytics, AI in education, open educational resources, MOOCs, educational games and accessibility
+- Moves between countries (Arequipa 2021, Colombia 2022, Cuenca 2023, Montevideo 2024, Medellín 2025, Rio de Janeiro 2026)
+- All papers accepted in 2026 go to SBC OpenLib; papers written in English may be considered for a Springer LNET book
+- The 2023 and 2024 proceedings were published by Springer, the 2016, 2017, 2019, 2020 and 2022 ones in IEEE Xplore
+- Full papers of 12 to 15 pages and short papers of 6 to 8 pages in English, Portuguese or Spanish, with anonymized submissions
+- Also has a thesis consortium and a learning object competition
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 21st edition
+  start: 2026-10-13
+  end: 2026-10-16
+  location: Rio de Janeiro, Brazil
+  url: https://lacloconference.com/laclo2026-rio/
+  deadlines:
+  - kind: submission
+    date: 2026-06-07
+    label: Extended from May 17
+  - kind: notification
+    date: 2026-07-20
+  - kind: camera_ready
+    date: 2026-08-04
+- year: 2027
+  label: 22nd edition (last week of October, exact dates to be announced)
+  location: Puebla, Mexico
+  url: https://lacloconference.com/laclo-2027/
+  status: tentative
+sources:
+- https://lacloconference.com/
+- https://lacloconference.com/chamadas2026/
+- https://lacloconference.com/laclo-2027/
+- https://lacloconference.com/previous-editions/
+- https://lacloconference.com/committees2026/
+- https://link.springer.com/book/10.1007/978-981-96-3698-3
+- https://portal.core.edu.au/conf-ranks/?search=LACLO&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- LACLO 2027 is announced only for the last week of October 2027; exact dates and deadlines are not published yet
+- One line of the 2026 home page gives October 13 to 19; the banner and the call for papers give October 13 to 16
+- Deadline time zone not stated on the official site
+- The 2026 volume in SBC OpenLib was not checked (site not reachable)

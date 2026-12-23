@@ -1,0 +1,78 @@
+id: gmds
+name: GMDS
+full_name: Annual Conference of the German Association for Medical Informatics, Biometry and Epidemiology
+name_local: GMDS-Jahrestagung
+type: conference
+tier: minor
+areas: [general, data, ai]
+region: europe
+language: mixed
+frequency: annual
+organizer: GMDS (Deutsche Gesellschaft für Medizinische Informatik, Biometrie und Epidemiologie)
+organizer_country: [europe]
+proceedings: IOS Press Studies in Health Technology and Informatics
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4, 5]
+  conference_months: [9]
+links:
+  website: https://www.gmds.de/
+notes:
+- Annual meeting of the German society for medical informatics, biometry, epidemiology and medical bioinformatics
+- Held in Germany (Heilbronn 2023, Dresden 2024, Jena 2025, Freiburg 2026, Hannover 2027)
+- Full papers are reviewed with a revision round and published by IOS Press or in the GMDS journal MIBE
+- Abstracts of up to 500 words, in German or English, are published separately in the eGMS Proceedings
+- Full papers up to 8 pages; the conference fee covers the first 6 pages, then 90 EUR plus VAT per extra page
+- The 2026 edition was held jointly with the ISCB clinical biostatistics conference
+- Up to 600 participants are expected in 2027
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 71st edition, joint with ISCB
+  start: 2026-09-27
+  end: 2026-10-01
+  location: Freiburg, Germany
+  url: https://iscbgmds2026.info/
+  deadlines:
+  - kind: submission
+    date: 2026-03-31
+    label: Full papers and abstracts
+  - kind: notification
+    date: 2026-05-29
+    label: Abstracts
+- year: 2027
+  label: 72nd edition
+  start: 2027-09-05
+  end: 2027-09-09
+  location: Hannover, Germany
+  url: https://gmds.de/veranstaltungen/gmds-jahrestagung-2027
+  deadlines:
+  - kind: submission
+    date: 2027-05-02
+    time: "23:59"
+    label: Full papers
+  - kind: submission
+    date: 2027-05-23
+    time: "23:59"
+    label: Abstracts and special formats
+  - kind: notification
+    date: 2027-06-18
+    label: Full papers
+  - kind: notification
+    date: 2027-06-25
+    label: Abstracts
+  - kind: camera_ready
+    date: 2027-07-02
+sources:
+- https://gmds.de/veranstaltungen/gmds-jahrestagung-2027
+- https://gmds.de/hinweise-fuer-tagungseinreichungen
+- https://gmds.de/tagungsbaende
+- https://iscbgmds2026.info/
+- https://iscbgmds2026.info/key-dates/
+- https://iscbgmds2026.info/conference-proceedings/
+- https://portal.core.edu.au/conf-ranks/?search=GMDS&by=all&source=ICORE2026
+unverified:
+- The 2027 page gives 23:59 for the deadlines without naming a time zone
+last_verified: 2026-12-23

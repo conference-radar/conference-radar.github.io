@@ -1,0 +1,67 @@
+id: easi
+name: EASI
+full_name: International Workshop on Engineering Autonomous Systems Intelligence
+type: workshop
+tier: minor
+areas: [ai, software]
+region: europe
+language: english
+frequency: annual
+organizer: Workshop organizers from Gran Sasso Science Institute, Hasselt University, TU Munich and University of Cadiz (2027), held with CAiSE
+organizer_country: [europe]
+proceedings: Springer LNBIP (CAiSE workshops volume)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2, 3]
+  conference_months: [6]
+links:
+  website: https://easi-workshop.github.io/
+notes:
+- Workshop of the CAiSE conference on information systems engineering; first held in Verona in 2026
+- Covers engineering of autonomous and agentic systems inside information systems, including LLM agents, process mining, self-adaptation, security and governance
+- Full papers up to 12 pages and short papers up to 6 pages, references included, submitted on EasyChair
+- All CAiSE workshops share one Springer LNBIP proceedings volume
+- Small workshop; the 2026 edition was an afternoon program with a keynote
+- At least one author must register and take part
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition
+  start: 2026-06-08
+  end: 2026-06-08
+  location: Verona, Italy
+  url: https://easi-workshop.github.io/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-03-12
+    tz: AoE
+    label: Extended from 2026-03-08
+  - kind: notification
+    date: 2026-03-31
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-04-07
+    tz: AoE
+- year: 2027
+  label: 2nd edition
+  start: 2027-06-07
+  end: 2027-06-08
+  location: Seville, Spain
+  url: https://easi-workshop.github.io/
+  deadlines:
+  - kind: submission
+    date: 2027-02-26
+  - kind: notification
+    date: 2027-04-02
+  - kind: camera_ready
+    date: 2027-04-12
+sources:
+- https://easi-workshop.github.io/
+- https://easi-workshop.github.io/2026/
+- https://caise2027seville.org/
+- https://portal.core.edu.au/conf-ranks/?search=EASI&by=all&source=ICORE2026
+unverified:
+- No time or time zone is stated for the 2027 deadlines (the 2026 edition used AoE)
+last_verified: 2026-12-23

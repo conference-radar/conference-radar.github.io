@@ -1,0 +1,69 @@
+id: qcw-iccs
+name: QCW (ICCS)
+full_name: Quantum Computing Workshop (Quantum Computing Thematic Track of ICCS)
+type: workshop
+tier: minor
+areas: [general, systems]
+region: europe
+language: english
+frequency: annual
+organizer: AGH University of Krakow, ACC Cyfronet AGH and Sano Centre for Computational Medicine; co-located with ICCS
+organizer_country: [europe]
+proceedings: Springer LNCS (ICCS workshops volumes)
+archival: true
+indexing: [Scopus, DBLP, EI, CPCI]
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2]
+  conference_months: [6, 7]
+links:
+  website: https://qcw2027.agh.edu.pl/
+notes:
+- Thematic workshop of ICCS on quantum algorithms, hybrid quantum-classical computing, quantum software, simulators and quantum networks
+- The 2027 focus is quantum algorithms for computational science problems
+- Full papers of 12 to 15 pages or short papers of 6 to 8 pages, both published in LNCS
+- Submission through the ICCS EasyChair site, choosing the Quantum Computing track
+- Best papers are invited to a special issue of the Journal of Computational Science
+- Not listed in ICORE2026 (ICCS itself is a Multiconference there)
+editions:
+- year: 2026
+  label: With ICCS 2026
+  start: 2026-06-29
+  end: 2026-07-01
+  location: Hamburg, Germany
+  url: https://www.iccs-meeting.org/iccs2026/workshops/
+  deadlines:
+  - kind: submission
+    date: 2026-02-20
+    tz: AoE
+    label: ICCS papers (final extension)
+  - kind: notification
+    date: 2026-03-23
+  - kind: camera_ready
+    date: 2026-04-10
+- year: 2027
+  label: With ICCS 2027
+  start: 2027-07-12
+  end: 2027-07-14
+  location: AGH University of Krakow, Krakow, Poland
+  url: https://qcw2027.agh.edu.pl/
+  deadlines:
+  - kind: submission
+    date: 2027-02-05
+    tz: AoE
+  - kind: notification
+    date: 2027-04-05
+  - kind: camera_ready
+    date: 2027-04-23
+sources:
+- https://qcw2027.agh.edu.pl/
+- https://www.iccs-meeting.org/iccs2027/workshops/
+- https://www.iccs-meeting.org/iccs2027/important-dates/
+- https://www.iccs-meeting.org/iccs2027/call-for-papers/
+- https://www.iccs-meeting.org/iccs2026/workshops/
+- https://www.iccs-meeting.org/iccs2026/important-dates/
+- https://portal.core.edu.au/conf-ranks/?search=QCW&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Workshop day within ICCS not stated; the dates are those of the whole conference

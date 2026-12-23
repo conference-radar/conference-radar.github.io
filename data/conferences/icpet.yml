@@ -1,0 +1,65 @@
+id: icpet
+name: ICPET
+full_name: International Conference on Power and Energy Technology
+type: conference
+tier: minor
+areas: [general]
+region: china
+language: english
+frequency: annual
+organizer: Changsha University of Science and Technology (2027 host)
+organizer_country: [china]
+proceedings: IEEE Xplore
+archival: true
+indexing: [EI, Scopus]
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2]
+  conference_months: [7]
+links:
+  website: https://www.icpet.org/
+notes:
+- Power systems, high voltage, electricity markets, renewable energy and energy storage
+- Held every July in China since 2022; Beijing 2024, Shanghai 2025, Chengdu 2026, Changsha 2027
+- The host university changes each year; the 2026 edition was sponsored by Sichuan University, IEEE and IEEE PES
+- The site links IEEE Xplore proceedings for 2022 to 2025
+- The fee covers six pages; abstracts can be presented but are not published
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 8th ICPET
+  start: 2026-07-28
+  end: 2026-07-31
+  location: Chengdu, China
+  url: https://www.icpet.org/icpet2026.html
+  status: confirmed
+- year: 2027
+  label: 9th ICPET
+  start: 2027-07-16
+  end: 2027-07-19
+  location: Changsha, China
+  url: https://www.icpet.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-02-25
+  - kind: notification
+    date: 2027-03-25
+  - kind: other
+    date: 2027-04-15
+    label: Registration
+sources:
+- https://www.icpet.org/
+- https://www.icpet.org/date.html
+- https://www.icpet.org/submission.html
+- https://www.icpet.org/icpet2026.html
+- https://www.icpet.org/icpet2025.html
+- https://www.icpet.org/icpet2024.html
+- https://www.icpet.org/icpet2022.html
+- https://portal.core.edu.au/conf-ranks/?search=ICPET&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 page only says ICPET 2027 Conference Proceedings; IEEE Xplore is from earlier editions and the IEEE template
+- 2026 paper deadline not found on the current site
+- Time and time zone of the deadlines not stated

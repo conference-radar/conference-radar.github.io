@@ -1,0 +1,43 @@
+id: eulp
+name: EULP
+full_name: Workshop on End-User Logic Programming
+type: workshop
+tier: minor
+areas: [ai, software]
+region: europe
+language: english
+organizer: Workshop chairs (University of Calabria, University of Potsdam, KU Leuven)
+organizer_country: [europe]
+proceedings: CEUR-WS (joint proceedings of the ICLP workshops and doctoral consortium)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5]
+  conference_months: [7]
+links:
+  website: https://eulp.gitlab.io/eulp2026/
+notes:
+- Workshop on making logic programming usable by non-experts, including controlled natural language, visual tools, explainability and LLM-assisted modeling
+- First edition in 2026 as part of the Federated Logic Conference (FLoC 2026) in Lisbon
+- Long papers up to 14 pages, short papers up to 8 pages, and extended abstracts of 2 to 4 pages on published work
+- 2026 papers appeared in CEUR-WS Vol-4311, the joint volume of the ICLP 2026 workshops, with 1 regular and 4 short papers
+editions:
+- year: 2026
+  start: 2026-07-18
+  end: 2026-07-18
+  location: Lisbon, Portugal (at FLoC 2026)
+  url: https://eulp.gitlab.io/eulp2026/
+  deadlines:
+  - kind: submission
+    date: 2026-05-09
+  - kind: notification
+    date: 2026-05-21
+sources:
+- https://eulp.gitlab.io/eulp2026/
+- https://program.floc26.org/EULP-index
+- https://ceur-ws.org/Vol-4311/
+- https://portal.core.edu.au/conf-ranks/?search=EULP&by=all&source=ICORE2026
+unverified:
+- No second edition announced as of 2026-12-23
+last_verified: 2026-12-23

@@ -1,0 +1,74 @@
+id: ieee-nems
+name: IEEE NEMS
+full_name: IEEE International Conference on Nano/Micro Engineered and Molecular Systems
+type: conference
+tier: minor
+areas: [general]
+region: asia-pacific
+language: english
+frequency: annual
+organizer: IEEE Nanotechnology Council (NTC) with a local host (National Tsing Hua University in 2027)
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [12, 1]
+  conference_months: [4]
+links:
+  website: https://ieeenano.org/conferences/nems/
+notes:
+- Annual conference on MEMS, nanotechnology and molecular systems, held since 2006 and sponsored by the IEEE Nanotechnology Council
+- Mostly held in East Asia (Jeju 2023, Kyoto 2024, Zhuhai 2025, Chengdu 2026, Hsinchu 2027)
+- First submission is a two-page abstract or a full paper of 4 to 6 pages; both are peer reviewed
+- Only full papers go into IEEE Xplore; authors of accepted abstracts can still send a full paper afterwards
+- Best paper award only for full papers sent at the first deadline
+- In 2027 authors can present on site or online
+- The IEEE NTC says it typically attracts up to 600 attendees from more than 20 countries and regions
+- Mainly a device and nanotechnology venue; not listed in ICORE2026
+editions:
+- year: 2026
+  label: 21st edition
+  start: 2026-04-17
+  end: 2026-04-21
+  location: Chengdu, China
+  url: https://ieee-nems2026.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-01-31
+    label: Full paper or extended abstract (extended from 2026-01-10)
+  - kind: notification
+    date: 2026-02-10
+  - kind: camera_ready
+    date: 2026-03-10
+    label: Final paper
+- year: 2027
+  label: 22nd edition
+  start: 2027-04-18
+  end: 2027-04-21
+  location: Hsinchu, Taiwan (National Tsing Hua University)
+  url: https://ieeenems2027.com/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-12-23
+    label: Two-page abstract or full paper (extended from 2026-12-15)
+  - kind: notification
+    date: 2027-01-31
+  - kind: camera_ready
+    date: 2027-03-10
+    label: Final full paper
+sources:
+- https://ieeenems2027.com/
+- https://ieeenems2027.com/pages/call-for-papers.html
+- https://ieeenems2027.com/pages/submission.html
+- https://ieee-nems2026.org/
+- https://ieeenano.org/2025/ieee-nems-2026-call-for-papers/
+- https://ieeenano.org/conferences/nems/
+- https://portal.core.edu.au/conf-ranks/?search=NEMS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadline time zones not stated
+- Acceptance rate not published

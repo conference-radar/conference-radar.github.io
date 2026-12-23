@@ -1,0 +1,79 @@
+id: aiucd
+name: AIUCD
+full_name: Annual Conference of the Associazione per l'Informatica Umanistica e la Cultura Digitale
+name_local: Convegno annuale dell'Associazione per l'Informatica Umanistica e la Cultura Digitale
+type: conference
+tier: minor
+areas: [nlp, data]
+region: europe
+language: mixed
+frequency: annual
+organizer: Associazione per l'Informatica Umanistica e la Cultura Digitale (AIUCD)
+organizer_country: [europe]
+proceedings: AIUCD proceedings on AMSActa, University of Bologna (open access, DOI and ISBN)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1, 2]
+  conference_months: [6]
+links:
+  website: https://www.aiucd.it/
+notes:
+- Main conference of the Italian digital humanities association, held in a different Italian city each year
+- Topics include computational text analysis and NLP, knowledge graphs and ontologies, digital editions, archives and cultural heritage data
+- Official languages are Italian and English
+- Submissions are 3 to 5 pages excluding references, double-blind with at least two reviewers, for a talk or a poster
+- 151 proposals were submitted in 2026
+- Presenters must register and be AIUCD members for the year (2026)
+- Recent editions in Siena (2023), Catania (2024), Verona (2025) and Cagliari (2026); the 2027 edition is run by the universities of Salerno and Campania Luigi Vanvitelli
+editions:
+- year: 2026
+  label: 15th edition
+  start: 2026-06-03
+  end: 2026-06-05
+  location: Cagliari, Italy
+  url: https://aiucd2026.unica.it/
+  deadlines:
+  - kind: submission
+    date: 2026-02-08
+    time: "23:59"
+    tz: CET
+    label: Extended from 2026-01-31
+  - kind: notification
+    date: 2026-04-08
+    label: Sent between March 31 and April 8
+  - kind: camera_ready
+    date: 2026-04-22
+- year: 2027
+  label: 16th edition
+  start: 2027-06-08
+  end: 2027-06-10
+  location: Fisciano (Salerno), Italy
+  url: https://aiucd2027.it/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-20
+    time: "23:59"
+    tz: CET
+  - kind: notification
+    date: 2027-03-25
+  - kind: camera_ready
+    date: 2027-04-22
+    time: "23:59"
+    tz: CET
+sources:
+- https://aiucd2027.it/
+- https://aiucd2027.it/call/date-importanti
+- https://aiucd2027.it/call/call-for-papers
+- https://www.aiucd.it/convegno-annuale/
+- https://aiucd2026.unica.it/language/en/conference/call-for-papers/
+- https://aiucd2026.unica.it/language/en/conference/important-dates/
+- https://aiucd2026.unica.it/language/en/2026/05/30/proceedings-of-the-15th-aiucd-annual-conference-are-now-available/
+- https://aiucd2026.unica.it/language/en/2026/02/12/aiucd-2026-call-for-papers-closed-data-analysis-and-next-steps/
+- https://www.aiucd.it/convegni-passati/
+- https://portal.core.edu.au/conf-ranks/?search=AIUCD&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 site does not say yet where the proceedings will be published; AMSActa is taken from the 2026 edition

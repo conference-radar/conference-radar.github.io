@@ -1,0 +1,64 @@
+id: tswmcs
+name: TSWMCS
+full_name: IEEE Texas Symposium on Wireless and Microwave Circuits and Systems
+type: conference
+tier: minor
+areas: [communications]
+region: north-america
+language: english
+frequency: annual
+organizer: IEEE symposium committee from Baylor University, other US universities and industry
+organizer_country: [usa]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2]
+  conference_months: [4]
+links:
+  website: https://texassymposium.org/
+notes:
+- Small regional IEEE symposium on RF, microwave and wireless circuits and systems; 20th edition in 2027
+- Also abbreviated WMCS (used in IEEE Xplore)
+- Accepted and presented papers are submitted to IEEE Xplore; past editions are archived there
+- Held at Baylor University in Waco, Texas
+- Two days of papers, invited talks, tutorials and an exhibition, plus a student research poster competition and a Young Professionals event
+- In-person; at least one author per accepted paper must register at the author rate
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-04-15
+  end: 2026-04-16
+  location: Waco, Texas, USA
+  url: https://texassymposium.org/
+- year: 2027
+  label: 20th edition
+  start: 2027-04-13
+  end: 2027-04-14
+  location: Waco, Texas, USA
+  url: https://texassymposium.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-02-18
+    label: Website date; the CFP PDF says February 12
+  - kind: notification
+    date: 2027-03-12
+  - kind: camera_ready
+    date: 2027-03-26
+sources:
+- https://texassymposium.org/
+- https://texassymposium.org/author-toolkit
+- https://drive.google.com/file/d/1DsJ6rkOc9lqK9x1SywQh6x-7Z-KtvqNh/view
+- https://texassymposium.org/organizing-committee
+- https://texassymposium.org/past-conferences
+- https://texassymposium.org/registration
+- https://api.crossref.org/works?query.container-title=Texas+Symposium+Wireless+Microwave+Circuits+Systems&filter=from-pub-date:2026,prefix:10.1109&rows=2&select=container-title,event
+- https://portal.core.edu.au/conf-ranks/?search=WMCS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- "2027 paper deadline: the home page and author toolkit say February 18, but the linked CFP PDF says February 12"
+- Deadline times and time zones not stated
+- 2026 dates are from the publisher's Crossref record; the 2026 deadlines are not recorded
+- 2027 registration fees not announced

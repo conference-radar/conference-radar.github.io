@@ -1,0 +1,54 @@
+id: halo
+name: HALO
+full_name: Workshop on Heterogeneous Accelerators and Low-precision Optimization
+type: workshop
+tier: minor
+areas: [systems, ai]
+region: worldwide
+language: english
+organizer: Workshop organizers from TU Eindhoven, NTUA, NYU Abu Dhabi, MPI-SWS, Shanghai Jiao Tong University and Huawei, at EuroSys
+organizer_country: [international]
+proceedings: ACM DL (planned, subject to confirmation)
+archival: true
+rank:
+  core: Unranked
+fee: "ACM open access charge per paper: 500 USD member, 750 USD non-member, 0 USD with ACM Open or a full waiver (2027)"
+typical:
+  deadline_months: [2]
+  conference_months: [4]
+links:
+  website: https://halo-ws.github.io/
+notes:
+- Half-day workshop at EuroSys 2027 on running large-model workloads across different types and generations of accelerators
+- Topics include scheduling, model and runtime state, failure recovery and energy-aware resource management
+- Short research papers of 4 to 6 pages without references; double-blind review
+- Publication in the ACM Digital Library is planned but not yet confirmed
+- Authors can opt out of the proceedings and present without archival publication
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  start: 2027-04-19
+  end: 2027-04-19
+  location: Rabat, Morocco (with EuroSys 2027)
+  url: https://halo-ws.github.io/
+  status: tentative
+  deadlines:
+  - kind: submission
+    date: 2027-02-12
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-03-05
+  - kind: camera_ready
+    date: 2027-03-19
+    time: "23:59"
+    tz: AoE
+sources:
+- https://halo-ws.github.io/
+- https://2027.eurosys.org/workshops.html
+- https://portal.core.edu.au/conf-ranks/?search=HALO&by=all&source=ICORE2026
+unverified:
+- The workshop page marks all dates as tentative
+- ACM proceedings are subject to confirmation
+- Whether earlier editions exist; none is mentioned on the page
+last_verified: 2026-12-23

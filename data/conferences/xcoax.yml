@@ -1,0 +1,59 @@
+id: xcoax
+name: xCoAx
+full_name: Conference on Computation, Communication, Aesthetics & X
+type: conference
+tier: minor
+areas: [general, ai]
+region: europe
+language: english
+frequency: annual
+organizer: xCoAx organizing committee; 2027 under the Department of Visual Arts and Design, University of Évora
+organizer_country: [europe]
+proceedings: xCoAx proceedings (own open access volume with ISBN)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [7]
+links:
+  website: https://xcoax.org/
+notes:
+- Annual European conference since 2013 on computing, digital art and aesthetics, with an exhibition and performances; 15th edition in 2027
+- Topics include generative art, AI and creativity, interaction, games, sound art and physical computing
+- Papers of 3,000 to 6,000 words excluding references, double-blind review; artworks and performances are reviewed single-blind
+- Free online proceedings (with ISBN in 2026 and 2027), edited by the organizers, one volume a year
+- Submissions must state if and how generative AI was used
+- School of X session for PhD candidates
+- "Fee: 400 EUR regular, 200 EUR reduced (2027)"
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 14th edition
+  start: 2026-07-08
+  end: 2026-07-10
+  location: Torino, Italy
+  url: https://2026.xcoax.org/
+- year: 2027
+  label: 15th edition
+  start: 2027-07-07
+  end: 2027-07-09
+  location: Évora, Portugal
+  url: https://xcoax.org/
+  deadlines:
+  - kind: submission
+    date: 2027-01-31
+    tz: AoE
+    label: Papers, artworks and performances
+  - kind: notification
+    date: 2027-03-29
+  - kind: camera_ready
+    date: 2027-04-30
+sources:
+- https://xcoax.org/
+- https://2026.xcoax.org/
+- https://proceedings.xcoax.org/
+- https://portal.core.edu.au/conf-ranks/?search=xCoAx&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Submission deadline of the 2026 edition (no longer on its site)

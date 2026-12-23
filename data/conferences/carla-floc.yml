@@ -1,0 +1,60 @@
+id: carla-floc
+name: CARLA Workshop
+full_name: 'Workshop on Cognitive Architectures for Robotics: LLMs and Logic in Action'
+type: workshop
+tier: minor
+areas: [ai]
+region: europe
+language: english
+organizer: Workshop chairs from the University of Calabria (UNICAL) and the Hellenic Mediterranean University (HMU); co-located with
+  FLoC 2026
+organizer_country: [europe]
+proceedings: CEUR-WS (joint volume of the ICLP workshops)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5]
+  conference_months: [7]
+links:
+  website: https://ws-carla.github.io/web/
+notes:
+- Small workshop on combining large language models, symbolic reasoning and logic solvers for robots and autonomous agents
+- 1st edition with ICLP 2025 in Rende, Italy; 2nd edition at the Federated Logic Conference (FLoC 2026) in Lisbon
+- Full papers up to 12 pages and short papers up to 6 pages in CEURART style, references excluded; single-blind review
+- The 2026 papers (three regular, one short) are in CEUR-WS Vol-4311, the joint ICLP 2026 workshop proceedings
+- Already published or presented work is also accepted; it is linked on the website and not republished
+- The 2026 schedule was an afternoon session with five paper talks
+- Not the Latin American HPC conference CARLA
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 2nd CARLA
+  start: 2026-07-18
+  end: 2026-07-18
+  location: Lisbon, Portugal (with FLoC 2026)
+  url: https://ws-carla.github.io/web/
+  deadlines:
+  - kind: abstract
+    date: 2026-05-08
+    tz: AoE
+    label: Paper registration
+  - kind: submission
+    date: 2026-05-16
+    tz: AoE
+  - kind: notification
+    date: 2026-05-28
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-07-03
+    tz: AoE
+sources:
+- https://ws-carla.github.io/web/
+- https://ceur-ws.org/Vol-4311/
+- https://ceur-ws.org/Vol-4117/
+- https://portal.core.edu.au/conf-ranks/?search=CARLA&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The dual submission section of the site still says there are no archival proceedings, although the 2026 papers were published in CEUR-WS
+- Whether a next edition is planned
+- Region is based on the 2025 and 2026 editions only

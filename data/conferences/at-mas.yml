@@ -1,0 +1,53 @@
+id: at-mas
+name: AT-MAS
+full_name: Workshop on Agentic Time Series Data Management and Analytics for Science
+type: workshop
+tier: minor
+areas: [data, ai]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Workshop chairs (Aalborg University, Nanyang Technological University, TU Dresden); co-located with IEEE ICDE
+organizer_country: [europe, singapore]
+proceedings: ICDE 2027 workshop proceedings (published jointly with the IEEE ICDE proceedings)
+archival: true
+typical:
+  deadline_months: [1]
+  conference_months: [5]
+links:
+  website: https://at-mas.github.io/
+notes:
+- Full-day workshop of IEEE ICDE 2027 in Copenhagen
+- "Scope: AI agents for preparing, querying and analyzing scientific time series, with benchmarks and applications"
+- Full papers up to 12 pages and short papers up to 6 pages, excluding references, in IEEE format
+- Single-blind review, submitted through Microsoft CMT
+- Not listed in ICORE2026 or the CCF list
+editions:
+- year: 2027
+  label: With ICDE 2027
+  start: 2027-05-17
+  end: 2027-05-17
+  location: Copenhagen, Denmark
+  url: https://at-mas.github.io/
+  deadlines:
+  - kind: submission
+    date: 2027-01-31
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-02-19
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-03-09
+    time: "23:59"
+    tz: AoE
+sources:
+- https://at-mas.github.io/
+- https://icde2027.github.io/workshops.html
+- https://icde2027.github.io/cf-workshop-proposals.html
+- https://portal.core.edu.au/conf-ranks/?search=AT-MAS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The workshop page does not name the proceedings; taken from the ICDE 2027 call for workshops, which says workshop proceedings are published jointly with the conference proceedings
+- Earlier editions not found on an official page

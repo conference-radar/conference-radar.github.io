@@ -1,0 +1,75 @@
+id: sge
+name: SGE
+full_name: Symposium de Génie Electrique
+type: conference
+tier: domestic
+areas: [general]
+region: europe
+language: mixed
+frequency: biennial
+organizer: French-speaking electrical engineering community with a rotating host lab (FEMTO-ST Institute in 2027)
+organizer_country: [europe]
+proceedings: HAL (SGE collection per edition) and SGE website
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1, 2]
+  conference_months: [7]
+links:
+  website: https://www.sge-conf.fr/
+notes:
+- French-speaking national symposium on electrical engineering (power electronics, machines, materials, energy storage, power networks)
+- Created in 2014 by merging three earlier conferences (EF, EPF and MGE)
+- Held in a different French city each time (Cachan 2014, Grenoble 2016, Nancy 2018, Nantes 2021, Lille 2023, Toulouse 2025, Belfort 2027)
+- Selection is on an abstract of at most 2 pages read by at least two reviewers; accepted authors then send a full paper of 4 to 6 pages
+- Papers are published in open access on HAL, not in a formal proceedings series, so marked non-archival here
+- More than 500 participants in 2025
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 6th edition
+  start: 2025-07-01
+  end: 2025-07-03
+  location: Toulouse, France
+  url: https://sge2025.sciencesconf.org/
+  deadlines:
+  - kind: submission
+    date: 2025-02-07
+    label: Abstracts (extended from 2025-01-13)
+  - kind: notification
+    date: 2025-03-17
+  - kind: camera_ready
+    date: 2025-05-30
+    label: Full papers of accepted abstracts (extended from 2025-05-19)
+- year: 2027
+  label: 7th edition
+  start: 2027-07-07
+  end: 2027-07-09
+  location: Belfort, France
+  url: https://sge2027.sciencesconf.org/
+  deadlines:
+  - kind: other
+    date: 2026-10-28
+    label: Special session proposals
+  - kind: submission
+    date: 2027-01-15
+    label: Abstracts (at most 2 pages)
+  - kind: notification
+    date: 2027-03-17
+  - kind: camera_ready
+    date: 2027-05-14
+    label: Full papers of accepted abstracts (4 to 6 pages)
+sources:
+- https://sge2027.sciencesconf.org/
+- https://sge2027.sciencesconf.org/page/appel_communications?lang=fr
+- https://sge2027.sciencesconf.org/page/instructions_auteurs?lang=fr
+- https://sge2025.sciencesconf.org/
+- https://www.sge-conf.fr/
+- https://www.sge-conf.fr/actes/
+- https://portal.core.edu.au/conf-ranks/?search=SGE&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadline times not stated
+- Whether papers in English are accepted; the site describes a French-speaking community
+- Registration fees for 2027 not found

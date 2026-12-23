@@ -1,0 +1,79 @@
+id: jske
+name: JSKE
+full_name: Conference of the Japan Society of Kansei Engineering
+name_local: 日本感性工学会大会 / 春季大会
+type: conference
+tier: domestic
+areas: [ai, general]
+region: japan
+language: japanese
+frequency: multiple-per-year
+organizer: Japan Society of Kansei Engineering (JSKE, 日本感性工学会)
+organizer_country: [japan]
+proceedings: J-STAGE (講演論文集, about six months after the conference, opt-out)
+archival: false
+rank:
+  core: Unranked
+fee: 12,000 / 14,000 JPY member, 3,000 / 5,000 JPY student member, 24,200 / 26,400 JPY non-member, 8,800 / 11,000 JPY student non-member (spring 2027, early/late)
+typical:
+  deadline_months: [5, 11, 12]
+  conference_months: [3, 9]
+links:
+  website: https://www.jske.org/conference/
+notes:
+- Two conferences a year, the annual conference in September and the spring conference in March
+- Kansei (affective) engineering, covering emotion, user experience, design and AI
+- Talks are registered first and the manuscript follows about five weeks later
+- Manuscripts are not peer reviewed, and up to 3 pages go to J-STAGE if the author does not opt out
+- Participants get the proceedings online with a password a few days before the conference
+- At least one author must be a member of the society
+- The spring conference is held together with ISASE, the society's international symposium in English (listed separately)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: Annual conference (28th)
+  start: 2026-09-16
+  end: 2026-09-18
+  location: Tower Hall Funabori, Tokyo, Japan
+  url: https://www.jske.org/conference/jske28/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-05-22
+    time: "13:00"
+    tz: JST
+    label: Talk registration (extended from 2026-05-15)
+  - kind: submission
+    date: 2026-06-30
+    time: "13:00"
+    tz: JST
+    label: Manuscript
+- year: 2027
+  label: Spring conference (22nd)
+  start: 2027-03-01
+  end: 2027-03-03
+  location: Kindai University, Higashiosaka, Japan
+  url: https://www.jske.org/conference/jske22s/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-12-02
+    time: "13:00"
+    tz: JST
+    label: Talk registration (extended from 2026-11-25)
+  - kind: submission
+    date: 2027-01-08
+    time: "13:00"
+    tz: JST
+    label: Manuscript (talks registered by 2026-12-02 only)
+sources:
+- https://www.jske.org/conference/jske22s/
+- https://www.jske.org/conference/jske22s/presentation/
+- https://www.jske.org/conference/jske22s/presenter/
+- https://www.jske.org/conference/jske22s/participation/
+- https://www.jske.org/conference/jske28/
+- https://www.jske.org/conference/jske28/presentation/
+- https://portal.core.edu.au/conf-ranks/?search=JSKE&by=all&source=ICORE2026
+unverified:
+- 29th annual conference (2027) not announced yet
+last_verified: 2026-12-23

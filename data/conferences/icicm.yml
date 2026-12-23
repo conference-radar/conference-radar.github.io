@@ -1,0 +1,73 @@
+id: icicm
+name: ICICM
+full_name: International Conference on Integrated Circuits and Microsystems
+type: conference
+tier: minor
+areas: [systems, communications, general]
+region: china
+language: english
+frequency: annual
+organizer: Nanjing University of Science and Technology (2027 host), Southeast University and UESTC; co-sponsored by IEEE and IEEE CAS per the site
+organizer_country: [china]
+proceedings: IEEE Xplore
+archival: true
+indexing: [EI Compendex, Scopus]
+rank:
+  core: Unranked
+fee: 600 USD regular, 550 USD student, 570 USD IEEE CAS member per full paper (2027)
+typical:
+  deadline_months: [4, 8]
+  conference_months: [10]
+links:
+  website: https://www.icicm.net/
+notes:
+- Annual since 2016, always in mainland China (often Nanjing; Wuhan 2024, Hefei 2025, Xi'an 2026)
+- Double-blind review; full papers of 4 to 10 pages (extra charge above 6), or a 300 to 500 word abstract for presentation only
+- Covers EDA, IC and system design, semiconductor devices, MEMS and sensors, RF and 6G circuits, AI accelerators and hardware security
+- More than 250 attendees at the 2025 edition per the site
+- The 2027 deadline is about three months earlier than the 2026 one
+editions:
+- year: 2026
+  label: 11th ICICM
+  start: 2026-10-16
+  end: 2026-10-18
+  location: Xi'an, China
+  url: https://www.icicm.net/2026.html
+  deadlines:
+  - kind: submission
+    date: 2026-08-01
+    label: Full papers (as announced 2026-07-01)
+  - kind: notification
+    date: 2026-08-25
+- year: 2027
+  label: 12th ICICM
+  start: 2027-10-22
+  end: 2027-10-25
+  location: Nanjing, China
+  url: https://www.icicm.net/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-04-30
+    label: Full papers and abstracts
+  - kind: notification
+    date: 2027-05-30
+  - kind: other
+    date: 2027-06-20
+    label: Author registration
+  - kind: camera_ready
+    date: 2027-09-30
+sources:
+- https://www.icicm.net/
+- https://www.icicm.net/dates.html
+- https://www.icicm.net/news.html
+- https://www.icicm.net/submission.html
+- https://www.icicm.net/registration.html
+- https://www.icicm.net/2026.html
+- https://www.icicm.net/2025.html
+- https://portal.core.edu.au/conf-ranks/?search=ICICM&by=all&source=ICORE2026
+unverified:
+- No deadline time or time zone stated
+- The site says IEEE Xplore but also that ICICM 2027 publication information will be announced
+- Any later extension of the 2026 submission deadline
+last_verified: 2026-12-23

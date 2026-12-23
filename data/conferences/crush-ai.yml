@@ -1,0 +1,53 @@
+id: crush-ai
+name: CRUSH-AI
+full_name: Workshop on Cross-Layer Resource Utilization in Scalable Heterogeneous AI Infrastructure
+type: workshop
+tier: minor
+areas: [systems, ai]
+region: worldwide
+language: english
+organizer: Workshop organizers (Huawei, University of Athens, Barcelona Supercomputing Center, Shanghai Jiao Tong University, AheadComputing), co-located with ACM ASPLOS
+organizer_country: [europe]
+proceedings: ACM DL (planned workshop proceedings, subject to ACM approval)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [4]
+links:
+  website: https://crush-ai-workshop.github.io/
+notes:
+- Half-day workshop on using compute, memory, interconnect and storage efficiently in heterogeneous AI systems, from multi-accelerator servers to datacenters
+- First edition in 2027, held with ASPLOS 2027 in Crete
+- Papers of 4 to 6 pages excluding references in the ACM sigconf format; double-blind review through HotCRP
+- Research, work-in-progress, position and industry experience papers are welcome
+- Authors may opt out of the proceedings; those papers are only posted on the workshop website
+- ACM publication fees may apply when the corresponding author is not at an ACM Open institution
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  start: 2027-04-11
+  end: 2027-04-12
+  location: Heraklion, Crete, Greece (with ASPLOS 2027)
+  url: https://crush-ai-workshop.github.io/
+  deadlines:
+  - kind: submission
+    date: 2027-01-29
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-03-05
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-04-02
+    tz: AoE
+sources:
+- https://crush-ai-workshop.github.io/
+- https://crushai27.hotcrp.com/
+- https://www.asplos-conference.org/asplos2027/workshops-and-tutorials/
+- https://portal.core.edu.au/conf-ranks/?search=CRUSH-AI&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The exact workshop day (April 11 or 12, 2027) is not decided yet
+- Publication in the ACM Digital Library is subject to ACM approval

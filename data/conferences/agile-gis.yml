@@ -1,0 +1,79 @@
+id: agile-gis
+name: AGILE
+full_name: AGILE Conference on Geographic Information Science
+type: conference
+tier: minor
+areas: [data, general]
+region: europe
+language: english
+frequency: annual
+organizer: AGILE (Association of Geographic Information Laboratories in Europe), hosted by a member university
+organizer_country: [europe]
+proceedings: "AGILE: GIScience Series (open access)"
+archival: true
+rank:
+  core: Unranked
+fee: 550 EUR non-member, 380 EUR AGILE or ISDE member, 350 EUR student non-member, 200 EUR student member (2027, early)
+typical:
+  deadline_months: [1, 2]
+  conference_months: [6]
+links:
+  website: https://agile-gi.eu/conference-2027
+notes:
+- Annual European conference on geographic information science since 1998; the 2027 edition in Lund is the 30th
+- Different series from GIScience, the biennial international conference
+- Recent hosts are Delft 2023, Glasgow 2024, Dresden 2025 and Tartu 2026
+- "Full papers (4000 to 6000 words) and short papers (2000 to 3000 words) are published open access in the AGILE: GIScience Series; the publisher is TIB for 2027, Copernicus before"
+- Single-blind review; authors are still asked to remove names from the paper
+- Papers need a data and software availability section, otherwise they are rejected without review; accepted full papers go through a reproducibility review
+- Also has poster, education and published article tracks, and workshops on the first day
+- The 2027 edition is held jointly with the 5th Youth Innovation Forum of the International Society for Digital Earth (ISDE)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 29th edition
+  start: 2026-06-16
+  end: 2026-06-19
+  location: Tartu, Estonia
+  url: https://agile-gi.eu/past-conferences/agile-conferences/agile-2026-tartu
+- year: 2027
+  label: 30th edition
+  start: 2027-06-21
+  end: 2027-06-24
+  location: Lund, Sweden
+  url: https://agile-gi.eu/conference-2027
+  deadlines:
+  - kind: submission
+    date: 2027-01-10
+    time: "23:59"
+    tz: CET
+    label: Full papers
+  - kind: submission
+    date: 2027-02-12
+    time: "23:59"
+    tz: CET
+    label: Short papers and posters
+  - kind: notification
+    date: 2027-02-19
+    label: Full papers
+  - kind: notification
+    date: 2027-03-22
+    label: Short papers and posters
+  - kind: camera_ready
+    date: 2027-04-10
+    time: "23:59"
+    tz: CET
+    label: Full papers, short papers and posters
+sources:
+- https://agile-gi.eu/conference-2027
+- https://agile-gi.eu/conference-2027/important-dates-2027
+- https://agile-gi.eu/images/conferences/2027/documents/Pictures/ImportantDates.png
+- https://agile-gi.eu/conference-2027/call-for-papers-2027
+- https://agile-gi.eu/conference-2027/fees-2027
+- https://agile-gi.eu/past-conferences/agile-conferences
+- https://agile-gi.eu/past-conferences/agile-conferences/agile-2026-tartu
+- https://agile-giss.copernicus.org/
+- https://portal.core.edu.au/conf-ranks/?search=AGILE&by=all&source=ICORE2026
+unverified:
+- Deadlines of the 2026 edition
+last_verified: 2026-12-23

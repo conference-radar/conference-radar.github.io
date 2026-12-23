@@ -1,0 +1,72 @@
+id: ichst
+name: ICHST
+full_name: International Conference on Health Science and Technology
+type: conference
+tier: minor
+areas: [general, ai]
+region: southeast-asia
+language: english
+frequency: biennial
+organizer: Hanoi University of Science and Technology with the University of Connecticut and partner universities
+organizer_country: [vietnam, usa]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1, 2]
+  conference_months: [7]
+links:
+  website: https://ichst.hust.edu.vn/
+notes:
+- Biomedical engineering and digital health conference started by Hanoi University of Science and Technology and the University of Connecticut
+- Also organized by UC Irvine, VinUniversity and Ha Long University in 2027
+- "Held in Vietnam every time: Hanoi 2023, Danang 2025, Ha Long 2027"
+- Accepted and presented papers are submitted for possible inclusion in IEEE Xplore; the 2023 and 2025 proceedings are there
+- Two steps, a 300-word abstract and then a full paper of up to six pages in IEEE format; submission via EasyChair
+- Topics include bio-sensing, medical devices, imaging and instrumentation, telemedicine, and AI and data science for health
+editions:
+- year: 2025
+  start: 2025-07-24
+  end: 2025-07-25
+  location: Danang, Vietnam
+  url: https://ichst.hust.edu.vn/ichst-2025/
+  deadlines:
+  - kind: abstract
+    date: 2025-05-05
+  - kind: submission
+    date: 2025-05-30
+  - kind: notification
+    date: 2025-06-30
+  - kind: camera_ready
+    date: 2025-07-15
+- year: 2027
+  start: 2027-07-29
+  end: 2027-07-30
+  location: Ha Long, Vietnam
+  url: https://ichst.hust.edu.vn/
+  deadlines:
+  - kind: abstract
+    date: 2027-01-15
+  - kind: notification
+    date: 2027-01-30
+    label: Abstract acceptance
+  - kind: submission
+    date: 2027-02-28
+    label: Full paper
+  - kind: notification
+    date: 2027-03-30
+    label: Full paper
+  - kind: camera_ready
+    date: 2027-04-15
+sources:
+- https://ichst.hust.edu.vn/
+- https://ichst.hust.edu.vn/call-for-paper/
+- https://ichst.hust.edu.vn/registration-information/
+- https://ichst.hust.edu.vn/archive/
+- https://ichst.hust.edu.vn/ichst-2025/
+- https://ichst.hust.edu.vn/2023-2/
+- https://portal.core.edu.au/conf-ranks/?search=ICHST&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- One list on the call for papers page gives January 1 for abstracts and February 30 for full papers; the home page dates (January 15 and February 28) are used here

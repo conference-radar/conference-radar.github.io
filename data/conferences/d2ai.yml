@@ -1,0 +1,71 @@
+id: d2ai
+name: D2AI
+full_name: International Workshop on Data and Database Systems for Modern AI
+type: workshop
+tier: minor
+areas: [data, ai]
+region: asia-pacific
+language: english
+frequency: annual
+organizer: Researchers from UNSW Sydney, Northeastern University (China), University of Sydney and Vecton AI
+organizer_country: [australia, china]
+proceedings: Springer LNCS (combined DASFAA workshop proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [5]
+links:
+  website: https://d2ai-workshop.github.io/
+notes:
+- Workshop on data infrastructure for modern AI, covering vector, relational and graph retrieval, RAG and agent pipelines, learned database components and data governance
+- Second edition with DASFAA 2027 in Shenyang, China; the first was held with IEEE ICDM 2026, also in Shenyang
+- Accepted papers are expected in the combined DASFAA 2027 workshop volume in Springer LNCS
+- Half-day workshop planned for 2027; submission through CMT
+- The 2026 edition used single-blind review
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-11-15
+  end: 2026-11-15
+  location: Shenyang, China (hybrid)
+  url: https://d2ai-workshop.github.io/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-08-20
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-09-20
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-10-05
+    time: "23:59"
+    tz: AoE
+- year: 2027
+  start: 2027-05-27
+  end: 2027-05-30
+  location: Shenyang, China
+  url: https://d2ai-workshop.github.io/2027/
+  status: tentative
+  deadlines:
+  - kind: submission
+    date: 2027-01-30
+  - kind: notification
+    date: 2027-03-01
+  - kind: camera_ready
+    date: 2027-03-15
+sources:
+- https://d2ai-workshop.github.io/
+- https://d2ai-workshop.github.io/2026/
+- https://d2ai-workshop.github.io/2026/submission/
+- https://dasfaa2027.github.io/
+- https://dasfaa2027.github.io/CallforWorkshops/list.htm
+- https://portal.core.edu.au/conf-ranks/?search=D2AI&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 workshop day is not announced; the dates shown are those of DASFAA 2027
+- The 2027 deadlines are marked tentative on the official page and the time zone is not set
+- Where the 2026 papers are published is not stated on the workshop page

@@ -1,0 +1,65 @@
+id: procomm
+name: IEEE ProComm
+full_name: IEEE International Professional Communication Conference
+type: conference
+tier: minor
+areas: [general]
+region: worldwide
+language: english
+frequency: annual
+organizer: IEEE Professional Communication Society
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2]
+  conference_months: [7]
+links:
+  website: https://attend.ieee.org/procomm-2027/
+notes:
+- Conference on technical, scientific and engineering communication, content development and usability; formerly known as IPCC
+- Not a telecommunications venue; the call says signal processing and ComSoc topics are rejected immediately
+- Full papers 6 to 8 pages, brief papers 3 to 4 pages, extended abstracts up to 2 pages, IEEE double-column format
+- A complete draft is required at first submission; papers and panels get double-blind review
+- Limited Zoom presentation slots for papers (2027); panels and workshops are on site only
+- Recent hosts are Limerick 2022, Ithaca 2023, Pittsburgh 2024, Sonderborg 2025 and Edmonton 2026
+- The 2027 site uses the title IEEE Professional Communication Society Conference
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-07-12
+  end: 2026-07-15
+  location: Edmonton, Canada (University of Alberta)
+  url: https://attend.ieee.org/procomm-2026/
+- year: 2027
+  start: 2027-07-11
+  end: 2027-07-14
+  location: San Luis Obispo, California, USA (Cal Poly)
+  url: https://attend.ieee.org/procomm-2027/
+  deadlines:
+  - kind: submission
+    date: 2027-02-01
+    time: "17:00"
+    tz: EST
+    label: Full papers, brief papers, extended abstracts, panels and workshops
+  - kind: notification
+    date: 2027-03-15
+  - kind: camera_ready
+    date: 2027-05-15
+    time: "17:00"
+    tz: EDT
+sources:
+- https://attend.ieee.org/procomm-2027/
+- https://attend.ieee.org/procomm-2027/call-for-participation/
+- https://attend.ieee.org/procomm-2027/submitting-work/
+- https://attend.ieee.org/procomm-2026/
+- https://procomm.ieee.org/
+- https://procomm.ieee.org/conference/
+- https://procomm.ieee.org/conference/past-conferences/
+- https://procomm.ieee.org/procomm-2026-proceedings-now-available/
+- https://portal.core.edu.au/conf-ranks/?search=ProComm&by=all&source=ICORE2026
+unverified:
+- The 2027 site says "the proceedings" without naming IEEE Xplore; the society site links the past proceedings there
+last_verified: 2026-12-23

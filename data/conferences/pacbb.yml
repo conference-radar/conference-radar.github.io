@@ -1,0 +1,67 @@
+id: pacbb
+name: PACBB
+full_name: International Conference on Practical Applications of Computational Biology & Bioinformatics
+type: conference
+tier: minor
+areas: [ai, data]
+region: europe
+language: english
+frequency: annual
+organizer: PACBB steering and organizing committees (University of Minho, University of Vigo, University of Salamanca and others)
+organizer_country: [europe]
+proceedings: Springer LNNS
+archival: true
+rank:
+  core: 'National: Spain'
+typical:
+  deadline_months: [4, 5]
+  conference_months: [6, 10]
+links:
+  website: https://pacbb.net/
+  dblp: https://dblp.org/db/conf/pacbb
+notes:
+- Applications of computer science and AI to bioinformatics, chemoinformatics and systems biology; 2026 is the 20th edition
+- All accepted papers appear in Springer Lecture Notes in Networks and Systems
+- Papers up to 10 pages (6 for the doctoral consortium), each reviewed by at least three experts
+- Small venue; 10 full papers in the 2025 proceedings
+- Co-located with PAAMS, DCAI and other events
+- Held in Europe (Salamanca 2024, Lille 2025, Naples 2026)
+- Selected papers invited to journal special issues (ADCAIJ, MDPI Systems)
+- 2026 paper deadline was extended twice (17 Apr -> 8 May -> 22 May)
+- "CORE rank: National: Spain (ICORE2026)"
+editions:
+- year: 2025
+  label: 19th edition
+  start: 2025-06-25
+  end: 2025-06-27
+  location: Lille, France
+- year: 2026
+  label: 20th edition
+  start: 2026-10-21
+  end: 2026-10-23
+  location: University of Naples Federico II, Naples, Italy
+  url: https://pacbb.net/
+  deadlines:
+  - kind: submission
+    date: 2026-05-22
+    label: Papers (extended from 2026-04-17 and 2026-05-08)
+  - kind: submission
+    date: 2026-05-29
+    label: Doctoral consortium (extended from 2026-04-24 and 2026-05-15)
+  - kind: notification
+    date: 2026-06-26
+    label: Postponed from 2026-06-19
+  - kind: camera_ready
+    date: 2026-07-15
+sources:
+- https://pacbb.net/
+- https://pacbb.net/submission
+- https://pacbb.net/tracks/main-track
+- https://pacbb.net/organization/organising-committee
+- https://pacbb.net/co-located-events
+- https://link.springer.com/conference/pacbb
+- https://link.springer.com/book/9783032106339
+- https://portal.core.edu.au/conf-ranks/?search=PACBB&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2027 dates and location not announced yet

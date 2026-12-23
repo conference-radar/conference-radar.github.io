@@ -1,0 +1,69 @@
+id: mcdm-iccs
+name: MCDM (ICCS)
+full_name: "Workshop on Multi-Criteria Decision-Making: Methods, Applications, and Innovations"
+type: workshop
+tier: minor
+areas: [ai, general]
+region: europe
+language: english
+frequency: annual
+organizer: National Institute of Telecommunications (Poland), with Leipzig University and LUT; co-located with ICCS
+organizer_country: [europe]
+proceedings: Springer LNCS (ICCS workshops volumes)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2]
+  conference_months: [6, 7]
+links:
+  website: https://iccs.comet.edu.pl/
+notes:
+- Thematic workshop of ICCS on decision-making methods and their use with machine learning, LLMs and expert knowledge
+- First held at ICCS 2025; 3rd edition in 2027
+- Full papers 12 to 15 pages and short papers 6 to 8 pages appear in Springer LNCS, in volumes separate from the ICCS main track
+- Two-page abstract only submissions are presented but not published
+- The best paper is nominated for a Journal of Computational Science special issue
+- Submission through the ICCS EasyChair site
+- Not listed in ICORE2026 (ICCS itself is a Multiconference there)
+editions:
+- year: 2026
+  label: With ICCS 2026
+  start: 2026-06-29
+  end: 2026-07-01
+  location: Hamburg, Germany
+  url: https://www.iccs-meeting.org/iccs2026/workshops/
+  deadlines:
+  - kind: submission
+    date: 2026-02-20
+    tz: AoE
+    label: ICCS papers (final extension)
+  - kind: notification
+    date: 2026-03-23
+  - kind: camera_ready
+    date: 2026-04-10
+- year: 2027
+  label: 3rd MCDM, with ICCS 2027
+  start: 2027-07-12
+  end: 2027-07-14
+  location: Krakow, Poland
+  url: https://iccs.comet.edu.pl/
+  deadlines:
+  - kind: submission
+    date: 2027-02-05
+    tz: AoE
+  - kind: notification
+    date: 2027-04-05
+  - kind: camera_ready
+    date: 2027-04-23
+sources:
+- https://iccs.comet.edu.pl/
+- https://www.iccs-meeting.org/iccs2027/workshops/
+- https://www.iccs-meeting.org/iccs2027/important-dates/
+- https://www.iccs-meeting.org/iccs2026/workshops/
+- https://www.iccs-meeting.org/iccs2026/important-dates/
+- https://www.iccs-meeting.org/iccs2025/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=MCDM&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Workshop day within ICCS not stated; the dates are those of the whole conference

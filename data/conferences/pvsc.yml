@@ -1,0 +1,76 @@
+id: pvsc
+name: IEEE PVSC
+full_name: IEEE Photovoltaic Specialists Conference
+type: conference
+tier: minor
+areas: [general]
+region: north-america
+language: english
+frequency: annual
+organizer: IEEE Electron Devices Society and the PVSC organizing committee
+organizer_country: [international]
+proceedings: IEEE PVSC Conference Proceedings
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [6]
+links:
+  website: https://www.ieee-pvsc.org/web
+notes:
+- Solar cell and photovoltaic systems conference, running since 1961
+- Topics range from materials and devices to modules, power electronics, forecasting, grid integration and cybersecurity
+- Submission is a 3-page evaluation abstract plus a short abstract of up to 300 words; at least 3 reviewers per submission
+- Authors choose what goes in the proceedings, either a full paper of 3 to 8 pages, the 3-page abstract or only the short abstract
+- A full paper is no longer required to present
+- Enhanced versions of the papers can be submitted to the IEEE Journal of Photovoltaics
+- Late-news submissions usually open around March and are posters by default
+- Recent hosts are Seattle (2024), Montreal (2025), New Orleans (2026) and Pasadena (2027)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 54th edition
+  start: 2026-06-07
+  end: 2026-06-12
+  location: New Orleans, Louisiana, USA
+  url: https://www.ieee-pvsc.org/PVSC54
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-01-16
+    label: 3-page evaluation abstract
+  - kind: submission
+    date: 2026-04-10
+    time: "17:00"
+    tz: PDT
+    label: Late news
+- year: 2027
+  label: 55th edition
+  start: 2027-06-20
+  end: 2027-06-24
+  location: Pasadena Convention Center, Pasadena, California, USA
+  url: https://www.ieee-pvsc.org/web
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-15
+    label: 3-page evaluation abstract
+sources:
+- https://www.ieee-pvsc.org/web
+- https://www.ieee-pvsc.org/web/present-abstracts.php
+- https://www.ieee-pvsc.org/web/present-philosophy.php
+- https://www.ieee-pvsc.org/web/present-manuscripts.php
+- https://www.ieee-pvsc.org/web/present-archival.php
+- https://www.ieee-pvsc.org/web/present-faq.php
+- https://www.ieee-pvsc.org/web/about-history.php
+- https://www.ieee-pvsc.org/web/about-committee.php
+- https://www.ieee-pvsc.org/PVSC54/present-dates.php
+- https://www.ieee-pvsc.org/PVSC54/present-abstracts.php
+- https://portal.core.edu.au/conf-ranks/?search=PVSC&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 notification is given only as late March 2027
+- The site gives both May 29 and May 30 for the full manuscript, without a year, so it is left out
+- Time zone of the main abstract deadline not stated
+- The conference site does not name the digital library that carries the proceedings

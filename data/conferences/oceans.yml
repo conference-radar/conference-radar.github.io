@@ -1,0 +1,85 @@
+id: oceans
+name: OCEANS
+full_name: OCEANS Conference
+type: conference
+tier: minor
+areas: [communications, systems, general]
+region: worldwide
+language: english
+frequency: multiple-per-year
+organizer: IEEE Oceanic Engineering Society (OES)
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1, 5]
+  conference_months: [5, 6, 9]
+links:
+  website: https://oceansconference.org/
+notes:
+- Ocean engineering and marine technology conference with an exhibition, usually two editions a year (one in North America, one elsewhere)
+- Relevant EECS tracks are underwater acoustics, sonar signal processing and communication, remote sensing, imaging and vision, and underwater vehicles
+- Sole sponsor is the IEEE Oceanic Engineering Society since January 2026; earlier editions were run as MTS/IEEE OCEANS
+- Selection is by abstract; the 2026 Monterey call asked for 500 to 1,000 words, then a final paper of 4 to 6 pages plus references
+- Presented full papers may go to IEEE Xplore; the Monterey 2026 general poster track was abstract only and not eligible
+- Student poster competition with travel and registration support for about 20 selected students (Aberdeen 2027)
+- Recent hosts are Brest and Great Lakes (2025), Sanya and Monterey (2026)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: OCEANS 2026 Sanya
+  start: 2026-05-25
+  end: 2026-05-28
+  location: Sanya, China
+  url: https://sanya26.oceansconference.org/
+- year: 2026
+  label: OCEANS 2026 Monterey
+  start: 2026-09-21
+  end: 2026-09-24
+  location: Monterey, California, USA
+  url: https://monterey26.oceansconference.org/
+  deadlines:
+  - kind: abstract
+    date: 2026-05-04
+  - kind: notification
+    date: 2026-07-01
+  - kind: camera_ready
+    date: 2026-08-24
+    label: Final paper
+- year: 2027
+  label: OCEANS 2027 Aberdeen
+  start: 2027-06-21
+  end: 2027-06-24
+  location: Aberdeen, Scotland, UK (P&J Live)
+  url: https://aberdeen27.oceansconference.org/
+  deadlines:
+  - kind: abstract
+    date: 2027-01-15
+  - kind: camera_ready
+    date: 2027-05-24
+    label: Final paper
+- year: 2027
+  label: OCEANS 2027 Anchorage
+  start: 2027-09-13
+  end: 2027-09-16
+  location: Anchorage, Alaska, USA
+  url: https://anchorage27.oceansconference.org/
+sources:
+- https://oceansconference.org/
+- https://oceansconference.org/past-conferences
+- https://aberdeen27.oceansconference.org/2027-call-for-abstracts/
+- https://aberdeen27.oceansconference.org/important-dates/
+- https://aberdeen27.oceansconference.org/student-poster-competition-2027/
+- https://aberdeen27.oceansconference.org/technical-tracks-2027/
+- https://anchorage27.oceansconference.org/
+- https://monterey26.oceansconference.org/important-dates/
+- https://monterey26.oceansconference.org/instructions-for-abstracts-papers-posters-spc/
+- https://sanya26.oceansconference.org/
+- https://portal.core.edu.au/conf-ranks/?search=OCEANS&by=all&source=ICORE2026
+unverified:
+- Author notification for Aberdeen 2027 is given only as March 2027
+- Deadlines for Anchorage 2027 are not posted yet
+- The Aberdeen 2027 site names IEEE Xplore only for student poster papers so far
+last_verified: 2026-12-23

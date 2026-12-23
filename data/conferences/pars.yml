@@ -1,0 +1,72 @@
+id: pars
+name: PARS-Workshop
+full_name: Workshop of the GI/ITG Special Interest Group on Parallel Algorithms, Computer Structures and System Software (PARS)
+name_local: PARS-Workshop der GI/ITG-Fachgruppe Parallel-Algorithmen, -Rechnerstrukturen und -Systemsoftware
+type: workshop
+tier: domestic
+areas: [systems, software]
+region: europe
+language: mixed
+frequency: annual
+organizer: PARS special interest group of the German Informatics Society (GI) and the ITG in VDE
+organizer_country: [europe]
+proceedings: PARS-Mitteilungen (ISSN 0177-0454), GI Digital Library
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6, 7]
+  conference_months: [9]
+links:
+  website: https://fg-pars.gi.de/
+notes:
+- Yearly German workshop on parallel algorithms, parallel architectures, accelerators and system software; 2027 is the 33rd edition
+- Workshop languages are German and English
+- Submit either a one-page abstract (talk only) or an unpublished paper of 4 to 10 pages in the GI LNI format
+- A program committee decides on all submissions; papers are published digitally by GI as PARS-Mitteilungen
+- Prize of 500 EUR for the best contribution by a bachelor, master or PhD student, plus travel support for young researchers with a contribution
+- Held in Ingolstadt 2024, Hagen 2025, Innsbruck 2026, Dresden 2027
+- Not listed in ICORE2026
+fee: 150 EUR (2026; about the same expected for 2027)
+editions:
+- year: 2026
+  label: 32nd edition
+  start: 2026-09-17
+  end: 2026-09-18
+  location: Innsbruck, Austria
+  url: https://fg-pars.gi.de/veranstaltung/pars-workshop-2026
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-07-31
+  - kind: notification
+    date: 2026-08-15
+  - kind: camera_ready
+    date: 2026-09-20
+    label: Final paper (after the workshop)
+- year: 2027
+  label: 33rd edition
+  start: 2027-09-06
+  end: 2027-09-07
+  location: TU Dresden, Dresden, Germany
+  url: https://fg-pars.gi.de/veranstaltung/pars-workshop-2027
+  status: tentative
+  deadlines:
+  - kind: submission
+    date: 2027-06-27
+  - kind: notification
+    date: 2027-07-29
+  - kind: camera_ready
+    date: 2027-09-24
+    label: Final paper (after the workshop)
+sources:
+- https://fg-pars.gi.de/
+- https://fg-pars.gi.de/veranstaltung/pars-workshop-2027
+- https://fg-pars.gi.de/veranstaltung/pars-workshop-2026
+- https://fg-pars.gi.de/veranstaltung/pars-workshop-2025
+- https://fg-pars.gi.de/publikationen/pars-mitteilungen
+- https://portal.core.edu.au/conf-ranks/?search=PARS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 dates are marked preliminary on the official page
+- Deadline times and time zones not stated

@@ -1,0 +1,76 @@
+id: ahpc3
+name: AHPC3
+full_name: Workshop on Accelerated HPC in the Cloud-Edge Continuum
+type: workshop
+tier: minor
+areas: [systems]
+region: europe
+language: english
+frequency: annual
+organizer: University of Pisa; affiliated with Euromicro PDP
+organizer_country: [europe]
+proceedings: IEEE Xplore (PDP proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [11, 12]
+  conference_months: [3]
+links:
+  website: https://ahpc3.di.unipi.it/2027/
+notes:
+- High-performance computing on cloud-edge infrastructure, including orchestration, GPU and FPGA acceleration, AI workloads and energy efficiency
+- All chairs of the 2027 edition are from the University of Pisa
+- Held with PDP 2025 (March 2025), IEEE IC2E 2025 in Rennes (September 2025), PDP 2026 in Cluj-Napoca and PDP 2027 in Barcelona
+- Accepted papers go into the PDP conference proceedings and are submitted to IEEE Xplore
+- Regular papers up to 8 pages and short papers up to 4 pages including references; double-blind review via EasyChair
+- Deadlines were extended in every edition so far
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 3rd AHPC3
+  start: 2026-03-25
+  end: 2026-03-27
+  location: Cluj-Napoca, Romania (with PDP 2026)
+  url: https://ahpc3.di.unipi.it/2026/
+  deadlines:
+  - kind: abstract
+    date: 2025-11-27
+    label: Extended from 2025-11-06
+  - kind: submission
+    date: 2025-12-04
+    label: Extended from 2025-11-18
+  - kind: notification
+    date: 2026-01-06
+    label: Extended from 2025-12-16
+- year: 2027
+  label: 4th AHPC3
+  start: 2027-03-17
+  end: 2027-03-19
+  location: Barcelona, Spain (with PDP 2027)
+  url: https://ahpc3.di.unipi.it/2027/
+  deadlines:
+  - kind: abstract
+    date: 2026-11-20
+    label: Extended from 2026-11-12
+  - kind: submission
+    date: 2026-11-20
+    label: Extended from 2026-11-12
+  - kind: notification
+    date: 2026-12-21
+    label: Extended from 2026-12-14
+  - kind: camera_ready
+    date: 2027-01-25
+sources:
+- https://ahpc3.di.unipi.it/2027/
+- https://ahpc3.di.unipi.it/2027/assets/cfp/ahpc3-2027-cfp.txt
+- https://ahpc3.di.unipi.it/2026/
+- https://ahpc3.di.unipi.it/2025/
+- https://ahpc3.di.unipi.it/2024/
+- https://www.pdp2026.org/ahpc3/
+- https://portal.core.edu.au/conf-ranks/?search=AHPC3&by=all&source=ICORE2026
+unverified:
+- Day of the 2027 workshop within PDP 2027 (17 to 19 March) is still to be decided; the 2026 dates are those of PDP 2026
+- 2026 camera-ready date (25 January on the workshop site, 20 January on the PDP 2026 site)
+- Time zone of the deadlines (not stated)
+last_verified: 2026-12-23

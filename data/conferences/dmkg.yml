@@ -1,0 +1,62 @@
+id: dmkg
+name: DMKG
+full_name: International Workshop on Data Management for Knowledge Graphs
+type: workshop
+tier: minor
+areas: [data]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Workshop organizers (Ghent University, Linköping University, TU Wien); co-located with ISWC in 2026
+organizer_country: [europe]
+proceedings: CEUR-WS
+archival: true
+indexing: [DBLP]
+rank:
+  core: Unranked
+acceptance_rate: 67% (2026, 16/24)
+typical:
+  deadline_months: [7]
+  conference_months: [10]
+links:
+  website: https://dmkg-workshop.github.io/2026/
+notes:
+- Storage, indexing, querying, federation, versioning and validation of large knowledge graphs
+- First edition at ESWC 2023 (Hersonissos, Greece), second at ISWC 2026 (Bari, Italy)
+- 2026 proceedings are CEUR-WS Vol-4322
+- Research papers up to 12 pages, short papers up to 6 and demo or poster papers up to 4, including references
+- Not ranked in ICORE2026
+editions:
+- year: 2026
+  label: 2nd edition, with ISWC 2026
+  start: 2026-10-25
+  end: 2026-10-25
+  location: Bari, Italy
+  url: https://dmkg-workshop.github.io/2026/
+  deadlines:
+  - kind: abstract
+    date: 2026-07-17
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2026-07-10
+  - kind: submission
+    date: 2026-07-24
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2026-07-17
+  - kind: notification
+    date: 2026-08-21
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-09-11
+    time: "23:59"
+    tz: AoE
+sources:
+- https://dmkg-workshop.github.io/2026/
+- https://dmkg-workshop.github.io/2023/
+- https://ceur-ws.org/Vol-4322/
+- https://portal.core.edu.au/conf-ranks/?search=DMKG&by=all&source=ICORE2026
+unverified:
+- Next edition not announced yet
+last_verified: 2026-12-23

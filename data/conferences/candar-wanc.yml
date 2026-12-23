@@ -1,0 +1,89 @@
+id: candar-wanc
+name: WANC
+full_name: International Workshop on Advances in Networking and Computing
+type: workshop
+tier: minor
+areas: [networking, systems, general]
+region: japan
+language: english
+frequency: annual
+organizer: CANDAR (workshop chair from Toyohashi University of Technology)
+organizer_country: [japan]
+proceedings: IEEE Xplore (CANDAR Workshops proceedings, CANDARW)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [8, 9]
+  conference_months: [11]
+links:
+  website: https://is-candar.github.io/wanc26/
+notes:
+- Broad networking and computing workshop held with CANDAR every November in Japan; 17th edition in 2026
+- The call especially expects submissions based on research done by students
+- Workshop papers are published by CPS and submitted to IEEE Xplore and CSDL
+- 'Paper format: 4 to 5 pages short papers, 2 to 3 pages poster papers, IEEE two-column (shorter than the other CANDAR workshops)'
+- 'Topics: algorithms, architecture, computer systems, networking, software engineering, AI, information security'
+- Program committee mostly from Japanese universities; shares deadlines with the other CANDAR workshops
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 16th edition
+  start: 2025-11-25
+  end: 2025-11-28
+  location: Yamagata, Japan
+  url: https://is-candar.github.io/candar25/wanc25/
+  deadlines:
+  - kind: abstract
+    date: 2025-09-01
+    time: "23:59"
+    tz: UTC
+    label: Workshop abstract (extended, firm)
+  - kind: submission
+    date: 2025-09-06
+    time: "23:59"
+    tz: UTC
+    label: Workshop paper (extended, firm)
+  - kind: notification
+    date: 2025-10-01
+  - kind: camera_ready
+    date: 2025-10-23
+    time: "23:59"
+    tz: UTC
+- year: 2026
+  label: 17th edition
+  start: 2026-11-24
+  end: 2026-11-27
+  location: Ishigaki, Okinawa, Japan
+  url: https://is-candar.github.io/wanc26/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-08-25
+    time: "23:59"
+    tz: UTC
+    label: Workshop abstract (extended)
+  - kind: submission
+    date: 2026-08-31
+    time: "23:59"
+    tz: UTC
+    label: Workshop paper (extended)
+  - kind: notification
+    date: 2026-09-25
+  - kind: camera_ready
+    date: 2026-10-15
+    time: "23:59"
+    tz: UTC
+sources:
+- https://is-candar.github.io/wanc26/
+- https://is-candar.github.io/workshops/
+- https://is-candar.github.io/schedule/
+- https://is-candar.github.io/
+- https://is-candar.github.io/candar25/
+- https://is-candar.github.io/candar25/wanc25/
+- https://is-candar.github.io/candar25/schedule/
+- https://is-candar.github.io/candar2027/
+- https://portal.core.edu.au/conf-ranks/?search=WANC&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- WANC 2027 not announced yet (CANDAR 2027 is announced for Tokyo, 2027-11-23 to 26)

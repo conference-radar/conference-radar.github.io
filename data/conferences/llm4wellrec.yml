@@ -1,0 +1,51 @@
+id: llm4wellrec
+name: LLM4WellRec
+full_name: Workshop on Trustworthy and Adaptive LLMs for Mental and Physical Wellbeing in Recommendations
+type: workshop
+tier: minor
+areas: [ai, nlp, data]
+region: europe
+language: english
+organizer: Researchers from Singapore University of Technology and Design, Purdue University, Nanyang Technological University and Theta AI; co-located with ACM UMAP
+organizer_country: [singapore, usa]
+proceedings: CEUR-WS (joint volume of the UMAP 2026 workshops)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4]
+  conference_months: [6]
+links:
+  website: https://tump-lab.github.io/llm4wellrec/home.html
+notes:
+- LLM-based recommender systems and user modeling for activity, diet, stress and mental health support
+- Single-blind review by at least two program committee members
+- Regular papers of 10 or more pages and short papers of 5 to 9 pages in CEUR-WS format; poster papers under 5 pages
+- 2026 papers are in CEUR-WS Vol-4206, shared by 10 UMAP workshops
+- Small first edition in 2026 with two keynotes, two oral papers and two posters
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition
+  start: 2026-06-08
+  end: 2026-06-08
+  location: Gothenburg, Sweden (with ACM UMAP 2026)
+  url: https://tump-lab.github.io/llm4wellrec/home.html
+  deadlines:
+  - kind: submission
+    date: 2026-04-16
+    tz: AoE
+    label: Extended from 2026-04-09
+  - kind: camera_ready
+    date: 2026-05-07
+    tz: AoE
+sources:
+- https://tump-lab.github.io/llm4wellrec/home.html
+- https://tump-lab.github.io/llm4wellrec/cfp.html
+- https://tump-lab.github.io/llm4wellrec/program.html
+- https://ceur-ws.org/Vol-4206/
+- https://portal.core.edu.au/conf-ranks/?search=LLM4WellRec&by=all&source=ICORE2026
+unverified:
+- The 2026 notification date is garbled on the official page ("April 28 13, 2026") and is left out
+- No second edition announced yet
+last_verified: 2026-12-23

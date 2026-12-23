@@ -1,0 +1,61 @@
+id: icpe-ecce-asia
+name: ICPE (ECCE Asia)
+full_name: International Conference on Power Electronics - ECCE Asia
+type: conference
+tier: minor
+areas: [general]
+region: korea
+language: english
+frequency: irregular
+organizer: Korean Institute of Power Electronics (KIPE)
+organizer_country: [korea]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+fee: 800 USD member, 960 USD non-member, 360 USD student member (2027, early)
+typical:
+  deadline_months: [11]
+  conference_months: [5]
+links:
+  website: https://www.icpe-conf.org/
+notes:
+- Power electronics conference run by KIPE in Korea; 12th edition in 2027
+- Counts as the ECCE Asia of its year, in cooperation with the China Electrotechnical Society and the IEEJ Industry Applications Society; the event is not in Korea every year, so no yearly estimate is given
+- Co-sponsored by IEEE PELS, technically co-sponsored by IEEE IAS, the PEMC Council and ECPE
+- Submission is an anonymous digest of up to 5 pages with peer review; final papers are 6 to 8 pages
+- The 2027 organizers expect more than 1,000 participants from over 25 countries
+- Not the same venue as the ACM/SPEC performance engineering conference ICPE, which is the ICPE ranked in ICORE2026
+editions:
+- year: 2027
+  label: 12th ICPE
+  start: 2027-05-23
+  end: 2027-05-26
+  location: Seoul, Korea
+  url: https://www.icpe-conf.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-11-22
+    label: Digest (final extension)
+    time: "23:59"
+    tz: KST
+  - kind: notification
+    date: 2027-01-22
+  - kind: camera_ready
+    date: 2027-03-12
+  - kind: other
+    date: 2027-03-31
+    label: Early registration
+sources:
+- https://www.icpe-conf.org/
+- https://www.icpe-conf.org/main/ci_overview.htm
+- https://www.icpe-conf.org/main/ci_welcome.htm
+- https://www.icpe-conf.org/main/au_digest.htm
+- https://www.icpe-conf.org/main/re_registration.htm
+- https://ipec2026.org/ecce-icpe-2027
+- https://portal.core.edu.au/conf-ranks/?search=ICPE&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Dates of the previous edition not found on an official page
+- Region taken from the Korean organizer; places of the last six editions not confirmed on the official site

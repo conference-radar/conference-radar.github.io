@@ -1,0 +1,57 @@
+id: peaf
+name: PEAF
+full_name: International Workshop on Pedagogical Evaluation of Automated Feedback
+type: workshop
+tier: minor
+areas: [ai, general]
+region: worldwide
+language: english
+organizer: PEAF organizers (Imperial College London, Carnegie Mellon University and Eedi), co-located with the Festival of Learning (AIED, EDM, L@S)
+organizer_country: [europe, usa]
+proceedings: CEUR-WS
+archival: true
+rank:
+  core: Unranked
+acceptance_rate: 64% (2026, 9/14)
+typical:
+  deadline_months: [5]
+  conference_months: [6]
+links:
+  website: https://peaf-workshop.github.io/2026/
+notes:
+- First edition in 2026, a full-day workshop on how to judge the teaching quality of automated feedback, including feedback from generative AI
+- Proceedings in CEUR-WS (2026 -> Vol-4282)
+- Short papers up to 4 pages without references, work in progress or position papers, CEUR-WS format
+- Single-blind review; submission via EasyChair
+- Accepted papers are given as lightning talks
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition
+  start: 2026-06-28
+  end: 2026-06-28
+  location: Seoul, South Korea (with the Festival of Learning 2026)
+  url: https://peaf-workshop.github.io/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-05-21
+    time: "23:59"
+    tz: AoE
+    label: Extended
+  - kind: notification
+    date: 2026-05-29
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-06-21
+    time: "23:59"
+    tz: AoE
+sources:
+- https://peaf-workshop.github.io/2026/
+- https://peaf-workshop.github.io/2026/call-for-papers/
+- https://peaf-workshop.github.io/2026/important-dates/
+- https://ceur-ws.org/Vol-4282/
+- https://portal.core.edu.au/conf-ranks/?search=PEAF&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No 2027 edition announced yet

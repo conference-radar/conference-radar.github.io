@@ -1,0 +1,53 @@
+id: numta
+name: NUMTA
+full_name: "International Conference and Summer School on Numerical Computations: Theory and Algorithms"
+type: conference
+tier: minor
+areas: [general]
+region: europe
+language: english
+frequency: irregular
+organizer: DIMES department, University of Calabria, in cooperation with SIAM
+organizer_country: [europe]
+proceedings: Springer LNCS (post-conference proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [6]
+links:
+  website: https://www.numta.org/
+notes:
+- Conference and summer school on numerical computation, optimization, modeling and new computational paradigms, including computing with infinities and infinitesimals
+- Held about every three years (2013, 2016, 2019, 2023, 2026); the 2023 and 2026 editions were at resorts in Calabria, Italy
+- Presentation is decided on a one-page abstract; the LNCS paper is optional and due around the conference
+- LNCS papers are short (6 to 8 pages) or long (12 to 15 pages) and go through regular peer review
+- Two journals run 2026 special issues (Operations Research Forum, Applied Mathematics and Computation)
+- The 2026 edition was hybrid
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 5th NUMTA
+  start: 2026-06-21
+  end: 2026-06-27
+  location: Falkensteiner Garden Calabria, Calabria, Italy
+  url: https://www.numta.org/
+  deadlines:
+  - kind: abstract
+    date: 2026-03-21
+    label: One-page abstracts (extended from Mar 15)
+  - kind: submission
+    date: 2026-06-15
+    label: Optional LNCS papers (extended from May 25)
+sources:
+- https://www.numta.org/
+- https://www.numta.org/deadlines/
+- https://www.numta.org/lncs-proceedings/
+- https://www.numta.org/numta2023/
+- https://link.springer.com/conference/numta
+- https://portal.core.edu.au/conf-ranks/?search=NUMTA&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Time zone of the deadlines not stated
+- Abstract acceptance notices were sent from 16 to 23 March 2026; no single date is given

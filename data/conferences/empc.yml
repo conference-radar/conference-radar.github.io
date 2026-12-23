@@ -1,0 +1,64 @@
+id: empc
+name: EMPC
+full_name: European Microelectronics and Packaging Conference
+type: conference
+tier: minor
+areas: [general]
+region: europe
+language: english
+frequency: biennial
+organizer: IMAPS Europe (2027 edition organized by IMAPS Germany), co-sponsored by the IEEE Electronics Packaging Society (EPS)
+organizer_country: [europe]
+proceedings: IEEE Xplore and IMAPSource
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2]
+  conference_months: [9]
+links:
+  website: https://empc2027.org/
+notes:
+- Flagship conference of the European chapters of IMAPS (International Microelectronics and Packaging Society); 26th edition in 2027
+- Held in odd years, alternating with ESTC in even years
+- Topics cover advanced packaging, chiplets, heterogeneous integration, co-packaged optics, RF and power packaging, materials and reliability
+- Abstract of up to 500 words first, then a full paper (5 to 8 pages in 2025)
+- Accepted papers are archived in IEEE Xplore if they meet its specifications, and in IMAPSource
+- More than 440 delegates from 30 countries, 87 talks and 25 posters in 2025; an industrial exhibition runs alongside
+editions:
+- year: 2025
+  start: 2025-09-16
+  end: 2025-09-18
+  location: Grenoble, France
+  url: https://empc2025.org/
+  deadlines:
+  - kind: abstract
+    date: 2025-02-10
+    label: Extended from 2025-01-27
+  - kind: notification
+    date: 2025-04-11
+  - kind: submission
+    date: 2025-06-16
+    label: Full paper (extended)
+- year: 2027
+  start: 2027-09-14
+  end: 2027-09-16
+  location: Ingolstadt, Germany
+  url: https://empc2027.org/
+  deadlines:
+  - kind: abstract
+    date: 2027-02-15
+  - kind: submission
+    date: 2027-05-31
+    label: Full paper
+sources:
+- https://empc2027.org/
+- https://empc2027.org/submissions/
+- https://empc2025.org/
+- https://empc2025.org/submissions/
+- https://imapseurope.org/
+- https://portal.core.edu.au/conf-ranks/?search=EMPC&by=all&source=ICORE2026
+unverified:
+- 2027 notification date
+- Acceptance rate
+last_verified: 2026-12-23

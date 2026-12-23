@@ -1,0 +1,83 @@
+id: exum
+name: ExUM
+full_name: International Workshop on Explainable User Modeling and Personalised Systems
+type: workshop
+tier: minor
+areas: [ai, data]
+region: europe
+language: english
+frequency: annual
+organizer: ExUM organizing committee (University of Bari, University of Torino, University of Duisburg-Essen, University of Sarajevo), co-located with ACM UMAP
+organizer_country: [europe]
+proceedings: CEUR-WS (joint ACM UMAP workshops volume)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4]
+  conference_months: [6, 7]
+links:
+  website: https://exum-umap.github.io/
+notes:
+- Half-day workshop on transparent and explainable user models, recommender systems and personalization, held with ACM UMAP
+- 8th edition in 2026; the site lists past editions for every year from 2020 to 2025
+- Earlier editions used the name Explainable User Models and Personalised Systems
+- Single-blind review by at least two committee members
+- "Regular papers of 10 or more pages, short papers of 5 to 9 pages, demos and position papers under 5 pages (CEUR format)"
+- 2026 papers are in the joint UMAP workshops volume CEUR-WS Vol-4206 (4 ExUM papers)
+- The 2025 edition used the ACM format and the ACM camera-ready system (TAPS) instead of CEUR-WS
+- Each accepted paper needs its own full author registration (2026)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-06-16
+  end: 2025-06-19
+  location: New York, USA (ACM UMAP 2025)
+  url: https://exum2025.wordpress.com/
+  deadlines:
+  - kind: submission
+    date: 2025-04-11
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2025-04-28
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2025-05-05
+    time: "23:59"
+    tz: AoE
+- year: 2026
+  start: 2026-06-08
+  end: 2026-06-08
+  location: Gothenburg, Sweden (ACM UMAP 2026)
+  url: https://exum-umap.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-04-16
+    time: "23:59"
+    tz: AoE
+    label: Papers (extended)
+  - kind: notification
+    date: 2026-04-28
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-05-07
+    time: "23:59"
+    tz: AoE
+sources:
+- https://exum-umap.github.io/
+- https://exum-umap.github.io/call.html
+- https://exum-umap.github.io/program.html
+- https://exum-umap.github.io/organizers.html
+- https://www.um.org/umap2026/workshops/
+- https://www.um.org/umap2026/wp-content/uploads/2026/06/06-02-UMAP_ProgramAAG.pdf
+- https://ceur-ws.org/Vol-4206/
+- https://exum2025.wordpress.com/
+- https://portal.core.edu.au/conf-ranks/?search=ExUM&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Exact workshop day in 2025; the 2025 dates shown are those of the host conference
+- 2027 edition not yet announced (ACM UMAP 2027 is in Chicago in June 2027)

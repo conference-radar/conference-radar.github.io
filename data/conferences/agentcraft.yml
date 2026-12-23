@@ -1,0 +1,51 @@
+id: agentcraft
+name: AgentCraft (IUI)
+full_name: "AgentCraft: Workshop on Agentic AI Systems Development"
+type: workshop
+tier: minor
+areas: [ai, software]
+region: worldwide
+language: english
+paused: Not among the accepted ACM IUI 2027 workshops (checked 2026-12-23)
+organizer: Organizers from Pienso, IBM Research and MIT CSAIL; held with ACM IUI
+organizer_country: [usa]
+proceedings: CEUR-WS (joint IUI workshops volume)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [7]
+links:
+  website: https://agentcraft-iui.github.io/2026
+notes:
+- Workshop on tools, debugging, human oversight and evaluation for developers of LLM-based agents; first held at ACM IUI 2026
+- Research or demo papers of 5 to 10 pages in CEUR style, excluding references and appendices
+- Single-blind peer review; submission via EasyChair
+- Five accepted papers in 2026, published in CEUR-WS Vol-4266 (joint volume of the IUI 2026 workshops)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition
+  start: 2026-07-13
+  end: 2026-07-13
+  location: Limassol, Cyprus (hybrid, with ACM IUI 2026)
+  url: https://agentcraft-iui.github.io/2026
+  deadlines:
+  - kind: submission
+    date: 2026-01-16
+    tz: AoE
+    label: Extended from 2025-12-19
+  - kind: notification
+    date: 2026-02-02
+  - kind: camera_ready
+    date: 2026-02-16
+sources:
+- https://agentcraft-iui.github.io/2026
+- https://agentcraft-iui.github.io/2026/cfp
+- https://agentcraft-iui.github.io/2026/organizers
+- https://agentcraft-iui.github.io/2026/program
+- https://ceur-ws.org/Vol-4266/
+- https://iui.acm.org/2027/program/accepted-workshops/
+- https://portal.core.edu.au/conf-ranks/?search=AgentCraft&by=all&source=ICORE2026
+last_verified: 2026-12-23

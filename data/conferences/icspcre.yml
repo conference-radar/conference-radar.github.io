@@ -1,0 +1,61 @@
+id: icspcre
+name: IEEE ICSPCRE
+full_name: IEEE International Conference on Smart Power Control and Renewable Energy
+type: conference
+tier: minor
+areas: [general]
+region: south-asia
+language: english
+organizer: Department of Electrical Engineering, NIT Rourkela and its IEEE Student Branch, with technical co-sponsorship from IEEE PES, IAS and IES
+organizer_country: [india]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+fee: 14000 INR early / 16000 INR regular (2026, non-IEEE student or academia); 350 / 500 USD (foreign, non-IEEE)
+typical:
+  deadline_months: [8]
+  conference_months: [7, 12]
+links:
+  website: https://icspcre.org/
+notes:
+- Power engineering conference on smart grids, power electronics, renewable energy, energy storage and electric vehicles
+- Tracks also cover AI and data-driven power systems, and communication and cyber-physical systems
+- Accepted, registered and presented papers are submitted to IEEE Xplore; papers up to 6 pages
+- First edition in July 2024, second in December 2026, both at Rourkela; the 2026 edition was hybrid
+- 20% of the presented papers are eligible for further review for IEEE IAS periodicals
+- The 2026 deadline was extended three times, from July 15 to August 31
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 1st edition
+  start: 2024-07-19
+  end: 2024-07-21
+  location: Rourkela, India
+- year: 2026
+  label: 2nd edition
+  start: 2026-12-04
+  end: 2026-12-06
+  location: NIT Rourkela, Odisha, India (hybrid)
+  url: https://icspcre.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-08-31
+    label: Papers (extended, hard deadline)
+  - kind: notification
+    date: 2026-08-31
+    label: Phase 1 (phases 2 and 3 from September 22 and October 10)
+  - kind: camera_ready
+    date: 2026-11-05
+    label: Extended
+sources:
+- https://icspcre.org/
+- https://icspcre.org/registration.php
+- https://icspcre.org/camera-ready.php
+- https://api.crossref.org/works?query.container-title=2024+IEEE+International+Conference+on+Smart+Power+Control+and+Renewable+Energy&filter=type:proceedings-article&rows=5
+- https://portal.core.edu.au/conf-ranks/?search=ICSPCRE&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Dates of the 2024 edition come from the IEEE proceedings metadata, not from the conference site
+- How often it is held is not stated; editions so far were in 2024 and 2026

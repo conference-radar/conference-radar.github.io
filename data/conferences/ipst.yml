@@ -1,0 +1,59 @@
+id: ipst
+name: IPST
+full_name: International Conference on Power Systems Transients
+type: conference
+tier: minor
+areas: [general]
+region: worldwide
+language: english
+frequency: biennial
+organizer: IPST Steering Committee; hosted by the University of Bologna in 2027
+organizer_country: [international]
+proceedings: Electric Power Systems Research (Elsevier), special issue
+archival: true
+rank:
+  core: Unranked
+fee: EUR 780 regular, EUR 450 student (2027, early, VAT included)
+typical:
+  deadline_months: [12, 1]
+  conference_months: [6]
+links:
+  website: https://www.ipstconf.org/
+notes:
+- Specialist conference on electromagnetic transients in power systems (modelling, simulation, measurement, protection, HVDC, lightning)
+- Held every two years since 1995; grew out of the European Conference on Power Systems Transients (Lisbon 1993)
+- All accepted papers of 2027 go to a special issue of Electric Power Systems Research (Elsevier), if an author registers and presents
+- Papers are submitted through the journal's own portal; the first submission is limited to 7 pages
+- Papers of past editions are free to read on the series site (ISSN 2434-9739)
+- Rotates worldwide (Seoul 2017, Perpignan 2019, online 2021, Thessaloniki 2023, Guadalajara 2025, Bologna 2027)
+- 120 papers from 20 countries were presented in 2025
+editions:
+- year: 2025
+  start: 2025-06-08
+  end: 2025-06-12
+  location: Guadalajara, Mexico
+  url: https://www.ipstconf.org/About_IPST2025.html
+- year: 2027
+  start: 2027-06-06
+  end: 2027-06-10
+  location: Bologna, Italy
+  url: https://ipst2027.org/
+  deadlines:
+  - kind: submission
+    date: 2027-01-18
+    label: Full paper (extended from 2026-12-18)
+  - kind: notification
+    date: 2027-02-26
+  - kind: camera_ready
+    date: 2027-03-19
+  - kind: other
+    date: 2027-04-09
+    label: Final notification to authors
+sources:
+- https://ipst2027.org/
+- https://www.ipstconf.org/
+- https://www.ipstconf.org/about.html
+- https://www.ipstconf.org/About_IPST2025.html
+- https://www.ipstconf.org/Papers.html
+- https://portal.core.edu.au/conf-ranks/?search=IPST&by=all&source=ICORE2026
+last_verified: 2026-12-23

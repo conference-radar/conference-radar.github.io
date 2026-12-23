@@ -1,0 +1,84 @@
+id: aimc
+name: AIMC
+full_name: Conference on AI Music Creativity
+type: conference
+tier: minor
+areas: [ai]
+region: europe
+language: english
+frequency: annual
+organizer: AI Music Creativity steering committee with a yearly host (Universite de Montreal in 2027)
+organizer_country: [international]
+proceedings: AIMC proceedings (open access; papers on Zenodo with DOIs in 2026)
+archival: true
+rank:
+  core: Unranked
+fee: 450 CAD regular, 175 CAD student or independent artist (2027, early-bird)
+typical:
+  deadline_months: [2, 5]
+  conference_months: [8, 9]
+links:
+  website: https://aimusiccreativity.org/
+notes:
+- Interdisciplinary conference on AI and music covering generative systems, performance, machine listening and artistic research
+- First held in 2020 in Stockholm; the series site also lists the earlier CSMC and MuMe events
+- Graz 2021, online 2022, Sussex 2023, Oxford 2024, Brussels 2025, Berlin 2026, Montreal 2027 (first edition in North America)
+- Three categories (research papers, music and sound art, workshops); papers from all of them go into the open-access proceedings
+- "2027 research papers: 6 pages excluding references, double-blind review; music and workshop submissions are single-blind"
+- Authors are required to take part in reviewing from 2027
+- Selected papers are extended for special issues of the Journal of Creative Music Systems
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-09-16
+  end: 2026-09-18
+  location: Berlin, Germany
+  url: https://aimc2026.org/home
+  deadlines:
+  - kind: abstract
+    date: 2026-04-18
+    time: "23:59"
+    tz: AoE
+    label: Papers (extended from 2026-04-04)
+  - kind: submission
+    date: 2026-05-02
+    time: "23:59"
+    tz: AoE
+    label: Papers, music and tutorials (extended from 2026-04-18)
+  - kind: notification
+    date: 2026-07-07
+    label: Postponed from 2026-05-30
+  - kind: camera_ready
+    date: 2026-08-15
+    time: "23:59"
+    tz: AoE
+- year: 2027
+  start: 2027-08-18
+  end: 2027-08-20
+  location: Montreal, Canada
+  url: https://2027.aimusiccreativity.org/
+  deadlines:
+  - kind: abstract
+    date: 2027-02-21
+    label: Papers, music and workshops
+  - kind: submission
+    date: 2027-02-28
+    label: Papers, music and workshops
+  - kind: notification
+    date: 2027-05-03
+  - kind: camera_ready
+    date: 2027-06-07
+sources:
+- https://2027.aimusiccreativity.org/
+- https://2027.aimusiccreativity.org/calls/
+- https://2027.aimusiccreativity.org/registration/
+- https://2027.aimusiccreativity.org/about/
+- https://aimusiccreativity.org/conferences/
+- https://aimusiccreativity.org/journal/
+- https://aimc2026.org/home
+- https://aimc2026.org/proceedings
+- https://portal.core.edu.au/conf-ranks/?search=AIMC&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Time zone of the 2027 deadlines not stated (2026 used AoE)
+- Hosting platform of the 2027 proceedings not stated

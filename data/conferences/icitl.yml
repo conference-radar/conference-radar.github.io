@@ -1,0 +1,72 @@
+id: icitl
+name: ICITL
+full_name: International Conference of Innovative Technologies and Learning
+type: conference
+tier: minor
+areas: [ai, general]
+region: europe
+language: english
+frequency: annual
+organizer: ICITL; University of Oviedo (2027 host)
+organizer_country: [taiwan, europe]
+proceedings: Springer LNCS
+archival: true
+typical:
+  deadline_months: [2, 3]
+  conference_months: [7, 8]
+links:
+  website: https://www.icitl.org/
+notes:
+- Educational technology conference covering AI in education, intelligent tutoring, VR/AR, game-based learning and STEM education
+- Accepted papers appear in Springer LNCS
+- Full papers up to 10 pages, short papers up to 6 pages, single-blind review via EasyChair
+- Selected papers are considered for the Journal of Internet Technology
+- Conference co-chairs for 2027 come from the University of Oviedo and National Taiwan Normal University
+- Recent editions in Porto (2023), Tartu (2024), Oslo (2025) and Ljubljana (2026)
+- The paper deadline was extended by two weeks in both 2025 and 2026
+- Not in ICORE2026 or the CCF list
+editions:
+- year: 2026
+  label: 9th ICITL
+  start: 2026-08-04
+  end: 2026-08-06
+  location: Ljubljana, Slovenia
+  url: https://www.icitl.org/past-events/icitl2026
+  deadlines:
+  - kind: submission
+    date: 2026-03-23
+    label: Extended from March 9
+  - kind: notification
+    date: 2026-04-20
+  - kind: camera_ready
+    date: 2026-05-18
+- year: 2027
+  start: 2027-07-13
+  end: 2027-07-15
+  location: Gijon, Spain
+  url: https://www.icitl.org/
+  deadlines:
+  - kind: other
+    date: 2027-01-04
+    label: Special track proposals
+  - kind: submission
+    date: 2027-02-15
+  - kind: notification
+    date: 2027-03-15
+  - kind: camera_ready
+    date: 2027-04-05
+  - kind: other
+    date: 2027-04-07
+    label: Author registration
+sources:
+- https://www.icitl.org/
+- https://www.icitl.org/call-for-paper
+- https://www.icitl.org/organization
+- https://www.icitl.org/Conference-Proceedings
+- https://www.icitl.org/past-events/icitl2026
+- https://www.icitl.org/past-events/icitl2025
+- https://easychair.org/cfp/icitl2027
+- https://portal.core.edu.au/conf-ranks/?search=ICITL&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No permanent organizing society is named on the site; organizer country is judged from the conference and program co-chairs

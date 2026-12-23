@@ -1,0 +1,67 @@
+id: ngdb
+name: NGDB
+full_name: Workshop on New Generation Databases and Data-Empowering Technologies in Big Data Era
+type: workshop
+tier: minor
+areas: [data]
+region: asia-pacific
+language: english
+organizer: A3 Foresight Program (JSPS, NRF, NSFC), with organizers from Waseda University, Yonsei University and East China Normal University
+organizer_country: [japan, korea, china]
+proceedings: Springer LNCS (DASFAA workshop volume)
+archival: true
+rank:
+  core: Unranked
+typical:
+  conference_months: [5]
+  deadline_months: [2]
+links:
+  website: https://ws-d2et.w.waseda.jp/
+notes:
+- Database workshop on removing data islands, covering data integration, distributed query processing and privacy-preserved databases
+- Run jointly by Japanese, Korean and Chinese groups in the A3 Foresight Program
+- The host conference changes; the 1st edition was with IEEE BigData 2025 in Macau, the 2nd is with DASFAA 2027 in Shenyang
+- DASFAA 2027 publishes its workshop papers in one combined Springer LNCS volume, separate from the main proceedings
+- In person only, no hybrid option
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st edition
+  start: 2025-12-10
+  end: 2025-12-10
+  location: Macau, China (with IEEE BigData 2025)
+  url: https://wsd2et.kinsta.cloud/?page_id=183
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-10-26
+    tz: EST
+  - kind: notification
+    date: 2025-11-13
+  - kind: camera_ready
+    date: 2025-11-23
+- year: 2027
+  label: 2nd edition, one day during DASFAA
+  start: 2027-05-27
+  end: 2027-05-30
+  location: Shenyang, China (with DASFAA 2027)
+  url: https://ws-d2et.w.waseda.jp/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-02-10
+  - kind: notification
+    date: 2027-03-01
+  - kind: camera_ready
+    date: 2027-03-15
+sources:
+- https://ws-d2et.w.waseda.jp/
+- https://ws-d2et.w.waseda.jp/?page_id=227
+- https://ws-d2et.w.waseda.jp/?page_id=230
+- https://wsd2et.kinsta.cloud/?page_id=183
+- https://dasfaa2027.github.io/CallforWorkshops/list.htm
+- https://portal.core.edu.au/conf-ranks/?search=NGDB&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Exact workshop day within DASFAA 2027 (May 27 to 30) not announced
+- Deadline time zone for 2027 not stated

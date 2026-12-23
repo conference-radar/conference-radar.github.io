@@ -1,0 +1,69 @@
+id: dhd
+name: DHd
+full_name: Annual Conference of the Association Digital Humanities im deutschsprachigen Raum
+name_local: Jahrestagung des Verbandes Digital Humanities im deutschsprachigen Raum
+type: conference
+tier: domestic
+areas: [nlp, data]
+region: europe
+language: mixed
+frequency: annual
+organizer: Verband Digital Humanities im deutschsprachigen Raum (DHd); University of Marburg in 2027
+organizer_country: [europe]
+proceedings: DHd Zenodo community (book of abstracts and individual papers, open access with DOI)
+archival: true
+rank:
+  core: Unranked
+fee: 185 EUR non-member, 115 EUR member, 95 EUR reduced non-member, 55 EUR reduced member (2027, early bird until January 31)
+typical:
+  deadline_months: [8]
+  conference_months: [2, 3]
+links:
+  website: https://dhd2027.digitalhumanities.de/
+notes:
+- Main digital humanities conference of the German-speaking countries, held in a different city each year (Vienna 2026, Marburg 2027)
+- German and English submissions are accepted; the organizers encourage talks in German
+- Talk submissions are 1,500 to 2,000 words, final versions up to 2,500 words; also posters, panels, workshops and a doctoral consortium
+- Open peer review in which authors and reviewers know each other's names; the reviews are not published
+- Organizers describe accepted submissions as regular, permanently citable small publications
+- The submission deadline is not extended; attendance is on site only
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-02-23
+  end: 2026-02-27
+  location: Vienna, Austria
+  url: https://dhd2026.digitalhumanities.de/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-08-01
+  - kind: camera_ready
+    date: 2025-12-05
+    label: Final version of accepted talks
+- year: 2027
+  start: 2027-03-01
+  end: 2027-03-05
+  location: Marburg, Germany
+  url: https://dhd2027.digitalhumanities.de/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-08-01
+    time: "23:59"
+    tz: CEST
+  - kind: camera_ready
+    date: 2026-12-05
+    label: Final version of accepted talks
+sources:
+- https://dhd2027.digitalhumanities.de/call-for-papers/
+- https://dhd2027.digitalhumanities.de/en/call-for-papers_eng/
+- https://dhd2027.digitalhumanities.de/en/call-for-papers_eng/submission-process/
+- https://dhd2027.digitalhumanities.de/en/registration/
+- https://dhd2026.digitalhumanities.de/
+- https://dhd2026.digitalhumanities.de/?page_id=189
+- https://doi.org/10.5281/zenodo.18591948
+- https://portal.core.edu.au/conf-ranks/?search=DHd&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Exact 2027 notification date (the call says only "early November")

@@ -1,0 +1,78 @@
+id: sagai-icsa
+name: SAGAI (ICSA)
+full_name: International Workshop on Software Architecture and Generative AI
+type: workshop
+tier: minor
+areas: [software, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Fraunhofer IESE and partner universities; co-located with IEEE ICSA
+organizer_country: [europe, other]
+proceedings: ICSA Companion Proceedings (IEEE)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [12, 1, 2]
+  conference_months: [3, 4, 6]
+links:
+  website: https://www.iese.fraunhofer.de/en/events/sagai.html
+notes:
+- Workshop on using generative AI for software architecture work and inside running systems, co-located with IEEE ICSA
+- Accepted papers appear in the ICSA Companion Proceedings
+- Full papers up to 8 pages, short papers up to 6 pages, IEEE template, submission through EasyChair
+- 2027 organizers are from Biopark Education (Brazil), Universidad Rey Juan Carlos (Spain), Fraunhofer IESE (Germany) and Gran Sasso Science Institute (Italy)
+- Held in Odense (2025), Amsterdam (2026) and Sydney (2027)
+- Not the Workshop on Secure Agents for Generative Artificial Intelligence, which has the same acronym
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 2nd SAGAI
+  start: 2026-06-22
+  end: 2026-06-22
+  location: Amsterdam, Netherlands (with ICSA 2026)
+  url: https://www.iese.fraunhofer.de/en/events/2026/sagai.html
+  deadlines:
+  - kind: submission
+    date: 2026-02-20
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2026-02-13
+  - kind: notification
+    date: 2026-03-13
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-03-27
+    time: "23:59"
+    tz: AoE
+- year: 2027
+  label: 3rd SAGAI
+  start: 2027-03-08
+  end: 2027-03-09
+  location: Sydney, Australia (with ICSA 2027)
+  url: https://www.iese.fraunhofer.de/en/events/sagai.html
+  deadlines:
+  - kind: submission
+    date: 2026-12-20
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-01-19
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-01-29
+    time: "23:59"
+    tz: AoE
+sources:
+- https://www.iese.fraunhofer.de/en/events/sagai.html
+- https://www.iese.fraunhofer.de/en/events/2026/sagai.html
+- https://www.iese.fraunhofer.de/en/events/2025/sagai.html
+- https://conf.researchr.org/track/icsa-2027/icsa-2027-workshops
+- https://conf.researchr.org/program/icsa-2026/program-icsa-2026
+- https://portal.core.edu.au/conf-ranks/?search=SAGAI&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 workshop is on one of the two days, 8 or 9 March 2027, not yet fixed

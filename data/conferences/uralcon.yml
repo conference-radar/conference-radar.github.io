@@ -1,0 +1,69 @@
+id: uralcon
+name: UralCon
+full_name: International Ural Conference on Electrical Power Engineering
+type: conference
+tier: minor
+areas: [general]
+region: europe
+language: mixed
+frequency: annual
+organizer: Moscow Polytechnic University, supported by Nosov Magnitogorsk State Technical University and IEEE Russia Siberia Section
+organizer_country: [other]
+proceedings: IEEE Xplore (English papers)
+archival: true
+indexing: [Scopus]
+rank:
+  core: Unranked
+fee: 300 USD per paper, 240 USD for IEEE members (2027)
+typical:
+  deadline_months: [4, 5]
+  conference_months: [9]
+links:
+  website: https://uralcon.su-ieee.ru/index-eng.html
+notes:
+- Annual conference on electrical power engineering, with past editions listed from 2017 to 2026
+- Topics include power systems and smart grids, renewable energy, power electronics and drives, and industrial process control and automation
+- Held at Lake Bannoe near Magnitogorsk in late September
+- English papers go to IEEE Xplore; Russian papers go to a special issue of a Russian online journal
+- Papers of 5 to 6 pages, at most three authors
+- In-person and remote participation (video conference) are offered
+- Shares organizers with the RusAutoCon automation conference
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-09-24
+  end: 2026-09-27
+  location: Magnitogorsk (Lake Bannoe), Russia (hybrid)
+  url: https://uralcon.su-ieee.ru/uralcon2026-eng.html
+  deadlines:
+  - kind: submission
+    date: 2026-04-30
+  - kind: notification
+    date: 2026-06-01
+  - kind: camera_ready
+    date: 2026-09-01
+- year: 2027
+  start: 2027-09-23
+  end: 2027-09-26
+  location: Magnitogorsk (Lake Bannoe), Russia (hybrid)
+  url: https://uralcon.su-ieee.ru/index-eng.html
+  deadlines:
+  - kind: submission
+    date: 2027-05-31
+    label: English page (Russian page says 2027-06-30)
+  - kind: notification
+    date: 2027-07-01
+    label: English page (Russian page says 2027-09-01)
+sources:
+- https://uralcon.su-ieee.ru/
+- https://uralcon.su-ieee.ru/index-eng.html
+- https://uralcon.su-ieee.ru/papers-eng.html
+- https://uralcon.su-ieee.ru/team-eng.html
+- https://uralcon.su-ieee.ru/venue-eng.html
+- https://uralcon.su-ieee.ru/uralcon2026-eng.html
+- https://uralcon.su-ieee.ru/doc/call_for_papers.pdf
+- https://portal.core.edu.au/conf-ranks/?search=UralCon&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The English page gives May 31, 2027 for submission and July 1 for notification, while the Russian page gives June 30 and September 1; the earlier dates are used here
+- The call for papers PDF on the site is still the 2026 one (its deadline was April 30, 2026)

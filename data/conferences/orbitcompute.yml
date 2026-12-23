@@ -1,0 +1,55 @@
+id: orbitcompute
+name: OrbitCompute
+full_name: International Workshop on Orbital Computing and Distributed Intelligence across Space, Air and Ground
+type: workshop
+tier: minor
+areas: [systems, networking, communications]
+region: worldwide
+language: english
+organizer: Workshop chairs from University of Messina and Western Sydney University, held with IEEE CCGrid
+organizer_country: [europe, australia]
+proceedings: IEEE Xplore (CCGrid workshop proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2]
+  conference_months: [5]
+links:
+  website: https://orbitcompute.github.io/
+notes:
+- New workshop on distributed computing across satellites, aerial platforms, ground stations, edge, cloud and HPC
+- Topics include orbital edge computing, contact-aware scheduling, on-board AI, and security and fault tolerance in space-ground systems
+- First edition in 2027, planned as a half-day workshop at IEEE CCGrid 2027
+- Accepted papers go to the CCGrid 2027 workshop proceedings on IEEE Xplore, subject to IEEE scope and quality requirements
+- CCGrid 2027 workshop papers are up to 8 pages (short papers 4) in the IEEE template, including references
+- At least two reviews per paper; one author must register at the standard CCGrid rate and present
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: 1st edition
+  start: 2027-05-24
+  end: 2027-05-24
+  location: Dallas-Fort Worth, Texas, USA (with IEEE CCGrid 2027)
+  url: https://orbitcompute.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-02-15
+    tz: AoE
+  - kind: notification
+    date: 2027-03-08
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-03-16
+    tz: AoE
+sources:
+- https://orbitcompute.github.io/
+- https://hpcclab.org/?page_id=1961
+- https://hpcclab.org/?page_id=2160
+- https://hpcclab.org/ccgrid27/
+- https://portal.core.edu.au/conf-ranks/?search=OrbitCompute&by=all&source=ICORE2026
+unverified:
+- First edition, so the frequency is unknown
+- Submission link and review model (single- or double-blind) not announced when checked
+last_verified: 2026-12-23

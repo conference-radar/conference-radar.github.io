@@ -1,0 +1,65 @@
+id: rle
+name: RLE
+full_name: Workshop on Reinforcement Learning Environments and Graders for Long-Horizon Tasks
+type: workshop
+tier: minor
+areas: [ai]
+region: north-america
+language: english
+organizer: RLE workshop organizers (industry and university researchers), co-located with ICLR in 2027
+organizer_country: [usa]
+proceedings: None (non-archival; accepted papers public on OpenReview)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [4]
+links:
+  website: https://rle-workshop.github.io/
+notes:
+- Design of RL environments and graders for training and evaluating language-model agents on long-horizon tasks
+- Second edition of a series that began as RLEval at ACM CAIS 2026 in San Jose
+- Non-archival; papers under review elsewhere are welcome
+- Short paper and tiny paper tracks in the ICLR 2027 template, double-blind review on OpenReview
+- Each author may be listed on at most 2 submissions
+- In person; posters of authors who cannot travel can be presented by a designated attendee
+editions:
+- year: 2026
+  label: RLEval at ACM CAIS 2026
+  start: 2026-05-26
+  end: 2026-05-26
+  location: San Jose, California, USA (ACM CAIS 2026)
+  url: https://rl-eval.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-05-20
+    time: "23:59"
+    tz: AoE
+- year: 2027
+  label: RLE at ICLR 2027
+  start: 2027-04-29
+  end: 2027-04-30
+  location: San Francisco, California, USA (ICLR 2027)
+  url: https://rle-workshop.github.io/
+  deadlines:
+  - kind: submission
+    date: 2027-01-24
+    time: "23:59"
+    tz: AoE
+    label: Short and tiny papers
+  - kind: notification
+    date: 2027-02-18
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-02-21
+    time: "23:59"
+    tz: AoE
+sources:
+- https://rle-workshop.github.io/
+- https://rl-eval.github.io/
+- https://portal.core.edu.au/conf-ranks/?search=RLE&by=all&source=ICORE2026
+unverified:
+- The 2027 workshop is one day, given only as April 29 or 30
+last_verified: 2026-12-23

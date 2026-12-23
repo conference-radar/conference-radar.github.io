@@ -1,0 +1,83 @@
+id: cmsc
+name: CMSC
+full_name: International Conference on Creative Mathematical Sciences Communication
+type: conference
+tier: minor
+areas: [general]
+region: europe
+language: english
+frequency: irregular
+organizer: CMSC steering committee with a host university (University of Padova in 2026)
+organizer_country: [international]
+proceedings: Springer LNCS
+archival: true
+rank:
+  core: Unranked
+fee: 155 EUR early, 200 EUR late (2026)
+typical:
+  deadline_months: [3, 6]
+  conference_months: [10]
+links:
+  website: https://cmsc2026.github.io/
+notes:
+- Conference on teaching and communicating computer science and mathematics (CS Unplugged, computational thinking, algorithmic thinking); series started in 2013
+- Standard papers of 4 to 12 pages in Springer LNCS; posters are not published
+- The 7th edition (Trier 2024) and the 8th (Padova 2026) have Springer LNCS volumes; 17 of 26 submissions were accepted in 2024
+- 2026 had two submission rounds, in March and in June
+- The last day is a Teachers' Day for primary and secondary school teachers
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  start: 2024-10-07
+  end: 2024-10-10
+  location: Trier University, Trier, Germany
+  url: https://cmsc2024.uni-trier.de
+- year: 2026
+  start: 2026-10-12
+  end: 2026-10-15
+  location: University of Padova (DEI), Padova, Italy
+  url: https://cmsc2026.github.io/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-03-13
+    tz: AoE
+    label: Round 1
+  - kind: submission
+    date: 2026-03-20
+    tz: AoE
+    label: Round 1
+  - kind: notification
+    date: 2026-04-30
+    label: Round 1
+  - kind: abstract
+    date: 2026-05-29
+    tz: AoE
+    label: Round 2
+  - kind: submission
+    date: 2026-06-05
+    tz: AoE
+    label: Round 2
+  - kind: notification
+    date: 2026-07-14
+    label: Round 2
+  - kind: camera_ready
+    date: 2026-07-26
+    tz: AoE
+  - kind: submission
+    date: 2026-08-23
+    tz: AoE
+    label: Posters (extended from August 15)
+sources:
+- https://cmsc2026.github.io/
+- https://cmsc2026.github.io/dates/
+- https://cmsc2026.github.io/call/
+- https://cmsc2026.github.io/registration/
+- https://cmsc2024.uni-trier.de
+- https://link.springer.com/book/10.1007/978-3-031-73257-7
+- https://link.springer.com/conference/cmsc
+- https://portal.core.edu.au/conf-ranks/?search=CMSC&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Next edition after 2026 not announced
+- Dates, places and proceedings of the editions before 2024 not checked; the last two editions are two years apart

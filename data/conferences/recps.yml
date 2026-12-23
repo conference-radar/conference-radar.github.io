@@ -1,0 +1,61 @@
+id: recps
+name: ReCPS
+full_name: Workshop on Reactive Cyber-Physical Systems - Design, Simulation, and Coordination
+type: workshop
+tier: minor
+areas: [systems, software]
+region: europe
+language: english
+frequency: annual
+organizer: Workshop organizing committee (Arizona State University, Technical University of Munich); co-located with DATE
+organizer_country: [usa, europe]
+proceedings: Springer CCIS
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2]
+  conference_months: [3, 4]
+links:
+  website: https://reactor-model.org/events/recps-2027/
+notes:
+- Half-day workshop at DATE on the design, simulation and verification of reactive cyber-physical systems, including the reactor model and Lingua Franca
+- Started at DATE 2026 in Verona
+- The 2027 proceedings are accepted by Springer for CCIS; the 2026 papers were only given to attendees and not officially published
+- Full papers of 12 pages or more and short papers of 6 to 11 pages, including references; single-blind with at least three reviews
+- Demo abstracts are for the demo session only and do not go into the proceedings
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: With DATE 2026
+  start: 2026-04-20
+  end: 2026-04-20
+  location: Verona, Italy (with DATE 2026)
+  url: https://reactor-model.org/events/recps-2026/
+  deadlines:
+  - kind: submission
+    date: 2026-02-16
+    tz: AoE
+  - kind: notification
+    date: 2026-03-02
+- year: 2027
+  label: W05 at DATE 2027
+  start: 2027-03-24
+  end: 2027-03-24
+  location: Dresden, Germany (with DATE 2027)
+  url: https://reactor-model.org/events/recps-2027/
+  deadlines:
+  - kind: submission
+    date: 2027-02-01
+  - kind: notification
+    date: 2027-02-22
+  - kind: camera_ready
+    date: 2027-03-08
+sources:
+- https://reactor-model.org/events/recps-2027/
+- https://www.date-conference.com/workshop/w05
+- https://reactor-model.org/events/recps-2026/
+- https://portal.core.edu.au/conf-ranks/?search=RECPS&by=all&source=ICORE2026
+unverified:
+- Time zone of the 2027 deadlines not stated
+last_verified: 2026-12-23

@@ -1,0 +1,65 @@
+id: woiv
+name: WOIV
+full_name: International Workshop on In Situ Visualization
+type: workshop
+tier: minor
+areas: [systems, general]
+region: europe
+language: english
+frequency: annual
+organizer: WOIV team, chaired from RWTH Aachen University, held with ISC High Performance
+organizer_country: [europe]
+proceedings: Future Generation Computer Systems (Elsevier), ISC 2027 workshop papers
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [6]
+links:
+  website: https://woiv.gitlab.io/
+notes:
+- Workshop at ISC High Performance in Hamburg on in situ visualization and analysis of large HPC simulations, 11th edition in 2027
+- Regular papers of 7 to 10 pages and short papers of 4 to 6 pages, excluding references, in FGCS format
+- Lightning presentations of 2 to 4 pages are published separately on Zenodo
+- At least three reviews per paper; authors choose whether to disclose their identity
+- ISC moves its workshop papers to Future Generation Computer Systems in 2027, with four weeks of open access; the 2026 call named Springer LNCS
+- Also interested in reports of in situ approaches that failed
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 10th edition
+  start: 2026-06-26
+  end: 2026-06-26
+  location: Hamburg, Germany (with ISC High Performance 2026)
+  url: https://woiv.gitlab.io/woiv26/
+  deadlines:
+  - kind: submission
+    date: 2026-03-23
+    label: Extended
+  - kind: notification
+    date: 2026-04-15
+  - kind: camera_ready
+    date: 2026-05-26
+- year: 2027
+  label: 11th edition
+  start: 2027-06-11
+  end: 2027-06-11
+  location: Hamburg, Germany (with ISC High Performance 2027)
+  url: https://woiv.gitlab.io/woiv27/
+  deadlines:
+  - kind: submission
+    date: 2027-03-01
+  - kind: notification
+    date: 2027-04-09
+  - kind: camera_ready
+    date: 2027-04-23
+sources:
+- https://woiv.gitlab.io/
+- https://woiv.gitlab.io/woiv27/
+- https://woiv.gitlab.io/woiv26/
+- https://isc-hpc.com/submissions/workshop/
+- https://portal.core.edu.au/conf-ranks/?search=WOIV&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Time of day of the workshop on 2027-06-11 is not fixed yet

@@ -1,0 +1,67 @@
+id: apbjc
+name: APBJC
+full_name: Asia & Pacific Bioinformatics Joint Congress
+type: conference
+tier: minor
+areas: [data, ai]
+region: asia-pacific
+language: english
+frequency: irregular
+organizer: International Society for Computational Biology (ISCB), Japanese Society for Bioinformatics (JSBi), Asia-Pacific Bioinformatics Network (APBioNET)
+organizer_country: [international, japan]
+proceedings: Journal route only (accepted full papers considered for a special issue of Bioinformatics Advances, Oxford University Press)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4]
+  conference_months: [9, 10]
+links:
+  website: https://apbjc.asia/
+notes:
+- Joint bioinformatics congress of ISCB, JSBi and APBioNET; 2027 is the second edition; the first (Naha, 2024) was held jointly with GIW, InCoB, APBC and ISCB-Asia
+- No separate proceedings volume is announced; accepted full papers are considered for a Bioinformatics Advances special issue
+- Authors pay the publication charges (20% discount for ISCB members)
+- Full papers up to 9 pages in the journal template, not double-blind
+- Abstract-only track for short talks and posters
+- In-person presentation expected, remote only with a waiver
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  start: 2024-10-22
+  end: 2024-10-25
+  location: Naha, Japan (Naha Cultural Arts Theater NAHArt)
+  url: https://www.jsbi.org/apbjc2024/
+- year: 2027
+  start: 2027-09-28
+  end: 2027-10-01
+  location: Singapore (Suntec Singapore)
+  url: https://apbjc.asia/
+  deadlines:
+  - kind: submission
+    date: 2027-04-22
+    time: "23:59"
+    tz: AoE
+    label: Full papers
+  - kind: notification
+    date: 2027-06-03
+    label: Full papers
+  - kind: other
+    date: 2027-06-04
+    time: "23:59"
+    tz: AoE
+    label: Abstracts for short talks and posters
+  - kind: other
+    date: 2027-08-09
+    time: "23:59"
+    tz: AoE
+    label: Late abstracts
+sources:
+- https://apbjc.asia/
+- https://apbjc.asia/call_for_papers
+- https://apbjc.asia/important_dates
+- https://www.jsbi.org/apbjc2024/
+- https://portal.core.edu.au/conf-ranks/?search=APBJC&by=all&source=ICORE2026
+unverified:
+- How often the congress will be held
+last_verified: 2026-12-23

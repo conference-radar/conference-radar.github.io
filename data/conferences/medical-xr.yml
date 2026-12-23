@@ -1,0 +1,70 @@
+id: medical-xr
+name: Medical XR
+full_name: International Workshop on Medical Extended Reality
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: worldwide
+language: english
+frequency: multiple-per-year
+organizer: Workshop organizers (OVGU Magdeburg, RMIT, University of Lisbon, University of Oklahoma, TUM and others); co-located with IEEE VR and IEEE ISMAR
+organizer_country: [international]
+proceedings: IEEE Xplore (IEEE VR or ISMAR workshop proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7, 12]
+  conference_months: [2, 10]
+links:
+  website: https://medicalxr.dev/
+notes:
+- Workshop on XR for surgery, clinical care, rehabilitation, medical training and simulation
+- Merges two earlier series, XR-MED (ISMAR 2025, IEEE VR 2026) and XR Health (IEEE VR 2022 to 2026)
+- First held under the Medical XR name at IEEE ISMAR 2026 (numbered as the 3rd edition); the 4th is at IEEE VR 2027
+- Papers are 4 to 6 pages plus up to 2 pages of references, VGTC format, anonymized
+- Takes technical papers, evaluation studies, position papers, and demo or poster submissions
+- Accepted papers are published in the IEEE Digital Library
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 3rd edition, with IEEE ISMAR 2026
+  start: 2026-10-05
+  end: 2026-10-05
+  location: Bari, Italy (with IEEE ISMAR 2026)
+  url: https://sites.google.com/view/medical-xr
+  deadlines:
+  - kind: submission
+    date: 2026-07-07
+    tz: AoE
+    label: Extended from 2026-07-05
+  - kind: notification
+    date: 2026-07-17
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-07-31
+    tz: AoE
+- year: 2027
+  label: 4th edition, with IEEE VR 2027 (morning)
+  start: 2027-02-28
+  end: 2027-02-28
+  location: Melbourne, Australia (with IEEE VR 2027)
+  url: https://medicalxr.dev/
+  deadlines:
+  - kind: submission
+    date: 2026-12-21
+    tz: AoE
+  - kind: notification
+    date: 2027-01-07
+  - kind: camera_ready
+    date: 2027-01-12
+    time: "23:59"
+    tz: AoE
+sources:
+- https://medicalxr.dev/
+- https://ieeevr.org/2027/program/workshop/
+- https://sites.google.com/view/medical-xr
+- https://portal.core.edu.au/conf-ranks/?search=Medical+Extended&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The workshop page says February 27/28; the IEEE VR 2027 workshop list places it on Sunday morning, February 28

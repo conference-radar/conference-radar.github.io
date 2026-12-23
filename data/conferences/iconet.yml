@@ -1,0 +1,46 @@
+id: iconet
+name: ICONET
+full_name: International Conference on Intelligent Computing and Next-Generation Technologies
+type: conference
+tier: minor
+areas: [ai, networking, communications, security, general]
+region: middle-east
+language: english
+organizer: IEEE Computer Society Lebanon Chapter; Beirut Arab University (2026 host)
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  deadline_months: [8]
+  conference_months: [10]
+links:
+  website: https://events.bau.edu.lb/ICONET26
+notes:
+- Official scientific event of the IEEE Computer Society Lebanon Chapter, hosted in 2026 by the Faculty of Engineering of Beirut Arab University
+- Accepted and presented papers are submitted for potential inclusion in IEEE Xplore
+- Selected papers are invited to an extended version in the BAU Journal, Science and Technology
+- At least two referees per paper; submission via EDAS
+- Covers AI, software and cloud systems, 5G/6G networks, IoT, network security and post-quantum communications
+- Not in ICORE2026 or the CCF list
+editions:
+- year: 2026
+  start: 2026-10-15
+  end: 2026-10-16
+  location: Debbieh, Lebanon
+  url: https://events.bau.edu.lb/ICONET26
+  deadlines:
+  - kind: submission
+    date: 2026-08-10
+    label: Extended from July 1
+  - kind: notification
+    date: 2026-08-25
+  - kind: camera_ready
+    date: 2026-09-10
+sources:
+- https://events.bau.edu.lb/ICONET26
+- https://events.bau.edu.lb/Content/img/ICONET26/ICONET26%20-%20CALL%20FOR%20PAPERS.pdf
+- https://portal.core.edu.au/conf-ranks/?search=ICONET&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No earlier or later edition found on the official site, so the frequency is not known
+- Whether the 2026 papers have appeared in IEEE Xplore

@@ -1,0 +1,57 @@
+id: wie-rise
+name: IEEE WIE-RISE
+full_name: "IEEE Conference on WIE-RISE: Revolutionizing Innovation in Smart Engineering"
+type: conference
+tier: minor
+areas: [general, communications, ai]
+region: south-asia
+language: english
+organizer: Department of Electrical Engineering, NIT Jamshedpur, with IEEE Kolkata Section
+organizer_country: [india]
+proceedings: IEEE Xplore (accepted and presented papers are submitted for possible inclusion)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [12]
+  conference_months: [4]
+links:
+  website: https://wierise.org/
+notes:
+- New conference; first edition in 2027 in hybrid mode at NIT Jamshedpur, India
+- Held in association with IEEE, IEEE Kolkata Section and the IEEE Student Branch of NIT Jamshedpur (IEEE conference record number 73027 per the site)
+- Tracks include power and smart grids, electronics and communication, robotics and IoT, and AI, data analytics and cybersecurity
+- Full papers only, 6 pages in IEEE format (up to 2 extra pages for a fee); similarity must be below 20%
+- Accepted and presented papers are submitted for possible inclusion in IEEE Xplore
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: 1st edition
+  start: 2027-04-01
+  end: 2027-04-03
+  location: NIT Jamshedpur, Jamshedpur, India (hybrid)
+  url: https://wierise.org/
+  deadlines:
+  - kind: submission
+    date: 2026-12-15
+    label: Papers
+  - kind: submission
+    date: 2026-12-20
+    label: Track 5 only (extended)
+  - kind: notification
+    date: 2027-02-10
+  - kind: camera_ready
+    date: 2027-02-28
+  - kind: other
+    date: 2027-03-15
+    label: Author registration
+sources:
+- https://wierise.org/
+- https://wierise.org/important-dates
+- https://wierise.org/call-for-papers
+- https://wierise.org/manuscript-submission
+- https://portal.core.edu.au/conf-ranks/?search=WIE-RISE&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Camera-ready date is 2027-02-28 in the list of important dates but 2027-02-10 in the author instructions on the same site
+- Whether the conference will be held every year

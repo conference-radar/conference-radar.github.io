@@ -1,0 +1,80 @@
+id: nokobit
+name: NOKOBIT
+full_name: Norsk konferanse for organisasjoners bruk av IT (Norwegian Conference for Organizations' Use of IT)
+name_local: Norsk konferanse for organisasjoners bruk av IT
+type: conference
+tier: domestic
+areas: [general, software]
+region: europe
+language: mixed
+frequency: annual
+organizer: NIKT-stiftelsen (NIKT Foundation), hosted by a different Norwegian university each year
+organizer_country: [europe]
+proceedings: NIKT Journal (open access, NTNU OJS)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [9]
+  conference_months: [11]
+links:
+  website: https://www.nord.no/en/events/conferenceseminar/nikt-2026
+notes:
+- National conference on information systems and information science, focused on how organizations develop, adopt and use ICT
+- One of four tracks of NIKT, the Norwegian ICT Conference for Research and Education (with NIK, NISK and UDIT)
+- Full papers up to 14 pages plus references in LNCS format, in a Scandinavian language or English
+- Normally reviewed by three independent peers; anonymizing the paper is optional
+- Papers not accepted as full papers may be invited as work in progress
+- Accepted papers appear in the open access NIKT Journal (e-ISSN 1892-0721, Norwegian level 1 channel)
+- Host rotates within Norway (Halden 2025, Levanger 2026)
+- NIKT 2026 fee 5,000 NOK for the 3-day conference (2,500 NOK for one day)
+editions:
+- year: 2025
+  start: 2025-11-24
+  end: 2025-11-26
+  location: Halden, Norway (NIKT 2025, Østfold University College)
+  url: https://www.hiof.no/iio/itk/om/konferanser/NIKT2025/
+  deadlines:
+  - kind: abstract
+    date: 2025-09-10
+    label: Recommended abstract, original date
+  - kind: submission
+    date: 2025-09-26
+    label: Extended from 2025-09-17
+  - kind: notification
+    date: 2025-10-18
+  - kind: camera_ready
+    date: 2025-11-01
+- year: 2026
+  start: 2026-11-25
+  end: 2026-11-27
+  location: Levanger, Norway (NIKT 2026, Nord University, Campus Røstad)
+  url: https://www.nord.no/en/events/conferenceseminar/nikt-2026
+  deadlines:
+  - kind: abstract
+    date: 2026-09-01
+    label: Recommended abstract, used for reviewer bidding
+  - kind: submission
+    date: 2026-09-22
+    label: Full papers (NOKOBIT CFP PDF says 2026-09-15; NIKT page says 2026-09-22)
+  - kind: notification
+    date: 2026-10-15
+  - kind: camera_ready
+    date: 2026-11-01
+  - kind: other
+    date: 2026-11-05
+    label: Registration
+sources:
+- https://www.nord.no/en/events/conferenceseminar/nikt-2026
+- https://www.nord.no/sites/default/files/2026-09/NOKOBIT2026_Call-for-papers.pdf
+- https://www.ntnu.no/ojs/index.php/nikt/issue/archive
+- https://www.ntnu.no/ojs/index.php/nikt/issue/view/575
+- https://www.hiof.no/iio/om/aktuelt/arrangementer/konferanser/NIKT2025/dates_no.html
+- https://www.hiof.no/iio/om/aktuelt/arrangementer/konferanser/NIKT2025/call_no.html
+- https://www.hiof.no/iio/om/aktuelt/arrangementer/konferanser/NIKT2025/call-for-papers/nokobit2025_cfp-v-2.0.pdf
+- https://portal.core.edu.au/conf-ranks/?search=NOKOBIT&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The NOKOBIT 2026 CFP PDF names Halden as the venue; the NIKT 2026 page says Levanger, which is used here
+- NIKT 2027 host and dates not found
+- The 2025 notification and camera-ready dates are from the general NIKT 2025 page and may have moved after the extension; the original NOKOBIT CFP says 17 and 31 October

@@ -1,0 +1,72 @@
+id: erad-rs
+name: ERAD-RS
+full_name: Escola Regional de Alto Desempenho da Região Sul (Regional School of High Performance Computing, South Brazil)
+type: conference
+tier: domestic
+areas: [systems]
+region: latin-america
+language: mixed
+frequency: annual
+organizer: SBC (Sociedade Brasileira de Computação) with CE-ACPAD and its regional HPC committee CRAD/RS
+organizer_country: [other]
+proceedings: SBC OpenLib (SOL)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2, 3]
+  conference_months: [4, 5]
+links:
+  website: https://cradrs.github.io/eradrs2027/
+notes:
+- Regional high performance computing school of southern Brazil (Rio Grande do Sul, Santa Catarina, Parana); 27th edition in 2027
+- Two student forums, undergraduate research and graduate, with papers up to 4 pages in the SBC template, Portuguese or English
+- Each paper is reviewed by at least three specialists; submission via JEMS
+- Also has short courses, talks, a parallel programming contest and a Women in HPC workshop
+- Proceedings published in SBC OpenLib (SOL) every year since 2017; 56 papers in 2026
+- Sister events are ERAD-SE, ERAD-NE, ERAD-CO, ERAD-SP and ERAD/ERAMIA-NO2 in other regions of Brazil
+editions:
+- year: 2026
+  start: 2026-05-06
+  end: 2026-05-08
+  location: Bage, Brazil
+  url: https://cradrs.github.io/eradrs2026/
+  deadlines:
+  - kind: submission
+    date: 2026-03-08
+    time: "23:59"
+    tz: UTC-3
+    label: Extended from Feb 25
+  - kind: notification
+    date: 2026-03-23
+  - kind: camera_ready
+    date: 2026-03-30
+    time: "23:59"
+    tz: UTC-3
+- year: 2027
+  start: 2027-05-12
+  end: 2027-05-14
+  location: Joinville, Brazil
+  url: https://cradrs.github.io/eradrs2027/
+  deadlines:
+  - kind: submission
+    date: 2027-02-28
+    time: "23:59"
+    tz: UTC-3
+  - kind: notification
+    date: 2027-03-15
+  - kind: camera_ready
+    date: 2027-03-25
+    time: "23:59"
+    tz: UTC-3
+sources:
+- https://cradrs.github.io/eradrs2027/
+- https://cradrs.github.io/eradrs2027/chamada_de_trabalhos
+- https://cradrs.github.io/eradrs2026/
+- https://cradrs.github.io/eradrs2026/chamada_de_trabalhos
+- https://sol.sbc.org.br/index.php/eradrs/issue/archive
+- https://portal.core.edu.au/conf-ranks/?search=ERAD&by=all&source=ICORE2026
+unverified:
+- The 2027 call does not name the proceedings yet; SBC OpenLib is taken from the 2017 to 2026 volumes
+- Acceptance rate
+last_verified: 2026-12-23

@@ -1,0 +1,51 @@
+id: h3d
+name: H-3D
+full_name: Workshop on Design Automation for Heterogeneous 3D Integration
+type: workshop
+tier: minor
+areas: [systems]
+region: europe
+language: english
+organizer: Technical University of Munich, University of Southern California and Huawei, co-located with DATE
+organizer_country: [europe, usa]
+proceedings: None (non-archival)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [3]
+links:
+  website: https://h3d-workshop.github.io/
+notes:
+- Half-day workshop at DATE on electronic design automation for chiplets, 3D stacking and advanced packaging
+- First edition in 2027 (DATE 2027 workshop W04)
+- Extended abstracts of up to 2 pages without references, double column
+- Single-blind review with at least two reviews per submission
+- Non-archival; materials may be shared with the authors' approval
+- At least one author per accepted contribution is expected to attend and present
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: 1st edition
+  start: 2027-03-24
+  end: 2027-03-24
+  location: Dresden, Germany (DATE 2027)
+  url: https://h3d-workshop.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-27
+    time: "23:59"
+    tz: AoE
+    label: Extended abstracts
+  - kind: notification
+    date: 2027-02-24
+    tz: AoE
+sources:
+- https://h3d-workshop.github.io/
+- https://www.date-conference.com/workshop/w04
+- https://portal.core.edu.au/conf-ranks/?search=H-3D&by=all&source=ICORE2026
+unverified:
+- The submission portal was not open yet on 2026-12-23
+last_verified: 2026-12-23

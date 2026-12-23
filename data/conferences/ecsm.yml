@@ -1,0 +1,69 @@
+id: ecsm
+name: ECSM
+full_name: European Conference on Social Media
+type: conference
+tier: minor
+areas: [data, general]
+region: europe
+language: english
+frequency: annual
+organizer: Academic Conferences and Publishing International (ACPI), UK, with a host university (Ansbach University of Applied Sciences in 2027)
+organizer_country: [europe]
+proceedings: ACPI open-access proceedings (ISSN and ISBN, papers.academic-conferences.org)
+archival: true
+rank:
+  core: Unranked
+fee: "450 GBP early, 570 GBP standard; students 325 / 390 GBP (2027, on site with paper)"
+typical:
+  deadline_months: [11, 12, 1]
+  conference_months: [5, 6]
+links:
+  website: https://www.academic-conferences.org/conferences/ecsm/
+notes:
+- Run by ACPI, a commercial academic conference organizer (also runs ECCWS, ICCWS, ICAIR and ECGBL)
+- Held every year since 2014; interdisciplinary, with much of the program on society, business, marketing and education
+- Technical topics include social media analytics, data mining, sentiment and network analysis, privacy and misinformation
+- 2027 mini-tracks cover security challenges for social media users and secure and trustworthy social media with generative AI
+- Abstract first, then full paper under double-blind peer review
+- Publication requires author registration and payment; proceedings are open access since 2022
+- The organizer says the proceedings are indexed in INSPEC and submitted to the Web of Science CPCI
+- Recent hosts are Porto (2025), UCLan Cyprus in Larnaka (2026) and Rothenburg ob der Tauber (2027); virtual presentation is possible
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 13th edition
+  start: 2026-05-28
+  end: 2026-05-29
+  location: Larnaka, Cyprus
+  url: https://papers.academic-conferences.org/index.php/ecsm/issue/current
+- year: 2027
+  label: 14th edition
+  start: 2027-06-03
+  end: 2027-06-04
+  location: Rothenburg ob der Tauber, Germany
+  url: https://www.academic-conferences.org/conferences/ecsm/
+  deadlines:
+  - kind: abstract
+    date: 2026-12-15
+    label: Extended from 2026-11-11
+  - kind: submission
+    date: 2027-01-12
+    label: Full paper for review
+  - kind: notification
+    date: 2027-03-11
+    label: Paper acceptance
+  - kind: camera_ready
+    date: 2027-04-08
+    label: Final paper
+sources:
+- https://www.academic-conferences.org/conferences/ecsm/
+- https://www.academic-conferences.org/conferences/ecsm/ecsm-call-for-papers
+- https://www.academic-conferences.org/conferences/ecsm/ecsm-registration
+- https://www.academic-conferences.org/conferences/ecsm/ecsm-future-and-past/
+- https://papers.academic-conferences.org/index.php/ecsm
+- https://papers.academic-conferences.org/index.php/ecsm/issue/current
+- https://portal.core.edu.au/conf-ranks/?search=ECSM&by=all&source=ICORE2026
+unverified:
+- No time zone is stated for the 2027 deadlines
+- The page still gives 2026-11-25 for abstract notification, which is before the extended abstract deadline, so it is left out
+last_verified: 2026-12-23

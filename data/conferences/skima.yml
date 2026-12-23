@@ -1,0 +1,65 @@
+id: skima
+name: SKIMA
+full_name: International Conference on Software, Knowledge, Information Management and Applications
+type: conference
+tier: minor
+areas: [general, ai, software, data]
+region: asia-pacific
+language: english
+frequency: biennial
+organizer: University of the West of Scotland with a rotating host (Wuxi Taihu University in 2027)
+organizer_country: [europe, china]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1, 3]
+  conference_months: [5, 6]
+links:
+  website: https://skimaconference.org/
+notes:
+- Software engineering, knowledge management, information systems, AI, IoT and security
+- Started in Chiang Mai, Thailand in 2006; 17th edition in 2027
+- Recent editions in the Maldives 2019, Cambodia 2022, Malaysia 2023, Scotland 2025 and China 2027
+- Latest editions were in December 2023 and June 2025, and the next is in May 2027
+- 2027 is technically co-sponsored by the IEEE Computer Society
+- Papers up to 6 pages in IEEE format, single-blind review by at least two reviewers
+- Accepted and presented papers are submitted to IEEE Xplore
+- Not ranked in ICORE2026
+editions:
+- year: 2025
+  start: 2025-06-09
+  end: 2025-06-11
+  location: University of the West of Scotland, Paisley, UK
+  url: https://easychair.org/cfp/SKIMA2025
+  deadlines:
+  - kind: submission
+    date: 2025-03-15
+    label: Extended from 2025-02-28
+  - kind: notification
+    date: 2025-04-15
+  - kind: camera_ready
+    date: 2025-04-30
+- year: 2027
+  label: 17th edition
+  start: 2027-05-26
+  end: 2027-05-28
+  location: Wuxi Taihu University, Wuxi, China
+  url: https://skimaconference.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-15
+  - kind: notification
+    date: 2027-03-15
+  - kind: camera_ready
+    date: 2027-04-15
+sources:
+- https://skimaconference.org/
+- https://easychair.org/cfp/SKIMA2025
+- https://portal.core.edu.au/conf-ranks/?search=SKIMA&by=all&source=ICORE2026
+unverified:
+- 2025 deadlines are from the organizers' EasyChair call; the 2025 site could not be opened (IEEE proceedings metadata confirms the 2025 dates and place)
+- Registration fees for 2027 are not posted yet
+last_verified: 2026-12-23

@@ -1,0 +1,70 @@
+id: eesat
+name: IEEE EESAT
+full_name: IEEE PES Electrical Energy Storage Applications and Technologies Conference
+type: conference
+tier: minor
+areas: [communications]
+region: north-america
+language: english
+frequency: annual
+organizer: IEEE PES Energy Storage and Stationary Battery (ESSB) Committee
+organizer_country: [usa]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4, 8]
+  conference_months: [1]
+links:
+  website: https://cmte.ieee.org/pes-eesat/
+notes:
+- Technical conference on grid energy storage, run by the IEEE PES ESSB Committee with support from the US Department of Energy and Sandia National Laboratories
+- Covers storage controls and applications, power conversion, battery management, safety, security, and markets and policy
+- Abstract of up to 250 words first, then a paper of up to 5 pages, references included; single-blind review
+- The call says papers with an accepted abstract are expected to be accepted, and rejections are rare
+- Presented papers go into the Conference Record, submitted to IEEE Xplore; papers not presented are not published
+- Co-located with the winter meeting of the ESSB Committee
+- Not listed in CORE ICORE2026
+editions:
+- year: 2026
+  start: 2026-01-05
+  end: 2026-01-06
+  location: Tucson, USA
+  url: https://cmte.ieee.org/pes-eesat/2026-eesat-agenda/
+- year: 2027
+  start: 2027-01-11
+  end: 2027-01-12
+  location: St. Pete Beach, USA
+  url: https://cmte.ieee.org/pes-eesat/
+  deadlines:
+  - kind: abstract
+    date: 2026-04-20
+    time: "23:59"
+    tz: EST
+    label: Extended from 2026-04-06
+  - kind: other
+    date: 2026-05-04
+    label: Abstract acceptance notification
+  - kind: submission
+    date: 2026-08-03
+    time: "23:59"
+    tz: EST
+    label: Extended from 2026-07-27
+  - kind: notification
+    date: 2026-09-14
+    label: Review feedback
+  - kind: camera_ready
+    date: 2026-10-26
+    time: "23:59"
+    tz: EST
+    label: Final revised paper
+sources:
+- https://cmte.ieee.org/pes-eesat/
+- https://cmte.ieee.org/pes-eesat/call-for-papers/
+- https://cmte.ieee.org/pes-eesat/2026-eesat-agenda/
+- https://www.sandia.gov/ess/2026/04/13/sandians-shine-at-eesat-2026-key-roles-and-panels-highlight-energy-storage-innovations
+- https://portal.core.edu.au/conf-ranks/?search=EESAT&by=all&source=ICORE2026
+unverified:
+- Deadlines of the 2026 edition
+last_verified: 2026-12-23

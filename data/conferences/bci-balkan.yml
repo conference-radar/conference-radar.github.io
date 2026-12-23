@@ -1,0 +1,79 @@
+id: bci-balkan
+name: BCI (Balkan)
+full_name: Balkan Conference in Informatics
+type: conference
+tier: minor
+areas: [general, software, data]
+region: europe
+language: english
+frequency: annual
+organizer: BCI conference series, with an international committee; 2026 site hosted on the SIGAPP.FR conference platform
+organizer_country: [europe]
+proceedings: Springer CCIS
+archival: true
+rank:
+  core: Unranked
+fee: '400 EUR regular, 350 EUR online (2026)'
+typical:
+  deadline_months: [5, 7]
+  conference_months: [10]
+links:
+  website: https://conferences.sigappfr.org/bci2026/
+notes:
+- General computer science conference for researchers from the Balkan countries and beyond; 12th edition in 2026
+- Held every one to three years from 2003 to 2019, then again in 2024 (Craiova), 2025 (Albania) and 2026 (Thessaloniki)
+- Full papers up to 15 pages, short papers up to 10 pages, posters up to 4 pages in Springer format
+- Two submission rounds in 2026
+- The 2026 edition ran in parallel with WIMS 2026 and IDC 2026; online attendance possible
+- Not the Korean winter conference on brain-computer interfaces, which uses the same acronym
+- Not listed in ICORE2026 or the CCF list
+editions:
+- year: 2026
+  label: 12th edition
+  start: 2026-10-12
+  end: 2026-10-14
+  location: Thessaloniki, Greece
+  url: https://conferences.sigappfr.org/bci2026/
+  deadlines:
+  - kind: submission
+    date: 2026-05-27
+    time: "23:59"
+    tz: AoE
+    label: Round 1 (extended from 2026-04-27)
+  - kind: notification
+    date: 2026-06-27
+    time: "23:59"
+    tz: AoE
+    label: Round 1
+  - kind: camera_ready
+    date: 2026-07-19
+    time: "23:59"
+    tz: AoE
+    label: Round 1
+  - kind: submission
+    date: 2026-07-05
+    time: "23:59"
+    tz: AoE
+    label: Round 2
+  - kind: notification
+    date: 2026-08-23
+    time: "23:59"
+    tz: AoE
+    label: Round 2
+  - kind: camera_ready
+    date: 2026-09-06
+    time: "23:59"
+    tz: AoE
+    label: Round 2
+sources:
+- https://conferences.sigappfr.org/bci2026/
+- https://conferences.sigappfr.org/bci2026/about/
+- https://conferences.sigappfr.org/bci2026/call-for-papers/
+- https://conferences.sigappfr.org/bci2026/proceedings/
+- https://conferences.sigappfr.org/bci2026/registration-fees-2/
+- https://conferences.sigappfr.org/bci2026/conference-chairs/
+- https://portal.core.edu.au/conf-ranks/?search=BCI&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No 2027 edition found
+- The separate important dates page on the 2026 site still shows 2025 dates; the call for papers dates are used

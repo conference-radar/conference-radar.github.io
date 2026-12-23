@@ -1,0 +1,78 @@
+id: taichi
+name: TAICHI
+full_name: Annual Conference of Taiwan Association of Computer-Human Interaction
+name_local: 台灣人機互動研討會
+type: conference
+tier: domestic
+areas: [general, ai]
+region: taiwan
+language: mixed
+frequency: annual
+organizer: Taiwan Association of Computer-Human Interaction (台灣人機互動學會)
+organizer_country: [taiwan]
+proceedings: Informal online TAICHI proceedings
+archival: false
+fee: 3500 TWD regular, 1750 TWD student (2026)
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6]
+  conference_months: [8]
+links:
+  website: https://taiwanchi.org/
+notes:
+- Annual human-computer interaction conference of Taiwan, run by the Taiwan CHI society; 2026 was the 12th edition
+- Papers can be written in Chinese or English; the 2026 call for papers and website are in Chinese
+- Full papers and pictorials are reviewed double-blind; posters and demos are not anonymous
+- Accepted papers go only into an informal online collection, and authors can choose to include just the abstract
+- Papers of 8 to 12 pages in ACM SIGCHI two-column format (2026)
+- 2026 had a public interactive night market at Syntrend on day 1 and the paper sessions at Taipei Tech on day 2, right after APMAR 2026
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 11th TAICHI
+  start: 2025-08-02
+  end: 2025-08-03
+  location: Hsinchu, Taiwan (National Tsing Hua University)
+  url: https://taichi2025.taiwanchi.org/
+  deadlines:
+  - kind: submission
+    date: 2025-06-20
+    label: Full papers and pictorials (extended)
+  - kind: submission
+    date: 2025-06-23
+    label: Posters and demos (extended)
+  - kind: notification
+    date: 2025-07-21
+    label: Full papers and pictorials
+  - kind: camera_ready
+    date: 2025-07-28
+- year: 2026
+  label: 12th TAICHI
+  start: 2026-08-05
+  end: 2026-08-06
+  location: Taipei, Taiwan
+  url: https://taichi2026.taiwanchi.org/
+  deadlines:
+  - kind: submission
+    date: 2026-06-23
+    time: "23:59"
+    tz: UTC+8
+    label: Papers, posters and demos (extended from June 18)
+  - kind: notification
+    date: 2026-07-21
+  - kind: camera_ready
+    date: 2026-07-27
+sources:
+- https://taichi2026.taiwanchi.org/cfp/
+- https://taichi2026.taiwanchi.org/organization
+- https://taichi2026.taiwanchi.org/registration
+- https://taiwanchi.org/2026/04/17/taichi26-call-for-paper/
+- https://taiwanchi.org/
+- https://taichi2025.taiwanchi.org/
+- https://easychair.org/cfp/TAICHI2025
+- https://portal.core.edu.au/conf-ranks/?search=TAICHI&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- TAICHI 2027 not announced yet
+- The English full name is from the 2025 site; the 2026 site gives only the Chinese name

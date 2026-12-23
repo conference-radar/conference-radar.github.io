@@ -1,0 +1,69 @@
+id: llm-soa
+name: LLM-SOA
+full_name: Workshop on Large Language Models for Service-Oriented Architectures and Systems Design
+type: workshop
+tier: minor
+areas: [software, ai, systems]
+region: europe
+language: english
+frequency: annual
+organizer: LLM-SOA organizers (University of Brescia, Italy, and University of Stuttgart, Germany); co-located with CAiSE
+organizer_country: [europe]
+proceedings: Springer LNBIP (joint CAiSE workshop proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2, 3]
+  conference_months: [6]
+links:
+  website: https://dbwis.gitlab.io/llm-soa/
+notes:
+- Workshop on using large language models for software architecture, service discovery, service composition and interoperability
+- Held with CAiSE every year since 2025 (Vienna 2025, Verona 2026, Seville 2027)
+- Regular papers of 12 pages and short or position papers of 6 to 8 pages in 2027, references included, Springer format
+- Review is not blind; authors include names and affiliations
+- Submission on EasyChair
+- Run by the same organizers as the BenchSOC workshop at ICSOC
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 2nd edition, with CAiSE 2026
+  start: 2026-06-09
+  end: 2026-06-09
+  location: Verona, Italy (with CAiSE 2026)
+  url: https://dbwis.gitlab.io/llm-soa/2026/index.html
+  deadlines:
+  - kind: submission
+    date: 2026-03-13
+    tz: AoE
+    label: Extended from March 8
+  - kind: notification
+    date: 2026-03-31
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-04-07
+    tz: AoE
+- year: 2027
+  label: 3rd edition, with CAiSE 2027 (workshop days June 7 and 8)
+  start: 2027-06-07
+  end: 2027-06-08
+  location: Seville, Spain (with CAiSE 2027)
+  url: https://dbwis.gitlab.io/llm-soa/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-02-26
+  - kind: notification
+    date: 2027-04-02
+  - kind: camera_ready
+    date: 2027-04-12
+sources:
+- https://dbwis.gitlab.io/llm-soa/
+- https://dbwis.gitlab.io/llm-soa/2026/index.html
+- https://dbwis.gitlab.io/llm-soa/2025/index.html
+- https://portal.core.edu.au/conf-ranks/?search=LLM-SOA&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadline time zone for 2027 not stated (AoE in 2026)
+- Which of the two CAiSE workshop days is used in 2027 is not stated

@@ -1,0 +1,65 @@
+id: icesc
+name: ICESC
+full_name: International Conference on Electronics and Sustainable Communication Systems
+type: conference
+tier: minor
+areas: [communications, networking, general]
+region: south-asia
+language: english
+frequency: annual
+organizer: Hindusthan Institute of Technology, Coimbatore
+organizer_country: [india]
+proceedings: IEEE Xplore
+archival: true
+fee: 260 USD for foreign authors, 14,700 INR for Indian authors (2027, non-IEEE member)
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5]
+  conference_months: [8, 9]
+links:
+  website: https://icescs.com/2027/
+notes:
+- Hosted by the ECE department of Hindusthan Institute of Technology, Coimbatore, India
+- Registered and presented papers are submitted for inclusion in IEEE Xplore; the site lists volumes for 2020 to 2026
+- Topics are sustainable communication (IoT, 5G and 6G edge networks, green computing) and electronic systems (VLSI, sensors, robotics)
+- Papers of 6 to 8 pages in the IEEE template
+- Held in Coimbatore every year; dates moved between July and September (2023 July, 2024 August, 2025 September, 2026 August)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 7th ICESC
+  start: 2026-08-26
+  end: 2026-08-28
+  location: Coimbatore, India
+  url: https://ieeexplore.ieee.org/xpl/conhome/11686869/proceeding
+- year: 2027
+  label: 8th ICESC
+  start: 2027-08-19
+  end: 2027-08-21
+  location: Hindusthan Institute of Technology, Coimbatore, India
+  url: https://icescs.com/2027/
+  deadlines:
+  - kind: submission
+    date: 2027-05-18
+    label: Full paper
+  - kind: notification
+    date: 2027-06-20
+  - kind: other
+    date: 2027-07-22
+    label: Registration deadline
+sources:
+- https://icescs.com/2027/
+- https://icescs.com/2027/about.html
+- https://icescs.com/2027/cfp.html
+- https://icescs.com/2027/submission.html
+- https://icescs.com/2027/publication.html
+- https://icescs.com/2027/registration.html
+- https://ieeexplore.ieee.org/xpl/conhome/11686869/proceeding
+- https://api.crossref.org/works?query.container-title=Electronics+and+Sustainable+Communication+Systems+ICESC
+- https://portal.core.edu.au/conf-ranks/?search=ICESC&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2026 edition dates are from IEEE Crossref metadata of the proceedings; the official site no longer shows them
+- CCF 2026 list not checked directly on ccf.org.cn
+- Camera-ready deadline and acceptance rate not published

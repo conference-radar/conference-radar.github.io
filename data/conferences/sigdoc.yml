@@ -1,0 +1,72 @@
+id: sigdoc
+name: ACM SIGDOC
+full_name: ACM International Conference on Design of Communication
+type: conference
+tier: minor
+areas: [general]
+region: north-america
+language: english
+frequency: annual
+organizer: ACM SIGDOC
+organizer_country: [usa]
+proceedings: ACM DL
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [10, 11]
+links:
+  website: https://sigdoc.acm.org/
+notes:
+- Technical communication, user experience, information design, accessibility and AI-assisted writing
+- Annual conference of the ACM Special Interest Group on Design of Communication, held since 1982
+- Usually hosted by a US university in autumn (Lubbock 2025, St. Paul 2026, Norfolk 2027)
+- Two-step process where 500-word paper proposals are due in January and draft proceedings manuscripts are reviewed in spring
+- Proceedings are fully open access since 2026, so authors need an ACM Open institution or pay a processing charge
+- 2027 is co-located with the CPTSC conference on technical communication programs
+- Includes a student research competition with separate submission
+- Not ranked in ICORE2026
+editions:
+- year: 2026
+  start: 2026-10-23
+  end: 2026-10-24
+  location: St. Paul, Minnesota, USA
+  url: https://sigdoc.acm.org/conference/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-01-16
+    label: Proposals
+  - kind: notification
+    date: 2026-02-01
+  - kind: other
+    date: 2026-03-30
+    label: Draft proceedings manuscripts
+  - kind: camera_ready
+    date: 2026-06-30
+- year: 2027
+  start: 2027-11-04
+  end: 2027-11-05
+  location: Norfolk, Virginia, USA
+  url: https://sigdoc.acm.org/conference/2027/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-15
+    label: Proposals
+  - kind: notification
+    date: 2027-02-08
+  - kind: other
+    date: 2027-04-02
+    label: Draft proceedings manuscripts
+  - kind: camera_ready
+    date: 2027-07-02
+sources:
+- https://sigdoc.acm.org/
+- https://sigdoc.acm.org/conference/2027/
+- https://sigdoc.acm.org/conference/2027/proposal-process/cfp/
+- https://sigdoc.acm.org/conference/2026/proposal-process/cfp/
+- https://sigdoc.acm.org/conferences/past-conferences/
+- https://sigdoc.acm.org/publications/
+- https://portal.core.edu.au/conf-ranks/?search=SIGDOC&by=all&source=ICORE2026
+last_verified: 2026-12-23

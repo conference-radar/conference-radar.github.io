@@ -1,0 +1,59 @@
+id: gensyn
+name: GenSyn
+full_name: Workshop on Generation of Synthetic Datasets for Information Systems
+type: workshop
+tier: minor
+areas: [data, ai, software]
+region: europe
+language: english
+frequency: annual
+organizer: Organizers from Johannes Kepler University, Gran Sasso Science Institute, Technical University of Munich and Malardalen University; co-located with CAiSE
+organizer_country: [europe]
+proceedings: Springer LNBIP (CAiSE workshops volume)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [6]
+links:
+  website: https://gensyn-ws.github.io/
+notes:
+- Workshop of the CAiSE conference on creating synthetic datasets with generative AI and classical techniques
+- Topics include synthetic data for databases, process mining, digital twins, privacy and compliance, and dataset benchmarks
+- Held with CAiSE every year since 2025 (Vienna 2025, Verona 2026, Seville 2027)
+- Full papers up to 12 pages, short papers 6 to 8 pages, including references; review is not blind
+- Small workshop; three papers in the 2026 volume (LNBIP 586)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 2nd edition
+  start: 2026-06-08
+  end: 2026-06-08
+  location: Verona, Italy (with CAiSE 2026)
+  url: https://gensyn-ws.github.io/2026/index.html
+  deadlines:
+  - kind: submission
+    date: 2026-03-08
+    tz: AoE
+  - kind: notification
+    date: 2026-03-31
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-04-07
+    tz: AoE
+- year: 2027
+  label: 3rd edition (one day, June 7 or 8)
+  start: 2027-06-07
+  end: 2027-06-08
+  location: Seville, Spain (with CAiSE 2027)
+  url: https://gensyn-ws.github.io/
+sources:
+- https://gensyn-ws.github.io/
+- https://gensyn-ws.github.io/2026/index.html
+- https://gensyn-ws.github.io/2025/index.html
+- https://link.springer.com/book/10.1007/978-3-032-28160-9
+- https://portal.core.edu.au/conf-ranks/?search=GENSYN&by=all&source=ICORE2026
+unverified:
+- 2027 paper deadline and exact workshop day are still to be announced
+last_verified: 2026-12-23

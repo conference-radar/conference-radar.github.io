@@ -1,0 +1,60 @@
+id: vle-legato
+name: VLE-LEGATO
+full_name: International Workshop on Verifying Law and Ethics, and Legal Autoformalization
+type: workshop
+tier: minor
+areas: [ai, nlp]
+region: europe
+language: english
+organizer: VLE and LEGATO track chairs (Université de Caen Normandie, Sorbonne Université, University of Delaware, Saarland University, Télécom Paris, ROIS-DS Center for Juris-Informatics); co-located with JURIX
+organizer_country: [europe, japan]
+proceedings: Workshop website (PDF); VLE track papers also planned for the French national open archive
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [11]
+  conference_months: [12]
+links:
+  website: https://jurisinformaticscenter.github.io/VLE-LEGATO2026/
+notes:
+- One-day workshop held with JURIX (International Conference on Legal Knowledge and Information Systems)
+- VLE track covers building legal and ethical norms into AI systems and verifying, auditing and certifying compliance
+- LEGATO track covers turning legal texts into formal representations, for example with LLMs, and checking that they are faithful
+- Long papers up to 10 pages and short papers up to 5 pages in IOS Press format; single-blind peer review
+- Each track posts its own proceedings as a download on its page; no formal proceedings series is named
+- Preliminary results and new ideas are welcome
+- Supported by the ACE (Computational Aspects of Ethics) working group of the French CNRS research group RADIA
+- Workshop not listed in ICORE2026 (the host JURIX is CORE C)
+editions:
+- year: 2026
+  start: 2026-12-08
+  end: 2026-12-08
+  location: Université Toulouse Capitole, Toulouse, France (with JURIX 2026)
+  url: https://jurisinformaticscenter.github.io/VLE-LEGATO2026/
+  deadlines:
+  - kind: submission
+    date: 2026-11-10
+    tz: AoE
+    label: Both tracks (extended)
+  - kind: notification
+    date: 2026-11-18
+    tz: AoE
+    label: Date on the main workshop page
+  - kind: notification
+    date: 2026-11-22
+    tz: AoE
+    label: LEGATO track (extended from 2026-11-18)
+  - kind: camera_ready
+    date: 2026-11-30
+    tz: AoE
+    label: Both tracks (extended from 2026-11-27)
+sources:
+- https://jurisinformaticscenter.github.io/VLE-LEGATO2026/
+- https://easychair.org/cfp/VLE-26
+- https://jurisinformaticscenter.github.io/LEGATO2026/
+- https://portal.core.edu.au/conf-ranks/?search=LEGATO&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Whether the workshop will be held again; no earlier edition is mentioned on the site
+- The main workshop page still shows 2026-11-27 for the camera-ready version, while both track pages show 2026-11-30

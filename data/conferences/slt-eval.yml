@@ -1,0 +1,57 @@
+id: slt-eval
+name: SLT-Eval
+full_name: Speech and Language Technologies Evaluation Workshop
+type: workshop
+tier: minor
+areas: [nlp, ai]
+region: worldwide
+language: english
+organizer: LTRC, IIIT Hyderabad, at COLING
+organizer_country: [india]
+proceedings: ACL Anthology
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [5]
+links:
+  website: https://slteval.github.io/
+notes:
+- First edition in 2027, on the official list of COLING 2027 workshops
+- Covers evaluation of speech, language and multimodal systems (metrics, benchmarks, human judgments, LLM as a judge)
+- Accepted papers go to the COLING 2027 workshop proceedings in the ACL Anthology
+- Long papers up to 8 pages, short papers up to 4 pages, double-blind review without rebuttal, submission on OpenReview
+- Papers with ACL Rolling Review reviews can also be committed
+- Shared tasks on spoken question answering and speech-to-speech evaluation metrics
+- Hybrid event; no separate fee, but COLING registration is required
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  start: 2027-05-14
+  end: 2027-05-14
+  location: Macau, China (co-located with COLING 2027, hybrid)
+  url: https://slteval.github.io/
+  deadlines:
+  - kind: submission
+    date: 2027-01-22
+    time: "23:59"
+    tz: AoE
+    label: Direct submission
+  - kind: notification
+    date: 2027-02-22
+  - kind: camera_ready
+    date: 2027-03-05
+    time: "23:59"
+    tz: AoE
+sources:
+- https://slteval.github.io/
+- https://slteval.github.io/cfp/
+- https://slteval.github.io/dates/
+- https://slteval.github.io/faq/
+- https://2027.coling-iccl.org/program/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=SLT-Eval&by=all&source=ICORE2026
+unverified:
+- The ARR commitment deadline is not announced
+- Shared task dates are tentative and are not listed here
+last_verified: 2026-12-23

@@ -1,0 +1,65 @@
+id: imws-amp
+name: IMWS-AMP
+full_name: IEEE MTT-S International Microwave Workshop Series on Advanced Materials and Processes for RF and THz Applications
+type: conference
+tier: minor
+areas: [communications]
+region: worldwide
+language: english
+frequency: annual
+organizer: IEEE Microwave Theory and Technology Society (MTT-S)
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [7, 8]
+links:
+  website: https://www.imws-amp.org/
+notes:
+- Stand-alone annual IEEE MTT-S event on materials, devices, manufacturing and integration for RF, microwave, mmWave and THz systems
+- Started in Suzhou in 2015; held in China every year from 2020 to 2025, then Cairns 2026 and Viana do Castelo 2027
+- Papers up to 3 pages, peer reviewed, submitted through EDAS
+- Every accepted paper presented at the 2027 conference goes into IEEE Xplore
+- Best student paper awards; selected papers are invited to an IEEE journal or special issue
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-07-22
+  end: 2026-07-24
+  location: Cairns, Australia
+  url: https://imws-amp-2026.org/
+  deadlines:
+  - kind: submission
+    date: 2026-03-11
+    time: "23:59"
+    tz: AEST
+    label: Extended from 2026-02-25
+  - kind: notification
+    date: 2026-04-23
+    label: Moved from 2026-04-02
+  - kind: camera_ready
+    date: 2026-05-09
+    label: Extended from 2026-04-16
+- year: 2027
+  start: 2027-08-10
+  end: 2027-08-12
+  location: Viana do Castelo, Portugal
+  url: https://imws-amp.av.it.pt/
+  deadlines:
+  - kind: submission
+    date: 2027-03-28
+  - kind: notification
+    date: 2027-04-23
+  - kind: camera_ready
+    date: 2027-05-14
+sources:
+- https://imws-amp.av.it.pt/
+- https://mtt.org/mtt-s-sponsored-conferences
+- https://imws-amp-2026.org/
+- https://portal.core.edu.au/conf-ranks/?search=IMWS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2027 deadline time zone and registration fees not stated yet

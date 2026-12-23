@@ -1,0 +1,58 @@
+id: hfr
+name: HFR
+full_name: International Workshop on Human-Friendly Robotics
+type: workshop
+tier: minor
+areas: [ai, systems, general]
+region: europe
+language: english
+frequency: annual
+organizer: Rotating European host (Interdepartmental Robotics Labs, University of Trento in 2026)
+organizer_country: [europe]
+proceedings: Springer Proceedings in Advanced Robotics (SPAR, regular papers of 2026)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4]
+  conference_months: [6, 7]
+links:
+  website: https://hfr2026.unitn.it/
+notes:
+- Single-track workshop on human-robot interaction and robots working safely with people; 19th edition in 2026
+- Held every year since 2008, mostly in Europe (Munich 2023, Switzerland 2024, Capri 2025, Trento 2026)
+- Regular papers (up to 15 pages) are peer reviewed and published in Springer SPAR in 2026
+- Extended abstracts (up to 4 pages) and late-breaking posters are presented but not included in the proceedings
+- Publication varies by edition; in 2025 there was an online proceedings book and journal special issues
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 19th edition
+  start: 2026-07-16
+  end: 2026-07-17
+  location: Trento, Italy
+  url: https://hfr2026.unitn.it/
+  deadlines:
+  - kind: submission
+    date: 2026-04-25
+    label: Extended from 2026-04-01
+  - kind: notification
+    date: 2026-05-18
+  - kind: camera_ready
+    date: 2026-06-30
+  - kind: other
+    date: 2026-06-11
+    time: "23:59"
+    tz: CEST
+    label: Late-breaking results posters
+sources:
+- https://hfr2026.unitn.it/
+- https://hfr2026.unitn.it/call-for-papers
+- https://hfr2026.unitn.it/organization
+- https://hfr2025.eu/
+- https://hfr2025.eu/call-for-papers/
+- https://portal.core.edu.au/conf-ranks/?search=HFR&by=all&source=ICORE2026
+unverified:
+- Springer SPAR volume of the 2026 edition not confirmed as published
+- 2027 edition not announced yet
+last_verified: 2026-12-23

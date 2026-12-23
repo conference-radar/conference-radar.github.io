@@ -1,0 +1,62 @@
+id: icla
+name: ICLA
+full_name: Indian Conference on Logic and its Applications
+type: conference
+tier: minor
+areas: [general]
+region: south-asia
+language: english
+frequency: biennial
+organizer: Association for Logic in India (ALI)
+organizer_country: [india]
+proceedings: Springer LNCS (FoLLI Publications on Logic, Language and Information)
+archival: true
+typical:
+  deadline_months: [8, 9]
+  conference_months: [1, 2, 3]
+links:
+  website: https://logicindia.org/icla/
+notes:
+- Biennial conference of the Association for Logic in India, running since 2005 in odd years and held at institutes across India
+- Proceedings in the FoLLI subseries of Springer LNCS, available at the conference
+- Covers logic in mathematics, computer science, philosophy, linguistics and cognitive science, including the Indian logic tradition
+- Papers up to 12 pages excluding references, submitted via EasyChair
+- 2027 has workshops on January 5 and 9 around the main conference
+- Not in ICORE2026 or the CCF list
+editions:
+- year: 2025
+  label: 11th ICLA
+  start: 2025-02-03
+  end: 2025-02-05
+  location: Kolkata, India
+  url: https://logicindia.org/icla/icla2025/
+  deadlines:
+  - kind: submission
+    date: 2024-08-29
+    tz: AoE
+    label: Extended from August 15
+  - kind: notification
+    date: 2024-10-25
+    tz: AoE
+- year: 2027
+  label: 12th ICLA
+  start: 2027-01-06
+  end: 2027-01-08
+  location: Bangalore, India
+  url: https://conf.researchr.org/home/icla-2027
+  deadlines:
+  - kind: submission
+    date: 2026-09-03
+    tz: AoE
+    label: Extended from August 28
+  - kind: notification
+    date: 2026-10-31
+  - kind: camera_ready
+    date: 2026-11-11
+sources:
+- https://conf.researchr.org/home/icla-2027
+- https://conf.researchr.org/track/icla-2027/icla-2027-papers
+- https://logicindia.org/icla/
+- https://logicindia.org/icla/icla2025/
+- https://portal.core.edu.au/conf-ranks/?search=ICLA&by=all&source=ICORE2026
+last_verified: 2026-12-23

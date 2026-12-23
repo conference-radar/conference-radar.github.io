@@ -1,0 +1,70 @@
+id: dl-hsa
+name: DL-HSA
+full_name: Workshop on Optimizing Deep Learning and Foundation Models for Hyperspectral and Multispectral Data Analysis
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Virginia Commonwealth University and University of Georgia (workshop organizers); satellite workshop of IEEE ICIP
+organizer_country: [usa]
+proceedings: IEEE Xplore (ICIP satellite workshop proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5, 6]
+  conference_months: [9]
+links:
+  website: https://dl-hsa.com/
+notes:
+- Half-day satellite workshop of IEEE ICIP on deep learning for hyperspectral and multispectral images
+- Held at ICIP 2025 (Anchorage) and ICIP 2026 (Tampere)
+- Double-blind review without a rebuttal phase
+- Up to 5 pages in ICIP format plus an optional page with references only
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: With IEEE ICIP 2025
+  start: 2025-09-18
+  end: 2025-09-18
+  location: Anchorage, Alaska, USA (with IEEE ICIP 2025)
+  url: https://dl-hsa.com/archive/dl-hsa-2025/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-06-04
+  - kind: notification
+    date: 2025-07-02
+  - kind: camera_ready
+    date: 2025-07-09
+- year: 2026
+  label: With IEEE ICIP 2026
+  start: 2026-09-17
+  end: 2026-09-17
+  location: Tampere, Finland (with IEEE ICIP 2026)
+  url: https://dl-hsa.com/dl-hsa-2026/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-05-20
+    tz: AoE
+    label: Extended from 2026-05-13 (updates allowed until May 27)
+  - kind: notification
+    date: 2026-06-26
+  - kind: camera_ready
+    date: 2026-07-08
+sources:
+- https://dl-hsa.com/
+- https://dl-hsa.com/dl-hsa-2026/
+- https://dl-hsa.com/dl-hsa-2026/submissions/
+- https://dl-hsa.com/archive/dl-hsa-2025/
+- https://dl-hsa.com/archive/dl-hsa-2025/submission-guidelines/
+- https://2026.ieeeicip.org/satellite-workshops/
+- https://2026.ieeeicip.org/important-dates/
+- https://portal.core.edu.au/conf-ranks/?search=DL-HSA&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The workshop page still lists the original 2026 dates (submission May 13, notification June 10); the later dates come from the ICIP 2026 site
+- No 2027 edition announced yet

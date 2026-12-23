@@ -1,0 +1,72 @@
+id: bis
+name: BIS
+full_name: International Conference on Business Information Systems
+type: conference
+tier: minor
+areas: [data, ai]
+region: europe
+language: english
+frequency: annual
+organizer: Poznan University of Economics and Business
+organizer_country: [europe]
+proceedings: Springer LNBIP
+archival: true
+indexing: [Scopus, DBLP]
+rank:
+  core: Unranked
+fee: 650 EUR early, 700 EUR regular (2027)
+typical:
+  deadline_months: [1]
+  conference_months: [6]
+links:
+  website: https://bisconf.org/
+notes:
+- Series started in 1997 and run from Poznan, Poland; 27th edition in 2027
+- Often held in Poznan, otherwise mostly in other European cities (Prague in 2026)
+- No editions listed between 2021 and 2025
+- Proceedings in Springer LNBIP (2026 -> volume 584); workshop papers go to a separate LNBIP post-proceedings volume
+- Papers up to 12 pages including references; submissions do not need to be blinded
+- In person only in 2027, remote attendance not supported
+- 2027 theme is Orchestrating Human and Artificial Intelligence in Business
+- Hosts the BSCT workshop on blockchain and smart contracts (2026)
+- Not listed in ICORE2026 and not on the CCF 2026 list
+editions:
+- year: 2026
+  start: 2026-06-10
+  end: 2026-06-12
+  location: Prague, Czech Republic
+  url: https://bisconf.org/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-01-25
+    label: Extended deadline
+  - kind: notification
+    date: 2026-03-09
+  - kind: camera_ready
+    date: 2026-03-25
+- year: 2027
+  start: 2027-06-23
+  end: 2027-06-25
+  location: Poznan, Poland
+  url: https://bisconf.org/2027/
+  deadlines:
+  - kind: submission
+    date: 2027-01-10
+  - kind: notification
+    date: 2027-03-05
+  - kind: camera_ready
+    date: 2027-03-24
+sources:
+- https://bisconf.org/2027/
+- https://bisconf.org/2027/call-for-papers/
+- https://bisconf.org/2027/previous-bis/
+- https://bisconf.org/2027/fees-registration/
+- https://bisconf.org/2027/organizing-committee/
+- https://bisconf.org/2026/
+- https://bisconf.org/2026/proceedings/
+- https://portal.core.edu.au/conf-ranks/?search=BIS&by=all&source=ICORE2026
+- https://github.com/ccfddl/ccf-deadlines (CCF 2026 list PDF)
+last_verified: 2026-12-23
+unverified:
+- No time zone given for the deadlines
+- CCF 2026 list checked in the PDF mirrored by ccfddl, not on ccf.org.cn directly

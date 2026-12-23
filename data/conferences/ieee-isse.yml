@@ -1,0 +1,71 @@
+id: ieee-isse
+name: IEEE ISSE
+full_name: IEEE International Symposium on Systems Engineering
+type: conference
+tier: minor
+areas: [systems, general]
+region: europe
+language: english
+frequency: annual
+organizer: IEEE Systems Council
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+indexing: [EI]
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4, 6]
+  conference_months: [9, 10]
+links:
+  website: https://ieeeisse.org/2027
+notes:
+- IEEE Systems Council symposium on systems engineering, MBSE, systems of systems, digital twins, and AI for systems engineering
+- Held in Europe since 2015 (Rome, Edinburgh, Vienna, Perugia, Paris, Dubrovnik); online in 2020 and 2021
+- The history page lists no 2023 edition
+- Research and application papers up to 8 pages, industry case studies up to 6 pages, submitted through EDAS
+- Accepted and presented papers are submitted to IEEE Xplore and indexed by EI Compendex
+- Same sponsor as IEEE SysCon; not the same event as ICSEng
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-09-22
+  end: 2026-09-24
+  location: Dubrovnik, Croatia
+  url: https://ieeeisse.org/2026
+  deadlines:
+  - kind: submission
+    date: 2026-06-01
+    label: Abstract and manuscript
+  - kind: notification
+    date: 2026-07-01
+  - kind: camera_ready
+    date: 2026-08-01
+- year: 2027
+  start: 2027-09-15
+  end: 2027-09-17
+  location: Warsaw, Poland
+  url: https://ieeeisse.org/2027
+  deadlines:
+  - kind: other
+    date: 2027-03-01
+    label: Special session proposals
+  - kind: submission
+    date: 2027-04-01
+    label: Abstract and manuscript
+  - kind: notification
+    date: 2027-05-20
+  - kind: camera_ready
+    date: 2027-06-25
+sources:
+- https://ieeeisse.org/2027
+- https://ieeeisse.org/2027/authors/call-for-papers
+- https://ieeeisse.org/2027/authors/initial-author-instructions
+- https://ieeeisse.org/2027/about/history
+- https://ieeeisse.org/2026
+- https://ieeeisse.org/2026/authors/call-for-papers
+- https://portal.core.edu.au/conf-ranks/?search=ISSE&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadline times and time zones not stated
+- The 2027 author page also says final papers are at most 6 pages, which conflicts with the 8-page limit for research papers

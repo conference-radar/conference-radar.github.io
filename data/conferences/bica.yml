@@ -1,0 +1,62 @@
+id: bica
+name: BICA
+full_name: Annual International Conference on Biologically Inspired Cognitive Architectures
+type: conference
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: BICA Society
+organizer_country: [international]
+proceedings: Springer Lecture Notes in Electrical Engineering (2026), Studies in Computational Intelligence (2025)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4, 6]
+  conference_months: [8, 9]
+links:
+  website: https://www.bicaai.org/
+notes:
+- Annual meeting of the BICA Society; 17th edition in 2026, continuing the AAAI Fall Symposia on BICA (2008, 2009)
+- Rotates worldwide (Guadalajara 2022, Ningbo 2023, Seattle 2024, Puerto Vallarta 2025, Merida 2026)
+- 2026 papers appeared in Springer Lecture Notes in Electrical Engineering (LNEE 1722, 67 papers, December 2026)
+- 2025 papers appeared in two volumes of Springer Studies in Computational Intelligence (volume 1 is SCI 1243)
+- Some papers are recommended to the Elsevier journal Cognitive Systems Research instead of the book
+- Presentation-only submissions (abstracts) are also accepted and are not published
+- Hybrid format with offline talks, live virtual talks and e-posters
+- Springer papers of 5 to 25 pages
+- Not listed in ICORE2026 and not on the CCF 2026 list
+editions:
+- year: 2025
+  start: 2025-08-06
+  end: 2025-08-10
+  location: Puerto Vallarta, Mexico (hybrid)
+  url: https://easychair.org/cfp/BICA-2025
+  deadlines:
+  - kind: submission
+    date: 2025-04-17
+- year: 2026
+  start: 2026-09-09
+  end: 2026-09-12
+  location: Merida, Mexico (hybrid)
+  url: https://easychair.org/cfp/bica2026
+  deadlines:
+  - kind: submission
+    date: 2026-06-15
+sources:
+- https://easychair.org/cfp/bica2026
+- https://easychair.org/cfp/BICA-2025
+- https://www.bicaai.org/
+- https://link.springer.com/book/10.1007/978-3-032-44649-7
+- https://link.springer.com/book/10.1007/978-3-032-13977-1
+- https://link.springer.com/conference/bica
+- https://portal.core.edu.au/conf-ranks/?search=BICA&by=all&source=ICORE2026
+- https://github.com/ccfddl/ccf-deadlines (CCF 2026 list PDF)
+last_verified: 2026-12-23
+unverified:
+- The BICA Society site was being rebuilt when checked, so dates come from the organizers' EasyChair call only
+- No time zone given for the deadlines
+- Next edition (2027) not announced yet
+- CCF 2026 list checked in the PDF mirrored by ccfddl, not on ccf.org.cn directly

@@ -1,0 +1,57 @@
+id: subspaces-accv
+name: Subspaces
+full_name: Workshop on Subspaces in the Era of Foundation Models
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: japan
+language: english
+frequency: irregular
+organizer: Computer Vision Laboratory, University of Tsukuba (co-located with ACCV)
+organizer_country: [japan]
+proceedings: Springer LNCS (ACCV 2026 workshop proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [10]
+  conference_months: [12]
+links:
+  website: https://subspaces-workshop.github.io/2026/
+notes:
+- Half-day workshop at ACCV 2026 linking subspace and manifold methods with foundation models
+- Topics include low-rank adaptation, neural collapse, Grassmann manifold optimization and interpretability
+- Up to 14 pages in Springer LNCS style, references not counted
+- Double-blind review on OpenReview with at least two reviews per paper and no rebuttal
+- At least one author must register and present in person for the paper to appear in the proceedings
+- Program with invited talks, three oral presentations and a poster session in 2026
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-12-14
+  end: 2026-12-14
+  location: Osaka, Japan (ACCV 2026)
+  url: https://subspaces-workshop.github.io/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-10-05
+    time: "23:59"
+    tz: GMT
+    label: Extended from 2026-09-25
+  - kind: notification
+    date: 2026-10-15
+    time: "23:59"
+    tz: GMT
+  - kind: camera_ready
+    date: 2026-10-25
+    time: "23:59"
+    tz: GMT
+sources:
+- https://subspaces-workshop.github.io/2026/
+- https://subspaces-workshop.github.io/2026/guidelines.html
+- https://subspaces-workshop.github.io/2026/workshop.html
+- https://accv2026.org/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=Subspaces&by=all&source=ICORE2026
+unverified:
+- No earlier edition and no plan for a next edition found on the workshop site, so no estimate is given
+last_verified: 2026-12-23

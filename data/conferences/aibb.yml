@@ -1,0 +1,69 @@
+id: aibb
+name: AIBB
+full_name: Joint International Conference on AI, Big Data and Blockchain
+type: conference
+tier: minor
+areas: [ai, data, security]
+region: worldwide
+language: english
+frequency: annual
+organizer: AIBB organizing committee (West University of Timisoara, Université Paris Cité, Oxford Brookes University and others), held with FiCloud and MobiWis
+organizer_country: [europe]
+proceedings: Springer LNNS
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3, 4]
+  conference_months: [7, 8]
+links:
+  website: http://www.ficloud.org/aibb2027/
+notes:
+- AI, big data and blockchain, including threat detection, data privacy, blockchain security and fraud detection
+- Called ABB until 2024 in the Springer volumes; the 2025 volume has 16 papers and the 2024 volume 9
+- Hybrid; same dates and city as FiCloud and MobiWis (Istanbul 2025, Granada 2026, Prague 2027)
+- All accepted papers are to be published in Springer Lecture Notes in Networks and Systems (LNNS)
+- Full papers 12 to 14 pages, short papers 8 to 10 pages; submission via Microsoft CMT
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 7th AIBB
+  start: 2026-07-20
+  end: 2026-07-22
+  location: Granada, Spain (hybrid)
+  url: http://www.ficloud.org/aibb2026/
+  deadlines:
+  - kind: submission
+    date: 2026-04-07
+    label: Extended
+  - kind: notification
+    date: 2026-05-15
+  - kind: camera_ready
+    date: 2026-06-05
+- year: 2027
+  label: 8th AIBB
+  start: 2027-08-16
+  end: 2027-08-19
+  location: Prague, Czech Republic (hybrid)
+  url: http://www.ficloud.org/aibb2027/
+  deadlines:
+  - kind: submission
+    date: 2027-03-10
+  - kind: notification
+    date: 2027-05-25
+  - kind: camera_ready
+    date: 2027-06-15
+sources:
+- http://www.ficloud.org/aibb2027/
+- http://www.ficloud.org/aibb2027/cfp.php
+- http://www.ficloud.org/aibb2027/submission.php
+- http://www.ficloud.org/aibb2027/org_committee.php
+- http://www.ficloud.org/aibb2026/
+- http://www.ficloud.org/aibb2026/cfp.php
+- https://link.springer.com/conference/abb
+- https://portal.core.edu.au/conf-ranks/?search=AIBB&by=all&source=ICORE2026
+unverified:
+- Original (pre-extension) 2026 submission deadline
+- Whether the 2026 LNNS volume has been published
+- Time zone of the deadlines (not stated)
+last_verified: 2026-12-23

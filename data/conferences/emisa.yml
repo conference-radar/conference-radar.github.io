@@ -1,0 +1,71 @@
+id: emisa
+name: EMISA
+full_name: International Workshop on Enterprise Modeling and Information Systems Architectures
+type: workshop
+tier: minor
+areas: [software, data]
+region: europe
+language: english
+frequency: annual
+organizer: GI Special Interest Group EMISA (Gesellschaft fuer Informatik) with a host university (RWTH Aachen University in 2027)
+organizer_country: [europe]
+proceedings: GI Lecture Notes in Informatics (LNI), GI Digital Library
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1, 3]
+  conference_months: [3, 5]
+links:
+  website: http://emisa2027.swa.rwth-aachen.de/
+notes:
+- Workshop series of the German Informatics Society (GI) on design methods for information systems, enterprise modelling and process mining
+- "Categories in 2027: novel directions (up to 6 pages), PhD proposals (up to 5), current research talks on already published work (up to 2) and idea talks (up to 2)"
+- Accepted papers are published in the GI Lecture Notes in Informatics (LNI) series; some earlier editions (2020, 2021, 2023) used CEUR-WS instead
+- In 2026 the research talk and idea talk abstracts were published only on request of the authors
+- The three best PhD proposals get a travel grant of up to 600 EUR
+- Mostly held in Germany, also in Stockholm (2023) and Esch-sur-Alzette, Luxembourg (2022); the 2026 edition was part of Modellierung 2026
+- Not listed in CORE ICORE2026
+editions:
+- year: 2026
+  label: 16th edition
+  start: 2026-03-10
+  end: 2026-03-11
+  location: Bayreuth, Germany (with Modellierung 2026)
+  url: https://www.modellierung-2026.uni-bayreuth.de/de/EMISA-2026/index.html
+  deadlines:
+  - kind: submission
+    date: 2026-01-16
+    label: Extended from 2026-01-09
+  - kind: notification
+    date: 2026-02-13
+  - kind: camera_ready
+    date: 2026-03-01
+- year: 2027
+  label: 17th edition
+  start: 2027-05-13
+  end: 2027-05-14
+  location: Aachen, Germany
+  url: http://emisa2027.swa.rwth-aachen.de/
+  deadlines:
+  - kind: submission
+    date: 2027-03-01
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-04-02
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-04-12
+    time: "23:59"
+    tz: AoE
+sources:
+- http://emisa2027.swa.rwth-aachen.de/
+- http://emisa2027.swa.rwth-aachen.de/cfp.html
+- https://fg-emisa.gi.de/
+- https://www.modellierung-2026.uni-bayreuth.de/de/EMISA-2026/index.html
+- https://ceur-ws.org/Vol-3397/
+- https://dl.gi.de/collections/2120ace4-0f8d-4638-b187-a65577c0f101
+- https://portal.core.edu.au/conf-ranks/?search=EMISA&by=all&source=ICORE2026
+last_verified: 2026-12-23

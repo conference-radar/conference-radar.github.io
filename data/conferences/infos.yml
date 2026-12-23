@@ -1,0 +1,66 @@
+id: infos
+name: INFOS
+full_name: GI-Fachtagung Informatik und Schule (GI Conference on Informatics and School)
+type: conference
+tier: domestic
+areas: [general]
+region: europe
+language: mixed
+frequency: biennial
+organizer: Gesellschaft für Informatik (GI), Fachausschuss Informatische Bildung in Schulen
+organizer_country: [europe]
+proceedings: GI-Edition Lecture Notes in Informatics (LNI), open access in the GI Digital Library
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [9, 10]
+links:
+  website: https://infos.gi.de/
+notes:
+- German-language conference on computer science education in schools, bringing together researchers, teachers and teacher educators
+- Submissions must be in German; anonymized review with separate criteria for research and practice papers
+- Research and practice papers of 4 to 12 pages, reports of 4 to 8 pages, posters, tool demos and workshops of 2 to 3 pages
+- Title and abstract must be registered one week before the full paper
+- At least one author must attend for the paper to be published
+- The 2025 edition was the first one held in Switzerland
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 21st
+  start: 2025-09-22
+  end: 2025-09-24
+  location: Stoos, Switzerland
+  url: https://infos.gi.de/new/2025/
+  deadlines:
+  - kind: abstract
+    date: 2025-03-03
+  - kind: submission
+    date: 2025-03-10
+  - kind: notification
+    date: 2025-05-19
+  - kind: camera_ready
+    date: 2025-07-28
+- year: 2027
+  label: 22nd
+  start: 2027-09-29
+  end: 2027-10-01
+  location: Justus Liebig University Giessen, Giessen, Germany
+  url: https://infos.gi.de/new/2027/
+  deadlines:
+  - kind: abstract
+    date: 2027-03-05
+  - kind: submission
+    date: 2027-03-12
+  - kind: notification
+    date: 2027-05-21
+sources:
+- https://infos.gi.de/new/2027/
+- https://infos.gi.de/new/2027/beitragsaufruf.html
+- https://infos.gi.de/new/2025/
+- https://portal.core.edu.au/conf-ranks/?search=INFOS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The old 2025 site still gives September 22 to 24, 2027 for the next edition; the dates here are from the 2027 site
+- Deadline time zone and 2027 camera-ready date not stated

@@ -1,0 +1,74 @@
+id: isls
+name: ISLS (ICLS and CSCL)
+full_name: Annual Meeting of the International Society of the Learning Sciences (ICLS and CSCL conferences)
+type: conference
+tier: major
+areas: [general, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: International Society of the Learning Sciences (ISLS); hosted by IIT Bombay in 2027
+organizer_country: [international]
+proceedings: ISLS Repository (ICLS and CSCL proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [10]
+  conference_months: [6]
+links:
+  website: https://www.isls.org/annual-meeting/
+notes:
+- Joint meeting of the International Conference of the Learning Sciences (ICLS) and the International Conference on Computer-Supported Collaborative Learning (CSCL)
+- Main venue for learning sciences and learning technology; ICLS and CSCL were separate conferences in alternating years until 2020
+- Refereed proceedings with ISBN and DOI, free in the ISLS Repository; ICLS and CSCL have separate volumes
+- Long papers of 6,000 words, short papers of 3,000 words, posters of 1,500 words; these are reviewed blind
+- "Two steps: title, abstract and keywords first, then the full paper about two weeks later; no new submissions after the first date"
+- Submitting authors are expected to review
+- Rotates worldwide (Hiroshima 2022, Montreal 2023, Buffalo 2024, Helsinki 2025, Irvine 2026, Mumbai 2027); 2027 supports hybrid participation
+- Nearly 900 researchers from 38 countries attended in 2026 according to the organizers
+editions:
+- year: 2026
+  start: 2026-06-15
+  end: 2026-06-19
+  location: Irvine, California, USA
+  url: https://2026.isls.org/
+- year: 2027
+  start: 2027-06-12
+  end: 2027-06-16
+  location: Mumbai, India (IIT Bombay)
+  url: https://2027.isls.org/
+  deadlines:
+  - kind: abstract
+    date: 2026-10-09
+    time: "23:59"
+    tz: AoE
+    label: Title, abstract and keywords (mandatory)
+  - kind: submission
+    date: 2026-10-21
+    time: "23:59"
+    tz: AoE
+    label: Long and short papers, posters, practice papers, symposia
+  - kind: submission
+    date: 2026-12-06
+    time: "23:59"
+    tz: AoE
+    label: Workshops, tutorials, interactive tools and demos
+  - kind: notification
+    date: 2027-02-01
+  - kind: camera_ready
+    date: 2027-03-01
+    time: "23:59"
+    tz: AoE
+sources:
+- https://2027.isls.org/
+- https://2027.isls.org/icls-2027-call-for-proposals/
+- https://2027.isls.org/submission-formats-updated-word-counts-and-deadlines/
+- https://2027.isls.org/faqs/
+- https://www.isls.org/annual-meeting/
+- https://www.isls.org/isls-proceedings/
+- https://repository.isls.org/
+- https://2026.isls.org/
+- https://portal.core.edu.au/conf-ranks/?search=ICLS&by=all&source=ICORE2026
+- https://portal.core.edu.au/conf-ranks/?search=CSCL&by=all&source=ICORE2026
+last_verified: 2026-12-23

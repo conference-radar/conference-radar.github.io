@@ -1,0 +1,75 @@
+id: bci
+name: BCI (Winter Conference)
+full_name: International Winter Conference on Brain-Computer Interface
+type: conference
+tier: minor
+areas: [ai, general]
+region: korea
+language: english
+frequency: annual
+organizer: Korean Brain Education Society; hosted by Korea University and the Machine Learning Group of TU Berlin
+organizer_country: [korea]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+fee: '750 USD early, 800 USD late; student 650 or 700 USD (2027)'
+typical:
+  deadline_months: [10, 11]
+  conference_months: [2]
+links:
+  website: https://brain.korea.ac.kr/bci2027/
+notes:
+- Winter conference on brain-computer interfaces held at a ski resort (High1) in Gangwon Province; 15th edition in 2027
+- General co-chairs are Seong-Whan Lee (Korea University) and Klaus-Robert Müller (TU Berlin)
+- Technically sponsored by the IEEE SMC Society technical committee on Brain-Machine Interface Systems
+- Double-blind review; papers up to 6 pages, with at most 2 extra pages for a fee
+- Covers EEG, ECoG, NIRS and fMRI methods, machine learning for bio-signals, neurofeedback and BCI applications
+- The 2026 edition was on-site only
+- Not the Balkan Conference in Informatics, which uses the same acronym
+- Not listed in ICORE2026 or the CCF list
+editions:
+- year: 2026
+  label: 14th edition
+  start: 2026-02-23
+  end: 2026-02-25
+  location: High1 Resort, Gangwon, Korea
+  url: https://brain.korea.ac.kr/bci2026/
+  deadlines:
+  - kind: submission
+    date: 2025-10-15
+  - kind: notification
+    date: 2026-01-01
+  - kind: camera_ready
+    date: 2026-01-15
+- year: 2027
+  label: 15th edition
+  start: 2027-02-22
+  end: 2027-02-24
+  location: High1 Resort, Gangwon, Korea
+  url: https://brain.korea.ac.kr/bci2027/
+  deadlines:
+  - kind: submission
+    date: 2026-11-25
+    label: Extended from 2026-11-15
+  - kind: notification
+    date: 2026-12-20
+    label: Extended from 2026-12-15
+  - kind: camera_ready
+    date: 2027-01-01
+sources:
+- https://brain.korea.ac.kr/bci2027/
+- https://brain.korea.ac.kr/bci2027/importantdate.php
+- https://brain.korea.ac.kr/bci2027/papersubmission.php
+- https://brain.korea.ac.kr/bci2027/authorinstructions.php
+- https://brain.korea.ac.kr/bci2027/registration.php
+- https://brain.korea.ac.kr/bci2027/sponsors.php
+- https://brain.korea.ac.kr/bci2027/venueaccomodation.php
+- https://brain.korea.ac.kr/bci2027/assets/CFP_BCI2027.pdf
+- https://brain.korea.ac.kr/bci2026/importantdate.php
+- https://brain.korea.ac.kr/bci2026/announcement.php
+- https://portal.core.edu.au/conf-ranks/?search=BCI&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 call says proceedings that meet the IEEE quality standards may be eligible for IEEE Xplore
+- Deadline time zone is not stated on the official page

@@ -1,0 +1,64 @@
+id: philai
+name: PhilAI
+full_name: "Philology Meets AI: Workshop on the Analysis of Rare Scripts"
+type: workshop
+tier: minor
+areas: [nlp, ai, vision]
+region: europe
+language: english
+frequency: annual
+organizer: PhilAI organisation committee (Stockholm University, University of Oslo, University of Glasgow), linked to the DESCRYPT project
+organizer_country: [europe]
+proceedings: NEALT Proceedings Series (University of Tartu Library)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [5, 6]
+links:
+  website: https://descrypt-project.github.io/PhilAI/
+notes:
+- Workshop on AI, computer vision and language modelling for rare, ancient and undeciphered scripts
+- The first edition was a one-day workshop of talks and demonstrations at Stockholm University on 4 May 2026
+- The 2027 edition is held the day before HistoCrypt 2027 at the same venue
+- Regular papers up to 10 pages and short papers up to 4 pages, excluding references; abstracts can be submitted for presentation only
+- Regular and short papers get at least two double-blind reviews; submissions via EasyChair
+- Proceedings are gold open access in the NEALT series (from 2027)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition
+  start: 2026-05-04
+  end: 2026-05-04
+  location: Stockholm University, Stockholm, Sweden
+  url: https://descrypt-project.github.io/PhilAI/past-events.html
+- year: 2027
+  label: 2nd edition
+  start: 2027-06-21
+  end: 2027-06-21
+  location: Piperska Muren, Stockholm, Sweden
+  url: https://descrypt-project.github.io/PhilAI/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-22
+    tz: GMT
+    label: Regular papers, short papers and abstracts
+  - kind: notification
+    date: 2027-03-31
+  - kind: camera_ready
+    date: 2027-04-30
+sources:
+- https://descrypt-project.github.io/PhilAI/
+- https://descrypt-project.github.io/PhilAI/dates.html
+- https://descrypt-project.github.io/PhilAI/submissions.html
+- https://descrypt-project.github.io/PhilAI/organisation.html
+- https://descrypt-project.github.io/PhilAI/past-events.html
+- https://descrypt-project.github.io/PhilAI/assets/pdf/DESCRYPT-workshop.pdf
+- https://www.aclweb.org/portal/content/philology-meets-ai-second-workshop-analysis-rare-scripts
+- https://portal.core.edu.au/conf-ranks/?search=PhilAI&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The time zone (GMT) is stated only in the call on the ACL portal, and no closing time is given
+- No call for papers found for the 2026 edition

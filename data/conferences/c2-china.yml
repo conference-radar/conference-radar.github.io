@@ -1,0 +1,69 @@
+id: c2-china
+name: C2 China
+full_name: China Conference on Command and Control
+name_local: 中国指挥控制大会
+type: conference
+tier: minor
+areas: [general, ai, communications, security]
+region: china
+language: mixed
+frequency: annual
+organizer: Chinese Institute of Command and Control (CICC)
+organizer_country: [china]
+proceedings: Springer LNEE (English papers); separate Chinese volume indexed by CNKI
+archival: true
+indexing: [EI, CNKI]
+rank:
+  core: Unranked
+fee: 3,800 RMB member, 4,000 RMB non-member for one paper with attendance (2027)
+typical:
+  deadline_months: [2]
+  conference_months: [5]
+links:
+  website: https://www.zhikong.org/
+notes:
+- National conference of the Chinese Institute of Command and Control, held since 2013; 15th edition in 2027
+- Topics are command and control, situational awareness, unmanned systems, data links, cyberspace security and AI
+- Original papers in Chinese (up to 6 pages) or English (up to 12 pages, Springer LNEE template)
+- English papers are published by Springer and indexed by EI; Chinese papers are indexed by CNKI
+- The 2026 edition accepted 486 Chinese and 104 English papers
+- Extended abstracts are printed in the proceedings but not sent to EI or CNKI
+- Strong defense focus; a military technology exhibition runs alongside, and authors must supply a stamped statement that the paper holds no classified content
+- An English paper is only published if an author attends
+- Not listed in ICORE2026 or on the CCF 2026 list
+editions:
+- year: 2026
+  start: 2026-05-14
+  end: 2026-05-16
+  location: Beijing, China
+  url: https://www.c2.org.cn/h-nd-2938.html
+- year: 2027
+  start: 2027-05-13
+  end: 2027-05-15
+  location: Beijing, China
+  url: https://www.zhikong.org/
+  deadlines:
+  - kind: submission
+    date: 2027-02-05
+  - kind: notification
+    date: 2027-03-01
+  - kind: camera_ready
+    date: 2027-03-15
+  - kind: other
+    date: 2027-04-18
+    label: Early-bird registration
+sources:
+- https://www.zhikong.org/
+- https://www.zhikong.org/En/
+- https://www.zhikong.org/contribution/
+- https://www.zhikong.org/about/intro/
+- https://www.c2.org.cn/h-nd-3592.html
+- https://www.c2.org.cn/h-nd-2938.html
+- https://www.c2.org.cn/h-nd-2939.html
+- https://doi.org/10.1007/978-981-95-5021-0
+- https://portal.core.edu.au/conf-ranks/?search=Command+and+Control&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadlines of the 14th edition (May 2026) not found on the official site
+- The site names Springer without the series; LNEE is taken from its paper template and the 2023 to 2025 volumes
+- Deadline time not stated

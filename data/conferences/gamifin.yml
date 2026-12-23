@@ -1,0 +1,78 @@
+id: gamifin
+name: GamiFIN
+full_name: International GamiFIN Conference
+type: conference
+tier: minor
+areas: [general]
+region: europe
+language: english
+frequency: annual
+organizer: Research Centre of Gameful Realities, Tampere University
+organizer_country: [europe]
+proceedings: ACM DL (ICPS)
+archival: true
+rank:
+  core: Unranked
+acceptance_rate: 35.1% (stated on the official site for the previous edition)
+fee: 590 EUR (2027, general participant)
+typical:
+  deadline_months: [10, 11]
+  conference_months: [3]
+links:
+  website: https://gamifinconference.com/
+notes:
+- International conference on gamification research, run by a Tampere University research group
+- Covers gamification in education, health, work, media and commerce, plus technology topics such as VR/AR, IoT and AI
+- Proceedings in the ACM International Conference Proceedings Series since the 2026 edition
+- Archival papers, posters and demos have the early deadline; a separate presentation-only track is non-archival
+- Double-anonymous review
+- Held in Finnish Lapland; on-site attendance
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-03-23
+  end: 2026-03-27
+  location: Saariselkä, Finland
+  url: https://easychair.org/cfp/GamiFIN2026
+  deadlines:
+  - kind: submission
+    date: 2025-11-10
+    label: ACM-published entries (extended from 2025-10-27)
+  - kind: notification
+    date: 2025-12-15
+  - kind: camera_ready
+    date: 2026-01-05
+- year: 2027
+  start: 2027-03-15
+  end: 2027-03-19
+  location: Pyhä, Finland
+  url: https://gamifinconference.com/call-for-papers-2027/
+  deadlines:
+  - kind: submission
+    date: 2026-11-02
+    tz: AoE
+    label: Proceedings contributions (extended from 2026-10-26)
+  - kind: notification
+    date: 2026-11-30
+    label: Proceedings contributions
+  - kind: camera_ready
+    date: 2026-12-21
+    tz: AoE
+  - kind: submission
+    date: 2027-01-11
+    tz: AoE
+    label: Presentation-only contributions (non-archival)
+  - kind: notification
+    date: 2027-01-25
+    label: Presentation-only contributions
+  - kind: abstract
+    date: 2027-02-22
+    tz: AoE
+    label: Extended abstracts for themed workshops (non-archival)
+sources:
+- https://gamifinconference.com/call-for-papers-2027/
+- https://gamifinconference.com/registration2027/
+- https://gamifinconference.com/about/
+- https://easychair.org/cfp/GamiFIN2026
+- https://portal.core.edu.au/conf-ranks/?search=GamiFIN&by=all&source=ICORE2026
+last_verified: 2026-12-23

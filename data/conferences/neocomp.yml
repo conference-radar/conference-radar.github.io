@@ -1,0 +1,53 @@
+id: neocomp
+name: NEOComp
+full_name: Workshop on the New Era of Opportunistic Computing
+type: workshop
+tier: minor
+areas: [systems]
+region: north-america
+language: english
+organizer: IEEE IPDPS workshop; organizers from the University of Arizona and Oak Ridge National Laboratory
+organizer_country: [usa]
+proceedings: IEEE Xplore (IPDPS Workshops)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [6]
+links:
+  website: https://infosci.arizona.edu/neocomp
+notes:
+- Workshop held with IEEE IPDPS, listed among the IPDPS 2027 workshops
+- Covers opportunistic, high-throughput and federated computing across clusters, clouds and AI infrastructure for open science
+- Technical papers up to 10 pages and position or vision papers up to 5 pages, references included, IEEE format
+- At least three reviews per paper; double-anonymous review is planned
+- Accepted papers go into the IPDPS workshop proceedings, submitted for inclusion in IEEE Xplore
+- Presented in person; authors can also show posters at the IPDPS cross-workshop poster session
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  start: 2027-06-01
+  end: 2027-06-01
+  location: Bellevue (Seattle area), USA (with IPDPS 2027)
+  url: https://infosci.arizona.edu/neocomp
+  deadlines:
+  - kind: abstract
+    date: 2027-01-22
+    time: "23:59"
+    tz: AoE
+  - kind: submission
+    date: 2027-01-29
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-02-21
+  - kind: camera_ready
+    date: 2027-03-06
+sources:
+- https://infosci.arizona.edu/neocomp
+- https://www.ipdps.org/ipdps2027/2027-workshops.html
+- https://portal.core.edu.au/conf-ranks/?search=NEOComp&by=all&source=ICORE2026
+unverified:
+- No earlier edition is mentioned on the workshop site, so it is not known whether it will repeat every year
+last_verified: 2026-12-23

@@ -1,0 +1,61 @@
+id: objects-bpm
+name: OBJECTS
+full_name: International Workshop on Object-Centric Process Management
+type: workshop
+tier: minor
+areas: [data, software]
+region: worldwide
+language: english
+frequency: annual
+organizer: Organizers from Stockholm University, Technical University of Denmark and Hasso Plattner Institute (University of Potsdam), held with BPM
+organizer_country: [europe]
+proceedings: Springer LNBIP (post-workshop proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6]
+  conference_months: [9]
+links:
+  website: https://sites.google.com/view/objects-workshop
+notes:
+- Workshop on modeling, mining and analysis of processes that involve several interacting business objects
+- Held with the BPM conference every year since 2023 (Utrecht 2023, Krakow 2024, Seville 2025, Toronto 2026)
+- Earlier editions were titled Object-Centric Processes from A to Z
+- Affiliated with the Task Force on Process Mining
+- Full papers of 12 pages and short papers of 6 pages including references, Springer LNCS/LNBIP format
+- At least three reviews per submission
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 4th edition
+  start: 2026-09-28
+  end: 2026-09-28
+  location: Toronto, Canada (with BPM 2026)
+  url: https://sites.google.com/view/objects-workshop/objects-2026
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-06-12
+    label: Extended from 2026-06-05
+  - kind: notification
+    date: 2026-07-10
+    label: Moved from 2026-07-03
+  - kind: other
+    date: 2026-07-31
+    label: Final version for the workshop
+  - kind: camera_ready
+    date: 2026-10-16
+    label: LNBIP post-proceedings (BPM-wide date)
+sources:
+- https://sites.google.com/view/objects-workshop
+- https://sites.google.com/view/objects-workshop/objects-2026/past-events
+- https://sites.google.com/view/objects-workshop/objects-2026/past-event-objects-2025
+- https://objects2024.github.io/
+- https://www.yorku.ca/events/bpm2026/workshops/
+- https://www.yorku.ca/events/bpm2026/calls/call-for-workshop-proposals/
+- https://portal.core.edu.au/conf-ranks/?search=OBJECTS&by=all&source=ICORE2026
+unverified:
+- Next edition (2027) not announced when checked
+- The LNBIP volume with the 2026 workshop papers was not found when checked
+last_verified: 2026-12-23

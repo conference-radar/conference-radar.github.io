@@ -1,0 +1,91 @@
+id: repit
+name: rePiT
+full_name: rePiT (Research on Education of Practical Information Technologies) Symposium
+name_local: 実践的IT教育シンポジウム
+type: conference
+tier: domestic
+areas: [software, general]
+region: japan
+language: japanese
+frequency: annual
+organizer: JSSST SIG rePiT (Japan Society for Software Science and Technology, special interest group on practical IT education)
+organizer_country: [japan]
+proceedings: J-STAGE
+archival: true
+rank:
+  core: Unranked
+fee: 5,500 JPY general, free for students (2027)
+typical:
+  deadline_months: [12]
+  conference_months: [2]
+links:
+  website: https://sites.google.com/site/sigrepit/home
+notes:
+- Annual Japanese symposium on hands-on IT education such as project-based learning; the organizing group was founded in 2014
+- Topics include education in cloud, AI, security, embedded systems, IoT and generative AI
+- Reviewed papers up to 10 pages go into the proceedings, which are published on J-STAGE
+- Posters are not in the proceedings, and already published work is allowed
+- Good papers may be recommended to the JSSST journal Computer Software; a related special issue is planned
+- Open to authors who are not JSSST members
+- Location changes each year (Nagoya 2025, Fukuoka 2026, Tsukuba 2027)
+editions:
+- year: 2026
+  label: 12th edition
+  start: 2026-02-23
+  end: 2026-02-23
+  location: Kyushu University Nishijin Plaza, Fukuoka, Japan
+  url: https://sites.google.com/site/sigrepit/pastsymposiums/repit2026
+  deadlines:
+  - kind: submission
+    date: 2025-12-21
+    time: "23:59"
+    tz: JST
+    label: Papers (extended from Dec 7)
+  - kind: notification
+    date: 2026-01-05
+    label: Papers
+  - kind: other
+    date: 2026-01-21
+    time: "23:59"
+    tz: JST
+    label: Poster application (extended from Jan 7)
+  - kind: camera_ready
+    date: 2026-01-28
+    time: "23:59"
+    tz: JST
+- year: 2027
+  label: 13th edition
+  start: 2027-02-27
+  end: 2027-02-28
+  location: University of Tsukuba, Tsukuba, Japan
+  url: https://sites.google.com/site/sigrepit/repit2027
+  deadlines:
+  - kind: submission
+    date: 2026-12-21
+    time: "23:59"
+    tz: JST
+    label: Papers (extended from Dec 14)
+  - kind: notification
+    date: 2027-01-05
+    label: Papers
+  - kind: other
+    date: 2027-01-18
+    time: "23:59"
+    tz: JST
+    label: Poster application (extended from Jan 11)
+  - kind: other
+    date: 2027-01-25
+    label: Poster notification
+  - kind: camera_ready
+    date: 2027-01-28
+    time: "23:59"
+    tz: JST
+sources:
+- https://sites.google.com/site/sigrepit/repit2027
+- https://sites.google.com/site/sigrepit/pastsymposiums/repit2026
+- https://sites.google.com/site/sigrepit/pastsymposiums/repit2025
+- https://www.jstage.jst.go.jp/browse/repit/list/-char/ja
+- https://portal.core.edu.au/conf-ranks/?search=rePiT&by=all&source=ICORE2026
+unverified:
+- The English name is the one used on J-STAGE; the symposium site gives only the Japanese name
+last_verified: 2026-12-23

@@ -1,0 +1,51 @@
+id: iwil
+name: IWIL
+full_name: International Workshop on the Implementation of Logics
+type: workshop
+tier: minor
+areas: [ai, software]
+region: worldwide
+language: english
+frequency: irregular
+organizer: "IWIL chairs (2026: Stephan Schulz, Konstantin Korovin and Michael Rawson), co-located with LPAR"
+organizer_country: [international]
+proceedings: EasyChair Kalpa Publications in Computing
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4, 8]
+  conference_months: [5, 10]
+links:
+  website: https://eprover.org/EVENTS/IWIL-2026.html
+notes:
+- Workshop on implementing theorem provers, SMT solvers, logic programming systems and related reasoning tools, held since 2000
+- Always held with LPAR, so it skips years (2018, 2023, 2024, 2026) and moves around the world
+- Position statements (2 pages), short papers (up to 5 pages) and full papers (up to 15 pages), refereed by the program committee
+- The 2026 papers share one open access volume with the LPAR short papers (Kalpa Publications in Computing, volume 23)
+- Small event; the 2026 program had six talks
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 16th edition
+  start: 2026-10-25
+  end: 2026-10-25
+  location: Spetses, Greece (with LPAR-26)
+  url: https://eprover.org/EVENTS/IWIL-2026.html
+  deadlines:
+  - kind: submission
+    date: 2026-08-18
+    label: Papers and abstracts (extended on request)
+  - kind: notification
+    date: 2026-09-03
+  - kind: camera_ready
+    date: 2026-09-17
+sources:
+- https://eprover.org/EVENTS/IWIL-2026.html
+- https://easychair.org/publications/volume/IWIL-2026
+- https://www.eprover.org/EVENTS/IWIL-2024.html
+- https://portal.core.edu.au/conf-ranks/?search=IWIL&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadline times and time zones not stated
+- Next edition not announced

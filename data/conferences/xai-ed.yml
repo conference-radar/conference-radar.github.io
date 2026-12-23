@@ -1,0 +1,76 @@
+id: xai-ed
+name: XAI-Ed
+full_name: International Workshop on Explainable AI in Education
+type: workshop
+tier: minor
+areas: [ai, data]
+region: worldwide
+language: english
+frequency: annual
+organizer: XAI-Ed community (chairs from Goethe University Frankfurt, FernUniversität in Hagen and Bielefeld University), at LAK
+organizer_country: [europe]
+proceedings: CEUR-WS
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [12]
+  conference_months: [3, 4]
+links:
+  website: https://www.xai-ed.net/
+notes:
+- Workshop on explainable AI and explainable learning analytics in education, held with the LAK conference; 4th edition in 2027
+- Accepted papers are submitted to CEUR-WS and are not part of the LAK companion proceedings (2026 papers in CEUR-WS Vol-4328)
+- 2027 papers are full (10 to 14 pages) or short (6 to 8 pages) including references, in the one-column CEURART template
+- Double-blind review by at least two program committee members
+- Seven papers accepted in 2026
+- Registration for the main LAK conference is required
+- The same community ran the AXLE workshop at the Festival of Learning 2026 in Seoul
+- Not listed in CORE ICORE2026
+editions:
+- year: 2026
+  label: 3rd XAI-Ed, with LAK26
+  start: 2026-04-27
+  end: 2026-04-27
+  location: Bergen, Norway
+  url: https://www.xai-ed.net/LAK26/
+  deadlines:
+  - kind: submission
+    date: 2025-12-18
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2025-12-04
+  - kind: notification
+    date: 2026-01-15
+    label: Moved from 2025-12-19
+  - kind: camera_ready
+    date: 2026-04-20
+- year: 2027
+  label: 4th XAI-Ed, with LAK27 (one day, March 8 or 9)
+  start: 2027-03-08
+  end: 2027-03-09
+  location: Recife, Brazil
+  url: https://www.xai-ed.net/LAK27/
+  deadlines:
+  - kind: submission
+    date: 2026-12-11
+    label: Extended from 2026-12-04
+  - kind: notification
+    date: 2026-12-18
+  - kind: camera_ready
+    date: 2027-02-28
+sources:
+- https://www.xai-ed.net/LAK27/
+- https://www.xai-ed.net/LAK27/cfp/
+- https://www.xai-ed.net/LAK27/proceedings/
+- https://www.xai-ed.net/LAK27/organisers/
+- https://www.xai-ed.net/editions/
+- https://www.xai-ed.net/LAK26/
+- https://www.xai-ed.net/LAK26/cfp/
+- https://ceur-ws.org/Vol-4328/
+- https://portal.core.edu.au/conf-ranks/?search=XAI-Ed&by=all&source=ICORE2026
+unverified:
+- Exact day in 2027 not announced (one full day, March 8 or 9)
+- Time zone of the 2027 deadlines not stated
+- Years and places of the first two editions not checked
+last_verified: 2026-12-23

@@ -1,0 +1,68 @@
+id: cita-benin
+name: CITA (Benin)
+full_name: International Conference on Information and Communication Technologies (CITA)
+type: conference
+tier: minor
+areas: [ai, security, networking, general]
+region: africa
+language: mixed
+frequency: annual
+organizer: Benin National Academy of Sciences, Arts and Letters (ANSALB)
+organizer_country: [other]
+proceedings: CEUR-WS
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3, 5]
+  conference_months: [6]
+links:
+  website: https://www.cita-ansalb.bj/
+notes:
+- Run by the ANSALB commission for fundamental sciences, engineering and innovation in Cotonou, Benin; annual since 2023 with a new theme each year
+- The 2027 theme is digital health for African health systems, but general computing, networking and security papers are also welcome
+- Papers accepted in English and French, short (5 pages or more) or full (up to about 15 pages) in the CEURART template
+- Double-blind review by at least two committee members
+- Papers published in CEUR-WS; the 2026 volume (Vol-4232) covers the co-located doctoral workshop and holds 14 of 47 submitted papers
+- Not the CITA run by the Vietnam-Korea University (cita-vku)
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2026
+  label: 4th CITA
+  start: 2026-06-25
+  end: 2026-06-26
+  location: Cotonou, Benin
+  url: http://cita-ansalb.bj/2026
+  deadlines:
+  - kind: submission
+    date: 2026-05-15
+  - kind: notification
+    date: 2026-05-30
+  - kind: camera_ready
+    date: 2026-06-10
+- year: 2027
+  label: 5th CITA
+  start: 2027-06-17
+  end: 2027-06-18
+  location: Cotonou, Benin
+  url: https://www.cita-ansalb.bj/2027
+  status: tentative
+  deadlines:
+  - kind: submission
+    date: 2027-03-31
+  - kind: notification
+    date: 2027-04-30
+  - kind: camera_ready
+    date: 2027-05-31
+sources:
+- https://www.cita-ansalb.bj/2027
+- https://www.cita-ansalb.bj/2027/call
+- https://www.cita-ansalb.bj/2027/program
+- http://cita-ansalb.bj/2026
+- https://ceur-ws.org/Vol-4232/
+- https://portal.core.edu.au/conf-ranks/?search=CITA&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 home and program pages give June 17 to 18, but the call only says June 2027 and the program page labels June 17 a Wednesday (it is a Thursday), so the days are marked tentative
+- Page limits differ between the 2027 home page and the call for papers
+- Deadline times and time zones not stated

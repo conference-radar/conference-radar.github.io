@@ -1,0 +1,73 @@
+id: mdtt
+name: MDTT
+full_name: International Conference on Multilingual Digital Terminology Today
+type: conference
+tier: minor
+areas: [nlp, data]
+region: europe
+language: mixed
+frequency: annual
+organizer: University of Padua with a different host each year (Eurac Research in 2027, University of Zadar in 2026)
+organizer_country: [europe]
+proceedings: CEUR-WS
+archival: true
+indexing: [Scopus]
+rank:
+  core: Unranked
+acceptance_rate: 92% (2026, 22/24)
+typical:
+  deadline_months: [1]
+  conference_months: [6, 7]
+links:
+  website: https://mdtt2027.dei.unipd.it/en/
+notes:
+- Design, representation formats and management systems for terminology resources, including NLP and LLM work
+- Held since 2022 in Padua, Lisbon, Granada, Thessaloniki and Zadar
+- Onsite only; working languages in 2027 are English, French, Italian and German
+- Double-blind review; papers of at least 5 pages in CEUR-ART single-column style
+- Authors of accepted papers are invited to submit an extended version for a journal or an edited volume
+- DETECH challenge co-located the day before the conference
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 5th edition
+  start: 2026-06-25
+  end: 2026-06-26
+  location: Zadar, Croatia
+  url: https://mdtt2026.dei.unipd.it/en/
+  deadlines:
+  - kind: submission
+    date: 2026-01-19
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2025-12-19
+  - kind: notification
+    date: 2026-03-05
+  - kind: camera_ready
+    date: 2026-04-26
+- year: 2027
+  label: 6th edition
+  start: 2027-07-01
+  end: 2027-07-02
+  location: Eurac Research, Bolzano, Italy
+  url: https://mdtt2027.dei.unipd.it/en/
+  deadlines:
+  - kind: submission
+    date: 2027-01-19
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2026-12-18
+  - kind: notification
+    date: 2027-03-05
+  - kind: camera_ready
+    date: 2027-04-09
+    time: "23:59"
+    tz: AoE
+sources:
+- https://mdtt2027.dei.unipd.it/en/
+- https://mdtt2026.dei.unipd.it/en/
+- https://ceur-ws.org/Vol-4219/
+- https://portal.core.edu.au/conf-ranks/?search=MDTT&by=all&source=ICORE2026
+unverified:
+- The official page calls the 2027 deadline timeline provisional
+last_verified: 2026-12-23

@@ -1,0 +1,62 @@
+id: dream
+name: DREAM
+full_name: Workshop on Data Reduction and Energy-Aware Data Movement
+type: workshop
+tier: minor
+areas: [systems, ai, data]
+region: asia-pacific
+language: english
+frequency: annual
+organizer: SupercomputingAsia workshop; organizers from Johannes Gutenberg University Mainz, The University of Tokyo and Nanyang Technological University
+organizer_country: [europe, japan, singapore]
+proceedings: SCA conference proceedings (ACM DL in 2026; the publisher for 2027 is not confirmed)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [10, 12]
+  conference_months: [1, 3]
+links:
+  website: https://dream-workshop.github.io
+notes:
+- Workshop on energy-efficient data movement, I/O and data reduction for AI and HPC workloads
+- Second edition in 2027 with SupercomputingAsia in Singapore; the first was held with SCA/HPCAsia 2026 in Osaka
+- Papers up to 12 pages plus 4 additional pages, ACM single-column format
+- Single-blind review, submission via EasyChair
+- The SCA2027 workshop call says workshop papers are accepted in the conference proceedings; the SCA/HPCAsia 2026 workshop proceedings are in the ACM Digital Library
+- Not listed in CORE ICORE2026
+editions:
+- year: 2026
+  start: 2026-01-26
+  end: 2026-01-29
+  location: Osaka, Japan (with SCA/HPCAsia 2026)
+  url: https://easychair.org/cfp/DREAM2026
+- year: 2027
+  start: 2027-03-01
+  end: 2027-03-01
+  location: Singapore (with SupercomputingAsia 2027)
+  url: https://dream-workshop.github.io
+  deadlines:
+  - kind: submission
+    date: 2026-12-28
+    tz: AoE
+    label: Extended from 2026-12-03 and 2026-12-08
+  - kind: notification
+    date: 2027-01-13
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-01-31
+    tz: AoE
+sources:
+- https://dream-workshop.github.io
+- https://sca27.sc-asia.org/dream-workshop
+- https://sca27.sc-asia.org/submit/call-for-workshops/
+- https://easychair.org/cfp/DREAM2026
+- https://easychair.org/cfp/DREAM-2027
+- https://www.sc-asia.org/2026/
+- https://portal.core.edu.au/conf-ranks/?search=DREAM&by=all&source=ICORE2026
+unverified:
+- Exact workshop day in 2026 (the first call says 26 January, a later announcement 29 January); the dates shown are those of the whole SCA/HPCAsia 2026 conference
+- Final submission deadline of the 2026 edition (first announced as 2025-10-15, then extended)
+- Publisher of the SCA2027 workshop papers
+last_verified: 2026-12-23

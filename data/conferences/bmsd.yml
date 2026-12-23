@@ -1,0 +1,85 @@
+id: bmsd
+name: BMSD
+full_name: International Symposium on Business Modeling and Software Design
+type: conference
+tier: minor
+areas: [software, data]
+region: europe
+language: english
+frequency: annual
+organizer: IICREST (Sofia, Bulgaria)
+organizer_country: [europe]
+proceedings: Springer LNBIP
+archival: true
+indexing: [Scopus, Web of Science, DBLP]
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3, 4]
+  conference_months: [7]
+links:
+  website: https://www.is-bmsd.org/
+notes:
+- Symposium on business and enterprise modeling, model-driven engineering and information systems architecture; 17th edition in 2027
+- Organized by the institute IICREST in Sofia, with TU Delft, Aristotle University of Thessaloniki and SIKS as cooperating organizations
+- Full papers (13 to 18 pages) and short papers (6 to 10 pages) go into the Springer proceedings; posters do not
+- Submissions are anonymized and sent by e-mail to the secretariat
+- Moves around Europe (Utrecht 2023, Luxembourg 2024, Milan 2025, Rhodes 2026, Barcelona 2027)
+- The 2026 deadline was extended to 30 April for regular papers and 7 May for position papers
+- Not listed in ICORE2026 or on the CCF 2026 list
+editions:
+- year: 2026
+  start: 2026-07-06
+  end: 2026-07-08
+  location: Rhodes, Greece
+  url: https://www.is-bmsd.org/BMSD2026/
+  deadlines:
+  - kind: submission
+    date: 2026-04-30
+    label: Regular papers (extended)
+  - kind: submission
+    date: 2026-05-07
+    label: Position papers and special sessions (extended)
+  - kind: notification
+    date: 2026-05-07
+    label: Regular papers
+  - kind: notification
+    date: 2026-05-09
+    label: Position papers and special sessions
+  - kind: camera_ready
+    date: 2026-05-12
+- year: 2027
+  start: 2027-07-05
+  end: 2027-07-07
+  location: Barcelona, Spain
+  url: https://www.is-bmsd.org/CallForPapers.htm
+  deadlines:
+  - kind: submission
+    date: 2027-03-12
+    time: "23:59"
+    tz: CET
+    label: Regular papers
+  - kind: submission
+    date: 2027-03-27
+    label: Position papers and special sessions
+  - kind: notification
+    date: 2027-04-23
+    label: Regular papers
+  - kind: notification
+    date: 2027-04-27
+    label: Position papers and special sessions
+  - kind: camera_ready
+    date: 2027-05-12
+sources:
+- https://www.is-bmsd.org/CallForPapers.htm
+- https://www.is-bmsd.org/ImportantDates.htm
+- https://www.is-bmsd.org/SubissionGuidelines.htm
+- https://www.is-bmsd.org/BMSD2026/CallForPapers.htm
+- https://www.is-bmsd.org/BMSD2026/ImportantDates.htm
+- https://doi.org/10.1007/978-3-032-31564-9
+- https://portal.core.edu.au/conf-ranks/?search=BMSD&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 page names Springer but not the series; LNBIP is taken from the 2023 to 2026 volumes
+- Acceptance rate not checked
+- Deadline time (23:59 CET) is stated only for the 12 March 2027 deadline, not for position papers

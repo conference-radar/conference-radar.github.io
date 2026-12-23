@@ -1,0 +1,69 @@
+id: ests
+name: IEEE ESTS
+full_name: IEEE Electric Ship Technologies Symposium
+type: conference
+tier: minor
+areas: [general]
+region: north-america
+language: english
+frequency: biennial
+organizer: IEEE Power Electronics Society (PELS), IEEE Power and Energy Society (PES) and IEEE Transportation Electrification Council (TEC)
+organizer_country: [international, usa]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3, 4]
+  conference_months: [8]
+links:
+  website: https://attend.ieee.org/ests-2027/
+notes:
+- Biennial IEEE symposium on the electrification of ships, held since 2005 with close ties to US Navy-funded research
+- Power systems and power electronics scope (converters, DC distribution, energy storage, propulsion), with some control, AI and cybersecurity topics
+- Full papers required at first submission; about 8 pages, 10 at most
+- Accepted papers must be presented to appear in IEEE Xplore
+- All papers must be approved for public release; restricted material is not accepted
+- Held in the Washington, DC area in most editions (Alexandria 2025); 2021 was online
+- Tutorials on the day before the main program are free and open to the public
+- Not listed in CORE ICORE2026
+editions:
+- year: 2025
+  start: 2025-08-05
+  end: 2025-08-08
+  location: Alexandria, Virginia, USA
+  deadlines:
+  - kind: submission
+    date: 2025-04-04
+    label: Extended
+  - kind: notification
+    date: 2025-05-23
+  - kind: camera_ready
+    date: 2025-06-06
+- year: 2027
+  start: 2027-08-03
+  end: 2027-08-06
+  location: Alexandria, Virginia, USA
+  url: https://attend.ieee.org/ests-2027/
+  deadlines:
+  - kind: submission
+    date: 2027-03-08
+    label: Full papers
+  - kind: other
+    date: 2027-03-31
+    label: Tutorial proposals
+  - kind: notification
+    date: 2027-05-21
+  - kind: camera_ready
+    date: 2027-06-04
+sources:
+- https://attend.ieee.org/ests-2027/
+- https://attend.ieee.org/ests-2027/about/
+- https://attend.ieee.org/ests-2027/call-for-papers/
+- https://www.ieee-pels.org/conferences/conference-schedule/
+- https://ests.mit.edu/about/
+- https://ests.mit.edu/?p=140
+- https://portal.core.edu.au/conf-ranks/?search=ESTS&by=all&source=ICORE2026
+unverified:
+- The 2027 location comes from the IEEE PELS conference schedule; the symposium site does not name the venue yet
+last_verified: 2026-12-23

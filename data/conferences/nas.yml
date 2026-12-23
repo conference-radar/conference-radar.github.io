@@ -1,0 +1,60 @@
+id: nas
+name: NAS
+full_name: International Conference on Networking, Architecture, and Storage
+type: conference
+tier: minor
+areas: [systems, networking]
+region: worldwide
+language: english
+frequency: irregular
+organizer: NAS Steering Committee (chaired from Temple University); 2026 edition led by Huazhong University of Science and Technology
+organizer_country: [china, usa]
+proceedings: IEEE Xplore
+archival: true
+indexing: [EI, DBLP]
+rank:
+  core: Unranked
+  ccf: C
+typical:
+  deadline_months: [7]
+  conference_months: [10, 11]
+links:
+  website: https://easychair.org/cfp/nas2026
+  dblp: https://dblp.org/db/conf/nas/index.html
+notes:
+- Covers networking, computer architecture and parallel and distributed storage in one program with three tracks
+- 18th edition in 2026; technically co-sponsored by IEEE TCDP and the IEEE Computer Society
+- Regular papers up to 8 pages and short papers up to 4 pages, everything included; single-blind review
+- The 2026 call says accepted papers appear in an IEEE Computer Society series and are indexed by EI; the 2024 proceedings are in the IEEE Computer Society Digital Library
+- Selected papers are recommended for extended journal versions
+- CCF C; not listed in ICORE2026
+- Not related to the neural architecture search workshops that also use the short name NAS
+editions:
+- year: 2024
+  start: 2024-11-09
+  end: 2024-11-11
+  location: Zhuhai, China
+- year: 2026
+  start: 2026-10-30
+  end: 2026-11-01
+  location: Wuhan, China
+  url: https://easychair.org/cfp/nas2026
+  deadlines:
+  - kind: abstract
+    date: 2026-07-08
+  - kind: submission
+    date: 2026-07-19
+  - kind: notification
+    date: 2026-08-15
+  - kind: camera_ready
+    date: 2026-09-04
+sources:
+- https://easychair.org/cfp/nas2026
+- https://www.computer.org/csdl/proceedings/nas/2024/22Ce1rssJLG
+- https://github.com/ccfddl/ccf-deadlines (CCF 2026 list PDF)
+- https://portal.core.edu.au/conf-ranks/?search=NAS&by=all&source=ICORE2026
+unverified:
+- No working conference website found; 2026 details come from the organizers' EasyChair call
+- The 2026 proceedings were not found online yet
+- No 2025 edition was found and no next edition is announced
+last_verified: 2026-12-23

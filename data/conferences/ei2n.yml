@@ -1,0 +1,71 @@
+id: ei2n
+name: EI2N
+full_name: International IFIP Workshop on Enterprise Integration, Interoperability and Networking
+type: workshop
+tier: minor
+areas: [systems, ai]
+region: europe
+language: english
+frequency: annual
+organizer: IFIP WG 5.8 and IFAC TC 5.3 (co-sponsors named for 2026), held with IN4PL by INSTICC
+organizer_country: [international]
+proceedings: Springer CCIS (special section of the IN4PL proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7, 8]
+  conference_months: [10]
+links:
+  website: https://in4pl.scitevents.org/EI2N.aspx
+notes:
+- Long-running workshop on enterprise interoperability, cyber-physical systems, digital twins and AI for enterprise integration
+- Held inside the IN4PL conference run by INSTICC; accepted papers go to a special section of the conference proceedings
+- IN4PL publishes its proceedings with Springer in the CCIS series
+- The 2026 edition was co-sponsored by IFAC and IFIP; the 2027 page names IFIP in the title
+- The deadline is later than the main IN4PL paper deadlines
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 20th edition
+  start: 2026-10-29
+  end: 2026-10-30
+  location: Angers, France
+  url: https://in4pl.scitevents.org/EI2N.aspx?y=2026
+  deadlines:
+  - kind: submission
+    date: 2026-08-07
+    tz: AoE
+  - kind: notification
+    date: 2026-09-09
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-09-18
+    tz: AoE
+    label: With registration
+- year: 2027
+  label: 21st edition
+  start: 2027-10-28
+  end: 2027-10-29
+  location: Porto, Portugal
+  url: https://in4pl.scitevents.org/EI2N.aspx
+  deadlines:
+  - kind: submission
+    date: 2027-07-29
+    tz: AoE
+  - kind: notification
+    date: 2027-09-13
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-09-22
+    tz: AoE
+    label: With registration
+sources:
+- https://in4pl.scitevents.org/EI2N.aspx
+- https://in4pl.scitevents.org/EI2N.aspx?y=2026
+- https://in4pl.scitevents.org/
+- https://in4pl.scitevents.org/ImportantDates.aspx
+- https://portal.core.edu.au/conf-ranks/?search=EI2N&by=all&source=ICORE2026
+unverified:
+- The workshop page says only that papers go to the conference proceedings book; the Springer CCIS series is taken from the IN4PL home page
+last_verified: 2026-12-23

@@ -1,0 +1,69 @@
+id: impact-polyhedral
+name: IMPACT (Polyhedral)
+full_name: International Workshop on Polyhedral Compilation Techniques
+type: workshop
+tier: minor
+areas: [software, systems]
+region: europe
+language: english
+frequency: annual
+organizer: IMPACT steering committee; co-located with HiPEAC
+organizer_country: [international]
+proceedings: Workshop website (informal)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [12]
+  conference_months: [1]
+links:
+  website: https://impact-workshop.org/
+notes:
+- One-day workshop on polyhedral compilation, automatic parallelization and loop and memory optimization
+- Running since 2011, first with CGO and then with HiPEAC
+- Papers posted on the workshop website only; this does not prevent later publication in conferences or journals
+- Up to 10 pages plus references in ACM SIGPLAN format; short papers and presentation-only submissions welcome
+- The 2027 edition is dedicated to Paul Feautrier and has a Test-of-Time session in place of invited talks
+- "Recent hosts: Barcelona 2025, Krakow 2026, Glasgow 2027"
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 16th edition
+  start: 2026-01-28
+  end: 2026-01-28
+  location: Krakow, Poland (with HiPEAC 2026)
+  url: https://impact-workshop.org/impact2026/
+  deadlines:
+  - kind: submission
+    date: 2025-12-05
+    tz: AoE
+  - kind: notification
+    date: 2025-12-19
+  - kind: camera_ready
+    date: 2026-01-25
+- year: 2027
+  label: 17th edition
+  start: 2027-01-18
+  end: 2027-01-18
+  location: Glasgow, United Kingdom (with HiPEAC 2027)
+  url: https://impact-workshop.org/impact2027/
+  deadlines:
+  - kind: abstract
+    date: 2026-11-27
+    tz: AoE
+  - kind: submission
+    date: 2026-12-04
+    tz: AoE
+  - kind: notification
+    date: 2026-12-23
+    label: Moved from 2026-12-18
+  - kind: camera_ready
+    date: 2027-01-08
+    tz: AoE
+sources:
+- https://impact-workshop.org/impact2027/
+- https://impact-workshop.org/impact2026/
+- https://impact-workshop.org/impact2025/
+- https://impact-workshop.org/past.html
+- https://portal.core.edu.au/conf-ranks/?search=Polyhedral&by=all&source=ICORE2026
+last_verified: 2026-12-23

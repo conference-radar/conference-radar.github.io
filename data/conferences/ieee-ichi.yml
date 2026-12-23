@@ -1,0 +1,72 @@
+id: ieee-ichi
+name: IEEE ICHI
+full_name: IEEE International Conference on Healthcare Informatics
+type: conference
+tier: minor
+areas: [ai, data, general]
+region: north-america
+language: english
+frequency: annual
+organizer: IEEE
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2]
+  conference_months: [6]
+links:
+  website: https://ichi2027.github.io/ICHI2027/
+notes:
+- Computing and informatics for healthcare, with three tracks (Analytics, Human Factors, Systems)
+- All accepted papers are published in IEEE Xplore and get an oral presentation slot
+- Single-blind, two-layer review with at least three reviews and one meta-review, through OpenReview
+- Regular papers up to 10 pages, short papers up to 6 pages, including references
+- Selected papers may be invited to the Journal of Healthcare Informatics Research (JHIR)
+- Young Scholar Symposium short papers (high school and undergraduate students) are not in the proceedings
+- Usually in the USA (Rochester 2022, Houston 2023, Orlando 2024, Minneapolis 2026, Baltimore 2027); 2025 was in Rende, Italy
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 14th IEEE ICHI
+  start: 2026-06-01
+  end: 2026-06-03
+  location: Minneapolis, MN, USA
+- year: 2027
+  label: 15th IEEE ICHI
+  start: 2027-06-27
+  end: 2027-06-30
+  location: Baltimore, MD, USA
+  url: https://ichi2027.github.io/ICHI2027/
+  deadlines:
+  - kind: abstract
+    date: 2027-01-25
+    tz: AoE
+    label: Regular track
+  - kind: submission
+    date: 2027-02-01
+    tz: AoE
+    label: Regular track
+  - kind: other
+    date: 2027-01-30
+    label: Poster and demo submissions
+  - kind: notification
+    date: 2027-03-15
+    tz: AoE
+    label: Regular track
+  - kind: camera_ready
+    date: 2027-04-19
+    tz: AoE
+    label: Regular track
+sources:
+- https://ichi2027.github.io/ICHI2027/
+- https://ichi2027.github.io/ICHI2027/call-for-papers.html
+- https://ichi2027.github.io/ICHI2027/call-for-young-scholar-symposium.html
+- https://api.crossref.org/works?query.container-title=IEEE+International+Conference+on+Healthcare+Informatics+ICHI
+- https://portal.core.edu.au/conf-ranks/?search=ICHI&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2026 and earlier dates and locations are from IEEE Crossref metadata of the proceedings; the past official sites could not be opened
+- CCF 2026 list not checked directly on ccf.org.cn
+- Registration fee and acceptance rate not found

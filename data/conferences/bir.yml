@@ -1,0 +1,78 @@
+id: bir
+name: BIR
+full_name: International Conference on Perspectives in Business Informatics Research
+type: conference
+tier: minor
+areas: [general, ai]
+region: europe
+language: english
+frequency: annual
+organizer: Rotating European host university (2026 -> FHNW, Switzerland)
+organizer_country: [europe]
+proceedings: Springer LNBIP
+archival: true
+indexing: [Scopus, DBLP]
+rank:
+  core: Unranked
+acceptance_rate: 61% (2026, 28 full and 6 short papers from 56 submissions)
+fee: 580 CHF early, 650 CHF late (2026, regular, main conference), 700 to 750 CHF for all events
+typical:
+  deadline_months: [5]
+  conference_months: [9, 10]
+links:
+  website: https://www.fhnw.ch/plattformen/bir2026/
+notes:
+- Business informatics and information systems engineering conference; 25th edition in 2026
+- Held in Europe with a different host each year (Rostock 2022, Prague 2024, Riga 2025, Olten 2026)
+- All accepted main conference papers appear in Springer LNBIP (2026 -> volume 601)
+- Workshops and the doctoral consortium publish in CEUR-WS (2026 -> Vol-4352)
+- Papers up to 14 pages without references; research, exploratory and practice papers
+- 2026 theme was Hybrid Intelligence in Business, with topics such as knowledge graphs, process mining, explainable AI and enterprise modeling
+- Not listed in ICORE2026 and not on the CCF 2026 list
+editions:
+- year: 2025
+  start: 2025-09-17
+  end: 2025-09-19
+  location: Riga, Latvia
+  url: https://bir2025.rtu.lv/
+  deadlines:
+  - kind: submission
+    date: 2025-05-19
+    label: Extended from 2025-05-07
+  - kind: notification
+    date: 2025-06-25
+  - kind: camera_ready
+    date: 2025-07-07
+- year: 2026
+  start: 2026-10-07
+  end: 2026-10-09
+  location: Olten, Switzerland
+  url: https://www.fhnw.ch/plattformen/bir2026/
+  deadlines:
+  - kind: abstract
+    date: 2026-04-19
+    label: Strongly recommended
+  - kind: submission
+    date: 2026-05-18
+    label: Extended from 2026-05-04
+  - kind: notification
+    date: 2026-06-28
+  - kind: camera_ready
+    date: 2026-07-12
+sources:
+- https://www.fhnw.ch/plattformen/bir2026/
+- https://www.fhnw.ch/plattformen/bir2026/call-for-papers/
+- https://www.fhnw.ch/plattformen/bir2026/registration/
+- https://link.springer.com/book/10.1007/978-3-032-38498-0
+- https://ceur-ws.org/Vol-4352/
+- https://bir2025.rtu.lv/
+- https://bir2025.rtu.lv/important-dates
+- https://bir2024.vse.cz/
+- https://bir2022.informatik.uni-rostock.de/
+- https://portal.core.edu.au/conf-ranks/?search=BIR&by=all&source=ICORE2026
+- https://github.com/ccfddl/ccf-deadlines (CCF 2026 list PDF)
+last_verified: 2026-12-23
+unverified:
+- No time zone given for the deadlines
+- Next edition (2027) not announced on the pages checked
+- CCF 2026 list checked in the PDF mirrored by ccfddl, not on ccf.org.cn directly

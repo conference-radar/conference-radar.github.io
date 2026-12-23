@@ -1,0 +1,54 @@
+id: scale-ai
+name: SCALE-AI
+full_name: Workshop on Cross-Layer Design of Scale-Up and Scale-Out Fabrics and Collective Communication for AI Systems
+type: workshop
+tier: minor
+areas: [systems, networking, ai]
+region: worldwide
+language: english
+organizer: Workshop organizers (Huawei research centers in Europe, University of Edinburgh, Heidelberg University, Shanghai Jiao Tong University and Hebrew University of Jerusalem), co-located with ACM ASPLOS
+organizer_country: [europe, china, other]
+proceedings: ACM DL (workshop proceedings, subject to ACM approval)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [4]
+links:
+  website: https://scale-ai-workshop.github.io/
+notes:
+- Workshop on interconnects inside and between AI accelerator nodes and on collective communication such as AllReduce, from hardware to compilers and runtimes
+- Held with ASPLOS 2027 in Crete
+- Papers of 4 to 6 pages without references in the ACM two-column format; double-blind review through HotCRP
+- Takes research, work in progress, position papers and industry case studies
+- Accepted papers go into the workshop proceedings unless the authors opt out; opted-out papers are only on the workshop website
+- ACM article processing charges may apply to authors outside ACM Open institutions
+- At least one author must register and present in person
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  start: 2027-04-11
+  end: 2027-04-12
+  location: Heraklion, Crete, Greece (with ASPLOS 2027)
+  url: https://scale-ai-workshop.github.io/
+  deadlines:
+  - kind: submission
+    date: 2027-01-22
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-03-01
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-03-26
+    time: "23:59"
+    tz: AoE
+sources:
+- https://scale-ai-workshop.github.io/
+- https://www.asplos-conference.org/asplos2027/workshops-and-tutorials/
+- https://portal.core.edu.au/conf-ranks/?search=SCALE-AI&by=all&source=ICORE2026
+unverified:
+- The exact workshop day (April 11 or 12, 2027) is not decided yet
+- Publication in the ACM Digital Library is still subject to ACM approval
+last_verified: 2026-12-23

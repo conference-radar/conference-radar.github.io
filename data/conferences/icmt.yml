@@ -1,0 +1,88 @@
+id: icmt
+name: ICMT
+full_name: International Conference on Mechatronics Technology
+type: conference
+tier: minor
+areas: [general, ai]
+region: asia-pacific
+language: english
+frequency: annual
+organizer: International steering committee with a host university per edition (University of Warwick in 2026, National Taipei University of Technology in 2027)
+organizer_country: [international]
+proceedings: IEEE Xplore (full papers, 2026)
+archival: true
+indexing: [EI Compendex]
+rank:
+  core: Unranked
+fee: 580 GBP non-IEEE member, 530 GBP IEEE member, 400 GBP non-IEEE student (2026, regular)
+typical:
+  deadline_months: [7]
+  conference_months: [10]
+links:
+  website: https://icmt2027.org/
+notes:
+- Annual since 1996 (Santa Clara, USA); mostly held in Asia, recently Taiwan, Pusan, Kanazawa and Thu Duc, then Coventry in 2026 and Taipei in 2027
+- Technical co-sponsorship by IEEE and IEEE IES in 2026
+- 'Two tracks in 2026: full papers of up to 6 pages for IEEE Xplore, or a 2 page extended abstract for presentation only (not published)'
+- Covers robotics, sensing and control, actuators, MEMS, manufacturing, intelligent transport, energy systems and networked control
+- Online presentation was possible in 2026
+editions:
+- year: 2026
+  label: 29th ICMT
+  start: 2026-10-21
+  end: 2026-10-24
+  location: Coventry, UK
+  url: https://www.icmt2026.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-07-31
+    label: Full papers (extended)
+  - kind: other
+    date: 2026-09-26
+    label: Presentation-only abstracts (extended)
+  - kind: notification
+    date: 2026-08-15
+    label: Full papers (extended)
+  - kind: camera_ready
+    date: 2026-09-27
+    label: Final full papers (extended)
+- year: 2027
+  label: 30th ICMT
+  start: 2027-10-27
+  end: 2027-10-30
+  location: Taipei, Taiwan
+  url: https://icmt2027.org/
+  status: confirmed
+  deadlines:
+  - kind: other
+    date: 2027-03-01
+    label: Special session proposals
+  - kind: submission
+    date: 2027-07-31
+    label: Full papers
+  - kind: notification
+    date: 2027-08-16
+  - kind: other
+    date: 2027-09-17
+    label: Presentation-only abstracts
+  - kind: camera_ready
+    date: 2027-09-20
+sources:
+- https://icmt2027.org/
+- https://icmt2027.org/authors-information.html
+- https://icmt2027.org/conference-venue.html
+- https://www.icmt2026.org/
+- https://www.icmt2026.org/program-dates/key-dates
+- https://www.icmt2026.org/contributions/call-for-papers
+- https://www.icmt2026.org/contributions/information-for-authors
+- https://www.icmt2026.org/attend/registration
+- https://www.icmt2026.org/about/history-of-icmt
+- https://www.icmt2026.org/committees
+- https://portal.core.edu.au/conf-ranks/?search=ICMT&by=all&source=ICORE2026
+unverified:
+- The 2027 site does not yet state the proceedings publisher, IEEE sponsorship or fees
+- No deadline time or time zone stated for 2027
+- Original (pre-extension) 2026 submission deadline
+- Proceedings of editions before 2026
+last_verified: 2026-12-23

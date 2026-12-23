@@ -1,0 +1,63 @@
+id: mcu
+name: MCU
+full_name: International Conference on Machines, Computations and Universality
+type: conference
+tier: minor
+areas: [general]
+region: europe
+language: english
+frequency: irregular
+organizer: Trier University (2026 host); a different university hosts each edition
+organizer_country: [europe]
+proceedings: Springer LNCS (own volume, published after the conference in 2026)
+archival: true
+rank:
+  core: C
+typical:
+  deadline_months: [5]
+  conference_months: [6, 7, 9]
+links:
+  website: https://mcu-2026.uni-trier.de
+  dblp: https://dblp.org/db/conf/mcu/index.html
+notes:
+- Theory conference on models of computation and universality (automata, Turing machines, cellular automata, membrane, DNA
+  and quantum computing); the series goes back to the mid 1990s
+- CORE C (ICORE2026)
+- Held every two to four years (2015 Famagusta, 2018 Fontainebleau, 2022 Debrecen, 2024 Nice, 2026 Trier); the 2026 edition
+  is the 11th
+- 2026 edition co-located with CiE (Computability in Europe)
+- Non-anonymous submissions up to 15 pages in LNCS format plus optional appendix
+- Two submission rounds in 2026
+- Small event; the Springer volumes since 2015 hold 9 to 12 papers
+editions:
+- year: 2026
+  start: 2026-07-27
+  end: 2026-07-29
+  location: Trier, Germany (with CiE 2026)
+  url: https://mcu-2026.uni-trier.de
+  deadlines:
+  - kind: submission
+    date: 2026-05-10
+    tz: AoE
+    label: First round
+  - kind: notification
+    date: 2026-06-15
+    label: First round
+  - kind: submission
+    date: 2026-05-31
+    tz: AoE
+    label: Second round
+  - kind: notification
+    date: 2026-06-29
+    label: Second round
+  - kind: camera_ready
+    date: 2026-08-15
+    label: Final version for the post-proceedings
+sources:
+- https://mcu-2026.uni-trier.de
+- https://easychair.org/cfp/MCU-2026
+- https://link.springer.com/conference/mcu
+- https://portal.core.edu.au/conf-ranks/?search=MCU&by=all&source=ICORE2026
+unverified:
+- Date and place of the next edition not announced
+last_verified: 2026-12-23

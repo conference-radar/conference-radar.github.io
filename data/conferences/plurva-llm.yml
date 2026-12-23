@@ -1,0 +1,65 @@
+id: plurva-llm
+name: PlurVA-LLM
+full_name: Workshop on Pluralistic Value Alignment of LLMs
+type: workshop
+tier: minor
+areas: [nlp, ai]
+region: asia-pacific
+language: english
+organizer: Workshop organizers from Tianjin University, University of Lisbon, Macau University of Science and Technology, UC Riverside, CUHK-Shenzhen and SUTD; co-located with AACL-IJCNLP
+organizer_country: [china, singapore, europe, usa]
+proceedings: ACL Anthology
+archival: true
+rank:
+  core: Unranked
+acceptance_rate: 55.56% (2026, 20/36)
+typical:
+  deadline_months: [8]
+  conference_months: [11]
+links:
+  website: https://plurvallm2026.github.io/
+notes:
+- Workshop on aligning language models with diverse human values across cultures, with a shared task covering China, Indonesia and Sri Lanka
+- First edition was a one-day hybrid workshop with AACL-IJCNLP 2026
+- Archival papers (8 pages long, 4 pages short) appear in the ACL Anthology; non-archival tracks take extended abstracts and already published work
+- Double-anonymous review; also accepts commitments of papers reviewed in ACL Rolling Review
+- Not the same as the Pluralistic Alignment workshop held with NeurIPS and ICML
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition, with AACL-IJCNLP 2026
+  start: 2026-11-10
+  end: 2026-11-10
+  location: Hengqin, China (hybrid, with AACL-IJCNLP 2026)
+  url: https://plurvallm2026.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-08-31
+    time: "23:59"
+    tz: AoE
+    label: Direct submission (extended)
+  - kind: other
+    date: 2026-10-10
+    time: "23:59"
+    tz: AoE
+    label: ARR commitment
+  - kind: notification
+    date: 2026-09-25
+    time: "23:59"
+    tz: AoE
+    label: Direct submission
+  - kind: camera_ready
+    date: 2026-10-07
+    time: "23:59"
+    tz: AoE
+    label: Direct submission
+sources:
+- https://plurvallm2026.github.io/
+- https://plurvallm2026.github.io/code/cfp.html
+- https://plurvallm2026.github.io/code/organizers.html
+- https://aclanthology.org/volumes/2026.plurvallm-1/
+- https://2026.aaclnet.org/program/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=PlurVA&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Only one edition so far, so it is not known whether the workshop will repeat every year

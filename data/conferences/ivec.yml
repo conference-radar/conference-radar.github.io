@@ -1,0 +1,69 @@
+id: ivec
+name: IVEC
+full_name: International Vacuum Electronics Conference
+type: conference
+tier: minor
+areas: [communications]
+region: worldwide
+language: english
+frequency: annual
+organizer: IEEE Electron Devices Society (2027 edition by VEDAS and MTRDC, India, with IEEE EDS technical co-sponsorship)
+organizer_country: [international]
+proceedings: IEEE Xplore (extended abstracts)
+archival: true
+rank:
+  core: Unranked
+fee: 1,050 USD regular, 250 USD students (2027, international, conference only; 10% off for IEEE members)
+typical:
+  deadline_months: [12, 1]
+  conference_months: [3, 4]
+links:
+  website: https://ieeeivec.org/
+notes:
+- Conference on vacuum electronic devices, high-power microwave and terahertz sources, cathodes and accelerator components, held since 2000
+- In the US every second year (Monterey 2022, 2024, 2026), otherwise alternating between Europe and Asia (Chengdu 2023, Rotterdam 2025, Bengaluru 2027)
+- Submissions are extended abstracts; accepted authors send a revised IEEE-compliant abstract
+- Mini-courses on the first day, main conference on the following three days
+- EE devices venue outside the usual CS rankings, not listed in ICORE2026
+editions:
+- year: 2026
+  label: 27th edition
+  start: 2026-04-20
+  end: 2026-04-23
+  location: Monterey, USA
+  url: https://ieeeivec.org/
+  deadlines:
+  - kind: submission
+    date: 2026-01-15
+    label: Abstracts
+  - kind: notification
+    date: 2026-02-09
+  - kind: camera_ready
+    date: 2026-02-20
+    label: Revised IEEE-compliant abstract
+- year: 2027
+  label: 28th edition
+  start: 2027-03-15
+  end: 2027-03-18
+  location: Bengaluru, India
+  url: https://ivec2027.org.in/
+  deadlines:
+  - kind: submission
+    date: 2026-12-10
+    label: Abstracts (extended from 2026-11-30)
+  - kind: notification
+    date: 2026-12-28
+  - kind: camera_ready
+    date: 2027-01-14
+    label: IEEE-compliant abstract
+sources:
+- https://ivec2027.org.in/
+- https://ieeeivec.org/
+- https://ieeeivec.org/call-for-paper.html
+- https://ieeeivec.org/abstract-submission.html
+- https://ieeeivec.org/history.html
+- https://portal.core.edu.au/conf-ranks/?search=IVEC&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 site does not name IEEE Xplore; the series site says accepted abstracts are published there
+- Deadline times and time zones not stated

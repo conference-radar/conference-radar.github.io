@@ -1,0 +1,57 @@
+id: 4dh
+name: 4DH
+full_name: Workshop on 4D Humans
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: worldwide
+language: english
+organizer: University of Trento, at IEEE ICIP
+organizer_country: [europe]
+proceedings: IEEE Xplore (ICIP satellite workshop proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5]
+  conference_months: [9]
+links:
+  website: https://mmlab-cv.github.io/4dh-workshop/
+notes:
+- Half-day satellite workshop of IEEE ICIP on reconstructing 3D human models over time from images and video; the 1st edition was in 2026
+- Original papers of up to 5 pages plus 1 page of references, double-blind review without a rebuttal phase
+- Original papers go to the ICIP satellite workshop proceedings in IEEE Xplore
+- Already published work can be shown as a poster (2-page abstract) and is not in the proceedings
+- The 2026 program had one keynote, one invited talk and four paper talks
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition
+  start: 2026-09-13
+  end: 2026-09-13
+  location: Tampere, Finland (with IEEE ICIP 2026)
+  url: https://mmlab-cv.github.io/4dh-workshop/
+  deadlines:
+  - kind: submission
+    date: 2026-05-20
+    tz: AoE
+    label: Extended from 2026-05-13 (ICIP satellite workshops)
+  - kind: notification
+    date: 2026-06-26
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-07-08
+    tz: AoE
+  - kind: other
+    date: 2026-07-16
+    tz: AoE
+    label: Author registration deadline
+sources:
+- https://mmlab-cv.github.io/4dh-workshop/
+- https://2026.ieeeicip.org/satellite-workshops/
+- https://2026.ieeeicip.org/call-for-satellite-workshops/
+- https://2026.ieeeicip.org/important-dates/
+- https://portal.core.edu.au/conf-ranks/?search=4DH&by=all&source=ICORE2026
+unverified:
+- The workshop page still lists the dates before the extension (May 13, June 10 and July 1); the dates here are the extended ones on the ICIP 2026 page
+last_verified: 2026-12-23

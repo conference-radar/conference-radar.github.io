@@ -1,0 +1,65 @@
+id: sbsr
+name: SBSR
+full_name: Brazilian Symposium on Remote Sensing
+name_local: Simpósio Brasileiro de Sensoriamento Remoto
+type: conference
+tier: domestic
+areas: [vision, data, general]
+region: latin-america
+language: mixed
+frequency: biennial
+organizer: INPE and SELPER Brasil
+organizer_country: [other]
+proceedings: SBSR proceedings (Galoá Proceedings, with ISBN)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [11]
+  conference_months: [4]
+links:
+  website: https://www.sbsr.com.br/sbsr-2027
+notes:
+- Brazilian national symposium on remote sensing, geoinformatics and their applications
+- Run with the national space research institute INPE and the remote sensing society SELPER Brasil
+- Full papers of up to 4 pages; templates in Portuguese and English
+- Papers are reviewed by an independent technical-scientific committee and given as talks or posters
+- Large event -> 1025 papers in the 2025 proceedings
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: XXI SBSR
+  start: 2025-04-13
+  end: 2025-04-16
+  location: Salvador, Brazil
+  url: https://proceedings.science/cfp/sbsr-2025
+  deadlines:
+  - kind: submission
+    date: 2024-11-04
+    label: Extended
+  - kind: notification
+    date: 2025-01-09
+- year: 2027
+  label: XXII SBSR
+  start: 2027-04-25
+  end: 2027-04-28
+  location: Fortaleza, Brazil
+  url: https://www.sbsr.com.br/sbsr-2027
+  deadlines:
+  - kind: submission
+    date: 2026-11-06
+    label: Extended
+  - kind: notification
+    date: 2026-12-12
+sources:
+- https://www.sbsr.com.br/sbsr-2027
+- https://proceedings.science/cfp/sbsr-2027
+- https://proceedings.science/cfp/sbsr-2025
+- https://proceedings.science/sbsr
+- https://proceedings.science/sbsr-2025
+- https://2023.sbsr.com.br/
+- https://portal.core.edu.au/conf-ranks/?search=SBSR&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadline time zone not stated
+- Archival status judged from the committee review and the published proceedings with ISBN; the site does not say it explicitly

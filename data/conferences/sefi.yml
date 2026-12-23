@@ -1,0 +1,94 @@
+id: sefi
+name: SEFI
+full_name: SEFI Annual Conference (European Society for Engineering Education)
+type: conference
+tier: minor
+areas: [general]
+region: europe
+language: english
+frequency: annual
+organizer: SEFI (European Society for Engineering Education), hosted by a member university
+organizer_country: [europe]
+proceedings: SEFI proceedings (open access, papers with DOIs on Zenodo)
+archival: true
+indexing: [Scopus]
+rank:
+  core: Unranked
+fee: 640 EUR non-member, 540 EUR SEFI member, 340 EUR PhD student (2026, early, full conference fee including VAT)
+typical:
+  deadline_months: [4]
+  conference_months: [9]
+links:
+  website: https://www.sefi.be/activities/events/annual-conference/
+notes:
+- Annual conference of the European Society for Engineering Education; the topic is teaching and learning in engineering, not technical EECS results
+- Tracks include digital tools and AI in education, engineering ethics, curriculum development and mathematics and physics teaching
+- Recent hosts are Lausanne 2024, Tampere 2025 and Prague 2026; Aalborg follows in July 2028
+- Proceedings are published by SEFI with an ISBN; the 2026 volume and papers are on Zenodo
+- Full papers only, abstract-only submissions are rejected; one review round, and the organizers do not expect to extend the deadline
+- Research and practice papers of 6 to 8 pages (2027); at least two reviewers per paper (2026)
+- 2026 had more than 700 participants from over 40 countries
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 54th edition
+  start: 2026-09-07
+  end: 2026-09-10
+  location: Prague, Czech Republic
+  url: https://www.sefi2026.eu/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-04-01
+    time: "23:59"
+    tz: CEST
+    label: Full papers and workshop proposals
+  - kind: notification
+    date: 2026-05-29
+  - kind: camera_ready
+    date: 2026-06-30
+    time: "23:59"
+    tz: CEST
+- year: 2027
+  label: 55th edition
+  start: 2027-09-14
+  end: 2027-09-17
+  location: Sheffield, UK
+  url: https://sefi2027.eu/
+  status: tentative
+  deadlines:
+  - kind: submission
+    date: 2027-04-02
+    time: "23:59"
+    tz: UTC
+    label: All submission types
+  - kind: notification
+    date: 2027-05-28
+  - kind: camera_ready
+    date: 2027-06-18
+    time: "23:59"
+    tz: UTC
+    label: Conditionally accepted papers
+  - kind: camera_ready
+    date: 2027-07-02
+    time: "23:59"
+    tz: UTC
+    label: Unconditionally accepted papers
+- year: 2028
+  start: 2028-07-03
+  end: 2028-07-06
+  location: Aalborg, Denmark
+  url: https://www.sefi.be/activities/events/annual-conference/
+sources:
+- https://sefi2027.eu/
+- https://sefi2027.eu/for-authors.html
+- https://www.sefi2026.eu/
+- https://www.sefi2026.eu/call-for-papers/index.html
+- https://www.sefi2026.eu/registration-and-fees/index.html
+- https://www.sefi.be/activities/events/annual-conference/
+- https://www.sefi.be/proceedings/
+- https://zenodo.org/records/24674441
+- https://portal.core.edu.au/conf-ranks/?search=SEFI&by=all&source=ICORE2026
+unverified:
+- The 2027 site calls its dates indicative and subject to confirmation by the programme committee
+last_verified: 2026-12-23

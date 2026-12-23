@@ -1,0 +1,64 @@
+id: gaiw
+name: GAIW
+full_name: Games, Agents and Incentives Workshop
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Workshop chairs from Tulane University, University of Illinois Chicago, Penn State University, Carleton University and University of Oxford; co-located with AAMAS
+organizer_country: [international]
+proceedings: None (non-archival; accepted papers posted online)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1, 2]
+  conference_months: [5]
+links:
+  website: https://gtep-workshops.github.io/gaiw2027/
+notes:
+- AAMAS workshop on game theory, mechanism design, computational social choice, fair division and incentives in AI
+- Merges the earlier AAMAS workshops CoopMAS, AMEC and EXPLORE; held every year since 2019
+- No formal proceedings, so papers can also be submitted to other major venues
+- Papers up to 8 pages plus references in AAMAS format, with a mandatory structured abstract
+- Aims to select at most one paper per presenting author; reviews are made public after the review period
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-05-26
+  end: 2026-05-26
+  location: Paphos, Cyprus (AAMAS 2026)
+  url: https://gtep-workshops.github.io/gaiw2026/
+  deadlines:
+  - kind: submission
+    date: 2026-02-11
+    tz: AoE
+    label: Extended (previously 2026-02-04)
+  - kind: notification
+    date: 2026-03-20
+  - kind: camera_ready
+    date: 2026-04-17
+- year: 2027
+  location: Hanoi, Vietnam (AAMAS 2027)
+  url: https://gtep-workshops.github.io/gaiw2027/
+  deadlines:
+  - kind: submission
+    date: 2027-01-28
+    tz: AoE
+  - kind: notification
+    date: 2027-03-11
+  - kind: camera_ready
+    date: 2027-04-17
+sources:
+- https://gtep-workshops.github.io/gaiw2027/
+- https://gtep-workshops.github.io/gaiw2027/submission/
+- https://gtep-workshops.github.io/gaiw2027/organization/
+- https://gtep-workshops.github.io/gaiw2026/
+- https://preflib.github.io/gaiw2025/
+- https://warwick.ac.uk/fac/sci/dcs/aamas2027/conference/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=GAIW&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 workshop day is given as May 3 or 4, 2027, not fixed yet

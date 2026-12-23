@@ -1,0 +1,81 @@
+id: fimh
+name: FIMH
+full_name: International Conference on Functional Imaging and Modeling of the Heart
+type: conference
+tier: minor
+areas: [vision, ai]
+region: worldwide
+language: english
+frequency: biennial
+organizer: FIMH community with a local host (King's College London in 2027), endorsed by the MICCAI Society
+organizer_country: [international]
+proceedings: Springer LNCS
+archival: true
+rank:
+  core: Unranked
+acceptance_rate: 85% (2025, 79/93)
+typical:
+  deadline_months: [1, 2]
+  conference_months: [6]
+links:
+  website: https://fimh2027.sciencesconf.org/
+notes:
+- Biennial conference on cardiovascular imaging, image analysis and heart modeling; first held in 2001 (Helsinki), 14th edition in 2027
+- Proceedings in Springer LNCS (LNCS 15672 and 15673 for 2025)
+- "Alternates between Europe and North America: Bordeaux 2019, Stanford 2021, Lyon 2023, Dallas 2025, London 2027"
+- Papers up to 8 pages plus up to 2 pages of references, in LNCS format; submissions must be anonymized
+- One revision round between the first notification and the final decision
+- The best papers are invited to submit extended versions to the journal Medical Image Analysis
+- The first day of the 2027 edition (June 8) is for workshops, tutorials and challenges
+- 2027 is endorsed by the MICCAI Society and Computing in Cardiology (CinC)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-06-01
+  end: 2025-06-05
+  location: Dallas, USA
+  url: https://fimh2025.sciencesconf.org/
+  deadlines:
+  - kind: submission
+    date: 2025-02-04
+    label: Papers (final extension)
+  - kind: other
+    date: 2025-03-17
+    label: Revised papers
+  - kind: notification
+    date: 2025-04-01
+    label: Decision on revised papers
+  - kind: camera_ready
+    date: 2025-04-03
+- year: 2027
+  start: 2027-06-08
+  end: 2027-06-11
+  location: London, UK (King's College London, St Thomas' Hospital campus)
+  url: https://fimh2027.sciencesconf.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-15
+  - kind: notification
+    date: 2027-03-01
+  - kind: other
+    date: 2027-03-15
+    label: Revised papers
+  - kind: notification
+    date: 2027-04-01
+    label: Final decisions
+  - kind: camera_ready
+    date: 2027-04-07
+sources:
+- https://fimh2027.sciencesconf.org/
+- https://fimh2027.sciencesconf.org/page/customizable_page_5?lang=en
+- https://fimh2027.sciencesconf.org/page/customizable_page_8?lang=en
+- https://fimh2025.sciencesconf.org/
+- https://link.springer.com/book/10.1007/978-3-031-94559-5
+- https://link.springer.com/conference/fimh
+- https://link.springer.com/book/10.1007/3-540-45572-8
+- https://portal.core.edu.au/conf-ranks/?search=FIMH&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 call requires the LNCS template and refers to Springer but does not state the proceedings volume
+- Time and time zone of the 2027 deadlines are not stated

@@ -1,0 +1,73 @@
+id: misd
+name: MisD
+full_name: Workshop on Misinformation Detection in the Era of LLMs
+type: workshop
+tier: minor
+areas: [nlp, ai, data]
+region: worldwide
+language: english
+frequency: annual
+organizer: Workshop organizers led by the University of Manchester; co-located with AAAI ICWSM
+organizer_country: [international]
+proceedings: ICWSM Workshop Proceedings (AAAI)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4]
+  conference_months: [5, 6]
+links:
+  website: https://sites.google.com/view/misd-2026
+notes:
+- One-day workshop on detecting fake news, rumors and other misinformation with large language models, and on content moderation
+- Held with ICWSM in both editions so far (Copenhagen 2025, Los Angeles 2026)
+- Accepted papers appear in the ICWSM Workshop Proceedings
+- Double-blind review on OpenReview; AAAI format, long papers up to 8 pages, short papers up to 4, abstract and demo papers up to 2 (references excluded)
+- The 2026 edition had a shared task on reference-free financial misinformation detection
+- Paper deadline was extended by about a week in both editions
+- Not listed in ICORE2026 (ICWSM itself is CORE A)
+editions:
+- year: 2025
+  label: 1st edition, with ICWSM 2025
+  start: 2025-06-23
+  end: 2025-06-23
+  location: Copenhagen, Denmark
+  url: https://sites.google.com/view/misd-2025
+  deadlines:
+  - kind: submission
+    date: 2025-04-08
+    tz: AoE
+    label: Extended from 2025-03-31
+  - kind: notification
+    date: 2025-05-05
+    tz: AoE
+  - kind: camera_ready
+    date: 2025-05-10
+    tz: AoE
+- year: 2026
+  label: 2nd edition, with ICWSM 2026
+  start: 2026-05-26
+  end: 2026-05-26
+  location: Los Angeles, CA, USA
+  url: https://sites.google.com/view/misd-2026
+  deadlines:
+  - kind: submission
+    date: 2026-04-05
+    tz: AoE
+    label: Extended from 2026-03-31
+  - kind: notification
+    date: 2026-04-15
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-04-21
+    tz: AoE
+sources:
+- https://sites.google.com/view/misd-2026
+- https://sites.google.com/view/misd-2026/organizations
+- https://sites.google.com/view/misd-2025
+- https://workshop-proceedings.icwsm.org/index.php?year=2026
+- https://workshop-proceedings.icwsm.org/index.php?year=2025
+- https://portal.core.edu.au/conf-ranks/?search=MisD&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2027 edition not announced yet

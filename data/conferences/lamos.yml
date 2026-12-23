@@ -1,0 +1,54 @@
+id: lamos
+name: LaMoS
+full_name: "Workshop on Language Models in Society: Understanding and Measuring Real-World Impact"
+type: workshop
+tier: minor
+areas: [nlp, ai]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Workshop organizers (Inria Saclay, Trinity College Dublin, UC Berkeley, Complexity Science Hub, ENS Paris, CNRS, ETH Zurich); co-located with COLING
+organizer_country: [europe, usa]
+proceedings: COLING 2027 workshop proceedings (archival option)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [5]
+links:
+  website: https://lamos-workshop.github.io/
+notes:
+- New workshop on the real-world effects of language models on work, education, culture, public opinion and the environment, and on how to measure them
+- First edition with COLING 2027 in Macau (workshop W20 on the COLING list)
+- Long papers up to 8 pages and short papers up to 4 pages in the ACL template
+- Direct submission on OpenReview or commitment of papers already reviewed by ACL Rolling Review
+- Authors choose archival publication in the workshop proceedings or non-archival presentation
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: 1st edition, with COLING 2027
+  start: 2027-05-13
+  end: 2027-05-14
+  location: Macau, China (co-located with COLING 2027)
+  url: https://lamos-workshop.github.io/
+  status: tentative
+  deadlines:
+  - kind: submission
+    date: 2027-01-15
+    time: "23:59"
+    tz: AoE
+    label: Direct submission
+  - kind: camera_ready
+    date: 2027-03-05
+    label: Archival papers
+sources:
+- https://lamos-workshop.github.io/
+- https://2027.coling-iccl.org/program/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=LaMoS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The workshop takes place on May 13 or May 14, 2027; the exact day is not announced yet
+- ARR commitment deadline and notification date are not announced
+- The publisher of the workshop proceedings is not named on the workshop page
+- Not known whether there will be further editions

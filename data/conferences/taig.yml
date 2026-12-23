@@ -1,0 +1,65 @@
+id: taig
+name: TAIG
+full_name: International Workshop on Technologies for AI Governance
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Lingnan University with HKUST, the University of Tokyo and the University of Alberta (2026)
+organizer_country: [china, japan, canada]
+proceedings: Springer LNCS (edited volume after the workshop, announced for 2026)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [9]
+  conference_months: [10, 11]
+links:
+  website: https://www.ln.edu.hk/sds/news-and-events-v0/sds_news_and_event_2026_TAIG
+notes:
+- Two-day workshop on how technology can support AI governance, with keynotes, panels and paper presentations
+- Submission is an extended abstract of at most two pages; authors are invited to submit full papers after the workshop
+- Both the extended abstracts and the full papers are peer-reviewed
+- The 2025 edition was part of ECAI 2025 in Bologna, co-hosted with the University of Bologna
+- The first edition in 2024 was called International Workshop on Risk and Governance of Generative Artificial Intelligence
+- Not the same as the ICML workshop on Technical AI Governance, which uses a similar short name
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-10-25
+  end: 2025-10-26
+  location: Bologna, Italy (with ECAI 2025)
+  url: https://www.ln.edu.hk/sds/news-and-events-v0/sds_news_and_event_2025_TAIG
+- year: 2026
+  start: 2026-11-27
+  end: 2026-11-28
+  location: Hong Kong and online
+  url: https://www.ln.edu.hk/sds/news-and-events-v0/sds_news_and_event_2026_TAIG
+  deadlines:
+  - kind: submission
+    date: 2026-09-15
+    label: Extended abstracts
+  - kind: notification
+    date: 2026-10-15
+  - kind: other
+    date: 2026-12-31
+    label: Full papers after the workshop (invited authors)
+  - kind: notification
+    date: 2027-01-31
+    label: Full-paper reviews
+  - kind: camera_ready
+    date: 2027-02-28
+    label: Full papers
+sources:
+- https://www.ln.edu.hk/sds/news-and-events-v0/sds_news_and_event_2026_TAIG
+- https://easychair.org/cfp/taig2026
+- https://www.ln.edu.hk/sds/news-and-events-v0/sds_news_and_event_2025_TAIG
+- https://www.ln.edu.hk/sds/news-and-events-v0/2024-international-workshop-on-risk-and-governance-of-gai
+- https://portal.core.edu.au/conf-ranks/?search=TAIG&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The Springer LNCS volume for 2026 is announced but not yet published
+- No published proceedings were found for the 2024 and 2025 editions
+- The page states no time zone for the deadlines

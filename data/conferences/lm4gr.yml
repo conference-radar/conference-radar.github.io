@@ -1,0 +1,55 @@
+id: lm4gr
+name: LM4GR
+full_name: International Workshop on Language Models for Goal Recognition
+type: workshop
+tier: minor
+areas: [ai, nlp]
+region: worldwide
+language: english
+organizer: Organizers from King's College London and University of Aberdeen, at AAMAS
+organizer_country: [europe]
+proceedings: None (papers public on the workshop website)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2]
+  conference_months: [5]
+links:
+  website: https://lm4gr.github.io/
+notes:
+- New one-day AAMAS workshop on recognising the goals of agents with language models, planning and learning methods; 1st edition in 2027
+- Currently non-archival; accepted papers are made public on the workshop website, and an archival track is planned but not yet defined
+- Short papers 4 pages, long papers 8 pages, both plus references, in the AAMAS 2027 format
+- Double-blind review on OpenReview
+- In person only, no remote presentations; needs a separate AAMAS workshop registration
+- Also plans a goal recognition benchmark challenge
+- Not listed in CORE ICORE2026
+editions:
+- year: 2027
+  label: 1st LM4GR, with AAMAS 2027 (one day, May 3 or 4)
+  start: 2027-05-03
+  end: 2027-05-04
+  location: Hanoi, Vietnam (AAMAS 2027)
+  url: https://lm4gr.github.io/
+  status: tentative
+  deadlines:
+  - kind: submission
+    date: 2027-02-08
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-03-01
+  - kind: camera_ready
+    date: 2027-03-15
+    time: "23:59"
+    tz: AoE
+sources:
+- https://lm4gr.github.io/
+- https://lm4gr.github.io/call-for-papers.html
+- https://warwick.ac.uk/fac/sci/dcs/aamas2027/conference/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=LM4GR&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Exact workshop day (May 3 or 4, 2027) still to be confirmed by the organizers
+- Details of the archival track not announced

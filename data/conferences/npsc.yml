@@ -1,0 +1,55 @@
+id: npsc
+name: NPSC
+full_name: National Power Systems Conference
+type: conference
+tier: minor
+areas: [general]
+region: south-asia
+language: english
+frequency: biennial
+organizer: NPSC steering committee; hosted by a different Indian institute each time (2026 by IIT Patna with ERLDC, Grid Controller of India)
+organizer_country: [india]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [8]
+  conference_months: [12]
+links:
+  website: https://www.ee.iitb.ac.in/~npsc/
+notes:
+- Long-running Indian conference on power engineering, held since 1981 and now every two years
+- Covers power system operation and protection, power electronics, renewables, electricity markets, smart grid data analytics and cyber security, and electric mobility
+- Recent proceedings (2014 to 2024) are in IEEE Xplore; presented 2026 papers will be submitted there
+- Papers up to 6 pages including references in IEEE format; single-blind with at least 3 reviews and a possible revision round
+- 20% of the presented 2026 papers can go to further review for IEEE Transactions on Industry Applications or the Industry Applications Magazine
+- Hosts include IIT Delhi (2022), IIT Indore (2024) and IIT Patna (2026)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 24th NPSC
+  start: 2026-12-12
+  end: 2026-12-14
+  location: IIT Patna, Bihar, India
+  url: https://npsc2026.in/
+  deadlines:
+  - kind: submission
+    date: 2026-08-07
+    label: Full papers
+  - kind: notification
+    date: 2026-09-28
+  - kind: camera_ready
+    date: 2026-11-05
+sources:
+- https://npsc2026.in/
+- https://npsc2026.in/paper/
+- https://npsc2026.in/npsc-2026-schedule/
+- https://www.ee.iitb.ac.in/~npsc/
+- https://www.ee.iitb.ac.in/~npsc/history.html
+- https://www.ee.iitb.ac.in/~npsc/proceedings.html
+- https://portal.core.edu.au/conf-ranks/?search=NPSC&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Time zone of the deadlines not stated
+- Host and dates of the 25th edition (2028) not announced

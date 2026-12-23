@@ -1,0 +1,51 @@
+id: ask-ipdps
+name: ASK
+full_name: Workshop on Agentic Methods for Sparse and Irregular HPC Kernels
+type: workshop
+tier: minor
+areas: [systems, ai, software]
+region: worldwide
+language: english
+organizer: IEEE IPDPS workshop; organizers from Oak Ridge National Laboratory and Texas A&M University
+organizer_country: [usa]
+proceedings: IEEE Xplore (IPDPS Workshops)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [6]
+links:
+  website: https://ypsoh.github.io/ask-ipdps-2027/
+notes:
+- Half-day workshop held with IEEE IPDPS, listed among the IPDPS 2027 workshops
+- Covers LLM agents that write, tune and verify high-performance computing kernels, mainly sparse and irregular ones
+- Full papers up to 10 pages and short papers up to 4 pages, references excluded, IEEE format; single-anonymous with at least three reviews
+- Accepted papers go into the IPDPS Workshops proceedings, submitted to IEEE Xplore
+- Accepted short papers are also shown at the IPDPS cross-workshop poster session
+- Negative results and failure analyses are explicitly in scope
+- Not related to the Korean KIPS symposium that is also called ASK
+- Not listed in CORE ICORE2026
+editions:
+- year: 2027
+  start: 2027-06-02
+  end: 2027-06-02
+  location: Bellevue (Seattle area), USA (with IPDPS 2027)
+  url: https://ypsoh.github.io/ask-ipdps-2027/
+  deadlines:
+  - kind: submission
+    date: 2027-01-29
+    time: "23:59"
+    tz: AoE
+    label: Full and short papers
+  - kind: notification
+    date: 2027-02-22
+  - kind: camera_ready
+    date: 2027-03-06
+sources:
+- https://ypsoh.github.io/ask-ipdps-2027/
+- https://www.ipdps.org/ipdps2027/2027-workshops.html
+- https://portal.core.edu.au/conf-ranks/?search=ASK&by=all&source=ICORE2026
+unverified:
+- No earlier edition is mentioned on the workshop site, so it is not known whether it will repeat every year
+last_verified: 2026-12-23

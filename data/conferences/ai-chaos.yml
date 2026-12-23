@@ -1,0 +1,77 @@
+id: ai-chaos
+name: AI CHAOS!
+full_name: Workshop on the Challenges for Human Oversight of AI Systems
+type: workshop
+tier: minor
+areas: [ai, general]
+region: worldwide
+language: english
+frequency: irregular
+organizer: AI CHAOS! workshop organizers (University of Luebeck, University of Zurich, University of Freiburg, University of Minnesota, TU Delft); co-located with HCI conferences
+organizer_country: [europe, usa]
+proceedings: CEUR-WS (IUI edition; the HCOMP 2026 edition was non-archival)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1, 7]
+  conference_months: [7, 9]
+links:
+  website: https://sites.google.com/view/aichaos
+notes:
+- Workshop series on human oversight of AI systems that grew out of Dagstuhl Seminar 25272 (2025)
+- Several editions per year with different host conferences (IUI, CHI and HCOMP in 2026)
+- IUI 2026 papers are in the joint IUI workshop proceedings, CEUR-WS Vol-4266
+- "IUI edition: papers up to 5 pages in CEUR format, single-blind review"
+- "HCOMP edition: research papers of 4 to 6 pages and position papers of 2 to 4 pages, light peer review, non-archival"
+- CHI editions (16 April 2026, and a 5th workshop planned for CHI 2027) collect answers through an online form instead of papers
+- A call for IUI 2027 was posted, but the workshop is not on the IUI 2027 accepted workshops list (checked 2026-12-23)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition, at IUI 2026
+  start: 2026-07-13
+  end: 2026-07-13
+  location: Limassol, Cyprus (with ACM IUI 2026)
+  url: https://sites.google.com/view/aichaos/iui-2026/call-for-participation
+  deadlines:
+  - kind: submission
+    date: 2026-01-16
+    tz: AoE
+    label: Papers (extended)
+  - kind: notification
+    date: 2026-02-02
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-02-14
+    tz: AoE
+- year: 2026
+  label: 3rd edition, at HCOMP 2026
+  start: 2026-09-27
+  end: 2026-09-27
+  location: Alexandria, Virginia, USA (with HCOMP 2026)
+  url: https://sites.google.com/view/aichaos/hcomp-2026/call-for-participation
+  deadlines:
+  - kind: submission
+    date: 2026-07-31
+    tz: AoE
+    label: Papers (non-archival)
+  - kind: notification
+    date: 2026-08-07
+    tz: AoE
+sources:
+- https://sites.google.com/view/aichaos
+- https://sites.google.com/view/aichaos/iui-2026/call-for-participation
+- https://sites.google.com/view/aichaos/hcomp-2026/call-for-participation
+- https://sites.google.com/view/aichaos/chi-2026/call-for-participation
+- https://sites.google.com/view/aichaos/chi-2027/overview
+- https://sites.google.com/view/aichaos/iui-2027/call-for-participation
+- https://iui.acm.org/2026/workshops/
+- https://iui.acm.org/2026/wp-content/uploads/2026/07/Overview-and-workshops-program-IUI-2026-1.pdf
+- https://iui.acm.org/2027/program/accepted-workshops/
+- https://hcomp.acm.org/2026/
+- https://ceur-ws.org/Vol-4266/
+- https://portal.core.edu.au/conf-ranks/?search=CHAOS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- CHI 2027 workshop date not announced yet

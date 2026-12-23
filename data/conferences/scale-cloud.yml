@@ -1,0 +1,53 @@
+id: scale-cloud
+name: SCALE Cloud
+full_name: Workshop on Scalable Computing with AI-driven Learning and Elasticity for Cloud
+type: workshop
+tier: minor
+areas: [systems, ai]
+region: worldwide
+language: english
+organizer: Workshop chairs (NIT Warangal, University of Texas at Tyler, Lawrence Berkeley National Laboratory); co-located with IEEE CCGrid
+organizer_country: [india, usa]
+proceedings: IEEE Xplore (CCGrid 2027 workshop proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2]
+  conference_months: [5]
+links:
+  website: https://sites.google.com/view/scalecloud/
+notes:
+- Workshop at IEEE CCGrid on AI-driven cloud resource management, scheduling, autoscaling and workload forecasting
+- Full papers up to 8 pages and short papers up to 4 pages in IEEE format, submitted through Microsoft CMT
+- At least two reviewers per paper
+- Accepted papers are submitted for possible inclusion in IEEE Xplore, subject to its quality requirements
+- One author must register for CCGrid and present in person
+- Not the same as the SCALE Challenge, a contest at CCGrid
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: With CCGrid 2027
+  start: 2027-05-24
+  end: 2027-05-24
+  location: Dallas-Fort Worth, Texas, USA (with IEEE CCGrid 2027)
+  url: https://sites.google.com/view/scalecloud/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-02-15
+  - kind: notification
+    date: 2027-03-08
+  - kind: camera_ready
+    date: 2027-03-16
+sources:
+- https://sites.google.com/view/scalecloud/
+- https://sites.google.com/view/scalecloud/call-for-papers
+- https://sites.google.com/view/scalecloud/submission-guidelines
+- https://sites.google.com/view/scalecloud/organizing-team
+- https://hpcclab.org/ccgrid-2027-workshops-and-tutorials/
+- https://hpcclab.org/ccgrid-2027-workshop-manuscript-preparation/
+- https://portal.core.edu.au/conf-ranks/?search=SCALE+Cloud&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No earlier edition found; region set to worldwide because it follows CCGrid, which rotates

@@ -1,0 +1,66 @@
+id: itc-india
+name: ITC India
+full_name: IEEE International Test Conference India
+type: conference
+tier: minor
+areas: [systems, general]
+region: south-asia
+language: english
+frequency: annual
+organizer: IEEE ITC India organizing committee
+organizer_country: [india]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2, 3]
+  conference_months: [7]
+links:
+  website: https://itctestweekindia.org/
+notes:
+- Indian counterpart of the IEEE International Test Conference (ITC), run as a separate series
+- Topics are VLSI test, design for test, diagnosis, reliability, yield and hardware security
+- Papers are 4 to 6 pages in IEEE format with double-blind review; posters are 1 to 6 pages
+- Accepted and presented papers are submitted for inclusion in IEEE Xplore
+- Strong industry presence, with tutorials, industry sessions and exhibits next to the paper tracks
+- A fellowship program gives financial aid to students and researchers
+- Not listed separately in ICORE2026 (the A rank there is for the main ITC)
+editions:
+- year: 2026
+  label: 10th ITC India
+  start: 2026-07-19
+  end: 2026-07-21
+  location: Radisson Blu, Bengaluru, India
+  url: https://itctestweekindia.org/archives/itc_2026/index.html
+  deadlines:
+  - kind: submission
+    date: 2026-03-31
+  - kind: notification
+    date: 2026-05-24
+  - kind: camera_ready
+    date: 2026-05-31
+- year: 2027
+  label: 11th ITC India
+  start: 2027-07-18
+  end: 2027-07-20
+  location: Radisson Blu, Bengaluru, India
+  url: https://itctestweekindia.org/
+  deadlines:
+  - kind: submission
+    date: 2027-02-14
+  - kind: notification
+    date: 2027-05-03
+  - kind: camera_ready
+    date: 2027-06-06
+sources:
+- https://itctestweekindia.org/
+- https://itctestweekindia.org/cfp
+- https://itctestweekindia.org/committee
+- https://itctestweekindia.org/archives/itc_2026/index.html
+- https://itctestweekindia.org/archives/itc_2026/cfp/
+- https://portal.core.edu.au/conf-ranks/?search=ITC&by=all&source=ICORE2026
+unverified:
+- Deadline time and time zone not stated
+- CCF 2026 list not checked directly (ccf.org.cn blocks automated access); no CCF rank recorded
+last_verified: 2026-12-23

@@ -1,0 +1,62 @@
+id: auv
+name: IEEE OES AUV
+full_name: IEEE OES Autonomous Underwater Vehicles Symposium
+type: conference
+tier: minor
+areas: [systems, ai, communications]
+region: worldwide
+language: english
+frequency: biennial
+organizer: IEEE Oceanic Engineering Society (OES); University of Southampton in 2026
+organizer_country: [international]
+proceedings: IEEE Xplore (standard track); IEEE Journal of Oceanic Engineering special issue (journal track)
+archival: true
+rank:
+  core: Unranked
+fee: '550 GBP non-IEEE, 495 GBP IEEE member, 220 GBP student (2026, regular)'
+typical:
+  deadline_months: [2]
+  conference_months: [9]
+links:
+  website: https://www.auv2026-southampton.com/
+notes:
+- Symposium of the IEEE Oceanic Engineering Society held every two years
+- Earlier editions were in Tokyo (2016), St. John's (2020), Singapore (2022) and Boston (2024)
+- "Scope: autonomous underwater vehicles, surface vessels, underwater gliders and floats, mostly field robotics and data from real deployments"
+- Standard track -> abstract first, then a final paper of up to 6 pages under IEEE copyright
+- Journal track -> papers go directly to an IEEE Journal of Oceanic Engineering special issue about a year before the symposium (closed 2025-08-25 for 2026)
+- Single-track and in person only; papers that are not presented are left out of the proceedings
+- Not listed in ICORE2026 or the CCF list
+editions:
+- year: 2024
+  start: 2024-09-18
+  end: 2024-09-20
+  location: Boston, USA
+- year: 2026
+  label: AUV2026
+  start: 2026-09-01
+  end: 2026-09-03
+  location: Southampton, UK
+  url: https://www.auv2026-southampton.com/
+  deadlines:
+  - kind: abstract
+    date: 2026-02-08
+    label: Standard track abstracts (extended from 2026-02-01)
+  - kind: notification
+    date: 2026-03-01
+  - kind: camera_ready
+    date: 2026-07-06
+    label: Final paper (extended from 2026-07-01)
+sources:
+- https://www.auv2026-southampton.com/
+- https://www.auv2026-southampton.com/standardtrack/
+- https://www.auv2026-southampton.com/journaltrack/
+- https://www.auv2026-southampton.com/technicalprogramme/
+- https://www.auv2026-southampton.com/registration/
+- https://ieeeoes.org/event/auv-symposium/
+- https://api.crossref.org/works?query.container-title=Autonomous+Underwater+Vehicles+Symposium&filter=type:proceedings-article,from-pub-date:2014
+- https://portal.core.edu.au/conf-ranks/?search=AUV&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2026 site says IEEE conference proceedings without naming IEEE Xplore; the 2014 to 2024 editions are IEEE proceedings with DOIs
+- Dates and venues of earlier editions come from the IEEE proceedings records (Crossref)

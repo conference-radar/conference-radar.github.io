@@ -1,0 +1,73 @@
+id: geoinfo
+name: GEOINFO
+full_name: Brazilian Symposium on Geoinformatics
+name_local: Simpósio Brasileiro de Geoinformática
+type: conference
+tier: minor
+areas: [data, ai]
+region: latin-america
+language: mixed
+frequency: irregular
+organizer: INPE with partner universities (UNESP and IFPA in 2026)
+organizer_country: [other]
+proceedings: GEOINFO proceedings series (INPE Digital Library)
+archival: true
+indexing: [Scopus, DBLP]
+rank:
+  core: Unranked
+typical:
+  deadline_months: [11]
+  conference_months: [12]
+links:
+  website: https://geoinfobr.github.io/
+  dblp: https://dblp.org/db/conf/geoinfo/index.html
+notes:
+- Brazilian symposium on geographic information science, spatial databases, geospatial AI and remote sensing, held since 1999
+- The month changes; the 2025 edition was in May and the 2026 edition in December, both at INPE in São José dos Campos
+- Full papers up to 12 pages in English; short papers up to 6 pages in English (preferred) or Portuguese
+- Also takes dataset papers and tool papers of up to 6 pages
+- Papers are in INPE's digital library, DBLP and Scopus
+- Authors of selected papers are invited to extend them for Revista Brasileira de Cartografia, Remote Sensing or Geomatics
+- Not listed in ICORE2026
+fee: 300 BRL professional, 170 BRL postgraduate student, 120 BRL undergraduate student (2026)
+editions:
+- year: 2025
+  label: 25th edition
+  start: 2025-05-19
+  end: 2025-05-21
+  location: São José dos Campos, Brazil
+  url: https://geoinfobr.github.io/previous_geoinfo/2025/index.html
+  deadlines:
+  - kind: submission
+    date: 2025-03-30
+  - kind: notification
+    date: 2025-04-27
+  - kind: camera_ready
+    date: 2025-05-04
+- year: 2026
+  label: 26th edition
+  start: 2026-12-07
+  end: 2026-12-09
+  location: São José dos Campos, Brazil
+  url: https://geoinfobr.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-11-02
+    label: Extended from Oct 18
+  - kind: notification
+    date: 2026-11-25
+sources:
+- https://geoinfobr.github.io/
+- https://geoinfobr.github.io/call_for_papers.html
+- https://geoinfobr.github.io/submission.html
+- https://geoinfobr.github.io/venue.html
+- https://geoinfobr.github.io/organization.html
+- https://geoinfobr.github.io/collection.html
+- https://geoinfobr.github.io/registration.html
+- https://geoinfobr.github.io/previous_geoinfo/2025/index.html
+- https://geoinfobr.github.io/previous_geoinfo/2025/collection/index.html
+- https://portal.core.edu.au/conf-ranks/?search=GEOINFO&by=all&source=ICORE2026
+unverified:
+- The next edition is not announced yet (the site says information is coming soon)
+- Deadline time zone not stated on the official pages
+last_verified: 2026-12-23

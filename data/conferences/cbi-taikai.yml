@@ -1,0 +1,71 @@
+id: cbi-taikai
+name: CBI Annual Meeting
+full_name: Chem-Bio Informatics Society Annual Meeting
+name_local: 情報計算化学生物学会（CBI学会）大会
+type: conference
+tier: domestic
+areas: [ai, data]
+region: japan
+language: mixed
+frequency: annual
+organizer: Chem-Bio Informatics Society (CBI)
+organizer_country: [japan]
+proceedings: CBI Society website (abstracts only)
+archival: false
+rank:
+  core: Unranked
+fee: 22,000 JPY non-member, 13,000 JPY member, 5,000 JPY student non-member, 2,000 JPY student member (2026, early)
+typical:
+  deadline_months: [8]
+  conference_months: [10]
+links:
+  website: https://cbi-society.org/
+notes:
+- Annual meeting on computational chemistry, bioinformatics, data science and AI drug discovery
+- Submission is a text-only abstract of 1200 to 3000 characters in English; no full papers
+- Slides and posters are in English, talks may be given in Japanese or English
+- The program committee decides whether an abstract is an oral or a poster
+- Abstract and proceedings PDFs are free on the society website; non-archival, since only abstracts are published
+- Held at Tower Hall Funabori in Tokyo in late October (2025, 2026 and 2027)
+- Not the same event as IEEE CBI (Conference on Business Informatics)
+editions:
+- year: 2025
+  start: 2025-10-27
+  end: 2025-10-30
+  location: Tokyo, Japan (Tower Hall Funabori)
+  url: https://cbi-society.org/taikai/taikai25/index.html
+  deadlines:
+  - kind: submission
+    date: 2025-08-19
+    time: "17:00"
+    tz: JST
+    label: Abstracts (extended from 2025-08-08)
+- year: 2026
+  start: 2026-10-26
+  end: 2026-10-29
+  location: Tokyo, Japan (Tower Hall Funabori)
+  url: https://cbi-society.org/taikai/taikai26/index.html
+  deadlines:
+  - kind: submission
+    date: 2026-08-18
+    time: "17:00"
+    tz: JST
+    label: Abstracts (extended from 2026-08-07)
+- year: 2027
+  start: 2027-10-25
+  end: 2027-10-28
+  location: Tokyo, Japan (Tower Hall Funabori)
+  url: https://cbi-society.org/
+sources:
+- https://cbi-society.org/
+- https://cbi-society.org/taikai/taikai26/index.html
+- https://cbi-society.org/taikai/taikai26/abstracts.html
+- https://cbi-society.org/taikai/taikai26/abstracts_e.html
+- https://cbi-society.org/taikai/taikai26/registration.html
+- https://cbi-society.org/taikai/taikai25/index.html
+- https://cbi-society.org/taikai/taikai25/abstracts.html
+- https://portal.core.edu.au/conf-ranks/?search=CBI&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- CBI2027 abstract deadline not announced yet
+- The site does not describe peer review for regular abstracts; it states there is none for promotion posters

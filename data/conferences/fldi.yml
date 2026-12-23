@@ -1,0 +1,78 @@
+id: fldi
+name: FLDI
+full_name: International Conference on Federated Learning and Distributed Intelligence
+type: conference
+tier: minor
+areas: [ai, systems]
+region: worldwide
+language: english
+organizer: Emerging Technologies Network (emergingtechnet.org), with general chairs from Texas A&M University-San Antonio
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1, 10]
+  conference_months: [3, 11]
+links:
+  website: https://emergingtechnet.org/FLDI2027/index.php
+notes:
+- Federated and decentralized learning, edge intelligence, privacy and security of federated learning, and applications
+- Hosted on the same site as FMEC, IOTSMS, SNAMS and FICN
+- New series; the first edition was a symposium co-located with FLLM 2026 in Barcelona, the second is a stand-alone conference four months later
+- Accepted, registered and presented papers are submitted to IEEE Xplore, subject to IEEE scope and quality requirements
+- Full papers up to 8 pages in the IEEE conference template, two extra pages for a fee; blind review
+- Papers can be presented on site or remotely; papers that are not presented are left out of the proceedings
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition, with FLLM 2026
+  start: 2026-11-17
+  end: 2026-11-20
+  location: Barcelona, Spain
+  url: https://fllm-conference.org/2026/Workshops/FLDI2026/
+  deadlines:
+  - kind: submission
+    date: 2026-10-25
+    label: Final
+  - kind: notification
+    date: 2026-10-30
+  - kind: camera_ready
+    date: 2026-11-05
+- year: 2027
+  start: 2027-03-15
+  end: 2027-03-18
+  location: San Antonio, Texas, USA
+  url: https://emergingtechnet.org/FLDI2027/index.php
+  deadlines:
+  - kind: submission
+    date: 2027-01-10
+    label: Full papers
+  - kind: notification
+    date: 2027-02-01
+    label: Full papers
+  - kind: camera_ready
+    date: 2027-02-15
+    label: Full papers
+  - kind: submission
+    date: 2027-01-15
+    label: Workshop papers
+  - kind: camera_ready
+    date: 2027-02-28
+    label: Workshop papers
+sources:
+- https://emergingtechnet.org/FLDI2027/index.php
+- https://emergingtechnet.org/FLDI2027/calls.php
+- https://emergingtechnet.org/FLDI2027/authors.php
+- https://emergingtechnet.org/FLDI2027/committee.php
+- https://emergingtechnet.org/FLDI2027/venue.php
+- https://fllm-conference.org/2026/Workshops/FLDI2026/
+- https://portal.core.edu.au/conf-ranks/?search=FLDI&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 page prints the workshop paper notification as February 15, 2026, an apparent typo, so it is left out
+- The 2027 venue page still shows hotel booking dates from May 2026
+- The IEEE Xplore statement on the 2027 pages still names FLDI 2026
+- IEEE technical co-sponsorship for 2027 not confirmed
+- Deadline time zone not stated

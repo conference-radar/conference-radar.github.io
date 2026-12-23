@@ -1,0 +1,70 @@
+id: cifma
+name: CIFMA
+full_name: "International Workshop on Cognition: Interdisciplinary Foundations, Models and Applications"
+type: workshop
+tier: minor
+areas: [ai, software]
+region: europe
+language: english
+frequency: annual
+organizer: CIFMA program chairs, co-located with SEFM
+organizer_country: [europe]
+proceedings: Springer LNCS (post-proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [9]
+  conference_months: [11]
+links:
+  website: https://cifma.github.io/
+notes:
+- Co-located with SEFM (Software Engineering and Formal Methods) every year
+- Covers cognitive science, cognitive robotics, logic, and formal methods for modelling cognition
+- Accepted regular and short papers appear in a Springer LNCS volume after the workshop
+- Regular papers 12 to 15 pages, short papers 6 to 8 pages; presentation-only abstracts are not in the post-proceedings
+- Recent hosts are Berlin (2022), Eindhoven (2023), Aveiro (2024), Toledo (2025) and Malta (2026)
+- The deadline was extended in both 2025 and 2026
+- Not listed in ICORE2026 and not on the CCF list
+editions:
+- year: 2025
+  label: 7th CIFMA
+  start: 2025-11-11
+  end: 2025-11-11
+  location: Toledo, Spain
+  url: https://cifma.github.io/workshop-2025.html
+  deadlines:
+  - kind: submission
+    date: 2025-09-15
+    tz: AoE
+    label: Extended from 2025-09-03
+  - kind: notification
+    date: 2025-10-15
+- year: 2026
+  label: 8th CIFMA
+  start: 2026-11-24
+  end: 2026-11-24
+  location: Malta
+  url: https://cifma.github.io/
+  deadlines:
+  - kind: abstract
+    date: 2026-09-15
+    label: Extended from 2026-09-08
+  - kind: submission
+    date: 2026-09-20
+    label: Extended from 2026-09-13
+  - kind: notification
+    date: 2026-10-16
+  - kind: camera_ready
+    date: 2026-12-15
+    label: LNCS post-proceedings version
+sources:
+- https://cifma.github.io/
+- https://cifma.github.io/cifma.html
+- https://cifma.github.io/cifma-2026-CfP.txt
+- https://cifma.github.io/workshop-2025.html
+- https://portal.core.edu.au/conf-ranks/?search=CIFMA&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Time zone of the 2026 deadlines not stated
+- Whether the 2025 post-proceedings volume has been published

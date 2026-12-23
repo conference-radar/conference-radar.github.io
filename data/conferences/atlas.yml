@@ -1,0 +1,65 @@
+id: atlas
+name: ATLAS
+full_name: International Workshop on Agents, Things and Lightweight AI for Sustainability
+type: workshop
+tier: minor
+areas: [ai, data, networking]
+region: europe
+language: english
+frequency: annual
+organizer: Workshop organizers from LIRIS / Lyon 1 University, Orange, Eurecom and Fraunhofer IIS
+organizer_country: [europe]
+proceedings: ACM DL (The Web Conference Companion Proceedings); Springer CCIS in 2026
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1, 4]
+  conference_months: [5, 6]
+links:
+  website: https://atlas.liris.cnrs.fr/
+notes:
+- Workshop on frugal, resource-aware agents and the Web of Things, with topics such as edge learning, constrained devices and LLM-based agents
+- First edition at ICWE 2026 in Lyon, held jointly with the BECS workshop, papers in a Springer CCIS volume
+- Second edition is a full-day workshop at The Web Conference 2027 in Dublin
+- Long papers up to 8 pages, short papers and posters up to 4 pages, plus references, ACM two-column format; an AI statement is mandatory
+- 2027 submissions go through OpenReview
+- Not listed in CORE ICORE2026
+editions:
+- year: 2026
+  start: 2026-06-09
+  end: 2026-06-09
+  location: Lyon, France (with ICWE 2026)
+  url: https://atlas.liris.cnrs.fr/ATLAS-2026.html
+  deadlines:
+  - kind: submission
+    date: 2026-04-23
+    label: Extended from March 29
+  - kind: notification
+    date: 2026-05-07
+  - kind: camera_ready
+    date: 2026-06-30
+- year: 2027
+  start: 2027-05-11
+  end: 2027-05-11
+  location: Dublin, Ireland (with The Web Conference 2027)
+  url: https://atlas.liris.cnrs.fr/
+  deadlines:
+  - kind: submission
+    date: 2027-01-04
+    tz: AoE
+    label: Papers and posters
+  - kind: notification
+    date: 2027-02-01
+  - kind: camera_ready
+    date: 2027-02-16
+sources:
+- https://atlas.liris.cnrs.fr/
+- https://atlas.liris.cnrs.fr/ATLAS-2026.html
+- https://www2027.thewebconf.org/workshops/
+- https://www2027.thewebconf.org/call-for-workshops/
+- https://portal.core.edu.au/conf-ranks/?search=ATLAS&by=all&source=ICORE2026
+unverified:
+- The workshop page does not name the 2027 proceedings; the conference call for workshops says accepted workshop papers can be included in the Companion Proceedings of the Web Conference 2027
+- The AoE time zone of the 2027 deadline is taken from the workshops page of the conference
+last_verified: 2026-12-23

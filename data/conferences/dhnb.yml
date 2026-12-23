@@ -1,0 +1,71 @@
+id: dhnb
+name: DHNB
+full_name: Digital Humanities in the Nordic and Baltic Countries Conference
+type: conference
+tier: minor
+areas: [general, data, nlp]
+region: europe
+language: english
+frequency: annual
+organizer: Digital Humanities in the Nordic and Baltic Countries (DHNB) association; Humlab, Umeå University in 2027
+organizer_country: [europe]
+proceedings: DHNB Publications (University of Oslo open journals)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [10]
+  conference_months: [3]
+links:
+  website: https://dhnb.eu/conferences/
+notes:
+- Digital humanities conference of the Nordic and Baltic region, held since 2016 (as DHN until 2020)
+- Computational methods for text, cultural heritage and social data; the 2027 theme is Human(ities) in the Loop
+- Full-text papers are peer reviewed (single-blind) and published open access in DHNB Publications
+- Abstract submissions go only to a book of abstracts, with a separate call for post-proceedings after the conference
+- Long papers 8 to 16 pages and short papers 4 to 8 pages, without references
+- Not ranked in ICORE2026
+editions:
+- year: 2026
+  start: 2026-03-09
+  end: 2026-03-13
+  location: Aarhus, Denmark
+  url: https://dhnb.eu/conferences/dhnb2026/
+  deadlines:
+  - kind: submission
+    date: 2025-10-29
+    label: Extended
+  - kind: notification
+    date: 2025-12-18
+  - kind: camera_ready
+    date: 2026-02-15
+    label: Revised full papers and abstracts
+  - kind: other
+    date: 2026-05-15
+    label: Post-proceedings papers
+- year: 2027
+  start: 2027-03-01
+  end: 2027-03-05
+  location: Umeå, Sweden
+  url: https://dhnb.eu/conferences/dhnb2027/
+  deadlines:
+  - kind: submission
+    date: 2026-10-30
+    label: Extended
+  - kind: notification
+    date: 2026-12-18
+  - kind: camera_ready
+    date: 2027-02-11
+    label: Revised full papers and abstracts
+  - kind: other
+    date: 2027-05-14
+    label: Post-proceedings papers
+sources:
+- https://dhnb.eu/conferences/dhnb2027/
+- https://dhnb.eu/conferences/dhnb2027/call-for-papers-dhnb-2027/
+- https://dhnb.eu/conferences/dhnb2026/
+- https://dhnb.eu/conferences/
+- https://dhnb.eu/publications/
+- https://journals.uio.no/dhnbpub
+- https://portal.core.edu.au/conf-ranks/?search=DHNB&by=all&source=ICORE2026
+last_verified: 2026-12-23

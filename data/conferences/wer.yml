@@ -1,0 +1,72 @@
+id: wer
+name: WER
+full_name: Workshop on Requirements Engineering
+name_local: Workshop em Engenharia de Requisitos
+type: workshop
+tier: minor
+areas: [software]
+region: latin-america
+language: mixed
+frequency: annual
+organizer: WER steering committee (Ibero-American requirements engineering community)
+organizer_country: [other]
+proceedings: WERpapers open access repository (ISSN 2675-0066)
+archival: true
+indexing: [DBLP]
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3, 4]
+  conference_months: [8]
+links:
+  website: https://organizacaower.github.io/wer2027/en/index.html
+  dblp: https://dblp.org/db/conf/wer/index.html
+notes:
+- Workshop of the Ibero-American requirements engineering community, held every year since 1998; 30th edition in 2027
+- Open access proceedings with ISBN in the WERpapers repository, publisher Even3, indexed in DBLP
+- Papers in Portuguese, Spanish or English with an English abstract, LNCS format, submitted via EasyChair
+- Research, journal first, master's and doctoral, tutorial, tools, industry and student poster tracks
+- Alternates among Latin American countries, Canada, Spain and Portugal; in Brazil or Argentina from 2017 to 2027
+- The 2026 edition was held together with the Argentine informatics conference JAIIO
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  start: 2027-08-16
+  end: 2027-08-20
+  location: Recife, Brazil (Escola Politécnica, Universidade de Pernambuco)
+  url: https://organizacaower.github.io/wer2027/en/index.html
+- year: 2026
+  start: 2026-08-11
+  end: 2026-08-13
+  location: La Plata, Argentina (UTN Facultad Regional La Plata)
+  url: https://organizacaower.github.io/WER2026/en/index.html
+  deadlines:
+  - kind: abstract
+    date: 2026-03-09
+    label: Research track
+  - kind: submission
+    date: 2026-03-16
+    label: Research track
+  - kind: submission
+    date: 2026-04-06
+    label: Master's and doctoral track
+  - kind: submission
+    date: 2026-04-13
+    label: Tutorial, tools, industry and journal first tracks
+  - kind: notification
+    date: 2026-05-11
+    label: All tracks except student posters
+  - kind: camera_ready
+    date: 2026-05-30
+    label: All tracks except student posters
+sources:
+- https://organizacaower.github.io/wer2027/en/index.html
+- https://organizacaower.github.io/WER2026/en/index.html
+- https://redunci.info.unlp.edu.ar/wp-content/uploads/2025/12/WER-2026-CFP.pdf
+- https://werpapers.dimap.ufrn.br/
+- https://werpapers.dimap.ufrn.br/proceedings/WER2026/wer2026.html
+- https://portal.core.edu.au/conf-ranks/?search=WER&by=all&source=ICORE2026
+unverified:
+- WER 2026 deadlines are from the CFP PDF of December 2025; later extensions were not checked
+- Deadlines of WER 2027 (not announced yet)
+last_verified: 2026-12-23

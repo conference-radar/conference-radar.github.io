@@ -1,0 +1,58 @@
+id: micad
+name: MICAD
+full_name: International Conference on Medical Imaging and Computer-Aided Diagnosis
+type: conference
+tier: minor
+areas: [vision, ai]
+region: europe
+language: english
+frequency: annual
+organizer: MICAD organizing committee (chairs from the University of Manchester and the University of Granada in 2026)
+proceedings: Springer LNEE
+archival: true
+fee: 550 USD (2026, regular), 500 USD for students
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7, 8, 9]
+  conference_months: [10, 11]
+links:
+  website: https://www.micad.org/
+notes:
+- Medical image analysis and computer-aided diagnosis; 7th edition in 2026
+- Proceedings in Springer Lecture Notes in Electrical Engineering (LNEE); the 2025 edition is volume 1520
+- The conference site describes the 2026 edition as a MICCAI-endorsed event
+- Not the MICCAI conference
+- Single-blind review; authors are notified about two weeks after submission
+- Hybrid (online via Zoom and onsite)
+- Held in the UK (Leicester 2022, Cambridge 2023, Manchester 2024, London 2025, Edinburgh 2026); virtual in 2021
+- Submissions are taken in several rounds (2026 had a second round and a final round)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 7th edition
+  start: 2026-10-22
+  end: 2026-10-24
+  location: Edinburgh, UK
+  url: https://www.micad.org/
+  deadlines:
+  - kind: submission
+    date: 2026-08-25
+    tz: AoE
+    label: Second round
+  - kind: submission
+    date: 2026-09-15
+    tz: AoE
+    label: Final round
+sources:
+- https://www.micad.org/
+- https://www.micad.org/news.html
+- https://www.micad.org/committee.html
+- https://www.micad.org/cfp.html
+- https://www.micad.org/publication.html
+- https://link.springer.com/book/10.1007/978-981-95-7425-4
+- https://www.meta-conference.cc/index/index/detail/id/93.html
+- https://portal.core.edu.au/conf-ranks/?search=MICAD&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The site names no society or institution as organizer, so the organizer country is left out

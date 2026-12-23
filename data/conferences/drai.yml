@@ -1,0 +1,65 @@
+id: drai
+name: DRAI
+full_name: Data Readiness for AI Workshop
+type: workshop
+tier: minor
+areas: [data, ai, systems]
+region: north-america
+language: english
+organizer: IEEE IPDPS workshop; organizers from Lawrence Berkeley National Laboratory, Oak Ridge National Laboratory and The Ohio State University
+organizer_country: [usa]
+proceedings: IEEE Xplore (IPDPS Workshops)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [6]
+links:
+  website: https://sites.google.com/lbl.gov/ipdps-27-drai-workshop
+notes:
+- Half-day workshop on preparing scientific data for AI on HPC and distributed systems
+- Second edition in 2027 with IEEE IPDPS; the first was held with ICPP 2025 in San Diego
+- Papers up to 6 pages in IEEE two-column format, references included
+- Double-anonymous review with at least three reviews per paper (the 2025 edition was single-blind)
+- Accepted papers go into the IPDPS 2027 workshop proceedings, submitted to IEEE Xplore
+- In person only, authors are expected to present on site
+- Not listed in CORE ICORE2026
+editions:
+- year: 2025
+  start: 2025-09-08
+  end: 2025-09-08
+  location: San Diego, USA (with ICPP 2025)
+  url: https://sites.google.com/lbl.gov/drai
+  deadlines:
+  - kind: submission
+    date: 2025-06-30
+    label: Extended from 2025-06-15
+  - kind: notification
+    date: 2025-07-23
+  - kind: camera_ready
+    date: 2025-07-28
+- year: 2027
+  start: 2027-06-02
+  end: 2027-06-02
+  location: Bellevue (Seattle area), USA (with IPDPS 2027)
+  url: https://sites.google.com/lbl.gov/ipdps-27-drai-workshop
+  deadlines:
+  - kind: submission
+    date: 2027-01-22
+  - kind: notification
+    date: 2027-02-26
+  - kind: camera_ready
+    date: 2027-03-06
+sources:
+- https://sites.google.com/lbl.gov/ipdps-27-drai-workshop
+- https://sites.google.com/lbl.gov/ipdps-27-drai-workshop/call-for-papers
+- https://sites.google.com/lbl.gov/ipdps-27-drai-workshop/organization
+- https://www.ipdps.org/ipdps2027/2027-workshops.html
+- https://sites.google.com/lbl.gov/drai
+- https://sites.google.com/lbl.gov/drai/call-for-papers
+- https://portal.core.edu.au/conf-ranks/?search=DRAI&by=all&source=ICORE2026
+unverified:
+- No time zone is stated for the 2027 deadlines
+- No 2026 edition was found, so it is not known whether the workshop will repeat every year
+last_verified: 2026-12-23

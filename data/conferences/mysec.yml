@@ -1,0 +1,48 @@
+id: mysec
+name: MySEC
+full_name: Malaysian Software Engineering Conference
+type: conference
+tier: minor
+areas: [software]
+region: southeast-asia
+language: english
+frequency: irregular
+organizer: Universiti Teknikal Malaysia Melaka (UTeM, 2026 host) with the Malaysian Software Engineering Interest Group (MySEIG)
+organizer_country: [malaysia]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [9]
+  conference_months: [11]
+links:
+  website: https://ftmk.utem.edu.my/mysec2026/
+notes:
+- Malaysian software engineering conference; first edition in 2005, 11th in Kuching in 2018, 12th in Melaka in 2026
+- Host university changes each edition
+- Technical co-sponsorship by the IEEE Computer Society Malaysia Chapter
+- Accepted and presented papers are submitted for inclusion in IEEE Xplore, subject to IEEE quality review
+- Double-blind review; submission via EDAS
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 12th edition
+  start: 2026-11-11
+  end: 2026-11-12
+  location: Melaka, Malaysia
+  url: https://ftmk.utem.edu.my/mysec2026/
+  deadlines:
+  - kind: submission
+    date: 2026-09-20
+    label: Extended from 2026-08-31 and 2026-09-15
+  - kind: notification
+    date: 2026-10-04
+  - kind: camera_ready
+    date: 2026-10-25
+sources:
+- https://ftmk.utem.edu.my/mysec2026/
+- https://portal.core.edu.au/conf-ranks/?search=MySEC&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- IEEE Xplore publication of the 2026 papers is planned but not confirmed

@@ -1,0 +1,56 @@
+id: erad-sp
+name: ERAD-SP
+full_name: Escola Regional de Alto Desempenho de São Paulo (Regional School of High Performance Computing of São Paulo)
+type: conference
+tier: domestic
+areas: [systems]
+region: latin-america
+language: mixed
+frequency: annual
+organizer: SBC (Brazilian Computer Society) and CRAD-SP (Regional Commission on High Performance Computing of São Paulo)
+organizer_country: [other]
+proceedings: SBC OpenLib (SOL)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6]
+  conference_months: [9]
+links:
+  website: https://erad-sp.github.io/2026/
+notes:
+- Regional high performance computing school of the Brazilian Computer Society (SBC) for the state of São Paulo; 17th edition in 2026
+- Two paper tracks, one for graduate students and one for undergraduate research; mostly a student venue
+- Extended abstracts up to 4 pages in the SBC format; oral or poster presentation
+- Single-blind peer review; 24 papers in the 2026 proceedings
+- Proceedings published in SBC OpenLib (SOL)
+- Program also has invited talks, short courses and a parallel programming contest
+- Regional counterpart of SSCAD, the national SBC symposium on high performance computing
+editions:
+- year: 2026
+  start: 2026-09-02
+  end: 2026-09-04
+  location: São Paulo, Brazil (EACH-USP)
+  url: https://erad-sp.github.io/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-06-21
+    time: "23:59"
+    tz: UTC-3
+    label: Extended from 2026-06-12
+  - kind: notification
+    date: 2026-07-08
+  - kind: camera_ready
+    date: 2026-08-14
+    time: "23:59"
+    tz: UTC-3
+sources:
+- https://erad-sp.github.io/2026/
+- https://erad-sp.github.io/2026/chamada_de_trabalhos
+- https://sol.sbc.org.br/index.php/eradsp
+- https://sol.sbc.org.br/index.php/eradsp/issue/archive
+- https://portal.core.edu.au/conf-ranks/?search=ERAD&by=all&source=ICORE2026
+unverified:
+- ERAD-SP 2027 dates and location not found
+- The month varies; the 2024 and 2025 proceedings are dated May and the 2026 edition was first planned for May
+last_verified: 2026-12-23

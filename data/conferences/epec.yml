@@ -1,0 +1,79 @@
+id: epec
+name: IEEE EPEC
+full_name: IEEE Electrical Power and Energy Conference
+type: conference
+tier: minor
+areas: [general]
+region: north-america
+language: english
+frequency: annual
+organizer: IEEE Canada
+organizer_country: [canada]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4, 5, 6]
+  conference_months: [10]
+links:
+  website: https://epec2027.ieeecanada.org/
+notes:
+- Annual power and energy conference of IEEE Canada, which also runs CCECE
+- Rotates between Canadian cities (Waterloo 2025, Banff 2026, Montréal 2027)
+- Topics cover power system analysis, stability, microgrids, renewables, storage, electric vehicles and grid cybersecurity; the 2026 theme is data-driven technologies for the grid
+- In 2026, regular papers of 5 pages (up to 2 more for a charge) with double-blind review and 3-page lightning papers reviewed by the program chairs
+- Accepted papers go to IEEE Xplore; one author must register and present
+- Student and industrial posters had separate deadlines in 2025 and 2026
+- Selected 2027 papers can be extended for IEEE JESTIE (up to 10%) or IEEE IAS journals (up to 20%)
+- Not the same venue as IEEE PECon, held in Malaysia
+editions:
+- year: 2025
+  start: 2025-10-15
+  end: 2025-10-17
+  location: Waterloo, Ontario, Canada
+  url: https://epec2025.ieee.ca/
+  deadlines:
+  - kind: submission
+    date: 2025-05-12
+  - kind: notification
+    date: 2025-07-25
+- year: 2026
+  start: 2026-10-25
+  end: 2026-10-27
+  location: Banff, Alberta, Canada
+  url: https://attend.ieee.org/epec-2026/
+  deadlines:
+  - kind: submission
+    date: 2026-06-19
+  - kind: notification
+    date: 2026-08-12
+  - kind: camera_ready
+    date: 2026-09-11
+  - kind: other
+    date: 2026-09-18
+    label: Student and industrial posters
+- year: 2027
+  start: 2027-10-07
+  end: 2027-10-09
+  location: Montréal, Québec, Canada (École de technologie supérieure)
+  url: https://epec2027.ieeecanada.org/
+  deadlines:
+  - kind: submission
+    date: 2027-04-30
+  - kind: notification
+    date: 2027-07-15
+  - kind: camera_ready
+    date: 2027-08-15
+sources:
+- https://epec2027.ieeecanada.org/
+- https://epec2027.ieeecanada.org/call-for-papers/
+- https://attend.ieee.org/epec-2026/
+- https://attend.ieee.org/epec-2026/authors/
+- https://epec2025.ieee.ca/
+- https://ieee.ca/en/conferences/
+- https://portal.core.edu.au/conf-ranks/?search=EPEC&by=all&source=ICORE2026
+unverified:
+- 2027 paper length limits and review procedure (the call page says they will be posted later)
+- Acceptance rate
+last_verified: 2026-12-23

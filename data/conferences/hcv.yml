@@ -1,0 +1,91 @@
+id: hcv
+name: HCV
+full_name: Workshop on Human-inspired Computer Vision
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Italian Institute of Technology, University of Modena and Reggio Emilia, Nanyang Technological University, University of Virginia; at ECCV or ICCV
+organizer_country: [europe, singapore, usa]
+proceedings: ECCV / ICCV Workshops proceedings (CVF Open Access and IEEE Xplore for ICCV 2025)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [9, 10]
+links:
+  website: https://sites.google.com/view/hcvworkshop2026
+notes:
+- Half-day workshop linking computer vision with neuroscience, psychology and cognitive science
+- 3rd edition in 2026, after ECCV 2024 in Milan and ICCV 2025 in Honolulu
+- Archival track with anonymized papers of up to 8 pages in the host conference format
+- Non-archival track with extended abstracts of up to 4 pages and a light review; its deadline is later
+- Accepted 2026 papers are invited to submit an extended version to a special issue of IJCV
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 2nd edition
+  start: 2025-10-20
+  end: 2025-10-20
+  location: Honolulu, USA (ICCV 2025)
+  url: https://sites.google.com/view/hcvworkshop2025
+  deadlines:
+  - kind: submission
+    date: 2025-07-02
+    time: "23:59"
+    tz: AoE
+    label: Regular papers (archival, extended)
+  - kind: notification
+    date: 2025-07-10
+    label: Regular papers
+  - kind: camera_ready
+    date: 2025-08-18
+    label: Regular papers
+  - kind: submission
+    date: 2025-09-12
+    time: "23:59"
+    tz: AoE
+    label: Extended abstracts (non-archival, extended)
+- year: 2026
+  label: 3rd edition
+  start: 2026-09-08
+  end: 2026-09-08
+  location: Malmo, Sweden (ECCV 2026)
+  url: https://sites.google.com/view/hcvworkshop2026
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-07-10
+    time: "23:59"
+    tz: AoE
+    label: Regular papers (archival, extended from June 26)
+  - kind: notification
+    date: 2026-08-07
+    label: Regular papers
+  - kind: camera_ready
+    date: 2026-08-12
+    label: Regular papers
+  - kind: submission
+    date: 2026-08-14
+    time: "23:59"
+    tz: AoE
+    label: Extended abstracts (non-archival)
+  - kind: notification
+    date: 2026-08-21
+    label: Extended abstracts
+sources:
+- https://sites.google.com/view/hcvworkshop2026
+- https://sites.google.com/view/hcvworkshop2026/important-dates
+- https://sites.google.com/view/hcvworkshop2026/paper-submission
+- https://sites.google.com/view/hcvworkshop2025/important-dates
+- https://sites.google.com/view/hcvworkshop2025/paper-submission
+- https://sites.google.com/view/hcvworkshop2024
+- https://openaccess.thecvf.com/ICCV2025_workshops/HCV
+- https://eccv.ecva.net/Conferences/2026/Workshops
+- https://portal.core.edu.au/conf-ranks/?search=HCV&by=all&source=ICORE2026
+unverified:
+- 2027 edition not yet announced
+last_verified: 2026-12-23

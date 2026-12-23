@@ -1,0 +1,63 @@
+id: hdi
+name: HDI
+full_name: Fachtagung Hochschuldidaktik Informatik (HDI)
+type: conference
+tier: domestic
+areas: [general]
+region: europe
+language: mixed
+frequency: irregular
+organizer: Gesellschaft für Informatik (GI)
+organizer_country: [europe]
+proceedings: Commentarii informaticae didacticae (Universitätsverlag Potsdam) for selected revised papers; online pre-proceedings for all papers
+archival: true
+rank:
+  core: Unranked
+fee: 170 EUR regular, 130 EUR GI member, 70 EUR student (2026, HDI only)
+typical:
+  deadline_months: [6]
+  conference_months: [9]
+links:
+  website: https://delfi-tagung.de/hdi-tagung-2026
+notes:
+- German conference on teaching computer science at universities, held next to the GI conference DELFI
+- Recent editions were in 2021, 2023, 2025 and 2026, so the interval varies
+- All accepted papers appear in the pre-proceedings; a selection is invited for revised versions in the post-proceedings
+- Papers and talks in German or English; German is the main conference language
+- Submissions are anonymous; scientific papers up to 12 pages, practice and work-in-progress papers up to 8 pages, without references
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 11th edition, with DELFI
+  start: 2025-09-10
+  end: 2025-09-11
+  location: TU Bergakademie Freiberg, Freiberg, Germany
+  url: https://delfi-tagung.de/hdi-2025/allgemeines
+- year: 2026
+  label: 12th edition, with DELFI
+  start: 2026-09-14
+  end: 2026-09-15
+  location: University of Potsdam, Potsdam, Germany
+  url: https://delfi-tagung.de/hdi-tagung-2026
+  deadlines:
+  - kind: submission
+    date: 2026-06-22
+    time: "23:59"
+    tz: AoE
+    label: After extension
+  - kind: camera_ready
+    date: 2026-08-25
+    time: "23:59"
+    tz: AoE
+sources:
+- https://delfi-tagung.de/hdi-tagung-2026/cfp-english-version
+- https://delfi-tagung.de/hdi-tagung-2026/termine
+- https://delfi-tagung.de/hdi-tagung-2026/allgemeines
+- https://delfi-tagung.de/hdi-tagung-2026/call-for-papers-und-beitragseinreichung
+- https://delfi-tagung.de/hdi-2025/allgemeines
+- https://shop.verlag.uni-potsdam.de/reihe/commentarii-informaticae-didacticae-cid
+- https://portal.core.edu.au/conf-ranks/?search=HDI&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2026 notification date is July 28 on the English page and July 29 on the German page, so it is left out
+- No 2027 edition was found as of 2026-12-23

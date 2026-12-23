@@ -1,0 +1,65 @@
+id: modelica
+name: Modelica
+full_name: International Modelica & FMI Conference
+type: conference
+tier: minor
+areas: [software, general]
+region: europe
+language: english
+frequency: biennial
+organizer: Modelica Association (non-profit seated in Linköping, Sweden)
+organizer_country: [europe]
+proceedings: Linköping Electronic Conference Proceedings (open access)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4]
+  conference_months: [9]
+links:
+  website: https://modelica.org/events/
+notes:
+- Main conference on the Modelica language, the FMI standard and equation-based modeling and simulation of cyber-physical systems
+- Run by the Modelica Association with a local organizer; the 2027 edition works with the Czech CSKI
+- Proceedings are open access with a DOI per paper; published by Linköping University Press since 2009
+- Full papers of 4 to 10 pages with at least three reviews; reviewers see the author names
+- Industrial user presentations are accepted from a 1 to 2 page abstract and are not part of the peer-reviewed proceedings
+- Recent editions were in Aachen (2023) and Lucerne (2025), and fully remote in 2021
+- Separate American and Asian Modelica conferences are held in the even years
+- Over 400 participants from industry and academia according to the organizers
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 16th edition
+  start: 2025-09-08
+  end: 2025-09-10
+  location: Lucerne, Switzerland
+  url: https://modelica.org/events/modelica2025/
+- year: 2027
+  label: 17th edition
+  start: 2027-09-20
+  end: 2027-09-22
+  location: Prague, Czech Republic
+  url: https://modelica.org/events/modelica2027/
+  deadlines:
+  - kind: submission
+    date: 2027-04-19
+    label: Papers
+  - kind: other
+    date: 2027-06-07
+    label: Industrial user presentations
+  - kind: notification
+    date: 2027-06-19
+  - kind: camera_ready
+    date: 2027-08-08
+sources:
+- https://modelica.org/events/modelica2027/
+- https://modelica.org/events/modelica2025/
+- https://modelica.org/events/
+- https://modelica.org/publications/proceedings/
+- https://modelica.org/imprint/
+- https://portal.core.edu.au/conf-ranks/?search=Modelica&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadline time zone not stated
+- Paper deadline of the 2025 edition not found

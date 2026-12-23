@@ -1,0 +1,77 @@
+id: eiah
+name: EIAH
+full_name: Conference sur les Environnements Informatiques pour l'Apprentissage Humain
+name_local: Conférence sur les Environnements Informatiques pour l'Apprentissage Humain
+type: conference
+tier: domestic
+areas: [ai, general]
+region: europe
+language: mixed
+frequency: biennial
+organizer: ATIEF (Association des Technologies de l'Information pour l'Education et la Formation)
+organizer_country: [europe]
+proceedings: Conference proceedings (actes) PDF on the conference website
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [6]
+links:
+  website: https://eiah2027.sciencesconf.org/
+notes:
+- French-language conference on computer-based learning environments, held every two years under the ATIEF association
+- Mixes computer science with education research; topics include learner modelling, learning analytics, adaptive systems, tutors and AI in education
+- "Categories: long papers (up to 18 pages), short papers (up to 10), posters (up to 4) and demos (up to 8), in a template based on Springer LNCS"
+- Anonymous submissions, three reviewers plus a meta-reviewer, with a rebuttal phase
+- Accepted papers appear in the conference proceedings (actes); the 2025 volume is a PDF on the conference website
+- Authors of the best papers are invited to a special issue of the journal STICEF
+- The 2027 theme is adaptation in learning environments
+- Not listed in CORE ICORE2026
+editions:
+- year: 2025
+  label: 12th edition
+  start: 2025-06-10
+  end: 2025-06-13
+  location: Lille, France
+  url: https://eiah2025.sciencesconf.org/
+  deadlines:
+  - kind: submission
+    date: 2025-01-13
+    time: "23:59"
+    tz: CET
+    label: Extended from 2025-01-06
+  - kind: notification
+    date: 2025-04-25
+  - kind: camera_ready
+    date: 2025-05-12
+- year: 2027
+  label: 13th edition
+  start: 2027-06-08
+  end: 2027-06-11
+  location: La Rochelle, France
+  url: https://eiah2027.sciencesconf.org/
+  deadlines:
+  - kind: submission
+    date: 2027-01-15
+  - kind: other
+    date: 2027-03-08
+    label: Reviews sent to authors
+  - kind: other
+    date: 2027-03-15
+    label: End of rebuttal phase
+  - kind: notification
+    date: 2027-04-12
+sources:
+- https://eiah2027.sciencesconf.org/
+- https://eiah2027.sciencesconf.org/page/dates_importantes_soumission?lang=fr
+- https://eiah2027.sciencesconf.org/page/formats_soumission?lang=fr
+- https://eiah2027.sciencesconf.org/page/appel_a_communications?lang=fr
+- https://eiah2025.sciencesconf.org/
+- https://eiah2025.sciencesconf.org/page/dates_soumission?lang=fr
+- https://www.atief.fr/conferences-eiah
+- https://portal.core.edu.au/conf-ranks/?search=EIAH&by=all&source=ICORE2026
+unverified:
+- No time zone is stated for the 2027 deadlines
+- Whether the 2027 proceedings will be published the same way as in 2025
+last_verified: 2026-12-23

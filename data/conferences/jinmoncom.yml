@@ -1,0 +1,71 @@
+id: jinmoncom
+name: Jinmoncom
+full_name: IPSJ SIG Computers and the Humanities Symposium
+name_local: 人文科学とコンピュータシンポジウム（じんもんこん）
+type: conference
+tier: domestic
+areas: [ai, nlp, data]
+region: japan
+language: mixed
+frequency: annual
+organizer: IPSJ SIG Computers and the Humanities (SIG-CH)
+organizer_country: [japan]
+proceedings: IPSJ Digital Library (Jinmoncom symposium proceedings, じんもんこん論文集)
+archival: true
+rank:
+  core: Unranked
+fee: 10,450 JPY IPSJ member, 11,550 JPY non-member, 3,300 JPY student with proceedings, free for students without proceedings (2026, early)
+typical:
+  deadline_months: [8, 9]
+  conference_months: [12]
+links:
+  website: https://jinmoncom.jp/
+notes:
+- Main yearly symposium of IPSJ SIG-CH on digital humanities, held since 1999, usually in December
+- Topics include digital archives, text and data mining, OCR, large language models, metadata and visualization
+- Acceptance is decided on a 2-page summary paper (single-blind, programme committee); accepted papers are 6 or 8 pages
+- Summary papers can be in Japanese or English
+- Oral, poster and demo presentations, on site only in 2026
+- Student award for papers with a student first author
+- "Recent places: Tohoku University (2024), Kyushu University (2025), Kyoto University (2026)"
+editions:
+- year: 2025
+  start: 2025-12-13
+  end: 2025-12-14
+  location: Kyushu University Ito Campus, Fukuoka, Japan
+  url: https://jinmoncom.jp/sympo2025/
+  deadlines:
+  - kind: submission
+    date: 2025-09-05
+    label: 2-page summary paper
+  - kind: notification
+    date: 2025-10-10
+  - kind: camera_ready
+    date: 2025-11-12
+    time: "23:59"
+    tz: JST
+- year: 2026
+  start: 2026-12-12
+  end: 2026-12-13
+  location: Kyoto University Yoshida Campus, Kyoto, Japan
+  url: https://jinmoncom.jp/sympo2026/index.html
+  deadlines:
+  - kind: submission
+    date: 2026-08-20
+    label: 2-page summary paper
+  - kind: notification
+    date: 2026-10-06
+  - kind: camera_ready
+    date: 2026-10-30
+    time: "23:59"
+    tz: JST
+sources:
+- https://jinmoncom.jp/sympo2026/index.html
+- https://jinmoncom.jp/sympo2026/history.html
+- https://jinmoncom.jp/sympo2025/
+- https://www.ipsj.or.jp/kenkyukai/event/s-ch2026.html
+- https://ipsj.ixsq.nii.ac.jp/records/241545
+- https://portal.core.edu.au/conf-ranks/?search=Jinmoncom&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2026 page does not say where the proceedings are hosted; the 2024 volume is in the IPSJ Digital Library

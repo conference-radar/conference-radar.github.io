@@ -1,0 +1,72 @@
+id: hic-huminfra
+name: HiC (Huminfra)
+full_name: Huminfra Conference
+type: conference
+tier: minor
+areas: [general, nlp, data]
+region: europe
+language: english
+frequency: irregular
+organizer: Huminfra (Swedish national infrastructure for the humanities); Linnaeus University in 2027
+organizer_country: [europe]
+proceedings: NEALT Proceedings Series (post-proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4, 9]
+  conference_months: [1, 8, 11]
+links:
+  website: https://www.huminfra.se/
+notes:
+- Swedish conference on research infrastructure, tools, datasets and methods for digital and experimental humanities
+- Held in Gothenburg in January 2024, Stockholm in November 2025 and Växjö in August 2027
+- Full presentations need a paper of about 3 to 6 pages; short presentations, posters and demos need an abstract of about 300 words
+- Accepted 2027 papers and abstracts are published in DiVA by Linnaeus University Press (with ISBN)
+- Authors of full presentations can submit extended papers for post-proceedings in the NEALT Proceedings Series, with an additional review
+- Peer reviewed, submissions need not be anonymised; EasyChair submission
+- "Fee: free for Huminfra nodes, 700 SEK for others (2027)"
+- Not listed in ICORE2026 (the HIC listed there is a different conference)
+editions:
+- year: 2025
+  start: 2025-11-12
+  end: 2025-11-13
+  location: Stockholm, Sweden
+  url: https://www.huminfra.se/HiC-2025
+  deadlines:
+  - kind: submission
+    date: 2025-09-26
+    time: "23:59"
+    tz: AoE
+    label: Extended
+  - kind: notification
+    date: 2025-10-18
+  - kind: camera_ready
+    date: 2025-10-31
+    time: "23:59"
+    tz: AoE
+- year: 2027
+  start: 2027-08-18
+  end: 2027-08-19
+  location: Växjö, Sweden
+  url: https://huminfra.ungapped.io/Events/f3d87e1c-4a08-427c-bc15-5eccbee32a38
+  deadlines:
+  - kind: submission
+    date: 2027-04-12
+    time: "23:59"
+    tz: CET
+  - kind: notification
+    date: 2027-05-17
+  - kind: other
+    date: 2027-09-13
+    label: Extended papers for post-proceedings
+  - kind: camera_ready
+    date: 2027-11-15
+    label: Post-proceedings
+sources:
+- https://huminfra.ungapped.io/Events/f3d87e1c-4a08-427c-bc15-5eccbee32a38
+- https://www.huminfra.se/HiC-2025
+- https://www.huminfra.se/events
+- https://nealt-org.github.io/proceedings/
+- https://portal.core.edu.au/conf-ranks/?search=HiC&by=all&source=ICORE2026
+last_verified: 2026-12-23

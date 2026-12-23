@@ -1,0 +1,58 @@
+id: sigdsa
+name: SIGDSA Symposium
+full_name: Pre-ICIS SIGDSA Symposium (AIS Special Interest Group on Decision Support and Analytics)
+type: workshop
+tier: minor
+areas: [data, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: AIS SIGDSA; co-located with ICIS
+organizer_country: [international]
+proceedings: AIS eLibrary (AISeL)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [9]
+  conference_months: [12]
+links:
+  website: https://preicis.sigdsa.org/
+notes:
+- Business analytics, data science, AI and decision support systems, mostly from an information systems view
+- Held on the two days before the ICIS conference in the same city
+- Yearly proceedings in the AIS eLibrary since 2016
+- Accepted authors choose to publish the full paper or only a 2 to 3 page extended abstract
+- Double-blind review; completed research papers up to 16 pages including references
+- Research, teaching and prototype, and doctoral tracks
+- Attendance needs its own registration; ICIS registration alone does not include it
+- Best papers can be fast-tracked to journals such as Decision Support Systems
+- Not ranked in ICORE2026
+editions:
+- year: 2026
+  label: With ICIS 2026
+  start: 2026-12-12
+  end: 2026-12-13
+  location: Lisbon, Portugal
+  url: https://preicis.sigdsa.org/
+  deadlines:
+  - kind: submission
+    date: 2026-09-14
+    time: "23:59"
+    tz: EDT
+  - kind: notification
+    date: 2026-10-12
+  - kind: camera_ready
+    date: 2026-11-16
+sources:
+- https://preicis.sigdsa.org/
+- https://preicis.sigdsa.org/Important.html
+- https://preicis.sigdsa.org/Guideline.html
+- https://preicis.sigdsa.org/Research.html
+- https://preicis.sigdsa.org/Awards.html
+- https://preicis.sigdsa.org/Registration.html
+- https://aisel.aisnet.org/sigdsa/
+- https://portal.core.edu.au/conf-ranks/?search=SIGDSA&by=all&source=ICORE2026
+unverified:
+- 2027 edition not announced yet
+last_verified: 2026-12-23

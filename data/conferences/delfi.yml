@@ -1,0 +1,94 @@
+id: delfi
+name: DELFI
+full_name: Fachtagung Bildungstechnologien der Gesellschaft für Informatik (DELFI)
+type: conference
+tier: domestic
+areas: [general, ai]
+region: europe
+language: mixed
+frequency: annual
+organizer: Gesellschaft für Informatik (GI), Fachgruppe Bildungstechnologien
+organizer_country: [europe]
+proceedings: GI Lecture Notes in Informatics (LNI), GI Digital Library
+archival: true
+rank:
+  core: Unranked
+acceptance_rate: 36 to 38% (2026, 27 or 28 of 74)
+typical:
+  deadline_months: [4]
+  conference_months: [9]
+links:
+  website: https://delfi-tagung.de/2027
+notes:
+- German-language conference on educational technology of the German Informatics Society (GI); papers in German or English
+- Proceedings are open in the GI Digital Library (2026 is LNI volume P-382)
+- Double-blind review with at least three reviews per paper (2026)
+- About 140 participants in 2026
+- 2027 is the first edition outside Germany, run by five universities from four countries around Lake Constance
+- Long papers up to 12 pages; short, practice and position papers up to 6 pages, without references
+- Not ranked in ICORE2026
+editions:
+- year: 2026
+  label: 24th edition, with HDI
+  start: 2026-09-15
+  end: 2026-09-17
+  location: Potsdam, Germany
+  url: https://delfi-tagung.de/2026
+  deadlines:
+  - kind: abstract
+    date: 2026-03-29
+    time: "12:00"
+    tz: CEST
+  - kind: submission
+    date: 2026-04-19
+    time: "12:00"
+    tz: CEST
+    label: Long and short papers (after extension)
+  - kind: notification
+    date: 2026-06-01
+  - kind: camera_ready
+    date: 2026-07-12
+    time: "12:00"
+    tz: CEST
+- year: 2027
+  label: 25th edition
+  start: 2027-08-31
+  end: 2027-09-02
+  location: Rorschach, Switzerland (PH St.Gallen)
+  url: https://delfi-tagung.de/2027
+  deadlines:
+  - kind: abstract
+    date: 2027-04-01
+    time: "12:00"
+    tz: CEST
+    label: Long, short, practice and position papers
+  - kind: submission
+    date: 2027-04-07
+    time: "12:00"
+    tz: CEST
+    label: Long, short, practice and position papers
+  - kind: notification
+    date: 2027-05-05
+    label: Long, short, practice and position papers
+  - kind: submission
+    date: 2027-05-19
+    time: "12:00"
+    tz: CEST
+    label: Posters and demos
+  - kind: camera_ready
+    date: 2027-06-30
+    time: "12:00"
+    tz: CEST
+sources:
+- https://delfi-tagung.de/2027
+- https://delfi-tagung.de/2027/termine
+- https://delfi-tagung.de/2027/call-for-papers
+- https://delfi-tagung.de/fileadmin/TG/DELFI/DELFI_2027/DELFI2027_CfP.pdf
+- https://delfi-tagung.de/2026/termine
+- https://delfi-tagung.de/2026/nachlese
+- https://doi.org/10.18420/delfi2026
+- https://portal.core.edu.au/conf-ranks/?search=DELFI&by=all&source=ICORE2026
+unverified:
+- "The 2026 acceptance count: the conference report says 28 of 74, the proceedings page says 27 of 74 (36%)"
+- The 2027 pages announce a digital conference volume and require the LNI template, but do not name the LNI series
+last_verified: 2026-12-23

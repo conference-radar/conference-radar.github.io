@@ -1,0 +1,71 @@
+id: cdmdd
+name: CDMDD
+full_name: Workshop on Computing and Data Science for Materials Discovery and Design
+type: workshop
+tier: minor
+areas: [ai, data, general]
+region: europe
+language: english
+frequency: annual
+organizer: Workshop chairs led by the University of Delaware, with Wilfrid Laurier University, Karlsruhe Institute of Technology,
+  University College London and Brunel University; co-located workshop of ICCS
+organizer_country: [usa, canada, europe]
+proceedings: Springer LNCS (Workshops on Computational Science, with ICCS)
+archival: true
+indexing: [Scopus, EI, CPCI]
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2]
+  conference_months: [6, 7]
+links:
+  website: https://www.eecis.udel.edu/~uschill/cdmdd/
+notes:
+- Thematic workshop of ICCS (International Conference on Computational Science) on AI and simulation for materials design
+- Accepted papers appear in the Springer LNCS volumes "Workshops on Computational Science"
+- Full papers 12 to 15 pages, short papers 6 to 8 pages; an abstract only option is presented but not published in LNCS
+- Topics include inverse design, surrogate models, LLM agents for simulation, active learning and HPC
+- Best papers are invited to a special issue of the Journal of Computational Science
+- The organizers expect to accept about 30% of the papers (2027 call)
+- Follows ICCS (Hamburg 2026, Krakow 2027)
+- Not listed in ICORE2026 (ICCS itself is listed as Multiconference)
+editions:
+- year: 2026
+  start: 2026-06-29
+  end: 2026-07-01
+  location: Hamburg, Germany (with ICCS 2026)
+  url: https://www.iccs-meeting.org/iccs2026/workshops/
+  deadlines:
+  - kind: submission
+    date: 2026-02-20
+    tz: AoE
+    label: ICCS papers (final extension)
+  - kind: notification
+    date: 2026-03-23
+  - kind: camera_ready
+    date: 2026-04-10
+- year: 2027
+  start: 2027-07-12
+  end: 2027-07-14
+  location: AGH University of Krakow, Krakow, Poland (with ICCS 2027)
+  url: https://www.eecis.udel.edu/~uschill/cdmdd/
+  deadlines:
+  - kind: submission
+    date: 2027-02-05
+    tz: AoE
+  - kind: notification
+    date: 2027-04-05
+  - kind: camera_ready
+    date: 2027-04-23
+sources:
+- https://www.eecis.udel.edu/~uschill/cdmdd/
+- https://www.iccs-meeting.org/iccs2027/workshops/
+- https://www.iccs-meeting.org/iccs2027/important-dates/
+- https://www.iccs-meeting.org/iccs2026/workshops/
+- https://www.iccs-meeting.org/iccs2026/important-dates/
+- https://portal.core.edu.au/conf-ranks/?search=CDMDD&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The workshop page gives the paper deadline as February 5, 2027 in one place and February 15, 2027 in another; February 5 is used because
+  the ICCS 2027 site gives it
+- Exact workshop day within ICCS not stated; the ICCS dates are shown

@@ -1,0 +1,68 @@
+id: ecor
+name: ECoR
+full_name: European Conference on Robotics
+type: conference
+tier: minor
+areas: [ai, vision, systems]
+region: europe
+language: english
+organizer: ECoR organizing committee, with chairs from Swansea University, University of Poitiers, Brunel University, University of Rome Tor Vergata and University of Liverpool
+organizer_country: [europe]
+proceedings: Springer LNCS
+archival: true
+rank:
+  core: Unranked
+acceptance_rate: 65% of full papers (2026, 35/54)
+fee: 550 GBP author (2026); 400 GBP student early rate, which cannot cover a paper
+typical:
+  deadline_months: [7, 9]
+  conference_months: [12]
+links:
+  website: https://ecor.cc/
+notes:
+- New robotics conference series; the first edition was held at the University of Oxford in December 2026
+- Full papers of up to 14 pages are published in Springer LNCS (volume 17355, Frontiers in Robotics)
+- Abstracts of up to 5 pages are presented at the conference; good ones are invited to a later edited book by Springer
+- Two submission rounds in 2026, both with extended deadlines
+- Full papers are normally reviewed by three committee members
+- Topics include robot control, mechatronics, localization, motion planning, grasping, vision and multi-robot systems
+- One full author registration covers a paper, with up to two more for 200 GBP each; in-person presentation is expected
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-12-14
+  end: 2026-12-16
+  location: Oxford, UK
+  url: https://ecor.cc/
+  deadlines:
+  - kind: submission
+    date: 2026-07-24
+    label: Round 1 full papers and abstracts (extended)
+  - kind: notification
+    date: 2026-08-17
+    label: Round 1
+  - kind: submission
+    date: 2026-09-11
+    label: Round 2 full papers and abstracts (extended)
+  - kind: notification
+    date: 2026-09-28
+    label: Round 2
+  - kind: camera_ready
+    date: 2026-10-12
+  - kind: other
+    date: 2026-10-26
+    label: Late-breaking abstracts
+sources:
+- https://ecor.cc/
+- https://ecor.cc/dates/
+- https://ecor.cc/call-for-papers/
+- https://ecor.cc/people/
+- https://ecor.cc/registration/
+- https://ecor.cc/2026-proceedings/
+- https://link.springer.com/book/10.1007/978-3-032-46361-6
+- https://portal.core.edu.au/conf-ranks/?search=ECoR&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The site does not say when the next edition will be or whether the series is annual
+- Deadline time zone not stated
+- No society or institution is named as the organizer

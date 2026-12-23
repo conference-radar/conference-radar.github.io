@@ -1,0 +1,71 @@
+id: automlpersys
+name: AutoMLPerSys
+full_name: Workshop on AutoML in Pervasive Sensing Systems
+type: workshop
+tier: minor
+areas: [ai, systems]
+region: worldwide
+language: english
+frequency: annual
+organizer: Organizers from TCS Research, IIT Kharagpur, University of Technology Sydney and The University of Osaka, with IEEE PerCom
+organizer_country: [international]
+proceedings: IEEE Xplore (PerCom Workshops)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [11, 12]
+  conference_months: [3]
+links:
+  website: https://sites.google.com/view/automlpersys2027
+notes:
+- One-day workshop co-located with IEEE PerCom; third edition in 2027 after 2024 and 2026
+- Accepted papers appear in the PerCom workshop proceedings and IEEE Xplore
+- Papers up to 6 pages in IEEE two-column format including references; single-blind review; submission via HotCRP
+- In-person presentation and a full conference registration are required
+- Topics are AutoML, neural architecture search and model compression for wearables, edge and IoT sensing, plus open datasets
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 2nd AutoMLPerSys
+  start: 2026-03-16
+  end: 2026-03-20
+  location: Pisa, Italy (with IEEE PerCom 2026)
+  url: https://sites.google.com/view/automlpersys2026
+  deadlines:
+  - kind: submission
+    date: 2025-12-07
+    time: "23:59"
+    tz: AoE
+    label: Final deadline, extended from 2025-11-17
+  - kind: notification
+    date: 2026-01-15
+  - kind: camera_ready
+    date: 2026-02-02
+- year: 2027
+  label: 3rd AutoMLPerSys
+  start: 2027-03-08
+  end: 2027-03-12
+  location: Goa, India (with IEEE PerCom 2027)
+  url: https://sites.google.com/view/automlpersys2027
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-11-30
+    label: Extended from 2026-11-17
+  - kind: notification
+    date: 2027-01-08
+  - kind: camera_ready
+    date: 2027-01-24
+    tz: AoE
+sources:
+- https://sites.google.com/view/automlpersys2027
+- https://sites.google.com/view/automlpersys2027/call-for-papers
+- https://sites.google.com/view/automlpersys2027/organizers
+- https://sites.google.com/view/automlpersys2026
+- https://sites.google.com/view/automlpersys2026/call-for-papers
+- https://portal.core.edu.au/conf-ranks/?search=AutoMLPerSys&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Exact workshop day in 2026 and 2027 (listed as TBA; the dates shown are those of PerCom)
+- Time zone of the 2027 paper submission deadline (not stated; 2026 used AoE)

@@ -1,0 +1,60 @@
+id: slm4ed
+name: SLM4ED
+full_name: Workshop of Small Language Models for Education
+type: workshop
+tier: minor
+areas: [ai, nlp]
+region: worldwide
+language: english
+organizer: Organizers from Carnegie Mellon University, George Mason University, the University of Michigan and the University of Toronto Mississauga
+organizer_country: [usa, canada]
+proceedings: CEUR-WS (CEUR Workshop Proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4, 5]
+  conference_months: [6]
+links:
+  website: https://slm4ed-workshop.github.io/
+notes:
+- First edition in 2026, a full-day workshop at the Festival of Learning (AIED, EDM and Learning at Scale)
+- Covers small open-weight language models in education (fine-tuning, evaluation, privacy, deployment, feedback and question generation)
+- Proceedings published as CEUR-WS Vol-4296 (8 papers)
+- Papers of 5-7 pages without references, double-blind review, presented as lightning talks or posters
+- Two submission rounds in 2026; papers rejected in the first round could not be resubmitted to the second
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-06-28
+  end: 2026-06-28
+  location: Seoul, Korea (Festival of Learning 2026)
+  url: https://slm4ed-workshop.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-04-23
+    time: "23:59"
+    tz: AoE
+    label: 1st round
+  - kind: notification
+    date: 2026-05-01
+    label: 1st round
+  - kind: submission
+    date: 2026-05-15
+    time: "23:59"
+    tz: AoE
+    label: 2nd round
+  - kind: notification
+    date: 2026-05-29
+    label: 2nd round
+  - kind: camera_ready
+    date: 2026-06-16
+    time: "23:59"
+    tz: AoE
+sources:
+- https://slm4ed-workshop.github.io/
+- https://ceur-ws.org/Vol-4296/
+- https://portal.core.edu.au/conf-ranks/?search=SLM4ED&by=all&source=ICORE2026
+unverified:
+- No second edition announced yet
+last_verified: 2026-12-23

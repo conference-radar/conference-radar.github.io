@@ -1,0 +1,73 @@
+id: ieee-medai
+name: IEEE MedAI
+full_name: IEEE International Conference on Medical Artificial Intelligence
+type: conference
+tier: minor
+areas: [ai]
+region: china
+language: english
+frequency: annual
+organizer: Zhengzhou University and Zhengzhou University of Light Industry (2026 hosts), with a mostly Chinese steering committee
+organizer_country: [china]
+proceedings: IEEE conference proceedings
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [8, 9]
+  conference_months: [11]
+links:
+  website: https://medai2026.zzuli.edu.cn/
+notes:
+- AI for medicine and healthcare, from medical imaging and records to drug design and trustworthy AI
+- 4th edition in 2026; the 2025 edition was held in Wuhan
+- Regular papers of 8 to 12 pages, plus research reports, extended abstracts and posters
+- Authors of short papers may opt out of the proceedings
+- Extended versions of selected papers are recommended to partner journals
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-11-19
+  end: 2025-11-21
+  location: Wuhan, China
+  url: https://medai2025.hust.edu.cn/
+  deadlines:
+  - kind: submission
+    date: 2025-08-15
+    label: Regular papers (extended from 2025-05-31)
+  - kind: notification
+    date: 2025-09-15
+  - kind: camera_ready
+    date: 2025-10-25
+- year: 2026
+  label: 4th edition
+  start: 2026-11-20
+  end: 2026-11-22
+  location: Zhengzhou, China
+  url: https://medai2026.zzuli.edu.cn/
+  deadlines:
+  - kind: submission
+    date: 2026-08-15
+    label: Regular papers (first round) and short contributions
+  - kind: submission
+    date: 2026-09-10
+    label: Regular papers (second round)
+  - kind: notification
+    date: 2026-09-15
+    label: First round
+  - kind: notification
+    date: 2026-09-25
+    label: Second round
+  - kind: camera_ready
+    date: 2026-10-15
+sources:
+- https://medai2026.zzuli.edu.cn/
+- https://medai2026.zzuli.edu.cn/_upload/tpl/0a/2a/2602/template2602/files/2026CFPMedAI26.pdf
+- https://medai2025.hust.edu.cn/
+- https://medai2025.hust.edu.cn/pulish/index3.html
+- https://portal.core.edu.au/conf-ranks/?search=MedAI&by=all&source=ICORE2026
+unverified:
+- 2026 camera-ready date (home page says October 15, the CFP PDF says October 25; used the home page)
+- 2025 end date (proceedings page says November 19 to 21, part of the home page says November 19 to 20)
+- No time or time zone given for the deadlines
+last_verified: 2026-12-23

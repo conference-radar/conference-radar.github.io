@@ -1,0 +1,52 @@
+id: ieee-isr
+name: IEEE ISR
+full_name: IEEE International Conference on Intelligence and Safety for Robotics
+type: conference
+tier: minor
+areas: [ai, systems]
+region: asia-pacific
+language: english
+frequency: irregular
+organizer: IEEE, with a 2026 organizing committee led by AIST (Japan)
+organizer_country: [japan]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [8, 9]
+  conference_months: [12]
+links:
+  website: https://unit.aist.go.jp/ircwb/isrsias2026/
+notes:
+- Conference on intelligent robots and the safety of people who live and work with them
+- The 2026 edition was held jointly with SIAS (Safety of Industrial Automated Systems) as IEEE ISR/SIAS 2026
+- Earlier editions were ISR 2018 in Shenyang and ISR 2021 in Tokoname (near Nagoya), so the interval is not fixed
+- Submission is a 2 to 4 page extended abstract; final papers are 4 to 6 pages with up to two extra pages for a fee (2026)
+- All papers are peer reviewed; accepted papers are submitted to IEEE Xplore subject to its scope and quality requirements
+editions:
+- year: 2026
+  start: 2026-12-02
+  end: 2026-12-04
+  location: Osaka, Japan
+  url: https://unit.aist.go.jp/ircwb/isrsias2026/
+  deadlines:
+  - kind: other
+    date: 2026-07-01
+    label: Special session, workshop and tutorial proposals
+  - kind: submission
+    date: 2026-09-05
+    label: Extended abstracts (extended from 2026-08-28)
+  - kind: notification
+    date: 2026-10-20
+  - kind: camera_ready
+    date: 2026-11-02
+sources:
+- https://unit.aist.go.jp/ircwb/isrsias2026/
+- https://unit.aist.go.jp/ircwb/isrsias2026/docs/ISRSIAS2026_cfp_2st.pdf
+- https://api.crossref.org/works?query.bibliographic=Intelligence+and+Safety+for+Robotics+ISR&rows=100
+- https://portal.core.edu.au/conf-ranks/?search=ISR&by=all&source=ICORE2026
+unverified:
+- No next edition announced yet (checked 2026-12-23)
+- Deadline times and time zones are not stated
+last_verified: 2026-12-23

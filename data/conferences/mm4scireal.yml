@@ -1,0 +1,56 @@
+id: mm4scireal
+name: MM4SciReal
+full_name: Workshop on Multimodal AI for Science and the Real World
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: japan
+language: english
+organizer: Workshop organizers from the University of Osaka, Kyushu University and others, held with ACCV
+organizer_country: [japan]
+proceedings: Springer LNCS (ACCV workshop proceedings), also on CVF Open Access
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [10]
+  conference_months: [12]
+links:
+  website: https://mm4scireal.github.io/
+notes:
+- Workshop on multimodal learning from incomplete, noisy and heterogeneous scientific and real-world observations
+- First edition in 2026, a full-day in-person workshop at ACCV 2026 in Osaka
+- Archival track with double-blind review in the ACCV 2026 paper format, published in the ACCV workshop proceedings
+- Separate non-archival poster track; short papers up to 4 pages, or papers already published elsewhere
+- Supported by two JST ASPIRE projects
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition
+  start: 2026-12-15
+  end: 2026-12-15
+  location: Osaka, Japan (with ACCV 2026)
+  url: https://mm4scireal.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-10-01
+    time: "23:59"
+    tz: AoE
+    label: Archival and non-archival tracks
+  - kind: notification
+    date: 2026-10-21
+  - kind: camera_ready
+    date: 2026-10-24
+    time: "23:59"
+    tz: AoE
+    label: Archival track
+sources:
+- https://mm4scireal.github.io/
+- https://mm4scireal.github.io/call-for-papers/
+- https://mm4scireal.github.io/organizers/
+- https://openaccess.thecvf.com/ACCV2026_workshops/menu
+- https://portal.core.edu.au/conf-ranks/?search=MM4SciReal&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No second edition announced yet

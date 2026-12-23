@@ -1,0 +1,49 @@
+id: adapda
+name: ADAPDA
+full_name: Workshop on Automatically Domain-Adapted and Personalized Document Analysis
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: worldwide
+language: english
+organizer: Workshop organizers (University of Modena and Reggio Emilia, TEKLIA, INSA Rennes, IBM Research), at ICDAR
+organizer_country: [europe]
+proceedings: Springer LNCS (ICDAR workshop proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6]
+  conference_months: [9]
+links:
+  website: https://adapda.silviacascianelli.com/
+notes:
+- Half-day workshop at ICDAR on adapting document analysis systems to new domains, writers and languages
+- Topics include handwritten text recognition and generation, few-shot and prompt-based adaptation of large models, and privacy-preserving document analysis
+- Short papers of 2 to 8 pages and long papers of 8 to 17 pages in LNCS format, double-blind review
+- All accepted papers go into the ICDAR workshop proceedings volume and are presented orally
+- The 2026 program had five papers
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-09-03
+  end: 2026-09-03
+  location: Vienna, Austria (with ICDAR 2026)
+  url: https://adapda.silviacascianelli.com/
+  deadlines:
+  - kind: submission
+    date: 2026-06-15
+    tz: AoE
+    label: Extended
+  - kind: notification
+    date: 2026-06-20
+  - kind: camera_ready
+    date: 2026-06-27
+    tz: AoE
+sources:
+- https://adapda.silviacascianelli.com/
+- https://icdar2026.org/index.php/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=ADAPDA&by=all&source=ICORE2026
+unverified:
+- Edition number of 2026; the workshop page says 2nd edition, the ICDAR 2026 page says 3rd
+last_verified: 2026-12-23

@@ -1,0 +1,56 @@
+id: icisc-inventive
+name: ICISC (Inventive)
+full_name: International Conference on Inventive Systems and Control
+type: conference
+tier: minor
+areas: [ai, general]
+region: south-asia
+language: english
+frequency: annual
+organizer: JCT College of Engineering and Technology, Coimbatore
+organizer_country: [india]
+proceedings: IEEE Xplore
+archival: true
+fee: 200 USD (2027, IEEE member author from abroad; 175 USD IEEE IAS member; 225 USD non-IEEE member)
+typical:
+  deadline_months: [4]
+  conference_months: [7, 8]
+links:
+  website: https://icoisc.org/2027/
+notes:
+- Organized by the Department of ECE, JCT College of Engineering and Technology; IEEE Industry Applications Society is shown as technical co-sponsor
+- Registered and presented papers are submitted to IEEE Xplore (2024, 2025 and 2026 volumes linked from the official site)
+- Topics include intelligent control, AI, sensing, soft computing and industrial automation
+- Papers of 6 to 8 pages, double-blind review
+- Not related to the Korean ICISC on information security and cryptology; not in ICORE2026 or the CCF list
+editions:
+- year: 2026
+  label: 10th ICISC
+  start: 2026-08-05
+  end: 2026-08-07
+  location: Coimbatore, India
+  url: https://ieeexplore.ieee.org/xpl/conhome/11680988/proceeding
+- year: 2027
+  label: 11th ICISC
+  start: 2027-07-15
+  end: 2027-07-17
+  location: Coimbatore, India
+  url: https://icoisc.org/2027/
+  deadlines:
+  - kind: submission
+    date: 2027-04-09
+  - kind: notification
+    date: 2027-05-10
+  - kind: other
+    date: 2027-06-12
+    label: Registration
+sources:
+- https://icoisc.org/2027/
+- https://icoisc.org/2027/publication.html
+- https://icoisc.org/2027/submission.html
+- https://icoisc.org/2027/registration.html
+- https://api.crossref.org/works/10.1109/icisc69558.2026.11681093 (IEEE metadata for the 2026 dates)
+- https://portal.core.edu.au/conf-ranks/?search=ICISC&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2026 dates and location come from the IEEE Crossref record; the official site shows only the 2027 edition

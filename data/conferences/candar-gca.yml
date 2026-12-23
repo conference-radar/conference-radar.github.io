@@ -1,0 +1,85 @@
+id: candar-gca
+name: GCA (CANDAR)
+full_name: International Workshop on GPU Computing and AI
+type: workshop
+tier: minor
+areas: [systems, ai]
+region: japan
+language: english
+frequency: annual
+organizer: CANDAR (workshop chairs from Hiroshima University and the University of Brasilia)
+organizer_country: [japan]
+proceedings: IEEE Xplore (CANDAR Workshops proceedings, CANDARW)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [8, 9]
+  conference_months: [11]
+links:
+  website: https://is-candar.github.io/gca26/
+notes:
+- Workshop on GPU computing and AI held with CANDAR every November in Japan; 11th edition in 2026
+- Papers may be on GPU computing, on AI, or on both
+- Workshop papers are published by CPS and submitted to IEEE Xplore and CSDL
+- 'Paper format: 5 to 7 pages regular, 3 to 4 pages poster'
+- Shares its deadlines with the other CANDAR workshops; the workshop deadline has been extended several times in recent years
+- Held every year since 2016 (Yamagata 2025, Ishigaki 2026)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-11-25
+  end: 2025-11-28
+  location: Yamagata, Japan
+  url: https://is-candar.github.io/candar25/gca25/
+  deadlines:
+  - kind: abstract
+    date: 2025-09-01
+    time: "23:59"
+    tz: UTC
+    label: Workshop abstract (extended, firm)
+  - kind: submission
+    date: 2025-09-06
+    time: "23:59"
+    tz: UTC
+    label: Workshop paper (extended, firm)
+  - kind: notification
+    date: 2025-10-01
+  - kind: camera_ready
+    date: 2025-10-23
+    time: "23:59"
+    tz: UTC
+- year: 2026
+  start: 2026-11-24
+  end: 2026-11-27
+  location: Ishigaki, Okinawa, Japan
+  url: https://is-candar.github.io/gca26/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-08-25
+    time: "23:59"
+    tz: UTC
+    label: Workshop abstract (extended)
+  - kind: submission
+    date: 2026-08-31
+    time: "23:59"
+    tz: UTC
+    label: Workshop paper (extended)
+  - kind: notification
+    date: 2026-09-25
+  - kind: camera_ready
+    date: 2026-10-15
+    time: "23:59"
+    tz: UTC
+sources:
+- https://is-candar.github.io/gca26/
+- https://is-candar.github.io/workshops/
+- https://is-candar.github.io/schedule/
+- https://is-candar.github.io/
+- https://is-candar.github.io/candar25/gca25/
+- https://is-candar.github.io/candar25/schedule/
+- https://portal.core.edu.au/conf-ranks/?search=GCA&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- GCA 2027 not yet announced (CANDAR 2027 is in Tokyo on 2027-11-23 to 26)

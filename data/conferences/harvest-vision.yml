@@ -1,0 +1,72 @@
+id: harvest-vision
+name: HARVEST-Vision
+full_name: International Workshop on Applications of Computer Vision and HPC in Agriculture (HARVEST workshop series)
+type: workshop
+tier: minor
+areas: [vision, ai, systems]
+region: north-america
+language: english
+frequency: annual
+organizer: NSF ICICLE AI Institute, led by The Ohio State University; held in cooperation with WACV
+organizer_country: [usa]
+proceedings: WACV Workshops proceedings (CVF Open Access, IEEE Xplore)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [10, 12]
+  conference_months: [1, 3]
+links:
+  website: https://icicle-ai.github.io/harvest/vision-2027
+notes:
+- Workshop on computer vision and high-performance computing for agriculture, run by the NSF ICICLE AI Institute
+- Computer vision branch of the HARVEST workshop series; held with WACV in 2026 (2nd HARVEST edition) and 2027 (4th edition)
+- The other HARVEST editions were with ICPP 2025 in San Diego (1st) and HiPC 2026 in Bengaluru (3rd, called HARVEST-India)
+- Six peer-reviewed papers were published in the WACV 2026 workshop proceedings
+- Papers up to 8 pages including references; single-blind review with at least three reviews (2027)
+- There is also a poster track; participants register through WACV
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-03-06
+  end: 2026-03-06
+  location: Tucson, Arizona, USA (with WACV 2026)
+  url: https://icicle-ai.github.io/harvest/past-events/harvest-vision-2026
+  deadlines:
+  - kind: submission
+    date: 2025-12-07
+    time: "23:59"
+    tz: UTC
+    label: Papers and posters
+  - kind: camera_ready
+    date: 2026-01-09
+    time: "23:59"
+    tz: PST
+- year: 2027
+  start: 2027-01-04
+  end: 2027-01-04
+  location: Disney Springs, Florida, USA (with WACV 2027)
+  url: https://icicle-ai.github.io/harvest/vision-2027
+  deadlines:
+  - kind: submission
+    date: 2026-10-16
+    tz: EDT
+  - kind: notification
+    date: 2026-10-30
+    tz: EDT
+  - kind: camera_ready
+    date: 2026-11-20
+    time: "23:59"
+    tz: EST
+sources:
+- https://icicle-ai.github.io/harvest/vision-2027
+- https://icicle-ai.github.io/harvest/vision-2027/call-for-papers
+- https://icicle-ai.github.io/harvest/past-events/harvest-vision-2026
+- https://icicle-ai.github.io/harvest/india-2026
+- https://wacv.thecvf.com/Conferences/2027/Workshops
+- https://openaccess.thecvf.com/WACV2026_workshops/HARVEST-Vision
+- https://portal.core.edu.au/conf-ranks/?search=HARVEST&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 call says accepted papers are planned for the WACV 2027 Workshops proceedings, subject to final approval
+- The 2027 page gives the dates in US Eastern Time but states an hour only for the camera-ready deadline

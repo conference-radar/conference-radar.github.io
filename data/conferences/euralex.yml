@@ -1,0 +1,69 @@
+id: euralex
+name: EURALEX
+full_name: EURALEX International Congress
+type: conference
+tier: minor
+areas: [nlp]
+region: europe
+language: english
+frequency: biennial
+organizer: European Association for Lexicography (EURALEX) with a local host
+organizer_country: [europe]
+proceedings: EURALEX Congress Proceedings (open access on the EURALEX website)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2]
+  conference_months: [9, 10]
+links:
+  website: https://euralex.org/conferences/
+notes:
+- Main congress on lexicography, covering dictionaries, corpora, language technology and lexical data
+- Held every two years in Europe; Mannheim (2022), Cavtat (2024), Vienna (2026), Budapest planned for 2028
+- Two stages; an anonymous abstract up to 800 words, reviewed by at least two people, then a full paper that is reviewed for the proceedings
+- Talk papers of 6 to 12 pages, poster and demo papers of 5 to 6 pages; papers not accepted for the proceedings can still be presented
+- Proceedings of all past congresses are free online; the 2026 volume is to be submitted for indexing in Scopus
+- The 2026 theme was Lexicography in the Age of AI
+editions:
+- year: 2026
+  label: 22nd congress
+  start: 2026-09-29
+  end: 2026-10-03
+  location: Austrian Academy of Sciences, Vienna, Austria
+  url: https://euralex2026.at/en/
+  deadlines:
+  - kind: abstract
+    date: 2026-02-08
+    label: Extended from 2026-02-01
+  - kind: notification
+    date: 2026-04-02
+    label: Abstracts
+  - kind: submission
+    date: 2026-06-02
+    label: Full papers of accepted abstracts (extended from 2026-05-26)
+  - kind: notification
+    date: 2026-07-10
+    label: Full papers
+  - kind: camera_ready
+    date: 2026-07-24
+- year: 2028
+  label: 23rd congress
+  start: 2028-10-02
+  end: 2028-10-07
+  location: Hungarian Academy of Sciences, Budapest, Hungary
+  url: https://euralex.org/conferences/
+  status: tentative
+sources:
+- https://euralex2026.at/en/
+- https://euralex2026.at/en/important-dates/
+- https://euralex2026.at/en/call-for-papers/
+- https://euralex2026.at/en/publications/
+- https://euralex.org/
+- https://euralex.org/conferences/
+- https://portal.core.edu.au/conf-ranks/?search=EURALEX&by=all&source=ICORE2026
+unverified:
+- The 2028 host agreement is expected to be signed only in spring 2027, so the edition is marked tentative
+- The EURALEX conference list names Vienna as the 2028 place next to the Hungarian Academy of Sciences as organizer; the EURALEX news text says Budapest
+- Deadline time zone not stated
+last_verified: 2026-12-23

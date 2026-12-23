@@ -1,0 +1,77 @@
+id: leap-hri
+name: LEAP-HRI
+full_name: Workshop on Lifelong Learning and Personalization in Long-Term Human-Robot Interaction
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: LEAP-HRI organizers (2027 from Fauna Robotics/Amazon, University of Cambridge, Indiana University, Stanford University and Nazarbayev University); co-located with ACM/IEEE HRI
+organizer_country: [usa, europe, other]
+proceedings: Workshop website (accepted papers posted online, no formal proceedings)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1, 2]
+  conference_months: [3]
+links:
+  website: https://leap-hri.github.io/
+notes:
+- Workshop on robots that learn continually and adapt to individual users over long-term interaction
+- Held at the HRI conference every year since 2021; the site also lists earlier related workshops at HRI 2019 and RO-MAN 2020
+- 7th edition is a morning workshop at HRI 2027 with the theme From Generalist to Personalized Robots
+- Papers of 3 to 4 pages plus references and appendices in the ACM sigconf format, submitted on EasyChair
+- Peer reviewed; submissions do not need to be anonymized
+- Accepted papers are published on the workshop website only
+- At least one author registers for HRI and presents in person or online
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 6th edition, with HRI 2026
+  start: 2026-03-16
+  end: 2026-03-16
+  location: Edinburgh, United Kingdom (with HRI 2026, hybrid)
+  url: https://leap-hri.github.io/2026/
+- year: 2027
+  label: 7th edition, with HRI 2027
+  start: 2027-03-08
+  end: 2027-03-08
+  location: Santa Clara, California, USA (with HRI 2027)
+  url: https://leap-hri.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-13
+    time: "23:59"
+    tz: AoE
+    label: Early-bird submission
+  - kind: notification
+    date: 2027-01-20
+    time: "23:59"
+    tz: AoE
+    label: Early-bird submission
+  - kind: submission
+    date: 2027-02-12
+    time: "23:59"
+    tz: AoE
+    label: General submission
+  - kind: notification
+    date: 2027-02-24
+    time: "23:59"
+    tz: AoE
+    label: General submission
+  - kind: camera_ready
+    date: 2027-03-03
+    time: "23:59"
+    tz: AoE
+sources:
+- https://leap-hri.github.io/
+- https://leap-hri.github.io/2026/
+- https://humanrobotinteraction.org/2027/
+- https://humanrobotinteraction.org/2026/
+- https://portal.core.edu.au/conf-ranks/?search=LEAP-HRI&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2026 submission deadlines are no longer shown on the archived 2026 page

@@ -1,0 +1,57 @@
+id: iciss-sustainable
+name: ICISS (Sustainable)
+full_name: International Conference on Intelligent Sustainable Systems
+type: conference
+tier: minor
+areas: [ai, general]
+region: south-asia
+language: english
+frequency: annual
+organizer: SCAD College of Engineering and Technology, Tirunelveli
+organizer_country: [india]
+proceedings: IEEE Xplore
+archival: true
+fee: 225 USD (2027, IEEE member author from abroad; 200 USD IEEE SMC member; 250 USD non-IEEE member)
+typical:
+  deadline_months: [1]
+  conference_months: [3, 4]
+links:
+  website: https://icoiss.com/2027/
+notes:
+- Organized by SCAD College of Engineering and Technology in Tamil Nadu; the site names the IEEE SMC technical committee on granular computing as technical co-sponsor
+- Presented papers are recommended for inclusion in IEEE Xplore (the 2026 volume is linked from the official site)
+- Covers sustainable systems and computational intelligence methods
+- Full papers only, no separate abstract step, at most 6 authors per paper
+- Different from the ICISS on information systems security and the ICISS on ICT for smart society; not in ICORE2026 or the CCF list
+editions:
+- year: 2026
+  label: 8th ICISS
+  start: 2026-03-04
+  end: 2026-03-06
+  location: Tirunelveli, India
+  url: https://ieeexplore.ieee.org/xpl/conhome/11453495/proceeding
+- year: 2027
+  label: 9th ICISS
+  start: 2027-04-01
+  end: 2027-04-03
+  location: Tirunelveli, India
+  url: https://icoiss.com/2027/
+  deadlines:
+  - kind: submission
+    date: 2027-01-09
+  - kind: notification
+    date: 2027-02-11
+  - kind: other
+    date: 2027-03-02
+    label: Registration
+sources:
+- https://icoiss.com/2027/
+- https://icoiss.com/2027/publication.html
+- https://icoiss.com/2027/submission.html
+- https://icoiss.com/2027/scope.html
+- https://icoiss.com/2027/registration.html
+- https://api.crossref.org/works/10.1109/iciss67859.2026.11454082 (IEEE metadata for the 2026 dates)
+- https://portal.core.edu.au/conf-ranks/?search=ICISS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2026 dates and location come from the IEEE Crossref record; the official site shows only the 2027 edition

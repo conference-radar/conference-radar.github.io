@@ -1,0 +1,62 @@
+id: pnas-petri
+name: PNAS
+full_name: International Workshop on Petri Nets for Adaptive Systems
+type: workshop
+tier: minor
+areas: [software, systems]
+region: europe
+language: english
+organizer: Workshop chairs from the University of Milan and HAW Hamburg, with the Petri Nets conference
+organizer_country: [europe]
+proceedings: CEUR-WS
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4]
+  conference_months: [6]
+links:
+  website: https://pnas26.di.unimi.it/
+notes:
+- Satellite workshop of the Petri Nets conference on formal models of reconfigurable and adaptive systems
+- Published in the joint Petri Nets 2026 workshop proceedings at CEUR-WS (Vol-4236)
+- Full papers 10 to 16 pages, short papers 5 to 9 pages (references excluded), CEURART style; posters up to 4 pages
+- At least three referees per paper; best papers invited to the journal ToPNoC
+- "Very small: 1 of 3 submitted papers accepted (2026), plus poster abstracts"
+- Held as a joint session day with the PNSE workshop in 2026
+- Not related to the journal PNAS; not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-06-22
+  end: 2026-06-22
+  location: Hamburg, Germany (with Petri Nets 2026)
+  url: https://pnas26.di.unimi.it/
+  deadlines:
+  - kind: abstract
+    date: 2026-04-10
+    tz: AoE
+    label: Mandatory abstract (extended)
+  - kind: submission
+    date: 2026-04-15
+    tz: AoE
+    label: Papers (extended)
+  - kind: notification
+    date: 2026-05-03
+    tz: AoE
+  - kind: submission
+    date: 2026-05-04
+    tz: AoE
+    label: Posters
+  - kind: camera_ready
+    date: 2026-05-08
+    tz: AoE
+sources:
+- https://pnas26.di.unimi.it/
+- https://ceur-ws.org/Vol-4236/
+- https://ceur-ws.org/Vol-4236/xpreface-pnas26.pdf
+- https://petrinets2026.informatik.uni-hamburg.de/pages/conference/workshops.html
+- https://portal.core.edu.au/conf-ranks/?search=PNAS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No earlier edition found; the official pages do not give an edition number
+- Whether PNAS returns with Petri Nets 2027 in Rennes (no workshop list posted yet)

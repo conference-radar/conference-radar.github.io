@@ -1,0 +1,65 @@
+id: iail
+name: IAIL
+full_name: International Workshop on Imagining the AI Landscape after the AI Act
+type: workshop
+tier: minor
+areas: [ai, security]
+region: europe
+language: english
+frequency: annual
+organizer: University of Pisa and ISTI-CNR; co-located with HHAI
+organizer_country: [europe]
+proceedings: CEUR-WS (HHAI Workshops volume)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4, 5]
+  conference_months: [6, 7]
+links:
+  website: https://iail2026.isti.cnr.it/
+notes:
+- Interdisciplinary workshop on EU AI regulation, covering AI, law, ethics, privacy, fairness and transparency
+- First held in 2022 and now in its 5th edition; the 2022, 2024, 2025 and 2026 editions were held with the HHAI conference
+- Papers appear after the event in the joint HHAI workshops volume at CEUR-WS (Vol-4074 for 2025, Vol-4363 for 2026)
+- Double-blind review; regular papers from 12 pages, short papers from 5 pages
+- Extended abstracts are also accepted but are not published in the proceedings
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 4th edition
+  start: 2025-06-09
+  end: 2025-06-09
+  location: Pisa, Italy (with HHAI 2025)
+  url: https://iail2025.isti.cnr.it
+- year: 2026
+  label: 5th edition
+  start: 2026-07-07
+  end: 2026-07-07
+  location: Brussels, Belgium (with HHAI 2026)
+  url: https://iail2026.isti.cnr.it/
+  deadlines:
+  - kind: submission
+    date: 2026-05-13
+    time: "23:59"
+    tz: AoE
+    label: Extended from May 1
+  - kind: notification
+    date: 2026-05-29
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-06-20
+    time: "23:59"
+    tz: AoE
+sources:
+- https://iail2026.isti.cnr.it/
+- https://iail2025.isti.cnr.it
+- https://iail2024.isti.cnr.it/
+- https://iail2022.isti.cnr.it/
+- https://ceur-ws.org/Vol-4363/
+- https://ceur-ws.org/Vol-4074/
+- https://portal.core.edu.au/conf-ranks/?search=IAIL&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No 2027 edition was found as of 2026-12-23

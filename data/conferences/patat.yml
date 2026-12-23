@@ -1,0 +1,61 @@
+id: patat
+name: PATAT
+full_name: International Conference on the Practice and Theory of Automated Timetabling
+type: conference
+tier: minor
+areas: [ai]
+region: europe
+language: english
+frequency: biennial
+organizer: PATAT Steering Committee; main conference of the EURO Working Group on Automated Timetabling
+organizer_country: [international]
+proceedings: PATAT website (open proceedings volume with ISBN)
+rank:
+  core: C
+typical:
+  deadline_months: [4]
+  conference_months: [8]
+links:
+  website: https://www.patatconference.org/
+notes:
+- Timetabling and scheduling with optimization, constraint-based, metaheuristic and machine learning methods (education, transport, sports, healthcare, employee rostering)
+- Main conference of the EURO Working Group on Automated Timetabling, held normally every two years; first held in 1995
+- Full papers up to 12 pages; abstracts and demonstration abstracts up to 4 pages; all are peer reviewed by the programme committee
+- Papers use the LNCS format, but the 2026 proceedings are a PDF volume with an ISBN on the PATAT website, not an LNCS volume
+- A special issue of the Journal of Scheduling is planned for 2026
+- Held in Europe recently (Vienna 2018, Leuven 2022, Copenhagen 2024, Nottingham 2026)
+- The 2020 edition was postponed to 2022 because of the pandemic
+- The 16th edition is announced for Linköping, Sweden in 2028, dates to be announced
+- CORE rank C (ICORE2026)
+editions:
+- year: 2024
+  start: 2024-08-27
+  end: 2024-08-30
+  location: Copenhagen, Denmark
+  url: https://www.patatconference.org/patat2024/
+- year: 2026
+  label: 15th edition
+  start: 2026-08-25
+  end: 2026-08-28
+  location: University of Nottingham, Nottingham, UK
+  url: https://www.patatconference.org/patat2026/
+  deadlines:
+  - kind: submission
+    date: 2026-04-01
+  - kind: notification
+    date: 2026-05-15
+  - kind: camera_ready
+    date: 2026-06-22
+sources:
+- https://www.patatconference.org/
+- https://www.patatconference.org/patat2026/
+- https://www.patatconference.org/patat2026/submission.html
+- https://www.patatconference.org/patat2026/proceedings.html
+- https://www.patatconference.org/patat2024/
+- https://www.patatconference.org/patat2022/
+- https://www.patatconference.org/patat2018/
+- https://portal.core.edu.au/conf-ranks/?search=PATAT&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- PATAT 2028 dates not announced yet
+- The official site does not say whether the proceedings count as an archival publication

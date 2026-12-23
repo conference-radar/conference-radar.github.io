@@ -1,0 +1,69 @@
+id: imbsa
+name: IMBSA
+full_name: International Symposium on Model-Based Safety and Assessment
+type: conference
+tier: minor
+areas: [software, systems]
+region: europe
+language: english
+frequency: irregular
+organizer: IMBSA organizers (University of Hull for 2027)
+organizer_country: [europe]
+proceedings: Springer LNCS
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3, 4]
+  conference_months: [9]
+links:
+  website: https://cyprusconferences.org/imbsa2027/
+notes:
+- Symposium on model-based safety, dependability and assurance of complex systems, including AI-enabled and autonomous systems
+- Mixes research papers with tool demonstrations and industrial experience reports
+- Regular papers 12 to 15 pages, short papers 4 to 6 pages, in LNCS format
+- 2027 regular papers are planned for Springer LNCS; the 2025 proceedings are LNCS volume 15755
+- The 2027 site also writes the name as Model-Based Safety Assessment
+- Held every one to three years (LNCS volumes for 2014, 2017, 2019, 2020, 2022 and 2025)
+- "Recent hosts: Munich 2022, Athens 2025, Paphos 2027"
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 9th edition
+  start: 2025-09-24
+  end: 2025-09-26
+  location: Athens, Greece
+  url: https://easychair.org/cfp/imbsa2025
+  deadlines:
+  - kind: abstract
+    date: 2025-04-01
+  - kind: submission
+    date: 2025-04-13
+  - kind: notification
+    date: 2025-05-18
+  - kind: camera_ready
+    date: 2025-06-25
+- year: 2027
+  label: 10th edition
+  start: 2027-09-15
+  end: 2027-09-17
+  location: Paphos, Cyprus
+  url: https://cyprusconferences.org/imbsa2027/
+  deadlines:
+  - kind: abstract
+    date: 2027-03-15
+  - kind: submission
+    date: 2027-03-27
+  - kind: notification
+    date: 2027-05-01
+  - kind: camera_ready
+    date: 2027-06-08
+sources:
+- https://cyprusconferences.org/imbsa2027/
+- https://cyprusconferences.org/imbsa2027/submission/
+- https://easychair.org/cfp/imbsa2025
+- https://link.springer.com/book/10.1007/978-3-032-05073-1
+- https://link.springer.com/conference/imbsa
+- https://link.springer.com/book/10.1007/978-3-031-15842-1
+- https://portal.core.edu.au/conf-ranks/?search=IMBSA&by=all&source=ICORE2026
+last_verified: 2026-12-23

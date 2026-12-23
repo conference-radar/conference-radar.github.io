@@ -1,0 +1,49 @@
+id: qsys-ccgrid
+name: IEEE QSys
+full_name: IEEE International Conference on Quantum Computing and Communication Systems
+type: conference
+tier: minor
+areas: [systems, communications, networking]
+region: worldwide
+language: english
+organizer: General chair from The University of Melbourne; held in conjunction with IEEE CCGrid
+organizer_country: [australia]
+proceedings: IEEE Xplore (submitted for possible inclusion)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [5]
+links:
+  website: https://clouds.cis.unimelb.edu.au/qsys2027/
+notes:
+- Conference on quantum hardware, error correction, algorithms, software, quantum networks and post-quantum security
+- Held in conjunction with CCGrid 2027, hosted by the University of North Texas
+- PC co-chairs from IIT Bombay and Fordham University
+- Double-blind review; up to 10 pages in IEEE format including references
+- Accepted papers will be submitted for possible inclusion in IEEE Xplore
+- Not the same venue as the ACM QSys workshop at MobiSys
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  start: 2027-05-24
+  end: 2027-05-27
+  location: Dallas-Fort Worth, Texas, USA
+  url: https://clouds.cis.unimelb.edu.au/qsys2027/
+  deadlines:
+  - kind: submission
+    date: 2027-01-04
+    label: Extended from Dec 20 (firm)
+  - kind: notification
+    date: 2027-02-08
+  - kind: camera_ready
+    date: 2027-03-23
+sources:
+- https://clouds.cis.unimelb.edu.au/qsys2027/
+- https://hpcclab.org/ccgrid27/
+- https://portal.core.edu.au/conf-ranks/?search=Quantum&by=all&source=ICORE2026
+unverified:
+- No earlier edition found, so frequency is unknown
+- IEEE Xplore publication is planned, not confirmed; registration details not announced
+last_verified: 2026-12-23

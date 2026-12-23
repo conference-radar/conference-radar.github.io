@@ -1,0 +1,78 @@
+id: semantic-shields
+name: Semantic Shields
+full_name: "Semantic Shields: International Workshop on Modeling for Cybersecurity"
+type: workshop
+tier: minor
+areas: [security, data]
+region: worldwide
+language: english
+frequency: annual
+organizer: Organizers from University of Twente, University of Catania and Accenture Labs Israel; part of JOWO, co-located with FOIS
+organizer_country: [europe, other]
+proceedings: CEUR-WS (joint JOWO volume)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6]
+  conference_months: [9]
+links:
+  website: https://www.utwente.nl/en/eemcs/semantic-shields/
+notes:
+- Ontologies, conceptual models and knowledge graphs for cybersecurity
+- Part of the Joint Ontology Workshops (JOWO) and held with the FOIS conference (Enschede 2024, Catania 2025, Vitoria 2026)
+- 2024 papers are in CEUR-WS Vol-3882 and 2025 papers in Vol-4176
+- Very small; three papers in 2025, and the 2026 edition had a keynote but no paper presentations
+- Full papers of 10-14 pages and short papers of 5-9 pages including references, LaTeX only; one-page abstracts of published work are also accepted
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 2nd edition
+  start: 2025-09-09
+  end: 2025-09-09
+  location: Catania, Italy (with FOIS 2025)
+  url: https://www.utwente.nl/en/eemcs/semantic-shields/2025/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-06-14
+    tz: AoE
+    label: Full papers (extended from June 1 and June 8)
+  - kind: notification
+    date: 2025-07-14
+  - kind: camera_ready
+    date: 2025-09-01
+    tz: AoE
+- year: 2026
+  label: 3rd edition
+  start: 2026-09-21
+  end: 2026-09-21
+  location: Vitoria, Brazil (with FOIS 2026)
+  url: https://www.utwente.nl/en/eemcs/semantic-shields/2026/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-06-11
+    tz: AoE
+    label: Optional abstract (extended from May 27)
+  - kind: submission
+    date: 2026-06-17
+    tz: AoE
+    label: Full papers (extended from June 3)
+  - kind: notification
+    date: 2026-07-15
+  - kind: camera_ready
+    date: 2026-07-31
+    tz: AoE
+sources:
+- https://www.utwente.nl/en/eemcs/semantic-shields/
+- https://www.utwente.nl/en/eemcs/semantic-shields/2026/
+- https://www.utwente.nl/en/eemcs/semantic-shields/2025/
+- https://www.utwente.nl/en/eemcs/semantic-shields/2024/
+- https://www.foisconference.org/program/jowo.html
+- https://ceur-ws.org/Vol-4176/
+- https://ceur-ws.org/Vol-3882/
+- https://portal.core.edu.au/conf-ranks/?search=Semantic%20Shields&by=all&source=ICORE2026
+unverified:
+- 2027 edition not announced yet
+last_verified: 2026-12-23

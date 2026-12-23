@@ -1,0 +1,52 @@
+id: pdmai
+name: PDMAI
+full_name: Workshop on Parallel Data Management for AI Infrastructure
+type: workshop
+tier: minor
+areas: [data, systems, ai]
+region: asia-pacific
+language: english
+organizer: Organizers from Shandong University, National University of Defense Technology and Northeastern University (China); co-located with DASFAA
+organizer_country: [china]
+proceedings: Springer LNCS (DASFAA workshops volume)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [5]
+links:
+  website: https://pdmai-dasfaa27.github.io/
+notes:
+- New workshop of the DASFAA database conference; 2027 is the first edition
+- Covers parallel data engines for AI workloads (scheduling, vector search, KV cache management, GNN sampling, CPU/GPU/NPU pipelines)
+- Focus is on data systems and execution, not on model architecture design
+- Papers appear in the separate Springer LNCS volume of the DASFAA workshops
+- One of eight DASFAA 2027 workshops; one registration covers the conference, workshops and tutorials
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: 1st edition
+  start: 2027-05-27
+  end: 2027-05-30
+  location: Shenyang, China
+  url: https://pdmai-dasfaa27.github.io/
+  status: tentative
+  deadlines:
+  - kind: submission
+    date: 2027-01-30
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-03-01
+  - kind: camera_ready
+    date: 2027-03-15
+sources:
+- https://pdmai-dasfaa27.github.io/
+- https://dasfaa2027.github.io/CallforWorkshops/list.htm
+- https://portal.core.edu.au/conf-ranks/?search=PDMAI&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The exact workshop day is not announced; the dates shown are those of DASFAA 2027
+- The workshop page says its dates will be adjusted to the official DASFAA 2027 workshop timeline
+- Whether the workshop will be held again after 2027 is not known

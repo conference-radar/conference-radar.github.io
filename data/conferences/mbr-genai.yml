@@ -1,0 +1,52 @@
+id: mbr-genai
+name: MBR-GenAI
+full_name: Workshop on Memory-Based Reasoning for Responsible GenAI
+type: workshop
+tier: minor
+areas: [ai, nlp]
+region: europe
+language: english
+frequency: irregular
+organizer: Researchers from Complutense University of Madrid, Trier University and DFKI, Indiana University and Robert Gordon University (workshop of ICCBR)
+organizer_country: [europe, usa]
+proceedings: CEUR-WS (joint ICCBR workshop and doctoral consortium volume)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5]
+  conference_months: [8]
+links:
+  website: https://2026.iccbr.org/workshop/
+notes:
+- First edition in 2026, held at ICCBR 2026 in Bremen, co-located with IJCAI-ECAI 2026
+- Covers case-based reasoning and other memory-based methods combined with LLMs, for example RAG, provenance, explainability and memory safety
+- Long papers of 10 to 14 pages and short papers of 5 to 7 pages, plus 2 pages of references, in the CEURART style
+- Papers must be presented in person to appear in the proceedings
+- "Published in CEUR-WS Vol-4255: 7 workshop papers in a joint volume with the ICCBR doctoral consortium"
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-08-15
+  end: 2026-08-15
+  location: Bremen, Germany (ICCBR 2026)
+  url: https://2026.iccbr.org/workshop/
+  deadlines:
+  - kind: submission
+    date: 2026-05-28
+    tz: AoE
+    label: Extended from 2026-05-22
+  - kind: notification
+    date: 2026-06-12
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-06-26
+    tz: AoE
+sources:
+- https://2026.iccbr.org/workshop/
+- https://ceur-ws.org/Vol-4255/
+- https://portal.core.edu.au/conf-ranks/?search=MBR&by=all&source=ICORE2026
+unverified:
+- The official page gives no acronym; MBR-GenAI is a short label used on this site only
+- No plan for a second edition found on the official page, so no estimate is given
+last_verified: 2026-12-23

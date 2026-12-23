@@ -1,0 +1,54 @@
+id: stars
+name: STARS
+full_name: International Workshop on Static and Runtime Verification Synergies
+type: workshop
+tier: minor
+areas: [software]
+region: europe
+language: english
+organizer: Technical University of Denmark and University of Malta; satellite event of SEFM
+organizer_country: [europe]
+proceedings: Springer LNCS (joint post-proceedings of the SEFM workshops)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [9]
+  conference_months: [11]
+links:
+  website: https://stars-workshop.github.io/
+notes:
+- First edition in 2026, a one-day satellite workshop of SEFM 2026 in Malta
+- Covers combinations of static and runtime verification, such as gradual typing, monitor synthesis, instrumentation and program analysis
+- Full papers of up to 15 pages (excluding references) go into joint Springer LNCS post-proceedings with the other SEFM 2026 workshops
+- Talk proposals are only listed in the post-proceedings and do not count as a formal publication; already published work is allowed
+- A later journal special issue is planned
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition, with SEFM 2026
+  start: 2026-11-23
+  end: 2026-11-23
+  location: Valletta, Malta
+  url: https://stars-workshop.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-09-08
+    tz: AoE
+    label: Full papers
+  - kind: submission
+    date: 2026-09-15
+    tz: AoE
+    label: Talk proposals (not published)
+  - kind: notification
+    date: 2026-10-07
+sources:
+- https://stars-workshop.github.io/
+- https://stars-workshop.github.io/cfp.html
+- https://stars-workshop.github.io/programme.html
+- https://sefm-conference.github.io/2026/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=STARS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Whether a second edition is planned
+- The LNCS post-proceedings volume was not seen yet

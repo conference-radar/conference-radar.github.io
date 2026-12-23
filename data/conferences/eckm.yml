@@ -1,0 +1,70 @@
+id: eckm
+name: ECKM
+full_name: European Conference on Knowledge Management
+type: conference
+tier: minor
+areas: [data, general]
+region: europe
+language: english
+frequency: annual
+organizer: Academic Conferences and Publishing International (ACPI), UK, with a host university (Poznan University of Technology in 2027)
+organizer_country: [europe]
+proceedings: ACPI open-access proceedings (ISSN and ISBN, papers.academic-conferences.org)
+archival: true
+indexing: [Scopus, EI]
+rank:
+  core: Unranked
+fee: "450 GBP early, 570 GBP standard; students 325 / 390 GBP (2027, on site with paper)"
+typical:
+  deadline_months: [4]
+  conference_months: [9]
+links:
+  website: https://www.academic-conferences.org/conferences/eckm/
+notes:
+- Run by ACPI, a commercial academic conference organizer (also runs ECEL, ECGBL, ECCWS, ICCWS and ICAIR)
+- Held every year since 2000
+- Mostly management and organization research (knowledge sharing, intellectual capital, organizational learning), with some work on AI and knowledge systems
+- Abstract first, then full paper under double-blind peer review
+- Publication requires author registration and payment; proceedings are open access since 2022
+- The organizer says the proceedings are indexed in Scopus and Compendex and submitted to the Web of Science CPCI
+- Hosts the Knowledge Management and Intellectual Capital Excellence Awards
+- Virtual presentation is possible
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 27th edition
+  start: 2026-09-03
+  end: 2026-09-04
+  location: Rome, Italy
+  url: https://www.academic-conferences.org/conferences/eckm/eckm-future-and-past/
+- year: 2027
+  label: 28th edition
+  start: 2027-09-09
+  end: 2027-09-10
+  location: Poznan, Poland
+  url: https://www.academic-conferences.org/conferences/eckm/
+  deadlines:
+  - kind: abstract
+    date: 2027-02-17
+  - kind: other
+    date: 2027-03-03
+    label: Notification of abstract acceptance
+  - kind: submission
+    date: 2027-04-08
+    label: Full paper for review
+  - kind: notification
+    date: 2027-06-17
+    label: Paper acceptance
+  - kind: camera_ready
+    date: 2027-07-15
+    label: Final paper
+sources:
+- https://www.academic-conferences.org/conferences/eckm/
+- https://www.academic-conferences.org/conferences/eckm/eckm-call-for-papers/
+- https://www.academic-conferences.org/conferences/eckm/eckm-registration/
+- https://www.academic-conferences.org/conferences/eckm/eckm-future-and-past/
+- https://papers.academic-conferences.org/index.php/eckm
+- https://portal.core.edu.au/conf-ranks/?search=ECKM&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No time zone is stated for the 2027 deadlines

@@ -1,0 +1,56 @@
+id: mavu
+name: MAVU
+full_name: Workshop on Multi-Faceted Analysis for Video Understanding
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: north-america
+language: english
+organizer: Researchers from Lehigh University, University of Central Florida and Qualcomm; co-located with WACV 2027
+organizer_country: [usa]
+proceedings: WACV 2027 proceedings (full papers)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [10]
+  conference_months: [1]
+links:
+  website: https://zyaocoder.github.io/MAVU-workshop-2027/
+notes:
+- Full-day workshop on aerial or drone, surveillance and egocentric video understanding
+- Full papers up to 8 pages excluding references, short papers up to 4 pages including references, on OpenReview
+- Only accepted full papers are stated to appear in the WACV proceedings
+- Runs a challenge on video question answering for drone videos, with prizes from Qualcomm
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: With WACV 2027
+  start: 2027-01-05
+  end: 2027-01-05
+  location: Disney Springs, Buena Vista, Florida, USA (with WACV 2027)
+  url: https://zyaocoder.github.io/MAVU-workshop-2027/
+  deadlines:
+  - kind: submission
+    date: 2026-10-20
+    time: "23:59"
+    tz: PST
+  - kind: notification
+    date: 2026-10-30
+  - kind: other
+    date: 2026-11-10
+    time: "23:59"
+    tz: PST
+    label: Challenge participation
+  - kind: camera_ready
+    date: 2026-11-20
+    time: "23:59"
+    tz: PST
+sources:
+- https://zyaocoder.github.io/MAVU-workshop-2027/
+- https://wacv.thecvf.com/Conferences/2027/Workshops
+- https://portal.core.edu.au/conf-ranks/?search=MAVU&by=all&source=ICORE2026
+unverified:
+- Whether short papers are published is not stated
+- Earlier editions and plans after WACV 2027 are not mentioned on the workshop page
+last_verified: 2026-12-23

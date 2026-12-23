@@ -1,0 +1,50 @@
+id: aee
+name: AEE
+full_name: International Workshop on Agent Engineering Economics
+type: workshop
+tier: minor
+areas: [software, ai]
+region: worldwide
+language: english
+organizer: Organizers from Huazhong University of Science and Technology, King's College London and Tsinghua University; co-located with ACM FSE
+organizer_country: [china, europe]
+proceedings: ACM DL
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2]
+  conference_months: [7]
+links:
+  website: https://aee-workshop.github.io/
+notes:
+- New workshop on the costs, resource use and economic value of AI agents across their lifecycle; first edition at ACM FSE 2027
+- Extended abstracts of 1 to 4 pages (no article processing charge) and research papers of 5 to 8 pages, references included
+- Double-blind review by at least three program committee members; submission via HotCRP
+- Accepted papers must be presented in person
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: 1st edition
+  start: 2027-07-12
+  end: 2027-07-13
+  location: Shenzhen, China (co-located with ACM FSE 2027)
+  url: https://aee-workshop.github.io/
+  deadlines:
+  - kind: submission
+    date: 2027-02-11
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-03-18
+  - kind: camera_ready
+    date: 2027-04-08
+    time: "23:59"
+    tz: AoE
+sources:
+- https://aee-workshop.github.io/
+- https://conf.researchr.org/track/fse-2027/fse-2027-workshops
+- https://portal.core.edu.au/conf-ranks/?search=AEE&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Exact half-day slot on July 12 or 13, 2027 is still to be announced

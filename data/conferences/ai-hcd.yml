@@ -1,0 +1,83 @@
+id: ai-hcd
+name: AI-HCD
+full_name: Symposium on Artificial Intelligence throughout the Human-Centered Design Process
+type: conference
+tier: minor
+areas: [ai, software]
+region: europe
+language: english
+organizer: Fraunhofer AISEC, Fraunhofer IAO, SAP, University of Bamberg and Karlsruhe Institute of Technology (KIT)
+organizer_country: [europe]
+proceedings: GI Digital Library (German Informatics Society)
+archival: true
+rank:
+  core: Unranked
+fee: No attendance or publication fee (2027)
+typical:
+  deadline_months: [3]
+links:
+  website: https://ai-hcd.github.io/2027/
+notes:
+- Small German symposium on using AI in user research, ideation, prototyping, evaluation and deployment of interactive systems
+- 1st edition was a one-day event at HTWD Dresden in April 2026; the 2nd edition is a two-day event at SAP Labs Munich in December 2027
+- Double-blind review; accepted papers are published in the GI library with a DOI
+- Full papers up to 10 pages; short and demo papers up to 4 pages with a separate later deadline (2027)
+- Submission for 2027 is by email, not through a submission system
+editions:
+- year: 2026
+  label: 1st edition
+  start: 2026-04-23
+  end: 2026-04-23
+  location: Dresden, Germany
+  url: https://easychair.org/cfp/AI-HCD2026
+  deadlines:
+  - kind: submission
+    date: 2026-03-19
+    label: Extended from 2026-03-15
+  - kind: notification
+    date: 2026-04-07
+    label: Moved from 2026-03-30
+  - kind: camera_ready
+    date: 2026-04-15
+    label: Extended from 2026-04-13
+- year: 2027
+  label: 2nd edition
+  start: 2027-12-09
+  end: 2027-12-10
+  location: Garching near Munich, Germany
+  url: https://ai-hcd.github.io/2027/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-03-22
+    tz: AoE
+    label: Full papers
+  - kind: notification
+    date: 2027-05-10
+    tz: AoE
+    label: Full papers
+  - kind: camera_ready
+    date: 2027-06-10
+    tz: AoE
+    label: Full papers
+  - kind: submission
+    date: 2027-08-03
+    tz: AoE
+    label: Short and demo papers
+  - kind: notification
+    date: 2027-09-07
+    tz: AoE
+    label: Short and demo papers
+  - kind: camera_ready
+    date: 2027-10-07
+    tz: AoE
+    label: Short and demo papers
+sources:
+- https://ai-hcd.github.io/2027/
+- https://easychair.org/cfp/AI-HCD2027
+- https://easychair.org/cfp/AI-HCD2026
+- https://portal.core.edu.au/conf-ranks/?search=AI-HCD&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2026 proceedings were not found in the GI Digital Library; publication there is taken from the calls for papers
+- No fixed schedule is stated (April 2026, then December 2027)

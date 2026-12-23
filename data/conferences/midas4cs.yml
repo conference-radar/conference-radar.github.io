@@ -1,0 +1,66 @@
+id: midas4cs
+name: MIDas4CS
+full_name: Workshop on the Modelling and Implementation of Digital Twins for Complex Systems
+type: workshop
+tier: minor
+areas: [software, systems]
+region: europe
+language: english
+frequency: annual
+organizer: Workshop chairs from Valencia Polytechnic University, University of Camerino and University of Twente; co-located
+  with CAiSE
+organizer_country: [europe]
+proceedings: Springer LNBIP (joint CAiSE workshops volume)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2, 3]
+  conference_months: [6]
+links:
+  website: https://midas4cs.github.io/2027/
+notes:
+- Workshop on modelling, architecture and implementation of digital twins in any domain
+- Held with EDOC in 2023 (Groningen) and 2024 (Vienna), and with CAiSE since 2025 (Vienna, Verona, Seville)
+- Joint CAiSE workshops volume in Springer LNBIP
+- Regular papers up to 12 pages, short papers up to 6 pages, each reviewed by at least three experts
+- Submission through the CAiSE EasyChair site
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-06-09
+  end: 2026-06-09
+  location: Verona, Italy (with CAiSE 2026)
+  url: https://midas4cs.github.io/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-03-10
+    tz: AoE
+    label: Extended from 2026-03-08
+  - kind: notification
+    date: 2026-03-30
+  - kind: camera_ready
+    date: 2026-04-06
+- year: 2027
+  start: 2027-06-07
+  end: 2027-06-08
+  location: Seville, Spain (with CAiSE 2027)
+  url: https://midas4cs.github.io/2027/
+  deadlines:
+  - kind: submission
+    date: 2027-02-26
+    tz: AoE
+  - kind: notification
+    date: 2027-04-02
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-04-12
+    tz: AoE
+sources:
+- https://midas4cs.github.io/2027/
+- https://midas4cs.github.io/2026/
+- https://midas4cs.github.io/2025/
+- https://portal.core.edu.au/conf-ranks/?search=MIDas4CS&by=all&source=ICORE2026
+unverified:
+- The 2027 page gives June 7 to 8, the CAiSE workshop days; the exact workshop day is not fixed yet
+last_verified: 2026-12-23

@@ -1,0 +1,55 @@
+id: aiddo
+name: AIDDO
+full_name: Workshop on AI for Database Schema Design and Optimization
+type: workshop
+tier: minor
+areas: [data, ai]
+region: worldwide
+language: english
+organizer: Workshop chairs from Free University of Bozen-Bolzano and FernUniversität in Hagen; co-located with IEEE ICDE
+organizer_country: [europe]
+proceedings: IEEE ICDE Workshops proceedings (published alongside the ICDE proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [5]
+links:
+  website: https://aiddo2027.github.io/
+notes:
+- Half-day workshop on AI-assisted database schema design, physical design, tuning and schema evolution
+- First edition is with ICDE 2027 in Copenhagen
+- Full papers up to 8 pages, short papers up to 4 pages, extended abstracts up to 2 pages, all plus references, in IEEE format via EasyChair
+- Accepted papers go into the joint ICDE workshop proceedings
+- Organized by Johann Gamper, Maryam Mozaffari and Uta Störl
+editions:
+- year: 2027
+  label: 1st edition, with ICDE 2027
+  start: 2027-05-17
+  end: 2027-05-17
+  location: Copenhagen, Denmark (with ICDE 2027)
+  url: https://aiddo2027.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-20
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-02-24
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-03-10
+    time: "23:59"
+    tz: AoE
+sources:
+- https://aiddo2027.github.io/
+- https://icde2027.github.io/workshops.html
+- https://icde2027.github.io/cf-workshop-proposals.html
+- https://portal.core.edu.au/conf-ranks/?search=AIDDO&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Neither the workshop page nor the ICDE 2027 call for workshops says whether the workshop papers go to IEEE Xplore
+- First edition, so it is not known whether the workshop will repeat every year

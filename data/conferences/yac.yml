@@ -1,0 +1,74 @@
+id: yac
+name: YAC
+full_name: Youth Academic Annual Conference of Chinese Association of Automation
+name_local: 中国自动化学会青年学术年会
+type: conference
+tier: minor
+areas: [general, ai, systems]
+region: china
+language: mixed
+frequency: annual
+organizer: Chinese Association of Automation (CAA) and its Youth Working Committee
+organizer_country: [china]
+proceedings: IEEE Xplore (English papers)
+archival: true
+indexing: [EI]
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [5]
+links:
+  website: https://www.caayac.org.cn/
+notes:
+- National annual conference for young researchers in automation; 42nd edition in 2027
+- Accepts papers in Chinese and English; topics include control theory, AI, robotics, multi-agent systems, cyber-physical systems and network security
+- The organizers say all English papers of past editions are in IEEE Xplore and indexed by EI
+- Good Chinese papers can be recommended to journals such as Acta Automatica Sinica
+- Papers are 4 to 8 pages; each page over 6 costs 400 CNY
+- Extended summaries of up to 4 pages are also accepted but are not sent to IEEE Xplore, EI or CNKI
+- Held in a different Chinese city most years (Hefei 2023, Dalian 2024, Zhengzhou 2025, Changsha 2026, Beijing 2027)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 41st YAC
+  start: 2026-05-08
+  end: 2026-05-10
+  location: Changsha, China
+  url: https://www.caayac.org.cn/yac2026/
+  deadlines:
+  - kind: other
+    date: 2025-12-31
+    label: Invited session proposals
+  - kind: submission
+    date: 2026-01-31
+  - kind: notification
+    date: 2026-03-20
+  - kind: camera_ready
+    date: 2026-03-31
+- year: 2027
+  label: 42nd YAC
+  start: 2027-05-07
+  end: 2027-05-09
+  location: Beijing, China
+  url: https://www.caayac.org.cn/yac2027/
+  deadlines:
+  - kind: other
+    date: 2026-12-31
+    label: Invited session proposals
+  - kind: submission
+    date: 2027-01-31
+  - kind: notification
+    date: 2027-03-20
+  - kind: camera_ready
+    date: 2027-03-31
+sources:
+- https://www.caayac.org.cn/yac2027/
+- https://www.caayac.org.cn/zwtz2027/
+- https://www.caayac.org.cn/wp-content/uploads/2026/12/YAC2027征文通知.pdf
+- https://www.caayac.org.cn/submission/
+- https://www.caayac.org.cn/previous/
+- https://www.caayac.org.cn/yac2026/
+- https://www.caayac.org.cn/wp-content/uploads/2025/11/YAC2026-征文通知.pdf
+- https://portal.core.edu.au/conf-ranks/?search=YAC&by=all&source=ICORE2026
+last_verified: 2026-12-23

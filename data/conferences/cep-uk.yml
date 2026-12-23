@@ -1,0 +1,58 @@
+id: cep-uk
+name: CEP
+full_name: Computing Education Practice
+type: conference
+tier: minor
+areas: [general]
+region: europe
+language: english
+frequency: annual
+organizer: Durham University
+organizer_country: [europe]
+proceedings: ACM DL (ICPS)
+archival: true
+rank:
+  core: Unranked
+fee: 145 GBP, 115 GBP chapter member, 85 GBP student, 60 GBP student chapter member (2027)
+typical:
+  deadline_months: [9]
+  conference_months: [1]
+links:
+  website: https://cepconference.webspace.durham.ac.uk/
+notes:
+- One-day UK conference on computing teaching practice, running since January 2017
+- Proceedings in the ACM International Conference Proceeding Series since 2019
+- Papers up to 4 pages and posters of 1 page in ACM double-column format, both including references
+- Abstract of 100 to 150 words first, paper one week later
+- Double-blind review by three program committee members
+- Published only if the presenter registers and attends; the 2027 edition is in person only
+- UKICER covers computing education research, CEP covers teaching practice
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2027
+  label: 11th CEP
+  start: 2027-01-07
+  end: 2027-01-07
+  location: Durham, UK
+  url: https://cepconference.webspace.durham.ac.uk/
+  deadlines:
+  - kind: abstract
+    date: 2026-09-07
+    tz: AoE
+  - kind: submission
+    date: 2026-09-14
+    tz: AoE
+  - kind: notification
+    date: 2026-10-12
+  - kind: camera_ready
+    date: 2026-12-01
+sources:
+- https://cepconference.webspace.durham.ac.uk/
+- https://cepconference.webspace.durham.ac.uk/dates/
+- https://cepconference.webspace.durham.ac.uk/submissions/
+- https://cepconference.webspace.durham.ac.uk/past-conferences/
+- https://cepconference.webspace.durham.ac.uk/registration/
+- https://portal.core.edu.au/conf-ranks/?search=CEP&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The exact day of the January 2026 edition (10th, Durham) was not found on the official site; the ACM proceedings carry the publication date 2026-01-07

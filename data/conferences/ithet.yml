@@ -1,0 +1,72 @@
+id: ithet
+name: ITHET
+full_name: International Conference on Information Technology Based Higher Education and Training
+type: conference
+tier: minor
+areas: [general, ai]
+region: europe
+language: english
+frequency: irregular
+organizer: ITHET International Conferences Inc. with a host university (Sakarya University in 2027)
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3, 4]
+  conference_months: [5]
+links:
+  website: https://ithet.net/
+notes:
+- Started in 2000 at the UNESCO Chair of Mechatronics, Bogazici University, Istanbul
+- Covers IT, AI and online tools in university teaching and engineering education
+- Nearly all past editions had IEEE technical co-sponsorship and were published on IEEE Xplore
+- Full papers only, 4 to 10 pages in IEEE format; no abstract stage
+- Two co-located workshops, IEETeL and PRASAE, share the submission system and follow the same IEEE requirements
+- Skips some years (no 2020, 2023 or 2025 edition in the official history)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 22nd ITHET
+  start: 2026-05-20
+  end: 2026-05-22
+  location: Lillehammer, Norway
+  url: https://ithet.net/2026-archive/
+  deadlines:
+  - kind: submission
+    date: 2026-04-03
+    label: Main track (extended from 2026-03-01)
+  - kind: notification
+    date: 2026-04-17
+  - kind: camera_ready
+    date: 2026-05-01
+- year: 2027
+  label: 23rd ITHET
+  start: 2027-05-26
+  end: 2027-05-28
+  location: Sakarya University, Sakarya, Türkiye
+  url: https://ithet.net/
+  deadlines:
+  - kind: submission
+    date: 2027-03-17
+    tz: UTC+3
+    label: All tracks
+  - kind: notification
+    date: 2027-04-16
+  - kind: camera_ready
+    date: 2027-05-01
+    tz: UTC+3
+sources:
+- https://ithet.net/
+- https://ithet.net/key-dates/
+- https://ithet.net/call-for-papers/
+- https://ithet.net/sponsors/
+- https://ithet.net/history-of-ithet/
+- https://ithet.net/2026-archive/
+- https://portal.core.edu.au/conf-ranks/?search=ITHET&by=all&source=ICORE2026
+unverified:
+- IEEE co-sponsorship for 2027 was still in progress when checked, so IEEE Xplore publication of the 2027 papers is not yet confirmed
+- Deadline time of day not stated for 2027
+- CCF 2026 list not checked directly (ccf.org.cn blocks automated access); no CCF rank recorded
+last_verified: 2026-12-23

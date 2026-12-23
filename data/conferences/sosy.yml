@@ -1,0 +1,67 @@
+id: sosy
+name: SoSy
+full_name: Solid Symposium
+type: conference
+tier: minor
+areas: [data, security]
+region: europe
+language: english
+frequency: annual
+organizer: Solid community; 2027 edition run by the University of St.Gallen
+organizer_country: [europe]
+proceedings: CEUR-WS (CEUR Workshop Proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2]
+  conference_months: [4, 5]
+links:
+  website: https://sosy2027.org/
+notes:
+- Annual meeting of the community around Solid, the open web specification that keeps personal data in user-controlled Pods
+- Held every year since 2023 in Europe (Nuremberg, Leuven, Leiden, London, St.Gallen)
+- Covers decentralized web and linked data, access control, privacy, data spaces, law, usability and AI agents on Solid
+- Accepted 2027 research papers go to CEUR-WS; posters and demos are non-archival
+- Full papers 10-15 pages, short papers 5-9 pages without references, double-blind review by at least three reviewers
+- In-person presentation required
+- Mixed audience of researchers, developers and practitioners
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-04-30
+  end: 2026-05-01
+  location: London, UK
+  url: https://sosy2026.eu/
+- year: 2027
+  start: 2027-05-10
+  end: 2027-05-12
+  location: St.Gallen, Switzerland (University of St.Gallen, SQUARE)
+  url: https://sosy2027.org/
+  deadlines:
+  - kind: submission
+    date: 2027-02-01
+    time: "23:59"
+    tz: AoE
+    label: Research papers
+  - kind: other
+    date: 2027-03-01
+    time: "23:59"
+    tz: AoE
+    label: Applications of Solid proposals
+  - kind: notification
+    date: 2027-03-11
+    label: Research papers
+  - kind: camera_ready
+    date: 2027-04-12
+    time: "23:59"
+    tz: AoE
+sources:
+- https://sosy2027.org/
+- https://easychair.org/cfp/SoSy2027
+- https://sosy2026.eu/
+- https://portal.core.edu.au/conf-ranks/?search=SoSy&by=all&source=ICORE2026
+unverified:
+- Poster and demo deadline (March 2027, exact date not announced)
+- 2026 submission deadline and proceedings not recorded
+last_verified: 2026-12-23

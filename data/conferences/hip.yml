@@ -1,0 +1,65 @@
+id: hip
+name: HIP
+full_name: International Workshop on Historical Document Imaging and Processing
+type: workshop
+tier: minor
+areas: [vision, ai, nlp]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Workshop organizers (Berlin State Library, University of Salford, EPFL), at ICDAR, endorsed by IAPR
+organizer_country: [europe]
+proceedings: ACM DL (earlier editions; 2026 venue not stated)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5]
+  conference_months: [8, 9]
+links:
+  website: https://blog.sbb.berlin/hip2026/
+notes:
+- Satellite workshop of ICDAR on digitization, restoration, recognition and retrieval of historical documents
+- Held with ICDAR in every odd year from 2011 to 2023, then in 2026 (8th edition)
+- Earlier proceedings are in the ACM Digital Library
+- The 2026 edition was a one-day event at TU Wien with oral presentations only; submissions followed the ICDAR guidelines and template, and anonymizing was optional
+- Not listed in ICORE2026
+editions:
+- year: 2023
+  label: 7th edition
+  start: 2023-08-25
+  end: 2023-08-26
+  location: San José, California, USA (with ICDAR 2023)
+  url: https://blog.sbb.berlin/hip2023/
+  deadlines:
+  - kind: submission
+    date: 2023-05-12
+    tz: AoE
+    label: Extended from 2023-04-28
+  - kind: notification
+    date: 2023-06-16
+- year: 2026
+  label: 8th edition
+  start: 2026-09-03
+  end: 2026-09-03
+  location: Vienna, Austria (with ICDAR 2026)
+  url: https://blog.sbb.berlin/hip2026/
+  deadlines:
+  - kind: submission
+    date: 2026-05-26
+    tz: AoE
+    label: Extended from 2026-05-22
+  - kind: notification
+    date: 2026-06-22
+  - kind: camera_ready
+    date: 2026-07-07
+sources:
+- https://blog.sbb.berlin/hip2026/
+- https://blog.sbb.berlin/hip2023/
+- https://blog.sbb.berlin/hip2021/
+- https://icdar2026.org/index.php/workshops/
+- https://icdar2026.org/index.php/call-for-workshops/
+- https://portal.core.edu.au/conf-ranks/?search=HIP&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Where the 2026 proceedings are published; the workshop page does not say, and ICDAR 2026 offered its workshops an optional Springer LNCS volume

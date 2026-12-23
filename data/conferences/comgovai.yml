@@ -1,0 +1,51 @@
+id: comgovai
+name: ComGovAI
+full_name: International Workshop on Software Community Governance in the Age of AI
+type: workshop
+tier: minor
+areas: [software, ai]
+region: worldwide
+language: english
+organizer: Workshop organizers (Beihang University, Beijing Institute of Technology, University College Cork, Northern Arizona University), co-located with ACM FSE
+organizer_country: [china, europe, usa]
+proceedings: ACM DL (planned, through the FSE proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2]
+  conference_months: [7]
+links:
+  website: https://comgovai2027.github.io/
+notes:
+- Workshop on how software communities govern AI-assisted contributions and agents (disclosure rules, permissions, accountability, maintainer workload)
+- First edition in 2027, a full-day in-person workshop at FSE 2027 in Shenzhen
+- Extended abstracts of 2 to 5 pages including references; early research, position statements, experience reports and tool demonstrations
+- Single-anonymous review with at least three reviews per submission; submission through HotCRP
+- FSE treats extended abstracts of up to 5 pages as free of article processing charges
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  start: 2027-07-12
+  end: 2027-07-13
+  location: Shenzhen, China (with FSE 2027)
+  url: https://comgovai2027.github.io/
+  deadlines:
+  - kind: submission
+    date: 2027-02-11
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-03-18
+  - kind: camera_ready
+    date: 2027-04-08
+    time: "23:59"
+    tz: AoE
+sources:
+- https://comgovai2027.github.io/
+- https://conf.researchr.org/track/fse-2027/fse-2027-workshops
+- https://portal.core.edu.au/conf-ranks/?search=ComGovAI&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The workshop day is still to be announced; July 12-13, 2027 are the FSE 2027 workshop days
+- The organizers say they intend to publish in the ACM Digital Library through the FSE proceedings; not yet confirmed

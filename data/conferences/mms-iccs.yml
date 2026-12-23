@@ -1,0 +1,68 @@
+id: mms-iccs
+name: MMS
+full_name: (Credible) Multiscale Modelling and Simulation Workshop
+type: workshop
+tier: minor
+areas: [general, ai]
+region: europe
+language: english
+frequency: annual
+organizer: Workshop chairs (Brunel University of London, Clemson University, CWI, University of Amsterdam, PSNC); co-located with ICCS
+organizer_country: [international]
+proceedings: Springer LNCS (ICCS workshops volumes)
+archival: true
+indexing: [Scopus, EI, CPCI]
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2]
+  conference_months: [6, 7]
+links:
+  website: https://mms.computationalscience.nl/
+notes:
+- Long-running thematic track of ICCS, held every year since 2004
+- Covers coupling of models across scales, verification and validation, uncertainty quantification, and running multiscale workflows on HPC and cloud
+- Full papers of 12 to 15 pages or short papers of 6 to 8 pages through the ICCS EasyChair site; single-blind review
+- The organizers say that about 30% of the submitted full papers are selected for the proceedings
+- An abstract only option is presented and printed in a book of abstracts, not in LNCS
+- Selected papers are invited to a special issue of the Journal of Computational Science
+- Not listed in ICORE2026 (ICCS itself is a Multiconference there)
+editions:
+- year: 2026
+  label: With ICCS 2026
+  start: 2026-06-29
+  end: 2026-07-01
+  location: Hamburg, Germany
+  url: https://mms.computationalscience.nl/?page_id=334
+  deadlines:
+  - kind: submission
+    date: 2026-02-24
+    label: Final deadline
+  - kind: notification
+    date: 2026-03-23
+  - kind: camera_ready
+    date: 2026-04-10
+- year: 2027
+  label: 24th edition, with ICCS 2027
+  start: 2027-07-12
+  end: 2027-07-14
+  location: Krakow, Poland
+  url: https://mms.computationalscience.nl/
+  deadlines:
+  - kind: submission
+    date: 2027-02-05
+    tz: AoE
+  - kind: notification
+    date: 2027-04-05
+  - kind: camera_ready
+    date: 2027-04-23
+sources:
+- https://mms.computationalscience.nl/
+- https://mms.computationalscience.nl/?page_id=334
+- https://www.iccs-meeting.org/iccs2027/workshops/
+- https://www.iccs-meeting.org/iccs2027/call-for-papers/
+- https://www.iccs-meeting.org/iccs2026/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=MMS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Workshop day within ICCS not stated; the dates are those of the whole conference

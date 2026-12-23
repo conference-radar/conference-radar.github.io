@@ -1,0 +1,70 @@
+id: aim-france
+name: AIM (France)
+full_name: Conference annuelle de l'Association Information et Management
+name_local: Conférence annuelle de l'Association Information et Management
+type: conference
+tier: domestic
+areas: [data, general]
+region: europe
+language: mixed
+frequency: annual
+organizer: Association Information et Management (AIM) with the host schools (Grenoble Ecole de Management and Grenoble IAE-INP in 2027)
+organizer_country: [europe]
+proceedings: AIM website (Actes des conférences)
+archival: false
+rank:
+  core: Unranked
+fee: 450 EUR academic, 250 EUR student (2027, early registration)
+typical:
+  deadline_months: [1, 2]
+  conference_months: [5]
+links:
+  website: https://aim2027.sciencesconf.org/
+notes:
+- Annual conference of the French-speaking information systems management community, run by the association AIM (founded 1991)
+- Papers in French or English, double-blind review
+- Full papers of 12 to 16 pages, work in progress of 5 to 8 pages, teaching cases and workshop proposals
+- Papers are posted in the conference archive on the AIM website (editions 2000 to 2025 listed); no formal publisher series
+- Topics include information systems security, digital health, supply chain digitalization, finance and digital ethics
+- Management-oriented rather than technical
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 31st edition
+  start: 2026-05-20
+  end: 2026-05-22
+  location: Neuchatel, Switzerland
+  url: https://aim2026.sciencesconf.org/
+  deadlines:
+  - kind: submission
+    date: 2026-02-01
+    label: Papers (extended from 2026-01-18)
+  - kind: notification
+    date: 2026-03-31
+  - kind: camera_ready
+    date: 2026-04-27
+- year: 2027
+  label: 32nd edition
+  start: 2027-05-18
+  end: 2027-05-20
+  location: Grenoble, France
+  url: https://aim2027.sciencesconf.org/
+  deadlines:
+  - kind: submission
+    date: 2027-01-18
+  - kind: notification
+    date: 2027-04-02
+  - kind: camera_ready
+    date: 2027-04-23
+sources:
+- https://aim2027.sciencesconf.org/
+- https://aim2027.sciencesconf.org/page/dates_importantes
+- https://aim2027.sciencesconf.org/page/informations
+- https://aim2027.sciencesconf.org/page/organisateurs
+- https://aim2027.sciencesconf.org/page/princing
+- https://aim2026.sciencesconf.org/page/dates_importantes
+- https://aim.asso.fr/fr/publications/actes-conferences
+- https://portal.core.edu.au/conf-ranks/?search=AIM&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2026 papers were not yet listed in the conference archive on the AIM website

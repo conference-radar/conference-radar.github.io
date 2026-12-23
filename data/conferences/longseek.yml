@@ -1,0 +1,53 @@
+id: longseek
+name: LongSeek
+full_name: Workshop on Long-Horizon Information Seeking
+type: workshop
+tier: minor
+areas: [data, nlp, ai]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Workshop organizers (University of Edinburgh, Rochester Institute of Technology, Clemson University, Yale University, University of Manchester, University of Amsterdam, Google DeepMind, Amazon, Databricks); co-located with ACM WSDM
+organizer_country: [europe, usa]
+proceedings: ACM WSDM Companion Proceedings
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [12]
+  conference_months: [2]
+links:
+  website: https://longseek-workshop.github.io/
+notes:
+- New half-day workshop on search agents that work over many steps or over long periods (memory, optimization, evaluation)
+- First edition with WSDM 2027 in Hong Kong
+- Papers up to 5 pages including references and appendices, ACM sigconf format, double-blind, via Microsoft CMT
+- Accepted papers go into the WSDM 2027 Companion Proceedings; a non-archival option is available on request
+- In-person presentation only; papers not presented in person are excluded from the proceedings
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: 1st edition, with WSDM 2027
+  start: 2027-02-19
+  end: 2027-02-19
+  location: Hong Kong, China (with WSDM 2027)
+  url: https://longseek-workshop.github.io/wsdm2027/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-12-07
+    time: "23:59"
+    tz: AoE
+    label: Extended from November 30
+  - kind: notification
+    date: 2026-12-18
+    time: "23:59"
+    tz: AoE
+sources:
+- https://longseek-workshop.github.io/
+- https://www.wsdm-conference.org/2027/accepted-workshops.html
+- https://portal.core.edu.au/conf-ranks/?search=LongSeek&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Camera-ready date not announced yet
+- Not known whether there will be further editions

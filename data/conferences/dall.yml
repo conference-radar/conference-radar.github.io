@@ -1,0 +1,55 @@
+id: dall
+name: DALL
+full_name: Workshop on Document Analysis of Low-resource Languages
+type: workshop
+tier: minor
+areas: [vision, nlp, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Xizang University, Kyushu University and University of Electronic Science and Technology of China (workshop chairs); co-located with ICDAR
+organizer_country: [china, japan]
+proceedings: Springer LNCS (ICDAR workshop proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5]
+  conference_months: [9]
+links:
+  website: https://icdar-dall.github.io/
+notes:
+- Workshop of ICDAR on OCR, handwriting recognition, layout analysis and document understanding for low-resource languages
+- 1st edition with ICDAR 2025; the 2nd in 2026 was a half-day (morning) program in Vienna
+- Double-blind review with a rebuttal phase; up to 17 pages in Springer LNCS format, all included
+- Accepted papers go to the ICDAR workshop proceedings
+- At least one author of each accepted paper must register for the workshop
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 2nd DALL, with ICDAR 2026
+  start: 2026-09-03
+  end: 2026-09-03
+  location: Vienna, Austria (with ICDAR 2026)
+  url: https://icdar-dall.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-05-30
+    label: Extended from 2026-05-01
+  - kind: notification
+    date: 2026-06-17
+  - kind: camera_ready
+    date: 2026-06-25
+sources:
+- https://icdar-dall.github.io/
+- https://icdar2026.org/index.php/workshops/
+- https://icdar2026.org/index.php/call-for-workshops/
+- https://icdar2026.org/index.php/program-overview/
+- https://www.icdar2025.com/
+- https://portal.core.edu.au/conf-ranks/?search=DALL&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The workshop page says only "ICDAR 2026 workshop proceedings"; Springer LNCS is taken from the ICDAR 2026 call for workshops
+- Time and time zone of deadlines not stated
+- No 2027 edition announced yet

@@ -1,0 +1,87 @@
+id: tfpie
+name: TFPIE
+full_name: International Workshop on Trends in Functional Programming in Education
+type: workshop
+tier: minor
+areas: [software]
+region: worldwide
+language: english
+frequency: annual
+organizer: TFPIE steering committee, held together with TFP
+organizer_country: [international]
+proceedings: EPTCS (Electronic Proceedings in Theoretical Computer Science)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [11, 12]
+  conference_months: [1, 3]
+links:
+  website: https://wiki.tfpie.science.ru.nl/Main_Page
+notes:
+- One-day workshop on using functional programming in teaching, held right before the TFP symposium
+- In 2027 authors choose formal review before the workshop (full papers) or after it (draft papers presented first)
+- Papers of 7 to 20 pages in EPTCS style for formal review; drafts can be extended abstracts of 4 to 6 pages
+- Short abstracts are also accepted for best-lecture presentations
+- Single-blind review; submission via EasyChair
+- Registration covers both TFP and TFPIE
+- Recent venues are Boston 2023, Seton Hall 2024, Oxford 2025 and Odense 2026
+- 2025 proceedings are EPTCS 424
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-01-26
+  end: 2026-01-26
+  location: Odense, Denmark (with TFP 2026)
+  url: https://wiki.tfpie.science.ru.nl/TFPIE2026
+  deadlines:
+  - kind: submission
+    date: 2025-12-26
+    tz: AoE
+    label: Drafts and abstracts for presentation
+  - kind: notification
+    date: 2025-12-30
+  - kind: other
+    date: 2026-04-22
+    tz: AoE
+    label: Submission for formal review after the workshop
+  - kind: notification
+    date: 2026-05-27
+    label: Formal review
+  - kind: camera_ready
+    date: 2026-06-24
+    tz: AoE
+- year: 2027
+  start: 2027-03-12
+  end: 2027-03-12
+  location: Kyoto, Japan (Kyoto University, with TFP 2027)
+  url: https://wiki.tfpie.science.ru.nl/TFPIE2027
+  deadlines:
+  - kind: submission
+    date: 2026-11-19
+    tz: AoE
+    label: Full papers (review before the workshop)
+  - kind: notification
+    date: 2026-12-17
+    label: Full papers
+  - kind: submission
+    date: 2027-02-04
+    tz: AoE
+    label: Draft papers
+  - kind: notification
+    date: 2027-02-11
+    label: Draft papers
+  - kind: other
+    date: 2027-04-08
+    tz: AoE
+    label: Submission for review after the workshop
+  - kind: notification
+    date: 2027-05-12
+    label: Review after the workshop
+sources:
+- https://wiki.tfpie.science.ru.nl/Main_Page
+- https://wiki.tfpie.science.ru.nl/TFPIE2027
+- https://wiki.tfpie.science.ru.nl/TFPIE2026
+- https://doi.org/10.4204/EPTCS.424
+- https://portal.core.edu.au/conf-ranks/?search=TFPIE&by=all&source=ICORE2026
+last_verified: 2026-12-23

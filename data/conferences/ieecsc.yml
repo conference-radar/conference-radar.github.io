@@ -1,0 +1,63 @@
+id: ieecsc
+name: IEEE IEECSC
+full_name: IEEE International Conference on Electrical Energy Conversion Systems and Control
+type: conference
+tier: minor
+areas: [general]
+region: china
+language: english
+frequency: annual
+organizer: Shanghai Electrical Apparatus Research Institute, with North China Electric Power University and Tsinghua University as sponsors and IEEE IAS as technical sponsor in 2027
+organizer_country: [china]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1, 3, 4]
+  conference_months: [5]
+links:
+  website: https://ieee-ieecsc.net/
+notes:
+- Electrical machines and drives, power electronics, power systems and renewable energy
+- Held in a different Chinese city each year, Shanghai (2024), Chongqing (2025), Changsha (2026) and Beijing (2027)
+- Peer-reviewed papers are published in IEEE conference proceedings and submitted to IEEE Xplore
+- 20% of the papers are eligible for submission to IEEE Transactions on Industry Applications
+- Abstract-only submissions can be presented but are not published
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 3rd edition
+  start: 2026-05-15
+  end: 2026-05-17
+  location: Changsha, China
+  url: https://ieee-ieecsc.net/2026index.html
+  deadlines:
+  - kind: submission
+    date: 2026-03-15
+  - kind: notification
+    date: 2026-04-15
+  - kind: camera_ready
+    date: 2026-04-30
+- year: 2027
+  label: 4th edition
+  start: 2027-05-14
+  end: 2027-05-16
+  location: Beijing, China
+  url: https://ieee-ieecsc.net/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-17
+  - kind: notification
+    date: 2027-02-17
+  - kind: camera_ready
+    date: 2027-03-17
+sources:
+- https://ieee-ieecsc.net/
+- https://ieee-ieecsc.net/sub.html
+- https://ieee-ieecsc.net/2026index.html
+- https://ieee-ieecsc.net/2025/index.html
+- https://ieee-ieecsc.net/2024/index.html
+- https://portal.core.edu.au/conf-ranks/?search=IEECSC&by=all&source=ICORE2026
+last_verified: 2026-12-23

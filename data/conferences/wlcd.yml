@@ -1,0 +1,57 @@
+id: wlcd
+name: WLCD
+full_name: Workshop on What LLMs Can(not) Do
+type: workshop
+tier: minor
+areas: [nlp, ai]
+region: worldwide
+language: english
+organizer: WLCD organizers (TU Munich, KIT, ETH Zurich, Utrecht University, Leipzig University and others), at COLING
+organizer_country: [europe]
+proceedings: COLING 2027 workshop proceedings (archival option)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2]
+  conference_months: [5]
+links:
+  website: https://what-llms-can-not-do.org/
+notes:
+- New workshop; 1st edition in 2027, co-located with COLING 2027 in Macau (workshop W15) and listed as an ACL-sponsored event
+- Papers must compare LLMs with humans on objective natural language tasks, using out-of-the-box models without fine-tuning or tools
+- Long papers up to 8 pages, short papers up to 4 pages, and update papers of 2 to 4 pages that re-test older findings on newer models; ACL format
+- Every format can be archival or non-archival, at the choice of the authors
+- Takes direct submissions on OpenReview and papers already reviewed in ACL Rolling Review
+- The organizers also keep a public survey table of benchmarks comparing LLMs with humans
+- Not listed in CORE ICORE2026
+editions:
+- year: 2027
+  label: 1st WLCD, with COLING 2027 (one day, May 13 or 14)
+  start: 2027-05-13
+  end: 2027-05-14
+  location: Macau, China
+  url: https://what-llms-can-not-do.org/cfp
+  deadlines:
+  - kind: submission
+    date: 2027-02-15
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-03-05
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-03-12
+    time: "23:59"
+    tz: AoE
+sources:
+- https://what-llms-can-not-do.org/cfp
+- https://what-llms-can-not-do.org/
+- https://www.aclweb.org/portal/node/14669
+- https://2027.coling-iccl.org/program/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=WLCD&by=all&source=ICORE2026
+unverified:
+- Exact day not fixed; the call says a full day on one of May 13 and 14, 2027 (the ACL portal entry lists May 13)
+- The call does not name where archival papers are published (ACL Anthology not mentioned)
+last_verified: 2026-12-23

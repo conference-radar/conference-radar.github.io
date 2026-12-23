@@ -1,0 +1,81 @@
+id: deon
+name: DEON
+full_name: International Conference on Deontic Logic and Normative Systems
+type: conference
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: biennial
+organizer: Society of Deontic Logic and Normative Systems; hosted by Zhejiang University in 2027
+organizer_country: [international]
+proceedings: College Publications (open-access book)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [6, 7]
+links:
+  website: https://deonconferences.org/
+notes:
+- Formal study of norms, obligation and permission across computer science, AI, philosophy, linguistics and law
+- Held every two years since 1991; 2027 is the first edition in Asia
+- Double-blind review, up to 15 pages without references and appendix
+- The 2025 proceedings were also published by College Publications
+- 2027 special focus is normativity under uncertainty
+- Follows LNGAI 2027 at the same venue and precedes CLAR 2027 in Jinan
+- Not ranked in ICORE2026
+editions:
+- year: 2025
+  label: 17th edition
+  start: 2025-06-30
+  end: 2025-07-03
+  location: Vienna, Austria
+  url: https://sites.google.com/view/deon-2025/home
+  deadlines:
+  - kind: abstract
+    date: 2025-03-05
+    tz: AoE
+    label: Extended
+  - kind: submission
+    date: 2025-03-13
+    tz: AoE
+    label: Extended
+  - kind: notification
+    date: 2025-05-08
+    tz: AoE
+  - kind: camera_ready
+    date: 2025-05-26
+    tz: AoE
+- year: 2027
+  label: 18th edition
+  start: 2027-06-29
+  end: 2027-07-01
+  location: Hangzhou, China
+  url: https://www.zlaire.net/deon2027/
+  deadlines:
+  - kind: abstract
+    date: 2027-03-05
+    tz: AoE
+  - kind: submission
+    date: 2027-03-12
+    tz: AoE
+  - kind: notification
+    date: 2027-05-06
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-05-24
+    tz: AoE
+sources:
+- https://www.zlaire.net/deon2027/
+- https://www.zlaire.net/deon2027/call-for-papers/index.html
+- https://www.zlaire.net/deon2027/program/proceedings/index.html
+- https://deonconferences.org/
+- https://deonconferences.org/past_conferences/
+- https://deonconferences.org/proc/deon2025bib.html
+- https://sites.google.com/view/deon-2025/home
+- https://portal.core.edu.au/conf-ranks/?search=DEON&by=all&source=ICORE2026
+unverified:
+- Acceptance rate not found
+last_verified: 2026-12-23

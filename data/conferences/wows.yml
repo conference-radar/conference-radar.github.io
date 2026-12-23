@@ -1,0 +1,71 @@
+id: wows
+name: WOWS
+full_name: International Workshop on Open Web Search
+type: workshop
+tier: minor
+areas: [data, ai]
+region: europe
+language: english
+frequency: annual
+organizer: Open Search Foundation with the University of Passau, Radboud University, Friedrich Schiller University Jena and the University of Kassel; co-located with ECIR
+organizer_country: [europe]
+proceedings: CEUR-WS
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2, 3]
+  conference_months: [3, 4]
+links:
+  website: https://opensearchfoundation.org/events-osf/wows2026/
+paused: "Not among the ECIR 2027 accepted workshops; no 2027 edition or move found (checked 2026-12-23)"
+notes:
+- Workshop on open and collaborative web search, covering crawling, open web indexes, search engine deployment and evaluation
+- Held with the European Conference on Information Retrieval (ECIR) since 2024 (Glasgow 2024, Lucca 2025, Delft 2026)
+- Proceedings in CEUR-WS (2024 Vol-3689, 2025 Vol-4137)
+- Two calls, one for papers and one for the WOWS-Eval shared task on the Open Web Index
+- Papers of 5 to 12 pages in the single-column CEUR-WS format; single-blind review
+- "Small: all 6 submitted papers were accepted in 2025"
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 2nd WOWS
+  start: 2025-04-10
+  end: 2025-04-10
+  location: Lucca, Italy (with ECIR 2025)
+  url: https://opensearchfoundation.org/events-osf/wows2025/
+  deadlines:
+  - kind: submission
+    date: 2025-02-26
+    label: Papers (extended)
+  - kind: other
+    date: 2025-03-18
+    label: WOWS-Eval shared task submission
+- year: 2026
+  label: 3rd WOWS
+  start: 2026-04-02
+  end: 2026-04-02
+  location: Delft, The Netherlands (with ECIR 2026)
+  url: https://opensearchfoundation.org/events-osf/wows2026/
+  deadlines:
+  - kind: submission
+    date: 2026-03-12
+    label: Papers (extended)
+  - kind: other
+    date: 2026-03-18
+    label: WOWS-Eval shared task submission
+sources:
+- https://opensearchfoundation.org/events-osf/wows2026/
+- https://opensearchfoundation.org/events-osf/wows2025/
+- https://opensearchfoundation.org/wows2024/
+- https://opensearchfoundation.org/events-osf/
+- https://ecir2026.eu/programme/workshops
+- https://www.ecir2027.co.uk/accepted-tracks
+- https://ceur-ws.org/
+- https://ceur-ws.org/Vol-4137/
+- https://ceur-ws.org/Vol-3689/
+- https://portal.core.edu.au/conf-ranks/?search=WOWS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No CEUR-WS volume for WOWS 2026 found as of 2026-12-23; the 2026 page only asks for the CEUR-WS format
+- The important dates list on the 2026 page still shows the 2025 paper deadline; the extended date in the call is used

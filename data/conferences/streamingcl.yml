@@ -1,0 +1,72 @@
+id: streamingcl
+name: StreamingCL (AAAI)
+full_name: Streaming Continual Learning Bridge at AAAI
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Organizers from Victoria University of Wellington (chair), University of Waikato, Halmstad University, University of Pisa, Politecnico di Milano, William & Mary and TU Dortmund University; part of the AAAI Bridge Program
+organizer_country: [new-zealand, europe, usa]
+proceedings: CEUR-WS
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [11, 12]
+  conference_months: [1, 2]
+links:
+  website: https://streamingcl2027.capymoa.org
+notes:
+- Bridge program event at the AAAI conference that joins continual learning, streaming machine learning and time series analysis; the 2027 edition adds agentic AI
+- 1st edition at AAAI-26 in Singapore with about 60 attendees; CEUR-WS Vol-4183 holds 7 papers accepted from 13 archival-track submissions
+- Short papers of 5 to 9 pages and regular papers of 10 to 12 pages, excluding references, in CEURART single-column format
+- Showcase track for previously published work; these papers do not go to CEUR-WS
+- Single-blind review by two reviewers in the main track
+- Papers must be presented in person; attendance requires AAAI registration
+- The Streaming Continual Learning Workshop at ECML PKDD 2026 is a separate event
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition
+  start: 2026-01-21
+  end: 2026-01-21
+  location: Singapore (with AAAI-26)
+  url: https://streamingcl.capymoa.org/
+  deadlines:
+  - kind: submission
+    date: 2025-11-07
+    label: Extended from 2025-10-31
+  - kind: notification
+    date: 2025-11-14
+- year: 2027
+  label: 2nd edition
+  start: 2027-02-16
+  end: 2027-02-16
+  location: Montreal, Canada (with AAAI-27)
+  url: https://streamingcl2027.capymoa.org
+  deadlines:
+  - kind: submission
+    date: 2026-12-04
+    label: Extended from 2026-12-01
+  - kind: notification
+    date: 2026-12-13
+  - kind: camera_ready
+    date: 2027-01-24
+    label: Pre-proceedings
+  - kind: camera_ready
+    date: 2027-03-07
+    label: Final proceedings
+sources:
+- https://streamingcl2027.capymoa.org
+- https://streamingcl2027.capymoa.org/call-for-papers
+- https://streamingcl2027.capymoa.org/organizers
+- https://streamingcl.capymoa.org/
+- https://streamingcl.capymoa.org/call-for-papers
+- https://aaai.org/conference/aaai/aaai-27/bridge-program/
+- https://ceur-ws.org/Vol-4183/
+- https://portal.core.edu.au/conf-ranks/?search=StreamingCL&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 home page gives February 16 in one place and February 16 to 17 in another; the AAAI-27 program lists it as a one-day bridge on February 16

@@ -1,0 +1,64 @@
+id: cas-romania
+name: CAS (Romania)
+full_name: International Semiconductor Conference
+type: conference
+tier: minor
+areas: [communications, general]
+region: europe
+language: english
+frequency: annual
+organizer: IMT Bucharest (National Institute for Research and Development in Microtechnologies), co-sponsored by IEEE Electron Devices Society
+organizer_country: [europe]
+proceedings: IEEE Xplore
+archival: true
+indexing: [Web of Science]
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5]
+  conference_months: [9, 10]
+links:
+  website: https://www.imt.ro/cas/
+notes:
+- Annual conference held in Romania since 1978, international since 1991 and an IEEE event since 1995; 50th edition in 2027
+- Micro and nanoelectronics, photonics, microwave and millimeter-wave circuits, microsensors, semiconductor devices, integrated circuits
+- Proceedings in IEEE Xplore from 1995 on, also indexed in Web of Science
+- 4-page papers; 2-page papers can be presented but are not published in the proceedings
+- Dedicated student sessions with best student paper awards
+- Selected papers invited to extended versions in the Romanian journal ROMJIST
+- About 200 participants per year; recent editions at Hotel Sinaia in the mountain resort of Sinaia
+- Not listed in ICORE2026 or on the CCF 2026 list; not related to the Workshop on Computational Affective Science (CAS)
+editions:
+- year: 2027
+  label: 50th edition
+  start: 2027-09-28
+  end: 2027-10-01
+  location: Sinaia, Romania
+  url: https://www.imt.ro/cas/
+  deadlines:
+  - kind: submission
+    date: 2027-05-10
+    label: Regular papers
+  - kind: notification
+    date: 2027-06-07
+  - kind: camera_ready
+    date: 2027-06-18
+- year: 2026
+  label: 49th edition
+  start: 2026-10-14
+  end: 2026-10-17
+  location: Sinaia, Romania
+  url: https://www.imt.ro/cas/programme_2026.php
+sources:
+- https://www.imt.ro/cas/
+- https://www.imt.ro/cas/paper_submission.php
+- https://www.imt.ro/cas/callforpapers.php
+- https://www.imt.ro/cas/2027/CAS_2027_Call_for_Papers.pdf
+- https://www.imt.ro/cas/history.php
+- https://www.imt.ro/cas/publishing.php
+- https://www.imt.ro/cas/2026/ProgramCAS2026.pdf
+- https://portal.core.edu.au/conf-ranks/?search=Semiconductor&by=all&source=ICORE2026
+unverified:
+- 2026 submission deadline no longer shown on the site
+- Deadline time zone not stated
+last_verified: 2026-12-23

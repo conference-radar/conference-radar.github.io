@@ -1,0 +1,65 @@
+id: icaa
+name: ICAA
+full_name: International Conference on Applied Algorithms
+type: conference
+tier: minor
+areas: [general]
+region: south-asia
+language: english
+frequency: annual
+organizer: Department of Computer Science and Engineering, Heritage Institute of Technology, Kolkata
+organizer_country: [india]
+proceedings: Springer LNCS
+archival: true
+indexing: [EI, Scopus, DBLP]
+rank:
+  core: Unranked
+fee: 300 USD for foreign authors, 9,000 INR for Indian academics, 7,000 INR for Indian students (2027, early bird)
+typical:
+  deadline_months: [9]
+  conference_months: [1]
+links:
+  website: https://www.icaa.co.in/2027
+notes:
+- Design, analysis, implementation and experimental evaluation of algorithms and data structures for real-world problems
+- Proceedings in Springer LNCS (2014, 2025 and 2026 volumes)
+- First held in 2014, restarted in 2025 and held every January in Kolkata since then
+- The 2027 edition is hybrid
+- At least one author per paper must register by the early-bird date for the paper to be in the proceedings
+- Not listed in ICORE2026; not the same venue as ICAART
+editions:
+- year: 2026
+  start: 2026-01-07
+  end: 2026-01-09
+  location: Kolkata, India
+  url: https://link.springer.com/conference/icaa
+- year: 2027
+  start: 2027-01-06
+  end: 2027-01-08
+  location: Kolkata, India (Heritage Institute of Technology, hybrid)
+  url: https://www.icaa.co.in/2027
+  deadlines:
+  - kind: submission
+    date: 2026-09-16
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2026-09-01
+  - kind: notification
+    date: 2026-10-27
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-11-09
+    time: "23:00"
+    tz: IST
+sources:
+- https://www.icaa.co.in/2027
+- https://www.icaa.co.in/2027/impdates
+- https://www.icaa.co.in/2027/callforpapers
+- https://www.icaa.co.in/2027/proceedings
+- https://www.icaa.co.in/2027/registrationfees
+- https://link.springer.com/conference/icaa
+- https://portal.core.edu.au/conf-ranks/?search=ICAA&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadlines of the 2026 edition not found (the 2026 site is offline)

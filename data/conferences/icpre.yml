@@ -1,0 +1,70 @@
+id: icpre
+name: ICPRE
+full_name: International Conference on Power and Renewable Energy
+type: conference
+tier: minor
+areas: [communications, general]
+region: china
+language: english
+frequency: annual
+organizer: Host university changes each year (Hohai University in 2027; Shanghai University of Electric Power, Shanghai Jiao Tong University and Shanghai University in 2026)
+organizer_country: [china]
+proceedings: IEEE Xplore
+archival: true
+indexing: [EI, Scopus]
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [9]
+links:
+  website: https://www.icpre.org/
+notes:
+- Annual power engineering conference in China since 2016, hosted by a different university most years
+- Covers power system operation, power electronics, renewable energy and storage, AI for energy, and electric transportation
+- Proceedings are in IEEE Xplore for 2016, 2017 and 2019 to 2025; the 2018 edition appeared in E3S Web of Conferences
+- The 2027 call says the proceedings will be submitted to EI Compendex and Scopus
+- About 500 participants from around 20 countries and regions in 2026, on site and online
+- Papers of at least 4 pages; an abstract-only track allows a talk without publication
+- About 20% of accepted papers are recommended to IEEE IAS periodicals
+- Different from IPRECON and EPREC, which are Indian conferences with similar names
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 10th edition
+  start: 2025-09-20
+  end: 2025-09-23
+  location: Hangzhou, China
+  url: https://www.icpre.org/2025.html
+- year: 2026
+  label: 11th edition
+  start: 2026-09-18
+  end: 2026-09-21
+  location: Shanghai, China
+  url: https://www.icpre.org/2026.html
+- year: 2027
+  label: 12th edition
+  start: 2027-09-24
+  end: 2027-09-27
+  location: Nanjing, China
+  url: https://www.icpre.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-03-05
+  - kind: notification
+    date: 2027-04-05
+  - kind: camera_ready
+    date: 2027-08-30
+    label: Final paper submission
+sources:
+- https://www.icpre.org/
+- https://www.icpre.org/date.html
+- https://www.icpre.org/submission.html
+- https://www.icpre.org/2026.html
+- https://www.icpre.org/2025.html
+- https://ieeexplore.ieee.org/xpl/conhome/11273797/proceeding
+- https://portal.core.edu.au/conf-ranks/?search=ICPRE&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 page does not name the publisher; IEEE Xplore is taken from the earlier editions

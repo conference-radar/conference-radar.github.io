@@ -1,0 +1,61 @@
+id: rie
+name: RiE
+full_name: International Conference on Robotics in Education
+type: conference
+tier: minor
+areas: [general, ai]
+region: europe
+language: english
+frequency: annual
+organizer: RiE conference chairs; 2027 host Charles University (Faculty of Mathematics and Physics) with Slovak University of Technology in Bratislava
+organizer_country: [europe]
+proceedings: Springer LNNS
+archival: true
+rank:
+  core: Unranked
+fee: 400 EUR early, 300 EUR reduced for students (2027)
+typical:
+  deadline_months: [1]
+  conference_months: [4, 5]
+links:
+  website: https://rie.science/
+notes:
+- Educational robotics, robotics curricula, robot contests and AI in school robotics
+- Proceedings in Springer Lecture Notes in Networks and Systems (RiE 2026 -> LNNS volume 2102)
+- Regular papers up to 12 pages, short papers with a poster up to 6 pages; short messages are not in the Springer volume
+- Single-blind review by at least two programme committee members
+- On-site only; every accepted paper must be presented in person
+- "Recent hosts: Limassol 2023, Koblenz 2024, Thessaloniki 2025, Wolfenbuettel 2026"
+editions:
+- year: 2026
+  start: 2026-04-15
+  end: 2026-04-17
+  location: Wolfenbuettel, Germany
+  url: https://rie.science/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-01-31
+    label: Extended from 2026-01-15
+  - kind: notification
+    date: 2026-03-01
+- year: 2027
+  start: 2027-05-26
+  end: 2027-05-29
+  location: Prague, Czech Republic
+  url: https://rie.science/2027/index.html
+  deadlines:
+  - kind: submission
+    date: 2027-01-31
+  - kind: notification
+    date: 2027-03-15
+  - kind: camera_ready
+    date: 2027-04-15
+sources:
+- https://rie.science/2027/index.html
+- https://rie.science/2027/authors.html
+- https://rie.science/2027/history.html
+- https://rie.science/2026/
+- https://link.springer.com/conference/rie
+- https://link.springer.com/book/10.1007/978-3-032-33868-6
+- https://portal.core.edu.au/conf-ranks/?search=RiE&by=all&source=ICORE2026
+last_verified: 2026-12-23

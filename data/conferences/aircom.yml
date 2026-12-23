@@ -1,0 +1,53 @@
+id: aircom
+name: AIRCom
+full_name: Workshop on AI Rooted in Communities
+type: workshop
+tier: minor
+areas: [nlp, ai]
+region: worldwide
+language: english
+organizer: Workshop committee led by IIT Delhi, with members from the USA, UK, Germany and Japan; co-located with NAACL
+organizer_country: [india]
+proceedings: NAACL 2027 workshop proceedings
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2]
+  conference_months: [6]
+links:
+  website: https://aircom2027.github.io/
+notes:
+- Workshop on language technology for Indigenous, endangered, minority and other under-resourced language communities
+- First edition is a one-day hybrid workshop with NAACL 2027 in San Francisco
+- Archival long papers up to 8 pages and short papers up to 4 pages in ACL style, on OpenReview, with a separate ARR commitment portal
+- Non-archival extended abstracts up to 2 pages are also accepted and are not published
+editions:
+- year: 2027
+  label: 1st edition, with NAACL 2027
+  start: 2027-06-02
+  end: 2027-06-02
+  location: San Francisco, USA (hybrid, with NAACL 2027)
+  url: https://aircom2027.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-02-05
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-03-26
+  - kind: camera_ready
+    date: 2027-04-16
+    time: "23:59"
+    tz: AoE
+sources:
+- https://aircom2027.github.io/
+- https://2027.naacl.org/
+- https://www.aclweb.org/portal/content/joint-call-workshops-proposals-2027
+- https://portal.core.edu.au/conf-ranks/?search=AIRCom&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The site says archival papers are intended for the official workshop proceedings, subject to final conference requirements; it does not name the ACL Anthology
+- The NAACL 2027 workshop list was not published yet on 2026-12-23
+- First edition, so it is not known whether the workshop will repeat every year

@@ -1,0 +1,51 @@
+id: eres
+name: ERES
+full_name: Escola Regional de Engenharia de Software (Regional School of Software Engineering)
+type: conference
+tier: domestic
+areas: [software]
+region: latin-america
+language: mixed
+frequency: annual
+organizer: SBC (Brazilian Computer Society)
+organizer_country: [other]
+proceedings: SBC OpenLib (SOL)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [9]
+  conference_months: [10, 11]
+links:
+  website: https://eres-sbc-br.github.io/eres2026/
+notes:
+- Annual regional software engineering school of the Brazilian Computer Society (SBC), held since 2017; 10th edition in 2026, organized by UTFPR
+- Aimed mainly at institutions in the southern states (Paraná, Santa Catarina, Rio Grande do Sul)
+- Forums for undergraduate work, graduate work and university extension projects
+- Papers of 6 to 10 pages including references, in Portuguese or English; double-blind review
+- Proceedings published in SBC OpenLib (SOL) with a DOI per paper; 21 papers in 2026
+- Best papers may be invited to the SBC journals REIC (undergraduate) and JSERD (graduate)
+editions:
+- year: 2026
+  start: 2026-10-14
+  end: 2026-10-16
+  location: Toledo, Brazil (UTFPR)
+  url: https://eres-sbc-br.github.io/eres2026/
+  deadlines:
+  - kind: submission
+    date: 2026-09-18
+    time: "23:55"
+    tz: UTC-3
+    label: Hard deadline
+  - kind: notification
+    date: 2026-10-04
+  - kind: camera_ready
+    date: 2026-10-08
+sources:
+- https://eres-sbc-br.github.io/eres2026/
+- https://eres-sbc-br.github.io/eres2026/chamada/
+- https://sol.sbc.org.br/index.php/eres/issue/archive
+- https://portal.core.edu.au/conf-ranks/?search=ERES&by=all&source=ICORE2026
+unverified:
+- ERES 2027 dates and location not found
+last_verified: 2026-12-23

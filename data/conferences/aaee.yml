@@ -1,0 +1,68 @@
+id: aaee
+name: AAEE
+full_name: Australasian Association for Engineering Education Annual Conference
+type: conference
+tier: minor
+areas: [general]
+region: oceania
+language: english
+frequency: annual
+organizer: Australasian Association for Engineering Education (AAEE), a technical society of Engineers Australia, hosted by a member university
+organizer_country: [australia]
+proceedings: AAEE Conference Proceedings (Informit)
+archival: true
+rank:
+  core: Unranked
+fee: 1,250 AUD non-member, 1,050 AUD AAEE member, 750 AUD student (2026, early bird, including GST)
+typical:
+  deadline_months: [4, 6]
+  conference_months: [12]
+links:
+  website: https://aaee.net.au/conferences/
+notes:
+- Annual conference of the Australasian Association for Engineering Education; the topic is teaching and learning in engineering, not technical EECS results
+- 37th edition at UNSW Sydney in 2026; the 38th is planned at the University of Melbourne in 2027
+- Two steps, first an abstract in April and then the full paper in June (2026)
+- Research and practice paper tracks, double-blind review; workshops of 1.5 or 3 hours
+- Research and practice papers are published on the conference website and indexed on Informit
+- Only research papers go into the AAEE Conference Proceedings and are submitted to Scopus; Scopus acceptance is not guaranteed
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 37th edition
+  start: 2026-12-13
+  end: 2026-12-16
+  location: Sydney, Australia (UNSW Kensington)
+  url: https://aaee2026.org/
+  deadlines:
+  - kind: abstract
+    date: 2026-04-06
+    time: "23:59"
+    tz: AoE
+    label: Abstracts and workshop proposals
+  - kind: submission
+    date: 2026-06-22
+    time: "23:59"
+    tz: AoE
+    label: Full papers and workshops
+  - kind: notification
+    date: 2026-08-03
+    label: Rolling notifications start
+  - kind: camera_ready
+    date: 2026-10-19
+    time: "23:59"
+    tz: AoE
+  - kind: other
+    date: 2026-10-26
+    label: Author registration deadline
+sources:
+- https://aaee2026.org/
+- https://aaee2026.org/call-for-papers/
+- https://aaee2026.org/registration/
+- https://aaee.net.au/about-aaee/
+- https://aaee.net.au/upcoming-conferences/
+- https://aaee.net.au/2025/04/14/uom-announced-as-hosts-aaee-in-2027/
+- https://portal.core.edu.au/conf-ranks/?search=AAEE&by=all&source=ICORE2026
+unverified:
+- Dates of the 2027 conference in Melbourne are not announced yet
+last_verified: 2026-12-23

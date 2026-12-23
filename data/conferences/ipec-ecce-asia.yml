@@ -1,0 +1,55 @@
+id: ipec-ecce-asia
+name: IPEC (ECCE Asia)
+full_name: International Power Electronics Conference
+type: conference
+tier: minor
+areas: [communications]
+region: japan
+language: english
+frequency: irregular
+organizer: Institute of Electrical Engineers of Japan (IEEJ), Industry Applications Society
+organizer_country: [japan]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [11]
+  conference_months: [5, 6]
+links:
+  website: https://ipec2026.org/
+notes:
+- Power electronics, motor drives and motion control conference hosted by IEEJ in Japan since 1983; 10th edition in 2026
+- Held about every four years recently (2010, 2014, 2018, 2022, 2026), so no yearly estimate is given
+- Counts as the ECCE Asia of its year; a Japan, China and Korea rotation started in 2010, the 2025 edition was in Bengaluru, and ICPE 2027 in Seoul is the next one
+- Co-sponsored by IEEE PELS, IEEE IAS and IEEE IES
+- Submission is an anonymous extended summary of up to 4 pages with peer review; final papers up to 8 pages
+- IPEC 2018 had 677 papers and more than 1,000 participants
+- Not the same venue as the algorithms symposium IPEC (Parameterized and Exact Computation)
+editions:
+- year: 2026
+  start: 2026-05-31
+  end: 2026-06-04
+  location: Nagasaki, Japan
+  url: https://ipec2026.org/
+  deadlines:
+  - kind: submission
+    date: 2025-11-14
+    label: Extended summary (extended from 2025-10-30)
+  - kind: notification
+    date: 2026-01-30
+  - kind: camera_ready
+    date: 2026-03-23
+sources:
+- https://ipec2026.org/
+- https://ipec2026.org/regular-session
+- https://ipec2026.org/conference-information
+- https://ipec2026.org/10th/
+- https://ipec2026.org/10th/past-events-and-overview/
+- https://ecceasia2025.org/
+- https://ipec2026.org/ecce-icpe-2027
+- https://portal.core.edu.au/conf-ranks/?search=IPEC&by=all&source=ICORE2026
+unverified:
+- Year and place of the next IPEC are not announced
+- Deadline times and time zones are not stated
+last_verified: 2026-12-23

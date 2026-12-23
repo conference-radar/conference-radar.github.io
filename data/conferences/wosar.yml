@@ -1,0 +1,77 @@
+id: wosar
+name: WoSAR
+full_name: International Workshop on Software Aging and Rejuvenation
+type: workshop
+tier: minor
+areas: [software, systems]
+region: worldwide
+language: english
+frequency: annual
+organizer: WoSAR organizing committee; co-located with ISSRE
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [10]
+links:
+  website: https://www.wosar.net/
+notes:
+- Specialist workshop on software aging (gradual loss of performance and dependability) and rejuvenation (restart, reboot, failover)
+- Held every year with ISSRE (IEEE International Symposium on Software Reliability Engineering); 18th edition in 2026
+- All accepted papers are included in IEEE Xplore
+- Full papers up to 7 pages in IEEE style (2026)
+- Half-day program with two keynotes in 2026
+- Recent locations are Charlotte 2022, Florence 2023, Tsukuba 2024, Sao Paulo 2025 and Limassol 2026
+- Workshop not listed in ICORE2026 (the host ISSRE is CORE A)
+editions:
+- year: 2025
+  label: 17th edition
+  start: 2025-10-21
+  end: 2025-10-24
+  location: Sao Paulo, Brazil (with ISSRE 2025)
+  url: https://sites.google.com/view/wosar2025
+  deadlines:
+  - kind: submission
+    date: 2025-07-28
+    label: Papers (extended from 2025-07-21)
+  - kind: notification
+    date: 2025-08-11
+  - kind: camera_ready
+    date: 2025-08-18
+- year: 2026
+  label: 18th edition
+  start: 2026-10-20
+  end: 2026-10-20
+  location: Limassol, Cyprus (with ISSRE 2026)
+  url: https://www.wosar.net/
+  deadlines:
+  - kind: submission
+    date: 2026-07-20
+    tz: AoE
+  - kind: notification
+    date: 2026-08-10
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-08-17
+    tz: AoE
+sources:
+- https://www.wosar.net/
+- https://www.wosar.net/submissions
+- https://www.wosar.net/committees
+- https://www.wosar.net/program
+- https://sites.google.com/view/wosar2025
+- https://sites.google.com/view/wosar2024
+- https://sites.google.com/view/wosar2023
+- https://sites.google.com/view/wosar2022
+- https://cyprusconferences.org/issre2026/
+- https://cyprusconferences.org/issre2026/program/
+- https://cyprusconferences.org/issre2026/dates/
+- https://cyprusconferences.org/issre2026/call-for-workshops-papers/
+- https://portal.core.edu.au/conf-ranks/?search=WoSAR&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Exact workshop day in 2025 (dates shown are the whole ISSRE 2025 conference)
+- Whether WoSAR 2027 will be held with ISSRE 2027 in Macao

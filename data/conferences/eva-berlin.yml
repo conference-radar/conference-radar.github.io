@@ -1,0 +1,67 @@
+id: eva-berlin
+name: EVA Berlin
+full_name: EVA Berlin Conference (Electronic Media and Visual Arts)
+type: conference
+tier: minor
+areas: [general, vision]
+region: europe
+language: english
+frequency: annual
+organizer: BTU Cottbus-Senftenberg with Fraunhofer Heinrich Hertz Institute (HHI) and its friends association
+organizer_country: [europe]
+proceedings: arthistoricum.net (Heidelberg University Library), EVA Berlin series
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7, 10]
+  conference_months: [3, 4]
+links:
+  website: https://eva-berlin-conference.de/
+notes:
+- Conference on digital cultural heritage, visualization, immersive media and AI in the arts and museums
+- Running since 1994, relaunched in 2023; 30th edition in 2027
+- Two stages; an abstract of up to 300 words, then a full paper
+- Open access proceedings on arthistoricum.net, with a DOI for each contribution
+- In person only, at Fraunhofer HHI in Berlin
+- Part of the EVA Conferences International network; separate from EVA London
+editions:
+- year: 2026
+  label: 29th edition
+  start: 2026-03-18
+  end: 2026-03-20
+  location: Fraunhofer HHI, Berlin, Germany
+  url: https://eva-berlin-conference.de/
+- year: 2027
+  label: 30th edition
+  start: 2027-04-21
+  end: 2027-04-23
+  location: Fraunhofer HHI, Berlin, Germany
+  url: https://eva-berlin-conference.de/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-07-19
+    label: Abstract and short biography (extended)
+  - kind: notification
+    date: 2026-08-03
+    label: Abstracts
+  - kind: submission
+    date: 2026-10-19
+    label: Full papers (extended)
+  - kind: notification
+    date: 2026-11-09
+    label: Full papers
+sources:
+- https://eva-berlin-conference.de/
+- https://eva-berlin-conference.de/aboutus.html
+- https://eva-berlin-conference.de/Conference_Programme_and_Proceedings/2026-03-18_Conference_Programme.pdf
+- https://eva-berlin-conference.de/Conference_Programme_and_Proceedings/EVA_Berlin%202026_Conference%20Proceedings.pdf
+- https://easychair.org/cfp/evaberlin2027
+- https://portal.core.edu.au/conf-ranks/?search=EVA&by=all&source=ICORE2026
+unverified:
+- The EasyChair call gives 2026-08-05 as the abstract deadline; the conference site gives 2026-07-19, which is used here
+- Submission deadlines of the 2026 edition
+- Review procedure for full papers not described on the site
+- Deadline time zone not stated
+last_verified: 2026-12-23

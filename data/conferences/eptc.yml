@@ -1,0 +1,63 @@
+id: eptc
+name: IEEE EPTC
+full_name: IEEE Electronics Packaging Technology Conference
+type: conference
+tier: minor
+areas: [general]
+region: southeast-asia
+language: english
+frequency: annual
+organizer: IEEE RS/EPS/EDS Singapore Joint Chapter, co-sponsored by the IEEE Electronics Packaging Society (EPS)
+organizer_country: [singapore]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6]
+  conference_months: [12]
+links:
+  website: https://eptc-ieee.net/
+notes:
+- Flagship conference of the IEEE Electronics Packaging Society in the Asia-Pacific region; running since 1997, 28th edition in 2026
+- Topics cover advanced packaging, assembly, interconnects, materials, electrical, mechanical and thermal simulation, optoelectronics packaging and reliability
+- Two steps - an abstract of about 700 words first, then a full manuscript after acceptance; both are peer reviewed
+- Accepted oral and poster papers go to IEEE Xplore if they are presented at the conference
+- Held in Singapore in early December with an industrial exhibition; more than 800 attendees in 2025
+- Dates are already announced up to 2030
+- Not the same venue as ICEPT, the electronic packaging conference held in China
+editions:
+- year: 2026
+  start: 2026-12-01
+  end: 2026-12-04
+  location: Singapore
+  url: https://eptc-ieee.net/
+  deadlines:
+  - kind: abstract
+    date: 2026-06-15
+    label: Extended from Jun 8
+  - kind: notification
+    date: 2026-07-10
+    label: Abstract acceptance
+  - kind: submission
+    date: 2026-08-31
+    label: Full manuscript
+  - kind: notification
+    date: 2026-10-01
+    label: Manuscript acceptance
+  - kind: camera_ready
+    date: 2026-10-21
+- year: 2027
+  start: 2027-11-30
+  end: 2027-12-03
+  url: https://eptc-ieee.net/
+sources:
+- https://eptc-ieee.net/
+- https://eptc-ieee.net/authors
+- "https://admin.eptc-ieee.net/uploads/file/1778480947_1777996152_EPTC2026%202nd%20call%20for%20papers_Final.pdf"
+- https://portal.core.edu.au/conf-ranks/?search=EPTC&by=all&source=ICORE2026
+unverified:
+- The 2026 call PDF gives other dates than the website (abstract June 8, acceptance July 15 or July 30, final manuscript September 15); the website dates are used
+- EPTC 2027 deadlines, and its venue (only the dates are announced)
+- Acceptance rate
+last_verified: 2026-12-23

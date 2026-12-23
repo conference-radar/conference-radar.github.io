@@ -1,0 +1,50 @@
+id: jadh
+name: JADH
+full_name: Annual Conference of the Japanese Association for Digital Humanities
+type: conference
+tier: minor
+areas: [nlp, data]
+region: japan
+language: english
+frequency: annual
+organizer: Japanese Association for Digital Humanities (JADH)
+organizer_country: [japan]
+proceedings: Proceedings of JADH Conference (PDF linked from the JADH website, ISSN 2432-3144)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4]
+  conference_months: [9]
+links:
+  website: https://www.jadh.org/conferences
+notes:
+- International digital humanities conference in Japan, covering text analysis, corpora, language processing, digital archives and AI for humanities research
+- Hosted by a different Japanese university each year (Tokyo 2024, Osaka 2025, Kyushu 2026); skipped in 2022 when Tokyo hosted DH2022
+- Submissions are English abstracts of 500 to 1,000 words for long papers, short papers, interactive presentations and panels
+- Non-archival; abstracts appear in a proceedings PDF, and authors are encouraged to submit full papers to the Journal of JADH on J-STAGE
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 15th edition
+  start: 2026-09-11
+  end: 2026-09-13
+  location: Kyushu University, Fukuoka, Japan
+  url: https://www.jadh2026.kyushu-u.ac.jp/
+  deadlines:
+  - kind: submission
+    date: 2026-04-26
+    time: "23:59"
+    tz: UTC-10
+    label: Abstracts (extended from 2026-04-15)
+  - kind: notification
+    date: 2026-05-30
+sources:
+- https://www.jadh2026.kyushu-u.ac.jp/
+- https://www.jadh2026.kyushu-u.ac.jp/venue
+- https://www.jadh.org/jadh2026cfp
+- https://www.jadh.org/conferences
+- https://portal.core.edu.au/conf-ranks/?search=JADH&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No 2027 edition announced on the JADH conferences page

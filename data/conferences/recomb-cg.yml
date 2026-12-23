@@ -1,0 +1,80 @@
+id: recomb-cg
+name: RECOMB-CG
+full_name: RECOMB International Conference on Comparative Genomics
+type: conference
+tier: minor
+areas: [general, data]
+region: worldwide
+language: english
+frequency: annual
+organizer: RECOMB-CG Steering Committee; satellite conference of RECOMB
+organizer_country: [international]
+proceedings: Springer LNCS/LNBI
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2]
+  conference_months: [4, 5]
+links:
+  website: https://recomb-cg.org/
+notes:
+- Satellite conference of RECOMB on comparative genomics algorithms (genome rearrangements, phylogenomics, pangenomics, metagenomics, genome assembly)
+- Founded in 2003; the 2026 edition was the 23rd
+- Proceedings in Springer Lecture Notes in Bioinformatics; publishing under the subscription model has no fee
+- Papers up to 15 pages without references
+- Selected papers are invited to submit extended versions to a journal such as the Journal of Computational Biology
+- Rotates worldwide with RECOMB in recent years (Istanbul 2023, Boston 2024, Seoul 2025, Thessaloniki 2026)
+- Listed among the satellites of RECOMB 2027 in Toronto; the satellite meetings are on May 15 and 16, 2027
+- Not listed in ICORE2026 (RECOMB itself is CORE B)
+editions:
+- year: 2025
+  label: 22nd edition, with RECOMB 2025
+  start: 2025-04-24
+  end: 2025-04-25
+  location: Seoul, South Korea
+  url: https://2025.recomb-cg.org/
+  deadlines:
+  - kind: submission
+    date: 2025-02-14
+    tz: AoE
+    label: Extended from 2025-02-07
+  - kind: notification
+    date: 2025-03-10
+    tz: AoE
+  - kind: camera_ready
+    date: 2025-03-17
+    tz: AoE
+- year: 2026
+  label: 23rd edition, with RECOMB 2026
+  start: 2026-05-24
+  end: 2026-05-25
+  location: Thessaloniki, Greece
+  url: https://recomb-cg.org/
+  deadlines:
+  - kind: submission
+    date: 2026-02-20
+    tz: AoE
+    label: Extended from 2026-02-13
+  - kind: notification
+    date: 2026-03-24
+  - kind: camera_ready
+    date: 2026-03-31
+- year: 2027
+  label: With RECOMB 2027
+  start: 2027-05-15
+  end: 2027-05-16
+  location: Toronto, Canada
+  url: https://recomb.org/recomb2027/
+  status: tentative
+sources:
+- https://recomb-cg.org/
+- https://recomb-cg.org/submissions.html
+- https://recomb-cg.org/history.html
+- https://2025.recomb-cg.org/
+- https://recomb.org/recomb2027/
+- https://recomb.org/satellites/
+- https://portal.core.edu.au/conf-ranks/?search=RECOMB-CG&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 dates are those of all RECOMB 2027 satellite meetings; RECOMB-CG has not published its own 2027 dates or call yet

@@ -1,0 +1,84 @@
+id: pure-refsq
+name: PURE (REFSQ)
+full_name: International Workshop on Participatory User-Centric Requirements Engineering
+type: workshop
+tier: minor
+areas: [software]
+region: europe
+language: english
+frequency: annual
+organizer: Workshop chairs (Leibniz University Hannover, Technical University of Applied Sciences Wuerzburg-Schweinfurt); co-located with REFSQ
+organizer_country: [europe]
+proceedings: CEUR-WS (joint proceedings of the REFSQ co-located events)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1, 2]
+  conference_months: [3, 4]
+links:
+  website: https://sites.google.com/view/pure27
+notes:
+- Workshop on involving users in requirements engineering, including user research methods, empathy, co-creation and links to HCI
+- First held with REFSQ 2026; the second edition is with REFSQ 2027 in Basel
+- Short papers 3 to 6 pages, full papers 8 to 10 pages, and proposals for interactive sessions of 1 to 2 pages
+- The 2026 papers are in the REFSQ 2026 joint proceedings (CEUR-WS Vol-4208); CEUR-WS is planned again for 2027
+- Authors must follow the CEUR-WS policy on generative AI
+- Not listed in ICORE2026 (REFSQ itself is CORE B)
+editions:
+- year: 2026
+  label: 1st edition, with REFSQ 2026
+  start: 2026-03-23
+  end: 2026-03-23
+  location: Poznan, Poland
+  url: https://sites.google.com/view/pure27/series/pure26
+  deadlines:
+  - kind: abstract
+    date: 2026-01-19
+    tz: AoE
+    label: Mandatory
+  - kind: submission
+    date: 2026-01-22
+    tz: AoE
+    label: Extended from 2026-01-15
+  - kind: notification
+    date: 2026-02-14
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-02-21
+    tz: AoE
+- year: 2027
+  label: 2nd edition, with REFSQ 2027
+  start: 2027-04-12
+  end: 2027-04-12
+  location: Basel, Switzerland (FHNW Dreispitz Campus)
+  url: https://sites.google.com/view/pure27
+  deadlines:
+  - kind: abstract
+    date: 2027-01-28
+    tz: AoE
+    label: Optional
+  - kind: submission
+    date: 2027-02-04
+    tz: AoE
+  - kind: notification
+    date: 2027-02-25
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-03-04
+    tz: AoE
+sources:
+- https://sites.google.com/view/pure27
+- https://sites.google.com/view/pure27/call-for-papers
+- https://sites.google.com/view/pure27/organization
+- https://sites.google.com/view/pure27/series/pure26
+- https://sites.google.com/view/pure27/series/pure26/call-for-papers-2026
+- https://2027.refsq.org/dates
+- https://2027.refsq.org/
+- https://2026.refsq.org/
+- https://2026.refsq.org/dates
+- https://ceur-ws.org/Vol-4208/
+- https://portal.core.edu.au/conf-ranks/?search=PURE&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2026 and 2027 days are the REFSQ workshop days (Monday 23 March 2026, Monday 12 April 2027); the workshop pages only give the REFSQ dates

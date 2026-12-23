@@ -1,0 +1,59 @@
+id: safa
+name: SAFA
+full_name: International Workshop on Systems and Algorithms for Formal Argumentation
+type: workshop
+tier: minor
+areas: [ai]
+region: europe
+language: english
+frequency: biennial
+organizer: SAFA workshop organizers (Utrecht University, University Toulouse Capitole, University of Helsinki, Graz University of Technology), co-located with COMMA
+organizer_country: [europe]
+proceedings: CEUR-WS
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [9]
+links:
+  website: http://safa2026.argumentationcompetition.org/
+notes:
+- Systems and algorithms for computational argumentation; complements the ICCMA solver competition
+- Held every two years since 2016 as a workshop of COMMA
+- "2026 proceedings: CEUR-WS Vol-4262 (9 submitted, 8 accepted)"
+- Full technical papers up to 14 pages and position papers up to 7 pages, excluding references, in CEURART style
+- Preliminary work is welcome
+editions:
+- year: 2024
+  start: 2024-09-17
+  end: 2024-09-17
+  location: Hagen, Germany (COMMA 2024)
+  url: http://safa2024.argumentationcompetition.org/
+  deadlines:
+  - kind: submission
+    date: 2024-07-11
+  - kind: notification
+    date: 2024-08-09
+  - kind: camera_ready
+    date: 2024-08-30
+- year: 2026
+  start: 2026-09-15
+  end: 2026-09-15
+  location: Barcelona, Spain (COMMA 2026)
+  url: http://safa2026.argumentationcompetition.org/
+  deadlines:
+  - kind: submission
+    date: 2026-07-13
+  - kind: notification
+    date: 2026-08-10
+  - kind: camera_ready
+    date: 2026-08-28
+sources:
+- http://safa2026.argumentationcompetition.org/
+- http://safa2026.argumentationcompetition.org/submission.html
+- http://safa2024.argumentationcompetition.org/
+- https://ceur-ws.org/Vol-4262/
+- https://ceur-ws.org/Vol-3757/
+- https://portal.core.edu.au/conf-ranks/?search=SAFA&by=all&source=ICORE2026
+last_verified: 2026-12-23

@@ -1,0 +1,53 @@
+id: splash-e
+name: SPLASH-E
+full_name: SPLASH-E (symposium on software, languages and computing education at SPLASH)
+type: workshop
+tier: minor
+areas: [software]
+region: worldwide
+language: english
+frequency: annual
+organizer: ACM SIGPLAN
+organizer_country: [international]
+proceedings: ACM DL
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6]
+  conference_months: [10]
+links:
+  website: https://2026.splashcon.org/track/splash-2026-splash-e
+notes:
+- One-day symposium at SPLASH for software and languages researchers interested in computing education; started in 2013
+- Archival papers appear in the ACM Digital Library; non-archival extended abstracts appear only on the website
+- Archival papers 3 to 10 pages excluding references, ACM sigplan format, double-blind review
+- Non-archival abstracts 1 to 4 pages, reviewed by the co-chairs on a rolling basis; an author must attend in person
+- "Small program: 9 talks in 2026, of which 5 are presentation only"
+- Not listed separately in ICORE2026
+editions:
+- year: 2026
+  label: SPLASH-E 2026 (at SPLASH/ISSTA 2026)
+  start: 2026-10-04
+  end: 2026-10-04
+  location: Oakland, California, USA
+  url: https://2026.splashcon.org/track/splash-2026-splash-e
+  deadlines:
+  - kind: submission
+    date: 2026-06-24
+    tz: AoE
+    label: Archival papers
+  - kind: submission
+    date: 2026-09-09
+    tz: AoE
+    label: Non-archival abstracts
+  - kind: notification
+    date: 2026-08-11
+sources:
+- https://2026.splashcon.org/track/splash-2026-splash-e
+- https://2025.splashcon.org/track/splash-2025-splash-e
+- https://portal.core.edu.au/conf-ranks/?search=SPLASH&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The page gives two camera-ready dates for 2026 (August 14 in the call text, August 25 in the date list)
+- No SPLASH-E 2027 page was public yet when checked

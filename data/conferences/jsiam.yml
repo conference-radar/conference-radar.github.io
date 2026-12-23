@@ -1,0 +1,64 @@
+id: jsiam
+name: JSIAM Annual Meeting
+full_name: Annual Meeting of the Japan Society for Industrial and Applied Mathematics
+name_local: 日本応用数理学会 年会
+type: conference
+tier: domestic
+areas: [general, ai, crypto]
+region: japan
+language: japanese
+frequency: annual
+organizer: Japan Society for Industrial and Applied Mathematics (JSIAM)
+organizer_country: [japan]
+proceedings: JSIAM website (abstracts, public download after the meeting in 2025)
+archival: false
+rank:
+  core: Unranked
+fee: 5,000 JPY member, 10,000 JPY non-member, free for student members, 3,000 JPY non-member student (2026, early)
+typical:
+  deadline_months: [7]
+  conference_months: [9]
+links:
+  website: https://jsiam.org/
+notes:
+- Annual domestic meeting of JSIAM on applied mathematics; about 660 participants and 390 talks in 2026
+- Organized sessions by JSIAM research groups include formal approaches to information security, algorithmic number theory, machine learning, scientific computing and optimization
+- Oral talks in general and organized sessions plus a poster session; an international session is also held
+- Speakers apply for a talk first and send an abstract manuscript later; titles and affiliations are given in Japanese and English, or in English
+- Web proceedings are password-protected for participants during the meeting; the 2025 set was opened to the public in December 2025
+- No peer review is mentioned
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-09-15
+  end: 2026-09-17
+  location: Fukuoka International Congress Center, Fukuoka, Japan
+  url: https://jsiam.org/jsiam_archive/past_meetings/annual2026/
+  deadlines:
+  - kind: abstract
+    date: 2026-07-10
+    label: Talk application, organized sessions
+  - kind: abstract
+    date: 2026-07-16
+    label: Talk application, general talks
+  - kind: submission
+    date: 2026-07-31
+    label: Abstract manuscript
+  - kind: abstract
+    date: 2026-08-07
+    label: Poster application
+- year: 2027
+  start: 2027-09-13
+  end: 2027-09-15
+  location: Chuo University, Korakuen Campus, Tokyo, Japan
+  url: https://jsiam.org/jsiam_archive/past_meetings/annual2027/
+sources:
+- https://jsiam.org/jsiam_archive/past_meetings/annual2026/
+- https://jsiam.org/jsiam_archive/past_meetings/annual2026/en/
+- https://jsiam.org/jsiam_archive/past_meetings/annual2027/
+- https://jsiam.org/jsiam_archive/past_meetings/annual2025/
+- https://portal.core.edu.au/conf-ranks/?search=JSIAM&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2027 deadlines are not announced yet
+- Whether the 2026 proceedings will also be opened to the public

@@ -1,0 +1,67 @@
+id: jasmin
+name: JASMIN
+full_name: National Conference of the Japan Society for Management Information
+name_local: 経営情報学会 全国研究発表大会
+type: conference
+tier: domestic
+areas: [general]
+region: japan
+language: japanese
+frequency: annual
+organizer: Japan Society for Management Information (JASMIN, 経営情報学会)
+organizer_country: [japan]
+proceedings: J-STAGE (経営情報学会 全国研究発表大会要旨集, free)
+archival: false
+rank:
+  core: Unranked
+fee: 8,000 JPY member, 3,500 JPY student member, 10,000 JPY non-member, 7,000 JPY student non-member (2026, advance payment)
+typical:
+  deadline_months: [8, 9]
+  conference_months: [10, 11]
+links:
+  website: https://www.jasmin.jp/zenkoku_taikai/
+notes:
+- Main yearly research meeting of the Japanese society for management information (information systems, business and IT, AI in organizations)
+- The proceedings manuscript is submitted together with the presentation application, so there is only one deadline
+- The program committee reviews manuscripts and can move a talk to the poster session or decline it
+- Proceedings are first a password-protected PDF for participants, later free on J-STAGE as a collection of conference abstracts
+- Oral and poster presentations, in person in 2026
+- The society also runs a separate online annual meeting (年次大会) in the first half of the year; it is not covered here
+- "Recent places: Tokyo University of Science (2023), Seinan Gakuin University (2024), Hokkai-Gakuen University (2025), Okinawa Convention Center (2026)"
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-10-25
+  end: 2025-10-26
+  location: Hokkai-Gakuen University, Sapporo, Japan
+  url: https://www.jasmin.jp/zenkoku_taikai/2025_fall/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-08-18
+    time: "17:00"
+    tz: JST
+    label: Application and manuscript (extended from 2025-08-07)
+- year: 2026
+  start: 2026-11-21
+  end: 2026-11-22
+  location: Okinawa Convention Center, Ginowan, Japan
+  url: https://www.jasmin.jp/zenkoku_taikai/2026_fall/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-09-24
+    time: "17:00"
+    tz: JST
+    label: Application and manuscript (extended from 2026-09-08)
+  - kind: notification
+    date: 2026-10-02
+sources:
+- https://www.jasmin.jp/zenkoku_taikai/
+- https://www.jasmin.jp/zenkoku_taikai/2026_fall/
+- https://www.jasmin.jp/zenkoku_taikai/2025_fall/
+- https://www.jstage.jst.go.jp/browse/jasmin/-char/ja
+- https://portal.core.edu.au/conf-ranks/?search=JASMIN&by=all&source=ICORE2026
+unverified:
+- 2027 edition not announced yet
+last_verified: 2026-12-23

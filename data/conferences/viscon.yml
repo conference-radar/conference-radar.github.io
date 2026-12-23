@@ -1,0 +1,67 @@
+id: viscon
+name: VisCon
+full_name: Workshop on Visual Concepts
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Workshop organizers from Stanford University, University of Pennsylvania, University of Cambridge, UCL and TU Munich (2026); co-located with CVPR or ECCV
+organizer_country: [usa, europe]
+proceedings: None
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4]
+  conference_months: [6]
+links:
+  website: https://sites.google.com/stanford.edu/visual-concepts-workshops/home
+notes:
+- Workshop on discovering and learning compact, structured visual concepts, linking computer vision, multimodal learning and cognitive science
+- Held with ECCV 2024 in Milan, CVPR 2025 in Nashville and CVPR 2026 in Denver
+- Accepted papers are not published in proceedings; they are made public as non-archival reports and can be submitted elsewhere later
+- Short papers of up to 4 pages in CVPR format, double-blind review on OpenReview
+- Accepted papers are presented as posters, with some selected for spotlight talks
+editions:
+- year: 2025
+  label: 2nd edition, with CVPR 2025
+  start: 2025-06-12
+  end: 2025-06-12
+  location: Nashville, Tennessee, USA (with CVPR 2025)
+  url: https://sites.google.com/stanford.edu/visual-concepts-workshops/cvpr25
+  deadlines:
+  - kind: submission
+    date: 2025-04-15
+    time: "23:59"
+    tz: PDT
+  - kind: notification
+    date: 2025-05-06
+  - kind: camera_ready
+    date: 2025-05-24
+- year: 2026
+  label: 3rd edition, with CVPR 2026
+  start: 2026-06-04
+  end: 2026-06-04
+  location: Denver, Colorado, USA (with CVPR 2026)
+  url: https://sites.google.com/stanford.edu/visual-concepts-workshops/home
+  deadlines:
+  - kind: submission
+    date: 2026-04-01
+    time: "23:59"
+    tz: PDT
+  - kind: notification
+    date: 2026-04-17
+    label: Moved from 2026-04-24
+  - kind: camera_ready
+    date: 2026-05-11
+sources:
+- https://sites.google.com/stanford.edu/visual-concepts-workshops/home
+- https://sites.google.com/stanford.edu/visual-concepts-workshops/archives
+- https://sites.google.com/stanford.edu/visual-concepts-workshops/cvpr25
+- https://sites.google.com/stanford.edu/visual-concepts-workshops/eccv24
+- https://portal.core.edu.au/conf-ranks/?search=VisCon&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No 2027 edition is announced yet

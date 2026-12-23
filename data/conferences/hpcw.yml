@@ -1,0 +1,74 @@
+id: hpcw
+name: HPCW
+full_name: High Performance Container Workshop
+type: workshop
+tier: minor
+areas: [systems, ai]
+region: europe
+language: english
+frequency: annual
+organizer: Container in HPC organizers (Sigma2, Eviden, QNIB Solutions), at ISC High Performance
+organizer_country: [europe]
+proceedings: Springer LNCS (ISC workshop proceedings, 2026); Future Generation Computer Systems (Elsevier) planned for 2027
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1, 3]
+  conference_months: [6]
+links:
+  website: https://container-in-hpc.org/
+notes:
+- Full-day workshop at ISC High Performance on containers, virtualization and orchestration for HPC and AI, running since 2015
+- Mixes reviewed papers with lightning talks, project updates and panels; lightning talks are not published
+- 2026 papers were 6 to 12 pages in LNCS format with single-blind review and at least 3 reviews
+- 2027 papers are 4 to 6 pages (short) or 7 to 10 pages (long) without references, in the two-column FGCS template
+- The 2026 edition brought back formal proceedings for the series
+- The 2027 theme is containers in AI, from data curation to training to inference
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 12th edition
+  start: 2026-06-26
+  end: 2026-06-26
+  location: Hamburg, Germany (with ISC High Performance 2026)
+  url: https://container-in-hpc.org/isc/2026/hpcw/index.html
+  deadlines:
+  - kind: submission
+    date: 2026-03-13
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-04-10
+  - kind: camera_ready
+    date: 2026-05-19
+    time: "23:59"
+    tz: AoE
+- year: 2027
+  label: 13th edition
+  start: 2027-06-11
+  end: 2027-06-11
+  location: Hamburg, Germany (with ISC High Performance 2027)
+  url: https://container-in-hpc.org/isc/2027/hpcw/index.html
+  status: tentative
+  deadlines:
+  - kind: submission
+    date: 2027-01-25
+    time: "23:59"
+    tz: AoE
+    label: Placeholder date, to be confirmed
+  - kind: notification
+    date: 2027-04-05
+    label: Placeholder date, to be confirmed
+sources:
+- https://container-in-hpc.org/isc/2026/cfp/index.html
+- https://container-in-hpc.org/isc/2026/hpcw/index.html
+- https://container-in-hpc.org/isc/2027/cfp/index.html
+- https://container-in-hpc.org/isc/2027/hpcw/index.html
+- https://isc-hpc.com/submissions/workshop/
+- https://isc-hpc.com/
+- https://portal.core.edu.au/conf-ranks/?search=HPCW&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 call for papers marks its dates as placeholders to be confirmed; ISC 2027 confirms June 11 as the workshop day
+- The 2027 camera-ready date is misprinted on the call for papers (ISC 2027 requires workshop papers by 2027-04-23)

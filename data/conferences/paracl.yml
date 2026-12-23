@@ -1,0 +1,60 @@
+id: paracl
+name: ParaCL
+full_name: Workshop on Prosodic and Paralinguistic Understanding and Generation
+type: workshop
+tier: minor
+areas: [nlp, ai]
+region: worldwide
+language: english
+organizer: ParaCL organizers (UC Berkeley, Stony Brook, Maryland, UT Austin, CMU, Georgia Tech), co-located with ACL
+organizer_country: [usa]
+proceedings: ACL 2027 workshop proceedings
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4, 6]
+  conference_months: [8]
+links:
+  website: https://paracl.org/
+notes:
+- One-day workshop at ACL 2027 on prosody, tone, laughter, gaze and other signals beyond words in speech and multimodal models
+- Long papers up to 8 pages and short papers up to 4 pages, original research or position papers, ACL style
+- Authors choose the archival track (workshop proceedings) or a non-archival track (presentation only)
+- Direct submission on OpenReview, or commitment of papers already reviewed in ACL Rolling Review
+- Accepted papers are posters, with some chosen for a spotlight session; hybrid
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: One day, August 18 or 19
+  start: 2027-08-18
+  end: 2027-08-19
+  location: Kyoto, Japan and online (with ACL 2027)
+  url: https://paracl.org/
+  deadlines:
+  - kind: submission
+    date: 2027-04-24
+    time: "23:59"
+    tz: AoE
+    label: Direct submission
+  - kind: submission
+    date: 2027-06-01
+    time: "23:59"
+    tz: AoE
+    label: ARR commitment
+  - kind: notification
+    date: 2027-06-05
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-06-19
+    time: "23:59"
+    tz: AoE
+sources:
+- https://paracl.org/
+- https://2027.aclweb.org/program/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=ParaCL&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Exact workshop day, given only as August 18 or 19, 2027
+- The site does not name the ACL Anthology as the place of the proceedings

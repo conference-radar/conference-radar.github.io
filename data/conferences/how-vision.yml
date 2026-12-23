@@ -1,0 +1,68 @@
+id: how-vision
+name: HOW
+full_name: Workshop on How Do Vision Models Work? (formerly Mechanistic Interpretability for Vision, MIV)
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: north-america
+language: english
+frequency: annual
+organizer: Workshop organizers from MIT, UC Berkeley, Northeastern University and Reve; co-located with CVPR
+organizer_country: [usa]
+proceedings: CVF Open Access (CVPR Workshops), proceedings track only
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [6]
+links:
+  website: https://sites.google.com/view/how-cvpr-workshop/2026-workshop
+notes:
+- Workshop on understanding and interpreting the internals of vision and multimodal models
+- Started at CVPR 2025 as Mechanistic Interpretability for Vision (MIV); renamed HOW with a broader scope in 2026
+- The proceedings track (4 pages plus appendix) appears in the CVPR Workshops proceedings
+- The non-proceedings track (up to 8 pages) is non-archival and takes already published work
+- Double-blind review on OpenReview without rebuttal; all accepted papers are posters, some also get a short talk
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st edition, as MIV
+  start: 2025-06-12
+  end: 2025-06-12
+  location: Nashville, Tennessee, USA (with CVPR 2025)
+  url: https://sites.google.com/view/how-cvpr-workshop/2025-workshop
+  deadlines:
+  - kind: submission
+    date: 2025-03-10
+    tz: AoE
+    label: Extended from Mar 1
+  - kind: notification
+    date: 2025-03-28
+  - kind: camera_ready
+    date: 2025-04-04
+    tz: AoE
+- year: 2026
+  label: 2nd edition
+  start: 2026-06-04
+  end: 2026-06-04
+  location: Denver, Colorado, USA (with CVPR 2026)
+  url: https://sites.google.com/view/how-cvpr-workshop/2026-workshop
+  deadlines:
+  - kind: submission
+    date: 2026-03-07
+    tz: AoE
+  - kind: notification
+    date: 2026-03-20
+    tz: AoE
+sources:
+- https://sites.google.com/view/how-cvpr-workshop/2026-workshop
+- https://sites.google.com/view/how-cvpr-workshop/2026-workshop/call-for-papers
+- https://sites.google.com/view/how-cvpr-workshop/2025-workshop
+- https://sites.google.com/view/how-cvpr-workshop/2025-workshop/call-for-papers
+- https://openaccess.thecvf.com/CVPR2026_workshops/HOW
+- https://portal.core.edu.au/conf-ranks/?search=HOW&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2026 camera-ready date was never filled in on the site (TBD)
+- No 2027 edition was found as of 2026-12-23

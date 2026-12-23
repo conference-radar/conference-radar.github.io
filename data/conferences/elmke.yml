@@ -1,0 +1,75 @@
+id: elmke
+name: ELMKE
+full_name: Workshop on Evaluation of Language Models in Knowledge Engineering
+type: workshop
+tier: minor
+areas: [nlp, ai, data]
+region: europe
+language: english
+frequency: irregular
+organizer: Workshop organizing committee (University of Bologna, Taibah University, King's College London, Amazon); co-located with ISWC, ESWC or EKAW
+organizer_country: [international]
+proceedings: CEUR-WS
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3, 7, 9]
+  conference_months: [5, 10, 11]
+links:
+  website: https://sites.google.com/view/elmke
+notes:
+- Workshop on how to evaluate language models in knowledge engineering tasks such as knowledge extraction, ontology generation and knowledge base construction
+- The host conference changes - EKAW 2024, ESWC 2025, ESWC 2026 and ISWC 2026 (two editions in 2026)
+- Full papers of 10 to 15 pages and short papers of 5 to 9 pages including references, in the CEUR-WS single-column format
+- Papers are published in CEUR-WS; the ESWC 2026 edition shares volume 4246 with the LLMS4KGOE workshop
+- At least one author of each accepted paper must register for the host conference
+editions:
+- year: 2026
+  label: 3rd ELMKE, with ESWC 2026
+  start: 2026-05-11
+  end: 2026-05-11
+  location: Dubrovnik, Croatia
+  url: https://sites.google.com/view/elmke/past-workshops/2026-eswc
+  deadlines:
+  - kind: submission
+    date: 2026-03-17
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-03-31
+  - kind: camera_ready
+    date: 2026-04-15
+    time: "23:59"
+    tz: AoE
+- year: 2026
+  label: 4th ELMKE, with ISWC 2026
+  start: 2026-10-26
+  end: 2026-10-26
+  location: Bari, Italy
+  url: https://sites.google.com/view/elmke/2026
+  deadlines:
+  - kind: submission
+    date: 2026-07-24
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-08-17
+  - kind: camera_ready
+    date: 2026-08-24
+    time: "23:59"
+    tz: AoE
+sources:
+- https://sites.google.com/view/elmke
+- https://sites.google.com/view/elmke/call-for-papers
+- https://sites.google.com/view/elmke/organization
+- https://sites.google.com/view/elmke/accepted-papers
+- https://sites.google.com/view/elmke/past-workshops/2026-eswc
+- https://sites.google.com/view/elmke/past-workshops/2025
+- https://sites.google.com/view/elmke/past-workshops/2024
+- https://ceur-ws.org/Vol-4246/
+- https://portal.core.edu.au/conf-ranks/?search=ELMKE&by=all&source=ICORE2026
+unverified:
+- CEUR-WS volume of the ISWC 2026 edition (the site says the proceedings are being processed)
+- Next edition and its host conference
+last_verified: 2026-12-23

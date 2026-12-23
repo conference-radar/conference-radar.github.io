@@ -1,0 +1,65 @@
+id: embec
+name: EMBEC
+full_name: European Medical and Biological Engineering Conference
+type: conference
+tier: minor
+areas: [general, ai]
+region: europe
+language: english
+frequency: irregular
+organizer: EAMBES and IFMBE (2027 local organizer - Università Campus Bio-Medico di Roma)
+organizer_country: [europe]
+proceedings: Springer IFMBE Proceedings
+archival: true
+indexing: [Scopus]
+rank:
+  core: Unranked
+fee: 650 EUR member, 800 EUR non-member, 350 EUR student (2027, early)
+typical:
+  deadline_months: [1]
+  conference_months: [6]
+links:
+  website: https://www.embec2027.eu/
+notes:
+- European conference on biomedical engineering, promoted by EAMBES and IFMBE
+- Not held every year - recent editions were in 2017 (Tampere), 2020 and 2024 (both Portorož)
+- Topics include biomedical signal and image processing, e-health and big data, neural engineering, rehabilitation robotics and medical devices
+- Short papers of 6 to 11 pages and full papers of 12 pages or more, submitted through Springer Meteor
+- Papers get an initial decision, then a revised version is submitted before the final decision
+- Papers appear in the Springer IFMBE Proceedings series; 81 papers in two volumes in 2024
+- Not the same venue as EMBC, the annual conference of the IEEE EMBS
+editions:
+- year: 2024
+  start: 2024-06-09
+  end: 2024-06-13
+  location: Portorož, Slovenia
+  url: https://www.embec2024.org/
+- year: 2027
+  start: 2027-06-14
+  end: 2027-06-18
+  location: Ischia, Italy
+  url: https://www.embec2027.eu/
+  deadlines:
+  - kind: submission
+    date: 2027-01-03
+    label: Papers, extended from 2026-12-01
+  - kind: notification
+    date: 2027-01-15
+    label: Initial decision
+  - kind: other
+    date: 2027-01-31
+    label: Revised paper submission
+  - kind: notification
+    date: 2027-02-10
+    label: Final decision
+sources:
+- https://www.embec2027.eu/
+- https://www.embec2027.eu/call-for-papers/
+- https://www.embec2027.eu/instructions-for-authors-papers/
+- https://www.embec2024.org/
+- https://link.springer.com/conference/embec
+- https://portal.core.edu.au/conf-ranks/?search=EMBEC&by=all&source=ICORE2026
+unverified:
+- Paper submission deadline of EMBEC 2024 (no longer on its website)
+- Acceptance rate
+last_verified: 2026-12-23

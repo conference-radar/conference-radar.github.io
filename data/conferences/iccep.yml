@@ -1,0 +1,64 @@
+id: iccep
+name: ICCEP
+full_name: International Conference on Clean Electrical Power
+type: conference
+tier: minor
+areas: [communications, general]
+region: europe
+language: english
+frequency: biennial
+organizer: Associazione ICCEP (Naples), technically co-sponsored by IEEE and IEEE IES
+organizer_country: [europe]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+fee: 700 EUR full, 450 EUR student for non-members; 650 / 450 EUR IEEE members (2027, early)
+typical:
+  deadline_months: [12, 1]
+  conference_months: [6]
+links:
+  website: https://www.iccep.net/
+notes:
+- Power engineering conference on renewable energy, storage, converters and grid integration; not a computer science venue
+- Held since 2007, 10th edition in 2027; chaired from the University of Naples Federico II
+- Two-step submission, a 3 to 4 page digest first and the full paper after acceptance
+- Presented papers are submitted for inclusion in IEEE Xplore
+- Technically co-sponsored by IEEE and the Industrial Electronics Society since the first edition
+- 2025 edition was held in Villasimius, Sardinia
+editions:
+- year: 2025
+  start: 2025-06-24
+  end: 2025-06-26
+  location: Villasimius, Italy
+- year: 2027
+  start: 2027-06-15
+  end: 2027-06-17
+  location: Loano, Italy (Loano 2 Village)
+  url: https://www.iccep.net/
+  deadlines:
+  - kind: submission
+    date: 2027-01-15
+    label: Digest of 3 to 4 pages (extended from 2026-12-18)
+  - kind: notification
+    date: 2027-02-19
+  - kind: other
+    date: 2027-04-05
+    label: Full papers
+  - kind: other
+    date: 2027-04-20
+    label: Final acceptance of full papers
+  - kind: camera_ready
+    date: 2027-05-07
+sources:
+- https://www.iccep.net/
+- https://www.iccep.net/conference/
+- https://www.iccep.net/paper-submission/
+- https://www.iccep.net/venue/
+- https://www.iccep.net/registration/
+- https://www.iccep.net/steering-committee/
+- https://www.proceedings.com/content/082/082242webtoc.pdf
+- https://portal.core.edu.au/conf-ranks/?search=ICCEP&by=all&source=ICORE2026
+unverified:
+- 2025 submission deadlines (no longer online)
+last_verified: 2026-12-23

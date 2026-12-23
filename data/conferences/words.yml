@@ -1,0 +1,78 @@
+id: words
+name: WORDS
+full_name: International Conference on Words
+type: conference
+tier: minor
+areas: [general]
+region: europe
+language: english
+frequency: biennial
+organizer: WORDS steering committee
+organizer_country: [international]
+proceedings: Springer LNCS
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2, 3]
+  conference_months: [6, 7]
+links:
+  website: https://www.dcs.bbk.ac.uk/words/
+notes:
+- Theory conference on combinatorics on words (finite and infinite sequences of symbols), with links to automata theory, text algorithms, symbolic dynamics and number theory
+- Held every two years since 1997; mostly in Europe (Loughborough 2019, Rouen 2021, Umea 2023, Nancy 2025, London 2027)
+- The WORDS 2025 proceedings are Springer LNCS volume 15729 (Combinatorics on Words)
+- Papers up to 12 pages in LNCS format, excluding title page, references and appendices; single-blind review
+- WORDS 2027 is at City St George's, University of London, the same venue as CPM 2027 (June 16 to 18)
+- A brief AI methodology statement is required when generative AI materially contributed to the work
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 15th WORDS
+  start: 2025-06-30
+  end: 2025-07-04
+  location: Nancy, France
+  url: https://words2025.loria.fr/en/
+  deadlines:
+  - kind: abstract
+    date: 2025-03-03
+    time: "23:59"
+    tz: AoE
+  - kind: submission
+    date: 2025-03-10
+    time: "23:59"
+    tz: AoE
+    label: Extended by one week
+  - kind: notification
+    date: 2025-04-16
+  - kind: camera_ready
+    date: 2025-04-25
+- year: 2027
+  label: 16th WORDS
+  start: 2027-06-14
+  end: 2027-06-17
+  location: London, UK
+  url: https://sites.google.com/view/words2027
+  deadlines:
+  - kind: submission
+    date: 2027-02-19
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-03-19
+  - kind: camera_ready
+    date: 2027-04-02
+sources:
+- https://sites.google.com/view/words2027
+- https://sites.google.com/view/words2027/committees
+- https://sites.google.com/view/words2027/venue
+- https://www.dcs.bbk.ac.uk/words/
+- https://words2025.loria.fr/
+- https://words2025.loria.fr/soumissions/
+- https://link.springer.com/book/10.1007/978-3-031-97548-6
+- https://portal.core.edu.au/conf-ranks/?search=WORDS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The WORDS 2027 page requires the Springer LNCS format but does not yet name the proceedings volume or publisher
+- The series page gives 14 to 18 June 2027; the conference site gives 14 to 17 June, used here
+- WORDS 2027 registration fees and early registration date not announced as of 2026-12-23

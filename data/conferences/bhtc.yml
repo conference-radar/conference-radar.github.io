@@ -1,0 +1,73 @@
+id: bhtc
+name: IEEE B-HTC
+full_name: IEEE Bangalore Humanitarian Technology Conference
+type: conference
+tier: minor
+areas: [general, ai]
+region: south-asia
+language: english
+frequency: annual
+organizer: IEEE Bangalore Section
+organizer_country: [india]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1, 2]
+  conference_months: [3, 4]
+links:
+  website: https://bhtc-2027.ieeebangalore.org/
+notes:
+- Annual flagship conference of the IEEE Bangalore Section on humanitarian technology; 7th edition in 2027
+- Each edition is tied to a UN Sustainable Development Goal (health in 2023, life below water in 2024, cities in 2025, climate action in 2027)
+- The 2027 theme is climate resilience and adaptation, including sensing, early warning, infrastructure and machine learning methods
+- Single track of full papers, 6 to 8 pages including references, at least three reviews per paper
+- Held in Karnataka, India (Mysuru 2023, Nitte 2024, Belagavi 2025, Bengaluru 2027)
+- Not listed in ICORE2026 or on the CCF 2026 list
+editions:
+- year: 2025
+  start: 2025-04-25
+  end: 2025-04-26
+  location: KLS Gogte Institute of Technology, Belagavi, India
+  url: https://bhtc-2025.ieeebangalore.org/
+  deadlines:
+  - kind: submission
+    date: 2025-01-06
+  - kind: notification
+    date: 2025-02-10
+  - kind: camera_ready
+    date: 2025-03-10
+- year: 2027
+  start: 2027-04-23
+  end: 2027-04-24
+  location: Bengaluru, India
+  url: https://bhtc-2027.ieeebangalore.org/
+  deadlines:
+  - kind: submission
+    date: 2027-02-14
+    time: "23:59"
+    tz: AoE
+    label: Full papers (extended from 2026-12-19)
+  - kind: camera_ready
+    date: 2027-03-06
+    time: "23:59"
+    tz: AoE
+  - kind: other
+    date: 2027-03-13
+    time: "23:59"
+    tz: AoE
+    label: Author registration
+sources:
+- https://bhtc-2027.ieeebangalore.org/
+- https://bhtc-2027.ieeebangalore.org/bhtc-2027-call-for-papers/
+- https://bhtc-2025.ieeebangalore.org/
+- https://bhtc-2024.ieeebangalore.org/
+- https://bhtc-2023.ieeebangalore.org/
+- https://portal.core.edu.au/conf-ranks/?search=BHTC&by=all&source=ICORE2026
+unverified:
+- The 2027 page still shows notification on 2027-02-13, one day before the extended submission deadline, so the notification date is left out
+- The 2027 camera-ready date was not changed when the submission deadline was extended and may move
+- The call says the 2027 submission-cycle dates are proposed and subject to committee ratification; the conference dates are fixed
+- Dates of the 2026 edition (its site did not load)
+last_verified: 2026-12-23

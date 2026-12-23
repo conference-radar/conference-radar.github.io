@@ -1,0 +1,69 @@
+id: cbi
+name: CBI
+full_name: International Conference on Business Informatics
+type: conference
+tier: minor
+areas: [software, data, general]
+region: europe
+language: english
+frequency: annual
+organizer: CBI steering committee with a local host (University of Twente in 2026)
+organizer_country: [europe]
+proceedings: IEEE Xplore (produced by IEEE Computer Society CPS)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5]
+  conference_months: [9, 11]
+links:
+  website: https://www.cbi-series.org/
+notes:
+- Business informatics, covering enterprise modeling and architecture, process mining, digital transformation and data and AI for business
+- Series goes back to 1998 (first a workshop, later the CEC conference on e-commerce); called CBI since 2013
+- Co-located with EDOC in 2024, 2025, 2026 and 2027
+- Not sponsored by IEEE; proceedings are produced by IEEE Computer Society CPS and submitted for inclusion in IEEE Xplore
+- Single-blind review; papers up to 10 pages in the IEEE two-column format
+- Papers must follow the FAIR guidelines for artifacts to be published (2026)
+- Held in Europe every year since 2013
+- Not listed in ICORE2026 or on the CCF 2026 list
+editions:
+- year: 2027
+  label: 29th CBI
+  start: 2027-11-02
+  end: 2027-11-05
+  location: Rome, Italy
+  url: https://cbi-edoc2027.diag.uniroma1.it/
+- year: 2026
+  label: 28th CBI
+  start: 2026-09-15
+  end: 2026-09-18
+  location: Enschede, Netherlands
+  url: https://conf.researchr.org/home/cbi-2026
+  deadlines:
+  - kind: abstract
+    date: 2026-04-24
+    tz: AoE
+  - kind: submission
+    date: 2026-05-01
+    tz: AoE
+    label: Extended from 2026-04-24
+  - kind: notification
+    date: 2026-06-12
+  - kind: camera_ready
+    date: 2026-07-12
+    tz: AoE
+  - kind: other
+    date: 2026-07-31
+    label: Author registration
+sources:
+- https://www.cbi-series.org/
+- https://www.cbi-series.org/history.html
+- https://www.cbi-series.org/committee.html
+- https://cbi-edoc2027.diag.uniroma1.it/
+- https://conf.researchr.org/track/cbi-edoc-2026/cbi-2026-papers
+- https://cbi-edoc-2025.inesc-id.pt/important-dates/
+- https://portal.core.edu.au/conf-ranks/?search=CBI&by=all&source=ICORE2026
+unverified:
+- CBI 2027 submission deadlines not announced (checked 2026-12-23)
+last_verified: 2026-12-23

@@ -1,0 +1,61 @@
+id: userplural
+name: UserPlural
+full_name: "The User, Plural: Workshop on Heterogeneity and Interaction in User Simulation"
+type: workshop
+tier: minor
+areas: [nlp, ai]
+region: worldwide
+language: english
+organizer: Workshop organizers from Columbia University, Microsoft, LMU Munich, Rice University and Adobe Research; co-located with COLING
+organizer_country: [usa, europe]
+proceedings: COLING 2027 workshop papers (archival track)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [5]
+links:
+  website: https://userplural.github.io/
+notes:
+- Workshop on when simulated users can stand in for real users, with a focus on interaction quality and differences between user groups
+- First edition is a one-day hybrid workshop with COLING 2027 in Macau; it grew out of a Birds-of-a-Feather session at ACL 2026
+- Long papers up to 8 pages and short papers up to 4 pages in ACL format, double-anonymous review on OpenReview
+- Takes direct submissions and commitments of papers already reviewed in ACL Rolling Review
+- Authors choose an archival or a non-archival track; both go through the same review
+editions:
+- year: 2027
+  label: 1st edition, with COLING 2027
+  start: 2027-05-09
+  end: 2027-05-14
+  location: Macau, China (hybrid, with COLING 2027)
+  url: https://userplural.github.io/
+  status: tentative
+  deadlines:
+  - kind: submission
+    date: 2027-01-20
+    tz: AoE
+    label: Direct submission
+  - kind: other
+    date: 2027-02-16
+    tz: AoE
+    label: ARR commitment
+  - kind: notification
+    date: 2027-02-21
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-03-05
+    tz: AoE
+sources:
+- https://userplural.github.io/
+- https://userplural.github.io/dates.html
+- https://userplural.github.io/cfp.html
+- https://userplural.github.io/submissions.html
+- https://userplural.github.io/organizers.html
+- https://2027.coling-iccl.org/program/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=UserPlural&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The workshop day is not fixed yet; the COLING 2027 main conference dates are shown as start and end
+- The site does not name the publisher of the archival track
+- First edition, so it is not known whether the workshop will repeat every year

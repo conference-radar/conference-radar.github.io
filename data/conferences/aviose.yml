@@ -1,0 +1,65 @@
+id: aviose
+name: AvioSE
+full_name: Workshop on Avionics Systems and Software Engineering
+type: workshop
+tier: minor
+areas: [software, systems]
+region: europe
+language: english
+frequency: annual
+organizer: Chairs from Airbus Defence and Space, Diehl Defence and Hamburg University of Technology, with the GI Software Engineering conference (SE)
+organizer_country: [europe]
+proceedings: GI Digital Library (SE companion proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [12]
+  conference_months: [2]
+links:
+  website: https://aviose-workshop.github.io/
+notes:
+- One-day workshop co-located with the German-speaking Software Engineering conference (SE) of the Gesellschaft für Informatik (GI)
+- Ninth edition in 2027; earlier hosts include Bern 2026, Karlsruhe 2025, Linz 2024 and Paderborn 2023
+- Workshop language is English
+- Papers appear in the SE workshop proceedings; the 2026 companion proceedings are open access in the GI Digital Library
+- Full papers up to 20 pages and short papers up to 10 pages in LNI format; submission via EasyChair
+- Reviewed by a committee from industry and academia; papers must be presented in person
+- Topics are avionics software, model-based engineering, certification, safety, cyber-security and AI in aviation
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-02-24
+  end: 2026-02-24
+  location: Bern, Switzerland (with SE 2026)
+  url: https://aviose-workshop.github.io/2026.html
+  deadlines:
+  - kind: submission
+    date: 2025-12-08
+    label: Extended from 2025-12-01
+- year: 2027
+  label: 9th AvioSE
+  start: 2027-02-22
+  end: 2027-02-22
+  location: Dortmund, Germany (with SE 2027)
+  url: https://aviose-workshop.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-12-01
+    label: Extended from 2026-10-21
+  - kind: notification
+    date: 2026-12-21
+  - kind: camera_ready
+    date: 2027-01-05
+sources:
+- https://aviose-workshop.github.io/
+- https://aviose-workshop.github.io/2026.html
+- https://se2027.tu-dortmund.de/programm/workshops/
+- https://se2027.tu-dortmund.de/calls/workshop-beitraege/
+- https://easychair.org/cfp/AvioSE27
+- https://portal.core.edu.au/conf-ranks/?search=AvioSE&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The EasyChair page still shows the older schedule (submission 2026-10-21, final manuscript 2026-12-09); the workshop site and SE 2027 give the dates used here
+- Time zone on the workshop site (SE 2027 states AoE for its general workshop paper dates)

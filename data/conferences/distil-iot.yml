@@ -1,0 +1,54 @@
+id: distil-iot
+name: DISTIL-IoT
+full_name: International Workshop on Distributed Intelligent Learning for Internet of Things
+type: workshop
+tier: minor
+areas: [ai, networking, security]
+region: worldwide
+language: english
+organizer: IoT Research Lab, University of Salerno (workshop chairs); co-located with AINA
+organizer_country: [europe]
+proceedings: Springer LNDECT (with AINA)
+archival: true
+indexing: [EI, Scopus]
+rank:
+  core: Unranked
+typical:
+  deadline_months: [12]
+  conference_months: [3]
+links:
+  website: https://iotresearch.cs.unisa.it/DISTIL-IoT/
+notes:
+- New workshop of AINA on federated learning, distributed learning and TinyML for IoT, including privacy, robustness and energy use
+- 1st edition in 2027
+- Papers follow the AINA rules, up to 10 pages in Springer Lecture Notes style, submitted through EDAS
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: 1st DISTIL-IoT, with AINA-2027
+  start: 2027-03-24
+  end: 2027-03-26
+  location: Tirana, Albania (with AINA-2027)
+  url: https://iotresearch.cs.unisa.it/DISTIL-IoT/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-12-25
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-01-10
+  - kind: camera_ready
+    date: 2027-01-25
+    time: "23:59"
+    tz: AoE
+    label: Final manuscript and author registration
+sources:
+- https://iotresearch.cs.unisa.it/DISTIL-IoT/
+- https://voyager.ce.fit.ac.jp/conf/aina/2027/Workshops
+- https://voyager.ce.fit.ac.jp/conf/aina/2027/Papersummit
+- https://portal.core.edu.au/conf-ranks/?search=DISTIL-IoT&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The workshop page does not name the proceedings; Springer LNDECT is taken from the AINA-2027 workshop and submission pages
+- Exact workshop day within the AINA week not stated; the AINA dates are shown as start and end

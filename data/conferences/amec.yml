@@ -1,0 +1,60 @@
+id: amec
+name: AmEC
+full_name: Automotive meets Electronics & Control (GMM/GMA Symposium)
+type: conference
+tier: minor
+areas: [systems, general]
+region: europe
+language: mixed
+frequency: irregular
+organizer: VDE/VDI Society of Microelectronics, Microsystems and Precision Engineering (GMM) and VDI/VDE Society for Measurement and Control Technology (GMA)
+organizer_country: [europe]
+proceedings: VDE Verlag (GMM-Fachbericht), English papers also in IEEE Xplore
+archival: true
+fee: 640 EUR non-member / 610 EUR VDE member / 410 EUR presenter / 110 EUR student, early registration (2026)
+typical:
+  deadline_months: [5, 6]
+  conference_months: [3]
+links:
+  website: https://www.ame-konferenz.de/de
+notes:
+- German symposium on automotive electronics, sensors, networking, software-defined vehicles, vehicle control and automated driving, with authors from both universities and industry
+- Formerly AmE (Automotive meets Electronics); the 2026 edition was the 16th symposium and added control topics
+- Held in Dortmund in 2023 and 2026; the edition before 2026 was in 2024
+- Submission starts with an abstract of 500 to 1000 words in German or English, then a full paper of 4 to 6 pages
+- Peer review of full papers was newly introduced for 2026 and is optional
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 16th symposium
+  start: 2026-03-19
+  end: 2026-03-20
+  location: Dortmund, Germany (Westfalenhalle)
+  url: https://www.ame-konferenz.de/de
+  deadlines:
+  - kind: abstract
+    date: 2025-06-01
+    label: Extended from 2025-05-18
+  - kind: notification
+    date: 2025-06-16
+    label: Abstract acceptance
+  - kind: submission
+    date: 2025-09-15
+    label: Full papers
+  - kind: notification
+    date: 2025-10-31
+    label: Peer-review feedback on full papers
+  - kind: camera_ready
+    date: 2026-01-15
+sources:
+- https://www.ame-konferenz.de/de
+- https://www.ame-konferenz.de/de/autorenhinweise
+- https://www.ame-konferenz.de/de/programm
+- https://www.ame-konferenz.de/de/anmeldung
+- https://www.ame-konferenz.de/resource/blob/2383142/a79b56cf4e4d0923fe440b525197c9f8/cfp-amec-2026-data.pdf
+- https://portal.core.edu.au/conf-ranks/?search=AmEC&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Next edition not announced; the interval between editions varies, so no dates are estimated
+- The author page says full papers may be in English or German, while the call for papers PDF says English only
+- Deadline time zone not stated

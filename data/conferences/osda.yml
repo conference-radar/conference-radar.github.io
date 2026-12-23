@@ -1,0 +1,57 @@
+id: osda
+name: OSDA
+full_name: Workshop on Open Source Design Automation
+type: workshop
+tier: minor
+areas: [systems, software]
+region: europe
+language: english
+frequency: irregular
+organizer: OSDA organizers (2027 from Munich University of Applied Sciences, YosysHQ and Johannes Kepler University Linz), co-located with DATE
+organizer_country: [europe]
+proceedings: arXiv (open access, no formal proceedings)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [3]
+links:
+  website: https://ics.jku.at/events/osda2027/
+notes:
+- Half-day workshop (W02 of DATE 2027) on open-source EDA tools, open hardware IP, open PDKs and open design flows
+- Accepted papers are put on arXiv; authors keep the copyright and may submit the work elsewhere later
+- Full papers of 4 to 6 pages; extended abstracts, position papers and demo proposals of 2 pages; IEEE conference format; single-blind review
+- Accepted papers must publish their artifacts under an OSI-approved license
+- Presented in person as a talk or poster; no separate workshop registration, a DATE registration covering the day is enough
+- The 4th edition was in Valencia in 2024; there was no OSDA at DATE 2025, and the 2027 edition is numbered 5th
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 4th edition
+  start: 2024-03-25
+  end: 2024-03-25
+  location: Valencia, Spain (with DATE 2024)
+  url: https://osda.ws/
+- year: 2027
+  label: 5th edition
+  start: 2027-03-23
+  end: 2027-03-23
+  location: Dresden, Germany (with DATE 2027)
+  url: https://ics.jku.at/events/osda2027/
+  deadlines:
+  - kind: submission
+    date: 2027-01-22
+    tz: AoE
+  - kind: notification
+    date: 2027-02-01
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-03-04
+    tz: AoE
+sources:
+- https://ics.jku.at/events/osda2027/
+- https://www.date-conference.com/workshop/w02
+- https://osda.ws/
+- https://portal.core.edu.au/conf-ranks/?search=OSDA&by=all&source=ICORE2026
+last_verified: 2026-12-23

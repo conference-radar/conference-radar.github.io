@@ -1,0 +1,63 @@
+id: ips-it
+name: IPS
+full_name: Italian Workshop on Planning and Scheduling
+type: workshop
+tier: minor
+areas: [ai]
+region: europe
+language: english
+frequency: irregular
+organizer: Workshop organizers from University of Brescia, CNR ISTC and Fondazione Bruno Kessler, held with AIxIA
+organizer_country: [europe]
+proceedings: CEUR-WS
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [8, 9]
+  conference_months: [10, 11]
+links:
+  website: https://ips2026.unibs.it/
+notes:
+- Workshop of the Italian automated planning and scheduling community, co-located with the AIxIA conference; open to international authors
+- Usually held in Italy (Udine 2022, Rome 2023, Bolzano 2024, Perugia 2026); online in 2020 and 2021
+- 12th edition in 2024 and 13th in 2026, no edition in 2025
+- CEUR-WS proceedings, often a joint volume with other AIxIA workshops (2024 -> Vol-3883)
+- Full papers over 10 pages, short papers up to 9 pages, extended abstracts up to 2 pages, CEUR one-column style
+- Single-blind review by at least two program committee members
+- Extended abstracts of work published elsewhere are welcome
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 13th edition
+  start: 2026-10-07
+  end: 2026-10-07
+  location: Perugia, Italy (with AIxIA 2026)
+  url: https://ips2026.unibs.it/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-08-26
+    tz: AoE
+    label: Extended
+  - kind: notification
+    date: 2026-08-30
+    tz: AoE
+    label: Workshop participation
+  - kind: notification
+    date: 2026-09-30
+    tz: AoE
+    label: Inclusion in the proceedings
+  - kind: camera_ready
+    date: 2026-10-30
+    tz: AoE
+sources:
+- https://ips2026.unibs.it/
+- https://ips2026.unibs.it/committees
+- https://ips2024.unibs.it/
+- https://ceur-ws.org/Vol-3883/
+- https://portal.core.edu.au/conf-ranks/?search=IPS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2026 proceedings volume was not found; the site says it will be submitted to CEUR-WS, with a possible Springer LNAI option under discussion
+- Next edition (2027) not announced when checked
