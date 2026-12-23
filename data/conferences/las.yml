@@ -26,8 +26,8 @@ notes:
 - Research papers up to 10 pages, work in progress up to 4 and demos up to 2 (excluding references), ACM 2-column
   template, double-blind review
 - Abstract one week before the paper deadline; the 2026 organizers announced no deadline extensions
-- 2026 edition held at COEX, Seoul as part of the Festival of Learning with AIED and EDM; the 2027 Festival of Learning
-  with AIED and EDM is planned in Adelaide, Australia
+- 2026 edition held at COEX, Seoul as part of the Festival of Learning with AIED and EDM; the 2027 edition is
+  part of the Festival of Learning with AIED and EDM in Adelaide, Australia
 editions:
 - year: 2026
   start: 2026-06-29
@@ -60,7 +60,38 @@ editions:
     time: "23:59"
     tz: AoE
     label: Research papers and work in progress
+- year: 2027
+  start: 2027-07-18
+  end: 2027-07-23
+  location: Adelaide Convention Centre, Adelaide, Australia (Festival of Learning 2027)
+  url: https://learningatscale.hosting.acm.org/las2027/
+  deadlines:
+  - kind: abstract
+    date: 2027-01-30
+    time: "23:59"
+    tz: AoE
+    label: Research papers and work in progress
+  - kind: submission
+    date: 2027-02-06
+    time: "23:59"
+    tz: AoE
+    label: Research papers and work in progress
+  - kind: notification
+    date: 2027-03-31
+    time: "23:59"
+    tz: AoE
+    label: Research papers and work in progress
+  - kind: other
+    date: 2027-04-14
+    label: Demonstration papers
+  - kind: camera_ready
+    date: 2027-05-05
+    time: "23:59"
+    tz: AoE
+    label: Research papers and work in progress
 sources:
+- https://learningatscale.hosting.acm.org/las2027/
+- https://learningatscale.hosting.acm.org/las2027/call-for-papers/
 - https://learningatscale.hosting.acm.org/las2026/
 - https://learningatscale.hosting.acm.org/las2026/call-for-papers/
 - https://learningatscale.hosting.acm.org/las2026/organizers/
@@ -71,8 +102,7 @@ sources:
 - https://portal.core.edu.au/conf-ranks/?search=L%40S&by=all&source=ICORE2026
 - https://raw.githubusercontent.com/WenyanLiu/CCFrank4dblp/master/data/ccfRankFull.js
 unverified:
-- L@S 2027 dates and deadlines (only the Festival of Learning location in Adelaide is mentioned on the EDM 2027 site)
-- Locations of editions before 2026 not checked on official pages (learningatscale.acm.org blocked by Cloudflare)
+- Locations of editions before 2026 not checked on official pages
 - Acceptance rate
 - CCF rank checked via the CCFrank4dblp mirror of the CCF list, not on ccf.org.cn directly
-last_verified: 2026-10-17
+last_verified: 2026-12-23

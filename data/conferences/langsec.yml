@@ -16,10 +16,10 @@ typical:
   deadline_months: [2]
   conference_months: [5]
 links:
-  website: https://langsec.org/spw26/
+  website: https://langsec.org/spw27/
 notes:
-- One-day workshop co-located with the IEEE Symposium on Security and Privacy in San Francisco; held since 2014
-  (12th edition in 2026)
+- One-day workshop co-located with the IEEE Symposium on Security and Privacy (San Francisco in 2026, Montreal in 2027);
+  held since 2014 (13th edition in 2027)
 - Focus on treating inputs as formal languages and parsers as recognizers (parser security, protocol and file
   format design, input-handling bugs)
 - Research papers (final version up to 10 pages, IEEE 2-column) go into the IEEE-managed workshop proceedings;
@@ -66,7 +66,29 @@ editions:
   - kind: notification
     date: 2026-03-08
     label: Window March 5 to 8
+- year: 2027
+  label: 13th LangSec
+  start: 2027-05-20
+  end: 2027-05-20
+  location: Montreal, Canada (with IEEE S&P 2027)
+  url: https://langsec.org/spw27/
+  deadlines:
+  - kind: submission
+    date: 2027-01-22
+    tz: AoE
+    label: Research papers
+  - kind: submission
+    date: 2027-02-17
+    tz: AoE
+    label: Work-in-progress reports and panels
+  - kind: notification
+    date: 2027-03-07
+  - kind: camera_ready
+    date: 2027-04-07
 sources:
+- https://langsec.org/spw27/
+- https://langsec.org/spw27/important-dates.html
+- https://sp2027.ieee-security.org/
 - https://langsec.org/spw26/
 - http://langsec.org/spw26/important-dates.html
 - http://langsec.org/spw26/cfp.pdf
@@ -80,7 +102,4 @@ sources:
 unverified:
 - The 2026 CFP does not restate the proceedings; IEEE workshop proceedings taken from the 2025 CFP
 - 2026 camera-ready date (site says official date TBD, expected early April 2026)
-- LangSec 2027 not announced (the SP 2027 workshops page still shows the 2026 list as of 2026-10-11)
-- https://langsec.org returned HTTP 503 / TLS errors over HTTPS on 2026-10-11; pages were read over HTTP and from the
-  Wayback Machine
-last_verified: 2026-10-11
+last_verified: 2026-12-23

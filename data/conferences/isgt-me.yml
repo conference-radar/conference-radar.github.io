@@ -12,6 +12,7 @@ organizer_country: [international]
 proceedings: IEEE Xplore
 archival: true
 typical:
+  deadline_months: [4]
   conference_months: [11]
 links:
   website: https://me.ieee-isgt.org/
@@ -30,15 +31,26 @@ editions:
 - year: 2027
   start: 2027-11-21
   end: 2027-11-24
-  location: Dubai, United Arab Emirates
-  url: https://ieee-pes.org/events/upcoming-events/
+  location: Dubai, United Arab Emirates (Sheraton Grand Hotel)
+  url: https://me.ieee-isgt.org/
+  deadlines:
+  - kind: submission
+    date: 2027-04-15
+    label: Full papers
+  - kind: notification
+    date: 2027-06-15
+  - kind: other
+    date: 2027-06-15
+    label: Panel and special session proposals
+  - kind: camera_ready
+    date: 2027-07-30
 sources:
+- https://me.ieee-isgt.org/
 - https://ieee-pes.org/events/upcoming-events/
 - https://www.proceedings.com/83772.html
 - https://www.proceedings.com/68482.html
 - https://portal.core.edu.au/conf-ranks/?search=ISGT&by=all&source=ICORE2026
 unverified:
-- Official site me.ieee-isgt.org could not be loaded on 2026-11-14 (blocked); 2025 dates taken from the IEEE proceedings record
-- ISGT Middle East 2027 deadlines not confirmed
+- 2025 dates taken from the IEEE proceedings record (the official site now shows 2027)
 - rank.ccf left out (power and energy venue, not expected in the CCF CS list)
-last_verified: 2026-11-14
+last_verified: 2026-12-23

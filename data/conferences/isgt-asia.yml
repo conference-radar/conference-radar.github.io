@@ -15,7 +15,7 @@ typical:
   deadline_months: [8, 9]
   conference_months: [10, 11]
 links:
-  website: https://ieee-isgt-asia.org/
+  website: https://attend.ieee.org/isgt-asia-2026/
 notes:
 - Asia-Pacific edition of the IEEE PES ISGT smart grid conference series, sibling of ISGT Europe
 - Rotates around Asia and Oceania (2021 Brisbane, 2022 Singapore, 2023 Auckland, 2024 Bengaluru, 2026 Wuhan, 2027 Bangkok)
@@ -27,17 +27,23 @@ editions:
   start: 2026-10-30
   end: 2026-11-01
   location: Wuhan, China
-  url: https://ieee-isgt-asia.org/
+  url: https://attend.ieee.org/isgt-asia-2026/
   deadlines:
   - kind: submission
     date: 2026-09-10
-    label: As shown on the EasyChair CFP page
+    label: Papers (extended from 2026-08-20)
+  - kind: notification
+    date: 2026-09-20
+    label: Moved from 2026-09-10
+  - kind: camera_ready
+    date: 2026-10-20
 - year: 2027
   start: 2027-09-15
   end: 2027-09-17
   location: Bangkok, Thailand
   url: https://ieee-pes.org/events/upcoming-events/
 sources:
+- https://attend.ieee.org/isgt-asia-2026/
 - https://easychair.org/cfp/ISGTAsia2026
 - https://ieee-pes.org/events/upcoming-events/
 - https://ieee-pes.org/calendar/
@@ -47,8 +53,6 @@ sources:
 - https://www.proceedings.com/78860.html
 - https://portal.core.edu.au/conf-ranks/?search=ISGT&by=all&source=ICORE2026
 unverified:
-- Official site ieee-isgt-asia.org and attend.ieee.org/isgt-asia-2026 could not be loaded on 2026-11-14 (blocked); notification and camera-ready dates not confirmed
-- The 2026 submission deadline may have been extended from an earlier date; only the date on the EasyChair CFP page is recorded
-- ISGT Asia 2025 host and dates not confirmed
+- ISGT Asia 2025 host and dates not confirmed (ieee-isgt-asia.org also failed in a browser on 2026-12-23, expired certificate)
 - rank.ccf left out (power and energy venue, not expected in the CCF CS list)
-last_verified: 2026-11-14
+last_verified: 2026-12-23
