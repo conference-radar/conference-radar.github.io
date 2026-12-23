@@ -1,0 +1,52 @@
+id: agensys
+name: AGENSYS
+full_name: Workshop on Knowledge Discovery, Maintenance and Distributed Intelligence in Multi-Agent Systems
+type: workshop
+tier: minor
+areas: [ai, data]
+region: europe
+language: english
+organizer: Organizers from University of Naples Federico II, The Hong Kong Polytechnic University, Universidad Politecnica de Madrid and Northwestern University; co-located with ECML PKDD
+organizer_country: [europe]
+proceedings: Springer CCIS (joint ECML PKDD workshop post-proceedings, opt-in)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6]
+  conference_months: [9]
+links:
+  website: https://praiselab-picuslab.github.io/AGENSYS.github.io/
+notes:
+- ECML PKDD workshop on knowledge-grounded multi-agent systems and distributed learning
+- Covers agent coordination, hallucination propagation, knowledge drift, decentralized training and evaluation
+- Full research papers, short papers and position papers in Springer LNCS format
+- At least three reviews per paper
+- ECML PKDD workshop papers go to a joint Springer CCIS post-proceedings; authors can opt in or out
+- Listed by ECML PKDD as Workshop on Agentic Systems and Distributed Intelligence
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: With ECML PKDD 2026
+  start: 2026-09-11
+  end: 2026-09-11
+  location: Naples, Italy (with ECML PKDD 2026)
+  url: https://praiselab-picuslab.github.io/AGENSYS.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-06-05
+  - kind: notification
+    date: 2026-07-18
+  - kind: camera_ready
+    date: 2026-08-01
+sources:
+- https://praiselab-picuslab.github.io/AGENSYS.github.io/
+- https://praiselab-picuslab.github.io/AGENSYS.github.io/submission.html
+- https://praiselab-picuslab.github.io/AGENSYS.github.io/organizers.html
+- https://ecmlpkdd.org/2026/workshops-tutorials/
+- https://ecmlpkdd.org/2026/submissions-workshop-track/
+- https://portal.core.edu.au/conf-ranks/?search=AGENSYS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The proceedings are stated on the ECML PKDD workshop track page, not on the workshop site
+- Deadline time zone is not stated; no earlier edition is mentioned and no 2027 edition announced as of 2026-12-23

@@ -1,0 +1,78 @@
+id: ipfa
+name: IPFA
+full_name: IEEE International Symposium on the Physical and Failure Analysis of Integrated Circuits
+type: conference
+tier: minor
+areas: [general]
+region: asia-pacific
+language: english
+frequency: annual
+organizer: IEEE (IPFA Board; IEEE RS/EPS/EDS Singapore Chapter) with a local organizing committee each year
+organizer_country: [singapore]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [7, 8]
+links:
+  website: https://ipfaieee.org/2027/
+notes:
+- Symposium on failure analysis and reliability of semiconductor devices, packages and systems; 2027 is the 34th edition
+- 11 failure analysis tracks and 8 reliability tracks; 2027 focus on AI, silicon photonics and 2.5D/3D integration
+- Moves around Asia (Penang 2023, Singapore 2024, Penang 2025, Singapore 2026, Suzhou 2027)
+- First submission is an extended abstract or full paper of 3 to 6 pages; accepted work needs a full manuscript of at least 4 pages
+- Accepted manuscripts go through a mentoring step before the final version
+- Accepted and presented papers are submitted to IEEE Xplore; papers not presented are withdrawn from the proceedings
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-07-13
+  end: 2026-07-16
+  location: Singapore (Marina Bay Sands)
+  url: https://ipfaieee.org/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-01-31
+    label: Extended abstract (extended from 2026-01-16)
+  - kind: notification
+    date: 2026-03-23
+  - kind: submission
+    date: 2026-04-20
+    label: Late news and breaking papers
+  - kind: other
+    date: 2026-04-20
+    label: Full manuscript of accepted abstracts
+  - kind: camera_ready
+    date: 2026-06-05
+    label: Extended from 2026-06-01
+- year: 2027
+  start: 2027-07-20
+  end: 2027-07-23
+  location: Suzhou, China (Suzhou International Expo Center)
+  url: https://ipfaieee.org/2027/
+  deadlines:
+  - kind: submission
+    date: 2027-01-31
+    label: Extended abstract or full paper
+  - kind: notification
+    date: 2027-03-20
+  - kind: other
+    date: 2027-05-10
+    label: Full manuscript of accepted abstracts
+  - kind: camera_ready
+    date: 2027-06-14
+sources:
+- https://ipfaieee.org/2027/
+- https://ipfaieee.org/2027/call-for-papers/
+- https://ipfaieee.org/2026/
+- https://ipfaieee.org/2026/call-for-papers/
+- https://ipfaieee.org/2025/
+- https://site.ieee.org/singapore-rleped/home
+- https://portal.core.edu.au/conf-ranks/?search=IPFA&by=all&source=ICORE2026
+unverified:
+- Deadline time and time zone are not stated
+- The Singapore Chapter role comes from the chapter website; the 2027 site names only the IPFA Board and the organizing committee
+- Whether a late news call will follow for 2027
+last_verified: 2026-12-23

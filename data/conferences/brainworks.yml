@@ -1,0 +1,54 @@
+id: brainworks
+name: BrainWorks
+full_name: "BrainWorks: The Brain Abnormality Workshop (MICCAI)"
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Murdoch Children's Research Institute and Emory University, with Indiana University and University of Utah advisors; workshop of MICCAI
+organizer_country: [australia, usa]
+proceedings: Springer LNCS (joint MICCAI Satellite Events proceedings, planned)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [10]
+links:
+  website: https://brainworksmiccai.github.io/
+notes:
+- MICCAI workshop on neuroimaging and neuropathology methods that stay reliable with tumors, brain injury, infection and imaging artifacts
+- Full-day thematic event in 2026 together with the AIMS-TBI and BraTS challenges
+- Double-blind review on OpenReview; decisions may be made on a rolling basis
+- Negative results, failure cases and public datasets are explicitly welcome
+- The site plans proceedings in the joint Springer LNCS volumes of the MICCAI Satellite Events
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-10-01
+  end: 2026-10-01
+  location: Strasbourg, France (with MICCAI 2026)
+  url: https://brainworksmiccai.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-07-15
+    label: Original date (OpenReview stayed open until 2026-08-01)
+  - kind: camera_ready
+    date: 2026-08-14
+  - kind: notification
+    date: 2026-08-20
+    label: Final notification
+sources:
+- https://brainworksmiccai.github.io/
+- https://github.com/brainworksmiccai/brainworksmiccai.github.io
+- https://brainworksmiccai.github.io/Assets/BrainWorks26_Schedule.pdf
+- https://conferences.miccai.org/2026/en/workshops.asp
+- https://portal.core.edu.au/conf-ranks/?search=BrainWorks&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2026-07-15 deadline is from an earlier version of the workshop page; the page now only says submissions are closed
+- The OpenReview form stayed open until 2026-08-01, so the deadline may have been extended
+- Publication of the 2026 papers in Springer LNCS not confirmed
+- No next edition announced yet

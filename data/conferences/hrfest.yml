@@ -1,0 +1,64 @@
+id: hrfest
+name: HRFEST
+full_name: International Conference on Humanoid Robotics, Innovation & Leadership
+type: conference
+tier: minor
+areas: [ai, systems, general]
+region: latin-america
+language: english
+organizer: Universidad Nacional del Callao (UNAC), technically co-sponsored by IEEE Region 9
+organizer_country: [other]
+proceedings: IEEE Xplore (submitted for inclusion)
+archival: true
+rank:
+  core: Unranked
+fee: "Per accepted paper: 90 USD IEEE student, 140 USD other student, 190 USD IEEE member, 250 USD regular (2026)"
+typical:
+  deadline_months: [7, 8]
+  conference_months: [11]
+links:
+  website: https://hrfest.org/
+notes:
+- Conference in Peru on humanoid robotics, AI and data science, engineering management and applied technologies
+- Accepted and presented papers are submitted to IEEE Xplore, subject to its scope and quality checks (IEEE conference record 71784)
+- Two independent submission rounds; double-blind review
+- Papers of up to 6 pages in English, up to 8 pages with an extra charge; fees are paid per accepted paper
+- Hybrid format; the site and program are in English and Spanish
+- Hosts an IEEE Robotics and Automation Society regional manufacturing workshop
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-11-05
+  end: 2026-11-07
+  location: Callao, Peru
+  url: https://hrfest.org/congress/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-07-12
+    tz: UTC-5
+    label: Round 1 (extended from 2026-07-05)
+  - kind: notification
+    date: 2026-08-15
+    tz: UTC-5
+    label: Round 1
+  - kind: submission
+    date: 2026-08-30
+    tz: UTC-5
+    label: Round 2 (extended from 2026-08-23)
+  - kind: notification
+    date: 2026-09-24
+    tz: UTC-5
+    label: Round 2 (moved from 2026-09-19)
+  - kind: camera_ready
+    date: 2026-10-15
+    tz: UTC-5
+sources:
+- https://hrfest.org/congress/2026/
+- https://hrfest.org/congress/2026/call-for-paper
+- https://hrfest.org/congress/2026/partners
+- https://easychair.org/cfp/hrfest2026
+- https://portal.core.edu.au/conf-ranks/?search=HRFEST&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Round 2 notification is 2026-09-19 on the home page and 2026-09-24 on the author page
+- Whether the papers are already in IEEE Xplore, and whether a next edition is planned

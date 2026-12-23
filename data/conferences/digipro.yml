@@ -1,0 +1,56 @@
+id: digipro
+name: DigiPro
+full_name: Digital Production Symposium
+type: conference
+tier: minor
+areas: [vision, systems]
+region: north-america
+language: english
+frequency: annual
+organizer: DigiPro organizing committee, sponsored by ACM SIGGRAPH
+organizer_country: [usa]
+proceedings: ACM DL
+archival: true
+rank:
+  core: Unranked
+fee: 345 USD regular, 320 USD ACM SIGGRAPH member, 205 USD student (2026, early)
+typical:
+  deadline_months: [5]
+  conference_months: [7, 8]
+links:
+  website: https://digiproconf.org/
+notes:
+- One-day symposium on computer graphics and production systems for visual effects, animation and interactive content
+- Co-located with SIGGRAPH and held just before it, with separate registration; 2024 in Denver, 2025 in Vancouver, 2026 in Los Angeles
+- Technical papers of 5 to 12 pages, or talks with an extended abstract of 1 to 4 pages
+- Submissions are reviewed by an international program committee; papers and extended abstracts are published in the ACM Digital Library
+- Most authors come from film and animation studios, and work should be grounded in real production experience
+- Technical papers can carry an ACM open access fee; extended abstracts are free to publish (2026)
+- Seats are limited; the 2026 edition was full
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-07-18
+  end: 2026-07-18
+  location: Los Angeles, CA, USA (JW Marriott L.A. Live)
+  url: https://digiproconf.org/
+  deadlines:
+  - kind: submission
+    date: 2026-05-04
+    time: "23:59"
+    tz: PDT
+  - kind: notification
+    date: 2026-05-26
+  - kind: camera_ready
+    date: 2026-06-08
+sources:
+- https://digiproconf.org/
+- https://digiproconf.org/submit/
+- https://digiproconf.org/program/
+- https://digiproconf.org/registration/
+- https://www.siggraph.org/wp-content/uploads/2025/08/DigiPro.html
+- https://api.crossref.org/works/10.1145/3819990
+- https://portal.core.edu.au/conf-ranks/?search=DigiPro&by=all&source=ICORE2026
+unverified:
+- The site only says the 2027 website is coming soon; no 2027 dates yet
+last_verified: 2026-12-23

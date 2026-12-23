@@ -1,0 +1,59 @@
+id: cistem
+name: IEEE CISTEM
+full_name: IEEE International Conference on Electrical Sciences and Technologies in the Maghreb
+type: conference
+tier: minor
+areas: [general, communications, ai]
+region: africa
+language: english
+frequency: biennial
+organizer: University of Constantine 1 Freres Mentouri (2026) with the Algerian Association of Electrical and Electronic Engineering (AAGEE)
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4]
+  conference_months: [10]
+links:
+  website: http://lec-umc.org/cistem2026/
+notes:
+- Electrical engineering conference that moves between Tunisia, Morocco and Algeria
+- Tracks cover power systems, machines, materials and sensors, antennas and telecommunications, IoT and signal processing
+- Accepted papers are submitted for inclusion in IEEE Xplore; the 2026 proceedings have an IEEE DOI
+- "Biennial since 2014 with no 2020 edition: Tunis 2014, Marrakech 2016, Algiers 2018, Tunis 2022, Rabat 2024 (5th)"
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 6th edition
+  start: 2026-10-27
+  end: 2026-10-29
+  location: Constantine, Algeria
+  url: http://lec-umc.org/cistem2026/
+  deadlines:
+  - kind: submission
+    date: 2026-04-01
+  - kind: notification
+    date: 2026-06-01
+  - kind: camera_ready
+    date: 2026-07-20
+    label: Moved from 2026-06-15
+sources:
+- http://lec-umc.org/cistem2026/
+- http://lec-umc.org/cistem2026/files/cistem2026_cfp.pdf
+- https://easychair.org/cfp/CISTEM2024
+- https://api.crossref.org/works/10.1109/cistem68888.2026
+- https://api.crossref.org/works/10.1109/cistem55808.2022
+- https://api.crossref.org/works/10.1109/cistem44123.2018
+- https://api.crossref.org/works/10.1109/cistem40389.2016
+- https://api.crossref.org/works/10.1109/cistem35077.2014
+- https://portal.core.edu.au/conf-ranks/?search=CISTEM&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The welcome text says October 26 to 29, while the page header and the CFP header say October 27 to 29
+- The paper deadline and notification are from the CFP PDF; a later extension could not be ruled out
+- IEEE proceedings of the 2024 edition in Rabat not found
+- Three special sessions listed 2026-04-15 as their own paper deadline
+- Deadline time zone not stated
+- No next edition announced yet

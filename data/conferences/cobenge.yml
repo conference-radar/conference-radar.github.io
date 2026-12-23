@@ -1,0 +1,58 @@
+id: cobenge
+name: COBENGE
+full_name: Congresso Brasileiro de Educação em Engenharia (Brazilian Congress on Engineering Education)
+type: conference
+tier: domestic
+areas: [general]
+region: latin-america
+language: mixed
+frequency: annual
+organizer: ABENGE (Associação Brasileira de Educação em Engenharia)
+organizer_country: [other]
+proceedings: COBENGE proceedings (Anais do COBENGE, ABENGE, with ISSN and DOIs)
+archival: true
+rank:
+  core: Unranked
+fee: 900 BRL regular, 700 BRL ABENGE member, 450 BRL graduate student, 250 BRL undergraduate (2026, after August 1)
+typical:
+  deadline_months: [4, 5]
+  conference_months: [9]
+links:
+  website: https://cobenge26.abenge.org.br/
+notes:
+- National congress of the Brazilian Association of Engineering Education; the topic is teaching and learning in engineering, not technical EECS results
+- Held in Portuguese, together with an international symposium on engineering education (9th in 2026)
+- Tracks include technology-mediated education, active learning, student retention, teacher training, outreach, inclusion and links with companies
+- Double-blind review; accepted papers are presented in technical or poster sessions and published in the proceedings after the event
+- The proceedings have an ISSN, and papers have had DOIs since 2020
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 54th edition
+  start: 2026-09-14
+  end: 2026-09-17
+  location: Belo Horizonte, Brazil
+  url: https://cobenge26.abenge.org.br/
+  deadlines:
+  - kind: submission
+    date: 2026-05-31
+    label: Technical and poster sessions (extended from April 26)
+  - kind: notification
+    date: 2026-07-17
+  - kind: camera_ready
+    date: 2026-08-08
+    label: Final version if corrections are requested
+  - kind: submission
+    date: 2026-08-23
+    label: Papers for directed sessions (extended)
+sources:
+- https://cobenge26.abenge.org.br/
+- https://cobenge26.abenge.org.br/conteudo/calendario-geral
+- https://cobenge26.abenge.org.br/conteudo/submissoes
+- https://cobenge26.abenge.org.br/conteudo/inscricao
+- https://cobenge26.abenge.org.br/arquivos/EDITAL-SESSOES-TECNICAS-E-SESSOES-POSTERES-260730.pdf
+- https://www.abenge.org.br/
+- https://portal.core.edu.au/conf-ranks/?search=COBENGE&by=all&source=ICORE2026
+unverified:
+- The ABENGE site names COBENGE 2027 (55th edition) but gives no dates or place yet
+last_verified: 2026-12-23

@@ -1,0 +1,65 @@
+id: dddas
+name: DDDAS
+full_name: International Conference on Dynamic Data Driven Applications Systems (DDDAS/InfoSymbiotics)
+type: conference
+tier: minor
+areas: [ai, systems, data]
+region: north-america
+language: english
+frequency: biennial
+organizer: InfoSymbiotic Systems Society and Rutgers University
+organizer_country: [usa]
+proceedings: Springer LNCS
+archival: true
+rank:
+  core: Unranked
+fee: 400 USD early regular, 200 USD early student, 450 and 250 USD standard (2026)
+typical:
+  deadline_months: [5, 6]
+  conference_months: [10, 11]
+links:
+  website: https://dddas2026.cs.rutgers.edu/
+notes:
+- Topic is systems where models and measurements steer each other at run time, including dynamic digital twins, estimation, control and AI
+- Applications include aerospace, power grids, smart cities, communication networks, materials and medicine
+- Held every two years (2020, 2022, 2024, 2026); the 2024 and 2026 editions were at Rutgers University
+- Papers of up to 8 pages in Springer LNCS format; accepted as plenary or poster presentation
+- The 2024 proceedings are Springer LNCS volume 15514
+- Earlier DDDAS workshops were held at ICCS, for example in 2014 and 2015
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 5th edition
+  start: 2024-11-06
+  end: 2024-11-08
+  location: New Brunswick, NJ, USA (Rutgers University)
+  url: https://dddas2024.rutgers.edu/
+- year: 2026
+  label: 6th edition
+  start: 2026-11-04
+  end: 2026-11-06
+  location: New Brunswick, NJ, USA (Rutgers University)
+  url: https://dddas2026.cs.rutgers.edu/
+  deadlines:
+  - kind: abstract
+    date: 2026-05-18
+    label: Title and half page abstract
+  - kind: submission
+    date: 2026-06-01
+  - kind: notification
+    date: 2026-07-27
+  - kind: camera_ready
+    date: 2026-08-10
+sources:
+- https://dddas2026.cs.rutgers.edu/
+- https://dddas2026.cs.rutgers.edu/?p=207
+- https://dddas2026.cs.rutgers.edu/dates/
+- https://dddas2026.cs.rutgers.edu/committee/
+- https://dddas2026.cs.rutgers.edu/registration/
+- http://www.1dddas.org/
+- https://link.springer.com/book/10.1007/978-3-031-94895-4
+- https://portal.core.edu.au/conf-ranks/?search=DDDAS&by=all&source=ICORE2026
+unverified:
+- The 2026 site shows two sets of dates; the call page (abstract May 18, paper June 1) is used here, while the dates page still shows April 27 and May 18
+- The 2026 site says the proceedings are published by Springer in LNCS format but does not name the series; earlier volumes are in LNCS
+last_verified: 2026-12-23

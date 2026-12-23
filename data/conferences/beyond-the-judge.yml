@@ -1,0 +1,53 @@
+id: beyond-the-judge
+name: Beyond the Judge
+full_name: "ICLR Workshop on Beyond the Judge: Evaluating Long-Horizon and Agentic AI Systems"
+type: workshop
+tier: minor
+areas: [ai, software]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Workshop organizers (Rivian and Volkswagen Group Technologies, Georgia Tech, University of Illinois Urbana-Champaign, Northeastern University, Google Research), co-located with ICLR
+organizer_country: [usa]
+proceedings: None (non-archival; submissions on OpenReview)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2]
+  conference_months: [4]
+links:
+  website: https://beyond-the-judge.github.io/iclr2027/
+notes:
+- ICLR 2027 workshop on testing, auditing and maintaining the systems used to evaluate AI agents
+- Topics include LLM judges, verifiers, sandboxes, reward hacking, runtime contamination and failure attribution
+- Benchmark audits, failed replications and negative results are welcome
+- Full papers up to 8 pages; short papers, field reports and audits up to 4 pages
+- Double-blind review with at least two reviews per paper as the goal
+- Non-archival; accepted papers do not appear in proceedings
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: with ICLR 2027
+  start: 2027-04-29
+  end: 2027-04-30
+  location: San Francisco, California, USA (with ICLR 2027)
+  url: https://beyond-the-judge.github.io/iclr2027/
+  deadlines:
+  - kind: submission
+    date: 2027-02-01
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-02-24
+    time: "23:59"
+    tz: AoE
+sources:
+- https://beyond-the-judge.github.io/iclr2027/
+- https://openreview.net/group?id=ICLR.cc/2027/Workshop/Beyond_the_Judge
+- https://portal.core.edu.au/conf-ranks/?search=Judge&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The website gives April 29 to 30 with a one-day schedule, while OpenReview says April 29
+- The OpenReview form is set to close on 2027-02-01 at 12:00 UTC, earlier than the 23:59 AoE on the workshop page
+- Camera-ready date not announced

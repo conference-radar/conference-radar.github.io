@@ -1,0 +1,60 @@
+id: apbc
+name: APBC
+full_name: Asia Pacific Bioinformatics Conference
+type: conference
+tier: major
+areas: [data, ai]
+region: asia-pacific
+language: english
+frequency: annual
+organizer: APBC series; 2026 edition by National Yang Ming Chiao Tung University (NYCU)
+organizer_country: [international]
+proceedings: Journal route only (accepted papers invited to IEEE/ACM TCBB, Briefings in Bioinformatics and other journals)
+archival: false
+rank:
+  core: B
+  ccf: C
+typical:
+  deadline_months: [7]
+  conference_months: [10]
+links:
+  website: https://www.apbc2026.com/
+  dblp: https://dblp.org/db/conf/apbc/index.html
+notes:
+- Yearly bioinformatics and computational biology conference held around the Asia Pacific region since 2003
+- "No proceedings volume for 2026: accepted full papers are invited to journals, subject to each journal's own review"
+- "Journals named for 2026: IEEE/ACM TCBB, Computational Biology and Chemistry, Briefings in Bioinformatics, Journal of Information Science and Engineering, Journal of Microbiology, Immunology and Infection"
+- The program chairs may assign a paper to a different journal and ask for reformatting
+- Separate call for poster abstracts
+- Not the same as APBJC, the joint congress of ISCB, JSBi and APBioNET
+- CORE B, CCF C (interdisciplinary)
+editions:
+- year: 2026
+  label: 24th
+  start: 2026-10-21
+  end: 2026-10-24
+  location: Hsinchu, Taiwan (NYCU Boai Campus)
+  url: https://www.apbc2026.com/
+  deadlines:
+  - kind: submission
+    date: 2026-07-17
+    label: Full papers, final extension from 2026-06-15
+  - kind: notification
+    date: 2026-09-01
+    label: Full papers
+  - kind: other
+    date: 2026-09-30
+    label: Poster abstracts, extended from 2026-09-15
+sources:
+- https://www.apbc2026.com/
+- https://www.apbc2026.com/home/key-dates
+- https://www.apbc2026.com/about/about-apbc
+- https://www.apbc2026.com/submission/call-for-papers
+- https://easychair.org/cfp/apbc2026
+- https://portal.core.edu.au/conf-ranks/?search=APBC&by=all&source=ICORE2026
+- https://github.com/ccfddl/ccf-deadlines (CCF 2026 list PDF)
+last_verified: 2026-12-23
+unverified:
+- No information yet on a 2027 edition
+- Deadline time and time zone not stated
+- CCF rank checked via the ccfddl mirror of the CCF 2026 list PDF, not on ccf.org.cn directly

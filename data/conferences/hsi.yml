@@ -1,0 +1,81 @@
+id: hsi
+name: IEEE HSI
+full_name: IEEE International Conference on Human System Interaction
+type: conference
+tier: minor
+areas: [ai, systems, general]
+region: worldwide
+language: english
+frequency: annual
+organizer: IEEE Industrial Electronics Society (IES) with a local university, Takushoku University in 2027
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+indexing: [Scopus]
+rank:
+  core: C
+typical:
+  deadline_months: [5]
+  conference_months: [7]
+links:
+  website: https://welcometohsi.org/
+  dblp: https://dblp.org/db/conf/hsi/
+notes:
+- Conference on human-centered AI, human-machine and human-robot interaction, cyber-physical systems, and healthcare and assistive applications
+- Co-sponsored by the IEEE Industrial Electronics Society; the 2027 edition is the 19th
+- Regular papers presented at the conference are submitted to IEEE Xplore; earlier editions were indexed by Scopus and Web of Science
+- Full papers of up to 6 pages, two extra pages for a fee; work-in-progress papers of up to 4 pages
+- Rotates worldwide; Paris in 2024, Sarajevo in 2026, Tokyo area in 2027
+- CORE C in ICORE2026
+- Not the same as the Human-Scene Interaction workshop, also called HSI
+editions:
+- year: 2026
+  label: 18th edition
+  start: 2026-07-15
+  end: 2026-07-17
+  location: Sarajevo, Bosnia and Herzegovina
+  url: https://hsi2026.welcometohsi.org/
+  deadlines:
+  - kind: submission
+    date: 2026-05-25
+    label: Full papers (extended from 2026-05-10)
+  - kind: notification
+    date: 2026-06-11
+    label: Sent between 8 and 11 June (moved from 2026-05-26)
+  - kind: camera_ready
+    date: 2026-06-30
+- year: 2027
+  label: 19th edition
+  start: 2027-07-05
+  end: 2027-07-08
+  location: Hachioji, Tokyo, Japan
+  url: https://hsi2027.welcometohsi.org/
+  status: confirmed
+  deadlines:
+  - kind: other
+    date: 2027-04-03
+    label: Special session and tutorial proposals
+  - kind: submission
+    date: 2027-05-03
+    label: Full papers
+  - kind: notification
+    date: 2027-05-31
+  - kind: submission
+    date: 2027-06-01
+    label: Work-in-progress papers
+sources:
+- https://hsi2027.welcometohsi.org/
+- https://hsi2027.welcometohsi.org/important-dates/
+- https://hsi2027.welcometohsi.org/call-for-papers/
+- https://hsi2027.welcometohsi.org/submission-info/
+- https://hsi2027.welcometohsi.org/about/organizers/
+- https://hsi2026.welcometohsi.org/
+- https://hsi2026.welcometohsi.org/important-dates/
+- https://hsi2024.welcometohsi.org/
+- https://www.ibu.edu.ba/in-focus/hsi-ibu
+- https://welcometohsi.org/
+- https://portal.core.edu.au/conf-ranks/?search=HSI&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 call for papers page says July 5 to 8, 2026 in one place; the home page and the dates page say 2027
+- Deadline time zone is not stated

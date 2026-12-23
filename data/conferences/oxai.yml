@@ -1,0 +1,52 @@
+id: oxai
+name: OXAI
+full_name: International Workshop on Observability and Explainability of AI Systems
+type: workshop
+tier: minor
+areas: [software, ai, systems]
+region: north-america
+language: english
+frequency: irregular
+organizer: Organizers from Brock University, University of Ottawa and Concordia University; co-located with CASCON
+organizer_country: [canada]
+proceedings: IEEE Xplore (CASCON 2026 proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [10]
+  conference_months: [11]
+links:
+  website: https://oxai2026.github.io/
+notes:
+- Workshop on monitoring, tracing and explaining AI systems, with a focus on agentic AI in 2026
+- Held at CASCON in Toronto in 2024 and 2026
+- Accepts talk abstracts (up to 2 pages) and papers (up to 4 pages) in IEEE format; submissions are not anonymous
+- Accepted contributions are included in the CASCON 2026 proceedings, which CASCON publishes in IEEE Xplore
+- The 2024 edition was talks only and had no proceedings
+- Late deadline, about three weeks before the workshop
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-11-11
+  end: 2026-11-11
+  location: Toronto, Canada (with CASCON 2026)
+  url: https://oxai2026.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-10-20
+    time: "23:59"
+    tz: AoE
+    label: Talk abstracts and papers
+  - kind: notification
+    date: 2026-10-28
+  - kind: camera_ready
+    date: 2026-11-02
+sources:
+- https://oxai2026.github.io/
+- https://users.encs.concordia.ca/~abdelw/oxai2024/
+- https://conf.researchr.org/home/cascon-2026
+- https://portal.core.edu.au/conf-ranks/?search=OXAI&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Whether a third edition is planned

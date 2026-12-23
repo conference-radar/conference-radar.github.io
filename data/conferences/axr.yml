@@ -1,0 +1,69 @@
+id: axr
+name: AXR
+full_name: "Workshop on Grand Challenges in Adaptive XR (One Size Does Not Fit All)"
+type: workshop
+tier: minor
+areas: [vision, ai, general]
+region: worldwide
+language: english
+frequency: irregular
+organizer: University of Bath with Graz University of Technology, University of Glasgow, Meta and others; co-located with ACM CHI (2027) or IEEE ISMAR (2026)
+organizer_country: [europe]
+proceedings: Workshop website, and CEUR-WS or arXiv with author consent (2027); ISMAR adjunct proceedings (2026)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2, 7]
+  conference_months: [5, 10]
+links:
+  website: https://axr.cs.bath.ac.uk/
+notes:
+- Workshop on extended reality that adapts to the user's context, abilities and needs, including sensing, personalization and privacy
+- First edition at ISMAR 2026 in Bari; the next one is accepted at CHI 2027
+- The host conference and the publication route change between editions
+- "ISMAR 2026 edition: accepted papers included in the ISMAR adjunct proceedings"
+- "CHI 2027 edition: papers on the workshop website and, with author consent, in CEUR-WS or arXiv"
+- Position papers of 2 to 6 pages in ACM double-column format for 2027
+- In person at CHI 2027, two 90-minute sessions
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st
+  start: 2026-10-06
+  end: 2026-10-06
+  location: Bari, Italy (co-located with ISMAR 2026)
+  url: https://axr.cs.bath.ac.uk/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-07-12
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2026-07-05
+  - kind: notification
+    date: 2026-07-17
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-07-31
+    time: "23:59"
+    tz: AoE
+- year: 2027
+  location: Pittsburgh, USA (CHI 2027)
+  url: https://axr.cs.bath.ac.uk/
+  deadlines:
+  - kind: submission
+    date: 2027-02-11
+    tz: AoE
+  - kind: notification
+    date: 2027-02-25
+    tz: AoE
+sources:
+- https://axr.cs.bath.ac.uk/
+- https://axr.cs.bath.ac.uk/2026/
+- https://chi2027.acm.org/authors/workshops/accepted-workshops/
+- https://portal.core.edu.au/conf-ranks/?search=AXR&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Exact workshop day not announced (CHI 2027 is May 10 to 14, 2027)
+- Whether the 2027 papers will go to CEUR-WS or arXiv is not decided

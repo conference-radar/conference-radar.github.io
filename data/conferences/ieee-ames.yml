@@ -1,0 +1,70 @@
+id: ieee-ames
+name: IEEE AMES
+full_name: IEEE International Conference on Additively Manufactured Electronic Systems
+type: conference
+tier: minor
+areas: [communications]
+region: worldwide
+language: english
+frequency: annual
+organizer: IEEE Council on RFID (TC-AMES); 2026 edition organized by the KU Leuven Additive Manufacturing Institute, also sponsored by IEEE MTT-S
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+fee: 490 EUR early IEEE member, 310 EUR early IEEE student, incl. VAT, without dinner (2026)
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2, 5]
+  conference_months: [4, 9]
+links:
+  website: https://ieee-ames.org/
+notes:
+- Conference on 3D printed, printed and flexible electronics, including antennas, RF and microwave parts, sensors and packaging
+- Young series of the IEEE Council on RFID; first edition in Atlanta in April 2025, second in Leuven in September 2026
+- Full papers of 3 to 4 pages are archival and submitted for inclusion in IEEE Xplore
+- One-page abstracts are also accepted; they are non-archival and not in IEEE Xplore
+- At least one author must register and present
+- The 2026 edition offered a combined registration discount with IEEE RFID-TA 2026
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st
+  start: 2025-04-22
+  end: 2025-04-24
+  location: Atlanta, USA
+  url: https://2025.ieee-ames.org/
+  deadlines:
+  - kind: submission
+    date: 2025-02-15
+    time: "23:59"
+    tz: AoE
+    label: Papers, extended from 2025-01-31
+- year: 2026
+  label: 2nd
+  start: 2026-09-14
+  end: 2026-09-15
+  location: Leuven, Belgium (Irish College Leuven)
+  url: https://2026-ieee-ames.org/
+  deadlines:
+  - kind: submission
+    date: 2026-05-20
+    time: "23:59"
+    label: Final deadline
+  - kind: notification
+    date: 2026-06-12
+  - kind: camera_ready
+    date: 2026-07-15
+    time: "23:59"
+sources:
+- https://2026-ieee-ames.org/
+- https://2026-ieee-ames.org/?ieee_ames_page=authors
+- https://ieee-ames.org/
+- https://2025.ieee-ames.org/
+- https://2025.ieee-ames.org/call-for-papers/
+- https://portal.core.edu.au/conf-ranks/?search=AMES&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2025 notification date differs between pages (March 10 on the call, March 15 on the home page), so it is left out
+- The 2026 site gives two time zones for its deadlines (AoE on the home page, CET on the authors page)
+- No information yet on a 2027 edition

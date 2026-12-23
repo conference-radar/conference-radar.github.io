@@ -1,0 +1,58 @@
+id: wagd
+name: WAGD
+full_name: Workshop on Automated Game Design
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+organizer: Organizers from IDEO, Cornell Tech, UC Davis, King's College London and Federal University of Rio Grande do Sul; co-located with AIIDE
+organizer_country: [usa, europe, other]
+proceedings: CEUR-WS
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [9]
+  conference_months: [11]
+links:
+  website: https://smshields.github.io/AIIDE-2026-WAGD/
+notes:
+- Workshop on systems that generate, modify and reason about game design; new at AIIDE in 2026
+- Two full days in 2026, with keynotes, papers, demos, a round table and a game jam
+- Short papers of 5 to 9 standard pages (2,500 characters each) and full papers of 10 or more, in the CEUR template
+- Demos and interactive activities need only an abstract and a link to the artifact
+- Double-blind review for papers and demos
+- Four papers and two demos were accepted in 2026
+- In-person attendance is required
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition, with AIIDE 2026
+  start: 2026-11-09
+  end: 2026-11-10
+  location: Belo Horizonte, Brazil
+  url: https://smshields.github.io/AIIDE-2026-WAGD/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-09-27
+    time: "23:59"
+    tz: AoE
+    label: Extended
+  - kind: notification
+    date: 2026-10-11
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-11-09
+    time: "23:59"
+    tz: AoE
+sources:
+- https://smshields.github.io/AIIDE-2026-WAGD/
+- https://sites.google.com/view/aiide2026/program/workshops
+- https://portal.core.edu.au/conf-ranks/?search=WAGD&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- CEUR-WS volume for WAGD 2026 not found yet
+- No second edition announced yet, so the frequency is not known

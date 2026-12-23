@@ -1,0 +1,49 @@
+id: fl4industry
+name: FL4Industry
+full_name: International Workshop on Federated Learning for Industry 4.0
+type: workshop
+tier: minor
+areas: [ai, systems]
+region: europe
+language: english
+organizer: DFKI and RPTU Kaiserslautern-Landau; co-located with FLTA
+organizer_country: [europe]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [8, 9]
+  conference_months: [10]
+links:
+  website: https://fedlearn-hub.github.io/
+notes:
+- Workshop of FLTA on federated learning in manufacturing; the 2026 edition was the 2nd
+- Topics include predictive maintenance, quality inspection, data heterogeneity, privacy, edge deployment and benchmarks
+- Long papers of 7 to 8 pages, short and demo papers of 4 to 6 pages, posters of 1 to 2 pages, in IEEE format
+- Accepted, registered and presented papers are submitted to IEEE Xplore for possible publication
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 2nd edition, with FLTA 2026
+  start: 2026-10-27
+  end: 2026-10-30
+  location: Paris, France (with FLTA 2026)
+  url: https://fedlearn-hub.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-09-10
+    label: Final deadline (extended from 2026-08-02)
+  - kind: notification
+    date: 2026-09-15
+  - kind: camera_ready
+    date: 2026-09-30
+sources:
+- https://fedlearn-hub.github.io/
+- https://flta-conference.org/flta-2026/
+- https://portal.core.edu.au/conf-ranks/?search=FL4Industry&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The workshop day is not stated; the dates shown are those of FLTA 2026
+- 2026 papers not yet confirmed in IEEE Xplore
+- 2027 edition not announced yet

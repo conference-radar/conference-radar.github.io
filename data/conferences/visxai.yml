@@ -1,0 +1,70 @@
+id: visxai
+name: VISxAI
+full_name: Workshop on Visualization for AI Explainability
+type: workshop
+tier: minor
+areas: [ai, vision]
+region: worldwide
+language: english
+frequency: annual
+organizer: Organizers from Google DeepMind, Apple and Harvard University; co-located with IEEE VIS
+organizer_country: [usa]
+proceedings: Workshop website only (archive of links to the articles)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [8]
+  conference_months: [11]
+links:
+  website: https://visxai.io/
+notes:
+- IEEE VIS workshop for interactive articles ("explainables") that explain how AI techniques work using visualization
+- Held every year since 2018; 2026 is the 9th edition
+- Main format is blog-style posts and Jupyter-like notebooks; position papers in a more traditional form are also accepted
+- Submissions are reviewed by a program committee and submitted through the VGTC PCS system
+- Accepted articles are hosted by their authors and linked from the workshop archive, not published in formal proceedings
+- Best submissions and honorable mentions are awarded each year
+- 17 articles in the 2026 program
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 8th edition, with IEEE VIS 2025
+  start: 2025-11-02
+  end: 2025-11-02
+  location: Vienna, Austria
+  url: https://visxai.io/2025
+  deadlines:
+  - kind: submission
+    date: 2025-08-06
+    tz: AoE
+  - kind: notification
+    date: 2025-09-08
+  - kind: camera_ready
+    date: 2025-10-01
+- year: 2026
+  label: 9th edition, with IEEE VIS 2026
+  start: 2026-11-09
+  end: 2026-11-09
+  location: Boston, Massachusetts, USA
+  url: https://visxai.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-08-10
+    tz: AoE
+  - kind: notification
+    date: 2026-09-14
+  - kind: camera_ready
+    date: 2026-10-16
+sources:
+- https://visxai.io/
+- https://visxai.io/submit
+- https://visxai.io/archive
+- https://visxai.io/2025
+- https://www.ieeevis.org/year/2026/info/program/workshops
+- https://portal.core.edu.au/conf-ranks/?search=VISxAI&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The workshop home page still says October 2026; the day comes from the IEEE VIS 2026 workshop schedule
+- 2027 edition not announced

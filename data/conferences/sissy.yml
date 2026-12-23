@@ -1,0 +1,67 @@
+id: sissy
+name: SISSY
+full_name: International Workshop on Self-Improving System Integration
+type: workshop
+tier: minor
+areas: [systems, ai, software]
+region: worldwide
+language: english
+frequency: annual
+organizer: Topcy House, Telecom Paris, Aarhus University and Kiel University organizers; co-located with IEEE ACSOS
+organizer_country: [international]
+proceedings: IEEE Xplore (ACSOS Companion volume)
+archival: true
+indexing: [DBLP]
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6, 7]
+  conference_months: [9]
+links:
+  website: https://sissy-workshop.github.io/
+notes:
+- Workshop on self-integrating and self-improving systems of systems, organic and autonomic computing, and multi-agent and swarm coordination
+- Started in 2014 at SASO, later held with ICAC and FAS*, and with ACSOS since 2020
+- Research papers of 6 pages or position papers of 2 pages, both including references
+- Proceedings of all ACSOS workshops are published by IEEE Computer Society Press in the IEEE digital library
+- Full-day program with 16 papers in 2026
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 12th edition, with ACSOS 2025
+  start: 2025-09-29
+  end: 2025-09-29
+  location: Tokyo, Japan (with IEEE ACSOS 2025)
+  url: https://sissy-workshop.github.io/2025/index.html
+  deadlines:
+  - kind: submission
+    date: 2025-07-11
+    label: Extended from 2025-06-30
+  - kind: notification
+    date: 2025-07-25
+  - kind: camera_ready
+    date: 2025-07-31
+- year: 2026
+  label: 13th edition, with ACSOS 2026
+  start: 2026-09-11
+  end: 2026-09-11
+  location: Cesena, Italy (with IEEE ACSOS 2026)
+  url: https://sissy-workshop.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-06-29
+    label: Extended from 2026-06-22
+  - kind: notification
+    date: 2026-07-10
+  - kind: camera_ready
+    date: 2026-07-20
+    tz: AoE
+sources:
+- https://sissy-workshop.github.io/
+- https://sissy-workshop.github.io/2025/index.html
+- https://2026.acsos.org/track/acsos-2026-workshops
+- https://portal.core.edu.au/conf-ranks/?search=SISSY&by=all&source=ICORE2026
+unverified:
+- Time zone of the submission deadline not stated on the workshop site
+- No 2027 edition announced as of 2026-12-23
+last_verified: 2026-12-23

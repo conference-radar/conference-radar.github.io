@@ -1,0 +1,72 @@
+id: dtip
+name: DTIP
+full_name: Symposium on Design, Test, Integration and Packaging of MEMS and MOEMS
+type: conference
+tier: minor
+areas: [general, communications]
+region: europe
+language: english
+frequency: annual
+organizer: DTIP Steering Committee; chairs from Université Paris-Saclay, Fraunhofer IIS/EAS and École Centrale de Lille
+organizer_country: [europe]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+fee: 700 EUR academic, 600 EUR author or IEEE member, 450 EUR student (2027, early)
+typical:
+  deadline_months: [2, 3]
+  conference_months: [5, 6]
+links:
+  website: https://dtip-mems.org/
+notes:
+- Annual European symposium on microsystems (MEMS, NEMS, MOEMS), sensors and actuators, running since 1999
+- Covers design tools, modelling, test, micro-fabrication, integration, packaging and characterization; single track
+- Rotates among European cities (2023 Malta, 2024 Dresden, 2025 Split, 2026 Paris, 2027 Barcelona)
+- Papers of 4 to 6 pages in IEEE format, reviewed by the program committee; abstracts of 2 to 3 pages are accepted for posters
+- Accepted papers are submitted for possible inclusion in IEEE Xplore; the 2024 to 2026 proceedings have IEEE DOIs
+- In person only; the paper deadline was extended in 2024, 2025 and 2026
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 28th edition
+  start: 2026-05-31
+  end: 2026-06-03
+  location: Paris, France
+  url: https://dtip-mems.org/2026/index.html
+  deadlines:
+  - kind: submission
+    date: 2026-03-20
+    label: Extended twice (original February 27)
+  - kind: notification
+    date: 2026-04-10
+  - kind: camera_ready
+    date: 2026-05-29
+- year: 2027
+  label: 29th edition
+  start: 2027-05-30
+  end: 2027-06-02
+  location: Barcelona, Spain
+  url: https://dtip-mems.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-02-28
+  - kind: notification
+    date: 2027-04-09
+  - kind: camera_ready
+    date: 2027-05-28
+sources:
+- https://dtip-mems.org/
+- https://dtip-mems.org/pages/cfp.html
+- https://dtip-mems.org/DTIP2027_Call_for_papers.pdf
+- https://dtip-mems.org/pages/committees.html
+- https://dtip-mems.org/pages/registration.html
+- https://dtip-mems.org/pages/past.html
+- https://dtip-mems.org/2026/index.html
+- https://dtip-mems.org/2026/pages/cfp.html
+- https://api.crossref.org/works/10.1109/dtip70570.2026
+- https://portal.core.edu.au/conf-ranks/?search=DTIP&by=all&source=ICORE2026
+unverified:
+- The 2027 camera-ready date comes from the PDF call; the web page still shows it with the year 2026
+last_verified: 2026-12-23

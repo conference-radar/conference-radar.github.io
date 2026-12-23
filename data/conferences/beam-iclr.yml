@@ -1,0 +1,58 @@
+id: beam-iclr
+name: BEAM (ICLR)
+full_name: "Mind, Body and Soul: Biomedical Brain Science Meets AI and Embodied Intelligence"
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: irregular
+organizer: BEAM workshop organizers (Nanyang Technological University, A*STAR, Stanford University, TU Berlin, University of Pennsylvania and others), co-located with ICLR
+organizer_country: [international]
+proceedings: None (no proceedings announced; accepted papers public on OpenReview)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2]
+  conference_months: [4]
+links:
+  website: https://beam-workshop.github.io/beam-workshop-2027/
+notes:
+- ICLR 2027 workshop linking biomedical brain science, AI for the brain and embodied intelligence
+- Topics include neuroimaging, neural signals, brain foundation models, brain-inspired agents, robotics and world models
+- Takes empirical, theoretical, clinical and position papers through OpenReview
+- ICLR requires workshops to make accepted papers public on OpenReview
+- Different from BEAM at ECCV (multimodal reasoning benchmarks) and BEAM at CHI (mental health AI evaluation)
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: with ICLR 2027
+  start: 2027-04-29
+  end: 2027-04-30
+  location: San Francisco, California, USA (with ICLR 2027)
+  url: https://beam-workshop.github.io/beam-workshop-2027/
+  deadlines:
+  - kind: submission
+    date: 2027-02-01
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-02-26
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-03-26
+    time: "23:59"
+    tz: AoE
+    label: Tentative
+sources:
+- https://beam-workshop.github.io/beam-workshop-2027/
+- https://openreview.net/group?id=ICLR.cc/2027/Workshop/BEAM
+- https://iclr.cc/Conferences/2027/WorkshopGuidelines
+- https://portal.core.edu.au/conf-ranks/?search=BEAM&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The workshop is one day, April 29 or 30; ICLR has not assigned the day yet
+- The page does not say whether papers are archival, and page limits are not posted yet
+- The OpenReview form is set to close on 2027-02-01 at 08:00 UTC, earlier than the 23:59 AoE on the workshop page

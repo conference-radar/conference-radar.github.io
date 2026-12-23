@@ -1,0 +1,71 @@
+id: ieee-caos
+name: IEEE CAOS
+full_name: IEEE Canadian Atlantic Ocean Symposium
+type: conference
+tier: minor
+areas: [general, communications, ai]
+region: north-america
+language: english
+frequency: annual
+organizer: IEEE Canada Atlantic, New Brunswick, and Newfoundland and Labrador Sections, with Dalhousie University and Memorial University; technically sponsored by the IEEE Oceanic Engineering Society
+organizer_country: [canada]
+proceedings: IEEE Xplore
+archival: true
+indexing: [EI]
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3, 4]
+  conference_months: [6, 7]
+links:
+  website: https://www.ieee-caos.org/
+notes:
+- Regional IEEE symposium on ocean engineering and technology in Atlantic Canada; the first edition was in 2026
+- Topics include underwater communications, ocean sensing networks, marine robotics, signal processing and AI for the ocean
+- All papers are peer reviewed; accepted papers are indexed by EI and included in IEEE Xplore
+- Papers are 6 pages, up to 8 with an extra page charge, submitted through Microsoft CMT
+- Different from CAOS, the Workshop on Cognition and Ontologies
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition
+  start: 2026-07-20
+  end: 2026-07-22
+  location: Halifax, Nova Scotia, Canada
+  url: https://ieee-caos.org/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-04-30
+    label: Rolling review (extended from 2026-04-01)
+  - kind: notification
+    date: 2026-05-01
+  - kind: camera_ready
+    date: 2026-05-17
+- year: 2027
+  label: 2nd edition
+  start: 2027-06-28
+  end: 2027-06-30
+  location: Charlottetown, Prince Edward Island, Canada
+  url: https://www.ieee-caos.org/
+  status: confirmed
+  deadlines:
+  - kind: other
+    date: 2027-02-01
+    label: Tutorial and workshop proposals
+  - kind: submission
+    date: 2027-03-01
+    label: Full papers and organized session proposals
+  - kind: notification
+    date: 2027-04-01
+  - kind: camera_ready
+    date: 2027-04-15
+sources:
+- https://www.ieee-caos.org/
+- https://ieee-caos.org/wp-content/uploads/2026/10/CAOS_2027_CFP.pdf
+- https://ieee-caos.org/call-for-paper/
+- https://ieee-caos.org/committee/organizing-committee-2/
+- https://ieee-caos.org/2026/
+- https://portal.core.edu.au/conf-ranks/?search=CAOS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadline time zone not stated

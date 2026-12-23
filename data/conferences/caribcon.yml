@@ -1,0 +1,54 @@
+id: caribcon
+name: IEEE CaribCon
+full_name: IEEE Caribbean Conference
+type: conference
+tier: minor
+areas: [general, communications, networking, ai]
+region: latin-america
+language: english
+frequency: irregular
+organizer: IEEE Region 3 with IEEE Region 9 and the IEEE Jamaica Section
+organizer_country: [usa, other]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+fee: Authors 600 USD IEEE member, 850 USD non-member (2026)
+typical:
+  deadline_months: [9]
+  conference_months: [10]
+links:
+  website: https://2026.ieeecaribcon.org/
+notes:
+- General IEEE conference for the Caribbean and Latin America; 2026 was the inaugural edition
+- Tracks cover computing and AI, networks and IoT, robotics and smart systems, and technology for sustainable development
+- Regular papers of 6 pages (up to 10 with a page charge) and 2-page short papers shown as posters
+- Peer reviewed by the technical committee with anonymized manuscripts, on a rolling basis through EDAS
+- The 2026 proceedings have IEEE DOIs (10.1109/CaribCon67938.2026)
+- Student competitions are held alongside for IEEE student members in Regions 3 and 9
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition
+  start: 2026-10-23
+  end: 2026-10-25
+  location: Kingston, Jamaica
+  url: https://2026.ieeecaribcon.org/
+  deadlines:
+  - kind: submission
+    date: 2026-09-30
+    label: Final deadline, papers and posters (rolling review)
+sources:
+- https://2026.ieeecaribcon.org/
+- https://2026.ieeecaribcon.org/authoruploadinstructions/
+- https://2026.ieeecaribcon.org/caribcon-2026-messages/
+- https://2026.ieeecaribcon.org/committee-members/
+- https://2026.ieeecaribcon.org/conference-registration-information/
+- https://api.crossref.org/works/10.1109/caribcon67938.2026
+- https://portal.core.edu.au/conf-ranks/?search=Caribbean&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The conference site does not name the proceedings; IEEE publication is taken from the DOI records
+- The registration page asked accepted authors to register by 2026-09-21, before the stated final submission date
+- The chair's message gives October 23 to 26, while the home page and the IEEE DOI record give October 23 to 25
+- No next edition announced, so the frequency is not known

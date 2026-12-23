@@ -1,0 +1,52 @@
+id: sosa
+name: SOSA
+full_name: SIAM Symposium on Simplicity in Algorithms
+type: conference
+tier: major
+areas: [general]
+region: north-america
+language: english
+frequency: annual
+organizer: SIAM (Society for Industrial and Applied Mathematics)
+organizer_country: [usa]
+proceedings: SIAM (Proceedings of the SIAM Symposium on Simplicity in Algorithms, SIAM epubs)
+archival: true
+rank:
+  core: Unranked
+acceptance_rate: 28% (2027, 60/217)
+typical:
+  deadline_months: [8]
+  conference_months: [1]
+links:
+  website: https://www.siam.org/conferences-events/siam-conferences/sosa27/
+notes:
+- Theory conference for simpler algorithms and simpler proofs; known results are welcome when the presentation is new
+- Held together with SODA and ALENEX every January
+- SOSA 2027 is the 10th edition; 60 of 217 submissions accepted
+- Proceedings published by SIAM (SOSA 2025 and SOSA 2026 volumes)
+- No page limit; submission through HotCRP
+- Gives the Mihai Patrascu Best Paper Award
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: 10th edition, with SODA 2027
+  start: 2027-01-25
+  end: 2027-01-27
+  location: Philadelphia, Pennsylvania, USA (Sheraton Philadelphia Downtown, with SODA 2027)
+  url: https://www.siam.org/conferences-events/siam-conferences/sosa27/
+  deadlines:
+  - kind: submission
+    date: 2026-08-06
+    time: "23:59"
+    tz: AoE
+sources:
+- https://www.siam.org/conferences-events/siam-conferences/sosa27/
+- https://sosa27.hotcrp.com/
+- https://sosa27.hotcrp.com/deadlines
+- https://dmatheorynet.blogspot.com/2026/07/dmanet-sosa-2027-second-call-for-papers.html
+- https://api.crossref.org/prefixes/10.1137/works?query.bibliographic=Symposium+on+Simplicity+in+Algorithms+SOSA&filter=from-pub-date:2025
+- https://portal.core.edu.au/conf-ranks/?search=SOSA&by=all&source=ICORE2026
+unverified:
+- 2027 dates and place were read from the search index of the SIAM page for SOSA 2027; the page itself blocked direct access on 2026-12-23
+- Exact notification date (the call for papers says only early October 2026)
+last_verified: 2026-12-23

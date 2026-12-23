@@ -1,0 +1,48 @@
+id: gendisc
+name: GenDisc
+full_name: Workshop on Principles of Generative Discovery in the Sciences
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+organizer: Organizers from ETH Zurich, MIT, New York University, EPFL, UC San Diego, Caltech and Boltz; co-located with ICLR
+organizer_country: [europe, usa]
+proceedings: None (non-archival; submissions through OpenReview)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2]
+  conference_months: [4]
+links:
+  website: https://gendisc-workshop.github.io/
+notes:
+- ICLR 2027 workshop on generative models for discovery in the experimental sciences, such as molecules, materials and proteins
+- Full papers of up to 9 pages, short papers of 4 pages and tiny papers of 2 pages, references and appendices excluded
+- Double-blind, at least two reviews per submission, non-archival
+- Concurrent submission is allowed if the other venue permits it
+- All accepted papers are shown as posters; a few are chosen for talks
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  location: San Francisco, USA (with ICLR 2027)
+  url: https://gendisc-workshop.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-02-01
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-02-24
+  - kind: other
+    date: 2027-02-26
+    label: Accepted papers online
+sources:
+- https://gendisc-workshop.github.io/
+- https://portal.core.edu.au/conf-ranks/?search=GenDisc&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The workshop day is given only as April 29 or 30, 2027
+- Whether further editions are planned

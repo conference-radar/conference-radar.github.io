@@ -1,0 +1,54 @@
+id: sehas
+name: SeHAS
+full_name: International Workshop on Secure Hardware, Architectures, and Software
+type: workshop
+tier: minor
+areas: [security, systems]
+region: europe
+language: english
+frequency: annual
+organizer: SeHAS organizers (Khalifa University, University of California Irvine, University of Groningen, Bosch Research); co-located with HiPEAC
+organizer_country: [international]
+proceedings: IEEE Embedded Systems Letters (journal-first, IEEE Xplore)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [9]
+  conference_months: [1]
+links:
+  website: https://sehas-workshop.github.io/
+notes:
+- Full-day HiPEAC workshop on hardware, architecture, embedded and software security, including FPGA and LLM security
+- "Journal-first model: letters of up to four pages are reviewed by IEEE Embedded Systems Letters and accepted ones are published there"
+- Authors choose SeHAS as the article type when submitting to the journal
+- Held with HiPEAC every edition (Toulouse 2023, Munich 2024, Barcelona 2025, Krakow 2026, Glasgow 2027)
+- Attendance needs HiPEAC registration
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-01-26
+  end: 2026-01-26
+  location: Krakow, Poland (with HiPEAC 2026)
+  url: https://www.hipeac.net/2026/krakow/#/program/8248/
+- year: 2027
+  label: 9th edition, with HiPEAC 2027
+  start: 2027-01-19
+  end: 2027-01-19
+  location: Glasgow, United Kingdom (with HiPEAC 2027)
+  url: https://sehas-workshop.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-09-15
+sources:
+- https://sehas-workshop.github.io/
+- https://sehas-workshop.github.io/cfp/
+- https://sehas-workshop.github.io/committee/
+- https://sehas-workshop.github.io/registration/
+- https://www.hipeac.net/2027/glasgow/#/program/
+- https://www.hipeac.net/2026/krakow/#/program/8248/
+- https://portal.core.edu.au/conf-ranks/?search=SeHAS&by=all&source=ICORE2026
+unverified:
+- No fixed notification date (the site says about four weeks after the submission deadline)
+- Time zone of the submission deadline not stated
+last_verified: 2026-12-23

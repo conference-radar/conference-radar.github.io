@@ -1,0 +1,57 @@
+id: sie
+name: SIE
+full_name: Annual Meeting of the Italian Society of Electronics
+name_local: Riunione della Società Italiana di Elettronica
+type: conference
+tier: minor
+areas: [communications, general]
+region: europe
+language: english
+frequency: annual
+organizer: Associazione Società Italiana di Elettronica (SIE), with a rotating host university
+organizer_country: [europe]
+proceedings: Springer LNEE (selected contributions)
+archival: true
+indexing: [Scopus]
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4]
+  conference_months: [6]
+links:
+  website: https://www.associazione-sie.it/
+notes:
+- National electronics conference of Italy, covering integrated circuits, devices, microwaves, sensors, photonics, power electronics and electronic systems
+- Submission is a three-page abstract, either original work or a review of results already presented
+- Selected original contributions are published after the event in Springer Lecture Notes in Electrical Engineering, as full papers of at least six pages
+- Talks are in English, with Italian possible when no foreign attendees are present
+- An international PhD school in electronics runs just before the meeting
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 57th edition
+  start: 2026-06-24
+  end: 2026-06-26
+  location: L'Aquila, Italy (Centro Congressi Zordan)
+  url: https://sie2026.laquilacongressi.it/
+  deadlines:
+  - kind: submission
+    date: 2026-04-10
+    label: Three-page abstracts, extended from 2026-04-01
+  - kind: notification
+    date: 2026-04-28
+    label: Moved from 2026-04-21
+  - kind: camera_ready
+    date: 2026-10-01
+    label: Full papers for Springer LNEE
+sources:
+- https://sie2026.laquilacongressi.it/
+- https://sie2026.laquilacongressi.it/call-for-paper/
+- https://sie2026.laquilacongressi.it/info-for-authors/
+- https://sie2026.laquilacongressi.it/programme/the-meeting/
+- https://www.associazione-sie.it/
+- https://portal.core.edu.au/conf-ranks/?search=SIE&by=all&source=ICORE2026
+unverified:
+- Time zone of the 2026 deadlines not stated
+- Place and dates of the 2027 meeting not found as of 2026-12-23
+last_verified: 2026-12-23

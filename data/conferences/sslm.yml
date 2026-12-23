@@ -1,0 +1,59 @@
+id: sslm
+name: SSLM
+full_name: Workshop on Specific and Small Language Models for Sustainable Intelligence
+type: workshop
+tier: minor
+areas: [ai, nlp]
+region: europe
+language: english
+organizer: SSLM workshop chairs; co-located workshop of ECML PKDD
+organizer_country: [europe]
+proceedings: Springer CCIS (ECML PKDD post-workshop proceedings, opt-in)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5, 6]
+  conference_months: [9]
+links:
+  website: https://sites.google.com/view/sslm2026
+notes:
+- Half-day ECML PKDD workshop on small and domain-specific language models, model compression, efficient fine-tuning, edge AI and hardware-software co-design
+- Full papers of 16 pages, short and industry papers of 8 pages and demo papers of 6 pages in Springer LNCS format, references excluded
+- Double-blind review with two submission phases in 2026
+- Papers can go into the joint ECML PKDD post-workshop proceedings in Springer CCIS (opt-in or opt-out)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-09-11
+  end: 2026-09-11
+  location: Naples, Italy (ECML PKDD 2026)
+  url: https://sites.google.com/view/sslm2026
+  deadlines:
+  - kind: submission
+    date: 2026-05-05
+    tz: AoE
+    label: Phase 1
+  - kind: submission
+    date: 2026-06-05
+    tz: AoE
+    label: Phase 2
+  - kind: notification
+    date: 2026-06-04
+    tz: AoE
+    label: Phase 1
+  - kind: notification
+    date: 2026-07-09
+    tz: AoE
+    label: Phase 2
+sources:
+- https://sites.google.com/view/sslm2026/important-dates
+- https://sites.google.com/view/sslm2026/submission
+- https://sites.google.com/view/sslm2026/call-for-papers
+- https://ecmlpkdd.org/2026/workshops-tutorials/
+- https://ecmlpkdd.org/2026/submissions-workshop-track/
+- https://portal.core.edu.au/conf-ranks/?search=SSLM&by=all&source=ICORE2026
+unverified:
+- Names and institutions of the workshop chairs (not readable as text on the workshop site); organizer country follows the host conference
+- Earlier editions and a 2027 edition not found
+last_verified: 2026-12-23

@@ -1,0 +1,66 @@
+id: vipra
+name: VIPRA
+full_name: Workshop on Visual Process Analytics
+type: workshop
+tier: minor
+areas: [data, vision]
+region: europe
+language: english
+frequency: annual
+organizer: VIPRA organizers (University of Mannheim, TU Eindhoven, TU Munich); endorsed by the IEEE Task Force on Process Mining
+organizer_country: [europe]
+proceedings: Eurographics Digital Library
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3, 6]
+  conference_months: [5, 6, 9]
+links:
+  website: https://vipra-workshop.github.io/homepage/
+notes:
+- Workshop at the meeting point of visual analytics and process mining
+- Host conference changes (EuroVis 2024, BPM 2025, EuroVis 2026)
+- Accepted 2026 papers go to the Eurographics Digital Library with a DOI; selected 2025 papers went to the Springer LNBIP workshop volume of BPM
+- Research and application papers of 5 pages, position and demo papers of 2 pages, each plus 1 extra page
+- Half-day program with four papers and one keynote in 2026
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 2nd edition, with BPM 2025
+  start: 2025-09-01
+  end: 2025-09-01
+  location: Seville, Spain (with BPM 2025)
+  url: https://vipra-workshop.github.io/homepage/editions/2025/index.html
+  deadlines:
+  - kind: submission
+    date: 2025-06-13
+  - kind: notification
+    date: 2025-07-10
+  - kind: camera_ready
+    date: 2025-07-18
+- year: 2026
+  label: 3rd edition, with EuroVis 2026
+  start: 2026-06-08
+  end: 2026-06-08
+  location: Nottingham, United Kingdom (with EuroVis 2026)
+  url: https://vipra-workshop.github.io/homepage/
+  deadlines:
+  - kind: submission
+    date: 2026-03-16
+    time: "23:59"
+    tz: UTC
+    label: Extended from 2026-03-02
+  - kind: notification
+    date: 2026-04-27
+  - kind: camera_ready
+    date: 2026-05-11
+sources:
+- https://vipra-workshop.github.io/homepage/
+- https://vipra-workshop.github.io/homepage/editions/2025/index.html
+- https://vipra-workshop.github.io/homepage/editions/2024/index.html
+- https://eurovis.org.uk/co-located-events-and-workshops/
+- https://portal.core.edu.au/conf-ranks/?search=VIPRA&by=all&source=ICORE2026
+unverified:
+- No 2027 edition or host conference announced as of 2026-12-23
+last_verified: 2026-12-23

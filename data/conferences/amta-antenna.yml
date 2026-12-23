@@ -1,0 +1,88 @@
+id: amta-antenna
+name: AMTA (Antenna)
+full_name: Annual Meeting and Symposium of the Antenna Measurement Techniques Association
+type: conference
+tier: minor
+areas: [communications]
+region: north-america
+language: english
+frequency: annual
+organizer: Antenna Measurement Techniques Association (AMTA)
+organizer_country: [usa]
+proceedings: AMTA proceedings, with optional posting to IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3, 5]
+  conference_months: [10, 11]
+links:
+  website: https://www.amta.org/
+notes:
+- Yearly symposium on antenna, radar signature and other electromagnetic measurements; the 48th was in Austin in 2026
+- Each edition is hosted by a company or institution (Boeing in 2027, ETS-Lindgren in 2026, Raytheon in 2025, Resonant Sciences in 2024)
+- Selection is on a one-page abstract; the full manuscript is due after acceptance
+- Presented papers are in the AMTA proceedings, and authors can choose to post them to IEEE Xplore
+- The organizers state that papers are peer reviewed before publication in IEEE Xplore
+- IEEE AP-S and EurAAP are among the technical co-sponsors
+- At least three best student paper awards in 2026, plus travel grants for students
+- Not the Association for Machine Translation in the Americas, which is also called AMTA
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2025
+  label: 47th
+  start: 2025-11-02
+  end: 2025-11-07
+  location: Tucson, USA
+  url: https://2025.amta.org/
+- year: 2026
+  label: 48th
+  start: 2026-11-01
+  end: 2026-11-06
+  location: Austin, USA (Hyatt Regency)
+  url: https://2026.amta.org/
+  deadlines:
+  - kind: submission
+    date: 2026-05-05
+    label: One-page abstract, extended from 2026-04-20
+  - kind: notification
+    date: 2026-06-08
+  - kind: other
+    date: 2026-07-06
+    label: Manuscripts for the best paper competition
+  - kind: camera_ready
+    date: 2026-07-13
+    label: Final manuscripts
+- year: 2027
+  label: 49th
+  start: 2027-10-17
+  end: 2027-10-22
+  location: Burlingame, USA (Hyatt Regency SFO, near San Francisco)
+  url: https://2027.amta.org/
+  status: tentative
+  deadlines:
+  - kind: submission
+    date: 2027-03-01
+    label: One-page abstract
+  - kind: notification
+    date: 2027-03-31
+  - kind: camera_ready
+    date: 2027-06-14
+    label: Manuscripts
+sources:
+- https://2027.amta.org/
+- https://2027.amta.org/call-for-papers/
+- https://2027.amta.org/location/
+- https://2026.amta.org/
+- https://2026.amta.org/call-for-papers/
+- https://2026.amta.org/abstract-submission/
+- https://2026.amta.org/manuscript-instructions/
+- https://2025.amta.org/
+- https://2024.amta.org/
+- https://www.amta.org/
+- https://portal.core.edu.au/conf-ranks/?search=Antenna&by=all&source=ICORE2026
+- https://github.com/ccfddl/ccf-deadlines (CCF 2026 list PDF)
+last_verified: 2026-12-23
+unverified:
+- The 2027 conference dates and venue are announced, but the 2027 call lists its deadlines as subject to revision and also says they are to be determined
+- Deadline time and time zone not stated

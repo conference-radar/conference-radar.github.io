@@ -1,0 +1,71 @@
+id: mental-models-ai
+name: MM/AI
+full_name: Workshop on Mental Models of AI
+type: workshop
+tier: minor
+areas: [ai, general]
+region: worldwide
+language: english
+organizer: Organizers from ETH Zurich, LMU Munich, MIT, University of Duisburg-Essen, CMU and Microsoft; co-located with ACM IUI and ACM CHI
+organizer_country: [europe, usa]
+proceedings: Workshop website and Zenodo (non-archival, with author permission)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2, 11]
+  conference_months: [2, 5]
+links:
+  website: https://mentalmodelsofai.com/chi27
+notes:
+- Workshop on how people form mental models of AI systems and how researchers elicit them
+- Started in 2027 with two editions, first at ACM IUI 2027 in Helsinki and then at ACM CHI 2027 in Pittsburgh (W60)
+- Double-blind review on OpenReview, two reviews per paper at IUI and at least two at CHI
+- IUI edition takes up to 4 pages in ACM two-column format; CHI edition takes 2 to 8 pages in ACM single-column format
+- Non-archival and not in the IUI or CHI proceedings; accepted papers are shared with author consent
+- One author per accepted paper must attend in person at CHI; remote participation at IUI only in exceptional cases
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  start: 2027-02-08
+  end: 2027-02-08
+  location: Helsinki, Finland (with IUI 2027)
+  url: https://mentalmodelsofai.com/iui27
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-11-16
+    tz: AoE
+    label: IUI edition
+  - kind: notification
+    date: 2026-12-07
+    tz: AoE
+    label: IUI edition
+  - kind: camera_ready
+    date: 2026-12-21
+    tz: AoE
+    label: IUI edition
+- year: 2027
+  start: 2027-05-10
+  end: 2027-05-14
+  location: Pittsburgh, USA (with CHI 2027)
+  url: https://mentalmodelsofai.com/chi27
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-02-11
+    tz: AoE
+    label: CHI edition
+  - kind: notification
+    date: 2027-02-25
+    tz: AoE
+    label: CHI edition
+sources:
+- https://mentalmodelsofai.com/iui27
+- https://mentalmodelsofai.com/chi27
+- https://chi2027.acm.org/authors/workshops/accepted-workshops/
+- https://portal.core.edu.au/conf-ranks/?search=Mental+Models&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The day of the CHI edition is not announced yet; the dates shown are those of CHI 2027
+- Whether further editions are planned

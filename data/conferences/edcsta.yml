@@ -1,0 +1,70 @@
+id: edcsta
+name: EDCSTA
+full_name: International Workshop on Emerging Dependable Computing System Technologies and Applications
+type: workshop
+tier: minor
+areas: [systems, security]
+region: worldwide
+language: english
+frequency: annual
+organizer: Kyushu Sangyo University and Hiroshima University; co-located with IEEE DASC
+organizer_country: [japan]
+proceedings: IEEE Computer Society CPS (DASC conference proceedings)
+archival: true
+indexing: [EI, Scopus]
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7, 8]
+  conference_months: [10, 11]
+links:
+  website: https://cyber-science.org/2026/assets/files/ws-ss/dasc/EDCSTA2026_CFP.pdf
+notes:
+- Workshop of IEEE DASC, part of the CyberSciTech/DASC/PICom/CBDCom joint congress; the 2026 edition is the 10th
+- Covers cloud, fog and edge computing, machine learning, reliability, fault tolerance and dependability
+- Peer-reviewed papers of 4 to 6 pages in IEEE CS format, submitted through EDAS
+- Accepted papers go into the DASC proceedings published by IEEE CS CPS (EI and Scopus indexed according to the call)
+- Held in person and online
+- Moves with DASC, for example Hakodate 2025 and Melbourne 2026
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 9th edition, with IEEE DASC 2025
+  start: 2025-10-21
+  end: 2025-10-24
+  location: Hakodate, Japan (with IEEE DASC 2025)
+  url: https://cyber-science.org/2025/assets/files/ws-ss/dasc/EDCSTA2025_CFP.pdf
+  deadlines:
+  - kind: submission
+    date: 2025-07-15
+    label: Abstract and full paper (date in the workshop call)
+  - kind: notification
+    date: 2025-08-11
+  - kind: camera_ready
+    date: 2025-09-12
+- year: 2026
+  label: 10th edition, with IEEE DASC 2026
+  start: 2026-11-09
+  end: 2026-11-13
+  location: Melbourne, Australia (with IEEE DASC 2026)
+  url: https://cyber-science.org/2026/assets/files/ws-ss/dasc/EDCSTA2026_CFP.pdf
+  deadlines:
+  - kind: submission
+    date: 2026-08-25
+    label: DASC workshop papers (extended from 2026-08-15)
+  - kind: notification
+    date: 2026-09-01
+  - kind: camera_ready
+    date: 2026-10-01
+sources:
+- https://cyber-science.org/2026/assets/files/ws-ss/dasc/EDCSTA2026_CFP.pdf
+- https://cyber-science.org/2026/dasc/
+- https://cyber-science.org/2026/dasc/acceptworkshops/
+- https://cyber-science.org/2025/assets/files/ws-ss/dasc/EDCSTA2025_CFP.pdf
+- https://cyber-science.org/2025/dasc/acceptworkshops/
+- https://portal.core.edu.au/conf-ranks/?search=EDCSTA&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The workshop call still gives 2026-08-15; the extension to 2026-08-25 is from the DASC 2026 site and covers all its workshops
+- The workshop day is not stated; the dates shown are those of the whole congress
+- 2027 edition not announced yet

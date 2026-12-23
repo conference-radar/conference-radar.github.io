@@ -1,0 +1,70 @@
+id: acda
+name: ACDA
+full_name: SIAM Conference on Applied and Computational Discrete Algorithms
+type: conference
+tier: minor
+areas: [general]
+region: north-america
+language: english
+frequency: biennial
+organizer: SIAM Activity Group on Applied and Computational Discrete Algorithms
+organizer_country: [usa]
+proceedings: SIAM (Proceedings of the Conference on Applied and Computational Discrete Algorithms, SIAM epubs)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [9]
+  conference_months: [2]
+links:
+  website: https://www.siam.org/conferences-events/siam-conferences/acda27/
+notes:
+- SIAM conference on combinatorial and graph algorithms motivated by applications, including algorithm engineering and combinatorial scientific computing
+- Held in 2021, 2023 and 2025; moved from summer to late winter for 2027
+- ACDA27 is co-located with the SIAM Conference on Computational Science and Engineering (CSE27)
+- Archival proceedings papers up to 12 pages excluding references, with lightweight double-blind review and author response
+- Non-archival 2-page extended abstracts and posters are also accepted and do not appear in the proceedings
+- Refereed proceedings published by SIAM
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-07-30
+  end: 2025-08-01
+  location: Montreal, Canada
+  url: https://www.siam.org/conferences-events/siam-conferences/acda25/
+  deadlines:
+  - kind: abstract
+    date: 2025-02-10
+    label: Short abstract and submission registration
+  - kind: submission
+    date: 2025-02-17
+    label: Proceedings papers and extended abstracts
+- year: 2027
+  start: 2027-02-22
+  end: 2027-02-24
+  location: Pittsburgh, Pennsylvania, USA (with SIAM CSE27)
+  url: https://www.siam.org/conferences-events/siam-conferences/acda27/
+  deadlines:
+  - kind: abstract
+    date: 2026-09-08
+    label: Short abstract and submission registration
+  - kind: submission
+    date: 2026-09-15
+    label: Proceedings papers and extended abstracts
+  - kind: notification
+    date: 2026-11-02
+  - kind: other
+    date: 2026-11-09
+    label: Posters
+  - kind: camera_ready
+    date: 2026-11-23
+sources:
+- https://dmatheorynet.blogspot.com/2026/08/dmanet-second-call-for-papers-siam.html
+- https://easychair.org/cfp/ACDA27
+- https://easychair.org/cfp/ACDA25
+- https://portal.core.edu.au/conf-ranks/?search=ACDA&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- siam.org could not be opened; 2027 dates come from the organizers' second call for papers (August 2026) and their EasyChair call
+- The EasyChair header lists February 22 to 26, 2027, but its text and the second call say February 22 to 24
+- Deadline time zone is not stated in the call
