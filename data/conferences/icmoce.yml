@@ -9,11 +9,11 @@ language: english
 frequency: biennial
 organizer: School of Electrical and Computer Sciences, IIT Bhubaneswar
 organizer_country: [india]
-proceedings: IEEE Xplore or Springer LNEE (author's choice)
+proceedings: IEEE Xplore
 archival: true
-fee: Academic 12,000 to 14,000 INR (Indian) or 150 to 200 USD (foreign); student 8,000 to 9,000 INR or 100 to 150 USD (2025, regular, incl. GST)
+fee: Academic 14,160 to 16,520 INR (Indian) or 150 to 200 USD (foreign); student 11,800 to 12,980 INR or 120 to 170 USD (2027, regular, incl. GST)
 typical:
-  deadline_months: [2, 3]
+  deadline_months: [1, 2, 3]
   conference_months: [5]
 links:
   website: https://conference.iitbbs.ac.in/icmoce/
@@ -21,11 +21,17 @@ notes:
 - Run by the School of Electrical and Computer Sciences, IIT Bhubaneswar, Odisha, India
 - Editions in 2015, 2023 and 2025; the 4th edition is set for May 2027
 - Technically co-sponsored by the IEEE Kolkata and Bhubaneswar Sections (2025); IEEE Bhubaneswar Section (2027)
-- Authors pick option A (IEEE template, up to 5 pages, IEEE Xplore) or option B (Springer LNEE, 10 to 15 pages)
+- 2027 papers use the IEEE template (up to 5 pages) and are submitted for possible inclusion in IEEE Xplore
+- In 2025 authors could instead pick Springer LNEE (10 to 15 pages)
 - Only presented papers are forwarded for publication
 - Covers microwave and antennas, optics and photonics, and communication engineering, plus special sessions
 - Not listed in ICORE2026 or the CCF 2026 list
 editions:
+- year: 2023
+  start: 2023-05-26
+  end: 2023-05-28
+  location: IIT Bhubaneswar, Bhubaneswar, India
+  url: https://conference.iitbbs.ac.in/icmoce/2023/
 - year: 2025
   start: 2025-05-23
   end: 2025-05-25
@@ -45,14 +51,23 @@ editions:
   end: 2027-05-23
   location: IIT Bhubaneswar, Bhubaneswar, India
   url: https://conference.iitbbs.ac.in/icmoce/
+  deadlines:
+  - kind: submission
+    date: 2027-01-31
+  - kind: notification
+    date: 2027-04-10
+  - kind: camera_ready
+    date: 2027-05-01
+    label: Camera-ready and author registration
 sources:
 - https://conference.iitbbs.ac.in/icmoce/
+- https://conference.iitbbs.ac.in/icmoce/index.php/2k27/important-dates/
+- https://conference.iitbbs.ac.in/icmoce/index.php/2k27/information-for-authors/
+- https://conference.iitbbs.ac.in/icmoce/index.php/2k27/fees-mode-of-payment/
+- https://conference.iitbbs.ac.in/icmoce/2023/
 - https://conference.iitbbs.ac.in/icmoce/index.php/2k25/
 - https://conference.iitbbs.ac.in/icmoce/index.php/2k25/important-dates/
 - https://conference.iitbbs.ac.in/icmoce/index.php/2k25/information-for-authors/
 - https://conference.iitbbs.ac.in/icmoce/index.php/2k25/fees-mode-of-payment/
 - https://portal.core.edu.au/conf-ranks/?search=ICMOCE&by=all&source=ICORE2026
 last_verified: 2026-12-23
-unverified:
-- ICMOCE 2027 deadlines not yet announced as of 2026-12-23
-- 2023 edition dates not checked (old IIT Bhubaneswar site unreachable)
