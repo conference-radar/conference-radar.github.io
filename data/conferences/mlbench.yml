@@ -13,16 +13,27 @@ proceedings: Workshop website (accepted papers online, non-archival)
 archival: false
 typical:
   deadline_months: [2]
-  conference_months: [3]
+  conference_months: [3, 4]
 links:
-  website: https://memani1.github.io/mlbench26/
+  website: https://memani1.github.io/mlbench27/
 notes:
 - One-day workshop on benchmarking and characterizing ML workloads on emerging hardware, with invited talks, paper talks and a panel
-- Held with MLSys 2020 to 2023 (Austin, virtual, Santa Clara, Miami), no 2024 edition, then with ASPLOS since 2025 (Rotterdam 2025, Pittsburgh 2026)
+- Held with MLSys 2020 to 2023 (Austin, virtual, Santa Clara, Miami), no 2024 edition, then with ASPLOS since 2025 (Rotterdam 2025, Pittsburgh 2026, Heraklion 2027)
 - Full papers (8-10 pages) and short or position papers (4-6 pages) in ACM format; double-blind since 2025; at least three reviews per paper
 - Accepted papers and slides are posted on the workshop website only; no formal proceedings
 - Not listed in CORE ICORE2026 or the CCF list
 editions:
+- year: 2027
+  start: 2027-04-11
+  end: 2027-04-11
+  location: Heraklion, Crete, Greece (with ASPLOS 2027)
+  url: https://memani1.github.io/mlbench27/
+  deadlines:
+  - kind: submission
+    date: 2027-02-26
+    tz: AoE
+  - kind: notification
+    date: 2027-03-12
 - year: 2026
   start: 2026-03-22
   end: 2026-03-22
@@ -37,6 +48,8 @@ editions:
   - kind: camera_ready
     date: 2026-03-06
 sources:
+- https://memani1.github.io/mlbench27/
+- https://www.asplos-conference.org/asplos2027/workshops-and-tutorials/
 - https://memani1.github.io/mlbench26/
 - https://memani1.github.io/mlbench25/
 - https://memani1.github.io/mlbench23/
@@ -45,6 +58,6 @@ sources:
 - https://memani1.github.io/challenge20/
 - https://portal.core.edu.au/conf-ranks/?search=MLBench&by=all&source=ICORE2026
 unverified:
-- MLBench 2027 not announced yet (no 2027 page found on 2026-10-31)
+- MLBench 2027 camera-ready date is listed as TBA (checked 2026-12-23)
 - Acceptance rate and fee not published (registration goes through the host conference)
-last_verified: 2026-10-31
+last_verified: 2026-12-23

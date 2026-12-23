@@ -12,18 +12,35 @@ proceedings: IEEE Xplore
 archival: true
 indexing: [EI]
 typical:
-  deadline_months: [11, 2]
-  conference_months: [3]
+  deadline_months: [10, 11, 2]
+  conference_months: [3, 12]
 links:
   website: http://www.itnec.org/
 notes:
 - Run by the Chongqing Global Union Academy of Science and Technology (GUAST), which also runs ITOEC and IAEAC with the same committee and website template
 - "ITNEC 2026 was the 8th edition; IEEE conference record 67763, proceedings series ISSN 2693-3128"
-- The site says all accepted papers are published by IEEE and submitted to EI Compendex, with review by at least two PC members
-- Two submission rounds per edition; minimum paper length 4 pages
+- Accepted papers are submitted for inclusion in IEEE Xplore, subject to its scope and quality requirements, after review by at least two PC members
+- Two submission rounds in 2026, a single deadline listed for 2027; minimum paper length 4 pages
 - Broad scope (IT, big data, AI, networking, electronics, automation); regarded as a small, high-acceptance venue
 - Not listed in CORE ICORE2026 or the CCF list
 editions:
+- year: 2027
+  label: 9th ITNEC
+  start: 2027-12-03
+  end: 2027-12-05
+  location: Chongqing, China
+  url: http://www.itnec.org/
+  deadlines:
+  - kind: submission
+    date: 2027-10-31
+    label: Full paper
+  - kind: notification
+    date: 2027-11-10
+  - kind: camera_ready
+    date: 2027-11-20
+  - kind: other
+    date: 2027-11-20
+    label: Author registration
 - year: 2026
   label: 8th ITNEC
   start: 2026-03-20
@@ -56,9 +73,8 @@ sources:
 - http://www.itnec.org/callforpaper.asp
 - http://www.itnec.org/Conference_Schedule.asp
 - https://portal.core.edu.au/conf-ranks/?search=ITNEC&by=all&source=ICORE2026
-last_verified: 2026-12-20
+last_verified: 2026-12-23
 unverified:
-- ITNEC 2026 location is inconsistent on the site (header says Xi'an, the About text says Chongqing)
+- ITNEC 2026 location was inconsistent on the site before it switched to 2027 (header said Xi'an, the About text said Chongqing)
 - Past edition years and locations (7th edition in 2024) could not be checked on an official page, so frequency is left out
-- ITNEC 2027 not announced on the official site as of 2026-12-20
 - No deadline time or time zone stated

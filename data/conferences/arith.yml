@@ -17,15 +17,15 @@ typical:
   deadline_months: [1, 2]
   conference_months: [5, 6, 7]
 links:
-  website: https://www.arith2026.org/
+  website: https://www.arith34.org/
   dblp: https://dblp.org/db/conf/arith/index.html
 notes:
-- Sponsored by the IEEE Computer Society; long-running symposium on computer arithmetic (33rd edition in 2026)
+- Sponsored by the IEEE Computer Society; long-running symposium on computer arithmetic (34th edition in 2027)
 - Accepted papers appear in the conference proceedings and in IEEE Xplore
 - Full papers up to 8 pages and short industry papers up to 4 pages, IEEE CS conference format, references included
 - Double-blind review; abstract due one week before the full paper
 - CORE C (ICORE2026)
-- Rotates between the USA and Europe (El Paso 2025, Malaga 2024, Portland 2023, Fulda 2026)
+- Recent editions in the USA and Europe (Portland 2023, Malaga 2024, El Paso 2025, Fulda 2026); 2027 is in Nanjing, China
 editions:
 - year: 2026
   start: 2026-06-28
@@ -44,13 +44,34 @@ editions:
   - kind: camera_ready
     date: 2026-05-18
     label: Camera-ready and copyright, extended from 2026-04-30
+- year: 2027
+  start: 2027-06-27
+  end: 2027-06-30
+  location: Nanjing, China (Golden Eagle Summit Hotel)
+  url: https://www.arith34.org/
+  deadlines:
+  - kind: abstract
+    date: 2027-01-16
+    time: "23:59"
+    tz: UTC+8
+  - kind: submission
+    date: 2027-01-23
+    time: "23:59"
+    tz: UTC+8
+  - kind: notification
+    date: 2027-04-09
+    time: "23:59"
+    tz: UTC+8
 sources:
+- https://www.arithsymposium.org/
+- https://www.arith34.org/
+- https://www.arith34.org/cfp.html
 - https://www.arith2026.org/
 - https://www.arith2026.org/call.html
 - https://www.arith2026.org/venue.html
 - https://www.arith2026.org/archive.html
 - https://portal.core.edu.au/conf-ranks/?search=ARITH&by=all&source=ICORE2026
 unverified:
-- ARITH 2027 dates and location not yet announced as of 2026-10-11 (no 2027 site found)
+- ARITH 2027 camera-ready date not yet announced
 - CCF rank not confirmed (not found in the ccfddl mirror of the CCF list)
-last_verified: 2026-10-11
+last_verified: 2026-12-23

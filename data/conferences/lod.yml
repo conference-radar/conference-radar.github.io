@@ -1,6 +1,6 @@
 id: lod
-name: LOD
-full_name: International Conference on Machine Learning, Optimization, and Data Science
+name: AIS (formerly LOD)
+full_name: International Artificial Intelligence Symposium (formerly International Conference on Machine Learning, Optimization, and Data Science)
 type: conference
 tier: minor
 areas: [ai, data]
@@ -11,16 +11,18 @@ organizer: ICAS (Interdisciplinary Centre of Advanced Studies, non-profit)
 proceedings: Springer LNCS
 archival: true
 typical:
-  deadline_months: [2, 3, 4, 6]
+  deadline_months: [4, 6, 7]
   conference_months: [9]
 links:
-  website: https://lod2025.icas.events/
+  website: https://ais2027.icas.events/
 notes:
-- Run by ICAS as a non-profit event since 2015 (called MOD until 2017); 11th edition in 2025
+- Renamed from LOD to AIS (Artificial Intelligence Symposium) in 2026
+- Run by ICAS as a non-profit event since 2015 (called MOD until 2017); 12th edition in 2026, 13th in 2027
 - Revised selected papers published after the event as Springer LNCS post-proceedings (2025 -> volumes 16467 and 16468)
-- Several submission rounds (four in 2025, February to June); long papers 12 to 15 pages, short papers 6 to 11 pages
+- Several submission rounds in past editions (four in 2025, two in 2026); the 2027 site lists one; long papers 12 to 15 pages, short papers 6 to 11 pages
 - Anonymous submission; oral or poster presentation only option without a paper
-- Residential conference held in Tuscany, Italy or the Lake District, UK; all participants must stay at the conference hotel
+- Remote presentation via Zoom possible in 2026 and 2027 with a 50% lower registration fee
+- Residential conference held in Tuscany, Italy or the Lake District, UK; participants must stay at the conference hotel
 - Not listed in the CORE ICORE2026 or CCF 2026 rankings
 editions:
 - year: 2025
@@ -38,7 +40,48 @@ editions:
     label: Fourth round
   - kind: camera_ready
     date: 2025-07-23
+- year: 2026
+  label: 12th AIS
+  start: 2026-09-21
+  end: 2026-09-24
+  location: Riva del Sole Resort, Castiglione della Pescaia, Tuscany, Italy
+  url: https://ais2026.icas.events/
+  deadlines:
+  - kind: submission
+    date: 2026-06-23
+    label: First batch
+  - kind: notification
+    date: 2026-07-20
+    label: First batch
+  - kind: camera_ready
+    date: 2026-07-31
+    label: First batch
+  - kind: notification
+    date: 2026-08-06
+    label: Second batch
+  - kind: camera_ready
+    date: 2026-08-23
+    label: Second batch (extended)
+- year: 2027
+  label: 13th AIS
+  start: 2027-09-19
+  end: 2027-09-23
+  location: Riva del Sole Resort, Castiglione della Pescaia, Tuscany, Italy
+  url: https://ais2027.icas.events/
+  deadlines:
+  - kind: submission
+    date: 2027-04-15
+    tz: AoE
+  - kind: notification
+    date: 2027-06-01
+  - kind: camera_ready
+    date: 2027-06-20
 sources:
+- https://ais2027.icas.events/
+- https://ais2027.icas.events/deadlines/
+- https://ais2027.icas.events/call-for-papers/
+- https://ais2026.icas.events/
+- https://ais2026.icas.events/deadlines/
 - https://lod2025.icas.events/
 - https://lod2025.icas.events/deadlines/
 - https://lod2025.icas.events/call-for-papers/
@@ -47,7 +90,7 @@ sources:
 - https://lod2025.icas.events/lod-2025-proceedings-nature-springer-lncs-volumes-16467-and-16468/
 - https://icas.cc/
 - https://portal.core.edu.au/conf-ranks/?search=LOD&by=all&source=ICORE2026
-last_verified: 2026-12-20
+last_verified: 2026-12-23
 unverified:
-- No LOD 2026 edition is listed on icas.cc (only 2027 schools and the AIS symposium); next edition not announced as of 2026-12-20
+- AIS 2026 second batch submission deadline is struck out on the official page with no replacement date, so it is left out
 - Country of ICAS not stated on the official pages, so organizer_country is left out

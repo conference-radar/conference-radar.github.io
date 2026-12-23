@@ -24,8 +24,9 @@ notes:
 - Flagship conference of the European Association for Theoretical Computer Science (EATCS); CORE A*, CCF B
 - Two tracks (Track A and Track B) with separate chairs
 - Proceedings in the open-access LIPIcs series (Schloss Dagstuhl) since 2015
-- Held in Europe every year (Paris 2022, Paderborn 2023, Tallinn 2024, Aarhus 2025, London 2026)
+- Held in Europe every year (Paris 2022, Paderborn 2023, Tallinn 2024, Aarhus 2025, London 2026, Krakow 2027)
 - 2026 edition was the 53rd, held jointly with PODC and SPAA at Royal Holloway, University of London
+- From 2027 Track B has two submission rounds (September and February), and a paper rejected in the first cannot be resubmitted to the second; Track A has one round
 - Track B has a rebuttal period; Track A authors are contacted only about correctness issues
 editions:
 - year: 2026
@@ -47,13 +48,39 @@ editions:
     date: 2026-04-20
   - kind: camera_ready
     date: 2026-05-11
+- year: 2027
+  start: 2027-07-05
+  end: 2027-07-09
+  location: Krakow, Poland (Jagiellonian University)
+  url: https://2027.icalp.org/home/
+  deadlines:
+  - kind: submission
+    date: 2026-09-15
+    tz: AoE
+    label: Track B round 1
+  - kind: notification
+    date: 2026-12-08
+    label: Track B round 1
+  - kind: submission
+    date: 2027-02-10
+    tz: AoE
+    label: Track A and Track B round 2
+  - kind: other
+    date: 2027-04-01
+    label: Track B round 2 rebuttal period (Apr 1 to 5)
+  - kind: notification
+    date: 2027-04-20
+    label: Track A and Track B round 2
 sources:
+- https://2027.icalp.org/home/
+- https://2027.icalp.org/track-a/
+- https://2027.icalp.org/track-b/
 - https://icalppodcspaa2026.cs.rhul.ac.uk/
 - https://icalppodcspaa2026.cs.rhul.ac.uk/icalp/
 - https://eatcs.org/index.php/international-colloquium
 - https://portal.core.edu.au/conf-ranks/?search=ICALP&by=all&source=ICORE2026
 - https://github.com/ccfddl/ccf-deadlines
 unverified:
-- ICALP 2027 not found on an official page as of 2026-10-11 (the ccfddl compilation lists Krakow, Poland, July 5 to 9, 2027)
+- ICALP 2027 camera-ready date not announced yet (checked 2026-12-23)
 - CCF rank checked via the ccfddl mirror of the CCF list, not on ccf.org.cn directly
-last_verified: 2026-10-11
+last_verified: 2026-12-23

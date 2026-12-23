@@ -1,6 +1,6 @@
 id: dfrws-usa
 name: DFRWS USA
-full_name: DFRWS USA Digital Forensics Research Conference
+full_name: Digital Forensics Conference Americas (DFC Americas, formerly DFRWS USA)
 type: conference
 tier: minor
 areas: [security]
@@ -14,14 +14,15 @@ archival: true
 rank:
   ccf: C
 typical:
-  deadline_months: [2]
+  deadline_months: [1, 2]
   conference_months: [7]
 links:
-  website: https://dfrws.org/conferences/dfrws-usa-2026/
+  website: https://dfrws.org/conferences/dfrws-americas-2027/
 notes:
-- Original and longest-running DFRWS conference (2026 is the 26th), with sister events in Europe and Asia-Pacific
+- Original and longest-running DFRWS conference (2026 is the 26th), with sister events in Europe and Asia-Pacific; renamed Digital Forensics Conference (DFC) Americas from 2027
 - 'Full research papers are peer reviewed and appear in a special issue of Forensic Science International: Digital Investigation (Elsevier)'
-- Held in the USA every year; 2026 was hybrid at George Mason University, Arlington, Virginia, with workshops from 25 Jul
+- Held in the USA every year until 2026; 2027 in Vancouver, Canada is the first edition outside the USA
+- 2026 was hybrid at George Mason University, Arlington, Virginia, with workshops from 25 Jul
 - Not listed in CORE ICORE2026
 editions:
 - year: 2026
@@ -44,16 +45,33 @@ editions:
   - kind: camera_ready
     date: 2026-04-12
     tz: AoE
+- year: 2027
+  label: DFC Americas 2027
+  start: 2027-07-20
+  end: 2027-07-23
+  location: Vancouver, Canada (Simon Fraser University, Harbour Centre)
+  url: https://dfrws.org/conferences/dfrws-americas-2027/
+  deadlines:
+  - kind: submission
+    date: 2027-01-11
+    tz: AoE
+    label: Full papers (no separate abstract deadline)
+  - kind: notification
+    date: 2027-03-15
+  - kind: camera_ready
+    date: 2027-04-05
+    label: Camera-ready and presenter registration
 sources:
+- https://dfrws.org/conferences/dfrws-americas-2027/
+- https://easychair.org/cfp/dfc-americas-2027
 - https://dfrws.org/conferences/dfrws-usa-2026/
 - https://dfrws.org/call-for-papers-is-open-for-dfrws-usa-2026/
 - https://easychair.org/cfp/dfrwsusa2026
 - https://groups.google.com/a/dfrws.org/g/dfsci/c/aPW_-3Dk8Xs
 - https://portal.core.edu.au/conf-ranks/?search=DFRWS&by=all&source=ICORE2026
 unverified:
-- Official site blocks direct access (HTTP 403); 2026 dates and deadlines taken from the official EasyChair CFP and the DFRWS mailing-list announcement
 - Original 2026 full-paper deadline (before the extension to 2026-02-06) not confirmed
-- DFRWS USA 2027 not yet confirmed
+- DFC Americas 2027 deadlines for presentations, workshops, panels, demos and posters not yet listed
 - 'CCF C: the 2026 CCF list names ''DFRWS'' (dblp conf/dfrws), which covers DFRWS USA'
 - Registration fees not confirmed
-last_verified: 2026-11-14
+last_verified: 2026-12-23

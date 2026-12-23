@@ -17,8 +17,8 @@ typical:
 links:
   website: https://cheops-workshop.github.io/
 notes:
-- One-day storage systems workshop co-located with EuroSys since 2021 (Rome 2023, Athens 2024, Rotterdam 2025, Edinburgh 2026)
-- Steering committee from DDN, ENSTA Paris, Ohio State, CERN, Inria and OVGU Magdeburg
+- One-day storage systems workshop co-located with EuroSys since 2021 (Rome 2023, Athens 2024, Rotterdam 2025, Edinburgh 2026, Rabat 2027)
+- Steering committee from VAST Data, Sorbonne University, Ohio State, NIOVA, CERN, Inria, OVGU Magdeburg and Hong Kong Baptist University (2027)
 - Full papers (6 pages) or short papers (4 pages) excluding references, double-blind review with at least 3 reviews
 - Proceedings in the ACM Digital Library; extended versions of selected papers considered for ACM SIGOPS Operating Systems Review
 - Work-in-progress session with one-page abstracts that are not included in the proceedings (2025)
@@ -59,7 +59,22 @@ editions:
     date: 2026-03-06
   - kind: camera_ready
     date: 2026-03-20
+- year: 2027
+  start: 2027-04-19
+  end: 2027-04-19
+  location: Rabat, Morocco
+  url: https://cheops-workshop.github.io/2027.html
+  deadlines:
+  - kind: abstract
+    date: 2027-01-29
+  - kind: submission
+    date: 2027-02-05
+  - kind: notification
+    date: 2027-03-05
+  - kind: camera_ready
+    date: 2027-03-19
 sources:
+- https://cheops-workshop.github.io/2027.html
 - https://cheops-workshop.github.io/
 - https://cheops-workshop.github.io/2025.html
 - https://cheops-workshop.github.io/2024.html
@@ -67,7 +82,6 @@ sources:
 - https://dl.acm.org/doi/proceedings/10.1145/3719330
 - https://portal.core.edu.au/conf-ranks/?search=CHEOPS&by=all&source=ICORE2026&sort=atitle&page=1
 unverified:
-- CHEOPS 2027 not announced yet (EuroSys 2027 workshops are planned for April 19, 2027)
-- 2026 page does not state the deadline time zone (2025 used AoE)
+- 2026 and 2027 pages do not state the deadline time zone (2025 used AoE)
 - Acceptance rate and fee not published (registration goes through the host conference)
-last_verified: 2026-10-17
+last_verified: 2026-12-23

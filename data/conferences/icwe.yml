@@ -16,14 +16,14 @@ typical:
   deadline_months: [2]
   conference_months: [6, 7]
 links:
-  website: https://icwe2026.webengineering.org/
+  website: https://icwe2027.webengineering.org/
   dblp: https://dblp.org/db/conf/icwe/index.html
 notes:
-- Main conference on web engineering; 2026 was the 26th edition
+- Main conference on web engineering; 2027 is the 27th edition
 - Proceedings in Springer LNCS; best papers invited to a special issue of the Journal of Web Engineering
-- Research track with full papers (15 pages) and new ideas papers (8 pages) in LNCS format; single-blind review
+- Research track with full papers (15 pages) and short papers (8 pages) in LNCS format; 2026 used single-blind review
 - Also has industrial, poster and demo, workshop, tutorial and PhD symposium tracks
-- Held in Europe in recent years (Tampere 2024, Delft 2025, Lyon 2026); Daejeon, Korea in 2019
+- Held in Europe in recent years (Tampere 2024, Delft 2025, Lyon 2026, Izola 2027); Daejeon, Korea in 2019
 - CORE B (ICORE2026), CCF C
 editions:
 - year: 2025
@@ -53,7 +53,33 @@ editions:
     date: 2026-04-15
     tz: AoE
     label: Research track (extended from 2026-04-03)
+- year: 2027
+  start: 2027-06-15
+  end: 2027-06-18
+  location: InnoRenew CoE, Izola, Slovenia
+  url: https://icwe2027.webengineering.org/
+  deadlines:
+  - kind: abstract
+    date: 2027-02-08
+    tz: AoE
+    label: Research track
+  - kind: submission
+    date: 2027-02-15
+    tz: AoE
+    label: Research track
+  - kind: notification
+    date: 2027-04-05
+    tz: AoE
+    label: Research track
+  - kind: camera_ready
+    date: 2027-05-03
+    tz: AoE
+    label: Research track
 sources:
+- https://icwe2027.webengineering.org/
+- https://icwe2027.webengineering.org/important-dates/
+- https://icwe2027.webengineering.org/call-for-contributions/research-track/
+- https://icwe2027.webengineering.org/past-conferences/
 - https://icwe2026.webengineering.org/
 - https://icwe2026.webengineering.org/index.php/research-track/
 - https://icwe2026.webengineering.org/index.php/past-conferences/
@@ -63,6 +89,7 @@ sources:
 - https://github.com/ccfddl/ccf-deadlines (CCF 2026 list PDF)
 unverified:
 - Organizing society or steering committee is not named on the official sites
-- ICWE 2027 not announced yet
+- ICWE 2027 dates for the industrial, poster and demo, workshop, tutorial and PhD symposium tracks not announced as of 2026-12-23
+- The ICWE 2026 site showed only a domain parking page on 2026-12-23, so its deadlines could not be re-checked
 - CCF rank checked via the ccfddl mirror of the CCF 2026 list PDF, not on ccf.org.cn directly
-last_verified: 2026-10-11
+last_verified: 2026-12-23

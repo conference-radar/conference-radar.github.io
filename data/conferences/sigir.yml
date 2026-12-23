@@ -27,6 +27,7 @@ notes:
 - Full paper abstract deadline mid January, paper one week later; full papers moved to OpenReview in 2026 while
   other tracks stayed on EasyChair
 - Full paper acceptance around 20%; short paper and other tracks have separate later deadlines
+- SIGIR 2027 also pilots a satellite event in Tianjin, China for people who cannot travel to the USA
 - Asia-Pacific sister conference SIGIR-AP is a more accessible regional option
 editions:
 - year: 2026
@@ -51,24 +52,54 @@ editions:
     date: 2026-04-29
     tz: AoE
 - year: 2027
-  start: 2027-07-18
+  start: 2027-07-19
   end: 2027-07-24
   location: San Jose, USA
   url: https://sigir2027.org/
   deadlines:
   - kind: abstract
     date: 2027-01-14
+    time: "23:59"
+    tz: AoE
     label: Full papers
   - kind: submission
     date: 2027-01-21
+    time: "23:59"
+    tz: AoE
     label: Full papers
   - kind: notification
     date: 2027-04-05
+    tz: AoE
     label: Full papers
   - kind: camera_ready
     date: 2027-04-30
+    time: "23:59"
+    tz: AoE
+    label: Full papers
+  - kind: abstract
+    date: 2027-01-30
+    time: "23:59"
+    tz: AoE
+    label: Short papers
+  - kind: submission
+    date: 2027-02-04
+    time: "23:59"
+    tz: AoE
+    label: Short papers
+  - kind: notification
+    date: 2027-04-19
+    tz: AoE
+    label: Short papers
+  - kind: camera_ready
+    date: 2027-05-14
+    time: "23:59"
+    tz: AoE
+    label: Short papers
 sources:
 - https://sigir2027.org/
+- https://sigir2027.org/pages/submit-tracks.html
+- https://sigir2027.org/pages/submit-full.html
+- https://sigir2027.org/pages/submit-short.html
 - https://sigir2026.org/en-AU
 - https://sigir2026.org/en-AU/pages/submissions/full-papers-track
 - https://portal.core.edu.au/conf-ranks/?search=SIGIR&by=acronym&source=ICORE2026
@@ -76,10 +107,6 @@ sources:
 - http://www.wikicfp.com/cfp/program?id=2666
 - https://csconfstats.xoveexu.com/conferences/sigir/
 unverified:
-- "https://sigir2027.org/ fails DNS resolution (ERR_NAME_NOT_RESOLVED in both WSL curl and Windows PC Chrome, checked 2026-12-20); sigir.org has no 2027 link (sigir.org/sigir2027/ returns HTTP 404)"
-- SIGIR 2027 page title says July 19 to 24 while the body says July 18 to 24, 2027 (Signia by Hilton San Jose);
-  the site labels its dates as 'confirmed milestones and organizer placeholders'
-- Timezone of SIGIR 2027 deadlines not stated (previous editions used AoE)
 - 'SIGIR 2026 full paper acceptance: a third-party aggregator reports 18.3% (233/1271) and the program lists 234
   accepted full papers; no official submission count found, so the acceptance_rate field is left empty'
-last_verified: 2026-09-28
+last_verified: 2026-12-23

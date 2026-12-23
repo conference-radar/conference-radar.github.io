@@ -15,14 +15,15 @@ rank:
   core: C
 typical:
   deadline_months: [1]
-  conference_months: [6]
+  conference_months: [6, 7]
 links:
-  website: https://iaail.org/event/icail-2026/
+  website: https://icail-vienna-2027.org/
 notes:
 - Held since 1987 under the auspices of IAAIL in cooperation with AAAI; the main venue of the AI and law community
 - All proceedings published by ACM in the conference proceedings series; ACM open access is mandatory from 2026 and
   authors pay the fee
 - Biennial until 2023; IAAIL made it annual from the 2025 edition onwards
+- 2027 (Vienna) marks the 40th anniversary of the series
 - 2026 was the first edition in Asia (Singapore Management University); 2025 was at Northwestern in Chicago (hybrid)
 - Long papers up to 10 pages and short papers up to 5 pages including references; double-blind review with a rebuttal
   period; in-person presentation required
@@ -49,7 +50,30 @@ editions:
     date: 2026-03-23
   - kind: camera_ready
     date: 2026-04-20
+- year: 2027
+  label: 22nd ICAIL
+  start: 2027-07-05
+  end: 2027-07-09
+  location: Juridicum, Faculty of Law, University of Vienna, Vienna, Austria
+  url: https://icail-vienna-2027.org/
+  deadlines:
+  - kind: other
+    date: 2026-12-11
+    label: Workshop and tutorial proposals
+  - kind: submission
+    date: 2027-01-28
+    label: Papers and demonstrations
+  - kind: other
+    date: 2027-03-18
+    label: Rebuttal period (Mar 18 to 25)
+  - kind: notification
+    date: 2027-04-19
+  - kind: camera_ready
+    date: 2027-04-26
 sources:
+- https://icail-vienna-2027.org/
+- https://icail-vienna-2027.org/call-for-papers/
+- https://icail-vienna-2027.org/dates/
 - https://iaail.org/
 - https://iaail.org/event/icail-2026/
 - https://iaail.org/icail-2026-first-call-for-papers/
@@ -58,6 +82,5 @@ sources:
 - https://portal.core.edu.au/conf-ranks/?search=ICAIL&by=all&source=ICORE2026&sort=atitle&page=1
 - https://iaail.org/news/
 unverified:
-- ICAIL 2027 host, dates and deadlines not announced as of 2026-12-18 (the latest IAAIL news item is the ICAIL 2026 second call of 2025-12-23; IAAIL had issued a call for expressions of interest to host ICAIL 2027)
-- Deadline time and time zone not stated on the 2026 call for papers
-last_verified: 2026-12-18
+- Deadline time and time zone not stated on the 2026 and 2027 calls for papers
+last_verified: 2026-12-23

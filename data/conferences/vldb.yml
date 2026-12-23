@@ -215,6 +215,11 @@ editions:
     time: '23:59'
     tz: AoE
     label: Industrial track
+  - kind: other
+    date: 2027-04-15
+    time: '17:00'
+    tz: PDT
+    label: Tutorial proposals
   - kind: notification
     date: 2027-05-03
     time: '23:59'
@@ -231,6 +236,11 @@ editions:
     tz: AoE
     label: Industrial track author feedback
   - kind: notification
+    date: 2027-05-30
+    time: '17:00'
+    tz: PDT
+    label: Tutorial proposals
+  - kind: notification
     date: 2027-06-01
     time: '23:59'
     tz: AoE
@@ -240,6 +250,11 @@ editions:
     time: '23:59'
     tz: AoE
     label: Industrial track
+  - kind: camera_ready
+    date: 2027-07-01
+    time: '17:00'
+    tz: PDT
+    label: Tutorials
 sources:
 - https://vldb.org/2027/
 - https://vldb.org/2027/important-dates.html
@@ -247,6 +262,7 @@ sources:
 - https://vldb.org/2027/call-for-industrial-track.html
 - https://vldb.org/2027/call-for-demos.html
 - https://vldb.org/2027/call-for-workshops.html
+- https://vldb.org/2027/call-for-tutorials.html
 - https://vldb.org/2027/submission-guidelines.html
 - https://vldb.org/2026/
 - https://vldb.org/2026/important-dates.html
@@ -256,6 +272,6 @@ sources:
 - https://github.com/ccfddl/ccf-deadlines (CCF 2026 list mirror)
 unverified:
 - CCF rank read from mirrors of the CCF 2026 list (ccfddl, ccf.atom.im); the official ccf.org.cn list page is behind a captcha
-- VLDB 2027 tutorial, panel, PhD workshop deadlines and demonstration camera-ready deadline (not yet posted as of 2026-12-18)
+- VLDB 2027 panel and PhD workshop deadlines and demonstration camera-ready deadline (not yet posted as of 2026-12-23)
 - VLDB acceptance rate (no official figure found)
-last_verified: 2026-12-18
+last_verified: 2026-12-23

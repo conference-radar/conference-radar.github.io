@@ -9,7 +9,7 @@ language: english
 frequency: annual
 organizer: HistoCrypt steering committee (2026 chair Carola Dahlke, Deutsches Museum); hosted by a local university each year
 organizer_country: [international]
-proceedings: Open-access HistoCrypt proceedings (2018 to 2023 in Linkoping Electronic Conference Proceedings; 2026 on hdl.handle.net/10062/121789)
+proceedings: Open-access HistoCrypt proceedings (2018 to 2023 in Linkoping Electronic Conference Proceedings; 2026 on hdl.handle.net/10062/121789; 2027 in the NEALT Proceedings Series, Tartu University Press)
 archival: true
 typical:
   deadline_months: [1, 2]
@@ -22,6 +22,8 @@ notes:
 - Held in Europe every year (Amsterdam 2022, Munich 2023, Oxford/Bletchley Park 2024, Poznan 2025, Amiens 2026, Stockholm 2027)
 - Regular papers up to 10 pages and short papers up to 4 pages, excluding references; at least two double-blind reviews; submissions via EasyChair
 - Proceedings are published before the conference and are freely downloadable
+- The 2027 main conference is June 22 to 23; June 21 is the satellite workshop PhilAI on rare scripts
+- 2027 adds a track for documented AI-assisted cipher solutions, submitted through a separate portal and not published as proceedings papers
 - Low fees (2026 attendance free; packages with lunches and dinners 30 to 170 EUR)
 - Not listed in ICORE2026 or the CCF 2026 list
 editions:
@@ -41,8 +43,18 @@ editions:
 - year: 2027
   start: 2027-06-21
   end: 2027-06-23
-  location: Stockholm, Sweden
-  url: https://histocrypt.org/news/2026-06-25_location_for_hc2027/
+  location: Piperska Muren, Stockholm, Sweden
+  url: https://histocrypt.org/
+  deadlines:
+  - kind: submission
+    date: 2027-01-22
+    time: "23:59"
+    tz: CET
+    label: Regular and short papers, AI-assisted cipher solutions
+  - kind: notification
+    date: 2027-03-31
+  - kind: camera_ready
+    date: 2027-04-30
 sources:
 - https://histocrypt.org/
 - https://histocrypt.org/cfp/
@@ -55,6 +67,5 @@ sources:
 - https://histocrypt.org/news/2026-06-25_location_for_hc2027/
 - https://portal.core.edu.au/conf-ranks/?search=HistoCrypt&by=all&source=ICORE2026
 unverified:
-- HistoCrypt 2027 call for papers and deadlines not yet announced
 - Publisher of the 2024 to 2026 proceedings not named on the site (2024 and 2025 have DOIs under 10.58009)
-last_verified: 2026-10-25
+last_verified: 2026-12-23

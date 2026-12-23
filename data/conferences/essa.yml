@@ -7,7 +7,7 @@ areas: [systems, data]
 region: worldwide
 language: english
 frequency: annual
-organizer: IEEE IPDPS workshop; 2026 chairs from Nanyang Technological University and Inria
+organizer: IEEE IPDPS workshop; 2026 chairs from Nanyang Technological University and Inria, 2027 chairs from Inria and TU Darmstadt
 organizer_country: [singapore, europe]
 proceedings: IEEE Xplore (IPDPS Workshops)
 archival: true
@@ -15,7 +15,7 @@ typical:
   deadline_months: [1, 2]
   conference_months: [5, 6]
 links:
-  website: https://sites.google.com/view/essa-2026/
+  website: https://sites.google.com/view/essa-2027/
 notes:
 - Workshop co-located with IEEE IPDPS since 2020; called HPS (International Workshop on High Performance Storage) in 2020 and 2021, ESSA since 2022
 - IPDPS workshop papers are submitted to IEEE Xplore after the conference
@@ -47,8 +47,20 @@ editions:
   start: 2027-06-01
   end: 2027-06-01
   location: Bellevue (Seattle), USA (with IPDPS 2027)
-  url: https://www.ipdps.org/ipdps2027/2027-workshops.html
+  url: https://sites.google.com/view/essa-2027/
+  deadlines:
+  - kind: submission
+    date: 2027-01-21
+    tz: AoE
+  - kind: notification
+    date: 2027-02-25
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-03-04
+    tz: AoE
 sources:
+- https://sites.google.com/view/essa-2027/
+- https://sites.google.com/view/essa-2027/cfp
 - https://sites.google.com/view/essa-2026/
 - https://sites.google.com/view/essa-2026/cfp
 - https://sites.google.com/view/essa-2026/previous-editions
@@ -56,6 +68,7 @@ sources:
 - https://www.ipdps.org/ipdps2027/2027-workshops.html
 - https://portal.core.edu.au/conf-ranks/?search=ESSA&by=all&source=ICORE2026
 unverified:
-- ESSA 2027 call for papers and deadlines not yet published (IPDPS 2027 lists it as a half-day workshop on June 1, 2027)
+- ESSA 2027 CFP page gives slightly later dates (submission January 22, notification February 26, camera-ready March 6) than the workshop home page; the home page dates are used because the IPDPS 2027 workshop list also says January 21
+- The date lists on the ESSA 2027 site still say May 26, 2027; June 1, 2027 is taken from the site header and the IPDPS 2027 workshop list
 - Acceptance rate not published
-last_verified: 2026-11-07
+last_verified: 2026-12-23

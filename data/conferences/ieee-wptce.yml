@@ -15,7 +15,7 @@ typical:
   deadline_months: [1, 2]
   conference_months: [5, 6, 7]
 links:
-  website: https://ieee-wptce.org/
+  website: https://www.wptce2027.org/
 notes:
 - Main IEEE venue for wireless power transfer, formerly Wireless Power Week (WPW), renamed WPTCE in 2023
 - Covers inductive, capacitive and radiative WPT, rectennas, energy harvesting, SWIPT, EMC and applications such as EV charging
@@ -50,20 +50,28 @@ editions:
   start: 2027-07-02
   end: 2027-07-05
   location: Chongqing, China (Chongqing International Expo Center)
-  url: https://ieee-wptce.org/wp-content/uploads/sites/774/WPTCE-2027-CALL-FOR-PAPER-2026-AUG-6.pdf
-  status: tentative
+  url: https://www.wptce2027.org/
   deadlines:
   - kind: other
-    date: 2026-11-26
-    label: Student design competition
+    date: 2026-12-01
+    label: Special session proposals
+  - kind: other
+    date: 2026-12-20
+    label: Student design competition proposals
   - kind: submission
-    date: 2027-01-22
+    date: 2027-01-15
     label: Regular and special session papers
+  - kind: other
+    date: 2027-02-28
+    label: Workshop and tutorial proposals
   - kind: notification
-    date: 2027-03-18
+    date: 2027-03-15
   - kind: camera_ready
     date: 2027-04-16
 sources:
+- https://www.wptce2027.org/
+- https://www.wptce2027.org/call-for-papers.html
+- https://www.wptce2027.org/student-design-competition.html
 - https://ieee-wptce.org/
 - https://ieee-wptce.org/wp-content/uploads/sites/774/Call-for-paper-WPTCE-2026.pdf
 - https://ieee-wptce.org/wp-content/uploads/sites/774/Call-for-industry-and-Application-Papers.pdf
@@ -74,7 +82,8 @@ sources:
 - https://portal.core.edu.au/conf-ranks/?search=WPTCE&by=all&source=ICORE2026
 unverified:
 - Not listed in CORE ICORE2026 or CCF
-- WPTCE 2027 dates are drafts in the CFP; final dates and time zone to be confirmed
+- WPTCE 2027 deadline time zone not stated; the August 2026 draft CFP had a paper deadline of 2027-01-22, replaced by 2027-01-15 on the conference site
+- WPTCE 2027 student design proposal deadline is 2026-12-20 on the competition page but 2026-11-26 on the home page
 - WPTCE 2026 notification date differs between the CFP (2026-03-09) and the homepage (2026-02-22), so it is left out
 - Acceptance rate and registration fees
-last_verified: 2026-10-17
+last_verified: 2026-12-23

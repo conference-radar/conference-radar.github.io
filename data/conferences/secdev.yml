@@ -15,21 +15,22 @@ typical:
   deadline_months: [1, 2]
   conference_months: [7]
 links:
-  website: https://conf.researchr.org/home/secdev-2026
+  website: https://conf.researchr.org/home/secdev-2027
 notes:
 - Formerly IEEE SecDev (sponsored by the IEEE Computer Society Technical Committee on Security and Privacy, proceedings
   in IEEE Xplore); since 2026 an ACM conference sponsored by ACM SIGSOFT with proceedings in the ACM Digital Library
 - 2026 edition co-located with FSE 2026 in Montreal, which moved the conference from October to July and the paper
   deadline from May to late January
+- 2027 edition co-located with FSE 2027 in Shenzhen, China, the first one outside North America
 - Focus on how to build security into systems (tools, languages, processes, secure development), not on finding
   vulnerabilities; aims to bridge academia, industry and government
-- Long (10 pages) and short (6 pages) research and experience papers, SoK papers and tutorials; accepted papers appear
+- Long (10 pages) and short (6 pages) research, position and experience papers, including SoK papers; accepted papers appear
   in the formal conference proceedings
 - Light-weight double-blind review; separate calls for practitioner papers and posters (posters are not published in
   the proceedings)
 - In-person attendance is mandatory for authors of accepted papers and tutorials
 - ACM papers are open access from 2026; authors not covered by ACM OPEN may have to pay an article processing charge
-- Held in North America every year (Atlanta 2022 and 2023, Pittsburgh 2024, Indianapolis 2025, Montreal 2026); 2020 and
+- Held in North America up to 2026 (Atlanta 2022 and 2023, Pittsburgh 2024, Indianapolis 2025, Montreal 2026); 2020 and
   2021 were virtual
 - Not listed in ICORE2026 or the CCF list
 editions:
@@ -73,7 +74,33 @@ editions:
   - kind: other
     date: 2026-04-22
     label: Poster abstracts (extended from 2026-03-23)
+- year: 2027
+  start: 2027-07-12
+  end: 2027-07-13
+  location: Shenzhen, China (co-located with FSE 2027)
+  url: https://conf.researchr.org/home/secdev-2027
+  deadlines:
+  - kind: submission
+    date: 2027-01-29
+    tz: AoE
+    label: Research papers
+  - kind: other
+    date: 2027-02-26
+    label: Practitioner papers
+  - kind: notification
+    date: 2027-03-12
+    label: Research and practitioner papers
+  - kind: camera_ready
+    date: 2027-03-26
+    label: Research and practitioner papers
+  - kind: other
+    date: 2027-04-23
+    label: Poster abstracts
 sources:
+- https://conf.researchr.org/home/secdev-2027
+- https://conf.researchr.org/track/secdev-2027/secdev-2027-papers
+- https://conf.researchr.org/track/secdev-2027/secdev-2027-practitioner-papers
+- https://conf.researchr.org/track/secdev-2027/secdev-2027-posters
 - https://conf.researchr.org/home/secdev-2026
 - https://conf.researchr.org/track/secdev-2026/secdev-2026-papers
 - https://conf.researchr.org/track/secdev-2026/secdev-2026-practitioner-papers
@@ -88,6 +115,6 @@ sources:
 - https://portal.core.edu.au/conf-ranks/?search=SecDev&by=all&source=ICORE2026&sort=atitle&page=1
 - https://www.ccf.org.cn/Academic_Evaluation/NIS/
 unverified:
-- SecDev 2027 dates, venue and whether it stays co-located with FSE (not announced as of 2026-10-04)
+- Time zone of the SecDev 2027 practitioner and poster deadlines (only the research track page states AoE)
 - Acceptance rate and registration fee not stated on the official pages
-last_verified: 2026-10-04
+last_verified: 2026-12-23

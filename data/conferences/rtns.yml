@@ -17,13 +17,13 @@ typical:
   deadline_months: [2, 6, 8]
   conference_months: [11]
 links:
-  website: https://2026.rtns-conference.org/
+  website: https://2027.rtns-conference.org/
 notes:
 - Real-time, network and embedded systems (scheduling, WCET, TSN, real-time OS, mixed criticality); 34th edition in 2026
-- Started as a French real-time systems conference and is still usually held in France or nearby Europe (Nantes 2021, Paris 2022, Dortmund 2023, Porto 2024, Pisa 2025, Toulouse 2026)
+- Started as a French real-time systems conference and is still usually held in France or nearby Europe (Nantes 2021, Paris 2022, Dortmund 2023, Porto 2024, Pisa 2025, Toulouse 2026, Verona 2027)
 - Proceedings in Springer LNCS since 2025 (RTNS 2025 site and Springer volume); earlier editions were published in the ACM DL
-- Three submission rounds in 2026 (February, June, August); major revision papers can be resubmitted to a later round
-- Double-blind review; up to 20 pages of technical content in LNCS format
+- Three submission rounds in 2026 (February, June, August) and 2027 (February, May, August); in 2026 major revision papers could be resubmitted to a later round
+- Double-blind review; up to 20 pages of technical content in LNCS format (2026)
 - Outstanding papers invited to a special issue of the Springer Real-Time Systems journal
 - Junior workshop JRWRTC is co-located
 - "CORE ICORE2026 rank: National: France (listed as International Conference on Real-Time and Network Systems); not in the CCF list mirror"
@@ -60,7 +60,37 @@ editions:
   - kind: notification
     date: 2026-09-28
     label: Round 3
+- year: 2027
+  start: 2027-11-17
+  end: 2027-11-19
+  location: Verona, Italy
+  url: https://2027.rtns-conference.org/
+  deadlines:
+  - kind: submission
+    date: 2027-02-11
+    tz: AoE
+    label: Round 1
+  - kind: notification
+    date: 2027-03-25
+    label: Round 1
+  - kind: submission
+    date: 2027-05-28
+    tz: AoE
+    label: Round 2
+  - kind: notification
+    date: 2027-07-09
+    label: Round 2 (tentative)
+  - kind: submission
+    date: 2027-08-12
+    tz: AoE
+    label: Round 3 (tentative)
+  - kind: notification
+    date: 2027-09-29
+    label: Round 3 (tentative)
 sources:
+- https://2027.rtns-conference.org/
+- https://2027.rtns-conference.org/cfp/
+- https://2027.rtns-conference.org/submission/
 - https://2026.rtns-conference.org/
 - https://2026.rtns-conference.org/cfp/
 - https://2026.rtns-conference.org/submission/
@@ -70,7 +100,7 @@ sources:
 - https://raw.githubusercontent.com/WenyanLiu/CCFrank4dblp/master/data/ccfRankUrl.js (CCF list mirror)
 unverified:
 - RTNS 2025 deadlines not recorded
-- RTNS 2026 pages give AoE but no explicit deadline time
-- RTNS 2027 not yet announced
+- RTNS 2026 and 2027 pages give AoE but no explicit deadline time
+- RTNS 2027 paper format, page limit, proceedings, submission portal and resubmission rules not announced yet (checked 2026-12-23)
 - CCF rank checked only via the CCFrank4dblp mirror (updated 2026-04-06), not on ccf.org.cn directly
-last_verified: 2026-10-17
+last_verified: 2026-12-23

@@ -20,20 +20,34 @@ links:
   website: https://hcw-ipdps.org/
 notes:
 - Workshop on heterogeneous computing (accelerators, hybrid clusters, clouds, memory hierarchies, scheduling), held
-  since 1992 (35th edition in 2026)
+  since 1992 (36th edition in 2027)
 - Co-located with IEEE IPDPS every year (virtual 2021 and 2022, St. Petersburg 2023, San Francisco 2024, Milan 2025,
-  New Orleans 2026)
+  New Orleans 2026, Seattle area 2027)
 - Papers appear in the IPDPS workshops proceedings (IPDPSW) in IEEE Xplore
 - Up to 10 pages IEEE double-column including references; single-blind review; submission through the IPDPS
   Linklings site
 - Steering committee mostly US based; best paper award
 - CORE C (ICORE2026); not on the CCF 2026 list
 editions:
+- year: 2027
+  label: 36th edition
+  start: 2027-06-01
+  end: 2027-06-01
+  location: Bellevue (Seattle area), Washington, USA (with IPDPS 2027)
+  url: https://hcw-ipdps.org/
+  deadlines:
+  - kind: submission
+    date: 2027-01-28
+    label: Papers
+  - kind: notification
+    date: 2027-02-25
+  - kind: camera_ready
+    date: 2027-03-04
 - year: 2026
   start: 2026-05-26
   end: 2026-05-26
   location: New Orleans, USA (with IPDPS 2026)
-  url: https://hcw-ipdps.org/
+  url: https://hcw-ipdps.org/hcw2026.html
   deadlines:
   - kind: submission
     date: 2026-02-06
@@ -46,10 +60,12 @@ sources:
 - https://hcw-ipdps.org/
 - https://hcw-ipdps.org/cfp.html
 - https://hcw-ipdps.org/archives.html
+- https://www.ipdps.org/ipdps2027/2027-workshops.html
+- https://hcw-ipdps.org/hcw2026.html
 - https://hcw-ipdps.org/hcw2025.html
 - https://portal.core.edu.au/conf-ranks/?search=HCW&by=all&source=ICORE2026
 - https://github.com/ccfddl/ccf-deadlines (CCF 2026 list mirror)
 unverified:
-- HCW 2027 dates and deadlines not yet announced (site still shows HCW 2026 as of 2026-10-17)
+- The IPDPS 2027 workshops page lists the HCW submission due date as February 6, 2027; the HCW site says January 28, 2027 (used here; checked 2026-12-23)
 - CCF rank checked via a mirror of the CCF 2026 list, not on ccf.org.cn directly
-last_verified: 2026-10-17
+last_verified: 2026-12-23

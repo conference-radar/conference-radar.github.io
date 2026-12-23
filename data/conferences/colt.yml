@@ -16,7 +16,7 @@ rank:
   core: A*
   ccf: B
 typical:
-  deadline_months: [2]
+  deadline_months: [1, 2]
   conference_months: [6, 7]
 links:
   website: https://learningtheory.org/
@@ -30,6 +30,7 @@ notes:
 - At least one author per accepted paper must attend in person
 - 'Location rotates: London 2022, Bangalore 2023, Edmonton 2024, Lyon 2025, San Diego 2026, Tokyo 2027'
 - CORE A* but only CCF B
+- The 2027 call announces a possible retroactive cap on submissions per author (expected between 3 and 5) and asks for an AI usage section
 editions:
 - year: 2026
   start: 2026-06-29
@@ -53,11 +54,25 @@ editions:
   end: 2027-07-02
   location: Tokyo, Japan
   url: https://learningtheory.org/colt2027/
+  deadlines:
+  - kind: submission
+    date: 2027-01-29
+    tz: AoE
+  - kind: other
+    date: 2027-03-29
+    label: Reviews released
+  - kind: other
+    date: 2027-04-02
+    label: Initial author response due
+  - kind: notification
+    date: 2027-05-03
+    label: On or before this date
 sources:
 - https://learningtheory.org/
 - https://learningtheory.org/colt2026/
 - https://learningtheory.org/colt2026/cfp.html
 - https://learningtheory.org/colt2027/
+- https://learningtheory.org/colt2027/cfp.html
 - https://learningtheory.org/colt2025/
 - https://learningtheory.org/colt2024/
 - https://learningtheory.org/colt2023/
@@ -67,8 +82,7 @@ sources:
 - https://www.ccf.org.cn/Academic_Evaluation/AI/
 - https://raw.githubusercontent.com/WenyanLiu/CCFrank4dblp/master/data/ccfRankUrl.js (CCF 2026 list mirror)
 unverified:
-- COLT 2027 deadlines are all marked "Date TBD" on the official page
 - No official acceptance rate or registration fee found
 - CCF B taken from the CCF AI category page and the CCFrank4dblp mirror updated to the 2026 list; the CCF page lists it
   under the former name Annual Conference on Computational Learning Theory
-last_verified: 2026-10-04
+last_verified: 2026-12-23

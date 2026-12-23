@@ -19,7 +19,7 @@ links:
 notes:
 - Run by the Association for Health Learning and Inference (AHLI); machine learning for health
 - Proceedings in PMLR (2026 -> vol. 333, 2025 -> vol. 287)
-- Held in the USA (Cambridge MA 2023, New York 2024, Berkeley 2025, Seattle 2026); the 2020 to 2022 editions were virtual
+- Held in the USA (Cambridge MA 2023, New York 2024, Berkeley 2025, Seattle 2026, Chicago 2027); the 2020 to 2022 editions were virtual
 - Three tracks (models and methods, applications and practice, impact and society); double-blind review with rebuttal
 - Reciprocal reviewing; one author per submission must review at least three papers
 - Not ranked in CORE ICORE2026
@@ -42,6 +42,19 @@ editions:
     label: Author rebuttal
   - kind: notification
     date: 2026-04-09
+- year: 2027
+  start: 2027-06-28
+  end: 2027-06-30
+  location: Chicago, USA
+  url: https://chil.ahli.cc/
+  deadlines:
+  - kind: submission
+    date: 2027-02-03
+  - kind: other
+    date: 2027-03-26
+    label: Author/reviewer discussion
+  - kind: notification
+    date: 2027-04-12
 sources:
 - https://chil.ahli.cc/
 - https://chil.ahli.cc/submit/call-for-papers/
@@ -51,5 +64,5 @@ sources:
 - https://proceedings.mlr.press/v209/
 - https://portal.core.edu.au/conf-ranks/?search=CHIL&by=all&source=ICORE2026
 unverified:
-- CHIL 2027 dates and location not yet announced
-last_verified: 2026-10-11
+- CHIL 2027 venue in Chicago not yet announced; the call states no deadline time or time zone
+last_verified: 2026-12-23

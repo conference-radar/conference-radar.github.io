@@ -53,8 +53,9 @@ sources:
 - https://portal.core.edu.au/conf-ranks/?search=PCSC&by=all&source=ICORE2026
 - https://portal.core.edu.au/conf-ranks/?search=Philippine&by=all&source=ICORE2026
 unverified:
-- PCSC 2027 host, dates and deadlines not announced on the 2026 site; https://csp.org.ph/ failed with ERR_CERT_COMMON_NAME_INVALID in Windows PC Chrome on 2026-12-20 (warning not bypassed)
+- "https://csp.org.ph/ could not be opened on 2026-12-23 (HTTP 502, connection to the server failed)"
+- PCSC 2027 host, dates and deadlines not announced on the 2026 site (checked 2026-12-23); https://csp.org.ph/ failed with ERR_CERT_COMMON_NAME_INVALID in Windows PC Chrome on 2026-12-20 (warning not bypassed)
 - Registration fees (not stated on the 2026 site)
 - Region judged from the national scope (all editions in the Philippines); earlier host cities not checked on official
   pages
-last_verified: 2026-10-04
+last_verified: 2026-12-23

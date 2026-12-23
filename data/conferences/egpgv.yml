@@ -17,11 +17,11 @@ typical:
   deadline_months: [1, 2]
   conference_months: [5, 6]
 links:
-  website: https://www.egpgv.org/
+  website: https://egpgv-symposium.github.io/2027/
   dblp: https://dblp.org/db/conf/egpgv/
 notes:
 - Eurographics symposium on parallel and large-scale graphics and visualization (GPU and cluster rendering, in situ visualization, out-of-core processing)
-- One-day event co-located with EuroVis (Leipzig 2023, Odense 2024, Luxembourg 2025, Nottingham 2026)
+- One-day event co-located with EuroVis (Leipzig 2023, Odense 2024, Luxembourg 2025, Nottingham 2026, Stuttgart 2027)
 - Papers are published in the Eurographics Proceedings Series and the Eurographics Digital Library
 - Full papers of 8 to 10 pages and short papers up to 4 pages in Eurographics format, plus one page of references
 - Submission through PCS as a EuroVis track; all deadlines AoE
@@ -47,7 +47,28 @@ editions:
     date: 2026-03-28
   - kind: camera_ready
     date: 2026-04-30
+- year: 2027
+  start: 2027-05-31
+  end: 2027-05-31
+  location: Stuttgart, Germany (co-located with EuroVis 2027)
+  url: https://egpgv-symposium.github.io/2027/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-02-19
+    tz: AoE
+    label: Paper (no separate abstract deadline)
+  - kind: notification
+    date: 2027-03-21
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-05-30
+    tz: AoE
 sources:
+- https://egpgv-symposium.github.io/2027/
+- https://egpgv-symposium.github.io/2027/cfp/
+- https://egpgv-symposium.github.io/2027/submission/
+- https://eurovis27.github.io/web/
 - https://www.egpgv.org/2026/
 - https://www.egpgv.org/2026/cfp/
 - https://www.egpgv.org/2026/submission/
@@ -58,7 +79,8 @@ sources:
 - https://portal.core.edu.au/conf-ranks/?search=EGPGV&by=all&source=ICORE2026
 - https://raw.githubusercontent.com/WenyanLiu/CCFrank4dblp/master/data/ccfRankUrl.js (CCF list mirror)
 unverified:
-- EGPGV 2027 not yet announced (no 2027 page on egpgv.org); expected to be co-located with EuroVis 2027
+- "https://www.egpgv.org/ could not be opened on 2026-12-23 (HTTP 503)"
+- The 2027 timeline gives the camera-ready date as 2027-05-30, one day before the symposium; it may still be corrected
 - CCF absence checked via the CCFrank4dblp mirror, not on ccf.org.cn directly
 - Original (pre-extension) 2026 deadlines and acceptance rate not stated
-last_verified: 2026-10-17
+last_verified: 2026-12-23

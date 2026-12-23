@@ -43,6 +43,20 @@ editions:
     label: GLOBECOM workshop call (workshop page says 2025-09-01)
   - kind: camera_ready
     date: 2025-10-01
+- year: 2026
+  label: 4th edition, with IEEE ICC 2026
+  start: 2026-05-28
+  end: 2026-05-28
+  location: Glasgow, UK (with IEEE ICC 2026)
+  url: https://icc2026.ieee-icc.org/workshop/ws18-4th-workshop-data-driven-and-ai-enabled-digital-twin-networks-and-applications.html
+  deadlines:
+  - kind: submission
+    date: 2026-01-31
+    label: Extended from 2026-01-18
+  - kind: notification
+    date: 2026-03-08
+  - kind: camera_ready
+    date: 2026-03-22
 - year: 2027
   label: 6th edition, with IEEE ICC 2027
   start: 2027-05-30
@@ -57,6 +71,9 @@ editions:
   - kind: camera_ready
     date: 2027-03-21
 sources:
+- https://icc2026.ieee-icc.org/workshop/ws18-4th-workshop-data-driven-and-ai-enabled-digital-twin-networks-and-applications.html
+- https://icc2026.ieee-icc.org/program/workshops-0.html
+- https://icc2026.ieee-icc.org/program/workshops.html
 - https://icc2027.ieee-icc.org/events/ws-21-6th-workshop-data-driven-and-ai-enabled-digital-twin-networks-and-applications
 - https://icc2027.ieee-icc.org/authors/call-workshop-papers
 - https://icc2027.ieee-icc.org/
@@ -68,9 +85,8 @@ sources:
 unverified:
 - Venues of the 1st and 2nd editions not checked (ICC sites were unreachable); the workshop site
   globecom25-twinnetapp.bcrg.uk was behind a bot check (still on 2026-10-31)
-- Where the 4th and 5th editions were held is not confirmed (a mailing-list call mentions a 4th edition with IEEE ICC 2026
-  in Glasgow; the ICC 2026 site and icc26-twinnetapp.bcrg.uk could not be reached on 2026-11-07)
+- Where the 5th edition was held is not confirmed
 - The ICC 2027 workshop page shows 30 May 2027, 9:00 to 10:00 for every workshop, so the exact workshop day may change
   (ICC 2027 runs 30 May to 3 June 2027)
 - Deadline time zone not stated
-last_verified: 2026-12-19
+last_verified: 2026-12-23

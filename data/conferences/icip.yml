@@ -20,7 +20,7 @@ typical:
   deadline_months: [1, 2]
   conference_months: [9, 10]
 links:
-  website: https://2026.ieeeicip.org/
+  website: https://2027.ieeeicip.org/
   dblp: https://dblp.org/db/conf/icip/
 notes:
 - Flagship image processing conference of the IEEE Signal Processing Society, held annually since 1994
@@ -30,7 +30,7 @@ notes:
   workshops, grand challenges, and presentations of recent SPS journal papers
 - One-page work-in-progress abstracts appear only in the proceedings distributed to participants
 - Strict no-show policy; one full author registration covers up to four papers
-- Main paper deadline was extended by two weeks in both 2025 and 2026
+- Main paper deadline was extended by two weeks in both 2025 and 2026; the 2027 deadline is 2027-03-31 for a late November conference
 - ICIP 2027 in Singapore is co-located with IEEE CAI 2027 and IEEE ASLI 2027
 editions:
 - year: 2025
@@ -76,7 +76,53 @@ editions:
   end: 2027-12-03
   location: Singapore
   url: https://2027.ieeeicip.org/
-  deadlines: []
+  deadlines:
+  - kind: other
+    date: 2027-02-24
+    time: "23:59"
+    tz: AoE
+    label: Special session, tutorial, short course and grand challenge proposals
+  - kind: submission
+    date: 2027-03-31
+    time: "23:59"
+    tz: AoE
+    label: Regular and special session papers, and Open Journal of Signal Processing track
+  - kind: other
+    date: 2027-04-14
+    time: "23:59"
+    tz: AoE
+    label: Satellite workshop proposals
+  - kind: other
+    date: 2027-07-07
+    time: "23:59"
+    tz: AoE
+    label: Author rebuttal (reviews available 2027-06-25)
+  - kind: notification
+    date: 2027-08-06
+    label: Regular and journal track papers
+  - kind: submission
+    date: 2027-08-11
+    time: "23:59"
+    tz: AoE
+    label: Satellite workshop and grand challenge papers
+  - kind: camera_ready
+    date: 2027-08-11
+    time: "23:59"
+    tz: AoE
+    label: Regular papers
+  - kind: other
+    date: 2027-08-25
+    time: "23:59"
+    tz: AoE
+    label: Regular and journal paper registration
+  - kind: notification
+    date: 2027-08-27
+    label: Satellite workshop papers
+  - kind: camera_ready
+    date: 2027-09-15
+    time: "23:59"
+    tz: AoE
+    label: Satellite workshop and grand challenge papers
 sources:
 - https://2026.ieeeicip.org/
 - https://2026.ieeeicip.org/call-for-papers/
@@ -86,10 +132,11 @@ sources:
 - https://2025.ieeeicip.org/
 - https://2025.ieeeicip.org/important-dates/
 - https://2027.ieeeicip.org/
+- https://2027.ieeeicip.org/important-dates/
+- https://2027.ieeeicip.org/call-for-papers/
 - https://portal.core.edu.au/conf-ranks/?search=ICIP&by=all&source=ICORE2026&sort=atitle&page=1
 - https://github.com/ccfddl/ccf-deadlines (CCF 2026 list mirror)
 unverified:
-- ICIP 2027 deadlines (call for papers not published yet)
 - Acceptance rate not published on the official sites
 - CCF rank checked via the ccfddl mirror, not on ccf.org.cn directly (the page is behind a captcha)
-last_verified: 2026-10-04
+last_verified: 2026-12-23

@@ -14,15 +14,15 @@ archival: true
 indexing: [Scopus]
 typical:
   deadline_months: [1, 2, 3]
-  conference_months: [4]
+  conference_months: [4, 5]
 links:
-  website: http://ict2025montenegro.ucg.ac.me/
+  website: https://ict2026thessaloniki.org/
 notes:
 - Established in 1991; founded by Hamid Aghvami (King's College London) and Farokh Marvasti; each edition has its own
-  local organizer (University of Montenegro in 2025)
+  local organizer (University of Montenegro in 2025, Greek organizers in 2026)
 - IEEE ComSoc technical sponsorship; papers published in IEEE Xplore and indexed in Scopus
 - Covers PHY, networking/MAC, AI for communications, and experiments/applications tracks
-- Rotates worldwide (Hanoi 2019, Bali 2020, London 2021, Toba 2023, Amman 2024, Budva 2025)
+- Rotates worldwide (Hanoi 2019, Bali 2020, London 2021, Toba 2023, Amman 2024, Budva 2025, Thessaloniki 2026)
 - Submission deadlines are extended several times; the 2025 CFP lists a chain of crossed out deadlines
 - Not listed in CORE ICORE2026
 editions:
@@ -37,13 +37,36 @@ editions:
   - kind: camera_ready
     date: 2025-04-07
     label: Extended from 2025-04-03
+- year: 2026
+  start: 2026-05-20
+  end: 2026-05-22
+  location: Thessaloniki, Greece
+  url: https://ict2026thessaloniki.org/
+  deadlines:
+  - kind: submission
+    date: 2026-04-01
+    label: Main track, long and short papers (extended)
+  - kind: submission
+    date: 2026-04-05
+    label: Workshop and special session papers, demos, posters, PhD symposium (extended)
+  - kind: notification
+    date: 2026-04-21
+    label: Postponed
+  - kind: camera_ready
+    date: 2026-04-30
+    label: Extended
 sources:
+- https://ict2026thessaloniki.org/
+- https://ict2026thessaloniki.org/about/
+- https://ict2026thessaloniki.org/call-for-papers/
 - http://ict2025montenegro.ucg.ac.me/
 - http://ict2025montenegro.ucg.ac.me/call%20for%20papers%20ICT%202025%20v1.6.pdf
 - https://portal.core.edu.au/conf-ranks/?search=ICT&by=all&source=ICORE2026
 unverified:
+- "http://ict2025montenegro.ucg.ac.me/ could not be opened on 2026-12-23 (HTTP 503)"
 - ICT 2025 dates differ between the website (28 to 29 April 2025, two conference days) and the CFP PDF (28 to 30 April
   2025); the website dates are used
 - Final ICT 2025 submission deadline (the CFP shows a chain of crossed out dates and the site only says CLOSED)
-- No ICT 2026 or 2027 edition found on an official page as of 2026-12-18 (the ICT 2025 site loads but mentions no later edition)
-last_verified: 2026-12-18
+- Original (pre-extension) ICT 2026 submission deadline not stated on the home page
+- No ICT 2027 edition found as of 2026-12-23
+last_verified: 2026-12-23

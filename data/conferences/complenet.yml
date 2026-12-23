@@ -7,22 +7,22 @@ areas: [data, ai]
 region: worldwide
 language: english
 frequency: annual
-organizer: CompleNet organizing committee (2026 hosted by BIFI, GOTHAM lab and IUMA, University of Zaragoza)
+organizer: CompleNet organizing committee (2027 hosted by the University of Rochester)
 organizer_country: [international]
 proceedings: Springer Proceedings in Complexity
 archival: true
-fee: 600 EUR per paper, 380 EUR per abstract presenter (2026, before March 1; 100 EUR more after)
+fee: 750 USD per paper, 450 USD per abstract author (2027, through January 10; 100 USD more after)
 typical:
-  deadline_months: [11]
-  conference_months: [5]
+  deadline_months: [10, 11]
+  conference_months: [3, 5]
 links:
-  website: https://complenet.weeblysite.com/
+  website: https://complenet.github.io/
 notes:
-- Network science conference held since 2009 (17th edition in 2026); single plenary track, no parallel sessions
-- Accepts full papers (up to 12 pages, short papers up to 8, Springer format) and 1 to 2 page extended abstracts
+- Network science conference held since 2009 (18th edition in 2027); single plenary track, no parallel sessions
+- Accepts full papers (up to 12 pages, short papers up to 8, Springer format) and 1 to 2 page extended abstracts (not published in the proceedings)
 - Accepted papers go to the proceedings in Springer's Complexity series (Springer Proceedings in Complexity)
-- Each paper needs its own paid registration; student attendee rate (200 EUR) is for non-authors only
-- Host city changes every year (Aveiro 2023, Exeter 2024, Fortaleza 2025, Zaragoza 2026; online 2020 to 2022)
+- Each paper needs its own paid registration; student attendee rate (250 USD in 2027) is for non-authors only
+- Host city changes every year (Aveiro 2023, Exeter 2024, Fortaleza 2025, Zaragoza 2026, Rochester 2027; online 2020 to 2022)
 - Not the same venue as Complex Networks (CNA, International Conference on Complex Networks and their Applications)
 - Not listed in ICORE2026
 editions:
@@ -43,7 +43,29 @@ editions:
   - kind: camera_ready
     date: 2026-02-20
     label: Papers (hard deadline, with registration)
+- year: 2027
+  start: 2027-03-09
+  end: 2027-03-12
+  location: University of Rochester, Rochester, NY, USA
+  url: https://complenet.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-10-17
+    tz: AoE
+    label: Papers and extended abstracts
+  - kind: notification
+    date: 2026-11-20
+  - kind: camera_ready
+    date: 2027-01-10
+    label: Papers (hard deadline)
+  - kind: other
+    date: 2027-01-10
+    label: Early registration ends
 sources:
+- https://complenet.github.io/
+- https://complenet.github.io/cfp.html
+- https://complenet.github.io/camera-ready.html
+- https://complenet.github.io/registration.html
 - https://complenet.weeblysite.com/
 - https://complenet.weeblysite.com/call-for-contributions
 - https://complenet.weeblysite.com/camera-ready
@@ -51,8 +73,6 @@ sources:
 - https://complenet.weeblysite.com/past-editions
 - https://portal.core.edu.au/conf-ranks/?search=CompleNet&by=all&source=ICORE2026
 unverified:
-- CompleNet 2027 not announced on the official site as of 2026-12-18 (home page still shows CompleNet 2026)
-- Deadline time zone not stated
-- Whether extended abstracts are published anywhere is not stated on the call for contributions
+- Time zone of the 2026 deadlines not stated
 - CCF 2026 list could not be opened (captcha); CompleNet is not known to be listed
-last_verified: 2026-12-18
+last_verified: 2026-12-23

@@ -25,7 +25,8 @@ notes:
 - Main conference on computational complexity theory; started in 1986 as Structure in Complexity Theory
 - Run by the Computational Complexity Foundation since 2015; formerly the IEEE Conference on Computational Complexity
 - Proceedings in the open-access LIPIcs series (CCC 2026 is LIPIcs volume 383)
-- Lightweight double-blind review; single column, at least 11 point, first 10 pages must carry the main ideas, no page limit
+- Single column, at least 11 point, first 10 pages must carry the main ideas, no page limit
+- "New for 2027: submissions are not anonymous and are posted publicly, at most 3 papers per author, a 25 to 30 minute talk video is due within 1 week of the deadline, and an AI usage statement is required"
 - Single track over about four days; held in North America or Europe (Philadelphia 2022, Warwick 2023, Ann Arbor 2024, Toronto 2025, Lisbon 2026, Seattle 2027)
 - Not to be confused with the Chinese Control Conference (id ccc) or the Chaos Communication Congress
 - CORE A (ICORE2026, listed as IEEE Conference on Computational Complexity); CCF B
@@ -46,8 +47,18 @@ editions:
   start: 2027-07-19
   end: 2027-07-22
   location: Seattle, WA, USA (University of Washington)
-  url: https://computationalcomplexity.org/
+  url: https://computationalcomplexity.org/Archive/2027/cfp.html
+  deadlines:
+  - kind: submission
+    date: 2027-02-05
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-04-30
+  - kind: camera_ready
+    date: 2027-05-30
 sources:
+- https://computationalcomplexity.org/Archive/2027/cfp.html
 - https://computationalcomplexity.org/
 - https://computationalcomplexity.org/conferences.html
 - https://computationalcomplexity.org/general.html
@@ -57,8 +68,7 @@ sources:
 - https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-383
 - https://portal.core.edu.au/conf-ranks/?search=CCC&by=all&source=ICORE2026
 - https://raw.githubusercontent.com/WenyanLiu/CCFrank4dblp/master/data/ccfRankUrl.js (CCF list mirror)
-last_verified: 2026-10-17
+last_verified: 2026-12-23
 unverified:
-- CCC 2027 call for papers not yet published; deadlines unknown
 - CCC 2026 camera-ready due "end of May 2026" with no exact date
 - CCF rank checked via the CCFrank4dblp mirror of the CCF list, not on ccf.org.cn directly

@@ -39,8 +39,23 @@ editions:
   - kind: other
     date: 2026-09-01
     label: GRSL special stream submission close
+- year: 2027
+  start: 2027-04-29
+  end: 2027-04-30
+  location: Moscone Center, San Francisco, USA (co-located with ICLR 2027)
+  url: https://ml-for-rs.github.io/iclr2027/
+  deadlines:
+  - kind: submission
+    date: 2027-02-01
+    tz: AoE
+  - kind: notification
+    date: 2027-02-26
+  - kind: camera_ready
+    date: 2027-04-09
+    tz: AoE
 sources:
 - https://ml-for-rs.github.io/
+- https://ml-for-rs.github.io/iclr2027/
 - https://ml-for-rs.github.io/iclr2026/
 - https://ml-for-rs.github.io/iclr2025/
 - https://ml-for-rs.github.io/iclr2024/
@@ -48,5 +63,6 @@ sources:
 - https://openreview.net/group?id=ICLR.cc/2026/Workshop/ML4RS_Main_Track
 - https://portal.core.edu.au/conf-ranks/?search=ML4RS&by=all&source=ICORE2026
 unverified:
-- A 2027 edition (ICLR 2027 workshop) not yet announced
-last_verified: 2026-10-31
+- The 2027 workshop is one day, April 29 or 30, 2027; the exact day is to be announced by ICLR
+- The full 2027 call for papers and submission links are not yet posted as of 2026-12-23
+last_verified: 2026-12-23

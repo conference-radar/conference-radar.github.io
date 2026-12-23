@@ -18,21 +18,22 @@ typical:
 links:
   website: https://apdcm.iss-j.org/
 notes:
-- One-day workshop co-located with IEEE IPDPS every year since 1999 (28th edition in 2026)
+- One-day workshop co-located with IEEE IPDPS every year since 1999 (29th edition in 2027)
 - Papers appear in the IPDPS workshop proceedings in IEEE Xplore and the IEEE CSDL
 - 'Topics: models of parallel and distributed computing (GPU, FPGA, quantum, cloud, BSP/LogP), parallel algorithms,
   and practical aspects such as MPI, multi-core and performance analysis'
-- Regular papers up to 10 pages, short papers up to 4 pages; abstract registration on EasyChair is mandatory
+- Regular papers up to 10 pages, short papers up to 4 pages; abstract registration is mandatory (via Linklings in 2027)
+- Double-blind review in 2027
 - Extended versions of selected papers invited to the International Journal of Networking and Computing (IJNC)
 - Best and outstanding paper awards each year; strong participation from Japanese universities
-- Location follows IPDPS (mostly USA, sometimes Europe; Milan 2025, New Orleans 2026)
+- Location follows IPDPS (mostly USA, sometimes Europe; Milan 2025, New Orleans 2026, Seattle 2027)
 editions:
 - year: 2026
   label: 28th APDCM
   start: 2026-05-25
   end: 2026-05-25
   location: New Orleans, USA
-  url: https://apdcm.iss-j.org/doku.php?id=apdcm2026
+  url: https://apdcm.iss-j.org/apdcm2026.html
   deadlines:
   - kind: abstract
     date: 2026-02-06
@@ -50,14 +51,36 @@ editions:
   - kind: camera_ready
     date: 2026-03-13
     label: Moved from March 6
+- year: 2027
+  label: 29th APDCM
+  start: 2027-06-01
+  end: 2027-06-01
+  location: Seattle, USA
+  url: https://apdcm.iss-j.org/apdcm2027.html
+  deadlines:
+  - kind: abstract
+    date: 2027-01-20
+    time: "23:59"
+    tz: UTC
+  - kind: submission
+    date: 2027-01-25
+    time: "23:59"
+    tz: UTC
+  - kind: notification
+    date: 2027-02-21
+  - kind: camera_ready
+    date: 2027-03-06
+    time: "23:59"
+    tz: UTC
 sources:
-- https://apdcm.iss-j.org/doku.php?id=apdcm2026
-- https://apdcm.iss-j.org/doku.php?id=history
+- https://apdcm.iss-j.org/apdcm2027.html
+- https://apdcm.iss-j.org/apdcm2026.html
+- https://apdcm.iss-j.org/history.html
+- https://www.ipdps.org/ipdps2027/2027-workshops.html
 - https://www.ipdps.org/ipdps2027/2027-call-for-workshops.html
 - https://www.ipdps.org/ipdps2027/2027-call-for-papers.html
 - https://portal.core.edu.au/conf-ranks/?search=APDCM&by=all&source=ICORE2026
-last_verified: 2026-10-17
+last_verified: 2026-12-23
 unverified:
-- APDCM 2027 page not created yet; IPDPS 2027 is June 1 to 5, 2027 in Seattle but the workshop day is not announced
 - Not listed on the CORE portal (ICORE2026) and not on the CCF 2026 list
 - Acceptance rate not published

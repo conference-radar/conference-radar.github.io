@@ -55,14 +55,20 @@ editions:
   status: confirmed
   deadlines:
   - kind: other
-    date: 2026-11-15
-    label: Special track proposals
+    date: 2026-11-20
+    time: "23:59"
+    tz: AoE
+    label: Special track proposals (extended from 2026-11-15)
   - kind: submission
     date: 2027-01-20
+    time: "23:59"
+    tz: AoE
   - kind: notification
     date: 2027-03-05
   - kind: camera_ready
     date: 2027-03-15
+    time: "23:59"
+    tz: AoE
 sources:
 - https://cbms-conference.org/
 - https://2026.cbms-conference.org/
@@ -74,6 +80,6 @@ sources:
 - https://2025.cbms-conference.org/
 - https://api.crossref.org/works?query.bibliographic=IEEE+International+Symposium+on+Computer-Based+Medical+Systems+CBMS&filter=type:proceedings
 - https://portal.core.edu.au/conf-ranks/?search=CBMS&by=all&source=ICORE2026&sort=atitle&page=1
-last_verified: 2026-10-17
+last_verified: 2026-12-23
 unverified:
-- 2027 submission formats and fees are not yet published
+- 2027 fees not checked
