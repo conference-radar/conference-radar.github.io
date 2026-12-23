@@ -1,0 +1,73 @@
+id: edmml
+name: EDMML
+full_name: ICDM Workshop on Evolutionary Data Mining and Machine Learning
+type: workshop
+tier: minor
+areas: [data, ai]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Ying Bi (Zhengzhou University) and Bing Xue (Victoria University of Wellington); co-located with IEEE ICDM
+organizer_country: [china, new-zealand]
+proceedings: IEEE Computer Society Press (ICDM workshop proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [8, 9]
+  conference_months: [11, 12]
+links:
+  website: https://yingbi92.github.io/EDMML_workshop/
+notes:
+- Workshop on evolutionary computation for data mining and machine learning, held with IEEE ICDM
+- First held with ICDM 2021, second edition with ICDM 2022; not on the ICDM 2025 workshop list
+- Papers up to 8 pages plus 2 extra pages, submitted via the ICDM CyberChair system
+- Accepted papers appear in the ICDM workshop (ICDMW) proceedings
+- Small program in 2026 with one invited talk and five papers
+- Not listed in ICORE2026
+editions:
+- year: 2022
+  label: 2nd edition, with IEEE ICDM 2022
+  start: 2022-11-28
+  end: 2022-11-28
+  location: Orlando, FL, USA
+  url: https://yingbi92.github.io/EDMML_2022/
+  deadlines:
+  - kind: submission
+    date: 2022-09-02
+    time: "23:59"
+    tz: PST
+  - kind: notification
+    date: 2022-09-23
+  - kind: camera_ready
+    date: 2022-10-15
+- year: 2026
+  label: With IEEE ICDM 2026
+  start: 2026-11-12
+  end: 2026-11-12
+  location: Shenyang, China
+  url: https://yingbi92.github.io/EDMML_workshop/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-08-20
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-09-18
+  - kind: camera_ready
+    date: 2026-10-05
+sources:
+- https://yingbi92.github.io/EDMML_workshop/
+- https://yingbi92.github.io/EDMML_2022/
+- https://yingbi92.github.io/homepage/2021/icdm_edmml.html
+- http://icdm2026.neu.edu.cn/Workshops/list.htm
+- http://icdm2026.neu.edu.cn/ImportantDates/list.htm
+- https://www3.cs.stonybrook.edu/~icdm2025/workshops.html
+- https://portal.core.edu.au/conf-ranks/?search=EDMML&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Details of the 2023 edition (its website is offline) and whether a 2024 edition took place
+- The 2022 page gives both November 28 (important dates) and November 30 (page header) as the workshop date
+- The 2026 notification date is 2026-09-18 on the workshop page and 2026-09-20 on the ICDM dates page
+- No next edition announced

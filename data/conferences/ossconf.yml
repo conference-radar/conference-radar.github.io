@@ -1,0 +1,68 @@
+id: ossconf
+name: OSSConf
+full_name: Open-Source Software in Education, Research & Development, and IT Systems
+name_local: Otvorený softvér vo vzdelávaní, výskume a IT riešeniach
+type: conference
+tier: minor
+areas: [software, general]
+region: europe
+language: mixed
+frequency: annual
+organizer: Faculty of Management Science and Informatics, University of Žilina, with SOIT, Geocommunity and the Czech Statistical Society
+organizer_country: [europe]
+proceedings: University of Žilina proceedings with ISBN, free on the conference website
+archival: true
+fee: Free of charge (2027)
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6]
+  conference_months: [6, 7]
+links:
+  website: https://ossconf.fri.uniza.sk/
+notes:
+- Informal on-site conference on open-source software and open technologies in science, education and IT, held at the University of Žilina
+- Reviewed papers are assessed by two independent reviewers and published in full; non-reviewed talks are published as abstracts only
+- Printed proceedings take papers of 8 to 10 pages, the online volume up to about 24 pages; LaTeX only
+- Papers in Slovak, Czech or English, and Polish is also accepted
+- Sections for 2027 include R and data science, AI in education, cybersecurity and open hardware, open GIS, and TeX
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 14th edition
+  start: 2026-07-01
+  end: 2026-07-03
+  location: Žilina, Slovakia
+  url: https://ossconf.fri.uniza.sk/wp-content/uploads/2026/06/pozvanka2026EN.pdf
+  deadlines:
+  - kind: submission
+    date: 2026-06-10
+    label: Reviewed papers
+  - kind: other
+    date: 2026-06-20
+    label: Abstracts of non-reviewed talks
+- year: 2027
+  label: 15th edition
+  start: 2027-06-30
+  end: 2027-07-02
+  location: Žilina, Slovakia
+  url: https://ossconf.fri.uniza.sk/
+  deadlines:
+  - kind: submission
+    date: 2027-06-10
+    label: Reviewed papers (printed proceedings)
+  - kind: other
+    date: 2027-06-20
+    label: Abstracts of non-reviewed talks
+sources:
+- https://ossconf.fri.uniza.sk/
+- https://ossconf.fri.uniza.sk/2027-authors/
+- https://ossconf.fri.uniza.sk/2027-details/
+- https://ossconf.fri.uniza.sk/2027-proceedings/
+- https://ossconf.fri.uniza.sk/wp-content/uploads/2026/06/pozvanka2026EN.pdf
+- https://frcatel.fri.uniza.sk/ossconf/zborniky/zbornik2026.pdf
+- https://portal.core.edu.au/conf-ranks/?search=OSSConf&by=all&source=ICORE2026
+unverified:
+- Deadline times and time zones not stated
+- Indexing of the proceedings not stated
+last_verified: 2026-12-23

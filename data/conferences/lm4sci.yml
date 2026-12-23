@@ -1,0 +1,71 @@
+id: lm4sci
+name: LM4Sci
+full_name: Workshop on Language Models for Scientific Discovery
+type: workshop
+tier: minor
+areas: [nlp, ai]
+region: north-america
+language: english
+frequency: annual
+organizer: Workshop organizers from Stanford, MIT, Ohio State, Georgia Tech, University of Washington and University of Pennsylvania; held with COLM
+organizer_country: [usa]
+proceedings: None (non-archival)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6]
+  conference_months: [10]
+links:
+  website: https://lm4sci.github.io/
+notes:
+- Workshop on LLMs and AI agents that support or automate scientific research
+- Held with COLM (Montreal 2025, San Francisco 2026)
+- Non-archival; accepted papers can be made available on the workshop website
+- Double-blind review on OpenReview with at least three reviewers per paper
+- Papers up to 8 pages of main content in the COLM template; position papers are welcome
+- The 2025 edition was titled LLM for Scientific Discovery (Reasoning, Assistance, and Collaboration)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: With COLM 2025
+  start: 2025-10-10
+  end: 2025-10-10
+  location: Montreal, Canada
+  url: https://lm4sci.github.io/docs/2025
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-06-30
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2025-06-23
+  - kind: notification
+    date: 2025-07-24
+    tz: AoE
+- year: 2026
+  label: With COLM 2026
+  start: 2026-10-09
+  end: 2026-10-09
+  location: San Francisco, USA
+  url: https://lm4sci.github.io/docs/2026
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-06-28
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-07-24
+    tz: AoE
+sources:
+- https://lm4sci.github.io/
+- https://lm4sci.github.io/docs/2026/call-for-papers
+- https://lm4sci.github.io/docs/2026/organizers
+- https://lm4sci.github.io/docs/2025
+- https://lm4sci.github.io/docs/2025/call-for-papers
+- https://portal.core.edu.au/conf-ranks/?search=LM4Sci&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2026 camera-ready date is still shown as TBD on the site
+- 2027 edition not announced yet

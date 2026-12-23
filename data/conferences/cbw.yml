@@ -1,0 +1,51 @@
+id: cbw
+name: CBW
+full_name: "Workshop on Context Beyond the Window: Persistent Knowledge in Language Models"
+type: workshop
+tier: minor
+areas: [nlp, ai]
+region: north-america
+language: english
+organizer: Mila (Quebec AI Institute) researchers with MIT, Princeton and industry co-organizers; co-located with COLM
+organizer_country: [canada, usa]
+proceedings: None (non-archival; accepted papers on OpenReview)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6]
+  conference_months: [10]
+links:
+  website: https://context-beyond-window.github.io/
+notes:
+- Workshop on how language models compress, accumulate and internalize knowledge beyond the context window
+- Topics include context compression, long-context models, retrieval, agent memory, continual learning and test-time training
+- Held with COLM 2026 in San Francisco; no other edition is listed on the site
+- All submissions are non-archival, and concurrent submission to other venues is allowed
+- Short papers up to 4 pages and long papers up to 8 pages, excluding references and appendices
+- Double-blind review on OpenReview with at least two reviews per paper
+editions:
+- year: 2026
+  label: with COLM 2026
+  start: 2026-10-09
+  end: 2026-10-09
+  location: San Francisco, USA (Hilton Union Square, co-located with COLM 2026)
+  url: https://context-beyond-window.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-06-23
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-07-24
+  - kind: camera_ready
+    date: 2026-08-30
+    time: "23:59"
+    tz: AoE
+sources:
+- https://context-beyond-window.github.io/
+- https://openreview.net/group?id=colmweb.org/COLM/2026/Workshop/CBW
+- https://portal.core.edu.au/conf-ranks/?search=CBW&by=all&source=ICORE2026
+unverified:
+- Whether a further edition is planned, and with which host conference
+last_verified: 2026-12-23

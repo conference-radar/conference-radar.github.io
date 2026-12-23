@@ -1,0 +1,67 @@
+id: icras
+name: ICRAS
+full_name: International Conference on Robotics and Automation Sciences
+type: conference
+tier: minor
+areas: [ai, vision, general]
+region: asia-pacific
+language: english
+frequency: annual
+organizer: IEEE and China University of Geosciences (Wuhan) for 2021 to 2023; 2027 general chairs from Wuhan Polytechnic University and Nagoya Institute of Technology
+organizer_country: [china]
+proceedings: Conference proceedings (2017 to 2026 in IEEE Xplore; 2027 publisher not named)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [6]
+links:
+  website: https://www.icras.org/
+notes:
+- Started in Hong Kong in 2017, then mostly linked to China University of Geosciences in Wuhan
+- Held in Japan since 2024 (Tokyo, Osaka, Kyoto, and Nagoya in 2027)
+- The site links the proceedings of every edition from 2017 to 2026 in IEEE Xplore; for 2027 it only says ICRAS 2027 Conference Proceedings
+- Papers of 4 to 8 pages; abstract-only presentation is also possible
+- Covers intelligent control and learning, robotic systems, perception and sensing
+- Much smaller than and unrelated to IEEE ICRA
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 10th ICRAS
+  start: 2026-06-12
+  end: 2026-06-14
+  location: Kyoto, Japan
+  url: https://www.icras.org/icras26.html
+  status: confirmed
+- year: 2027
+  label: 11th ICRAS
+  start: 2027-06-04
+  end: 2027-06-06
+  location: Nagoya, Japan
+  url: https://www.icras.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-20
+    label: Full paper or abstract
+  - kind: other
+    date: 2027-02-20
+    label: Registration
+  - kind: camera_ready
+    date: 2027-03-10
+sources:
+- https://www.icras.org/
+- https://www.icras.org/sub.html
+- https://www.icras.org/committee.html
+- https://www.icras.org/icras26.html
+- https://www.icras.org/icras25.html
+- https://www.icras.org/icras24.html
+- https://www.icras.org/icras23.html
+- https://www.icras.org/news.html
+- https://portal.core.edu.au/conf-ranks/?search=ICRAS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Organizer of the 2027 edition not stated in text
+- Publisher of the 2027 proceedings not named
+- Deadline time and time zone not stated

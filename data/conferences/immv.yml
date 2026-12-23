@@ -1,0 +1,53 @@
+id: immv
+name: IMSC (IMMV)
+full_name: International Scientific and Practical Conference Integrated Models and Soft Computing in Artificial Intelligence
+name_local: Интегрированные модели и мягкие вычисления в искусственном интеллекте (ИММВ)
+type: conference
+tier: domestic
+areas: [ai]
+region: europe
+language: mixed
+frequency: irregular
+organizer: Russian Association for Artificial Intelligence (RAAI), with the Russian Association for Fuzzy Systems and Soft Computing and the Federal Research Center "Computer Science and Control" of the Russian Academy of Sciences
+organizer_country: [other]
+proceedings: IMMV conference proceedings, indexed in RINC
+archival: true
+indexing: [RINC]
+rank:
+  core: Unranked
+fee: 5000 RUB on site, 4000 RUB remote per talk (2026); 1000 RUB less for RAAI members
+typical:
+  deadline_months: [4]
+  conference_months: [5]
+links:
+  website: https://imsc2026.raai.org/
+notes:
+- Traditionally held in Kolomna, near Moscow
+- An earlier edition was held on May 14 to 17, 2024
+- Topics are hybrid intelligent systems, fuzzy logic, soft computing, neural networks, multi-agent systems, cognitive models and robotics
+- Papers are reviewed and selected by the program committee
+- Authors from Russian organizations submit in Russian; foreign authors can use Russian or English
+- The program committee recommends the best papers to Russian journals
+editions:
+- year: 2026
+  label: 13th edition
+  start: 2026-05-12
+  end: 2026-05-15
+  location: Kolomna, Russia (hybrid)
+  url: https://imsc2026.raai.org/
+  deadlines:
+  - kind: submission
+    date: 2026-04-10
+    label: Extended from March 30
+  - kind: notification
+    date: 2026-04-20
+  - kind: camera_ready
+    date: 2026-04-27
+sources:
+- https://imsc2026.raai.org/
+- https://raai.org/conference/55
+- https://raai.org/all_conferences
+- https://portal.core.edu.au/conf-ranks/?search=IMSC&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- How often it is held, and the date of the next edition

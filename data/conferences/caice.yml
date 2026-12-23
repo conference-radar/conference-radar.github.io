@@ -1,0 +1,66 @@
+id: caice
+name: CAICE
+full_name: International Conference on Computer, Artificial Intelligence and Control Engineering
+type: conference
+tier: minor
+areas: [ai, general]
+region: china
+language: english
+frequency: annual
+organizer: Xidian University (2026 and 2027 host), with AEIC (AiScholar, ais.cn) conference service
+organizer_country: [china]
+proceedings: IEEE Xplore
+archival: true
+indexing: [EI, Scopus]
+rank:
+  core: Unranked
+fee: 630 USD or 3800 CNY per 4-page paper (2027, regular); 60 USD per extra page; attendee without paper 225 USD
+typical:
+  deadline_months: [1]
+  conference_months: [1]
+links:
+  website: https://www.ic-caice.net/
+notes:
+- Held in China with a host university each year (Hefei 2025 with Anhui University, Hangzhou 2026 and Guangzhou 2027 with Xidian University)
+- Run with a commercial conference service (AEIC/AiScholar)
+- Accepted papers are published in IEEE conference proceedings and submitted to IEEE Xplore, EI Compendex and Scopus
+- The organizer's page links the ACM Digital Library for an earlier edition's papers, so the publisher has changed between years
+- Papers are reviewed by two or three committee reviewers; the organizer promises a decision about 5 to 7 working days after submission
+- The submission deadline is only two weeks before the conference
+- Abstract-only presentation is also offered (270 USD in 2027)
+- Not listed in CORE ICORE2026
+editions:
+- year: 2026
+  label: 5th edition
+  start: 2026-01-23
+  end: 2026-01-25
+  location: Hangzhou, China
+  url: https://www.ic-caice.net/History
+- year: 2027
+  label: 6th edition
+  start: 2027-01-15
+  end: 2027-01-17
+  location: Guangzhou, China
+  url: https://www.ic-caice.net/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-01
+    time: "23:59"
+    tz: UTC+8
+    label: Full papers
+  - kind: camera_ready
+    date: 2027-01-10
+    label: Final papers
+  - kind: other
+    date: 2027-01-14
+    label: Registration due
+sources:
+- https://www.ic-caice.net/
+- https://www.ic-caice.net/History
+- https://www.ic-caice.net/registration
+- https://www.keoaeic.org/meeting/VBVIAV.html
+- https://portal.core.edu.au/conf-ranks/?search=CAICE&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The organizer states the deadline as 24:00 on January 1 without a time zone; China time (UTC+8) is assumed

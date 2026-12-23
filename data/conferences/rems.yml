@@ -1,0 +1,74 @@
+id: rems
+name: REMS
+full_name: International Workshop on Reliable and Efficient Multi-agent Services
+type: workshop
+tier: minor
+areas: [ai, systems, software]
+region: worldwide
+language: english
+organizer: Workshop chairs from Zhejiang University, Harbin Institute of Technology and Hubei University (with IEEE ICWS / IEEE SERVICES)
+organizer_country: [china]
+proceedings: Springer LNCS (2025, ICSOC workshops); IEEE SERVICES workshop proceedings (2026, expected)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5, 9]
+  conference_months: [7, 12]
+links:
+  website: https://supperannoy.github.io/rems2026/
+notes:
+- Workshop on multi-agent systems in service computing, such as agent orchestration, Agent-as-a-Service, trust and runtime efficiency
+- "The host conference changes: the 1st edition was with ICSOC 2025 in Shenzhen, the 2nd with IEEE ICWS / IEEE SERVICES 2026"
+- 2025 papers appeared in the ICSOC 2025 Workshops volume (Springer LNCS 16441, revised selected papers)
+- Accepted and presented 2026 papers are expected in the official workshop proceedings of IEEE SERVICES, subject to the congress publication policy
+- At least three reviewers per paper; not double-blind
+- Small workshop, 5 papers and one keynote in the 2026 program
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st edition, with ICSOC 2025
+  start: 2025-12-01
+  end: 2025-12-01
+  location: Shenzhen, China (with ICSOC 2025)
+  url: https://supperannoy.github.io/rems/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-09-30
+    tz: AoE
+  - kind: notification
+    date: 2025-10-24
+    tz: AoE
+  - kind: camera_ready
+    date: 2025-11-07
+    tz: AoE
+- year: 2026
+  label: 2nd edition, with IEEE SERVICES 2026
+  start: 2026-07-13
+  end: 2026-07-13
+  location: Sydney, Australia (co-located with IEEE SERVICES 2026)
+  url: https://supperannoy.github.io/rems2026/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-05-24
+    tz: AoE
+  - kind: notification
+    date: 2026-06-07
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-06-14
+    tz: AoE
+    label: Camera-ready and registration
+sources:
+- https://supperannoy.github.io/rems2026/
+- https://services.conferences.computer.org/2026/workshop-on-reliable-and-efficient-multi-agent-services/
+- https://services.conferences.computer.org/2026/rems-2026-program/
+- https://supperannoy.github.io/rems/
+- https://link.springer.com/book/10.1007/978-981-92-1766-3
+- https://portal.core.edu.au/conf-ranks/?search=REMS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Published 2026 proceedings volume not found; the call only says papers are expected to be included
+- 3rd edition not announced

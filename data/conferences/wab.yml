@@ -1,0 +1,49 @@
+id: wab
+name: WAB
+full_name: Workshop on Agent Behavior
+type: workshop
+tier: minor
+areas: [ai, nlp]
+region: north-america
+language: english
+organizer: Organizers from MIT, Dartmouth College, Stanford University, Georgia Tech, UC Berkeley, ETH Zurich and Amazon; co-located with COLM 2026
+organizer_country: [usa, europe]
+proceedings: None (non-archival; papers on OpenReview)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6]
+  conference_months: [10]
+links:
+  website: https://www.aiagentbehavior.com
+notes:
+- Workshop on how AI agents behave rather than only what they achieve
+- Topics include behavioral evaluation, multi-agent interaction, interventions, social and ethical implications, and behavior foundation models
+- Papers of 4 to 9 pages in the COLM template, double-blind review
+- Separate track for benchmark proposals of 1 to 2 pages
+- Non-archival; preprints and concurrent submissions are encouraged
+- Accepted papers are shown as posters, with a few spotlight talks
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: With COLM 2026
+  start: 2026-10-09
+  end: 2026-10-09
+  location: San Francisco, USA (with COLM 2026)
+  url: https://www.aiagentbehavior.com
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-06-30
+    tz: AoE
+    label: Extended from 2026-06-23
+  - kind: notification
+    date: 2026-07-24
+    label: At the latest
+sources:
+- https://www.aiagentbehavior.com
+- https://portal.core.edu.au/conf-ranks/?search=WAB&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- A next edition is not announced, so frequency is not known

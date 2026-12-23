@@ -1,0 +1,53 @@
+id: incitel
+name: INCITEL
+full_name: Congresso de Iniciação Científica do Inatel
+type: conference
+tier: domestic
+areas: [general, communications, software]
+region: latin-america
+language: mixed
+frequency: annual
+organizer: Inatel (National Institute of Telecommunications)
+organizer_country: [other]
+proceedings: Anais do Incitel (ISSN 2359-6457), yearly PDF on the Inatel website
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [5, 6]
+links:
+  website: https://inatel.br/incitel/
+notes:
+- Yearly congress in Brazil for undergraduate research work, held since 1987; graduate students and researchers can also take part
+- Authors from other institutions can submit for a fee and may present online; free for Inatel students
+- Covers telecommunications, computer, software, electrical, control, biomedical and production engineering
+- Papers of 4 to 6 pages in Portuguese or English, submitted through JEMS and reviewed by a scientific committee; talks are in Portuguese only
+- Held at Inatel in Santa Rita do Sapucaí, Minas Gerais
+editions:
+- year: 2026
+  label: 38th edition
+  start: 2026-05-27
+  end: 2026-05-29
+  location: Santa Rita do Sapucaí, Brazil (hybrid)
+  url: https://inatel.br/incitel/documents/anais-incitel-2026.pdf
+- year: 2027
+  start: 2027-06-02
+  end: 2027-06-04
+  location: Santa Rita do Sapucaí, Brazil
+  url: https://inatel.br/incitel/
+  deadlines:
+  - kind: submission
+    date: 2027-03-09
+    label: Papers (opens February 1)
+  - kind: notification
+    date: 2027-04-09
+  - kind: camera_ready
+    date: 2027-04-23
+sources:
+- https://inatel.br/incitel/
+- https://inatel.br/incitel/documents/anais-incitel-2026.pdf
+- https://portal.core.edu.au/conf-ranks/?search=INCITEL&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- "The 2027 page is only partly updated: it still says 38th edition and links the 2026 registration forms"

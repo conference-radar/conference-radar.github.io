@@ -1,0 +1,60 @@
+id: emlc
+name: EMLC
+full_name: European Mask and Lithography Conference
+type: conference
+tier: minor
+areas: [general]
+region: europe
+language: english
+frequency: annual
+organizer: VDE/VDI Society of Microelectronics, Microsystems and Precision Engineering (GMM)
+organizer_country: [europe]
+proceedings: Proceedings of SPIE
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [6]
+links:
+  website: https://www.emlc-conference.com/en
+notes:
+- Semiconductor lithography and photomask conference with both industry and research authors; 42nd edition in 2027
+- Run by the VDE/VDI society GMM in cooperation with SPIE, BACUS and PMJ
+- Selection is based on a two-page abstract submitted through SPIE
+- Accepted authors must submit a manuscript of at least four pages for the SPIE proceedings, due after the conference
+- About 250 participants from 21 countries in 2026
+- Held in Jena in 2026 and Dresden in 2027
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-06-22
+  end: 2026-06-24
+  location: Jena, Germany
+  url: https://www.emlc-conference.com/en/flashback--emlc-2026
+- year: 2027
+  label: 42nd edition
+  start: 2027-06-15
+  end: 2027-06-17
+  location: Dresden, Germany
+  url: https://www.emlc-conference.com/en
+  deadlines:
+  - kind: abstract
+    date: 2027-01-25
+    label: Two-page abstract
+  - kind: notification
+    date: 2027-04-16
+  - kind: camera_ready
+    date: 2027-06-30
+    label: Manuscript for the SPIE proceedings
+sources:
+- https://www.emlc-conference.com/en
+- https://www.emlc-conference.com/en/cfp----and-information-for-authors
+- https://www.emlc-conference.com/resource/blob/2498848/df1b2e581c15c78d3d8b189e1e3f1510/emlc2027-cfp-download-data.pdf
+- https://www.emlc-conference.com/en/flashback--emlc-2026
+- https://www.emlc-conference.com/en/contact
+- https://portal.core.edu.au/conf-ranks/?search=EMLC&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadline time zone not stated
+- 2027 registration fees

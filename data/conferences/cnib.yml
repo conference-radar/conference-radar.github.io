@@ -1,0 +1,65 @@
+id: cnib
+name: CNIB
+full_name: Congreso Nacional de Ingeniería Biomédica (Mexican Conference on Biomedical Engineering)
+type: conference
+tier: minor
+areas: [general, ai]
+region: latin-america
+language: mixed
+frequency: annual
+organizer: Sociedad Mexicana de Ingeniería Biomédica (SOMIB)
+organizer_country: [other]
+proceedings: Springer IFMBE Proceedings
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5]
+  conference_months: [9, 10]
+links:
+  website: https://www.cnib.org.mx/sp/
+notes:
+- National congress of the Mexican biomedical engineering society; 49th edition in 2026
+- Papers must be written in English (up to 3,000 words); the event itself is mostly in Spanish
+- Tracks include AI and data science, signal processing, medical images and BCI, wearable systems, clinical engineering and medical physics
+- Papers are peer reviewed by the scientific committee and submitted through EasyChair
+- The 2025 proceedings are a two-volume set in Springer IFMBE Proceedings
+- Held together with ICBHI, CLASD and CLIC in 2026
+- Student paper contest for undergraduate and graduate first authors
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 48th (XLVIII)
+  start: 2025-09-11
+  end: 2025-09-13
+  location: Monterrey, Mexico
+  url: https://link.springer.com/book/10.1007/978-3-032-13722-7
+- year: 2026
+  label: 49th (XLIX)
+  start: 2026-10-15
+  end: 2026-10-17
+  location: Oaxaca, Mexico
+  url: https://www.cnib.org.mx/sp/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-05-31
+    time: "23:59"
+    label: Extended from May 23
+  - kind: notification
+    date: 2026-07-07
+  - kind: camera_ready
+    date: 2026-07-14
+    label: Corrected papers
+sources:
+- https://www.cnib.org.mx/sp/
+- https://docs.google.com/document/d/1I7q1KAZRkPXQEfPvLMBMTDYnMzw_AffJ/
+- https://www.cnib.org.mx/assets/pdf/VF2_ICBHI&CLASD&CNIB&CLIC2026.pdf
+- https://somib.org.mx
+- https://link.springer.com/book/10.1007/978-3-032-13722-7
+- https://portal.core.edu.au/conf-ranks/?search=CNIB&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2026 call mentions the Proceedings of CNIB2026 without naming the publisher; IFMBE Proceedings is the series of the 2025 volumes
+- Deadline time zone not stated
+- 2027 edition not announced yet

@@ -1,0 +1,63 @@
+id: textmine
+name: TextMine
+full_name: TextMine, Atelier sur la Fouille de Textes
+type: workshop
+tier: domestic
+areas: [nlp, data, ai]
+region: europe
+language: mixed
+frequency: annual
+organizer: TextMine working group of the EGC association
+organizer_country: [europe]
+proceedings: Online proceedings on the workshop website
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [12]
+  conference_months: [1, 2]
+links:
+  website: https://textmine.cnrs.fr/
+notes:
+- French-speaking workshop on text mining held each year with the EGC conference; proceedings are online since 2017
+- Led by members of INIST-CNRS, EMVISTA and Université Lyon 2
+- Takes extended abstracts (4 pages), long papers (up to 12 pages) and software demonstrations (4 pages) in RNTI format, submitted through EasyChair
+- Position papers, industry experience and work in progress are welcome
+- Proceedings are PDF volumes posted online by the workshop, not a formal series
+- Runs a text mining challenge (Défi TextMine); the 2027 one is joint with CORIA-TALN
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-01-28
+  end: 2025-01-28
+  location: Strasbourg, France (with EGC 2025)
+  url: https://textmine.cnrs.fr/atelier-2025/
+- year: 2027
+  start: 2027-02-02
+  end: 2027-02-02
+  location: Poitiers, France (with EGC 2027)
+  url: https://textmine.cnrs.fr/appel-a-soumission25/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-12-11
+  - kind: notification
+    date: 2027-01-15
+  - kind: camera_ready
+    date: 2027-01-22
+sources:
+- https://textmine.cnrs.fr/
+- https://textmine.cnrs.fr/appel-a-soumission25/
+- https://textmine.cnrs.fr/appel-a-soumission-atelier-textmine27/
+- https://textmine.cnrs.fr/actes-publies/
+- https://textmine.cnrs.fr/atelier-2025/
+- https://textmine.cnrs.fr/atelier-2026/
+- https://textmine.cnrs.fr/groupe-de-travail-textmine/
+- https://conferences.sigappfr.org/egc2026/liste-des-ateliers.html
+- https://conferences.sigappfr.org/egc2026
+- https://portal.core.edu.au/conf-ranks/?search=TextMine&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Exact day of the 2026 edition (held with EGC 2026 in Anglet) not found, so it is not listed
+- Submission languages not stated by the workshop
+- Deadline time and time zone not stated

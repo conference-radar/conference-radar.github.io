@@ -1,0 +1,60 @@
+id: icairs
+name: ICAIRS
+full_name: International Conference on Artificial Intelligence and Robotic Systems
+type: conference
+tier: minor
+areas: [ai]
+region: china
+language: english
+frequency: annual
+organizer: Southwest Jiaotong University (2027 sponsor and host)
+organizer_country: [china]
+proceedings: ICAIRS conference proceedings (IEEE for 2026; 2027 publisher not named)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [8]
+  conference_months: [10]
+links:
+  website: https://www.icairs.net/
+notes:
+- New series, 2nd edition in 2027; the first was held in Tianjin in October 2026
+- 2027 is organized with Lanzhou University and Lanzhou University of Technology
+- The site says the 2026 proceedings will be published by IEEE; for 2027 it only promises conference proceedings submitted to EI Compendex, Scopus and CPCI
+- Double-blind review by at least two reviewers
+- Covers AI for robotics, perception, navigation and control, and human-robot interaction
+editions:
+- year: 2027
+  label: 2nd ICAIRS
+  start: 2027-10-29
+  end: 2027-10-30
+  location: Chengdu, China
+  url: https://www.icairs.net/
+  deadlines:
+  - kind: submission
+    date: 2027-08-30
+    label: Abstract and full paper
+  - kind: notification
+    date: 2027-09-30
+  - kind: other
+    date: 2027-10-10
+    label: Registration
+  - kind: camera_ready
+    date: 2027-10-15
+- year: 2026
+  label: 1st ICAIRS
+  start: 2026-10-23
+  end: 2026-10-25
+  location: Tianjin, China
+  url: https://www.icairs.net/ICAIRS%202026.html
+sources:
+- https://www.icairs.net/
+- https://www.icairs.net/ICAIRS%202026.html
+- https://www.icairs.net/Contact.html
+- https://portal.core.edu.au/conf-ranks/?search=ICAIRS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Publisher of the 2027 proceedings is not named on the official site
+- Submission deadline of the 2026 edition is no longer shown on the official site
+- Region judged from two editions only

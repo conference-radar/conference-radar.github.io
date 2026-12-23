@@ -1,0 +1,64 @@
+id: icecst
+name: ICECST
+full_name: International Conference on Electronic Circuits and Signaling Technologies
+type: conference
+tier: minor
+areas: [communications, systems]
+region: southeast-asia
+language: english
+frequency: annual
+organizer: Lincoln University College, Malaysia
+organizer_country: [malaysia]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6]
+  conference_months: [9, 10]
+links:
+  website: https://icecst.com/2027/
+notes:
+- Run by Lincoln University College, a private university in Petaling Jaya, Malaysia; 4th edition in 2027
+- 2025 and 2026 proceedings are in IEEE Xplore (linked from the official site)
+- Accepted and presented papers are recommended for inclusion in IEEE Xplore
+- Double-blind review
+- Covers electronic circuits, embedded and VLSI systems, signal processing and communications
+editions:
+- year: 2027
+  label: 4th ICECST
+  start: 2027-09-28
+  end: 2027-09-30
+  location: Petaling Jaya, Malaysia
+  url: https://icecst.com/2027/
+  deadlines:
+  - kind: submission
+    date: 2027-06-18
+  - kind: notification
+    date: 2027-07-22
+  - kind: other
+    date: 2027-08-25
+    label: Registration
+- year: 2026
+  label: 3rd ICECST
+  start: 2026-09-28
+  end: 2026-09-30
+  location: Petaling Jaya, Malaysia
+  url: https://doi.org/10.1109/icecst70429.2026.11781303
+- year: 2025
+  label: 2nd ICECST
+  start: 2025-10-23
+  end: 2025-10-25
+  location: Petaling Jaya, Malaysia
+  url: https://posts.lincoln.edu.my/icecst-2025-successfully-concluded/
+sources:
+- https://icecst.com/2027/
+- https://posts.lincoln.edu.my/icecst-2025-successfully-concluded/
+- https://ieeexplore.ieee.org/xpl/conhome/11780771/proceeding
+- https://ieeexplore.ieee.org/xpl/conhome/11306374/proceeding
+- https://api.crossref.org/works/10.1109/icecst70429.2026.11781303
+- https://portal.core.edu.au/conf-ranks/?search=ICECST&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Dates of the 2026 edition and the place of the 2025 edition come from the IEEE proceedings records, not from the official site
+- The 2027 page still shows IEEE conference ID 70429, which is the ID of the 2026 proceedings

@@ -1,0 +1,79 @@
+id: mirasol
+name: MIRASOL
+full_name: Medical Image Computing in Resource Constrained Settings Workshop
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: MIRASOL organizing committee with RISE-MICCAI; held with MICCAI
+organizer_country: [international]
+proceedings: Springer LNCS
+archival: true
+rank:
+  core: Unranked
+acceptance_rate: 50% (2025, 31/62)
+typical:
+  deadline_months: [7]
+  conference_months: [9]
+links:
+  website: https://mirasol.rise-miccai.org/
+notes:
+- MICCAI workshop on machine learning for medical imaging in low-resource settings, mainly in low- and middle-income countries
+- Grew out of the MICCAI Meets Africa Workshop of 2024 (Morocco); named MIRASOL since 2025 (Daejeon), and 2026 (Strasbourg) is counted as the 3rd edition
+- Double-blind review by at least two external reviewers
+- Long papers of 8 pages plus 2 pages of references in Springer LNCS format
+- The 2025 proceedings are Springer LNCS volume 16398
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: With MICCAI 2025
+  start: 2025-09-27
+  end: 2025-09-27
+  location: Daejeon, South Korea
+  url: https://event.fourwaves.com/mirasol
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-07-02
+    time: "23:59"
+    tz: PST
+  - kind: notification
+    date: 2025-07-23
+  - kind: camera_ready
+    date: 2025-08-23
+    time: "23:59"
+    tz: PST
+- year: 2026
+  label: 3rd edition, with MICCAI 2026
+  start: 2026-09-27
+  end: 2026-09-27
+  location: Strasbourg, France
+  url: https://mirasol.rise-miccai.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-07-15
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-08-15
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-08-27
+    time: "23:59"
+    tz: AoE
+sources:
+- https://mirasol.rise-miccai.org/
+- https://mirasol.rise-miccai.org/#/call-for-papers
+- https://mirasol.rise-miccai.org/#/how-to-submit
+- https://event.fourwaves.com/mirasol
+- https://event.fourwaves.com/mirasol/pages/3543356e-b7ce-4deb-a1ea-47ac885498ac
+- https://link.springer.com/book/10.1007/978-3-032-13654-1
+- https://portal.core.edu.au/conf-ranks/?search=MIRASOL&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2026 proceedings volume was not found yet; the submission pages point to Springer LNCS rules
+- 2027 edition not announced yet

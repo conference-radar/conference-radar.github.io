@@ -1,0 +1,66 @@
+id: nwpt
+name: NWPT
+full_name: Nordic Workshop on Programming Theory
+type: workshop
+tier: minor
+areas: [software]
+region: europe
+language: english
+frequency: annual
+organizer: A host university in the Nordic and Baltic countries each year (University of Tartu in 2026)
+organizer_country: [europe]
+proceedings: Abstracts on the workshop website; selected contributions invited to a special issue of the Journal of Logical and Algebraic Methods in Programming (JLAMP)
+archival: false
+fee: 300 EUR (2026)
+rank:
+  core: Unranked
+typical:
+  deadline_months: [9, 10]
+  conference_months: [11]
+links:
+  website: https://kodu.ut.ee/~nester/nwpt-2026/main.html
+notes:
+- Regional workshop on programming theory, aimed especially at PhD students and postdocs from the Nordic and Baltic countries
+- Covers semantics, program verification, model checking, concurrency, programming language design and language-based security
+- Abstracts of 2 to 3 pages; work in progress and work submitted elsewhere are allowed
+- Non-archival; the best contributions are invited to a JLAMP special issue with full journal review
+- "Recent editions: Västerås 2023 (34th), Copenhagen 2024 (35th), Tartu 2026 (36th)"
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 35th NWPT
+  start: 2024-11-06
+  end: 2024-11-08
+  location: Copenhagen, Denmark
+  url: https://nwpt24.github.io/
+- year: 2026
+  label: 36th NWPT
+  start: 2026-11-19
+  end: 2026-11-20
+  location: Tartu, Estonia
+  url: https://kodu.ut.ee/~nester/nwpt-2026/main.html
+  deadlines:
+  - kind: submission
+    date: 2026-10-10
+    time: "23:59"
+    tz: AoE
+    label: Abstracts (extended from 2026-10-05)
+  - kind: notification
+    date: 2026-10-30
+  - kind: camera_ready
+    date: 2026-11-06
+    time: "23:59"
+    tz: AoE
+    label: Final version of abstracts
+sources:
+- https://kodu.ut.ee/~nester/nwpt-2026/main.html
+- https://kodu.ut.ee/~nester/nwpt-2026/call-for-papers.html
+- https://kodu.ut.ee/~nester/nwpt-2026/program.html
+- https://kodu.ut.ee/~nester/nwpt-2026/registration.html
+- https://nwpt24.github.io/
+- https://conf.researchr.org/home/nwpt-2023
+- https://portal.core.edu.au/conf-ranks/?search=NWPT&by=all&source=ICORE2026
+unverified:
+- The series is described as annual, but the edition numbers show no workshop in 2025
+- NWPT 2027 not announced yet
+last_verified: 2026-12-23

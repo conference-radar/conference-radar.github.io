@@ -1,0 +1,60 @@
+id: pn-photonic
+name: PN (Photonic Networks)
+full_name: VDE ITG Conference on Photonic Networks
+name_local: ITG-Fachtagung Photonische Netze
+type: conference
+tier: minor
+areas: [communications, networking]
+region: europe
+language: english
+frequency: annual
+organizer: VDE ITG (technical committee KT 3 Optische Nachrichtentechnik and working group KT 3.3 Photonische Netze)
+organizer_country: [europe]
+proceedings: None (participants only)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [5]
+links:
+  website: https://www.vde.com/pn
+notes:
+- German conference on optical transmission and optical networks, held in May (Berlin 2025, Stuttgart 2026, Berlin 2027)
+- Topics include WDM and SDM transmission, data center and access networks, free-space optics, network control and quantum key distribution
+- Submit a one-page abstract with one or two figures; the program committee selects talks and posters
+- Participants receive the proceedings with the accepted papers at the conference
+- Earlier editions were published by VDE Verlag, for example 2023 as ITG-Fachbericht 310
+- Abstracts, talks and posters are in English
+- Networking event for early career researchers on the evening before
+- Not ranked in ICORE2026
+editions:
+- year: 2026
+  label: 27th edition
+  start: 2026-05-19
+  end: 2026-05-20
+  location: Stuttgart, Germany
+  url: https://www.vde.com/resource/blob/2472436/6c77439ae7842408544d8696c28d0388/program-data.pdf
+- year: 2027
+  label: 28th edition
+  start: 2027-05-11
+  end: 2027-05-12
+  location: Berlin, Germany (Fraunhofer HHI)
+  url: https://www.vde.com/pn
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-31
+    label: One-page abstract
+  - kind: notification
+    date: 2027-03-05
+sources:
+- https://www.vde.com/pn
+- https://www.vde.com/resource/blob/2513920/6a7359aed696f69f3e8dbb5d8f346537/call-for-paper-data.pdf
+- https://www.vde.com/resource/blob/2472436/6c77439ae7842408544d8696c28d0388/program-data.pdf
+- https://www.vde.com/26th_vde_itg_conference_on_photonic_networks_pn_2025
+- https://www.vde-verlag.de/buecher/456077/itg-fb-310-photonische-netze.html
+- https://portal.core.edu.au/conf-ranks/?search=Photonic+Networks&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The event page also mentions online proceedings; whether they are public is not stated

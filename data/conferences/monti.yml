@@ -1,0 +1,50 @@
+id: monti
+name: MONTI
+full_name: Workshop on Monitoring the World Through an Imperfect Lens
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: north-america
+language: english
+organizer: MIT and MIT Lincoln Laboratory; held with CVPR
+organizer_country: [usa]
+proceedings: None (non-archival; accepted papers linked on the workshop website)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5]
+  conference_months: [6]
+links:
+  website: https://sites.google.com/view/monti2026/home
+notes:
+- Half-day workshop on multimodal remote sensing with incomplete or unaligned data, such as optical and radar images
+- Held with CVPR 2026 in Denver
+- Double-blind review on OpenReview; up to 8 pages excluding references, 4-page papers encouraged
+- Non-archival and not included in the CVPR 2026 proceedings
+- Also ran the BRIGHT challenge on building damage mapping
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: with CVPR 2026
+  start: 2026-06-03
+  end: 2026-06-03
+  location: Denver, USA (with CVPR 2026)
+  url: https://sites.google.com/view/monti2026/home
+  deadlines:
+  - kind: submission
+    date: 2026-05-06
+  - kind: notification
+    date: 2026-05-20
+  - kind: camera_ready
+    date: 2026-05-27
+  - kind: other
+    date: 2026-05-15
+    label: Challenge final submission
+sources:
+- https://sites.google.com/view/monti2026/home
+- https://portal.core.edu.au/conf-ranks/?search=MONTI&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Time zone of the submission deadline not stated
+- Next edition not announced, so frequency is not known

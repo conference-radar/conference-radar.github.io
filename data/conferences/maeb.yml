@@ -1,0 +1,75 @@
+id: maeb
+name: MAEB
+full_name: Spanish Conference on Metaheuristics, Evolutionary and Bioinspired Algorithms
+name_local: Congreso Español de Metaheurísticas, Algoritmos Evolutivos y Bioinspirados
+type: conference
+tier: domestic
+areas: [ai]
+region: europe
+language: mixed
+frequency: irregular
+organizer: Rotating host universities in Spain; federated with CAEPIA (AEPIA) in 2026
+organizer_country: [europe]
+proceedings: MAEB proceedings; Springer LNAI option through CAEPIA in 2026
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5, 6]
+  conference_months: [5, 11]
+links:
+  website: https://simidat.ujaen.es/caepia26/es/conferencias/maeb
+notes:
+- Spanish national conference on metaheuristics, evolutionary computation, swarm intelligence and other bioinspired optimization
+- Held with CAEPIA in 2018, 2021, 2024 and 2026; the 2025 edition ran on its own at UPV/EHU in San Sebastián
+- In 2026 papers went either to a Springer LNAI volume (English, double-blind) or to the proceedings of CAEPIA or the federated conference; both allow up to 12 pages
+- In 2025 papers in Spanish or English (up to 10 pages, double-blind) went to the conference proceedings
+- Also takes short summaries of work already published in journals (key works)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 16th edition
+  start: 2025-05-28
+  end: 2025-05-30
+  location: Donostia-San Sebastián, Spain (UPV/EHU)
+  url: https://www.uik.eus/es/node/8452/pdf
+  status: confirmed
+- year: 2026
+  label: 17th edition, with CAEPIA 2026
+  start: 2026-11-11
+  end: 2026-11-13
+  location: Jaén, Spain
+  url: https://simidat.ujaen.es/caepia26/es/conferencias/maeb
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-05-17
+    label: LNAI papers (extended from Apr 30)
+  - kind: submission
+    date: 2026-06-07
+    label: Proceedings papers (extended from May 15)
+  - kind: notification
+    date: 2026-06-16
+    label: LNAI papers
+  - kind: camera_ready
+    date: 2026-06-30
+    label: LNAI papers
+  - kind: notification
+    date: 2026-07-07
+    label: Proceedings papers
+  - kind: camera_ready
+    date: 2026-07-15
+    label: Proceedings papers
+sources:
+- https://simidat.ujaen.es/caepia26/es/conferencias/maeb
+- https://simidat.ujaen.es/caepia26/es/cfp
+- https://www.uik.eus/es/node/8452/pdf
+- https://sci2s.ugr.es/caepia18/maeb.html
+- https://caepia20-21.uma.es/committee_es.html
+- https://caesium.lcc.uma.es/Bio4Res/?p=1466
+- https://portal.core.edu.au/conf-ranks/?search=MAEB&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2026 deadlines are those of the joint CAEPIA 2026 call, which covers the federated conferences and prints no year next to them
+- 2025 deadlines not checked because the 2025 website could not be opened
+- 2027 edition not announced yet

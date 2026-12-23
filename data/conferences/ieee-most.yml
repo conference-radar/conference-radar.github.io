@@ -1,0 +1,72 @@
+id: ieee-most
+name: IEEE MOST
+full_name: "IEEE International Conference on Mobility: Operations, Services, and Technologies"
+type: conference
+tier: minor
+areas: [systems, ai, networking]
+region: north-america
+language: english
+frequency: annual
+organizer: IEEE Computer Society and IEEE Intelligent Transportation Systems Society (2027 sponsors)
+organizer_country: [usa]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [12, 1]
+  conference_months: [4, 5]
+links:
+  website: https://www.ieeemobility.org/
+notes:
+- Conference on connected and autonomous vehicles, fleets, logistics and mobility services on land, air and sea
+- Held every year since 2023, in the USA since at least 2024 (Denton 2024, Newark in Delaware 2025, Detroit 2026, Pomona 2027)
+- Double-blind review; 2027 papers have up to 8 pages including references, plus 2 more at 150 USD each
+- Accepted and presented papers are submitted for IEEE Xplore; one author must present in person
+- The deadline was extended in each of the last three calls (to January 10, 2025, January 4, 2026 and December 8, 2026)
+- Different from MoST, the workshop on Modularity and Splitting Techniques
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 4th edition
+  start: 2026-05-04
+  end: 2026-05-06
+  location: Detroit, USA
+  url: https://www.ieeemobility.org/MOST2026/
+  deadlines:
+  - kind: submission
+    date: 2026-01-04
+    label: Extended from December 20, 2025
+  - kind: notification
+    date: 2026-02-28
+  - kind: camera_ready
+    date: 2026-03-25
+- year: 2027
+  label: 5th edition
+  start: 2027-04-04
+  end: 2027-04-07
+  location: Pomona, California, USA (Cal Poly Pomona)
+  url: https://www.ieeemobility.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-12-08
+    label: Extended from December 1, 2026 (firm)
+  - kind: notification
+    date: 2027-01-15
+  - kind: camera_ready
+    date: 2027-02-10
+sources:
+- https://www.ieeemobility.org/
+- https://www.ieeemobility.org/submission.html
+- https://www.ieeemobility.org/venue.html
+- https://www.ieeemobility.org/MOST2026/
+- https://www.ieeemobility.org/MOST2026/submission.html
+- https://www.ieeemobility.org/MOST2025/
+- https://www.ieeemobility.org/MOST2024/
+- https://www.ieeemobility.org/list.html
+- https://portal.core.edu.au/conf-ranks/?search=MOST&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Time zone of the submission deadlines not stated
+- Place of the 2023 edition not checked

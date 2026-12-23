@@ -1,0 +1,52 @@
+id: lens
+name: LENS
+full_name: Workshop on Learning and Exploitation of Latent Space Geometries
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: north-america
+language: english
+paused: Not on the WACV 2027 workshop list (checked 2026-12-23)
+organizer: Organizers from Florida State University, University of South Florida and Arizona State University; co-located with WACV 2026
+organizer_country: [usa]
+proceedings: WACV Workshops proceedings (CVF Open Access, IEEE Xplore)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [12]
+  conference_months: [3]
+links:
+  website: https://lens2026.github.io/
+notes:
+- Full-day workshop on the geometry of learned latent representations (manifolds, Riemannian structure, intrinsic dimension) and its use in computer vision
+- Held with WACV 2026 in Tucson, with invited talks, contributed posters and spotlights
+- Accepted papers appear in the WACV 2026 workshop proceedings on CVF Open Access
+- Previously accepted papers could be presented as spotlights without publication
+- Submissions through OpenReview in the WACV format
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: With WACV 2026
+  start: 2026-03-07
+  end: 2026-03-07
+  location: Tucson, Arizona, USA (with WACV 2026)
+  url: https://lens2026.github.io/
+  deadlines:
+  - kind: submission
+    date: 2025-12-20
+  - kind: notification
+    date: 2026-01-05
+  - kind: camera_ready
+    date: 2026-01-19
+    label: Page gives January 9 to 19
+sources:
+- https://lens2026.github.io/
+- https://wacv.thecvf.com/Conferences/2026/Workshops
+- https://openaccess.thecvf.com/WACV2026_workshops/LENS-2026
+- https://wacv.thecvf.com/Conferences/2027/Workshops
+- https://portal.core.edu.au/conf-ranks/?search=LENS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Whether a second edition will be held is not announced
+- Time of the submission deadline is not shown on the page

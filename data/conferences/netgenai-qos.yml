@@ -1,0 +1,49 @@
+id: netgenai-qos
+name: NetGenAI-QoS
+full_name: "Workshop on Networking for Generative AI: QoS Challenges from GPU Clusters"
+type: workshop
+tier: minor
+areas: [networking, systems, ai]
+region: worldwide
+language: english
+organizer: Program chairs from Alibaba Cloud and Tsinghua University; co-located with IEEE/ACM IWQoS
+organizer_country: [china]
+proceedings: IEEE Xplore (in the IWQoS proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5]
+  conference_months: [6]
+links:
+  website: https://iwqos2026.ieee-iwqos.org/ieeeacm-international-symposium-quality-service-iwqos-2026-206/pages/netgenai-qos-2026-networking
+notes:
+- Workshop on networks for generative AI training and inference, including RDMA congestion control, lossless networking, telemetry and GPU cluster scheduling
+- Held with IEEE/ACM IWQoS 2026 in Istanbul
+- Papers of 4 to 6 pages in two-column IEEE format including references, double-blind review, submitted on HotCRP
+- IWQoS publishes accepted workshop papers in its proceedings and submits them to IEEE Xplore
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: With IWQoS 2026
+  start: 2026-06-29
+  end: 2026-06-29
+  location: Istanbul, Türkiye
+  url: https://iwqos2026.ieee-iwqos.org/ieeeacm-international-symposium-quality-service-iwqos-2026-206/pages/netgenai-qos-2026-networking
+  deadlines:
+  - kind: submission
+    date: 2026-05-10
+    tz: AoE
+  - kind: notification
+    date: 2026-05-19
+  - kind: camera_ready
+    date: 2026-05-26
+sources:
+- https://iwqos2026.ieee-iwqos.org/ieeeacm-international-symposium-quality-service-iwqos-2026-206/pages/netgenai-qos-2026-networking
+- https://iwqos2026.ieee-iwqos.org/workshops-program
+- https://iwqos2026.ieee-iwqos.org/call-workshop-proposals
+- https://doi.org/10.1109/iwqos70441.2026.11661084
+- https://portal.core.edu.au/conf-ranks/?search=NetGenAI&by=all&source=ICORE2026
+unverified:
+- No next edition announced; frequency unknown
+last_verified: 2026-12-23

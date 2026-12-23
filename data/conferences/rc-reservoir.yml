@@ -1,0 +1,55 @@
+id: rc-reservoir
+name: RC (ICANN)
+full_name: International Workshop on Reservoir Computing
+type: workshop
+tier: minor
+areas: [ai, systems]
+region: europe
+language: english
+organizer: IEEE Task Force on Reservoir Computing (chairs led from University of Pisa); co-located with ICANN
+organizer_country: [europe]
+proceedings: Springer LNCS (ICANN proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6]
+  conference_months: [9]
+links:
+  website: https://sites.google.com/unipi.it/reservoircomputing2026
+notes:
+- Workshop on reservoir computing such as echo state networks, liquid state machines, photonic and other physical reservoirs, and deep reservoir models
+- Not related to RC, the International Conference on Reversible Computation
+- Earlier editions in Munich (2019), Lugano (2024) and Kaunas (2025)
+- Full papers up to 12 pages are published with the ICANN proceedings in Springer LNCS
+- Extended abstracts of 1 to 2 pages may appear in the proceedings but without indexing
+- Double-blind review for full papers, submitted in the ICANN workshop track on Microsoft CMT
+- In-person only, with a no-show rule
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 4th edition, with ICANN 2026
+  start: 2026-09-14
+  end: 2026-09-14
+  location: Padua, Italy (with ICANN 2026)
+  url: https://sites.google.com/unipi.it/reservoircomputing2026
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-06-06
+    tz: AoE
+    label: Full papers and extended abstracts
+  - kind: notification
+    date: 2026-07-06
+  - kind: camera_ready
+    date: 2026-07-24
+sources:
+- https://sites.google.com/unipi.it/reservoircomputing2026
+- https://sites.google.com/unipi.it/reservoircomputing2026/submission
+- https://sites.google.com/unipi.it/reservoircomputing2026/workshop-program
+- https://e-nns.org/icann2026/important-dates/
+- https://portal.core.edu.au/conf-ranks/?search=Reservoir&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Notification is July 6, 2026 on the workshop site but July 10 on the ICANN 2026 dates page
+- 2027 edition not announced yet

@@ -1,0 +1,65 @@
+id: icmc-compact
+name: ICMC (Compact Modeling)
+full_name: International Compact Modeling Conference
+type: conference
+tier: minor
+areas: [general, systems]
+region: north-america
+language: english
+frequency: annual
+organizer: Si2 Compact Model Coalition; co-sponsored by the IEEE Electron Devices Society
+organizer_country: [usa]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [6, 7]
+links:
+  website: https://si2-icmc.org/
+notes:
+- Run by the Compact Model Coalition of Si2, co-sponsored by the IEEE Electron Devices Society
+- Covers compact models of semiconductor devices for circuit simulation, including machine learning for model development
+- First held in San Francisco in 2025; those papers are in IEEE Xplore
+- Two-day in-person event in California
+- Papers of 4 pages in IEEE format; authors must register and present to be published in IEEE Xplore
+- Authors of selected papers are invited to submit extended versions to the IEEE Journal of the Electron Devices Society
+- Unrelated to the International Computer Music Conference, also called ICMC
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 2nd ICMC
+  start: 2026-07-30
+  end: 2026-07-31
+  location: Long Beach, USA
+  url: https://2026.si2-icmc.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-03-02
+    label: Hard deadline
+  - kind: notification
+    date: 2026-04-13
+  - kind: camera_ready
+    date: 2026-05-10
+- year: 2027
+  start: 2027-07-15
+  end: 2027-07-16
+  location: San Jose, USA
+  url: https://si2-icmc.org/2027
+  status: confirmed
+sources:
+- https://2026.si2-icmc.org/
+- https://2026.si2-icmc.org/authors/call-for-papers
+- https://2026.si2-icmc.org/paper-submission-guidelines
+- https://2026.si2-icmc.org/final-paper-submission-instructions
+- https://2026.si2-icmc.org/history
+- https://2025.si2-icmc.org/
+- https://si2-icmc.org/2027
+- https://portal.core.edu.au/conf-ranks/?search=ICMC&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2026 submission guidelines page still shows 2026-02-01; the call for papers gives 2026-03-02 as the hard deadline
+- 2027 call for papers and deadlines not published yet
+- Deadline time and time zone not stated

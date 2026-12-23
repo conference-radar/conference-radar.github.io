@@ -1,0 +1,64 @@
+id: etg-kongress
+name: ETG Kongress
+full_name: ETG Kongress (Congress of the Power Engineering Society ETG in VDE)
+type: conference
+tier: minor
+areas: [communications, general]
+region: europe
+language: mixed
+frequency: biennial
+organizer: VDE ETG (Energietechnische Gesellschaft, Power Engineering Society within VDE)
+organizer_country: [europe]
+proceedings: VDE Verlag (ETG-Fachbericht with ISBN); English papers optionally in IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [11]
+  conference_months: [4, 5]
+links:
+  website: https://www.etg-kongress.com/de
+notes:
+- Congress of the German power engineering society VDE ETG, held in Germany with a mixed research and industry audience
+- Covers electrical machines, railways, e-mobility, power electronics, insulation, switching, grids, storage and energy markets, plus AI and digitalisation in power systems
+- Two-page abstract first, then a 6-page paper after acceptance, submitted via EDAS
+- Papers and talks in German or English, without simultaneous interpretation
+- Accepted papers appear in an ETG-Fachbericht (VDE Verlag); for IEEE Xplore the paper must be in English and gets at least three reviews
+- The 2027 edition is held in cooperation with the CIGRE Symposium 2027 (27 to 30 April, same venue)
+- Not listed in CORE ICORE2026
+editions:
+- year: 2025
+  start: 2025-05-21
+  end: 2025-05-22
+  location: Kassel, Germany
+  url: https://www.vde-verlag.de/books/456494/etg-fb-176-etg-kongress-2025.html
+- year: 2027
+  start: 2027-04-26
+  end: 2027-04-27
+  location: Heidelberg, Germany (Heidelberg Congress Center)
+  url: https://www.etg-kongress.com/de
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-11-02
+    label: Two-page abstract
+  - kind: notification
+    date: 2026-11-30
+    label: Abstract decision
+  - kind: submission
+    date: 2027-01-15
+    label: Full paper (accepted abstracts only)
+  - kind: notification
+    date: 2027-02-15
+    label: Final decision or revision request
+sources:
+- https://www.etg-kongress.com/de
+- https://www.etg-kongress.com/de/autorenhinweise
+- https://www.etg-kongress.com/resource/blob/2389896/7fe45a909ceee28f01fce59489ff4ecc/etgkongress2027-cfp-data.pdf
+- https://www.vde-verlag.de/books/456494/etg-fb-176-etg-kongress-2025.html
+- https://portal.core.edu.au/conf-ranks/?search=ETG&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadline times and time zone not stated
+- 2025 submission deadlines not checked on an official page
+- Page limit is given as 6 pages in most places but as 6 to 8 pages in one section of the author page

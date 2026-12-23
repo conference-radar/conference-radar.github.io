@@ -1,0 +1,53 @@
+id: llm4mdf
+name: LLM4MDF
+full_name: Workshop on Large Language Models for Multimodal Data Fusion
+type: workshop
+tier: minor
+areas: [data, ai, nlp]
+region: worldwide
+language: english
+organizer: Organizers from Beijing University of Posts and Telecommunications, Prince Sultan University, University College London and University of Salerno; co-located with IEEE ICDM
+organizer_country: [china, europe, other]
+proceedings: IEEE Xplore (ICDM workshop proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [8]
+  conference_months: [11]
+links:
+  website: https://jwwthu.github.io/ICDM2026.html
+notes:
+- Workshop on using large language models to fuse text, images, audio, video, time series, graphs and sensor data
+- Workshop W22 of IEEE ICDM 2026, a one-hour session with 3 full papers
+- Papers up to 10 pages in IEEE two-column format including references, triple-blind review, submitted via the ICDM CyberChair system
+- ICDM 2026 states that all accepted workshop papers are published in the ICDMW proceedings by the IEEE Computer Society Press
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: With IEEE ICDM 2026
+  start: 2026-11-12
+  end: 2026-11-12
+  location: Shenyang, China (with IEEE ICDM 2026)
+  url: https://jwwthu.github.io/ICDM2026.html
+  deadlines:
+  - kind: submission
+    date: 2026-08-20
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-09-18
+  - kind: camera_ready
+    date: 2026-10-05
+    time: "23:59"
+    tz: AoE
+sources:
+- https://jwwthu.github.io/ICDM2026.html
+- http://icdm2026.neu.edu.cn/Workshops/list.htm
+- http://icdm2026.neu.edu.cn/CallforWorkshops/list.htm
+- http://icdm2026.neu.edu.cn/ImportantDates/list.htm
+- https://portal.core.edu.au/conf-ranks/?search=LLM4MDF&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The workshop page itself does not state where papers are published; the IEEE proceedings come from the ICDM 2026 call for workshops
+- Whether a next edition will be held is not announced

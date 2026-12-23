@@ -1,0 +1,49 @@
+id: resai
+name: ResAI
+full_name: Resilience and AI Workshop
+type: workshop
+tier: minor
+areas: [ai, security, systems]
+region: europe
+language: english
+organizer: Workshop chairs, with the workshop site run by ScaDS.AI Dresden/Leipzig; co-located with the GI conference INFORMATIK
+organizer_country: [europe]
+proceedings: GI Lecture Notes in Informatics (LNI)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5]
+  conference_months: [9]
+links:
+  website: https://scads.github.io/ResAI/
+notes:
+- Half-day workshop on AI for resilient systems and on the resilience of AI itself, including robustness, critical infrastructure, governance and climate adaptation
+- Held in English with the INFORMATIK Festival 2026 of the German Informatics Society (GI)
+- Papers of at least 3 and preferably below 10 pages in the LNI LaTeX template; the LaTeX source must be submitted too
+- Double-blind review; the submission portal is in German only
+- Small workshop, 3 papers and 2 invited talks in the 2026 program
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: With INFORMATIK Festival 2026
+  start: 2026-09-24
+  end: 2026-09-24
+  location: Dresden, Germany (with INFORMATIK Festival 2026)
+  url: https://scads.github.io/ResAI/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-05-21
+    label: Firm deadline, extended from 2026-05-07
+  - kind: notification
+    date: 2026-07-01
+  - kind: camera_ready
+    date: 2026-07-12
+sources:
+- https://scads.github.io/ResAI/
+- https://portal.core.edu.au/conf-ranks/?search=ResAI&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadline time and time zone not stated
+- No earlier or later edition found, so frequency is not known

@@ -1,0 +1,50 @@
+id: 3dwm
+name: 3DWM
+full_name: Workshop on 3D in the Era of World Models
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: worldwide
+language: english
+organizer: Workshop organizers (UT Austin, Adobe, Google DeepMind, Oxford, Meta, NVIDIA, Cornell, Stanford)
+organizer_country: [usa, europe]
+proceedings: None (non-archival, accepted papers on the workshop website)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [8]
+  conference_months: [9]
+links:
+  website: https://eccv2026-3d-world-models.github.io/
+notes:
+- Full-day ECCV 2026 workshop on the role of explicit 3D structure, video generation and physical reasoning in world models
+- Non-archival; accepted papers are posted as PDFs on the workshop website
+- Long papers up to 8 pages (CVPR template) or 14 pages (ECCV template), short papers up to 4 or 7 pages, without references
+- Submission via OpenReview; accepted papers are presented as posters or spotlights
+- The name 3DWM comes from the OpenReview group, the site itself uses the full title
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-09-09
+  end: 2026-09-09
+  location: Malmo, Sweden (co-located with ECCV 2026)
+  url: https://eccv2026-3d-world-models.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-08-15
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-08-24
+  - kind: camera_ready
+    date: 2026-08-31
+    label: Final version
+sources:
+- https://eccv2026-3d-world-models.github.io/
+- https://eccv2026-3d-world-models.github.io/papers/
+- https://portal.core.edu.au/conf-ranks/?search=3DWM&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The official page still describes its 2026 dates as tentative
+- No next edition announced

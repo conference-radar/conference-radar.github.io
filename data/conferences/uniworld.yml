@@ -1,0 +1,80 @@
+id: uniworld
+name: UniWorld
+full_name: Workshop on Universal Representations for Perception, Reasoning, and World Modeling
+type: workshop
+tier: minor
+areas: [ai, vision]
+region: worldwide
+language: english
+frequency: irregular
+organizer: UniWorld workshop organizers (The Chinese University of Hong Kong, University of Bristol, Mila); co-located with ECCV 2026 and ICLR 2027
+organizer_country: [china, europe, canada]
+proceedings: None (non-archival; accepted papers on OpenReview)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2]
+  conference_months: [4]
+links:
+  website: https://uniworld-ai.github.io/
+notes:
+- Workshop on representations shared across perception, generation, reasoning and embodied world modeling
+- First edition at ECCV 2026 in Malmo with 32 accepted papers; second edition at ICLR 2027
+- ICLR 2027 papers are non-archival and public on OpenReview; the ECCV 2026 edition also had an archival track in the ECCV proceedings
+- Research papers up to 8 pages and short or position papers up to 4 pages in ICLR format, double-blind review with at least two reviews
+- Not listed in CORE ICORE2026
+editions:
+- year: 2026
+  label: 1st edition, with ECCV 2026
+  start: 2026-09-09
+  end: 2026-09-09
+  location: Malmo, Sweden (with ECCV 2026)
+  url: https://uniworld-ai.github.io/eccv2026/
+  deadlines:
+  - kind: submission
+    date: 2026-07-08
+    time: "23:59"
+    tz: AoE
+    label: Archival track (extended)
+  - kind: submission
+    date: 2026-07-20
+    time: "23:59"
+    tz: AoE
+    label: Non-archival track
+  - kind: notification
+    date: 2026-08-03
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-08-14
+    time: "23:59"
+    tz: AoE
+- year: 2027
+  label: 2nd edition, with ICLR 2027 (one day, 29 or 30 April)
+  start: 2027-04-29
+  end: 2027-04-30
+  location: San Francisco, USA (with ICLR 2027)
+  url: https://uniworld-ai.github.io/
+  status: tentative
+  deadlines:
+  - kind: submission
+    date: 2027-02-01
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-02-26
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-03-12
+    time: "23:59"
+    tz: AoE
+sources:
+- https://uniworld-ai.github.io/
+- https://uniworld-ai.github.io/eccv2026/
+- https://iclr.cc/Conferences/2027/Dates
+- https://portal.core.edu.au/conf-ranks/?search=UniWorld&by=all&source=ICORE2026
+unverified:
+- The 2027 workshop is a one-day event on 29 or 30 April; the exact day is not assigned yet
+last_verified: 2026-12-23

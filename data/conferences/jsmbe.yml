@@ -1,0 +1,71 @@
+id: jsmbe
+name: JSMBE Annual Conference
+full_name: Annual Conference of Japanese Society for Medical and Biological Engineering
+name_local: 日本生体医工学会大会
+type: conference
+tier: domestic
+areas: [general]
+region: japan
+language: mixed
+frequency: annual
+organizer: Japanese Society for Medical and Biological Engineering (JSMBE)
+organizer_country: [japan]
+proceedings: J-STAGE (abstracts and optional 2 to 3 page papers in the online edition of the society journal)
+archival: false
+rank:
+  core: Unranked
+fee: 16,000 JPY member, 25,000 JPY non-member, 5,000 JPY student (2027, early registration until 2027-04-30)
+typical:
+  deadline_months: [1]
+  conference_months: [6]
+links:
+  website: https://smartconf.jp/content/jsmbe66/
+notes:
+- National conference of the Japanese biomedical engineering society
+- Oral and poster talks in Japanese or English; the program committee assigns the format
+- Only an abstract is required, up to 600 characters in Japanese or 150 words in English
+- A proceedings paper of 2 to 3 pages is optional but recommended, and is due in May; English is recommended for authors who have finished a master's degree
+- The first author is advised to be a society member, but it is not required
+- Young Investigator's Award for presenters under 35 (engineering) or under 40 (medicine)
+- No peer review is described in the call, so marked non-archival here
+editions:
+- year: 2026
+  label: 65th edition
+  start: 2026-06-05
+  end: 2026-06-07
+  location: Sendai, Japan (Tohknet Hall Sendai)
+  url: https://smartconf.jp/content/jsmbe65/en
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-01-30
+    tz: JST
+    label: Abstract (extended from 2026-01-15)
+  - kind: other
+    date: 2026-04-30
+    tz: JST
+    label: Proceedings paper
+- year: 2027
+  label: 66th edition
+  start: 2027-06-10
+  end: 2027-06-12
+  location: Sapporo, Japan (Sapporo Convention Center)
+  url: https://smartconf.jp/content/jsmbe66/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-27
+    time: "23:59"
+    tz: JST
+    label: Abstract (extended)
+  - kind: other
+    date: 2027-05-05
+    label: Proceedings paper (optional)
+sources:
+- https://smartconf.jp/content/jsmbe66/
+- https://smartconf.jp/content/jsmbe66/Overview
+- https://smartconf.jp/content/jsmbe66/cfp
+- https://smartconf.jp/content/jsmbe66/registration
+- https://smartconf.jp/content/jsmbe65/en
+- https://portal.core.edu.au/conf-ranks/?search=JSMBE&by=all&source=ICORE2026
+last_verified: 2026-12-23

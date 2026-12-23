@@ -1,0 +1,72 @@
+id: iwcim
+name: IWCIM
+full_name: International Workshop on Computational Intelligence for Multimedia Understanding
+type: workshop
+tier: minor
+areas: [ai, vision, data]
+region: worldwide
+language: english
+frequency: annual
+organizer: ERCIM working group MUSCLE (Multimedia Understanding through Semantics, Computation and Learning)
+organizer_country: [europe]
+proceedings: IEEE Xplore (in the IEEE ISCAS proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [10, 11]
+  conference_months: [5, 6]
+links:
+  website: https://iwcim.itu.edu.tr/
+notes:
+- Annual workshop on machine learning and computational intelligence for multimedia and multisensor data
+- Held as a special session of IEEE ISCAS in 2026 (Shanghai) and 2027 (Bordeaux), so it moves with the host conference
+- Papers have up to 4 pages of content plus an optional fifth page for references only
+- Papers go through the ISCAS submission site; choose the Special Session category and then the IWCIM session
+- Authors also email the paper ID and title to the organizers after submitting
+- Run by people from Istanbul Technical University, ISEP Paris and CNR Pisa
+editions:
+- year: 2026
+  start: 2026-05-24
+  end: 2026-05-27
+  location: Shanghai, China (with IEEE ISCAS 2026)
+  url: https://iwcim.itu.edu.tr/iwcim2026/index.html
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-10-26
+    label: Extended from 2025-10-12 by the host conference
+  - kind: notification
+    date: 2026-01-19
+  - kind: camera_ready
+    date: 2026-02-09
+- year: 2027
+  label: 15th edition
+  start: 2027-06-06
+  end: 2027-06-09
+  location: Bordeaux, France (with IEEE ISCAS 2027)
+  url: https://iwcim.itu.edu.tr/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-11-02
+    label: Date on the workshop page
+  - kind: notification
+    date: 2027-01-20
+    label: ISCAS 2027 date (2027-01-11 on the workshop page)
+  - kind: camera_ready
+    date: 2027-02-10
+    label: ISCAS 2027 date (2027-01-27 on the workshop page)
+sources:
+- https://iwcim.itu.edu.tr/
+- https://iwcim.itu.edu.tr/paper_submission.html
+- https://iwcim.itu.edu.tr/iwcim2026/index.html
+- https://2026.ieee-iscas.org/assets/img/CALL%20FOR/CALL%20FOR%20PAPERS_v3.pdf
+- https://2027.ieee-iscas.org/submission
+- https://2027.ieee-iscas.org/call-for-papers
+- https://portal.core.edu.au/conf-ranks/?search=IWCIM&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The dates are those of the host conference; the 2026 page gives 26 May as the workshop day, and the day of the 2027 session is not announced
+- The ISCAS 2027 submission page gives 2026-10-26 23:59 (UTC-5) as the paper deadline, while the workshop page gives 2026-11-02 without a time
+- The workshop page still lists author registration for 2027 as to be announced; ISCAS 2027 gives 2027-02-10

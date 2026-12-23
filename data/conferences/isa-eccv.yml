@@ -1,0 +1,55 @@
+id: isa-eccv
+name: ISA (Interactive Social Avatars)
+full_name: Workshop on Interactive Social Avatars
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: europe
+language: english
+organizer: Workshop organizers from Meta, KTH, University of Oxford, Peking University, Ecole des Ponts and UC Davis; 2026 edition co-located with ECCV
+organizer_country: [europe, usa]
+proceedings: Workshop website (no archival proceedings)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [8]
+  conference_months: [9]
+links:
+  website: https://interactive-social-avatars.github.io/
+notes:
+- Workshop on motion-level synthesis, gesture generation and gesture understanding for interactive virtual humans
+- Hosts the 4th GENEA gesture generation challenge; the separate GENEA workshop has its own entry
+- Long papers up to 14 pages and short papers up to 7 pages in ECCV style, excluding references
+- Double-blind review on OpenReview
+- Accepted papers are posted on the website only; already published work can be sent as a short paper
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: With ECCV 2026
+  start: 2026-09-08
+  end: 2026-09-08
+  location: Malmo, Sweden (with ECCV 2026)
+  url: https://interactive-social-avatars.github.io/
+  status: confirmed
+  deadlines:
+  - kind: other
+    date: 2026-06-28
+    tz: AoE
+    label: GENEA Challenge submission
+  - kind: submission
+    date: 2026-08-01
+    tz: AoE
+  - kind: notification
+    date: 2026-08-08
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-08-15
+    tz: AoE
+sources:
+- https://interactive-social-avatars.github.io/
+- https://eccv.ecva.net/Conferences/2026/Workshops
+- https://portal.core.edu.au/conf-ranks/?search=Avatars&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No earlier edition of this workshop is mentioned on the site; next edition not announced yet

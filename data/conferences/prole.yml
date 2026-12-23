@@ -1,0 +1,64 @@
+id: prole
+name: PROLE
+full_name: Jornadas de PROgramacion y LEnguajes
+name_local: Jornadas de PROgramación y LEnguajes
+type: conference
+tier: domestic
+areas: [software]
+region: europe
+language: mixed
+frequency: annual
+organizer: SISTEDES (Sociedad de Ingeniería de Software y Tecnologías de Desarrollo de Software) with the host university
+organizer_country: [europe]
+proceedings: SISTEDES Digital Library
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2, 3]
+  conference_months: [6]
+links:
+  website: https://sistedes2027.spilab.es/prole/
+notes:
+- Spanish national conference on programming and programming languages, held within the joint SISTEDES Jornadas (with JISBD and JCIS)
+- Covers language design and implementation, semantics, program analysis and verification, formal methods, and LLMs for these topics
+- Papers in Spanish or English, 4 to 15 pages, submitted through EasyChair
+- Original papers, tutorials, tool demos and work in progress are reviewed by at least 3 reviewers
+- Already published relevant papers can be presented; only a summary goes into the proceedings
+- Accepted papers go to the PROLE proceedings in the SISTEDES Digital Library
+- Selected papers are invited to a special issue of the Journal of Logical and Algebraic Methods in Programming (Elsevier)
+- Not ranked in ICORE2026
+editions:
+- year: 2026
+  label: 25th edition (XXV PROLE)
+  start: 2026-06-16
+  end: 2026-06-18
+  location: Alicante, Spain
+  url: https://sistedes.lucentia.es/prole/
+  deadlines:
+  - kind: submission
+    date: 2026-03-06
+    label: Extended from February 27
+  - kind: notification
+    date: 2026-03-27
+  - kind: camera_ready
+    date: 2026-04-11
+- year: 2027
+  label: 26th edition (XXVI PROLE)
+  start: 2027-06-15
+  end: 2027-06-17
+  location: Zaragoza, Spain
+  url: https://sistedes2027.spilab.es/prole/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-02-04
+  - kind: notification
+    date: 2027-03-19
+  - kind: camera_ready
+    date: 2027-04-06
+sources:
+- https://sistedes2027.spilab.es/prole/
+- https://sistedes.lucentia.es/prole/
+- https://portal.core.edu.au/conf-ranks/?search=PROLE&by=all&source=ICORE2026
+last_verified: 2026-12-23

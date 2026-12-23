@@ -1,0 +1,66 @@
+id: quest-is
+name: QUEST-IS
+full_name: International Conference on Quantum Engineering Sciences and Technologies for Industry and Services
+type: conference
+tier: minor
+areas: [general, communications, crypto]
+region: europe
+language: english
+frequency: biennial
+organizer: SEE (French electrical and electronics engineering society)
+organizer_country: [europe]
+proceedings: Springer CCIS
+archival: true
+rank:
+  core: Unranked
+acceptance_rate: 57% (2025, 68/120)
+typical:
+  deadline_months: [4]
+  conference_months: [12]
+links:
+  website: https://conference-questis.org/
+notes:
+- Also called the International Quantum Engineering Conference and Exhibition
+- Covers quantum computing and algorithms, quantum communications and QKD, quantum sensors, post-quantum hybrids and enabling technologies
+- 2025 proceedings appeared as Springer CCIS volumes 2743 and 2744 with 68 full papers
+- Full papers of 5 to 8 pages (camera-ready up to 10), double-anonymous review with 2 to 3 reviews and a rebuttal
+- An artifact description appendix is mandatory; artifact evaluation is optional
+- About 250 participants in 2025; academic program combined with an industry exhibition
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st edition
+  start: 2025-12-01
+  end: 2025-12-04
+  location: Paris, France
+  url: https://conference-questis.org/quest-is-2025/
+  status: confirmed
+- year: 2027
+  label: 2nd edition
+  start: 2027-12-06
+  end: 2027-12-10
+  location: Palaiseau (Paris-Saclay), France
+  url: https://conference-questis.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-04-05
+    time: "23:59"
+    tz: CEST
+    label: Full papers
+  - kind: notification
+    date: 2027-07-05
+  - kind: camera_ready
+    date: 2027-09-13
+sources:
+- https://conference-questis.org/
+- https://conference-questis.org/quest-is-2027/authors/call-for-papers/
+- https://conference-questis.org/quest-is-2027/authors/authors-instructions/
+- https://conference-questis.org/wp-content/uploads/2026/11/2027-CFP-QUEST-IS-2027-V3.pdf
+- https://conference-questis.org/quest-is-2025/program/proceedings/
+- https://link.springer.com/book/10.1007/978-3-032-13852-1
+- https://portal.core.edu.au/conf-ranks/?search=QUEST&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The CFP PDF gives April 5, 2027 under key dates but April 26 in one sentence; the web pages say April 5
+- The author instructions say final decisions come by August 8, 2027 at the latest, the CFP PDF says July 5

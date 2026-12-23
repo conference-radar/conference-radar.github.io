@@ -1,0 +1,49 @@
+id: seai-wacv
+name: SEAI (WACV)
+full_name: Workshop on Social Embodied AI
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: north-america
+language: english
+organizer: University of Illinois Urbana-Champaign with Rutgers University, University of Southern California, Tsinghua University and PediaMed AI co-organizers; co-located with WACV
+organizer_country: [usa, china]
+proceedings: None (non-archival; not in the WACV proceedings)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [10]
+  conference_months: [1]
+links:
+  website: https://wacv27seai.synoring.ai/
+notes:
+- Embodied agents that perceive and act on social context, human-robot interaction and collaboration
+- First edition, a half-day in-person workshop at WACV 2027
+- Non-archival; work in progress, position papers and benchmark proposals are welcome
+- Double-blind review on OpenReview, WACV workshop template
+- Not related to SEAI, the IEEE conference on software engineering and artificial intelligence
+editions:
+- year: 2027
+  label: 1st edition, with WACV 2027
+  start: 2027-01-05
+  end: 2027-01-05
+  location: Disney Springs, Buena Vista, Florida, USA (with WACV 2027)
+  url: https://wacv27seai.synoring.ai/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-10-20
+    time: "23:59"
+    tz: UTC-5
+  - kind: notification
+    date: 2026-11-27
+    label: Last day of the decision period (from November 20)
+sources:
+- https://wacv27seai.synoring.ai/
+- https://wacv.thecvf.com/Conferences/2027/Workshops
+- https://portal.core.edu.au/conf-ranks/?search=SEAI&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The workshop site still says the day is to be decided; January 5 (morning) is from the WACV 2027 workshop list
+- Whether the workshop will continue after WACV 2027 is not announced

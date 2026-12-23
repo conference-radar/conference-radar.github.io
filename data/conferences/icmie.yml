@@ -1,0 +1,63 @@
+id: icmie
+name: ICMIE
+full_name: International Conference on Measurement, Instrumentation, and Electronics
+type: conference
+tier: minor
+areas: [general, communications]
+region: china
+language: english
+frequency: annual
+organizer: Nanjing University of Science and Technology (2027); the sponsoring Chinese university changes
+organizer_country: [china]
+proceedings: Conference proceedings (2022 and 2023 in IEEE Xplore; 2027 publisher not named)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6]
+  conference_months: [10, 11]
+links:
+  website: https://www.icmie.org/
+notes:
+- Sponsored by Nanjing University of Science and Technology in 2027; IEEE and Zhejiang University (Hangzhou) in 2026 and Northwestern Polytechnical University (Taicang) in 2025
+- The site links the 2022 and 2023 proceedings in IEEE Xplore; the 2027 pages only say ICMIE 2027 Conference Proceedings
+- Covers sensing, precision measurement, instrumentation, electronic testing and fault diagnosis
+- Papers of 4 to 10 pages; abstract-only presentation is also possible
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 9th ICMIE
+  start: 2026-11-20
+  end: 2026-11-22
+  location: Hangzhou, China
+  url: https://www.icmie.org/2026.html
+  status: confirmed
+- year: 2027
+  label: 10th ICMIE
+  start: 2027-10-22
+  end: 2027-10-24
+  location: Nanjing, China
+  url: https://www.icmie.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-06-01
+    label: Full paper or abstract
+  - kind: notification
+    date: 2027-07-01
+  - kind: camera_ready
+    date: 2027-07-20
+    label: Camera-ready and registration
+sources:
+- https://www.icmie.org/
+- https://www.icmie.org/sub.html
+- https://www.icmie.org/2026.html
+- https://www.icmie.org/2025.html
+- https://www.icmie.org/2023.html
+- https://www.icmie.org/2022.html
+- https://portal.core.edu.au/conf-ranks/?search=ICMIE&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Publisher of the 2027 proceedings not named; publication of the 2025 and 2026 papers not confirmed
+- 2026 submission deadline no longer shown on the site
+- Deadline time and time zone not stated

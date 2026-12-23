@@ -1,0 +1,58 @@
+id: iccosd
+name: ICCoSD
+full_name: International Conference on Communication and Smart Devices
+type: conference
+tier: minor
+areas: [communications, systems]
+region: south-asia
+language: english
+organizer: Department of Electronics and Communication Engineering, Birla Institute of Technology, Mesra
+organizer_country: [india]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [7, 12]
+links:
+  website: https://iccosd.vercel.app/
+notes:
+- Run by the ECE department of BIT Mesra in Ranchi, India, with IEEE technical co-sponsorship
+- The 2025 proceedings are in IEEE Xplore; accepted 2026 papers are considered for it
+- Double-blind review, up to 6 pages in IEEE format
+- Covers VLSI and embedded systems, signal and image processing, next generation communication systems, and sensors and MEMS
+- The 2026 paper deadline was extended by one week
+- Moved from July in 2025 to December in 2026
+editions:
+- year: 2026
+  start: 2026-12-17
+  end: 2026-12-18
+  location: Ranchi, India (hybrid)
+  url: https://iccosd.vercel.app/
+  deadlines:
+  - kind: submission
+    date: 2026-07-22
+    label: Extended from Jul 15
+  - kind: notification
+    date: 2026-10-09
+  - kind: camera_ready
+    date: 2026-11-15
+- year: 2025
+  start: 2025-07-25
+  end: 2025-07-26
+  location: Ranchi, India
+  url: https://doi.org/10.1109/iccosd66074.2025
+sources:
+- https://iccosd.vercel.app/
+- https://iccosd.vercel.app/call-for-papers
+- https://iccosd.vercel.app/about
+- https://bitmesra.ac.in/Event_Files/iccosd-10.pdf
+- https://doi.org/10.1109/iccosd66074.2025
+- https://api.crossref.org/works/10.1109/iccosd66074.2025.11348155
+- https://portal.core.edu.au/conf-ranks/?search=ICCoSD&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No 2027 edition is announced on the official site yet
+- Dates of the 2025 edition come from the IEEE proceedings record, not from the current official site
+- Frequency is not stated on the official site

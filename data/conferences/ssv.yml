@@ -1,0 +1,69 @@
+id: ssv
+name: SSV
+full_name: Latin-American Workshop on Safe and Secure Vehicles
+type: workshop
+tier: minor
+areas: [systems, security]
+region: latin-america
+language: mixed
+frequency: annual
+organizer: Federal University of Santa Catarina (UFSC), with SBESC (Brazilian Computing Society, SBC)
+organizer_country: [other]
+proceedings: IEEE Xplore (papers in English, with SBESC); SBC OpenLib (papers in Portuguese or Spanish)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [10]
+  conference_months: [11]
+links:
+  website: https://sbesc.lisha.ufsc.br/sbesc2026/SSV+Special+Session
+notes:
+- Forum on computing systems for vehicles, held with SBESC, the Brazilian Symposium on Computing Systems Engineering
+- Topics include V2X, driver assistance, safe use of AI in vehicles, and security threats to cyber-physical systems
+- A separate workshop in 2024 (proceedings title Latin American Workshop on Dependability and Safety in Automotive Systems) and 2025; run as a special session of SBESC in 2026
+- Papers up to 6 pages in IEEE two-column format, in English, Portuguese or Spanish (2026)
+- In 2026 full papers in English are published by IEEE CPS and indexed in IEEE Xplore, the others in SBC OpenLib (SOL)
+- The 4-page papers of 2025 went to SBC OpenLib; 11 papers were presented that year
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 2nd edition, with SBESC 2025
+  start: 2025-11-24
+  end: 2025-11-24
+  location: Campinas, Brazil (Unicamp, with SBESC 2025)
+  url: https://sbesc.lisha.ufsc.br/sbesc2025/Safe+and+Secure+Vehicles+Workshop
+  deadlines:
+  - kind: submission
+    date: 2025-10-10
+    time: "23:59"
+    tz: UTC-3
+    label: Papers (extended from 2025-10-03)
+  - kind: notification
+    date: 2025-11-10
+  - kind: camera_ready
+    date: 2025-11-20
+- year: 2026
+  label: Special session of SBESC 2026
+  start: 2026-11-26
+  end: 2026-11-26
+  location: Salvador, Brazil (with SBESC 2026 and LADC 2026)
+  url: https://sbesc.lisha.ufsc.br/sbesc2026/SSV+Special+Session
+  deadlines:
+  - kind: submission
+    date: 2026-10-11
+    time: "23:59"
+    tz: UTC-3
+    label: Papers (extended from 2026-10-04)
+  - kind: notification
+    date: 2026-11-02
+  - kind: camera_ready
+    date: 2026-11-08
+sources:
+- https://sbesc.lisha.ufsc.br/sbesc2026/SSV+Special+Session
+- https://sbesc.lisha.ufsc.br/sbesc2025/Safe+and+Secure+Vehicles+Workshop
+- https://sbesc.lisha.ufsc.br/sbesc2024
+- https://portal.core.edu.au/conf-ranks/?search=SSV&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Whether SSV returns as a workshop or stays a special session in 2027

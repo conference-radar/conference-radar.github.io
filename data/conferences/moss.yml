@@ -1,0 +1,50 @@
+id: moss
+name: MOSS
+full_name: Workshop on Methods and Opportunities at Small Scale
+type: workshop
+tier: minor
+areas: [ai, nlp]
+region: north-america
+language: english
+frequency: annual
+organizer: Organizers from Google DeepMind, UC San Diego, Harvard, Bocconi, CMU, NYU, UC Berkeley and Stanford; held with COLM or ICML
+organizer_country: [usa]
+proceedings: None (non-archival; accepted papers listed on the workshop website)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [7, 10]
+links:
+  website: https://sites.google.com/view/moss-colm-2026/
+notes:
+- Workshop on what small-scale experiments can show about language models and training
+- 1st edition at ICML 2025 in Vancouver, 2nd at COLM 2026 in San Francisco
+- "Two tracks in 2026: small-scale frontier (4 pages, models up to 3B parameters) and free-tier Colab notebooks"
+- Double-blind review on OpenReview; submissions and reviews are not public
+- Non-archival, so papers can be submitted elsewhere; COLM 2026 main conference papers are also accepted
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 2nd edition, with COLM 2026
+  start: 2026-10-09
+  end: 2026-10-09
+  location: San Francisco, USA (co-located with COLM 2026)
+  url: https://sites.google.com/view/moss-colm-2026/
+  deadlines:
+  - kind: submission
+    date: 2026-07-03
+    tz: AoE
+    label: Papers and notebooks
+  - kind: notification
+    date: 2026-07-24
+sources:
+- https://sites.google.com/view/moss-colm-2026/
+- https://sites.google.com/view/moss-colm-2026/call-for-papers
+- https://sites.google.com/view/moss-colm-2026/organizing-committee
+- https://sites.google.com/view/moss2025
+- https://portal.core.edu.au/conf-ranks/?search=MOSS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2027 edition and its host conference not announced

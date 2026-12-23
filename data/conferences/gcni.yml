@@ -1,0 +1,53 @@
+id: gcni
+name: GCNI
+full_name: IWQoS Workshop on Generative Cloud-Network Infrastructure
+type: workshop
+tier: minor
+areas: [networking, systems]
+region: worldwide
+language: english
+organizer: Workshop organizers led by the National Key Laboratory of Advanced Communication Networks (China); co-located with IEEE/ACM IWQoS
+organizer_country: [china]
+proceedings: IEEE Xplore (in the IWQoS proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5]
+  conference_months: [6]
+links:
+  website: https://gcni-workshop.github.io/gcni-workshop-2026/
+notes:
+- Workshop on infrastructure that joins networking, computing, storage and sensing, including traffic engineering, in-network computing and space-air-ground networks
+- Held with IEEE/ACM IWQoS 2026 in Istanbul as a half-day workshop with six papers
+- Papers up to six pages in two-column IEEE format including references, double-blind review, submitted on HotCRP
+- Papers of the 2026 edition appear in the main IWQoS 2026 proceedings volume
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: With IWQoS 2026
+  start: 2026-06-29
+  end: 2026-06-29
+  location: Istanbul, Türkiye (co-located with IWQoS 2026)
+  url: https://gcni-workshop.github.io/gcni-workshop-2026/
+  deadlines:
+  - kind: submission
+    date: 2026-05-13
+    tz: AoE
+    label: Extended
+  - kind: notification
+    date: 2026-05-22
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-05-29
+    tz: AoE
+sources:
+- https://gcni-workshop.github.io/gcni-workshop-2026/
+- https://iwqos2026.ieee-iwqos.org/call-workshop-papers
+- https://iwqos2026.ieee-iwqos.org/workshops-program
+- https://iwqos2026.ieee-iwqos.org/submission-guidelines
+- https://www.proceedings.com/content/086/086950webtoc.pdf
+- https://portal.core.edu.au/conf-ranks/?search=GCNI&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No other edition found, so frequency is not known

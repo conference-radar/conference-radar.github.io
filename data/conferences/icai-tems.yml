@@ -1,0 +1,66 @@
+id: icai-tems
+name: IEEE ICAI-TEMS
+full_name: IEEE International Conference on Application of Information Technologies in Engineering, Management and Science
+type: conference
+tier: minor
+areas: [general, ai]
+region: europe
+language: english
+frequency: annual
+organizer: IEEE Technology and Engineering Management Society (TEMS)
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7, 8]
+  conference_months: [11]
+links:
+  website: https://www.icai-tems.eu/
+notes:
+- Sponsored by IEEE TEMS; started in 2025, 3rd edition in 2027
+- "All editions so far are in Italy: Cosenza (University of Calabria) 2025, Pisa 2026, Rome 2027"
+- 2025 proceedings are in IEEE Xplore; accepted 2027 papers will be submitted for inclusion
+- Double-blind review, up to 8 pages in IEEE format
+- Applied IT in engineering and management, including AI, IoT, digital twins, blockchain and supply chains
+- The paper deadline was extended in both 2025 and 2026
+editions:
+- year: 2027
+  label: 3rd ICAI-TEMS
+  start: 2027-11-09
+  end: 2027-11-12
+  location: Rome, Italy
+  url: https://www.icai-tems.eu/
+  deadlines:
+  - kind: submission
+    date: 2027-07-01
+    label: Full papers
+  - kind: notification
+    date: 2027-09-01
+  - kind: camera_ready
+    date: 2027-10-01
+- year: 2026
+  label: 2nd ICAI-TEMS
+  start: 2026-11-10
+  end: 2026-11-13
+  location: Pisa, Italy
+  url: https://www.icai-tems.eu/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-08-25
+    label: Full papers (extended from Aug 1)
+  - kind: notification
+    date: 2026-09-20
+  - kind: camera_ready
+    date: 2026-10-10
+sources:
+- https://www.icai-tems.eu/
+- https://www.icai-tems.eu/call_for_paper.html
+- https://www.icai-tems.eu/editions.html
+- https://www.icai-tems.eu/2026/
+- https://www.icai-tems.eu/2025/
+- https://portal.core.edu.au/conf-ranks/?search=ICAI-TEMS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The venue in Rome is still marked as to be decided on the official site

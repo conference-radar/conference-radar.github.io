@@ -1,0 +1,69 @@
+id: icedge
+name: ICEdge
+full_name: International Conference on Intelligent Computing and Systems at the Edge
+type: conference
+tier: minor
+areas: [systems, ai, security, networking]
+region: south-asia
+language: english
+frequency: annual
+organizer: Indian Institute of Science (IISc), Bengaluru
+organizer_country: [india]
+proceedings: IEEE Xplore
+archival: true
+fee: "16,000 INR regular non-member, 14,000 INR IEEE member (2026, Indian affiliation); 48,000 INR and 42,000 INR for other affiliations"
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [12]
+links:
+  website: https://icedge.org/
+notes:
+- Young conference (first edition in 2025) on AI and IoT at the edge, from circuits and devices to systems, software and security
+- Held at IISc in Bengaluru, India in both 2025 and 2026
+- Double-blind review through Microsoft CMT, up to 6 pages in the IEEE template plus one page for references
+- Accepted papers become part of the IEEE proceedings if they are presented and the camera-ready version passes the AI-content check
+- Top papers are invited to IEEE Design & Test
+- Each paper needs one regular registration even when a student presents it
+- Has a separate student forum and R&D showcase with its own deadline
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st edition
+  start: 2025-12-18
+  end: 2025-12-20
+  location: IISc, Bengaluru, India
+  url: https://icedge.org/2025/
+  deadlines:
+  - kind: submission
+    date: 2025-07-29
+    label: Extended from 2025-07-15
+  - kind: notification
+    date: 2025-09-15
+  - kind: camera_ready
+    date: 2025-09-29
+- year: 2026
+  label: 2nd edition
+  start: 2026-12-17
+  end: 2026-12-19
+  location: IISc, Bengaluru, India
+  url: https://icedge.org/
+  deadlines:
+  - kind: submission
+    date: 2026-07-29
+    label: Extended from 2026-07-15
+  - kind: camera_ready
+    date: 2026-10-08
+sources:
+- https://icedge.org/
+- https://icedge.org/submission-guidelines/
+- https://icedge.org/call-for-papers-guidelines/
+- https://icedge.org/accepted-papers-and-ai-policy/
+- https://icedge.org/registration-rates/
+- https://icedge.org/wp-content/uploads/2026/04/ICEdge_CFP_Option2_2026_V1.pdf
+- https://icedge.org/2025/
+- https://portal.core.edu.au/conf-ranks/?search=ICEdge&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2027 edition not announced yet

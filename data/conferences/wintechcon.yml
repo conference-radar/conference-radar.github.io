@@ -1,0 +1,72 @@
+id: wintechcon
+name: WinTechCon
+full_name: IEEE International Women in Technology Conference (WINTECHCON)
+type: conference
+tier: minor
+areas: [systems, communications, ai, security]
+region: south-asia
+language: english
+frequency: annual
+organizer: IEEE Bangalore Section, IEEE CAS Bangalore Chapter and IEEE WIE AG Bangalore Section
+organizer_country: [india]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6]
+  conference_months: [11]
+links:
+  website: https://wintechcon.com/
+notes:
+- IEEE conference in Bengaluru where women in technology present their work, with strong semiconductor industry support
+- Topics include VLSI design, AI accelerators, embedded systems, hardware security, test, verification and chip packaging
+- The primary author should be a woman, and at least one presenter must be a woman; men can be co-authors
+- Anonymous papers of 4 to 6 pages in the IEEE format, submitted through Microsoft CMT
+- Accepted and presented papers are submitted to IEEE Xplore for possible publication
+- Also has tutorials, project demos and posters
+- Different from ACM WiNTECH, the wireless testbed workshop
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 6th edition
+  start: 2025-11-12
+  end: 2025-11-13
+  location: Bengaluru, India (Radisson Blu Marathahalli)
+  url: https://wintechcon.com/archive/2025/
+  deadlines:
+  - kind: submission
+    date: 2025-06-23
+    time: "12:00"
+    tz: IST
+    label: Papers, tutorials and demos (final extension)
+- year: 2026
+  label: 7th edition
+  start: 2026-11-18
+  end: 2026-11-19
+  location: Bengaluru, India (Radisson Blu Marathahalli)
+  url: https://wintechcon.com/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-06-15
+    label: Papers, tutorials and demos (extended from 2026-05-17)
+  - kind: notification
+    date: 2026-09-07
+    label: Papers
+  - kind: notification
+    date: 2026-09-15
+    label: Demos, tutorials and posters
+  - kind: camera_ready
+    date: 2026-11-12
+sources:
+- https://wintechcon.com/
+- https://wintechcon.com/papers.html
+- https://wintechcon.com/archive/2025/
+- https://www.proceedings.com/content/084/084934webtoc.pdf
+- https://portal.core.edu.au/conf-ranks/?search=WINTECHCON&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The time of the 2026 submission deadline is not stated
+- The 2026 volume was not checked in IEEE Xplore
+- 2027 edition not announced

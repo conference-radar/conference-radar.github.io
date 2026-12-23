@@ -1,0 +1,70 @@
+id: ai-r2d2
+name: AI-R2D2
+full_name: Workshop on AI for Resilient & Responsible DeFi Dynamics
+type: workshop
+tier: minor
+areas: [ai, security]
+region: worldwide
+language: english
+organizer: Rensselaer Polytechnic Institute with Stevens Institute of Technology, University of Washington, University of Connecticut and Vassar College
+organizer_country: [usa]
+proceedings: IEEE Xplore (IEEE ICBC proceedings) in 2026
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3, 10]
+  conference_months: [6, 11]
+links:
+  website: https://ai-r2d2.github.io/
+notes:
+- Workshop on AI for decentralized finance, including fraud detection, smart contract auditing, risk monitoring and governance
+- Host conference changes; 1st edition at ACM ICAIF 2025 (Singapore), 2nd at IEEE ICBC 2026 (Brisbane)
+- Held in 2026 as one combined session with the DISTRESS and BITES workshops; both state that papers go to the ICBC proceedings and IEEE Xplore
+- Papers of 4 to 8 pages in IEEE format, submitted via EDAS; ICBC workshop papers are double-blind
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st edition, with ACM ICAIF 2025
+  start: 2025-11-16
+  end: 2025-11-16
+  location: Singapore (co-located with ACM ICAIF 2025)
+  url: https://ai-r2d2.github.io/ICAIF2025/index.html
+  deadlines:
+  - kind: submission
+    date: 2025-10-15
+    label: Extended from 2025-09-30
+- year: 2026
+  label: 2nd edition, with IEEE ICBC 2026
+  start: 2026-06-05
+  end: 2026-06-05
+  location: Brisbane, Australia (co-located with IEEE ICBC 2026)
+  url: https://ai-r2d2.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-03-30
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2026-03-25
+  - kind: notification
+    date: 2026-04-20
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-04-30
+    time: "23:59"
+    tz: AoE
+sources:
+- https://ai-r2d2.github.io/
+- https://ai-r2d2.github.io/ICAIF2025/index.html
+- https://icbc2026.ieee-icbc.org/ieee-icbc-2026-91/pages/ieee-distress-bites-and-r2d2
+- https://icbc2026.ieee-icbc.org/ieee-icbc-2026-91/pages/bites
+- https://distress-sse.github.io/distress-sse/
+- https://icbc2026.ieee-icbc.org/call-workshop-papers
+- https://icbc2026.ieee-icbc.org/registration-policies
+- https://portal.core.edu.au/conf-ranks/?search=AI-R2D2&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The AI-R2D2 page itself does not name the proceedings; IEEE Xplore is taken from the ICBC 2026 site and the workshops sharing the session
+- Proceedings of the 2025 edition not stated
+- Next edition and its host conference not announced

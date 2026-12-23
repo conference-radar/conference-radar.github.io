@@ -1,0 +1,60 @@
+id: vreid-xfd
+name: VReID-XFD
+full_name: Workshop on Video-based Human Recognition at Extreme Far Distances
+type: workshop
+tier: minor
+areas: [vision, ai, security]
+region: north-america
+language: english
+paused: Not on the WACV 2027 workshop list (checked 2026-12-23)
+organizer: Universidade da Beira Interior (UBI), Portugal; co-located with WACV 2026
+organizer_country: [europe]
+proceedings: WACV Workshops proceedings (CVF Open Access, IEEE Xplore)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [12]
+  conference_months: [3]
+links:
+  website: https://www.it.ubi.pt/VReID-XFD/
+notes:
+- Half-day workshop on recognizing people in video from very long distances, mainly from drones
+- 1st edition at WACV 2026 in Tucson, in person
+- Combines a research paper track with reports from the DetReIDX challenge on Kaggle
+- Papers up to 8 pages plus references in the WACV format, double-blind review
+- Accepted papers appear in the WACV 2026 workshop proceedings on CVF Open Access
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition, with WACV 2026
+  start: 2026-03-07
+  end: 2026-03-07
+  location: Tucson, Arizona, USA (with WACV 2026)
+  url: https://www.it.ubi.pt/VReID-XFD/
+  deadlines:
+  - kind: submission
+    date: 2025-12-20
+    tz: AoE
+    label: Regular track
+  - kind: submission
+    date: 2025-12-27
+    tz: AoE
+    label: Competition track
+  - kind: notification
+    date: 2026-01-06
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-01-08
+    tz: AoE
+sources:
+- https://www.it.ubi.pt/VReID-XFD/
+- https://wacv.thecvf.com/Conferences/2026/Workshops
+- https://media.eventhosts.cc/Conferences/WACV2026/wacv_2026_program_v18_Digital.pdf
+- https://openaccess.thecvf.com/WACV2026_workshops/VReID-XFD
+- https://wacv.thecvf.com/Conferences/2027/Workshops
+- https://portal.core.edu.au/conf-ranks/?search=VReID&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The workshop site says 6 March 2026 in most places and 6 to 7 March in others; the official WACV 2026 program lists it on Saturday 7 March, which is used here
+- Whether a second edition will be held is not announced

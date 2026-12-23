@@ -1,0 +1,79 @@
+id: engage
+name: ENGAGE
+full_name: International Workshop on Empowering Novel Geometric Algebra for Graphics and Engineering
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: ENGAGE organizing committee, with Computer Graphics International (CGI)
+organizer_country: [international]
+proceedings: Springer LNCS
+archival: true
+rank:
+  core: Unranked
+acceptance_rate: "88% (2025, 14/16)"
+typical:
+  deadline_months: [4]
+  conference_months: [7]
+links:
+  website: https://engage-workshop.org/
+notes:
+- One-day workshop on geometric algebra for computer graphics, vision and engineering, co-located with CGI every year
+- Started in 2016 as GACSE; named ENGAGE since 2017
+- Own Springer LNCS volumes for 2022 and 2025; other years since 2019 mostly appear in the CGI LNCS volumes
+- The 2026 edition took abstracts only, with papers invited to a journal collection; the 2027 edition has an LNCS track again
+- Extended papers can go to a topical collection of the journal Advances in Applied Clifford Algebras
+- Moves with CGI (Geneva 2024, Hong Kong 2025, London 2026, Cairns 2027)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-07-06
+  end: 2026-07-06
+  location: London, UK
+  url: https://engage-workshop.org/cgi2026
+  deadlines:
+  - kind: abstract
+    date: 2026-04-30
+    time: "23:59"
+    tz: UTC
+    label: Extended from Apr 2
+  - kind: notification
+    date: 2026-05-12
+    time: "23:59"
+    tz: UTC
+- year: 2027
+  start: 2027-07-05
+  end: 2027-07-05
+  location: Cairns, Australia (James Cook University)
+  url: https://engage-workshop.org/
+  deadlines:
+  - kind: submission
+    date: 2027-04-20
+    time: "23:59"
+    tz: UTC
+    label: LNCS papers
+  - kind: notification
+    date: 2027-05-15
+    time: "23:59"
+    tz: UTC
+    label: Preliminary notification
+  - kind: other
+    date: 2027-05-31
+    time: "23:59"
+    tz: UTC
+    label: Revised papers
+  - kind: notification
+    date: 2027-06-05
+    time: "23:59"
+    tz: UTC
+    label: Final notification
+sources:
+- https://engage-workshop.org/
+- https://engage-workshop.org/cgi2026
+- https://link.springer.com/book/10.1007/978-3-032-22539-9
+- https://portal.core.edu.au/conf-ranks/?search=ENGAGE&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The site calls the April 20, 2027 date an abstract submission in its header but a paper submission in the guidelines

@@ -1,0 +1,64 @@
+id: web-studies
+name: Web Studies (WS)
+full_name: International Conference on Web Studies
+type: conference
+tier: minor
+areas: [data, ai, general]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Web Studies organizers; hosted by Università del Piemonte Orientale in 2026, in cooperation with ACM SIGWEB
+organizer_country: [international]
+proceedings: ACM DL (ICPS)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6, 7]
+  conference_months: [10]
+links:
+  website: https://ws5.sciencesconf.org/
+notes:
+- Small multidisciplinary conference on the Web as an object of study, mixing computer science, social sciences, humanities, design and art
+- "Theme of 2026: the generative Web, with generative AI as interface, infrastructure and ecosystem"
+- Editions so far were in Toluca (2010), Paris (2018), online, Mexico City and Alessandria (2026)
+- Two stages, first an anonymized abstract for the talk, then a full manuscript for the proceedings with double-blind review
+- Acceptance for a talk does not mean acceptance for the proceedings
+- Full papers are normally 4 to 6 ACM pages; also short papers, posters, demos, panels, workshops and artistic work
+- ACM ICPS open access charges can apply to authors outside ACM Open institutions
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: WS.5
+  start: 2026-10-21
+  end: 2026-10-23
+  location: Alessandria, Italy (Università del Piemonte Orientale)
+  url: https://ws5.sciencesconf.org/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-06-22
+    label: Abstract or proposal
+  - kind: notification
+    date: 2026-06-28
+    label: Acceptance for presentation
+  - kind: submission
+    date: 2026-07-31
+    label: Manuscript for the proceedings
+  - kind: notification
+    date: 2026-09-18
+    label: Paper decisions
+  - kind: camera_ready
+    date: 2026-10-10
+    label: Revised manuscripts
+sources:
+- https://ws5.sciencesconf.org/
+- https://ws5.sciencesconf.org/page/dates?lang=en
+- https://ws5.sciencesconf.org/page/call?lang=en
+- https://ws5.sciencesconf.org/page/policies?lang=en
+- https://portal.core.edu.au/conf-ranks/?search=Web+Studies&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The call says ACM ICPS will publish the 2026 proceedings, while the policies page still says "if approved"; the volume comes out after the event and was not checked
+- Deadline times and time zone not stated
+- Next edition not announced

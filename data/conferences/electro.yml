@@ -1,0 +1,52 @@
+id: electro
+name: ELECTRO
+full_name: Congreso Internacional de Ingeniería Electrónica (International Congress of Electronic Engineering, Chihuahua)
+type: conference
+tier: domestic
+areas: [general, communications, ai]
+region: latin-america
+language: mixed
+frequency: annual
+organizer: Tecnológico Nacional de México, Instituto Tecnológico de Chihuahua
+organizer_country: [other]
+proceedings: Revista ELECTRO (ISSN 3061-774X)
+archival: true
+rank:
+  core: Unranked
+fee: 3600 MXN for presenters, up to 2 papers (2026)
+typical:
+  deadline_months: [6, 7]
+  conference_months: [10]
+links:
+  website: https://itchihuahua.mx/congreso_electro/
+notes:
+- Mexican conference on electronics, mechatronics and computing; 48th edition in 2026
+- Papers in Spanish or English, at least 6 pages in IEEE two-column format
+- Anonymous peer review through EasyChair
+- Presented papers appear in the yearly volume of Revista ELECTRO, indexed in Latindex
+- Presentation in person or online, as the author prefers
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 48th edition
+  start: 2026-10-07
+  end: 2026-10-09
+  location: Chihuahua, Mexico (hybrid)
+  url: https://itchihuahua.mx/congreso_electro/
+  deadlines:
+  - kind: submission
+    date: 2026-07-31
+    label: Website date (the PDF call says June 29)
+  - kind: notification
+    date: 2026-09-04
+  - kind: camera_ready
+    date: 2026-09-18
+sources:
+- https://itchihuahua.mx/congreso_electro/
+- https://itchihuahua.mx/congreso_electro/docs/call2026.pdf
+- https://portal.core.edu.au/conf-ranks/?search=ELECTRO&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2027 edition not yet announced
+- Annual frequency is inferred from the edition and volume numbering
+- The website and the PDF call give different 2026 submission deadlines; the website is taken as current

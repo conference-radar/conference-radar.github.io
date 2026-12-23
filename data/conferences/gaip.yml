@@ -1,0 +1,56 @@
+id: gaip
+name: GAIP
+full_name: Workshop on Generative AI for Photography
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: north-america
+language: english
+paused: Not among the 26 WACV 2027 workshops (checked 2026-12-23)
+organizer: Workshop organizers from Academia Sinica, University of Virginia and Purdue University; co-located with IEEE/CVF WACV
+organizer_country: [taiwan, usa]
+proceedings: IEEE Xplore and CVF Open Access (WACV workshop proceedings), archival track only
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [12]
+  conference_months: [3]
+links:
+  website: https://gaipw.github.io/wacv26/
+notes:
+- Workshop on generative AI for creating and editing photographs and film, including camera control and image restoration
+- Afternoon workshop at WACV 2026, the only edition listed on the series page
+- Archival track of up to 8 pages with double-blind review; accepted papers go into the WACV 2026 workshop proceedings
+- Two non-archival tracks of 4 to 8 pages, for new work and for previously published work
+- The 2026 program had 1 archival paper; most of the other posters were invited papers
+- At least one author must present in person
+- Not listed in CORE ICORE2026
+editions:
+- year: 2026
+  label: With WACV 2026
+  start: 2026-03-07
+  end: 2026-03-07
+  location: Tucson, Arizona, USA (with WACV 2026)
+  url: https://gaipw.github.io/wacv26/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-12-16
+    time: "23:59"
+    tz: PDT
+    label: Extended from 2025-12-05
+  - kind: notification
+    date: 2026-01-05
+  - kind: camera_ready
+    date: 2026-01-09
+    time: "23:59"
+    tz: PST
+sources:
+- https://gaipw.github.io/wacv26/
+- https://gaipw.github.io/index.html
+- https://wacv.thecvf.com/Conferences/2026/Workshops
+- https://openaccess.thecvf.com/WACV2026_workshops/GAIP
+- https://wacv.thecvf.com/Conferences/2027/Workshops
+- https://portal.core.edu.au/conf-ranks/?search=GAIP&by=all&source=ICORE2026
+last_verified: 2026-12-23

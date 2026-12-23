@@ -1,0 +1,77 @@
+id: efficient-reasoning
+name: Efficient Reasoning
+full_name: Workshop on Efficient Reasoning
+type: workshop
+tier: minor
+areas: [ai, nlp, systems]
+region: worldwide
+language: english
+frequency: annual
+organizer: Efficient Reasoning workshop organizers (UW-Madison, Caltech, UC San Diego, University of Washington, MIT, CMU and others); co-located with NeurIPS (2025) and COLM (2026)
+organizer_country: [usa]
+proceedings: None (non-archival)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7, 9]
+  conference_months: [10, 12]
+links:
+  website: https://wdlctc.github.io/efficient-reasoning-2026/
+notes:
+- Workshop on making reasoning models faster and cheaper, covering data, algorithms, systems, safety and applications
+- 1st edition at NeurIPS 2025 (275 submissions), 2nd edition at COLM 2026; the host conference changes
+- Non-archival, no official proceedings; papers under review elsewhere are welcome
+- Double-blind review on OpenReview; 4 to 10 pages of main text in COLM format in 2026
+- Hybrid format in both editions
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st edition, with NeurIPS 2025
+  start: 2025-12-06
+  end: 2025-12-06
+  location: San Diego, CA, USA
+  url: https://efficient-reasoning.github.io/
+  deadlines:
+  - kind: submission
+    date: 2025-09-08
+    tz: AoE
+    label: First round (extended from 2025-09-01)
+  - kind: notification
+    date: 2025-09-22
+    tz: AoE
+    label: First round
+  - kind: submission
+    date: 2025-10-01
+    tz: AoE
+    label: Second round
+  - kind: notification
+    date: 2025-10-15
+    tz: AoE
+    label: Second round
+  - kind: camera_ready
+    date: 2025-10-27
+    tz: AoE
+- year: 2026
+  label: 2nd edition, with COLM 2026
+  start: 2026-10-09
+  end: 2026-10-09
+  location: San Francisco, CA, USA
+  url: https://wdlctc.github.io/efficient-reasoning-2026/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-07-19
+    tz: AoE
+    label: Extended from 2026-07-12
+  - kind: notification
+    date: 2026-08-05
+    tz: AoE
+sources:
+- https://wdlctc.github.io/efficient-reasoning-2026/
+- https://efficient-reasoning.github.io/
+- https://portal.core.edu.au/conf-ranks/?search=Efficient+Reasoning&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No 3rd edition or host conference announced
+- Camera-ready deadline of the 2026 edition was never posted

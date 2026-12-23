@@ -1,0 +1,52 @@
+id: sg4si
+name: SG4SI
+full_name: Workshop on Scene Graph for Structured Intelligence
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: north-america
+language: english
+organizer: Researchers from National University of Singapore, University of Stuttgart, TU Munich and University of Oxford; co-located with WACV
+organizer_country: [singapore, europe]
+proceedings: IEEE Xplore and CVF Open Access (WACV Workshops proceedings), optional for authors
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [12]
+  conference_months: [3]
+links:
+  website: https://scene-graph.github.io/SG4SI-WACV26/
+notes:
+- Workshop on scene graph generation and its use in visual reasoning, multimodal generation and robotics
+- Long papers up to 8 pages, short and demo papers up to 4 pages, double-blind review on OpenReview
+- Authors choose whether a paper goes in the WACV workshop proceedings; papers already accepted elsewhere can be presented
+- 4 papers in the WACV 2026 workshop proceedings on CVF Open Access
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: With WACV 2026
+  start: 2026-03-07
+  end: 2026-03-07
+  location: Tucson, Arizona, USA
+  url: https://scene-graph.github.io/SG4SI-WACV26/
+  deadlines:
+  - kind: submission
+    date: 2025-12-20
+    time: "23:59"
+    tz: PST
+  - kind: notification
+    date: 2026-01-02
+  - kind: camera_ready
+    date: 2026-01-06
+    time: "23:59"
+    tz: PST
+sources:
+- https://scene-graph.github.io/SG4SI-WACV26/
+- https://scene-graph.github.io/
+- https://wacv.thecvf.com/Conferences/2026/WorkshopList
+- https://wacv.thecvf.com/Conferences/2027/Workshops
+- https://openaccess.thecvf.com/WACV2026_workshops/SG4SI
+- https://portal.core.edu.au/conf-ranks/?search=SG4SI&by=all&source=ICORE2026
+paused: "Not in the WACV 2027 workshop list; no other new edition found (checked 2026-12-23)"
+last_verified: 2026-12-23

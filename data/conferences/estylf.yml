@@ -1,0 +1,79 @@
+id: estylf
+name: ESTYLF
+full_name: Spanish Conference on Fuzzy Logic and Technologies
+name_local: Congreso Español sobre Tecnologías y Lógica Fuzzy
+type: conference
+tier: domestic
+areas: [ai]
+region: europe
+language: mixed
+frequency: annual
+organizer: ESTYLF steering committee (EUSFLAT), with a rotating host university
+organizer_country: [europe]
+proceedings: ESTYLF proceedings (PDF on the EUSFLAT website); Springer LNAI option through CAEPIA in 2026
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3, 5, 6]
+  conference_months: [7, 9, 11]
+links:
+  website: https://eusflat.org/estylf/
+notes:
+- Spanish conference on fuzzy logic and its applications; 25th edition in 2027
+- Co-located with CAEPIA in 2026 and with CEDI in 2024 and 2028; runs on its own in 2025 and 2027
+- In 2026 long papers went either to a Springer LNAI volume (English, double-blind) or to the CAEPIA/ESTYLF proceedings (English or Spanish); short papers on preliminary results went to the ESTYLF proceedings
+- The 2025 edition took abstracts of up to 2 pages only
+- The Enric Trillas Award is presented at the conference since 2026
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 24th edition, with CAEPIA 2026
+  start: 2026-11-11
+  end: 2026-11-13
+  location: Jaén, Spain
+  url: https://simidat.ujaen.es/caepia26/en/conferences/estylf/
+  deadlines:
+  - kind: submission
+    date: 2026-05-17
+    label: LNAI papers (extended from Apr 30)
+  - kind: submission
+    date: 2026-06-07
+    label: Proceedings papers (extended from May 15)
+  - kind: notification
+    date: 2026-06-16
+    label: LNAI papers
+  - kind: camera_ready
+    date: 2026-06-30
+    label: LNAI papers
+  - kind: notification
+    date: 2026-07-07
+    label: Proceedings papers
+  - kind: camera_ready
+    date: 2026-07-15
+    label: Proceedings papers
+- year: 2027
+  label: 25th edition
+  start: 2027-07-21
+  end: 2027-07-23
+  location: Gijón, Spain (University of Oviedo)
+  url: https://www.unioviedo.es/ESTYLF2027/
+  deadlines:
+  - kind: submission
+    date: 2027-03-31
+  - kind: notification
+    date: 2027-05-10
+sources:
+- https://eusflat.org/estylf/
+- https://www.unioviedo.es/ESTYLF2027/
+- https://www.unioviedo.es/ESTYLF2027/index.php/fechas-importantes/
+- https://www.unioviedo.es/ESTYLF2027/index.php/contribuciones/envio/
+- https://simidat.ujaen.es/caepia26/en/conferences/estylf/
+- https://simidat.ujaen.es/caepia26/en/cfp
+- https://estylf2025.uca.es/wp-content/uploads/2025/04/ESTYLF2025-CFP.pdf
+- https://portal.core.edu.au/conf-ranks/?search=ESTYLF&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2027 proceedings, paper format and languages not yet published
+- 2026 deadlines are those of the joint CAEPIA 2026 call, which covers the federated conferences
+- 2028 dates (June, Sevilla, with CEDI) are not fixed yet

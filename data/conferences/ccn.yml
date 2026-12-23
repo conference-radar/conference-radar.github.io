@@ -1,0 +1,82 @@
+id: ccn
+name: CCN
+full_name: Annual Conference on Cognitive Computational Neuroscience
+type: conference
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: CCN organizing committee
+organizer_country: [international]
+proceedings: CCN Proceedings (CCN-P, on OpenReview)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2, 4]
+  conference_months: [7, 8]
+links:
+  website: https://www.ccneuro.org/
+notes:
+- Forum for AI, neuroscience and cognitive science, running since 2017 (the 2020 meeting was postponed to 2021); 2027 is the 10th edition
+- "Two tracks: 8-page full papers with competitive selection, and 2-page extended abstracts"
+- Accepted 8-page papers are published in the CCN Proceedings with a DOI on OpenReview; this track started in 2025
+- 2-page abstracts get no DOI, are generally accepted when in scope (up to poster capacity) and may be under review elsewhere
+- Topics include representational alignment, interpretability of neural networks and brain-inspired AI
+- Mostly single track; talks are selected from both submission types and most work is shown as posters
+- Moves between Europe and North America (Amsterdam 2025, New York 2026, Edinburgh 2027)
+- The site states that there are no deadline extensions
+editions:
+- year: 2026
+  start: 2026-08-03
+  end: 2026-08-06
+  location: New York, USA (New York University)
+  url: https://2026.ccneuro.org/
+  deadlines:
+  - kind: abstract
+    date: 2026-02-09
+    tz: AoE
+    label: 8-page papers
+  - kind: submission
+    date: 2026-02-12
+    tz: AoE
+    label: 8-page papers
+  - kind: submission
+    date: 2026-04-02
+    tz: AoE
+    label: 2-page papers
+- year: 2027
+  start: 2027-07-26
+  end: 2027-07-29
+  location: Edinburgh, UK (Edinburgh International Conference Centre)
+  url: https://www.ccneuro.org/
+  deadlines:
+  - kind: abstract
+    date: 2027-02-01
+    tz: AoE
+    label: 8-page proceedings papers
+  - kind: submission
+    date: 2027-02-04
+    tz: AoE
+    label: 8-page proceedings papers
+  - kind: submission
+    date: 2027-04-01
+    tz: AoE
+    label: 2-page extended abstracts
+  - kind: notification
+    date: 2027-04-16
+    label: 2-page extended abstracts (conditional acceptance)
+  - kind: notification
+    date: 2027-05-03
+    label: 8-page proceedings papers
+sources:
+- https://www.ccneuro.org/
+- https://www.ccneuro.org/dates-and-deadlines/
+- https://www.ccneuro.org/call-for-papers/
+- https://2026.ccneuro.org/
+- https://2026.ccneuro.org/dates-and-deadlines/
+- https://2025.ccneuro.org/
+- https://2020.ccneuro.org/
+- https://portal.core.edu.au/conf-ranks/?search=CCN&by=all&source=ICORE2026
+last_verified: 2026-12-23

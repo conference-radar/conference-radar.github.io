@@ -1,0 +1,79 @@
+id: remar
+name: ReMAR
+full_name: IEEE International Conference on Reconfigurable Mechanisms and Robots
+type: conference
+tier: minor
+areas: [general, systems]
+region: worldwide
+language: english
+frequency: irregular
+organizer: ReMAR steering committee; 2027 host Queen Mary University of London
+organizer_country: [international]
+proceedings: IEEE Xplore (2024 edition)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1, 2]
+  conference_months: [6]
+links:
+  website: http://remarconference.org/
+notes:
+- Robotics conference on reconfigurable, metamorphic, deployable, origami-inspired, modular and soft mechanisms and robots
+- "Held every three years: London (2009), Tianjin (2012), Beijing (2015), Delft (2018), Toronto (2021), Chicago (2024), London (2027)"
+- The 2024 edition was the 6th IEEE/IFToMM conference, with proceedings in IEEE Xplore
+- Full papers of 6 to 8 pages are peer-reviewed; one-page abstracts are for posters only
+- Selected papers are reviewed further for journal special issues
+- Submissions go through the IEEE RAS PaperPlaza system
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 6th edition
+  start: 2024-06-24
+  end: 2024-06-27
+  location: Chicago, USA
+  url: https://sites.google.com/view/c3rl/remar2024
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2024-01-30
+    label: Full papers
+  - kind: notification
+    date: 2024-03-04
+  - kind: camera_ready
+    date: 2024-03-22
+- year: 2027
+  label: 7th edition
+  start: 2027-06-27
+  end: 2027-06-30
+  location: London, UK
+  url: http://remarconference.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-02-15
+    time: "23:59"
+    tz: PST
+    label: Full papers
+  - kind: notification
+    date: 2027-04-15
+    label: Full papers
+  - kind: camera_ready
+    date: 2027-05-01
+    label: Full papers
+  - kind: submission
+    date: 2027-05-15
+    time: "23:59"
+    tz: PDT
+    label: One-page poster abstracts
+sources:
+- http://remarconference.org/
+- http://remarconference.org/information/call-for-papers/
+- http://remarconference.org/committees/organizers/
+- https://ras.papercept.net/conferences/scripts/start.pl
+- https://sites.google.com/view/c3rl/remar2024
+- https://www.jc-iftomm.org/wp-content/uploads/2023/10/call-for-papers-ReMAR2024.pdf
+- https://portal.core.edu.au/conf-ranks/?search=ReMAR&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 site promises conference proceedings but does not name the publisher; IEEE Xplore is confirmed for 2024 only

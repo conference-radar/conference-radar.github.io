@@ -1,0 +1,59 @@
+id: eurocast
+name: EUROCAST
+full_name: International Conference on Computer Aided Systems Theory
+type: conference
+tier: minor
+areas: [general, systems, ai]
+region: europe
+language: english
+frequency: biennial
+organizer: Universidad de Las Palmas de Gran Canaria with Johannes Kepler University Linz and University of Applied Sciences Upper Austria
+organizer_country: [europe]
+proceedings: Springer LNCS (post-conference volumes with selected full papers)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [11]
+  conference_months: [2]
+links:
+  website: https://eurocast2026.fulp.es/
+notes:
+- Conference on systems theory and its computer tools, organized as a set of thematic workshops
+- Workshops cover metaheuristics, mechatronics, model-based design, signal processing, smart mobility and other applied topics
+- Held at the Museo Elder in Las Palmas de Gran Canaria in 2026
+- Submission is a two-page extended abstract; accepted ones go into a pre-conference volume with ISBN
+- Selected full papers appear after the conference in Springer LNCS (Nos. 15172 to 15174 for 2024)
+- Only papers presented in person are eligible for the LNCS volumes
+- Not listed in CORE ICORE2026
+fee: 500 EUR (2026)
+editions:
+- year: 2024
+  label: 19th edition
+  start: 2024-02-25
+  end: 2024-03-01
+  location: Las Palmas de Gran Canaria, Spain
+  url: https://eurocast2024.fulp.ulpgc.es/
+- year: 2026
+  label: 20th edition
+  start: 2026-02-23
+  end: 2026-02-27
+  location: Las Palmas de Gran Canaria, Spain (Museo Elder de la Ciencia y la Tecnología)
+  url: https://eurocast2026.fulp.es/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-11-15
+    label: Two-page extended abstract
+  - kind: notification
+    date: 2025-12-15
+sources:
+- https://eurocast2026.fulp.es/
+- https://eurocast2024.fulp.ulpgc.es/
+- https://portal.core.edu.au/conf-ranks/?search=EUROCAST&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadline time and time zone not stated
+- Deadline for the post-conference full papers not found on the official site
+- The LNCS volumes of the 2026 edition were not checked
+- Next edition not announced when checked

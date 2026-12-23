@@ -1,0 +1,63 @@
+id: ncci
+name: NCCI
+full_name: National Conference on Computer Innovations
+type: conference
+tier: minor
+areas: [general, ai, software, security]
+region: south-asia
+language: english
+frequency: annual
+organizer: Department of Computer Science and Engineering, Kathmandu University, with the Kathmandu University Computer Club
+organizer_country: [other]
+proceedings: Selected papers in a special edition of the Kathmandu University Journal of Science, Engineering and Technology (KUSET)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [11]
+  conference_months: [12]
+links:
+  website: https://ncci.ku.edu.np/
+notes:
+- One-day national computer science conference held at Kathmandu University in Dhulikhel, Nepal
+- Covers AI and language models, software engineering, systems, networks and cybersecurity, algorithms, HCI and applied informatics
+- Submitted papers are screened by a review committee; only selected papers go to a special edition of the KUSET journal
+- Full papers of 5 to 10 pages, short papers of 3 to 5 pages, and posters
+- The 2025 edition was in August and the 2026 edition in December
+- Papers of the 2025 edition can be read in the archive on the conference site
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-08-24
+  end: 2025-08-24
+  location: Dhulikhel, Nepal
+  url: https://ncci.ku.edu.np/archive/2025
+- year: 2026
+  start: 2026-12-21
+  end: 2026-12-21
+  location: Dhulikhel, Nepal
+  url: https://ncci.ku.edu.np/
+  deadlines:
+  - kind: submission
+    date: 2026-11-15
+    time: "23:59"
+    tz: UTC+5:45
+    label: Extended from 2026-10-30
+  - kind: notification
+    date: 2026-12-04
+    label: Sent from 2026-12-01
+  - kind: camera_ready
+    date: 2026-12-07
+    time: "23:59"
+    tz: UTC+5:45
+sources:
+- https://ncci.ku.edu.np/
+- https://ncci.ku.edu.np/authors
+- https://ncci.ku.edu.np/timeline
+- https://ncci.ku.edu.np/about
+- https://ncci.ku.edu.np/archive/2025
+- https://portal.core.edu.au/conf-ranks/?search=NCCI&by=all&source=ICORE2026
+unverified:
+- Usual month is not settled (August in 2025, December in 2026)
+- NCCI 2027 not announced yet
+last_verified: 2026-12-23

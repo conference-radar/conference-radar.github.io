@@ -1,0 +1,65 @@
+id: tamida
+name: TAMIDA
+full_name: Symposium on Theory and Applications of Data Mining
+name_local: Simposio de Teoría y Aplicaciones de Minería de Datos
+type: conference
+tier: domestic
+areas: [data, ai]
+region: europe
+language: mixed
+frequency: irregular
+organizer: Chairs from Universidad Pablo de Olavide and Universidad de Sevilla; federated with CAEPIA (AEPIA) in 2026
+organizer_country: [europe]
+proceedings: Springer LNAI (English papers, through CAEPIA) or CAEPIA proceedings
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5, 6]
+  conference_months: [11]
+links:
+  website: https://simidat.ujaen.es/caepia26/es/conferencias/tamida
+notes:
+- Spanish national symposium on data mining, machine learning and knowledge discovery; 13th edition in 2026
+- Federated with CAEPIA, the conference of the Spanish Association for Artificial Intelligence, in 2026
+- In 2026 papers went either to a Springer LNAI volume (English, double-blind) or to the CAEPIA proceedings; both allow up to 12 pages
+- Also takes short summaries of work already published in journals (key works)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 13th edition, with CAEPIA 2026
+  start: 2026-11-11
+  end: 2026-11-13
+  location: Jaén, Spain
+  url: https://simidat.ujaen.es/caepia26/es/conferencias/tamida
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-05-17
+    label: LNAI papers (extended from Apr 30)
+  - kind: submission
+    date: 2026-06-07
+    label: Proceedings papers and key works (extended from May 15)
+  - kind: notification
+    date: 2026-06-16
+    label: LNAI papers
+  - kind: camera_ready
+    date: 2026-06-30
+    label: LNAI papers
+  - kind: notification
+    date: 2026-07-07
+    label: Proceedings papers and key works
+  - kind: camera_ready
+    date: 2026-07-15
+    label: Proceedings papers and key works
+sources:
+- https://simidat.ujaen.es/caepia26/es/conferencias/tamida
+- https://simidat.ujaen.es/caepia26/en/conferences/tamida/
+- https://simidat.ujaen.es/caepia26/es/cfp
+- https://simidat.ujaen.es/caepia26/es/program
+- https://portal.core.edu.au/conf-ranks/?search=TAMIDA&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2026 deadlines are those of the joint CAEPIA 2026 call, which covers the federated conferences and prints no year next to them
+- Frequency not stated officially; the interval between past editions varies
+- 2027 edition not announced yet

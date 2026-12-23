@@ -1,0 +1,68 @@
+id: japanvis
+name: JapanVis
+full_name: Japan Visualization Symposium
+type: conference
+tier: minor
+areas: [general, vision, data]
+region: japan
+language: mixed
+frequency: annual
+organizer: Visualization Society of Japan (VSJ, 可視化情報学会)
+organizer_country: [japan]
+proceedings: Journal of Visualization (Springer) for the best papers only; other papers are non-archival
+archival: false
+rank:
+  core: Unranked
+fee: 20,000 JPY per international paper; audience 10,000 JPY, society members 5,000 JPY, students free (2026)
+typical:
+  deadline_months: [3, 9, 12]
+  conference_months: [4, 7, 12]
+links:
+  website: https://vsj.jp/japanvis2026/en/index.html
+notes:
+- Two-day symposium on information visualization, scientific visualization and visual analytics
+- One day has domestic talks in Japanese, the other has international paper sessions run with the Journal of Visualization
+- An international program committee reviews the papers; excellent ones become journal-track papers and the rest are accepted as non-archival conference papers
+- Papers follow the Journal of Visualization guidelines; more than 8 pages is allowed, up to 20
+- Domestic talks need no paper, only slides that are shared with registered participants
+- Remote presentation is allowed for international papers at the same fee
+- The time of year changes (April 2024, July 2025, December 2026)
+editions:
+- year: 2025
+  label: 2nd edition
+  start: 2025-07-03
+  end: 2025-07-04
+  location: Tokyo, Japan (Meiji University, Surugadai Campus)
+  url: https://vsj.jp/japanvis2025/en/index.html
+  status: confirmed
+- year: 2026
+  label: 3rd edition
+  start: 2026-12-16
+  end: 2026-12-17
+  location: Tokyo, Japan (Meiji University, Surugadai Campus)
+  url: https://vsj.jp/japanvis2026/en/index.html
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-09-30
+    tz: AoE
+    label: International papers
+  - kind: notification
+    date: 2026-11-15
+    label: International papers
+  - kind: submission
+    date: 2026-11-15
+    label: Domestic talk application
+  - kind: camera_ready
+    date: 2026-12-05
+    label: International papers
+sources:
+- https://vsj.jp/japanvis2026/en/index.html
+- https://www.vsj.jp/japanvis2026/jp/index.html
+- https://www.vsj.jp/event/organized-event/
+- https://vsj.jp/japanvis2025/en/index.html
+- https://vsj.jp/japanvis2024/en/index.html
+- https://portal.core.edu.au/conf-ranks/?search=JapanVis&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 edition is not announced yet

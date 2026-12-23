@@ -1,0 +1,82 @@
+id: vahc
+name: VAHC
+full_name: Workshop on Visual Analytics in Healthcare
+type: workshop
+tier: minor
+areas: [data, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: VAHC organizing and steering committees; co-located with the AMIA Annual Symposium or IEEE VIS
+organizer_country: [usa, europe]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7, 8, 9]
+  conference_months: [10, 11]
+links:
+  website: https://visualanalyticshealthcare.github.io/homepage/2026/
+notes:
+- Workshop on interactive visualization and visual analytics for healthcare data, held every year since 2010; 2026 is the 17th edition
+- Held with the AMIA Annual Symposium in some years (2024 and 2026) and with IEEE VIS in others (2023 and 2025)
+- Proceedings from 2019 to 2025 are in IEEE Xplore
+- "Short papers use a 4+A+1 format: four pages, one page of references and an optional figure appendix"
+- Also takes doctoral consortium papers, system demonstrations and posters as short abstracts
+- Submissions in the IEEE VGTC or AMIA format through EasyChair
+- Not listed in CORE ICORE2026
+editions:
+- year: 2025
+  label: 16th edition, with IEEE VIS 2025
+  start: 2025-11-02
+  end: 2025-11-02
+  location: Vienna, Austria (with IEEE VIS 2025)
+  url: https://visualanalyticshealthcare.github.io/homepage/2025/
+  deadlines:
+  - kind: submission
+    date: 2025-07-05
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2025-06-30
+  - kind: notification
+    date: 2025-07-31
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2025-08-17
+    time: "23:59"
+    tz: AoE
+- year: 2026
+  label: 17th edition, with the AMIA 2026 Annual Symposium
+  start: 2026-11-07
+  end: 2026-11-07
+  location: Dallas, USA (with AMIA 2026)
+  url: https://visualanalyticshealthcare.github.io/homepage/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-08-10
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2026-08-01
+  - kind: notification
+    date: 2026-09-13
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-10-31
+    time: "23:59"
+    tz: AoE
+sources:
+- https://visualanalyticshealthcare.github.io/homepage/2026/call-for-papers.html
+- https://visualanalyticshealthcare.github.io/homepage/2026/program.html
+- https://visualanalyticshealthcare.github.io/homepage/2026/committee.html
+- https://visualanalyticshealthcare.github.io/homepage/2026/proceedings.html
+- https://visualanalyticshealthcare.github.io/homepage/2025/call-for-papers.html
+- https://visualanalyticshealthcare.github.io/homepage/page/past-events.html
+- https://visualanalyticshealthcare.github.io/homepage/page/all-proceedings.html
+- https://portal.core.edu.au/conf-ranks/?search=VAHC&by=all&source=ICORE2026
+unverified:
+- The 2026 proceedings page still says TBD; IEEE Xplore is based on the 2019 to 2025 editions
+- 2027 edition not announced as of 2026-12-23
+last_verified: 2026-12-23

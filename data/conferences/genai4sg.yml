@@ -1,0 +1,56 @@
+id: genai4sg
+name: GenAI4SG
+full_name: Workshop on Generative AI for Social Good and Vulnerable Populations
+type: workshop
+tier: minor
+areas: [ai, nlp, data]
+region: europe
+language: english
+organizer: Workshop organizers from Scuola Normale Superiore, ICAR-CNR and University of Naples Federico II; co-located with ACM CIKM
+organizer_country: [europe]
+proceedings: CEUR-WS (planned, volume to be submitted; archival track only)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [9]
+  conference_months: [11]
+links:
+  website: https://genai4sg.github.io/CIKM2026/
+notes:
+- Workshop on grounded and responsible generative AI for areas such as health, education, accessibility and crisis response
+- 1st edition with ACM CIKM 2026 in Rome, a half-day afternoon session with eleven papers
+- Authors choose archival or non-archival at camera-ready time; archival papers go into workshop proceedings to be submitted to CEUR-WS
+- Papers are not part of the ACM CIKM proceedings
+- Full papers 8 to 12 pages, short and position papers 4 to 6 pages, at least two reviews per paper
+- A special issue of Information Processing & Management is in preparation
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition, with CIKM 2026
+  start: 2026-11-08
+  end: 2026-11-08
+  location: Rome, Italy (co-located with ACM CIKM 2026)
+  url: https://genai4sg.github.io/CIKM2026/
+  deadlines:
+  - kind: submission
+    date: 2026-09-13
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-09-23
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-10-23
+    time: "23:59"
+    tz: AoE
+    label: Archival track
+sources:
+- https://genai4sg.github.io/CIKM2026/
+- https://cikm2026.diag.uniroma1.it/accepted-workshops/
+- https://portal.core.edu.au/conf-ranks/?search=GenAI4SG&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- CEUR-WS volume not seen online yet; the site says acceptance is at the discretion of CEUR-WS
+- 2nd edition not announced, so frequency is not known

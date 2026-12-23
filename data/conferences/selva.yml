@@ -1,0 +1,50 @@
+id: selva
+name: SELVA
+full_name: International Workshop on Sustainable and Efficient Language, Vision, and Action Models
+type: workshop
+tier: minor
+areas: [nlp, ai, vision]
+region: worldwide
+language: english
+organizer: Researchers from ETH Zürich, Chinese Academy of Sciences, Meta and Oak Ridge National Laboratory; co-located with ACL
+organizer_country: [international]
+proceedings: OpenReview (accepted papers linked from the workshop site; no ACL Anthology volume)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5]
+  conference_months: [7]
+links:
+  website: https://selva-workshop.github.io/
+notes:
+- Workshop on efficient and sustainable language, vision and action models (compression, quantization, efficient architectures, embodied AI, energy reporting)
+- 1st edition in 2026 at ACL 2026, held online only
+- Anonymized submissions in ACL format through OpenReview; short papers and abstracts up to 4 pages
+- No SELVA volume among the ACL 2026 workshop proceedings in the ACL Anthology (checked 2026-12-23)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition, with ACL 2026
+  start: 2026-07-03
+  end: 2026-07-03
+  location: Online (ACL 2026, San Diego, California, USA)
+  url: https://selva-workshop.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-05-25
+    tz: AoE
+  - kind: notification
+    date: 2026-06-10
+  - kind: camera_ready
+    date: 2026-06-15
+    tz: AoE
+sources:
+- https://selva-workshop.github.io/
+- https://2026.aclweb.org/program/workshops/
+- https://aclanthology.org/events/acl-2026/
+- https://portal.core.edu.au/conf-ranks/?search=SELVA&by=all&source=ICORE2026
+unverified:
+- The workshop site does not say whether papers are archival
+- No second edition announced
+last_verified: 2026-12-23

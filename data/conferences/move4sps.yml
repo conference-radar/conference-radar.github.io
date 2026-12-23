@@ -1,0 +1,55 @@
+id: move4sps
+name: MoVe4SPS
+full_name: Workshop on Modeling and Verification for Secure and Performant Cyber-Physical Systems
+type: workshop
+tier: minor
+areas: [systems, security]
+region: worldwide
+language: english
+frequency: annual
+organizer: Chairs from RPTU Kaiserslautern-Landau and Sorbonne University; held at CPS-IoT Week
+organizer_country: [europe]
+proceedings: IEEE Xplore (per the 2026 call); the 2025 edition is in the ACM DL
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [5]
+links:
+  website: https://move4sps2026.jokoch.de/
+notes:
+- Workshop on model-based verification, digital twins and the trade-off between security and performance in cyber-physical systems
+- 1st edition in Irvine, USA in 2025, 2nd in Saint Malo, France in 2026, both at CPS-IoT Week
+- Research papers, position papers and case studies up to 6 pages in IEEE format
+- The call says accepted papers are published in IEEE Xplore, but the 2025 proceedings appeared with ACM
+- Selected papers are invited to a special issue after the workshop
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 2nd edition, at CPS-IoT Week 2026
+  start: 2026-05-11
+  end: 2026-05-11
+  location: Saint Malo, France (CPS-IoT Week 2026)
+  url: https://move4sps2026.jokoch.de/
+  deadlines:
+  - kind: abstract
+    date: 2026-02-23
+  - kind: submission
+    date: 2026-03-02
+  - kind: notification
+    date: 2026-03-16
+  - kind: camera_ready
+    date: 2026-03-31
+sources:
+- https://move4sps2026.jokoch.de/
+- https://easychair.org/cfp/move4sps2026
+- https://easychair.org/cfp/move4sps
+- https://cps-iot-week2026.inria.fr/events.php
+- https://doi.org/10.1145/3735948.3736156
+- https://portal.core.edu.au/conf-ranks/?search=MoVe4SPS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The published 2026 proceedings were not found, so IEEE Xplore is based on the call only
+- Time zone of the submission deadline not stated
+- 2027 edition not announced

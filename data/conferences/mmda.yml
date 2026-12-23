@@ -1,0 +1,50 @@
+id: mmda
+name: MMDA
+full_name: Workshop on Multimodal Digital Agents
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: worldwide
+language: english
+organizer: Organizers from Ai2 (Allen Institute for AI), UCLA, University of Washington, University of Oxford and industry; held with ECCV
+organizer_country: [usa]
+proceedings: None (non-archival; submissions on OpenReview)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7, 8]
+  conference_months: [9]
+links:
+  website: https://mda-workshop.allen.ai/
+notes:
+- Workshop on vision-based agents that act on web, desktop and mobile interfaces
+- 1st edition at ECCV 2026 in Malmo, full day with invited talks, lightning talks and posters
+- Full papers up to 14 pages in ECCV format or extended abstracts up to 4 pages; both are non-archival
+- Papers already accepted to ECCV are welcome
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition, with ECCV 2026
+  start: 2026-09-08
+  end: 2026-09-08
+  location: Malmo, Sweden (with ECCV 2026, Quality View Hotel)
+  url: https://mda-workshop.allen.ai/
+  deadlines:
+  - kind: submission
+    date: 2026-08-05
+    time: "23:59"
+    tz: AoE
+    label: Extended from July 29, 2026
+  - kind: notification
+    date: 2026-08-15
+  - kind: camera_ready
+    date: 2026-08-21
+    time: "23:59"
+    tz: AoE
+sources:
+- https://mda-workshop.allen.ai/
+- https://portal.core.edu.au/conf-ranks/?search=MMDA&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2nd edition not announced, so frequency is not known

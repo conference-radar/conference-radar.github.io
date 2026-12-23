@@ -1,0 +1,50 @@
+id: geoint
+name: GeoInt
+full_name: "Workshop on Geometric Intelligence: From Vision to Scientific Discovery"
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: europe
+language: english
+organizer: Workshop organizers from Imperial College London, TU Munich, Simon Fraser University, MIT, University of Toronto and Stanford; co-located with ECCV
+organizer_country: [europe, usa, canada]
+proceedings: None (non-archival; papers on OpenReview)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [9]
+links:
+  website: https://geo-int.github.io/
+notes:
+- Workshop on geometric deep learning, 3D vision and physics-aware models for scientific applications
+- Full-day workshop at ECCV 2026 in Malmö with six invited talks and 22 papers
+- Non-archival; accepted papers are linked on OpenReview
+- 8-page papers or 4-page extended abstracts in ECCV format, double-blind review
+- Nectar track for papers already published or accepted elsewhere in 2025 or 2026
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: With ECCV 2026
+  start: 2026-09-08
+  end: 2026-09-08
+  location: Malmö, Sweden (co-located with ECCV 2026)
+  url: https://geo-int.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-07-20
+    label: Extended from 2026-07-13
+  - kind: notification
+    date: 2026-07-31
+    label: Moved from 2026-07-24
+  - kind: camera_ready
+    date: 2026-08-15
+sources:
+- https://geo-int.github.io/
+- https://eccv.ecva.net/Conferences/2026/Workshops
+- https://portal.core.edu.au/conf-ranks/?search=GeoInt&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadline time and time zone not stated
+- No other edition found, so frequency is not known

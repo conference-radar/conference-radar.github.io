@@ -1,0 +1,75 @@
+id: advml-frontiers
+name: AdvML-Frontiers
+full_name: Workshop on New Frontiers in Adversarial Machine Learning
+type: workshop
+tier: minor
+areas: [security, ai]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Organizing team from IBM Research, Michigan State University, Stanford University, CISPA and other universities; co-located with a major machine learning conference
+organizer_country: [usa, europe]
+proceedings: None (non-archival, papers on OpenReview)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6, 12]
+  conference_months: [5, 10]
+links:
+  website: https://advml-frontier.github.io/
+notes:
+- Adversarial machine learning workshop held with a different host each time (ICML 2022 and 2023, NeurIPS 2024, COLM 2026, IEEE SaTML 2027)
+- The 2027 theme is Human-Centered Trustworthy Machine Learning; the 2026 edition was joint with CoTMA (Compositional Threats in Multi-Agent AI Systems)
+- 2027 tracks are regular papers up to 6 pages and blue sky, position or demo papers up to 4 pages, in IEEE two-column format
+- 2027 submissions do not need to be anonymized; an open science section is mandatory
+- Accepted papers are non-archival and concurrent submissions are allowed
+- In-person presentation only in 2027
+- Hosted the AdvML Rising Star Award in 2024 and 2026
+- Separate series from the AdvML@CV workshop at CVPR
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: AdvML-Frontiers x CoTMA, with COLM 2026
+  start: 2026-10-09
+  end: 2026-10-09
+  location: San Francisco, California, USA
+  url: https://advml-frontier.github.io/past/colm2026/
+  deadlines:
+  - kind: submission
+    date: 2026-06-30
+    tz: AoE
+    label: Extended from 2026-06-23
+  - kind: notification
+    date: 2026-07-31
+    label: Extended from 2026-07-24
+- year: 2027
+  label: With IEEE SaTML 2027
+  start: 2027-05-03
+  end: 2027-05-03
+  location: Reykjavik, Iceland
+  url: https://advml-frontier.github.io/satml2027/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-12-10
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2026-12-03
+  - kind: notification
+    date: 2027-01-21
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-03-18
+    time: "23:59"
+    tz: AoE
+sources:
+- https://advml-frontier.github.io/
+- https://advml-frontier.github.io/satml2027/
+- https://advml-frontier.github.io/past/colm2026/
+- https://advml-frontier.github.io/past/neurips2024/
+- https://portal.core.edu.au/conf-ranks/?search=AdvML&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No 2025 edition is listed on the official site

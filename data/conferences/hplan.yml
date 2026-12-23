@@ -1,0 +1,53 @@
+id: hplan
+name: HPlan
+full_name: ICAPS Workshop on Hierarchical Planning
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: HPlan organizing committee (Australian National University, MITRE and others), with ICAPS
+organizer_country: [international]
+proceedings: Informal online proceedings on the workshop website (non-archival)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5]
+  conference_months: [6]
+links:
+  website: https://hierarchical-task.net/hplan
+notes:
+- Workshop on hierarchical planning, such as hierarchical task networks (HTN), held every year at ICAPS since 2018
+- Covers theory, search, modeling support, plan repair and verification, learning of hierarchical models and use of LLMs
+- Long papers up to 8 pages and short papers up to 4 pages, plus 1 page of references, in the ICAPS format
+- Double-blind review; also takes short challenge papers that describe open problems
+- Papers under review elsewhere are welcome, and published papers can be presented
+- The 2025 edition was held in November because ICAPS 2025 was in Melbourne in November
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-06-29
+  end: 2026-06-29
+  location: Dublin, Ireland (with ICAPS 2026)
+  url: https://hierarchical-task.net/hplan/hplan2026
+  deadlines:
+  - kind: abstract
+    date: 2026-04-30
+  - kind: submission
+    date: 2026-05-04
+  - kind: notification
+    date: 2026-06-01
+  - kind: camera_ready
+    date: 2026-07-09
+    label: Final version (first version due 22 June)
+sources:
+- https://hierarchical-task.net/hplan/hplan2026
+- https://hierarchical-task.net/hplan
+- http://hplan2025.hierarchical-task.net
+- https://icaps26.icaps-conference.org/
+- https://portal.core.edu.au/conf-ranks/?search=HPlan&by=all&source=ICORE2026
+unverified:
+- 2027 edition not announced as of 2026-12-23
+last_verified: 2026-12-23

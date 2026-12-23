@@ -1,0 +1,65 @@
+id: kiu
+name: KIU
+full_name: Workshop Künstliche Intelligenz in der Umweltinformatik
+type: workshop
+tier: domestic
+areas: [ai, data]
+region: europe
+language: mixed
+frequency: annual
+organizer: GI working group KIN (Künstliche Intelligenz und Nachhaltigkeit), as a workshop of the GI conference INFORMATIK
+organizer_country: [europe]
+proceedings: GI Lecture Notes in Informatics (LNI)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5]
+  conference_months: [9]
+links:
+  website: https://www.kiu-workshop.de/
+notes:
+- German workshop on artificial intelligence in environmental informatics (geodata, remote sensing, energy, biodiversity, climate, circular economy)
+- Run by a working group of the German Informatics Society (GI), held every year since 2020; 7th edition in 2026
+- Held in September with the GI conference INFORMATIK (Potsdam 2025, Dresden 2026)
+- Short and full papers up to 12 pages in German or English, in the LNI LaTeX template
+- Papers are published in the GI Lecture Notes in Informatics (LNI)
+- At least one author of each paper must attend; fees follow the INFORMATIK conference
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 6th edition, with INFORMATIK FESTIVAL 2025
+  start: 2025-09-16
+  end: 2025-09-16
+  location: Potsdam, Germany (with INFORMATIK FESTIVAL 2025)
+  url: https://www.kiu-workshop.de/Vergangene_Jahre/Vergangene_Jahre_2025.html
+  deadlines:
+  - kind: submission
+    date: 2025-05-06
+  - kind: notification
+    date: 2025-05-26
+  - kind: camera_ready
+    date: 2025-06-10
+- year: 2026
+  label: 7th edition, with INFORMATIK FESTIVAL 2026
+  start: 2026-09-22
+  end: 2026-09-22
+  location: Dresden, Germany (with INFORMATIK FESTIVAL 2026)
+  url: https://www.kiu-workshop.de/
+  deadlines:
+  - kind: submission
+    date: 2026-05-21
+    label: Extended
+  - kind: notification
+    date: 2026-06-03
+  - kind: camera_ready
+    date: 2026-06-10
+sources:
+- https://www.kiu-workshop.de/
+- https://www.kiu-workshop.de/Vergangene_Jahre/Vergangene_Jahre_2025.html
+- https://dl.gi.de/items/bf27bcdc-7eb3-420d-8a4a-11fb4442f817
+- https://portal.core.edu.au/conf-ranks/?search=KIU&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Time of the deadlines not stated
+- 2027 edition not announced yet

@@ -1,0 +1,72 @@
+id: nnice
+name: NNICE
+full_name: International Conference on Neural Networks, Information and Communication Engineering
+type: conference
+tier: minor
+areas: [ai, communications, networking]
+region: china
+language: english
+frequency: annual
+organizer: A host university each year (Great Bay University in 2027, Anhui University in 2026) with the AEIC conference service
+organizer_country: [china]
+proceedings: IEEE Xplore
+archival: true
+indexing: [EI, Scopus]
+rank:
+  core: Unranked
+typical:
+  deadline_months: [11]
+  conference_months: [1]
+links:
+  website: https://www.icnnice.com/
+notes:
+- Annual since 2021 and held in China (Guangzhou 2023 to 2025, Hefei 2026, Dongguan 2027)
+- Covers neural networks, information processing, communications and signal processing
+- Proceedings published by IEEE and submitted to IEEE Xplore, EI Compendex and Scopus
+- The commercial conference service AEIC handles submission and registration
+- Submission stays open past the first deadline (a third round until 2026-12-25 for the 2027 edition)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 6th NNICE
+  start: 2026-01-23
+  end: 2026-01-25
+  location: Hefei, China
+  url: https://www.icnnice.com/mwglreiw
+- year: 2027
+  label: 7th NNICE
+  start: 2027-01-20
+  end: 2027-01-22
+  location: Dongguan, China
+  url: https://www.icnnice.com/
+  deadlines:
+  - kind: submission
+    date: 2026-11-05
+    label: Full paper
+  - kind: notification
+    date: 2026-12-05
+  - kind: camera_ready
+    date: 2026-12-20
+  - kind: submission
+    date: 2026-12-25
+    time: "23:59"
+    tz: UTC+8
+    label: Third round (AEIC page)
+  - kind: other
+    date: 2027-01-05
+    label: Registration due
+sources:
+- https://www.icnnice.com/
+- https://www.icnnice.com/Committee
+- https://www.icnnice.com/Publication
+- https://www.icnnice.com/mwglreiw
+- https://www.icnnice.com/halirvzn
+- https://www.icnnice.com/hvyqzyze
+- https://www.icnnice.com/hjrldkbg
+- https://www.keoaeic.org/meeting/BRRURM.html
+- https://portal.core.edu.au/conf-ranks/?search=NNICE&by=all&source=ICORE2026
+unverified:
+- The third-round deadline appears only on the AEIC page, not on the conference site
+- Time zone not stated on either page; China time assumed for the third round
+- Acceptance rate not stated
+last_verified: 2026-12-23

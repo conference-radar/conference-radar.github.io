@@ -1,0 +1,85 @@
+id: bmt
+name: BMT
+full_name: DGBMT Annual Conference on Biomedical Engineering
+name_local: Jahrestagung der Deutschen Gesellschaft für Biomedizinische Technik (DGBMT) im VDE
+type: conference
+tier: minor
+areas: [general, ai]
+region: europe
+language: english
+frequency: annual
+organizer: German Society for Biomedical Engineering (DGBMT) within VDE
+organizer_country: [europe]
+proceedings: Current Directions in Biomedical Engineering (De Gruyter, open access)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [9, 10]
+links:
+  website: https://www.bmt-congress.de/en
+notes:
+- Annual conference of the German biomedical engineering society, held in a different city each time; Augsburg in October 2026, Rostock in September 2027
+- Conference papers of 2 to 4 pages are peer-reviewed and published open access in Current Directions in Biomedical Engineering (De Gruyter)
+- Structured abstracts (300 words) are also peer-reviewed and appear in a supplement of the journal Biomedical Engineering / Biomedizinische Technik
+- Abstracts are required, the conference paper is optional
+- "Topics: biosignal processing, medical imaging, sensors and wearables, assistive robotics, digital health and AI methods, implants and biomaterials"
+- Student paper contest with cash prizes (4-page paper needed) and a Young Forum on the day before the conference
+- Not listed in CORE ICORE2026
+editions:
+- year: 2026
+  label: 60th edition
+  start: 2026-10-06
+  end: 2026-10-08
+  location: Augsburg, Germany
+  url: https://www.bmt2026.de
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-03-31
+    label: Abstracts and conference papers
+  - kind: notification
+    date: 2026-05-19
+    label: Abstract acceptance and paper review results
+  - kind: other
+    date: 2026-06-08
+    label: Revised conference papers due
+  - kind: notification
+    date: 2026-06-19
+    label: Paper acceptance
+  - kind: camera_ready
+    date: 2026-06-26
+- year: 2027
+  label: 61st edition
+  start: 2027-09-28
+  end: 2027-09-30
+  location: Rostock, Germany
+  url: https://www.bmt-congress.de/en
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-03-31
+    label: Abstracts and conference papers (system opens 2027-01-31)
+  - kind: notification
+    date: 2027-05-19
+    label: Abstract acceptance and paper review results
+  - kind: other
+    date: 2027-06-09
+    label: Revised conference papers due
+  - kind: notification
+    date: 2027-06-23
+    label: Paper acceptance
+  - kind: camera_ready
+    date: 2027-06-30
+sources:
+- https://www.bmt-congress.de/en
+- https://www.bmt-congress.de/en/autoren-seite
+- https://www.bmt-congress.de/en/4bis5-programme-seite
+- https://www.vde.com/de/veranstaltungen/info?id=24418&type=vde%7Cvdb
+- https://www.vde.com/resource/blob/2453504/34dbe925df6ff10ad738bea3a3d52dc5/call-for-paper-bmt-2026-data.pdf
+- https://www.vde.com/de/vde-youngnet/aktivitaeten-/nachbericht-jf-bmt
+- https://portal.core.edu.au/conf-ranks/?search=BMT&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadline time and time zone not stated

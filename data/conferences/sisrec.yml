@@ -1,0 +1,64 @@
+id: sisrec
+name: SISREC
+full_name: Spanish Conference on Recommender Systems
+name_local: Congreso Español en Sistemas de Recomendación
+type: conference
+tier: domestic
+areas: [ai, data]
+region: europe
+language: mixed
+frequency: biennial
+organizer: Universidad de Jaén with other Spanish universities, federated with CAEPIA (AEPIA)
+organizer_country: [europe]
+proceedings: CAEPIA or SISREC proceedings; Springer LNAI option through CAEPIA in 2026
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5, 6]
+  conference_months: [6, 11]
+links:
+  website: https://simidat.ujaen.es/caepia26/en/conferences/sisrec/
+notes:
+- Spanish conference on recommender systems (algorithms, evaluation, fairness, conversational and LLM-based recommenders)
+- 1st edition in 2024 in A Coruña and 2nd in 2026 in Jaén, both held within CAEPIA
+- In 2026 long papers went either to a Springer LNAI volume (English, double-blind, up to 12 pages) or to the proceedings of CAEPIA or the federated conference
+- Gives senior and student best paper awards
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 2nd edition, with CAEPIA 2026
+  start: 2026-11-11
+  end: 2026-11-13
+  location: Jaén, Spain
+  url: https://simidat.ujaen.es/caepia26/es/conferencias/sisrec
+  deadlines:
+  - kind: submission
+    date: 2026-05-17
+    label: LNAI papers (extended from Apr 30)
+  - kind: submission
+    date: 2026-06-07
+    label: Proceedings papers (extended from May 15)
+  - kind: notification
+    date: 2026-06-16
+    label: LNAI papers
+  - kind: camera_ready
+    date: 2026-06-30
+    label: LNAI papers
+  - kind: notification
+    date: 2026-07-07
+    label: Proceedings papers
+  - kind: camera_ready
+    date: 2026-07-15
+    label: Proceedings papers
+sources:
+- https://simidat.ujaen.es/caepia26/es/conferencias/sisrec
+- https://simidat.ujaen.es/caepia26/es
+- https://simidat.ujaen.es/caepia26/es/cfp
+- https://simidat.ujaen.es/caepia26/en/cfp
+- https://portal.core.edu.au/conf-ranks/?search=SISREC&by=all&source=ICORE2026
+unverified:
+- 2026 deadlines are those of the joint CAEPIA 2026 call, which covers the federated conferences
+- Biennial rhythm is read from the 2024 and 2026 editions
+- Conference languages not stated (LNAI papers must be in English; accepted papers include Spanish and English titles)
+last_verified: 2026-12-23

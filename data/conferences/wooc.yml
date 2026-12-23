@@ -1,0 +1,72 @@
+id: wooc
+name: WOOC
+full_name: Workshop on Open Citations and Open Scholarly Metadata
+type: workshop
+tier: minor
+areas: [data]
+region: europe
+language: english
+frequency: biennial
+organizer: OpenCitations and University of Bologna
+organizer_country: [europe]
+proceedings: Zenodo (WOOC community, open access short papers with DOIs)
+archival: true
+rank:
+  core: Unranked
+fee: About 200 EUR (2027, exact amount to be announced)
+typical:
+  deadline_months: [1]
+  conference_months: [5]
+links:
+  website: https://workshop-oc.github.io/
+notes:
+- Workshop on open citations, open scholarly metadata and interoperability of research infrastructures
+- Held since 2018; in person in Bologna in 2018, 2023 and 2025, short online events in 2020 and 2022
+- Short papers of 1250 to 1500 words in the CEUR-WS template, reviewed by at least two reviewers
+- Each accepted paper gets its own DOI in the WOOC community on Zenodo
+- In 2027 the first day is hands-on group work and the second day has invited talks, selected talks and posters
+- Attendees without a paper also have to apply by the same deadline
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-05-28
+  end: 2025-05-29
+  location: Bologna, Italy
+  url: https://workshop-oc.github.io/2025/
+  deadlines:
+  - kind: submission
+    date: 2025-01-31
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2025-01-13
+  - kind: notification
+    date: 2025-03-21
+    tz: AoE
+    label: Contributions
+- year: 2027
+  label: 6th edition
+  start: 2027-05-27
+  end: 2027-05-28
+  location: Bologna, Italy
+  url: https://workshop-oc.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-11
+    time: "23:59"
+    tz: AoE
+    label: Application and short paper
+  - kind: notification
+    date: 2027-02-26
+    tz: AoE
+    label: Contributions
+sources:
+- https://workshop-oc.github.io/
+- https://workshop-oc.github.io/2025/
+- https://workshop-oc.github.io/2023/
+- https://workshop-oc.github.io/2022/
+- https://workshop-oc.github.io/2020/
+- https://workshop-oc.github.io/2018/
+- https://zenodo.org/records/17199918
+- https://portal.core.edu.au/conf-ranks/?search=WOOC&by=all&source=ICORE2026
+last_verified: 2026-12-23

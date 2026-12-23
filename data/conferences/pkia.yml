@@ -1,0 +1,56 @@
+id: pkia
+name: PKIA
+full_name: International Conference on Public Key Infrastructure and its Applications
+type: conference
+tier: minor
+areas: [security, crypto]
+region: south-asia
+language: english
+frequency: annual
+organizer: IEEE Bangalore Section and IEEE Computer Society Bangalore Chapter
+organizer_country: [india]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+fee: 18000 INR non-member, 14000 INR IEEE member, 12000 INR student; foreign authors 500, 400 and 300 USD (2026, plus 18% GST)
+typical:
+  deadline_months: [5, 6]
+  conference_months: [9]
+links:
+  website: https://pkiindia.in/pkia/
+notes:
+- Small conference on PKI, digital signatures, key management and post-quantum cryptography, held in Bangalore, India
+- 7th edition in 2026; the site lists earlier editions in 2017 and every year from 2021 to 2025
+- Lightweight double-blind review; papers up to 8 pages in IEEE format
+- Accepted, registered and presented papers are submitted to IEEE Xplore, subject to its scope and quality requirements
+- Attending without a paper is free
+- The deadline was extended in 2024, 2025 and 2026
+- Not ranked in ICORE2026
+editions:
+- year: 2026
+  label: 7th edition
+  start: 2026-09-10
+  end: 2026-09-11
+  location: Bangalore, India
+  url: https://pkiindia.in/pkia/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-05-31
+    tz: AoE
+    label: Extended from April 30 and May 15
+  - kind: notification
+    date: 2026-07-31
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-08-23
+    tz: AoE
+sources:
+- https://pkiindia.in/pkia/
+- https://pkiindia.in/pkia2025/
+- https://pkiindia.in/pkia2024/
+- https://portal.core.edu.au/conf-ranks/?search=PKIA&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2027 edition not announced yet

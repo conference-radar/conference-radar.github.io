@@ -1,0 +1,51 @@
+id: trusttfm
+name: TrustTFM
+full_name: Workshop on Trustworthiness of Tabular Foundation Models
+type: workshop
+tier: minor
+areas: [ai, security]
+region: worldwide
+language: english
+frequency: irregular
+organizer: University of Luxembourg (SnT); co-located with IEEE SaTML
+organizer_country: [europe]
+proceedings: None (accepted preprints on the workshop website with the authors' permission)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [12]
+  conference_months: [5]
+links:
+  website: https://karimtito.github.io/trusttfm-2027/
+notes:
+- First edition, a half-day workshop at IEEE SaTML 2027
+- Topics are robustness, privacy, fairness, calibration and explainability of tabular foundation models such as TabPFN and TabICL
+- Papers up to 6 pages plus 1 to 2 pages of references in the IEEE conference format, double-blind review without author discussion
+- Non-proceeding workshop; accepted papers are not published and authors may submit them elsewhere
+- At least one author must attend to present the paper
+- Not listed in CORE ICORE2026
+editions:
+- year: 2027
+  label: 1st edition, with IEEE SaTML 2027
+  start: 2027-05-03
+  end: 2027-05-03
+  location: Reykjavik, Iceland (with SaTML 2027)
+  url: https://karimtito.github.io/trusttfm-2027/
+  deadlines:
+  - kind: submission
+    date: 2026-12-15
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2026-11-15
+  - kind: notification
+    date: 2027-01-18
+    time: "23:59"
+    tz: AoE
+sources:
+- https://karimtito.github.io/trusttfm-2027/
+- https://karimtito.github.io/trusttfm-2027/cfp.html
+- https://karimtito.github.io/trusttfm-2027/organization.html
+- https://satml.org/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=TrustTFM&by=all&source=ICORE2026
+last_verified: 2026-12-23

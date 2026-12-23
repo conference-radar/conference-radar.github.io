@@ -1,0 +1,70 @@
+id: expanded
+name: Expanded
+full_name: Expanded Conference on Animation and Interactive Art
+type: conference
+tier: minor
+areas: [general, vision]
+region: europe
+language: english
+frequency: annual
+organizer: University of Applied Sciences Upper Austria (Hagenberg Campus) and Ars Electronica
+organizer_country: [europe]
+proceedings: ACM DL (open access)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4]
+  conference_months: [9]
+links:
+  website: https://expanded-conf.org/
+notes:
+- Conference on animation, generative art, games, XR and interactive media, held in Linz during the Ars Electronica Festival
+- Running since 2013; an international peer-reviewed conference with a call for papers since 2024
+- Held in cooperation with ACM since 2025, with open access proceedings in the ACM Digital Library
+- Research papers and art papers have double-blind review and a limit of 3,500 words
+- Also has a Doctoral Consortium and the Expanded Play Gallery (single-blind review)
+- In person only; at least one author must present in Linz
+- The 2027 call says some authors may have to pay an article processing charge
+- Not listed in CORE ICORE2026
+editions:
+- year: 2026
+  label: 14th edition
+  start: 2026-09-09
+  end: 2026-09-11
+  location: Linz, Austria (Ars Electronica Center)
+  url: https://expanded-conf.org/2026
+- year: 2027
+  label: 15th edition
+  start: 2027-09-08
+  end: 2027-09-10
+  location: Linz, Austria (Upper Austria Chamber of Commerce)
+  url: https://expanded-conf.org/2027
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2027-04-05
+    time: "23:59"
+    tz: AoE
+  - kind: submission
+    date: 2027-04-20
+    time: "23:59"
+    tz: AoE
+    label: All submissions
+  - kind: notification
+    date: 2027-06-01
+  - kind: camera_ready
+    date: 2027-06-15
+    time: "23:59"
+    tz: AoE
+sources:
+- https://expanded-conf.org/
+- https://expanded-conf.org/2027/call-for-papers
+- https://expanded-conf.org/2026
+- https://expanded-conf.org/2026/proceedings
+- https://expanded-conf.org/about
+- https://portal.core.edu.au/conf-ranks/?search=Expanded&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 call promises open access proceedings but does not name the publisher yet (ACM for 2026)
+- 2026 submission deadlines are no longer shown on the official site

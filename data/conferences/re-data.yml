@@ -1,0 +1,47 @@
+id: re-data
+name: Re-Data
+full_name: Workshop on Responsibly Enabling Data for Foundation Models
+type: workshop
+tier: minor
+areas: [ai, nlp, security]
+region: north-america
+language: english
+organizer: Researchers from Meta, University of Waterloo, Google, Google DeepMind, OpenAI and Princeton; co-located with COLM
+organizer_country: [usa, canada]
+proceedings: None (non-archival)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6]
+  conference_months: [10]
+links:
+  website: https://re-data-colm2026.github.io/
+notes:
+- COLM 2026 workshop on using sensitive data responsibly for foundation models
+- Covers de-identification, synthetic data, differential privacy, federated learning, privacy auditing and data policy
+- Long papers up to 8 pages and short papers up to 4 pages in the COLM template, submitted on OpenReview
+- Non-archival, so concurrent submissions are allowed; accepted papers are listed on the workshop site
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-10-09
+  end: 2026-10-09
+  location: San Francisco, USA (co-located with COLM 2026)
+  url: https://re-data-colm2026.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-06-28
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2026-06-23
+  - kind: notification
+    date: 2026-07-24
+sources:
+- https://re-data-colm2026.github.io/
+- https://colmweb.org/
+- https://portal.core.edu.au/conf-ranks/?search=Re-Data&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No earlier or later edition found, so frequency is not known

@@ -1,0 +1,66 @@
+id: iccs-circuits
+name: ICCS (Circuits)
+full_name: International Conference on Circuits and Systems
+type: conference
+tier: minor
+areas: [communications, systems]
+region: china
+language: english
+frequency: annual
+organizer: Shandong Laboratory of ASIC and Intelligent Instruments in Qingdao, with Qingdao Research Institute of Beihang University (2027)
+organizer_country: [china]
+proceedings: ICCS conference proceedings (IEEE Xplore for 2020 to 2025; 2027 publisher not named)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [7, 9]
+links:
+  website: https://www.iccs.org/
+notes:
+- Not the ICCS on computational science, which is a separate conference
+- 9th edition in 2027, started in 2017; the sponsoring institutions change from year to year
+- The 2017 and 2020 to 2025 proceedings are in IEEE Xplore; for 2027 the site only says conference proceedings
+- Double-blind review; abstract-only talks are possible but not published
+- Moves to late July in 2027; the 2024 to 2026 editions were in September
+editions:
+- year: 2027
+  label: 9th ICCS
+  start: 2027-07-30
+  end: 2027-08-02
+  location: Qingdao, China
+  url: https://www.iccs.org/
+  deadlines:
+  - kind: submission
+    date: 2027-03-25
+  - kind: notification
+    date: 2027-04-25
+  - kind: other
+    date: 2027-05-15
+    label: Registration
+  - kind: camera_ready
+    date: 2027-06-30
+- year: 2026
+  label: 8th ICCS
+  start: 2026-09-18
+  end: 2026-09-21
+  location: Hangzhou, China
+  url: https://www.iccs.org/2026.html
+- year: 2025
+  label: 7th ICCS
+  start: 2025-09-19
+  end: 2025-09-22
+  location: Huzhou, China
+  url: https://www.iccs.org/2025.html
+sources:
+- https://www.iccs.org/
+- https://www.iccs.org/submission.html
+- https://www.iccs.org/2026.html
+- https://www.iccs.org/2025.html
+- https://www.iccs.org/2024.html
+- https://portal.core.edu.au/conf-ranks/?search=ICCS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Publisher of the 2027 proceedings is not named, and no link to the 2026 proceedings is shown yet
+- Submission deadlines of the 2025 and 2026 editions are not shown on the official site

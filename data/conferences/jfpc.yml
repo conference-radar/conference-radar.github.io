@@ -1,0 +1,62 @@
+id: jfpc
+name: JFPC
+full_name: Journées Francophones de Programmation par Contraintes
+type: conference
+tier: domestic
+areas: [ai, software]
+region: europe
+language: mixed
+frequency: annual
+organizer: AFPC (Association Française pour la Programmation par Contraintes)
+organizer_country: [europe]
+proceedings: HAL (conference proceedings volume compiled by AFPC)
+archival: false
+rank:
+  core: Unranked
+fee: 120 EUR student, 200 EUR other (2026, early registration)
+typical:
+  deadline_months: [2]
+  conference_months: [5, 6, 7]
+links:
+  website: https://www.afpc-asso.org/jfpc/
+notes:
+- Yearly meeting of the French-speaking constraint programming community (CSP, SAT, constraint logic programming, combinatorial optimization)
+- Held inside the French AI platform PFIA in 2025 (Dijon) but on its own in 2026
+- Long papers of 10 pages, short papers of 4 pages, or 2-page summaries of recently published papers
+- Long and short papers are reviewed; summaries of published work only get a light selection
+- Papers may be submitted in French or English, but the final version must be in French if any author speaks French
+- PhD students are encouraged to submit from their first year
+- Proceedings are an open volume on HAL, not a formal series, so marked non-archival here
+editions:
+- year: 2026
+  label: 21st edition
+  start: 2026-05-18
+  end: 2026-05-20
+  location: Louvain-la-Neuve, Belgium
+  url: https://sites.uclouvain.be/jfpc26/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-02-17
+    tz: CET
+    label: Extended from 2026-02-10
+  - kind: submission
+    date: 2026-02-22
+    tz: CET
+    label: Full papers (extended from 2026-02-15)
+  - kind: notification
+    date: 2026-03-15
+  - kind: camera_ready
+    date: 2026-04-01
+sources:
+- https://sites.uclouvain.be/jfpc26/
+- https://sites.uclouvain.be/jfpc26/call.html
+- https://sites.uclouvain.be/jfpc26/registration.html
+- https://www.afpc-asso.org/
+- https://www.afpc-asso.org/jfpc/
+- https://pfia2025.u-bourgogne.fr/
+- https://portal.core.edu.au/conf-ranks/?search=JFPC&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 edition is not announced yet; it is not known whether it will be part of PFIA 2027
+- The call says the deadlines are in French time but gives no hour

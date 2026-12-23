@@ -1,0 +1,89 @@
+id: telepresence
+name: IEEE Telepresence
+full_name: IEEE Conference on Telepresence
+type: conference
+tier: minor
+areas: [general, systems]
+region: worldwide
+language: english
+frequency: annual
+organizer: IEEE Telepresence Initiative (IEEE Future Directions)
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4, 6, 7, 8]
+  conference_months: [9, 11]
+links:
+  website: https://conf.telepresence.ieee.org/
+notes:
+- Flagship conference of the IEEE Future Directions Initiative on Telepresence
+- Covers teleoperation, telerobotics, haptics, virtual and augmented reality, human-machine interfaces and autonomy
+- Long papers of 6 pages and short papers of 4 pages, each with up to 2 extra pages at a charge; short papers have a later deadline
+- Also takes one-page demonstration submissions
+- Held in Pasadena (2024), Leiden (2025) and Bristol (2026, with a one-day satellite event in Guangzhou)
+- The 2025 edition drew 87 on-site participants
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 2nd edition
+  start: 2025-09-08
+  end: 2025-09-10
+  location: Leiden, The Netherlands
+  url: https://conf.telepresence.ieee.org/past-events/2025-conference/
+  deadlines:
+  - kind: submission
+    date: 2025-04-12
+    label: Long papers (extended from 2025-03-23)
+  - kind: notification
+    date: 2025-05-17
+    label: Long papers
+  - kind: submission
+    date: 2025-07-07
+    label: Short papers (extended from 2025-06-23)
+  - kind: notification
+    date: 2025-07-20
+    label: Short papers
+  - kind: camera_ready
+    date: 2025-07-28
+- year: 2026
+  label: 3rd edition
+  start: 2026-11-09
+  end: 2026-11-13
+  location: Bristol, United Kingdom
+  url: https://conf.telepresence.ieee.org/
+  status: confirmed
+  deadlines:
+  - kind: other
+    date: 2026-05-20
+    label: Special session proposals (extended from 2026-05-15)
+  - kind: submission
+    date: 2026-06-29
+    label: Full papers (extended from 2026-06-12)
+  - kind: notification
+    date: 2026-07-24
+    label: Full papers
+  - kind: submission
+    date: 2026-08-13
+    label: Short papers (extended from 2026-08-03)
+  - kind: notification
+    date: 2026-09-11
+    label: Short papers
+  - kind: camera_ready
+    date: 2026-10-14
+sources:
+- https://conf.telepresence.ieee.org/
+- https://conf.telepresence.ieee.org/authors/important-dates/
+- https://conf.telepresence.ieee.org/authors/call-for-papers/
+- https://conf.telepresence.ieee.org/authors/submission-details/
+- https://conf.telepresence.ieee.org/wp-content/uploads/sites/714/2026/03/Telepresence26-CfP_March2.pdf
+- https://conf.telepresence.ieee.org/past-events/2025-conference/
+- https://conf.telepresence.ieee.org/past-events/2025-2/call-for-papers/
+- https://conf.telepresence.ieee.org/past-events/2024-conference/
+- https://portal.core.edu.au/conf-ranks/?search=Telepresence&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadline time and time zone not stated
+- 2027 edition not announced yet

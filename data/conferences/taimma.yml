@@ -1,0 +1,74 @@
+id: taimma
+name: TAIMMA
+full_name: International Conference on Transformative Applied Informatics and Mixed-Methods Analytics
+type: conference
+tier: minor
+areas: [ai, data, general]
+region: japan
+language: english
+organizer: The Kyoto College of Graduate Studies for Informatics (KCGI)
+organizer_country: [japan]
+proceedings: Springer CCIS
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [11, 12]
+  conference_months: [3]
+links:
+  website: https://www.taimma-conf.org/
+notes:
+- First edition in 2027, held at KCGI in Kyoto as a hybrid conference (first two days onsite, third day online)
+- Covers applied informatics (AI, data science, NLP, information systems) and mixed-methods research, with applications in education, healthcare, business and public services
+- Accepted papers go to Springer CCIS, stated as confirmed on the official site
+- Three submission calls for 2027, each with its own notification date
+- Full papers of 12 to 15 pages, short papers from 6 pages, in Springer LNCS format; single-blind review with at least three reviewers per paper
+- Selected papers are invited to a topical collection of the Springer journal Discover Informatics
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: 1st edition
+  start: 2027-03-16
+  end: 2027-03-18
+  location: Kyoto, Japan (hybrid)
+  url: https://www.taimma-conf.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-11-05
+    time: "23:59"
+    tz: AoE
+    label: First call
+  - kind: submission
+    date: 2026-11-20
+    time: "23:59"
+    tz: AoE
+    label: Second call
+  - kind: notification
+    date: 2026-11-30
+    tz: AoE
+    label: First call
+  - kind: submission
+    date: 2026-12-09
+    time: "23:59"
+    tz: AoE
+    label: Third call (firm)
+  - kind: notification
+    date: 2026-12-10
+    tz: AoE
+    label: Second call
+  - kind: notification
+    date: 2026-12-25
+    tz: AoE
+    label: Third call
+  - kind: camera_ready
+    date: 2027-01-10
+    time: "23:59"
+    tz: AoE
+sources:
+- https://www.taimma-conf.org/
+- https://easychair.org/cfp/taimma2027
+- https://portal.core.edu.au/conf-ranks/?search=TAIMMA&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Frequency after the first edition not stated

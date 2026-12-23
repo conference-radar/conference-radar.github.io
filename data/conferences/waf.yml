@@ -1,0 +1,53 @@
+id: waf
+name: WAF
+full_name: International Workshop on Physical Agents
+type: conference
+tier: minor
+areas: [ai, vision, systems]
+region: europe
+language: english
+frequency: annual
+organizer: Spanish physical agents community; Universidad de Extremadura in 2026
+organizer_country: [europe]
+proceedings: Open proceedings PDF on the workshop website; institutional repository of the host university
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6]
+  conference_months: [9]
+links:
+  website: https://waf26.unex.es/
+notes:
+- Standalone workshop on robots and other agents in physical environments, mostly with Spanish robotics groups
+- Topics include mobile robots, human-robot interaction, multi-agent systems, robot vision, SLAM and machine learning for robotics
+- 2026 was the 26th edition
+- Regular papers of about 6 to 10 pages, plus posters, position papers, thesis proposals, demos and one-page abstracts of journal papers
+- Papers in English in the Springer computer science template, at least two reviewers; submission through EasyChair
+- Papers are collected in an open PDF volume on the website, not in a publisher series
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 26th edition
+  start: 2026-09-28
+  end: 2026-09-29
+  location: Jarandilla de la Vera (Caceres), Spain
+  url: https://waf26.unex.es/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-06-30
+  - kind: notification
+    date: 2026-07-15
+  - kind: camera_ready
+    date: 2026-09-15
+sources:
+- https://waf26.unex.es/
+- https://waf26.unex.es/contributions/
+- https://waf26.unex.es/wp-content/uploads/2026/08/WAF2026_Proceedings_Final.pdf
+- https://portal.core.edu.au/conf-ranks/?search=WAF&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The site says papers get a DOI in the UEx Dehesa repository, but that sentence still names WAF 2025 and the repository could not be checked
+- Deadline times and time zone not stated
+- 2027 edition not announced

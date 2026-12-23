@@ -1,0 +1,68 @@
+id: visxgenai
+name: VISxGenAI
+full_name: Workshop on GenAI, Agents, and the Future of VIS
+type: workshop
+tier: minor
+areas: [ai, data, vision]
+region: worldwide
+language: english
+frequency: annual
+organizer: Organizers from the University of Minnesota, Boston College, University of Illinois Chicago, Harvard University and Tableau Research; co-located with IEEE VIS
+organizer_country: [usa]
+proceedings: Workshop website only
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [8]
+  conference_months: [11]
+links:
+  website: https://visxgenai.github.io/
+notes:
+- Half-day IEEE VIS workshop on visualization for generative AI and on AI agents that analyze data and make visualizations
+- Held with IEEE VIS since 2025 (Vienna), 2026 in Boston
+- Short papers of 2 to 4 pages without references in the VGTC format, double-blind, at least two reviewers
+- Accepted papers are published on the workshop website, not in a formal proceedings
+- Also runs the AgenticVIS Challenge, where agents turn datasets into visual reports; a two-page technical report is required
+- Accepted work is shown as lightning talks, posters or demos
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st edition, with IEEE VIS 2025
+  start: 2025-11-03
+  end: 2025-11-03
+  location: Vienna, Austria
+  url: https://visxgenai.github.io/2025/index.html
+  deadlines:
+  - kind: submission
+    date: 2025-08-29
+    tz: AoE
+    label: Extended from 2025-08-20
+- year: 2026
+  label: 2nd edition, with IEEE VIS 2026
+  start: 2026-11-09
+  end: 2026-11-09
+  location: Boston, Massachusetts, USA (with IEEE VIS 2026)
+  url: https://visxgenai.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-08-15
+    label: Short papers
+  - kind: other
+    date: 2026-08-31
+    label: AgenticVIS Challenge (agent and technical report)
+  - kind: notification
+    date: 2026-09-10
+  - kind: camera_ready
+    date: 2026-10-01
+sources:
+- https://visxgenai.github.io/
+- https://visxgenai.github.io/2025/index.html
+- https://visagent.org/
+- https://ieeevis.org/year/2026/info/program/workshops
+- https://portal.core.edu.au/conf-ranks/?search=VISxGenAI&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadline times and time zone not stated for 2026 (2025 used AoE)
+- 2027 edition not announced

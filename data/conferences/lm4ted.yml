@@ -1,0 +1,54 @@
+id: lm4ted
+name: LM4TED
+full_name: ICDM Workshop on Large Models for Time Series Data Mining
+type: workshop
+tier: minor
+areas: [data, ai]
+region: worldwide
+language: english
+organizer: Workshop organizers from Aalborg University, HKUST and the University of Copenhagen; held with IEEE ICDM
+organizer_country: [europe, china]
+proceedings: IEEE (ICDM Workshops proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [8, 9]
+  conference_months: [11]
+links:
+  website: https://lm4ted.github.io/
+notes:
+- Workshop on large and pre-trained models for time series forecasting, anomaly detection, classification and related tasks
+- Half-day workshop at IEEE ICDM 2026 in Shenyang (workshop W33)
+- Single-blind review
+- Regular papers up to 8 pages, short papers up to 6 pages, each plus up to 2 extra pages at USD 25 per page
+- Accepted papers go into the ICDM Workshop Proceedings, separate from the main conference proceedings
+- Each accepted paper needs a full registration
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: With IEEE ICDM 2026
+  start: 2026-11-15
+  end: 2026-11-15
+  location: Shenyang, China
+  url: https://lm4ted.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-09-01
+    tz: AoE
+    label: Extended from 2026-08-20
+  - kind: notification
+    date: 2026-09-14
+    tz: AoE
+    label: Moved from 2026-09-18
+  - kind: camera_ready
+    date: 2026-10-04
+    tz: PDT
+sources:
+- https://lm4ted.github.io/
+- http://icdm2026.neu.edu.cn/Workshops/list.htm
+- https://portal.core.edu.au/conf-ranks/?search=LM4TED&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No earlier edition found, and a 2027 edition is not announced

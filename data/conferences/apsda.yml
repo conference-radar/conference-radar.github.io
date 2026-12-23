@@ -1,0 +1,60 @@
+id: apsda
+name: APSDA
+full_name: All-Russian Conference Current Problems of Semantic Data Analysis
+name_local: Актуальные проблемы семантического анализа данных
+type: conference
+tier: domestic
+areas: [data, ai, nlp]
+region: europe
+frequency: annual
+organizer: Federal Research Center Computer Science and Control, Russian Academy of Sciences (FRC CSC RAS), with the Russian Association for Artificial Intelligence
+organizer_country: [other]
+proceedings: Selected papers in journals (Highly Available Systems, Russian Digital Libraries Journal and others)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [12]
+  conference_months: [1, 2]
+links:
+  website: https://semantic-actual.ru/
+notes:
+- Russian national conference on semantic data analysis, ontologies, knowledge graphs, large language models and digital libraries
+- Held in person in Kolomna near Moscow; the first edition was in February 2026 with 49 talks, the second is in January 2027
+- Submissions are 6 pages in Russian, sent through OpenReview and reviewed; texts are not public on OpenReview
+- Papers of the 2026 edition appeared in the journals Highly Available Systems (No. 1, 2026) and Russian Digital Libraries (No. 3, 2026)
+- For 2027 a proceedings volume and journal issues are planned, also in Lobachevskii Journal of Mathematics and Ontology of Designing
+- APSDA is the short name used on the OpenReview submission page
+- Not listed in CORE ICORE2026
+fee: 7000 RUB regular, 5000 RUB doctoral students, 4000 RUB students (2027)
+editions:
+- year: 2026
+  start: 2026-02-16
+  end: 2026-02-19
+  location: Kolomna, Russia
+  url: https://semantic-actual.ru/index2026.html
+- year: 2027
+  start: 2027-01-26
+  end: 2027-01-29
+  location: Kolomna, Russia
+  url: https://semantic-actual.ru/
+  deadlines:
+  - kind: submission
+    date: 2026-12-21
+    time: "23:00"
+    tz: UTC+3
+    label: Extended from 2026-12-15
+  - kind: other
+    date: 2026-12-21
+    label: Participant registration (extended from 2026-12-07)
+sources:
+- https://semantic-actual.ru/
+- https://semantic-actual.ru/index2026.html
+- https://semantic-actual.ru/requirements.html
+- https://semantic-actual.ru/commitees.html
+- https://semantic-actual.ru/info_2.pdf
+- https://portal.core.edu.au/conf-ranks/?search=Semantic+Data&by=all&source=ICORE2026
+unverified:
+- Paper upload procedure and its deadline for 2027 not announced as of 2026-12-23
+- 2026 deadlines are left out because the official pages give different dates
+last_verified: 2026-12-23

@@ -1,0 +1,68 @@
+id: rmc
+name: RMC
+full_name: IEEE All-Russian Microwave Conference
+name_local: Всероссийская микроволновая конференция
+type: conference
+tier: minor
+areas: [communications]
+region: europe
+language: mixed
+frequency: biennial
+organizer: Kotelnikov Institute of Radio Engineering and Electronics of the Russian Academy of Sciences, with the IEEE Russia Section and its AP and MTT/ED/AES chapters
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+fee: 10000 RUB or 150 USD for non-members, 7500 RUB or 110 USD for IEEE members, 5000 RUB or 75 USD for students (2026)
+typical:
+  deadline_months: [10]
+  conference_months: [11]
+links:
+  website: http://microwaveweek.ru/rmc/
+notes:
+- Microwave and terahertz technology, antennas, propagation, radar, radio communication and signal processing
+- Held in Moscow at the Kotelnikov institute; in person only
+- The working language is Russian; papers are written in English and slides in English are recommended
+- Yearly from 2015 to 2020, then every two years (2022, 2024, 2026); supported by IEEE since 2020
+- An application comes first; the paper of 2 to 4 pages is due later and is optional for speakers
+- Papers with positive reviews that pass a plagiarism check are planned for IEEE Xplore
+- Authors attach a document confirming that the material may be published openly
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 9th edition
+  start: 2024-11-25
+  end: 2024-11-29
+  location: Moscow, Russia
+  url: http://microwaveweek.ru/archive/2024year/
+- year: 2026
+  label: 10th edition
+  start: 2026-11-23
+  end: 2026-11-27
+  location: Moscow, Russia
+  url: http://microwaveweek.ru/rmc/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-10-07
+    label: Applications to present (extended)
+  - kind: submission
+    date: 2026-10-26
+    label: Papers for the proceedings
+  - kind: notification
+    date: 2026-11-10
+    label: Papers for the proceedings
+sources:
+- http://microwaveweek.ru/rmc/
+- http://microwaveweek.ru/rmc/dates/
+- http://microwaveweek.ru/rmc/reports/
+- http://microwaveweek.ru/rmc/organizers/
+- http://microwaveweek.ru/archive/2024year/
+- http://microwaveweek.ru/archive/2022year/
+- http://en.microwaveweek.ru/
+- https://portal.core.edu.au/conf-ranks/?search=RMC&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The English page still shows October 1 as the 2026 application deadline; the extended date is from the Russian page
+- Deadline time and time zone not stated

@@ -1,0 +1,54 @@
+id: icisas
+name: ICISAS
+full_name: International Conference on Intelligent Systems and Security
+type: conference
+tier: minor
+areas: [ai, security]
+region: china
+language: english
+organizer: Chongqing University of Posts and Telecommunications (host)
+organizer_country: [china]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [4]
+links:
+  website: https://www.icisas.net/
+notes:
+- Hosted by Chongqing University of Posts and Telecommunications
+- The site says accepted papers will be published by IEEE and submitted to IEEE Xplore, EI Compendex and Scopus
+- Papers are reviewed by two or three reviewers; abstract-only presentation is also possible
+- Topics include machine learning, network and system security, cryptography, privacy and AI security
+- Submission runs on the AiScholar (ais.cn) platform, also used by AISNS
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  start: 2027-04-09
+  end: 2027-04-11
+  location: Chongqing, China
+  url: https://www.icisas.net/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-24
+    label: Full paper
+  - kind: camera_ready
+    date: 2027-03-09
+    label: Final paper
+  - kind: other
+    date: 2027-03-25
+    label: Registration
+sources:
+- https://www.icisas.net/
+- https://www.icisas.net/committee
+- https://www.icisas.net/submission
+- https://portal.core.edu.au/conf-ranks/?search=ICISAS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No earlier edition is mentioned on the site; this looks like the first one
+- The committee page still carries the heading of AISNS 2026, and the home page sponsor section still names AISNS 2026, so the ICISAS committee and sponsors are not confirmed
+- IEEE publication is stated only on the conference site; no IEEE listing was found
+- Deadline time and time zone not stated

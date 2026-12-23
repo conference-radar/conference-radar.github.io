@@ -1,0 +1,48 @@
+id: p2p-cv
+name: P2P-CV
+full_name: "Pixels to Patients: Bridging Computer Vision State-of-the-Art with Clinical Impact"
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: north-america
+language: english
+paused: "Not on the WACV 2027 workshops list; no 2027 edition found (checked 2026-12-23)"
+organizer: Mayo Clinic AI Lab with Yale University; co-located with WACV
+organizer_country: [usa]
+proceedings: IEEE Xplore and CVF Open Access (WACV Workshops proceedings), regular papers only
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [12]
+  conference_months: [3]
+links:
+  website: https://p2pcv-wacv.github.io/p2pcv.github.io/
+notes:
+- Workshop on moving medical computer vision from research to clinical use, covering foundation models, fairness, explainability and deployment
+- Held with WACV 2026 in Tucson as a full-day program
+- Regular papers (up to 8 pages) are archival in the WACV 2026 Workshop Proceedings
+- Extended abstracts (2 to 4 pages) and problem-pitch proposals (2 slides) are non-archival
+- Double-blind review for regular papers and extended abstracts
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: With WACV 2026
+  start: 2026-03-06
+  end: 2026-03-06
+  location: Tucson, Arizona, USA
+  url: https://p2pcv-wacv.github.io/p2pcv.github.io/
+  deadlines:
+  - kind: submission
+    date: 2025-12-08
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-01-12
+sources:
+- https://p2pcv-wacv.github.io/p2pcv.github.io/
+- https://wacv.thecvf.com/Conferences/2026/Workshops
+- https://openaccess.thecvf.com/WACV2026_workshops/P2P
+- https://wacv.thecvf.com/Conferences/2027/Workshops
+- https://portal.core.edu.au/conf-ranks/?search=P2P-CV&by=all&source=ICORE2026
+last_verified: 2026-12-23

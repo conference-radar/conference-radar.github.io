@@ -1,0 +1,68 @@
+id: actionable-interpretability
+name: Actionable Interpretability
+full_name: Workshop on Actionable Interpretability
+type: workshop
+tier: minor
+areas: [ai, nlp]
+region: worldwide
+language: english
+frequency: annual
+organizer: Workshop organizers (Goodfire, Harvard, Technion, McGill and Mila, University of Maryland, Google DeepMind, Tel Aviv University, Meta)
+organizer_country: [international]
+proceedings: None (non-archival, posters on the workshop website)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5, 6]
+  conference_months: [7, 10]
+links:
+  website: https://actionable-interpretability.github.io/
+notes:
+- Workshop on using interpretability findings to improve AI models and applications
+- Held at ICML 2025 (Vancouver), then at COLM 2026 (San Francisco); the host conference changes
+- Non-archival, no camera-ready version; the posters of accepted papers are shown on the website
+- Long papers up to 9 pages and short papers up to 5 pages, excluding references and appendix
+- Double-blind review on OpenReview without a rebuttal phase
+- Fast track with a light relevance check for papers already accepted at the host conference
+- Its OpenReview group is called AIW; it is not the Agent in World workshop
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-07-19
+  end: 2025-07-19
+  location: Vancouver, Canada (co-located with ICML 2025)
+  url: https://actionable-interpretability.github.io/2025/
+  deadlines:
+  - kind: submission
+    date: 2025-05-19
+    tz: AoE
+    label: Extended
+  - kind: notification
+    date: 2025-06-19
+- year: 2026
+  start: 2026-10-09
+  end: 2026-10-09
+  location: San Francisco, USA (co-located with COLM 2026)
+  url: https://actionable-interpretability.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-06-24
+    tz: AoE
+    label: Workshop track (extended)
+  - kind: notification
+    date: 2026-07-24
+  - kind: submission
+    date: 2026-08-09
+    tz: AoE
+    label: Fast track for accepted COLM papers
+sources:
+- https://actionable-interpretability.github.io/
+- https://actionable-interpretability.github.io/cfp/
+- https://actionable-interpretability.github.io/2025/
+- https://actionable-interpretability.github.io/2025/cfp/
+- https://portal.core.edu.au/conf-ranks/?search=AIW&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- "The CFP page gives the 2026 fast track deadline as August 9 in two places and August 7 in one; August 9 is used"
+- No 2027 edition announced

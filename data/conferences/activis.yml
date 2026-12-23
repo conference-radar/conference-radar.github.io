@@ -1,0 +1,54 @@
+id: activis
+name: ActiVis
+full_name: "Workshop on Bridging Vision, Language, and Action: What's Missing in Actionable Visual Perception for Robotics"
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: north-america
+language: english
+organizer: Organizing team led by City University of Hong Kong and Rutgers University; co-located with CVPR
+organizer_country: [china, usa]
+proceedings: Workshop website (not in the CVPR proceedings)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5]
+  conference_months: [6]
+links:
+  website: https://activis-workshop.github.io/
+notes:
+- Full-day workshop at CVPR 2026 on visual perception for robots, vision-language-action models and closing the loop from vision to action
+- Accepts long papers (8 pages), short papers or abstracts (4 or 2 pages), position papers and survey papers in the CVPR template
+- Anonymous submissions via OpenReview; papers under review or accepted elsewhere are welcome
+- Accepted papers are non-archival and hosted on the workshop website
+- Co-organizers come from Surrey, Liverpool, Bristol, UCLA, Google DeepMind and NVIDIA
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: With CVPR 2026
+  start: 2026-06-03
+  end: 2026-06-03
+  location: Denver, Colorado, USA
+  url: https://activis-workshop.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-05-14
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-05-24
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-05-28
+    time: "23:59"
+    tz: AoE
+sources:
+- https://activis-workshop.github.io/
+- https://cvpr.thecvf.com/virtual/2026/events/workshop
+- https://portal.core.edu.au/conf-ranks/?search=ActiVis&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No earlier edition found on the site and no next edition announced; frequency unknown
