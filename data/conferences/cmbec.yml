@@ -1,0 +1,59 @@
+id: cmbec
+name: CMBEC
+full_name: Canadian Medical and Biological Engineering Conference
+type: conference
+tier: minor
+areas: [general]
+region: north-america
+language: mixed
+frequency: irregular
+organizer: Canadian Medical and Biological Engineering Society (CMBES); joint with APIBQ in 2026
+organizer_country: [canada]
+proceedings: CMBES Proceedings (online, open access)
+archival: true
+rank:
+  core: Unranked
+typical:
+  conference_months: [5, 12]
+links:
+  website: https://www.cmbes.ca/news-events/cmbec-conference
+notes:
+- Canadian conference on biomedical and clinical engineering, held since the 1960s; the 48th edition was in 2026
+- One-page abstracts or papers of 2 to 4 pages, in English or French, all peer reviewed; authors must agree to review at least two submissions
+- Topics include signal and image processing, medical devices, robotics, neuroengineering, health informatics and clinical engineering
+- Accepted papers appear in the online CMBES Proceedings (volume 47 for 2025)
+- Usually held in May, but the 2026 edition was in December, jointly with the Quebec association APIBQ
+- "Moves between Canadian cities: Vancouver 2023, Toronto 2024, Fredericton 2025, Montreal 2026, Ottawa 2027; no edition in 2022"
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: CMBEC48 / APIBQ2026
+  start: 2026-12-07
+  end: 2026-12-09
+  location: Hotel Bonaventure, Montreal, Canada
+  url: https://www.cmbes.ca/news-events/cmbec-conference/cmbec48
+  deadlines:
+  - kind: submission
+    date: 2026-08-24
+    label: Abstracts and papers (extended)
+  - kind: notification
+    date: 2026-10-01
+  - kind: camera_ready
+    date: 2026-10-07
+- year: 2027
+  label: CMBEC49
+  location: Alt Hotel Ottawa Airport, Ottawa, Canada
+  url: https://www.cmbes.ca/news-events/cmbec-conference/cmbec49
+  status: tentative
+sources:
+- https://easychair.org/cfp/CMBEC48-APIBQ2026
+- https://www.cmbes.ca/news-events/cmbec-conference/cmbec48
+- https://www.cmbes.ca/news-events/cmbec-conference/cmbec49
+- https://www.cmbes.ca/news-events/cmbec-conference/past-conferences
+- https://proceedings.cmbes.ca/index.php/proceedings/issue/archive
+- https://portal.core.edu.au/conf-ranks/?search=CMBEC&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- CMBEC49 dates and deadlines; the official page gives only the venue
+- The heading of the 2026 call says December 7 to 10, its text and key dates say December 7 to 9
+- Deadline time and time zone not stated

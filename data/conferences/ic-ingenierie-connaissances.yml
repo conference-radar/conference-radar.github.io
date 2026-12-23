@@ -1,0 +1,60 @@
+id: ic-ingenierie-connaissances
+name: IC (Ingénierie des Connaissances)
+full_name: Journées francophones d'Ingénierie des Connaissances
+type: conference
+tier: domestic
+areas: [ai, data]
+region: europe
+language: mixed
+frequency: annual
+organizer: AFIA college SIC (Science de l'Ingénierie des Connaissances), hosted by the PFIA platform
+organizer_country: [europe]
+proceedings: HAL (yearly proceedings volume published by AFIA)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2, 3]
+  conference_months: [7]
+links:
+  website: https://pfia2027.lirmm.fr/IC.html
+notes:
+- French-speaking conference on knowledge engineering, covering ontologies, knowledge graphs and reasoning
+- Held every year since 1997, now inside PFIA, the French AI multi-conference, with its own call and deadlines
+- Long papers up to 10 pages; short and position papers up to 6 pages
+- Papers already published at good international venues may be submitted if they are new in French; their final version must be in French
+- Proceedings are an open volume on HAL, not a formal series, so marked non-archival here
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 37th edition, with PFIA 2026
+  start: 2026-07-01
+  end: 2026-07-03
+  location: Arras, France
+  url: https://afia.asso.fr/les-pfia/pfia-2026/
+- year: 2027
+  label: With PFIA 2027
+  end: 2027-07-02
+  location: Montpellier, France
+  url: https://pfia2027.lirmm.fr/IC.html
+  status: tentative
+  deadlines:
+  - kind: submission
+    date: 2027-03-01
+    label: Extended from 2027-02-22
+  - kind: notification
+    date: 2027-04-15
+  - kind: camera_ready
+    date: 2027-05-05
+sources:
+- https://pfia2027.lirmm.fr/IC.html
+- https://pfia2027.lirmm.fr/
+- https://afia.asso.fr/les-pfia/pfia-2026/
+- https://hal.science/hal-05719800
+- https://hal.science/hal-05646323
+- https://portal.core.edu.au/conf-ranks/?search=Connaissances&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The first day in 2027 is unclear because the official page says "du 31 juin au 2 juillet 2027", a date that does not exist; PFIA 2027 as a whole runs from 28 June to 2 July 2027
+- The 2026 deadlines were not checked because the PFIA 2026 site could not be reached on 2026-12-23
+- Deadline time and time zone not stated

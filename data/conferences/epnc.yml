@@ -1,0 +1,73 @@
+id: epnc
+name: EPNC
+full_name: Symposium on Electromagnetic Phenomena in Nonlinear Circuits
+type: conference
+tier: minor
+areas: [communications, general]
+region: europe
+language: english
+frequency: biennial
+organizer: Poznan University of Technology, with a local host university each edition
+organizer_country: [europe]
+proceedings: University of Maribor Press (2024 volume); selected extended papers in COMPEL (Emerald) and Archives of Electrical
+  Engineering
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [6]
+links:
+  website: https://epnc.put.poznan.pl/
+notes:
+- Long-running symposium on nonlinear electromagnetics, started in the 1970s; 29th edition in 2026
+- Steered from Poznan University of Technology and held in a different European country each edition
+- Submissions are short papers of 1 or 2 pages, presented as talks or posters
+- Extended papers can go to journals after another review (2026); up to 30 in a COMPEL special issue and 20 in Archives of
+  Electrical Engineering
+- The 2024 short papers were published in 2025 as an open volume with DOIs by the University of Maribor Press
+- Topics include electrical machines, power electronics, wireless power transfer, bioelectromagnetics and nonlinear optics
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 28th
+  start: 2024-06-18
+  end: 2024-06-21
+  location: Portoroz, Slovenia
+  url: https://press.um.si/index.php/ump/en/catalog/book/963
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2024-03-17
+    label: Short papers (extended from 2024-02-18)
+  - kind: notification
+    date: 2024-04-19
+- year: 2026
+  label: 29th
+  start: 2026-06-16
+  end: 2026-06-19
+  location: Tallinn, Estonia
+  url: https://easychair.org/cfp/EPNC2026
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-03-16
+    label: Short papers (extended from 2026-02-18)
+  - kind: notification
+    date: 2026-03-31
+  - kind: other
+    date: 2026-07-01
+    label: Extended papers for the journals
+sources:
+- https://web.archive.org/web/20260514195224/https://epnc.put.poznan.pl/
+- https://web.archive.org/web/20250124092620/https://epnc.put.poznan.pl/
+- https://easychair.org/cfp/EPNC2026
+- https://creef.put.poznan.pl/artykul/28th-symposium-epnc-2024
+- https://oldkel.pan.pl/images/stories/Aktualnosci/EPNC2024_call_for_papers.pdf
+- https://press.um.si/index.php/ump/en/catalog/book/963
+- https://portal.core.edu.au/conf-ranks/?search=EPNC&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The official site returned HTTP 403 on 2026-12-23; 2026 details come from its archived copy of 2026-05-14 and the EasyChair call
+- Whether a published proceedings volume like the 2024 one will appear for 2026 (the site only says registration includes the proceedings)
+- Biennial schedule inferred from the 28th edition in 2024 and the 29th in 2026

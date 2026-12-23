@@ -1,0 +1,76 @@
+id: apia
+name: APIA
+full_name: Conférence Nationale sur les Applications Pratiques de l'Intelligence Artificielle
+type: conference
+tier: domestic
+areas: [ai, data]
+region: europe
+language: mixed
+frequency: annual
+organizer: AFIA (Association française pour l'Intelligence Artificielle), industrial college; held within PFIA
+organizer_country: [europe]
+proceedings: HAL (APIA collection)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [6]
+links:
+  website: https://pfia2027.lirmm.fr/APIA.html
+notes:
+- French national conference on applied AI, for both academic researchers and industry
+- Held every year within PFIA, the French AI multi-conference, with its own call, committee and deadlines; 2026 was the 12th edition
+- French is the conference language; submissions in English are accepted, but the final version must be in French
+- Long papers up to 10 pages, short papers and demos up to 6 pages, and 2-page summaries of already published work, all including references
+- Papers that are not presented are not included in the proceedings
+- APIA 2026 papers are deposited by their authors in a HAL collection
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 12th APIA, with PFIA 2026
+  start: 2026-06-29
+  end: 2026-06-30
+  location: Arras, France
+  url: https://pfia26.cril.fr/conférences/apia/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-02-27
+    label: Extended from 2026-02-15
+  - kind: submission
+    date: 2026-03-08
+    label: Extended from 2026-03-01
+  - kind: notification
+    date: 2026-04-15
+  - kind: camera_ready
+    date: 2026-05-08
+- year: 2027
+  label: With PFIA 2027
+  start: 2027-06-28
+  end: 2027-06-29
+  location: Montpellier, France
+  url: https://pfia2027.lirmm.fr/APIA.html
+  status: tentative
+  deadlines:
+  - kind: abstract
+    date: 2027-03-12
+  - kind: submission
+    date: 2027-03-19
+  - kind: notification
+    date: 2027-05-03
+  - kind: camera_ready
+    date: 2027-05-21
+sources:
+- https://pfia2027.lirmm.fr/APIA.html
+- https://pfia26.cril.fr/conférences/apia/
+- https://pfia26.cril.fr/conférences/apia/dates/
+- https://pfia26.cril.fr/conférences/apia/soumission/
+- https://hal.science/APIA-2026
+- https://afia.asso.fr/les-pfia/
+- https://portal.core.edu.au/conf-ranks/?search=APIA&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- All 2027 dates are marked "to be confirmed" on the official page
+- Where the 2027 proceedings will be published is not stated
+- Deadline time and time zone not stated

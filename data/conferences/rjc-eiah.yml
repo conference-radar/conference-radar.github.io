@@ -1,0 +1,73 @@
+id: rjc-eiah
+name: RJC EIAH
+full_name: Rencontres Jeunes Chercheuses et Chercheurs en Environnements Informatiques pour l'Apprentissage Humain
+type: conference
+tier: domestic
+areas: [ai, general]
+region: europe
+language: mixed
+frequency: biennial
+organizer: ATIEF (Association des Technologies de l'Information pour l'Education et la Formation) with a local host
+organizer_country: [europe]
+proceedings: Conference proceedings (actes), on HAL in 2026 and on the conference website in 2024
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1, 2]
+  conference_months: [6]
+links:
+  website: https://rjc-eiah2026.sciencesconf.org/
+notes:
+- French-language conference for PhD students and recent PhDs working on computer-based learning environments
+- Held every two years since 2006 under ATIEF, in the years between the main EIAH conference
+- Only PhD students and people who defended less than a year before the event can submit, and supervisors cannot be co-authors
+- Long papers up to 4800 words and posters up to 1500 words, in French and in the Springer LNCS format
+- Selected by the program committee, taking the stage of the research into account; long papers and posters appear in the proceedings
+- The Martial Vivet prize is given for the best work, and there is a best poster award
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 10th edition
+  start: 2024-06-04
+  end: 2024-06-07
+  location: Laval, France
+  url: https://rjc2024.sciencesconf.org/
+  deadlines:
+  - kind: submission
+    date: 2024-02-01
+    label: Extended from 2024-01-17
+  - kind: notification
+    date: 2024-03-18
+  - kind: camera_ready
+    date: 2024-04-10
+    label: Extended from 2024-04-03
+- year: 2026
+  label: 11th edition
+  start: 2026-06-09
+  end: 2026-06-12
+  location: Grenoble, France
+  url: https://rjc-eiah2026.sciencesconf.org/
+  deadlines:
+  - kind: submission
+    date: 2026-01-19
+    time: "23:59"
+    tz: UTC+1
+    label: Extended from 2026-01-09
+  - kind: notification
+    date: 2026-03-23
+  - kind: camera_ready
+    date: 2026-04-06
+    time: "23:59"
+    tz: UTC+1
+sources:
+- https://rjc-eiah2026.sciencesconf.org/
+- https://rjc-eiah2026.sciencesconf.org/page/appel_contributions?lang=fr
+- https://rjc2024.sciencesconf.org/
+- https://rjc2024.sciencesconf.org/page/appel_communications
+- https://hal.science/hal-05647734
+- https://www.atief.fr/rjc-eiah
+- https://portal.core.edu.au/conf-ranks/?search=RJC&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2028 edition is not announced

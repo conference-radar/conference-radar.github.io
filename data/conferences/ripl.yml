@@ -1,0 +1,56 @@
+id: ripl
+name: RIPL
+full_name: Workshop on Reliability In Planning and Learning
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: RIPL organizing committee (Saarland University, Technion, Australian National University and others), co-located with ICAPS
+organizer_country: [international]
+proceedings: None (accepted papers posted on the ICAPS workshop page)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5]
+  conference_months: [6]
+links:
+  website: https://icaps26.icaps-conference.org/program/workshops/ripl/
+notes:
+- Co-located workshop of ICAPS on safety, robustness, fairness and verification when machine learning is used for planning and scheduling
+- Started in 2022 under the name RDDPS and renamed RIPL in 2025
+- The 2026 edition was merged with a proposed workshop on high-stakes reinforcement learning (HSRL)
+- Technical papers up to 8 pages and position papers up to 4 pages, plus references and appendices, in ICAPS style
+- Double-blind review through EasyChair; work in progress is welcome
+- Accepted papers are posted as PDFs on the workshop page; the call mentions no formal proceedings
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: With ICAPS 2025
+  start: 2025-11-11
+  end: 2025-11-11
+  location: Melbourne, Australia
+  url: https://icaps25.icaps-conference.org/program/workshops/ripl/
+- year: 2026
+  label: Joint with HSRL, with ICAPS 2026
+  start: 2026-06-29
+  end: 2026-06-29
+  location: Dublin, Ireland
+  url: https://icaps26.icaps-conference.org/program/workshops/ripl/
+  deadlines:
+  - kind: submission
+    date: 2026-05-22
+    tz: AoE
+    label: Extended from 2026-05-15
+  - kind: notification
+    date: 2026-06-09
+sources:
+- https://icaps26.icaps-conference.org/program/workshops/ripl/
+- https://icaps25.icaps-conference.org/program/workshops/ripl/
+- https://portal.core.edu.au/conf-ranks/?search=RIPL&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2025 deadlines were not found on the workshop page
+- 2027 edition not announced

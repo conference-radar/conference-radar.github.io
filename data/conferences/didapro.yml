@@ -1,0 +1,60 @@
+id: didapro
+name: Didapro-DidaSTIC
+full_name: Colloque francophone de didactique de l'informatique (Didapro - DidaSTIC)
+type: conference
+tier: domestic
+areas: [general]
+region: europe
+language: mixed
+frequency: biennial
+organizer: Didapro community with a host university (LIG, Université Grenoble Alpes with Inria in 2026; HEP Vaud in 2028)
+organizer_country: [europe]
+proceedings: Conference website (open PDFs); many papers also on HAL
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [12]
+  conference_months: [2, 3]
+links:
+  website: https://www.didapro.org/
+notes:
+- French-language conference on computing education, running since 1988 and as Didapro since 2003; 12th Didapro in 2028
+- Submissions must be written in French and anonymized, in LNCS format
+- Long papers of 8 to 12 pages, short papers of 4 to 6 pages, plus posters and workshop proposals
+- One day is given to workshops by and for school teachers
+- "Moves between French-speaking hosts: Lille 2020, Le Mans 2022, Louvain-la-Neuve 2024, Grenoble 2026, Lausanne 2028"
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: Didapro 11
+  start: 2026-03-10
+  end: 2026-03-12
+  location: Université Grenoble Alpes, Grenoble, France
+  url: https://www.didapro.org/11/
+  deadlines:
+  - kind: submission
+    date: 2025-12-12
+    label: Papers, posters and workshop proposals
+  - kind: notification
+    date: 2026-01-23
+  - kind: camera_ready
+    date: 2026-02-20
+- year: 2028
+  label: Didapro 12
+  start: 2028-02-08
+  end: 2028-02-10
+  location: HEP Vaud, Lausanne, Switzerland
+  url: https://www.didapro.org/12/
+sources:
+- https://www.didapro.org/
+- https://www.didapro.org/11/
+- https://www.didapro.org/11/contributions-dates/
+- https://www.didapro.org/11/programme/
+- https://www.didapro.org/12/
+- https://www.didapro.org/12/articles/
+- https://portal.core.edu.au/conf-ranks/?search=Didapro&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2028 deadlines; the call is announced for March 2027
+- Deadline time and time zone not stated

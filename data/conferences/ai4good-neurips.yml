@@ -1,0 +1,85 @@
+id: ai4good-neurips
+name: AI4GOOD (NeurIPS)
+full_name: Trustworthy AI for Good Workshop
+type: workshop
+tier: minor
+areas: [ai, security]
+region: worldwide
+language: english
+frequency: multiple-per-year
+organizer: Workshop organizers from the University of Toronto, Vector Institute, ETH Zurich, the University of Michigan and others; held with ICML and NeurIPS
+organizer_country: [canada, europe, usa]
+proceedings: Springer LNCS (optional, by author choice, NeurIPS 2026 edition); otherwise non-archival
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5, 9]
+  conference_months: [7, 12]
+links:
+  website: https://trustworthy-ai-for-good.github.io/
+notes:
+- Workshop linking AI safety, AI for social good and AI governance; topics include red-teaming, information integrity, public institutions and cooperative AI
+- Held twice in 2026, at ICML in Seoul and at NeurIPS in Paris
+- Non-archival by default, so papers can still go to another venue; the NeurIPS edition adds an opt-in Springer LNCS volume after acceptance
+- The ICML 2026 edition was non-archival only
+- The NeurIPS edition has a separate track on multi-agent security and safety
+- Double-blind review on OpenReview; 2 to 9 pages at NeurIPS 2026, 2 to 8 pages at ICML 2026
+- Position and survey papers are in scope
+- Different from the AI4Good workshop at WISE
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: With ICML 2026
+  start: 2026-07-10
+  end: 2026-07-10
+  location: Seoul, South Korea
+  url: https://trustworthy-ai-for-good.github.io/icml-2026.html
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-05-07
+    time: "23:59"
+    tz: AoE
+  - kind: submission
+    date: 2026-05-09
+    time: "23:59"
+    tz: AoE
+    label: Extended deadline
+  - kind: notification
+    date: 2026-06-01
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-07-01
+    time: "23:59"
+    tz: AoE
+- year: 2026
+  label: With NeurIPS 2026
+  start: 2026-12-12
+  end: 2026-12-12
+  location: Paris, France
+  url: https://trustworthy-ai-for-good.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-09-01
+    time: "23:59"
+    tz: AoE
+    label: Extended deadline
+  - kind: notification
+    date: 2026-09-29
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-11-29
+    time: "23:59"
+    tz: AoE
+sources:
+- https://trustworthy-ai-for-good.github.io/
+- https://trustworthy-ai-for-good.github.io/icml-2026.html
+- https://portal.core.edu.au/conf-ranks/?search=AI4GOOD&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The Springer LNCS volume of the NeurIPS 2026 edition has not appeared yet
+- Next edition not announced as of 2026-12-23

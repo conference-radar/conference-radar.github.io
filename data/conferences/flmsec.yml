@@ -1,0 +1,59 @@
+id: flmsec
+name: FLMSec
+full_name: "Workshop on Foundations of Language Model Security: Theory, Practice, and Fundamental Limits"
+type: workshop
+tier: minor
+areas: [security, ai]
+region: europe
+language: english
+frequency: annual
+organizer: Workshop organizers (ISTA, University of Cagliari, Sphex, CISPA, Palo Alto Networks, University of Liechtenstein);
+  co-located with NeurIPS
+organizer_country: [international]
+proceedings: None (non-archival, OpenReview)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [8]
+  conference_months: [12]
+links:
+  website: https://flmsec.github.io/
+notes:
+- Workshop on why language models are vulnerable to attacks such as prompt injection and how to build secure systems
+- First held with EurIPS 2025 in Copenhagen, then with NeurIPS 2026 in Paris
+- Papers up to 8 pages without references and appendix, double-blind review on OpenReview
+- Non-archival; concurrent submission to other NeurIPS workshops is allowed, previously published work is not
+- Built around four keynotes, each followed by a guided group discussion, plus posters and one or two selected talks
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-12-06
+  end: 2025-12-06
+  location: Copenhagen, Denmark (with EurIPS 2025)
+  url: https://llmsec-eurips.github.io/
+  status: confirmed
+- year: 2026
+  start: 2026-12-13
+  end: 2026-12-13
+  location: Paris, France (with NeurIPS 2026)
+  url: https://flmsec.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-08-27
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-09-29
+    time: "23:59"
+    tz: AoE
+    label: Decisions between 2026-09-25 and 2026-09-29
+sources:
+- https://flmsec.github.io/
+- https://llmsec-eurips.github.io/
+- https://portal.core.edu.au/conf-ranks/?search=FLMSec&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Submission deadline of the 2025 edition
+- No 2027 edition announced yet

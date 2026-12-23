@@ -1,0 +1,63 @@
+id: reo
+name: REO
+full_name: Workshop on Advances in Representation Learning for Earth Observation
+type: workshop
+tier: minor
+areas: [ai, vision]
+region: europe
+language: english
+frequency: annual
+organizer: REO organizers from ENPC, University of Copenhagen, ESA, Universitat de Valencia, TU Munich and others, co-located with NeurIPS or EurIPS
+organizer_country: [europe]
+proceedings: None (non-archival; accepted papers posted on the workshop website)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [9, 10]
+  conference_months: [12]
+links:
+  website: https://reo-workshop.org/2026/
+notes:
+- Workshop on machine learning for Earth observation, including geospatial foundation models, embeddings, multimodal data and environmental applications
+- Held with EurIPS 2025 in Copenhagen and with the Paris site of NeurIPS 2026
+- Research track of non-archival short papers up to 4 pages in the NeurIPS template, double-blind, with no formal proceedings
+- Highlights track for papers already published at major ML and vision venues, with a one-page summary and single-blind review
+- 51 papers were presented in 2026
+- In-person presentation expected; the best papers get oral talks
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st edition, with EurIPS 2025
+  start: 2025-12-07
+  end: 2025-12-07
+  location: University of Copenhagen, Copenhagen, Denmark
+  url: https://reo-workshop.org/2025
+  deadlines:
+  - kind: submission
+    date: 2025-10-20
+    tz: AoE
+    label: Extended from 2025-10-15
+- year: 2026
+  label: REO-2, with NeurIPS 2026
+  start: 2026-12-12
+  end: 2026-12-12
+  location: Palais des Congres, Paris, France
+  url: https://reo-workshop.org/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-09-02
+    tz: AoE
+  - kind: notification
+    date: 2026-09-29
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-10-14
+    tz: AoE
+sources:
+- https://reo-workshop.org/2026/
+- https://reo-workshop.org/2025
+- https://portal.core.edu.au/conf-ranks/?search=REO&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Next edition not announced

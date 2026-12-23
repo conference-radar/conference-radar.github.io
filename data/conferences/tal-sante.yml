@@ -1,0 +1,50 @@
+id: tal-sante
+name: TAL@Santé
+full_name: Atelier TAL et Santé (Workshop on NLP and Health)
+type: workshop
+tier: domestic
+areas: [nlp, ai]
+region: europe
+language: mixed
+organizer: Workshop organizers from LS2N (Nantes Université), LISN (Université Paris-Saclay), Idiap and the University of Geneva; co-located with CORIA-TALN
+organizer_country: [europe]
+proceedings: HAL (workshop proceedings, ATALA)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4]
+  conference_months: [6]
+links:
+  website: https://atelier-tal-sante.github.io/
+notes:
+- French-language workshop on natural language processing for clinical and biomedical text
+- Held with the French NLP conference CORIA-TALN 2026 in Nantes
+- Short papers of up to 3 pages and standard papers of 6 to 10 pages, without references; double-blind review on OpenReview
+- Papers are in French; English is allowed if an author does not speak French
+- Short papers may be translations of work recently accepted at an international conference
+- One-day program with about 40 participants planned, oral talks, an invited talk and a round table
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-06-29
+  end: 2026-06-29
+  location: Nantes, France (with CORIA-TALN 2026)
+  url: https://atelier-tal-sante.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-04-29
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-05-13
+  - kind: camera_ready
+    date: 2026-05-21
+sources:
+- https://atelier-tal-sante.github.io/
+- https://inria.hal.science/hal-05709960
+- https://portal.core.edu.au/conf-ranks/?search=TAL&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No earlier or later edition found, so frequency is not known

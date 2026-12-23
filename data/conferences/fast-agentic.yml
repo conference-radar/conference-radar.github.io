@@ -1,0 +1,68 @@
+id: fast-agentic
+name: FAST (Agentic Systems)
+full_name: Workshop on Foundations of Agentic Systems Theory
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Workshop organizers (IBM Research, University of Oxford, University of Waterloo, Universite de Montreal / Mila in 2026);
+  co-located with NeurIPS or AAAI
+organizer_country: [international]
+proceedings: None (non-archival, papers can appear on OpenReview)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [9, 10]
+  conference_months: [12, 1]
+links:
+  website: https://fast-workshop.github.io/
+notes:
+- Workshop on the theory of systems of AI agents, such as emergent behavior, cooperation and system-level risk
+- First held with AAAI 2026 in Singapore, then with NeurIPS 2026 in Paris
+- Full papers up to 7 pages and short papers up to 4 pages, without references and appendices; double-blind review
+- Non-archival; papers under submission elsewhere are allowed (2026)
+- Not related to USENIX FAST, the storage conference
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: AAAI 2026
+  start: 2026-01-27
+  end: 2026-01-27
+  location: Singapore (with AAAI 2026)
+  url: https://fast-workshop.github.io/aaai2026/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-10-25
+    tz: AoE
+  - kind: notification
+    date: 2025-11-08
+    tz: AoE
+- year: 2026
+  label: NeurIPS 2026
+  start: 2026-12-12
+  end: 2026-12-12
+  location: Paris, France (with NeurIPS 2026)
+  url: https://fast-workshop.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-09-05
+    tz: AoE
+  - kind: notification
+    date: 2026-09-29
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-12-20
+    tz: AoE
+sources:
+- https://fast-workshop.github.io/
+- https://fast-workshop.github.io/aaai2026/
+- https://neurips.cc/virtual/2026/loc/paris/workshop/137626
+- https://portal.core.edu.au/conf-ranks/?search=FAST&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No next edition announced as of 2026-12-23

@@ -1,0 +1,73 @@
+id: ceea-aceg
+name: CEEA-ACÉG
+full_name: Canadian Engineering Education Association Annual Conference (CEEA-ACÉG Conference)
+type: conference
+tier: minor
+areas: [general]
+region: north-america
+language: mixed
+frequency: annual
+organizer: Canadian Engineering Education Association (CEEA-ACÉG), hosted by a member university
+organizer_country: [canada]
+proceedings: CEEA-ACÉG Conference Proceedings (PCEEA, Queen's University OJS)
+archival: true
+indexing: [Scopus]
+rank:
+  core: Unranked
+fee: 935 dollars regular, 825 dollars member early bird, 385 dollars graduate student (2027)
+typical:
+  deadline_months: [1]
+  conference_months: [6]
+links:
+  website: https://ceea-aceg.ca/ceea-conference/2027-conference/
+notes:
+- Annual conference of the Canadian Engineering Education Association; the topic is teaching and learning in engineering, not technical EECS results
+- Authors submit either a full paper (5 to 8 pages) or a structured abstract of up to 500 words; only full papers go into the proceedings
+- Research, practice and conceptual paper tracks; double-blind review
+- Papers can be written in English or French
+- Open access proceedings hosted by Queen's University; papers published since 2021 are indexed by Scopus
+- Hosted by a different Canadian university each year (Moncton in 2026, Western University in 2027)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-06-13
+  end: 2026-06-17
+  location: Moncton, New Brunswick, Canada
+  url: https://ojs.library.queensu.ca/index.php/PCEEA
+- year: 2027
+  start: 2027-06-14
+  end: 2027-06-18
+  location: London, Ontario, Canada (Western University)
+  url: https://ceea-aceg.ca/ceea-conference/2027-conference/
+  deadlines:
+  - kind: other
+    date: 2026-11-09
+    time: "23:59"
+    tz: PST
+    label: Optional structured abstract for early feedback
+  - kind: submission
+    date: 2027-01-15
+    time: "23:59"
+    tz: PST
+    label: Full papers and structured abstracts (no extension)
+  - kind: other
+    date: 2027-02-15
+    time: "23:59"
+    tz: PST
+    label: Workshop, panel and collaboratorium proposals
+  - kind: camera_ready
+    date: 2027-03-26
+    time: "23:59"
+    tz: PST
+    label: Final version, or revised paper if major revisions are requested
+sources:
+- https://ceea-aceg.ca/ceea-conference/2027-conference/
+- https://ceea-aceg.ca/ceea-conference/2027-conference/call-for-submissions/
+- https://ceea-aceg.ca/wp-content/uploads/2026/11/CEEA-ACEG2027_EN_Call-for-Submissions_FINAL.pdf
+- https://ceea-aceg.ca/wp-content/uploads/2026/12/CEEA-ACEG-2027_Conference-Registration-Fees.pdf
+- https://ojs.library.queensu.ca/index.php/PCEEA
+- https://ojs.library.queensu.ca/index.php/PCEEA/about
+- https://portal.core.edu.au/conf-ranks/?search=CEEA&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The notification date for the 2027 submissions is not listed on the call

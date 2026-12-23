@@ -1,0 +1,59 @@
+id: cser
+name: CSER
+full_name: Conference on Systems Engineering Research
+type: conference
+tier: minor
+areas: [systems, software]
+region: north-america
+language: english
+frequency: annual
+organizer: Systems Engineering Research Center (SERC) community with a host university; conference page at INCOSE
+organizer_country: [usa]
+proceedings: Springer (Conference on Systems Engineering Research Series)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [11, 12]
+  conference_months: [3, 4]
+links:
+  website: https://www.incose.org/events/cser
+notes:
+- Academic conference on systems engineering, established in 2003
+- Topics include model-based systems engineering, digital twins, AI for systems engineering, systems of systems and cybersecurity
+- Full papers up to 10 pages and short papers up to 4 pages are peer reviewed; 2-page abstracts for posters and lightning talks
+- Accepted and presented full papers are published by Springer with DOIs; the 2023, 2024 and 2025 volumes are in its CSER series
+- Hosted by George Mason University in 2026; founded with Stevens Institute of Technology and the University of Southern California
+- Not the same event as IWSER, SoSE or IEEE ISSE; not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-04-06
+  end: 2026-04-09
+  location: Arlington, VA, USA
+  url: https://easychair.org/cfp/CSER2026
+  deadlines:
+  - kind: submission
+    date: 2025-12-17
+    label: Extended from 2025-11-30
+  - kind: notification
+    date: 2026-02-01
+  - kind: camera_ready
+    date: 2026-03-01
+- year: 2027
+  start: 2027-04-11
+  end: 2027-04-14
+  location: Huntsville, AL, USA
+  url: https://sercuarc.org/event/incose-annual-conference-on-systems-engineering-research-2027/
+sources:
+- https://easychair.org/cfp/CSER2026
+- https://sercuarc.org/events/
+- https://content.gmu.edu/news/2026-05/all-systems-go-george-mason-hosts-world-class-conference
+- https://link.springer.com/series/17407
+- https://link.springer.com/book/9783032123084
+- https://link.springer.com/book/9783031625534
+- https://portal.core.edu.au/conf-ranks/?search=CSER&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- "2027 deadlines are not recorded because the INCOSE pages could not be opened; search results for its call for papers page show 2026-11-15 for papers and 2027-01-15 for extended abstracts and posters"
+- The 2026 Springer volume was not found yet
+- Deadline time and time zone not stated

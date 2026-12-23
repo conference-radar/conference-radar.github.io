@@ -1,0 +1,81 @@
+id: xai4science-ws
+name: XAI4Science (NeurIPS/ICLR/AAAI)
+full_name: "XAI4Science Workshop: Knowledge Discovery and Trust through Interpretable Foundation Models"
+type: workshop
+tier: minor
+areas: [ai]
+region: asia-pacific
+language: english
+frequency: irregular
+organizer: National University of Singapore (organizers), co-located with NeurIPS 2026, AAAI 2026 and ICLR 2025
+organizer_country: [singapore]
+proceedings: None
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2, 9, 10]
+  conference_months: [1, 4, 12]
+links:
+  website: https://xai4science.github.io/
+notes:
+- Workshop on explainable AI for scientific discovery; the 2026 NeurIPS edition focuses on weather and climate foundation models
+- Moves between host conferences (ICLR 2025, AAAI 2026, NeurIPS 2026)
+- The ICLR 2025 and AAAI 2026 editions had the subtitle From Understanding Model Behavior to Discovering New Scientific Knowledge
+- Non-archival without proceedings; papers can be submitted elsewhere at the same time
+- Regular papers up to 8 pages and tiny papers up to 5 pages, submitted on OpenReview (NeurIPS 2026)
+- Accepted papers must be presented in person except in special cases
+- Different from the XAI4Science workshop held with EDBT/ICDT
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: ICLR 2025
+  start: 2025-04-27
+  end: 2025-04-27
+  location: Singapore (with ICLR 2025)
+  url: https://xai4science.github.io/index-iclr2025.html
+  deadlines:
+  - kind: submission
+    date: 2025-02-10
+    tz: AoE
+  - kind: notification
+    date: 2025-03-05
+    tz: AoE
+- year: 2026
+  label: AAAI 2026
+  start: 2026-01-27
+  end: 2026-01-27
+  location: Singapore (with AAAI 2026)
+  url: https://xai4science.github.io/index-aaai2026.html
+  deadlines:
+  - kind: submission
+    date: 2025-10-22
+    tz: AoE
+  - kind: notification
+    date: 2025-11-05
+    tz: AoE
+- year: 2026
+  label: NeurIPS 2026
+  start: 2026-12-12
+  end: 2026-12-12
+  location: Sydney, Australia (with NeurIPS 2026)
+  url: https://xai4science.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-09-05
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2026-08-29
+  - kind: notification
+    date: 2026-09-29
+    tz: AoE
+sources:
+- https://xai4science.github.io/
+- https://xai4science.github.io/index-aaai2026.html
+- https://xai4science.github.io/index-iclr2025.html
+- https://neurips.cc/virtual/2026/workshop/137494
+- https://portal.core.edu.au/conf-ranks/?search=XAI4Science&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No next edition announced as of 2026-12-23

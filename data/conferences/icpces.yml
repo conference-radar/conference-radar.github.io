@@ -1,0 +1,60 @@
+id: icpces
+name: ICPCES
+full_name: International Conference on Power, Control and Embedded Systems
+type: conference
+tier: minor
+areas: [communications, systems, ai, security, general]
+region: south-asia
+language: english
+frequency: irregular
+organizer: Department of Electrical Engineering, MNNIT Allahabad, with IEEE Uttar Pradesh Section
+organizer_country: [india]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [8]
+  conference_months: [11, 12, 1]
+links:
+  website: https://www.mnnit.ac.in/icpces2026/
+notes:
+- Electrical engineering conference of MNNIT Allahabad, held on its campus in Prayagraj, India
+- Editions in 2010, 2012, 2014, 2017, 2023 and 2026, without a fixed rhythm
+- Covers power electronics, control, embedded systems and VLSI, signal processing and communication, AI, cybersecurity, robotics and quantum computing
+- The site says accepted papers are submitted to IEEE Xplore; earlier editions are available there
+- At least one author of each paper must be a student (2026 guidelines)
+- Papers up to 6 pages, presentation in person only
+- Not listed in ICORE2026
+editions:
+- year: 2023
+  label: 5th ICPCES
+  start: 2023-01-06
+  end: 2023-01-08
+  location: MNNIT Allahabad, Prayagraj, India
+  url: https://doi.org/10.1109/ICPCES57104.2023
+- year: 2026
+  label: 6th ICPCES
+  start: 2026-11-27
+  end: 2026-11-29
+  location: MNNIT Allahabad, Prayagraj, India
+  url: https://www.mnnit.ac.in/icpces2026/
+  deadlines:
+  - kind: submission
+    date: 2026-08-31
+    label: Paper submission closed
+  - kind: notification
+    date: 2026-09-25
+  - kind: camera_ready
+    date: 2026-10-10
+sources:
+- https://www.mnnit.ac.in/icpces2026/
+- https://www.mnnit.ac.in/icpces2026/sections/authors.html
+- https://www.mnnit.ac.in/icpces2026/sections/call-for-papers.html
+- https://www.mnnit.ac.in/icpces2026/assets/public/Brouchure_ICPCES2026.pdf
+- https://api.crossref.org/works/10.1109/icpces57104.2023
+- https://portal.core.edu.au/conf-ranks/?search=ICPCES&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The brochure gave a tentative deadline of 2026-06-20; the site later showed 2026-08-31 as the closing date
+- Next edition not announced

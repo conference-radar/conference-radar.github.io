@@ -1,0 +1,61 @@
+id: ccs-ppam
+name: CCS (PPAM)
+full_name: Workshop on Complex Collective Systems
+type: workshop
+tier: minor
+areas: [ai, systems, general]
+region: europe
+language: english
+frequency: biennial
+organizer: AGH University of Krakow, University of Lodz and West Pomeranian University of Technology in Szczecin, held with PPAM
+organizer_country: [europe]
+proceedings: Springer LNCS (PPAM post-proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5]
+  conference_months: [8, 9]
+links:
+  website: https://www.ccs.agh.edu.pl/
+notes:
+- Workshop on modeling complex systems, with agent-based models, cellular automata, pedestrian and traffic dynamics and complex networks
+- Not related to ACM CCS, the security conference
+- Running since 2009 with the biennial PPAM conference; 2026 is the 9th edition
+- Papers up to 15 pages in LNCS style, submitted through the PPAM EasyChair site
+- Accepted papers are published in the PPAM proceedings (Springer LNCS)
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 8th edition
+  start: 2024-09-08
+  end: 2024-09-11
+  location: Ostrava, Czech Republic (with PPAM 2024)
+  url: https://www.ccs.agh.edu.pl/Workshop_CCS_2024/
+- year: 2026
+  label: 9th edition
+  start: 2026-09-01
+  end: 2026-09-02
+  location: Poznan, Poland (with PPAM 2026)
+  url: https://www.ccs.agh.edu.pl/
+  deadlines:
+  - kind: submission
+    date: 2026-05-11
+    label: Extended
+  - kind: notification
+    date: 2026-06-11
+  - kind: camera_ready
+    date: 2026-10-16
+    label: Moved by PPAM from 2026-11-02 (the workshop page still lists 2026-11-02)
+sources:
+- https://www.ccs.agh.edu.pl/
+- https://www.ccs.agh.edu.pl/Workshop_CCS_2024/
+- https://ppam.edu.pl/workshops
+- https://ppam.edu.pl/program
+- https://ppam.edu.pl/
+- https://portal.core.edu.au/conf-ranks/?search=CCS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2026 workshop days come from the PPAM 2026 program; the workshop page only gives the PPAM dates (August 30 to September 2)
+- The 2024 dates are those of the whole PPAM conference
+- The workshop page gives 2026-06-11 for notification, while PPAM itself used 2026-06-15

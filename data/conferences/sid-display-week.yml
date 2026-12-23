@@ -1,0 +1,72 @@
+id: sid-display-week
+name: SID Display Week
+full_name: SID International Symposium (Display Week Technical Symposium)
+type: conference
+tier: minor
+areas: [communications, general]
+region: north-america
+language: english
+frequency: annual
+organizer: Society for Information Display (SID)
+organizer_country: [usa]
+proceedings: SID Symposium Digest of Technical Papers (Wiley)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [12]
+  conference_months: [5, 6]
+links:
+  website: https://www.displayweek.org/
+notes:
+- Annual technical symposium of the Society for Information Display, held in the same week as a large display industry exhibition; this entry covers the paper symposium
+- Topics cover display devices and materials, imaging, applications, evaluation and human factors; the 2027 special topics include XR headsets, perovskites and heterogeneous integration on glass
+- Submissions are a 2 to 4 page technical summary or full paper, peer reviewed by at least two anonymous reviewers from the program committee
+- Papers of 2 to 4 pages are published in the Symposium Digest, posted on Wiley in early July
+- Separate late-news call in January
+- More than 675 technical papers and sessions announced for 2026
+- Presentation in person is required; student travel grants of up to 1000 USD are available
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-05-03
+  end: 2026-05-08
+  location: Los Angeles Convention Center, Los Angeles, USA
+  url: https://www.displayweek.org/
+  status: confirmed
+- year: 2027
+  start: 2027-06-06
+  end: 2027-06-11
+  location: San Jose, California, USA
+  url: https://www.displayweek.org/program/authors-presenters/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-12-01
+    tz: PST
+    label: Abstract and technical summary (extension on request until 2026-12-31)
+  - kind: submission
+    date: 2027-01-20
+    tz: PST
+    label: Late-news technical summary
+  - kind: notification
+    date: 2027-01-31
+  - kind: notification
+    date: 2027-02-06
+    label: Late news
+  - kind: camera_ready
+    date: 2027-03-15
+    label: Revised digest paper
+sources:
+- https://www.displayweek.org/
+- https://www.displayweek.org/program/authors-presenters/
+- https://www.displayweek.org/program/authors-presenters/sid-digest-specifications/
+- https://www.displayweek.org/wp-content/uploads/2026/08/DW27-CFP-Submission-AND-Requirements.pdf
+- https://www.displayweek.org/wp-content/uploads/2026/02/DSWK26_Press_Release_1.pdf
+- https://www.sid.org/Publications/SID-Digest
+- https://www.sid.org/Publications/SID-Digest/Digest-Indexing
+- https://portal.core.edu.au/conf-ranks/?search=SID&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The call page gives June 8 to 11, 2027 for the technical symposium and June 6 to 11 for the whole Display Week; the whole week is recorded here
+- Deadline time not stated (only PST)

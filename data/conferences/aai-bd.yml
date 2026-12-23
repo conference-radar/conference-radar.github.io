@@ -1,0 +1,98 @@
+id: aai-bd
+name: AAI-BD
+full_name: International Workshop on Agentic AI for Big Data
+type: workshop
+tier: minor
+areas: [ai, data]
+region: worldwide
+language: english
+frequency: annual
+organizer: Program chairs from George Mason University and Stanford University; held with IEEE BigData 2026 and the Cross-AI Symposium
+organizer_country: [usa]
+proceedings: IEEE BigData proceedings (IEEE BigData track, 2026); Cross-AI Archival Proceedings (optional, from 2027)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5, 10]
+  conference_months: [12]
+links:
+  website: https://cross-ai.io/conference/2027/mainconf/symposia/aaibd-2027
+notes:
+- Workshop on agentic AI, multi-agent systems and autonomous data processing for big data; 1st edition in 2026
+- From 2027 it continues as a symposium inside the new Cross-AI conference and follows the Cross-AI deadlines
+- In 2026 authors chose between the IEEE BigData track (IEEE BigData 2026 proceedings) and the Cross-AI track, each with its own registration
+- Papers in the 2026 Cross-AI track are published as non-archival on the conference platform; authors can pay later to add them to the first Cross-AI Archival Proceedings
+- The Cross-AI Archival Proceedings begin with the 2027 conference, are optional and cost an extra fee
+- Double-blind review; part of the same Cross-AI symposium series as the AIMG workshop
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition
+  start: 2026-12-15
+  end: 2026-12-16
+  location: Online (with IEEE BigData 2026 and the Cross-AI Symposium 2026)
+  url: https://cross-ai.io/conference/2026/preconf/workshops/aaibd-2026
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-10-26
+    label: IEEE BigData track
+  - kind: submission
+    date: 2026-11-16
+    tz: AoE
+    label: Cross-AI track position and vision papers, and abstracts
+  - kind: submission
+    date: 2026-11-09
+    tz: AoE
+    label: Cross-AI track papers
+  - kind: notification
+    date: 2026-11-12
+    label: IEEE BigData track
+  - kind: notification
+    date: 2026-11-23
+    tz: AoE
+    label: Cross-AI track
+  - kind: camera_ready
+    date: 2026-11-25
+    label: IEEE BigData track
+  - kind: camera_ready
+    date: 2026-11-30
+    tz: AoE
+    label: Cross-AI track
+- year: 2027
+  label: AAI-BD 2027 symposium, part of Cross-AI 2027
+  start: 2027-12-03
+  end: 2027-12-05
+  location: Silicon Valley, California, USA (hybrid)
+  url: https://cross-ai.io/conference/2027/mainconf/symposia/aaibd-2027
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-05-24
+    tz: AoE
+    label: Full, short and position papers
+  - kind: submission
+    date: 2027-06-28
+    tz: AoE
+    label: Archival poster and demo papers
+  - kind: notification
+    date: 2027-08-30
+    tz: AoE
+    label: Final acceptance
+  - kind: camera_ready
+    date: 2027-09-13
+    tz: AoE
+sources:
+- https://cross-ai.io/conference/2026/preconf/workshops/aaibd-2026
+- https://cross-ai.io/conference/2027/mainconf/symposia/aaibd-2027
+- https://cross-ai.io/conference/2027/mainconf/dates
+- https://cross-ai.io/conference/guidelines/publication-guidelines
+- https://bigdataieee.org/BigData2026/program/workshop-schedule/
+- https://portal.core.edu.au/conf-ranks/?search=AAI-BD&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The IEEE BigData 2026 schedule lists the workshop on 2026-12-16 only (08:30 to 12:30, online); the workshop page says 2026-12-15 to 2026-12-16
+- Time zone of the IEEE BigData track deadlines not stated
+- Publisher and indexing of the Cross-AI Archival Proceedings not found
+- Exact AAI-BD days within Cross-AI 2027 not announced

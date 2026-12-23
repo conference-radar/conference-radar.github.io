@@ -1,0 +1,53 @@
+id: satquml
+name: SaTQuML
+full_name: Workshop on Secure and Trustworthy Quantum Machine Learning
+type: workshop
+tier: minor
+areas: [security, ai]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Workshop organizers from University of Texas at El Paso, Northwestern University, UMass Amherst, University of Arkansas and Chalmers; co-located with NeurIPS
+organizer_country: [usa, europe]
+proceedings: None (accepted papers public on OpenReview)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [9]
+  conference_months: [12]
+links:
+  website: https://satquml.github.io/
+notes:
+- NeurIPS workshop on the security and trustworthiness of quantum machine learning and on its use for cyberdefense
+- Non-archival with no official proceedings; papers under review or recently accepted elsewhere are allowed
+- Long papers up to 9 pages, short papers up to 4 and tiny papers up to 2, in NeurIPS style
+- Double-blind review on OpenReview; only accepted papers are made public
+- Not related to the IEEE SaTML conference
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: With NeurIPS 2026
+  start: 2026-12-12
+  end: 2026-12-12
+  location: Atlanta, USA (with NeurIPS 2026)
+  url: https://satquml.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-09-05
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2026-08-29
+  - kind: notification
+    date: 2026-09-29
+  - kind: camera_ready
+    date: 2026-10-03
+    tz: AoE
+sources:
+- https://satquml.github.io/
+- https://neurips.cc/virtual/2026/workshop/137566
+- https://portal.core.edu.au/conf-ranks/?search=SaTQuML&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No earlier edition found and no later edition announced

@@ -1,0 +1,68 @@
+id: cnia
+name: CNIA
+full_name: Conférence Nationale en Intelligence Artificielle
+type: conference
+tier: domestic
+areas: [ai]
+region: europe
+language: mixed
+frequency: annual
+organizer: AFIA (Association Française pour l'Intelligence Artificielle), within its platform PFIA
+organizer_country: [europe]
+proceedings: HAL (online proceedings compiled by AFIA)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [6, 7]
+links:
+  website: https://afia.asso.fr/les-pfia/
+notes:
+- French national conference covering all areas of AI; 2027 is the 30th edition
+- Held within PFIA, the French AI multi-conference, with its own call, committee and proceedings
+- Long papers up to 10 pages, short papers up to 4 pages, survey papers and position papers, references not counted
+- Work already published at an international venue can be submitted if it is new in French; a French summary of 2 to 4 pages is then published
+- Papers in French or English, but the final version must be in French when at least one author is a French speaker
+- Accepted papers go to the online proceedings, which AFIA collects on HAL
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 29th CNIA, with PFIA 2026
+  start: 2026-06-29
+  end: 2026-07-01
+  location: Arras, France
+  url: https://pfia26.cril.fr/conférences/cnia/
+  deadlines:
+  - kind: abstract
+    date: 2026-03-09
+    label: Extended from 2026-02-20
+  - kind: submission
+    date: 2026-03-15
+    label: Extended from 2026-03-01
+  - kind: notification
+    date: 2026-04-15
+  - kind: camera_ready
+    date: 2026-05-08
+- year: 2027
+  label: 30th CNIA, within PFIA 2027 (28 June to 2 July 2027)
+  location: Montpellier, France
+  url: https://pfia2027.lirmm.fr/CNIA.html
+  deadlines:
+  - kind: submission
+    date: 2027-03-05
+  - kind: notification
+    date: 2027-04-16
+  - kind: camera_ready
+    date: 2027-05-07
+sources:
+- https://pfia2027.lirmm.fr/CNIA.html
+- https://pfia2027.lirmm.fr/
+- https://pfia26.cril.fr/conférences/cnia/
+- https://pfia26.cril.fr/conférences/cnia/dates/
+- https://pfia26.cril.fr/conférences/cnia/soumission/
+- https://portal.core.edu.au/conf-ranks/?search=CNIA&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Exact CNIA days within the PFIA 2027 week not stated
+- Deadline time and time zone not stated

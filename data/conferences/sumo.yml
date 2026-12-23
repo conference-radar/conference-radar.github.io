@@ -1,0 +1,71 @@
+id: sumo
+name: SUMO Conference
+full_name: SUMO Conference (Simulation of Urban MObility User Conference)
+type: conference
+tier: minor
+areas: [software, systems, general]
+region: europe
+language: english
+frequency: annual
+organizer: German Aerospace Center (DLR), Institute of Transportation Systems
+organizer_country: [europe]
+proceedings: SUMO Conference Proceedings (TIB Open Publishing)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2]
+  conference_months: [5, 6]
+links:
+  website: https://eclipse.dev/sumo/conference/
+notes:
+- Conference around the open-source traffic simulator Eclipse SUMO, held every year in Berlin since 2013
+- Topics include traffic modelling, AI-based simulation, digital twins, autonomous driving, vehicular communication and mobility data
+- Papers of 5 to 20 pages are reviewed by at least two reviewers; optional abstract in advance for early feedback
+- Papers are published open access with TIB Open Publishing; volume 7 covers 2026
+- Posters need only a short abstract and no paper
+- Also has tutorials and workshops for SUMO users from industry and public bodies
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-06-01
+  end: 2026-06-04
+  location: Berlin-Adlershof, Germany
+  url: https://eclipse.dev/sumo/2026/
+  status: confirmed
+- year: 2027
+  start: 2027-06-07
+  end: 2027-06-09
+  location: Berlin-Adlershof, Germany
+  url: https://eclipse.dev/sumo/conference/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2027-01-17
+    time: "23:59"
+    tz: UTC
+    label: Optional title and abstract
+  - kind: submission
+    date: 2027-02-21
+    time: "23:59"
+    tz: UTC
+    label: Papers
+  - kind: submission
+    date: 2027-03-07
+    time: "23:59"
+    tz: UTC
+    label: Posters
+  - kind: notification
+    date: 2027-03-11
+    label: Posters
+  - kind: camera_ready
+    date: 2027-05-16
+    label: Papers
+sources:
+- https://eclipse.dev/sumo/conference/
+- https://eclipse.dev/sumo/2026/
+- https://www.tib-op.org/ojs/index.php/scp
+- https://portal.core.edu.au/conf-ranks/?search=SUMO&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Paper notification for 2027 is stated only as mid-April 2027

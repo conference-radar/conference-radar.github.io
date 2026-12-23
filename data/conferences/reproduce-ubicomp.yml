@@ -1,0 +1,61 @@
+id: reproduce-ubicomp
+name: Reproduce!
+full_name: Workshop on Reproducible Methods for Wearable Sensing and Ubiquitous Computing
+type: workshop
+tier: minor
+areas: [systems, ai]
+region: worldwide
+language: english
+organizer: University of Siegen, University of Mannheim, University of Bonn, Northwestern Polytechnical University and UNSW, at ACM UbiComp/ISWC
+organizer_country: [europe, china, australia]
+proceedings: ACM DL (UbiComp/ISWC Adjunct Proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [10]
+links:
+  website: https://reproduce-ubicomp.github.io/
+notes:
+- Workshop at UbiComp/ISWC on open tools, benchmark datasets, reproducible machine learning and open hardware for wearable sensing
+- First held in 2026 in Shanghai as a half-day workshop with 8 papers
+- Position papers and research proposals of 2 to 4 pages, research papers of 4 to 6 pages, excluding references
+- Single-blind review by one or two committee members
+- Accepted papers appear in the ACM Digital Library in the UbiComp/ISWC adjunct proceedings
+- The 2027 edition is in early planning for UbiComp/ISWC 2027 in Seoul and still needs workshop acceptance
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition, with UbiComp/ISWC 2026
+  start: 2026-10-11
+  end: 2026-10-11
+  location: Shanghai, China (with UbiComp/ISWC 2026)
+  url: https://reproduce-ubicomp.github.io/2026/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-07-19
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-07-26
+  - kind: camera_ready
+    date: 2026-08-20
+- year: 2027
+  label: 2nd edition, planned with UbiComp/ISWC 2027
+  location: Seoul, South Korea (with UbiComp/ISWC 2027)
+  url: https://reproduce-ubicomp.github.io/
+  status: tentative
+sources:
+- https://reproduce-ubicomp.github.io/
+- https://reproduce-ubicomp.github.io/cfp/
+- https://reproduce-ubicomp.github.io/2026/cfp/
+- https://reproduce-ubicomp.github.io/2026/submission/
+- https://reproduce-ubicomp.github.io/2026/schedule/
+- https://reproduce-ubicomp.github.io/2026/organizers/
+- https://www.ubicomp.org/ubicomp-iswc-2026/workshops-and-tutorials-2026/
+- https://portal.core.edu.au/conf-ranks/?search=Reproduc&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 workshop day and deadlines are still TBD (UbiComp/ISWC 2027 runs October 3 to 7, 2027)

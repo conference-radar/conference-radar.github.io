@@ -1,0 +1,72 @@
+id: aicc-climate
+name: AICC (Climate)
+full_name: Workshop on AI for Climate and Conservation
+type: workshop
+tier: minor
+areas: [ai, vision]
+region: europe
+language: english
+organizer: Organizers from RISE Research Institutes of Sweden, the University of Copenhagen, TU Berlin, Harvard University and others; held with ECCV (2026) and EurIPS (2025)
+organizer_country: [europe]
+proceedings: None
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [8, 10]
+  conference_months: [9, 12]
+links:
+  website: https://sites.google.com/g.harvard.edu/aicc2eccv26/
+notes:
+- Workshop on AI and computer vision for climate science, biodiversity monitoring and Earth observation
+- 1st edition at EurIPS 2025 in Copenhagen, 2nd (AICC-2) at ECCV 2026, so the host conference changes
+- Non-archival, submissions are not formally published; already published papers can also be submitted
+- Unpublished work up to 4 pages without references in the host conference template; single-blind review through Microsoft CMT
+- All accepted papers are shown as posters, some also as talks
+- Supported by the Pioneer Centre for AI and partnered with Climate AI Nordics
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st AICC, with EurIPS 2025
+  start: 2025-12-06
+  end: 2025-12-06
+  location: Copenhagen, Denmark
+  url: https://sites.google.com/g.harvard.edu/aicceurips
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-10-15
+    tz: AoE
+  - kind: notification
+    date: 2025-10-31
+    tz: AoE
+  - kind: camera_ready
+    date: 2025-12-01
+    tz: AoE
+    label: Poster
+- year: 2026
+  label: AICC-2, with ECCV 2026
+  start: 2026-09-09
+  end: 2026-09-09
+  location: Malmö, Sweden
+  url: https://sites.google.com/g.harvard.edu/aicc2eccv26/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-08-07
+    tz: AoE
+  - kind: notification
+    date: 2026-08-19
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-08-28
+    tz: AoE
+    label: Poster and camera-ready
+sources:
+- https://sites.google.com/g.harvard.edu/aicc2eccv26/
+- https://sites.google.com/g.harvard.edu/aicceurips
+- https://eccv.ecva.net/Conferences/2026/Workshops
+- https://portal.core.edu.au/conf-ranks/?search=AICC&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Next edition not announced as of 2026-12-23

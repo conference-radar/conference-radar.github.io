@@ -1,0 +1,57 @@
+id: cace
+name: CACE
+full_name: Annual Conference of the Canadian Association for Computing Education
+type: conference
+tier: minor
+areas: [general]
+region: north-america
+language: english
+frequency: annual
+organizer: CS-CAN | INFO-CAN
+organizer_country: [canada]
+proceedings: ACM DL (ICPS)
+archival: true
+rank:
+  core: Unranked
+fee: "Standard registration 200 until 2027-04-13, then 250 (2027, dollars, currency not stated)"
+typical:
+  deadline_months: [12]
+  conference_months: [5]
+links:
+  website: https://cscan-infocan.ca/cace-2027/
+notes:
+- New national conference on computing education in Canada; 2027 is the first edition
+- Run by CS-CAN | INFO-CAN, in cooperation with ACM SIGCSE and alongside the new Canada ACM SIGCSE Chapter
+- Research papers up to 8 pages, practice papers up to 6 pages, each plus 1 page of references; also 2-page posters and Birds of a Feather sessions
+- Abstract required one week before the full paper; dual-anonymous review
+- Papers and poster abstracts are published in the ACM Digital Library
+- ACM charges a publication fee when the authors' institution is not in ACM Open and no waiver applies
+- Talks are expected in person; online attendance costs the same as in person
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: 1st edition
+  start: 2027-05-13
+  end: 2027-05-14
+  location: Mississauga, Ontario, Canada
+  url: https://cscan-infocan.ca/cace-2027/
+  deadlines:
+  - kind: abstract
+    date: 2026-12-02
+    label: Paper abstracts
+  - kind: submission
+    date: 2026-12-09
+    label: All submissions
+  - kind: notification
+    date: 2027-02-17
+    label: Tentative
+  - kind: camera_ready
+    date: 2027-03-17
+    label: Tentative
+sources:
+- https://cscan-infocan.ca/cace-2027/
+- https://cscan-infocan.ca/cace-2027/cfp/
+- https://portal.core.edu.au/conf-ranks/?search=CACE&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The time and time zone of the deadlines are not stated on the call for papers

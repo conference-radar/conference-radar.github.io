@@ -1,0 +1,71 @@
+id: ieee-rt
+name: IEEE RT
+full_name: IEEE Real Time Conference
+type: conference
+tier: minor
+areas: [systems, communications]
+region: worldwide
+language: english
+frequency: biennial
+organizer: IEEE Nuclear and Plasma Sciences Society, CANPS technical committee (INFN Pisa was the local host in 2026)
+organizer_country: [international]
+proceedings: None (participants only); selected papers in IEEE Transactions on Nuclear Science
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [12, 1]
+  conference_months: [4, 5]
+links:
+  website: https://indico.global/event/14708/
+notes:
+- IEEE NPSS conference on real-time techniques for physics, fusion, accelerators, space science and medical physics
+- Topics include front-end electronics, data acquisition and trigger architectures, control and monitoring, and real-time machine learning
+- Selection is by abstract
+- The conference record is on the Indico site with access for participants only
+- Authors may submit to a fully reviewed special issue of IEEE Transactions on Nuclear Science; acceptance is not automatic
+- Held every two years since 2010 (Padova 2016, Williamsburg 2018, online in 2020 and 2022, Quy Nhon 2024, Elba 2026)
+- Not related to the IEEE Real-Time Systems Symposium (RTSS)
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 24th edition
+  start: 2024-04-22
+  end: 2024-04-26
+  location: Quy Nhon, Vietnam (ICISE)
+  url: https://indico.global/event/6805/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2023-12-01
+  - kind: notification
+    date: 2024-01-19
+- year: 2026
+  label: 25th edition
+  start: 2026-05-25
+  end: 2026-05-29
+  location: La Biodola, Elba, Italy
+  url: https://indico.global/event/14708/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-01-18
+  - kind: notification
+    date: 2026-02-27
+  - kind: other
+    date: 2026-07-06
+    label: Conference record and journal manuscripts (extended from 2026-06-29)
+sources:
+- https://indico.global/event/14708/
+- https://indico.global/event/14708/page/4494-important-dates
+- https://indico.global/event/14708/page/4498-publications-information
+- https://indico.global/event/14708/page/4503-past-real-time-conferences
+- https://indico.global/event/14708/page/4504-organizers-and-committees
+- https://indico.global/event/14708/page/4542-scientific-program
+- https://indico.global/event/6805/
+- https://indico.global/event/6805/page/1643-important-dates
+- https://portal.core.edu.au/conf-ranks/?search=Real+Time&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadline time and time zone not stated
+- The next edition (expected in 2028) is not announced yet

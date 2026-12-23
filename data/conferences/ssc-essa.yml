@@ -1,0 +1,52 @@
+id: ssc-essa
+name: SSC (ESSA)
+full_name: Social Simulation Conference
+type: conference
+tier: minor
+areas: [ai, general]
+region: europe
+language: english
+frequency: annual
+organizer: European Social Simulation Association (ESSA) with a host university
+organizer_country: [europe]
+proceedings: Springer Proceedings in Complexity (Advances in Social Simulation)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4]
+  conference_months: [8, 9]
+links:
+  website: https://essa.eu.org/
+notes:
+- Annual conference of ESSA on agent-based modelling, social simulation and computational social science; 21st edition in 2026
+- Hosted by a different European university each year (Cracow 2024, Delft 2025, Durham 2026)
+- Submission types are posters (300 to 500 word abstract), extended abstracts (3 to 4 pages) and full papers (6 to 12 pages)
+- Only full papers submitted for the proceedings can be published there, and they may get additional review; other types are presentation only
+- The 2024 proceedings are in Springer Proceedings in Complexity
+- Different from the Workshop on Sensors and Smart Cities, which is also called SSC
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-08-24
+  end: 2026-08-28
+  location: Durham University, Durham, UK
+  url: https://www.durham.ac.uk/research/institutes-and-centres/research-methods/social-simulation-conference-2026/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-04-12
+  - kind: camera_ready
+    date: 2026-06-26
+    label: Final version
+sources:
+- https://www.durham.ac.uk/research/institutes-and-centres/research-methods/social-simulation-conference-2026/
+- https://www.durham.ac.uk/research/institutes-and-centres/research-methods/social-simulation-conference-2026/submissions/
+- https://essa.eu.org/event/social-simulation-conference-2026-ssc2026/
+- https://link.springer.com/book/10.1007/978-3-031-91782-0
+- https://portal.core.edu.au/conf-ranks/?search=Social+Simulation&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2026 page promises proceedings and links Springer templates but does not name the series; the series is taken from the 2024 volume
+- Deadline time and time zone not stated; notification only given as May 2026
+- No 2027 edition announced yet

@@ -1,0 +1,69 @@
+id: evalllm
+name: EvalLLM
+full_name: Atelier sur l'évaluation des modèles génératifs (LLM), le RAG et challenges
+type: workshop
+tier: domestic
+areas: [nlp, ai]
+region: europe
+language: mixed
+frequency: annual
+organizer: AMIAD (French defence ministry AI agency) and the RAG working group of the CNRS research network GdR TAL
+organizer_country: [europe]
+proceedings: ACL Anthology (2025), ATALA TALN Archives (2026)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4]
+  conference_months: [6]
+links:
+  website: https://evalllm2026.sciencesconf.org/
+notes:
+- French workshop on evaluating large language models and retrieval-augmented generation, mainly for French and other
+  languages than English
+- Held with the French NLP conference CORIA-TALN (Marseille 2025, Nantes 2026)
+- Papers of 4 to 10 pages without references in the TALN format, double-blind review; new work, surveys, ongoing work and
+  short or translated versions of published papers are accepted
+- Runs shared tasks each year (medical entity linking and RAG with attribution in 2026)
+- The call promises published proceedings; the 2025 volume is in the ACL Anthology under JEP/TALN/RECITAL
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-06-30
+  end: 2025-06-30
+  location: Marseille, France
+  url: https://evalllm2025.sciencesconf.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-04-30
+    label: Extended from 2025-04-15
+  - kind: notification
+    date: 2025-05-20
+- year: 2026
+  start: 2026-06-29
+  end: 2026-06-29
+  location: Nantes, France (with CORIA-TALN 2026)
+  url: https://evalllm2026.sciencesconf.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-04-17
+    label: Extended from 2026-04-10
+  - kind: notification
+    date: 2026-05-06
+  - kind: camera_ready
+    date: 2026-05-15
+sources:
+- https://evalllm2026.sciencesconf.org/
+- https://evalllm2026.sciencesconf.org/page/call_for_paper
+- https://evalllm2025.sciencesconf.org/
+- https://evalllm2025.sciencesconf.org/page/soumission
+- https://aclanthology.org/volumes/2025.jeptalnrecital-evalllm/
+- https://talnarchives.atala.org/ateliers/2026/evalLLM/730503.pdf
+- https://portal.core.edu.au/conf-ranks/?search=EvalLLM&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The TALN Archives site was under maintenance on 2026-12-23, so the 2026 volume was only seen through a search result
+- Deadline time and time zone not stated
+- No 2027 edition announced yet

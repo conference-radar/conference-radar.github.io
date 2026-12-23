@@ -1,0 +1,76 @@
+id: lass
+name: LASS
+full_name: Workshop on LLM Agents for Social Simulation
+type: workshop
+tier: minor
+areas: [ai, nlp]
+region: worldwide
+language: english
+frequency: annual
+organizer: LASS organizers (Institute of Computing Technology CAS, Fudan University, USTC and others); co-located with ACM CIKM
+organizer_country: [china]
+proceedings: Workshop proceedings (optional for authors, publisher not named); no formal proceedings in 2025
+rank:
+  core: Unranked
+typical:
+  deadline_months: [9]
+  conference_months: [11]
+links:
+  website: https://lassworkshop26.github.io/
+notes:
+- Workshop on using LLM agents to simulate human behavior and social interaction, held with ACM CIKM
+- 1st edition at CIKM 2025 in Seoul, 2nd at CIKM 2026 in Rome (half day)
+- Papers of 4 to 8 pages without references in the CIKM template, via OpenReview
+- Double-blind with at least 3 reviewers per paper in 2026
+- "Acceptance: 20 of 33 in 2026, 8 of 15 in 2025"
+- The 2026 site offers optional publication in the workshop proceedings; the 2025 call said papers would not appear in formal proceedings
+- Selected papers can be recommended for fast-track to the Journal of Computer Science and Technology (JCST)
+- Not the same series as SocialSim-LLM (Social Simulation with LLMs)
+- Not listed in ICORE2026
+acceptance_rate: 61% (2026, 20/33)
+editions:
+- year: 2025
+  label: 1st edition, with ACM CIKM 2025
+  start: 2025-11-14
+  end: 2025-11-14
+  location: Seoul, Korea
+  url: https://lass-workshop.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-09-15
+  - kind: notification
+    date: 2025-09-30
+  - kind: camera_ready
+    date: 2025-11-01
+- year: 2026
+  label: 2nd edition, with ACM CIKM 2026
+  start: 2026-11-08
+  end: 2026-11-08
+  location: Rome, Italy (Sapienza University)
+  url: https://lassworkshop26.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-09-09
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2026-08-30
+  - kind: notification
+    date: 2026-10-02
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-10-15
+    time: "23:59"
+    tz: AoE
+sources:
+- https://lassworkshop26.github.io/
+- https://lass-workshop.github.io/
+- https://lass-workshop.github.io/flyer
+- https://cikm2026.diag.uniroma1.it/accepted-workshops/
+- https://portal.core.edu.au/conf-ranks/?search=LASS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Publisher of the optional 2026 workshop proceedings, so it is open whether papers count as archival
+- Next edition not yet announced

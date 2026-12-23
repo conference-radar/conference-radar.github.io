@@ -1,0 +1,49 @@
+id: trustai-bd
+name: TrustAI-BD
+full_name: "Workshop on Building Trustworthy AI Pipelines for Big Data: Verification, Provenance, and Reproducibility"
+type: workshop
+tier: minor
+areas: [ai, data, security]
+region: north-america
+language: english
+organizer: Program chairs from the University of Texas at El Paso and Cisco Systems, co-located with IEEE BigData
+organizer_country: [usa]
+proceedings: IEEE Xplore (IEEE BigData workshop proceedings, IEEE Computer Society Press)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [10]
+  conference_months: [12]
+links:
+  website: https://trustai-bd-2026.github.io/TrustAI-BD/
+notes:
+- Workshop on checking, tracing and reproducing results of AI pipelines that are shared across teams and organizations
+- Topics include data provenance, model drift, auditing, federated verification, explainability, and reproducibility of RAG and agent workflows
+- Workshop S60 of IEEE BigData 2026, hybrid, afternoon of December 14
+- Full papers up to 10 pages including references, IEEE two-column format, submitted via CyberChair
+- All accepted papers are included in the IEEE BigData proceedings
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-12-14
+  end: 2026-12-14
+  location: Phoenix, Arizona, USA (with IEEE BigData 2026, hybrid)
+  url: https://trustai-bd-2026.github.io/TrustAI-BD/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-10-31
+  - kind: notification
+    date: 2026-11-14
+  - kind: camera_ready
+    date: 2026-11-23
+sources:
+- https://trustai-bd-2026.github.io/TrustAI-BD/
+- https://bigdataieee.org/BigData2026/program/schedule/
+- https://bigdataieee.org/BigData2026/calls/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=TrustAI-BD&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Whether there were earlier editions or will be a next one is not stated
+- Deadline time and time zone not stated

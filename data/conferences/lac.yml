@@ -1,0 +1,69 @@
+id: lac
+name: LAC
+full_name: Linux Audio Conference
+type: conference
+tier: minor
+areas: [software, general]
+region: europe
+language: english
+frequency: annual
+organizer: Linux audio community (linuxaudio.org) with a host university, Maynooth University in 2026
+organizer_country: [international]
+proceedings: LAC proceedings (with ISBN)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [6]
+links:
+  website: https://linuxaudio.org/lac
+notes:
+- International conference on free and open-source software for music, sound and other media, mainly on Linux
+- Full papers of 4-8 pages are peer reviewed and published in proceedings with an ISBN
+- Also takes talks without a paper, demos, workshops and music
+- Topics include audio languages, plugins, drivers, embedded audio, signal processing, networked audio and AI
+- Mostly held in Europe (Stanford in 2012 and 2019); the official archive lists no edition between 2020 and 2025
+- The 2025 edition in Lyon ran together with the Journées de l'Informatique Musicale
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-06-25
+  end: 2025-06-28
+  location: Lyon, France (INSA Lyon)
+  url: https://jimlac25.inria.fr/lac/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-03-31
+    label: Papers and music (extended from 2025-03-24)
+  - kind: notification
+    date: 2025-04-25
+  - kind: camera_ready
+    date: 2025-05-23
+- year: 2026
+  start: 2026-06-18
+  end: 2026-06-20
+  location: Maynooth, Ireland (Maynooth University)
+  url: https://lac2026.sciencesconf.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-03-18
+    label: Papers and music (extended from 2026-03-10)
+  - kind: notification
+    date: 2026-04-27
+  - kind: camera_ready
+    date: 2026-06-10
+    label: Camera-ready (extended from 2026-05-25)
+sources:
+- https://lac2026.sciencesconf.org/
+- https://lac26.mucs.club/
+- https://jimlac25.inria.fr/lac/
+- https://linuxaudio.org/lac
+- https://portal.core.edu.au/conf-ranks/?search=LAC&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2027 edition not announced yet
+- Publisher of the ISBN proceedings is not stated
+- Deadline time and time zone not stated
