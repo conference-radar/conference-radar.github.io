@@ -15,6 +15,7 @@ organizer_country: [japan]
 proceedings: Confit event site (DEIM2026 electronic proceedings, not peer-reviewed); selected papers recommended
   to IEICE Transactions special issues, IPSJ TOD, the DBSJ journal or Data-Driven Studies
 archival: false
+fee: 31,900 JPY non-member, 3,300 JPY non-member student (2027, early until 2027-02-10, tax included); 11,000 JPY paper submission fee on top
 rank:
   core: Unranked
 typical:
@@ -37,7 +38,27 @@ editions:
   end: 2025-03-04
   location: Fukuoka, Japan (onsite Mar 3-4) and Online (Feb 27-Mar 1)
   url: https://dbsj.org/events/host/deim2025/
-  deadlines: []
+  deadlines:
+  - kind: abstract
+    date: 2024-12-18
+    time: "23:59"
+    tz: JST
+    label: Paper registration
+  - kind: submission
+    date: 2025-01-08
+    time: "23:59"
+    tz: JST
+    label: First draft
+  - kind: camera_ready
+    date: 2025-02-12
+    time: "23:59"
+    tz: JST
+    label: Proceedings version
+  - kind: other
+    date: 2025-03-19
+    time: "23:59"
+    tz: JST
+    label: Final paper
 - year: 2026
   label: DEIM2026 (18th forum, 24th DBSJ annual meeting)
   start: 2026-02-28
@@ -82,6 +103,7 @@ editions:
   - kind: other
     date: 2027-02-10
     time: "23:59"
+    tz: JST
     label: Submission fee payment (11,000 JPY)
   - kind: other
     date: 2027-03-17
@@ -91,13 +113,14 @@ editions:
 sources:
 - https://pub.confit.atlas.jp/ja/event/deim2027
 - https://pub.confit.atlas.jp/ja/event/deim2027/content/callforpaper
+- https://pub.confit.atlas.jp/ja/event/deim2027/content/registration
+- https://pub.confit.atlas.jp/ja/event/deim2025
+- https://pub.confit.atlas.jp/ja/event/deim2025/content/callforpaper
 - https://dbsj.org/events/host/deim2026/
 - https://dbsj.org/events/host/deim2025/
 - https://dbsj.org/events/host/deim2024/
 - https://portal.core.edu.au/conf-ranks/?search=DEIM&by=all&source=ICORE2026&sort=atitle&page=1
 unverified:
-- DEIM2025 submission deadlines (Confit site returns 403 to automated access)
-- DEIM2027 travel day is 2027-02-28 (no events held); submission fee payment deadline does not explicitly print JST next to 23:59 (site assumes JST for domestic Japan events); verified via Windows PC Chrome on 2026-12-20
-- Registration fees
+- DEIM2027 travel day is 2027-02-28 (no events held); the submission fee payment deadline does not explicitly print JST next to 23:59 (recorded as JST because it is a domestic Japanese event)
 - Whether English-language presentations are accepted (the DEIM2027 call welcomes papers written in English)
 last_verified: 2026-12-23
