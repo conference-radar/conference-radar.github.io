@@ -63,6 +63,29 @@ editions:
     date: 2027-06-25
     time: "23:59"
     tz: AoE
+- year: 2026
+  start: 2026-08-31
+  end: 2026-09-02
+  location: Athens, Greece (University of Piraeus)
+  url: https://cibcb2026.dib.uth.gr/
+  deadlines:
+  - kind: other
+    date: 2026-01-31
+    label: Special session proposals
+  - kind: other
+    date: 2026-02-15
+    label: Tutorial and workshop proposals
+  - kind: submission
+    date: 2026-04-30
+    label: Papers
+  - kind: notification
+    date: 2026-05-31
+  - kind: submission
+    date: 2026-07-06
+    label: Short and late-breaking papers
+  - kind: camera_ready
+    date: 2026-07-18
+    label: Final date (moved from 2026-07-15)
 - year: 2025
   start: 2025-08-20
   end: 2025-08-22
@@ -83,6 +106,9 @@ editions:
   - kind: camera_ready
     date: 2025-06-30
 sources:
+- https://cibcb2026.dib.uth.gr/
+- https://cibcb2026.dib.uth.gr/important-dates/
+- https://cibcb2026.dib.uth.gr/venue/
 - https://attend.ieee.org/cibcb-2027/
 - https://attend.ieee.org/cibcb-2027/call-for-papers/
 - https://attend.ieee.org/cibcb-2027/important-dates/
@@ -92,7 +118,7 @@ sources:
 - https://easychair.org/cfp/cibcb2025
 - https://github.com/ccfddl/ccf-deadlines/blob/main/.readme_assets/ccf_recommended_2026.pdf
 unverified:
-- 2026 edition (reported as 2026-08-31 to 2026-09-02, Athens, Greece) not added because the official site cibcb2026.dib.uth.gr was unreachable when checked; region worldwide also relies on unverified 2022 to 2024 locations (Ottawa, Eindhoven, Natal)
+- Region worldwide also relies on unverified 2022 to 2024 locations (Ottawa, Eindhoven, Natal)
 - Main conference days are 2027-09-01 to 2027-09-03; 2027-08-31 is the pre-conference PhD competition and hackathon day
 - Acceptance rate not stated on the official site
-last_verified: 2026-10-31
+last_verified: 2026-12-23
