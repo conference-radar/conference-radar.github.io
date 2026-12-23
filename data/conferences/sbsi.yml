@@ -12,6 +12,7 @@ organizer_country: [other]
 proceedings: SBC OpenLib (SOL)
 archival: true
 typical:
+  deadline_months: [9]
   conference_months: [5]
 links:
   website: https://sbsi.sbc.org.br/2027
@@ -21,6 +22,8 @@ notes:
 - Proceedings (Anais) published open access in the SBC OpenLib (SOL); extended abstracts in separate Anais Estendidos
 - Double-blind review; 67 full papers accepted out of 292 submissions in 2026 (about 23%)
 - Held in a different Brazilian city each year (Vitória 2026, Campo Grande 2027)
+- Full papers are 15 to 20 pages in the SBC format, in Portuguese or English, with the title and structured abstract in
+  English; presentation is in person only
 - Not ranked in CORE ICORE2026
 editions:
 - year: 2026
@@ -33,12 +36,43 @@ editions:
   end: 2027-05-20
   location: Campo Grande, Brazil
   url: https://sbsi.sbc.org.br/2027
+  deadlines:
+  - kind: abstract
+    date: 2026-09-21
+    label: Research track paper registration (extended from 2026-09-08)
+  - kind: submission
+    date: 2026-09-30
+    label: Research track full papers (extended from 2026-09-14)
+  - kind: notification
+    date: 2026-11-30
+    label: Research track, first notification (moved from 2026-11-25)
+  - kind: other
+    date: 2026-12-07
+    label: Research track rebuttal
+  - kind: notification
+    date: 2026-12-15
+    label: Research track, final notification after rebuttal
+  - kind: submission
+    date: 2027-01-29
+    label: New ideas (NIRE), industry track, and thesis contest
+  - kind: camera_ready
+    date: 2027-02-15
+    label: Research track
+  - kind: notification
+    date: 2027-02-26
+    label: New ideas (NIRE) and industry tracks
+  - kind: camera_ready
+    date: 2027-03-19
+    label: Industry track
 sources:
+- https://sbsi.sbc.org.br/2027
+- https://sbsi.sbc.org.br/2027/chamadas/chamada-pesquisa
+- https://sbsi.sbc.org.br/2027/chamadas/chamada-nire
+- https://sbsi.sbc.org.br/2027/chamadas/chamada-industria-inovacao
 - https://www.sbc.org.br/evento/xxi-simposio-brasileiro-de-sistemas-da-informacao-sbsi-2027/
 - https://sol.sbc.org.br/index.php/sbsi/issue/archive
 - https://sol.sbc.org.br/index.php/sbsi/issue/view/1665
 - https://portal.core.edu.au/conf-ranks/?search=SBSI&by=all&source=ICORE2026
 unverified:
-- SBSI 2027 deadlines (the official site could not be read; the SBC event page lists only dates and city)
-- Usual deadline months and paper language rules
-last_verified: 2026-10-11
+- SBSI 2027 deadline time and time zone not stated on the calls; the NIRE final version date is still to be defined
+last_verified: 2026-12-23

@@ -12,15 +12,16 @@ organizer_country: [europe]
 proceedings: IEEE Xplore
 archival: true
 typical:
-  deadline_months: [4]
-  conference_months: [9]
+  deadline_months: [3, 4]
+  conference_months: [7, 9]
 links:
   website: https://prime-conference.org/
 notes:
 - Conference for PhD students and post-docs with less than one year post-PhD experience to present their research in microelectronics and electronics
 - Topics include analog, digital, mixed-signal and RF IC design, semiconductors, sensors and MEMS, biomedical electronics, VLSI and SoC, EDA
 - Technically co-sponsored by IEEE and IEEE CAS; accepted papers are submitted to IEEE Xplore
-- Held in Europe (Taormina 2025, TU Berlin 2026); includes a company fair for networking with industry
+- Held in Europe since 2005 (Taormina 2025, Berlin 2026, Tinos 2027); includes a company fair for networking with industry
+- PRIME 2027 papers are up to 4 pages in IEEE format; the first author must be a student or have defended a PhD within the year before the deadline
 - Best paper certificates for the top 10%, 20% and 30% of papers (gold, silver, bronze leaf)
 - Not listed in ICORE2026 or the CCF list
 editions:
@@ -34,10 +35,10 @@ editions:
     date: 2025-04-24
     label: Extended
 - year: 2026
-  start: 2026-09-20
+  start: 2026-09-21
   end: 2026-09-23
-  location: Berlin, Germany (TU Berlin)
-  url: https://prime-conference.org/
+  location: Berlin, Germany (Humboldt-Universität zu Berlin)
+  url: https://ieee-cas.org/event/conference/2026-21st-international-conference-phd-research-microelectronics-and-electronics
   deadlines:
   - kind: submission
     date: 2026-04-19
@@ -46,15 +47,30 @@ editions:
     date: 2026-05-15
   - kind: camera_ready
     date: 2026-07-03
+- year: 2027
+  label: 22nd PRIME
+  start: 2027-07-19
+  end: 2027-07-21
+  location: Tinos Island, Greece (hosted by National Technical University of Athens)
+  url: https://prime-conference.org/
+  deadlines:
+  - kind: submission
+    date: 2027-03-01
+  - kind: notification
+    date: 2027-03-20
+  - kind: camera_ready
+    date: 2027-05-15
 sources:
+- https://prime-conference.org/
+- https://prime-conference.org/authors/
+- https://prime-conference.org/past-editions/
 - https://ieee-cas.org/event/conference/2026-21st-international-conference-phd-research-microelectronics-and-electronics
 - https://ieee-cas.org/files/ieeecass/2026-02/prime-2026-cfp.pdf
 - https://ieee-cas.org/event/conference/2025-20th-international-conference-phd-research-microelectronics-and-electronics
 - https://portal.core.edu.au/conf-ranks/?search=PRIME&by=all&source=ICORE2026
 unverified:
-- prime-conference.org could not be reached; dates come from the IEEE CAS event page and the PRIME 2026 call for papers
-- Notification and final paper dates are from the call for papers and may have moved after the submission extension
+- PRIME 2026 dates and venue follow the past editions page (September 21 to 23, Humboldt-Universität zu Berlin); the earlier call for papers gave September 20 to 23 at TU Berlin
+- PRIME 2026 notification and final paper dates are from the call for papers and may have moved after the submission extension
 - PRIME 2025 original deadline, notification and final paper dates not checked
-- PRIME 2027 host and dates not announced on a reachable official page
-- Host cities before 2025 not checked on an official page
-last_verified: 2026-10-17
+- The PRIME 2027 home page says dates marked tentative are still to be confirmed, but none of the listed dates carries that mark
+last_verified: 2026-12-23

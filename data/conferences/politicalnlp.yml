@@ -12,9 +12,10 @@ organizer_country: [europe]
 proceedings: ELRA (LREC workshop proceedings, ISBN 978-2-493814-76-0 for 2026), ACL Anthology
 archival: true
 typical:
+  deadline_months: [2]
   conference_months: [5, 6]
 links:
-  website: https://aclanthology.org/2026.politicalnlp-1.0/
+  website: https://www.lisn.upsaclay.fr/evenements/politicalnlp-2026/
 notes:
 - Workshop on NLP for political science, legal studies, media analysis and computational social science
 - Co-located with LREC; PoliticalNLP 2022 in Marseille, 2024 at LREC-COLING in Turin, 2026 in Palma
@@ -26,13 +27,26 @@ editions:
   start: 2026-05-16
   end: 2026-05-16
   location: Palma, Mallorca, Spain (co-located with LREC 2026)
-  url: https://aclanthology.org/2026.politicalnlp-1.0/
+  url: https://www.lisn.upsaclay.fr/evenements/politicalnlp-2026/
+  deadlines:
+  - kind: submission
+    date: 2026-02-16
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-03-11
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-03-30
+    time: "23:59"
+    tz: AoE
 sources:
+- https://www.lisn.upsaclay.fr/evenements/politicalnlp-2026/
 - https://aclanthology.org/2026.politicalnlp-1.0/
 - https://aclanthology.org/2026.politicalnlp-1.0.pdf
 - https://portal.core.edu.au/conf-ranks/?search=PoliticalNLP&by=all&source=ICORE2026
 unverified:
-- The workshop page lisn.upsaclay.fr/evenements/politicalnlp-2026/ returned HTTP 503 on 2026-10-25, so it is not used as the website and the 2026 deadlines are left out
-- Workshop date taken from the official ELRA proceedings front matter
-- Next edition (expected with LREC 2028) not announced as of 2026-10-25
-last_verified: 2026-10-25
+- Workshop date taken from the official ELRA proceedings front matter (the workshop page still gives 11 to 12 May or 16 May)
+- Next edition (expected with LREC 2028) not announced as of 2026-12-23
+last_verified: 2026-12-23

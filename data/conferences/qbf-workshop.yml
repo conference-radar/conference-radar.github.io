@@ -25,6 +25,25 @@ notes:
 - Hosts the QBF Gallery solver evaluation (2026 edition)
 - Not listed in ICORE2026
 editions:
+- year: 2025
+  label: QBF 2025, with SAT 2025
+  start: 2025-08-11
+  end: 2025-08-11
+  location: Glasgow, Scotland, UK (with SAT 2025)
+  url: https://qbf.pages.sai.jku.at/qbf25/
+  deadlines:
+  - kind: submission
+    date: 2025-06-10
+    label: Round 1
+  - kind: notification
+    date: 2025-06-22
+    label: Round 1
+  - kind: submission
+    date: 2025-07-10
+    label: Round 2
+  - kind: notification
+    date: 2025-07-22
+    label: Round 2
 - year: 2026
   label: 13th QBF
   start: 2026-07-19
@@ -44,12 +63,14 @@ sources:
 - https://qbf-workshop.github.io/submissions/
 - https://qbf-workshop.github.io/organisation/
 - https://satlive.org/2026/03/11/qbf26-cfp.html
+- https://qbf.pages.sai.jku.at/qbf25/
+- https://satisfiability.org/SAT25/
 - https://ac.tuwien.ac.at/qbf2022/
 - https://www.ac.tuwien.ac.at/qbf2021/
 - https://www.ac.tuwien.ac.at/qbf2020/
 - https://portal.core.edu.au/conf-ranks/?search=QBF&by=all&source=ICORE2026
 unverified:
-- QBF 2025 site (qbf.pages.sai.jku.at/qbf25) could not be fetched, so the 2025 dates and location are not checked; 2023 and 2024 editions not checked
+- QBF 2025 location is taken from the SAT 2025 site (the workshop page names only SAT 2025); 2023 and 2024 editions not checked
 - QBF 2027 not announced as of 2026-11-07
-- DBLP page not checked (dblp.org blocked automated access)
-last_verified: 2026-11-07
+- No DBLP page found for the workshop (dblp.org checked on 2026-12-23)
+last_verified: 2026-12-23

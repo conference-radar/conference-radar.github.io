@@ -5,18 +5,22 @@ type: conference
 tier: minor
 areas: [ai]
 region: latin-america
+language: english
 organizer: SBC (Sociedade Brasileira de Computação)
 organizer_country: [other]
 proceedings: SBC OpenLib (SOL)
 archival: true
 typical:
+  deadline_months: [8]
   conference_months: [11]
 links:
-  website: https://www.sbc.org.br/sbr2026
+  website: https://natalnet.br/sbr2026/
 notes:
 - Brazilian robotics symposium listed in the Brazilian Computer Society (SBC) events calendar; 18th edition in 2026
-- Traditionally held jointly with the Latin American Robotics Symposium (LARS) as LARS/SBR; the 2026 listing does
-  not say whether it is joint with LARS this year
+- Traditionally held jointly with the Latin American Robotics Symposium (LARS) as LARS/SBR; the 2026 site presents SBR
+  with WRE and CTDR and does not mention LARS
+- Papers in English, up to 6 pages in IEEE format, double-blind review; in person only
+- Selected papers are invited to the Journal of Intelligent and Robotic Systems
 - 2025 proceedings (Anais do XVII SBR, with WRE 2025) published in SBC OpenLib (SOL)
 - The SBC address sbc.org.br/sbr2026 redirects to the event site on natalnet.br
 - Not ranked in CORE ICORE2026
@@ -28,18 +32,24 @@ editions:
   url: https://sol.sbc.org.br/index.php/sbrlars/issue/view/1611
 - year: 2026
   start: 2026-11-23
-  end: 2026-11-26
+  end: 2026-11-25
   location: João Pessoa, Brazil
-  url: https://www.sbc.org.br/evento/xviii-simposio-brasileiro-de-robotica-sbr-2026/
+  url: https://natalnet.br/sbr2026/
+  deadlines:
+  - kind: submission
+    date: 2026-08-06
+  - kind: notification
+    date: 2026-09-22
+  - kind: camera_ready
+    date: 2026-11-18
 sources:
+- https://natalnet.br/sbr2026/
 - https://sol.sbc.org.br/index.php/sbrlars/issue/view/1611
 - https://www.sbc.org.br/evento/xviii-simposio-brasileiro-de-robotica-sbr-2026/
 - https://www.sbc.org.br/eventos/page/2/
 - https://www.sbc.org.br/sbr2026
 - https://portal.core.edu.au/conf-ranks/?search=SBR&by=all&source=ICORE2026&sort=atitle&page=1
 unverified:
-- Proceedings venue for 2026 not confirmed (event site natalnet.br/sbr2026 unreachable on 2026-10-11); 2025 was
-  in SBC OpenLib
-- Whether SBR 2026 is joint with LARS
-- SBR 2026 deadlines and language (event site unreachable)
-last_verified: 2026-10-11
+- Proceedings venue for 2026 not stated on the event site; 2025 was in SBC OpenLib
+- The SBC calendar gives November 23 to 26 for 2026; the event site gives November 23 to 25, which is used here
+last_verified: 2026-12-23
