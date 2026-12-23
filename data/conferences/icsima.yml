@@ -16,10 +16,10 @@ typical:
   deadline_months: [6, 7]
   conference_months: [7, 9, 10]
 links:
-  website: https://icsima.ieeemy-ims.org/26/
+  website: https://icsima.ieeemy-ims.org/27/
 notes:
 - Flagship conference of the IEEE Instrumentation and Measurement Society Malaysia Chapter; 12th edition in 2026
-- Mostly held in Malaysia (Melaka 2022, Kuala Lumpur 2023 and 2025, Kuching 2026), with Bandung, Indonesia in 2021 (virtual) and 2024
+- Mostly held in Malaysia (Melaka 2022, Kuala Lumpur 2023, 2025 and 2027, Kuching 2026), with Bandung, Indonesia in 2021 (virtual) and 2024
 - Scope covers instrumentation, measurement, sensors, control, industrial and biomedical instrumentation, and AI for measurement
 - Regular papers of 4 to 6 pages via EDAS; accepted, registered and presented papers go to IEEE Xplore (Scopus indexing stated by the IEEE Malaysia Section)
 - Paper must be presented in person by an author to be sent to IEEE Xplore; similarity score must be below 30%
@@ -58,7 +58,25 @@ editions:
   - kind: other
     date: 2026-07-15
     label: Registration deadline
+- year: 2027
+  label: 13th ICSIMA
+  start: 2027-07-27
+  end: 2027-07-28
+  location: Kuala Lumpur, Malaysia
+  url: https://icsima.ieeemy-ims.org/27/
+  deadlines:
+  - kind: submission
+    date: 2027-04-25
+    label: Full papers
+  - kind: notification
+    date: 2027-05-30
+  - kind: camera_ready
+    date: 2027-06-13
+  - kind: other
+    date: 2027-06-27
+    label: Registration deadline
 sources:
+- https://icsima.ieeemy-ims.org/27/
 - https://icsima.ieeemy-ims.org/26/
 - https://icsima.ieeemy-ims.org/26/submission-guidelines/
 - https://icsima.ieeemy-ims.org/26/conference-fees-and-registration/
@@ -73,6 +91,6 @@ sources:
 unverified:
 - 2026 conference dates differ between the official site (28 to 30 July) and the IEEE Malaysia Section event page (29 to 30 July); the official site is used
 - Registration fees (the fee table on the official page is an image and could not be read)
-- ICSIMA 2027 not announced as of 2026-10-17
+- The ICSIMA 2027 venue (Westin Kuala Lumpur) is marked tentative on the official site
 - Time and time zone of the submission deadlines
-last_verified: 2026-10-17
+last_verified: 2026-12-23

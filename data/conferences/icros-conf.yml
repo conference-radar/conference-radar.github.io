@@ -12,6 +12,7 @@ organizer_country: [korea]
 proceedings: ICROS conference proceedings (ISSN 2093-1565)
 archival: false
 typical:
+  deadline_months: [4]
   conference_months: [6, 7]
 links:
   website: https://icros.org/conference/conference01_1.asp?AC=1&sub_param=1
@@ -32,14 +33,22 @@ editions:
   start: 2027-06-30
   end: 2027-07-03
   location: Sono Calm Delpino, Goseong, Gangwon, Korea
-  url: https://icros.org/Conference/Conferencelist.asp?AC=1&CODE=CS20251103&B_CATE=BBC2
+  url: https://2027.icros.org/
+  deadlines:
+  - kind: submission
+    date: 2027-04-25
+    label: Papers
+  - kind: other
+    date: 2027-05-28
+    label: Early registration
 sources:
+- https://2027.icros.org/
 - https://icros.org/conference/conference01_1.asp?AC=1&sub_param=1
 - https://icros.org/Conference/Conferencelist.asp?AC=1&CODE=CS20251103&B_CATE=BBC2
 - https://portal.core.edu.au/conf-ranks/?search=ICROS&by=all&source=ICORE2026
 unverified:
 - Not listed in the CORE portal (ICORE2026); CCF 2026 list not checked
-- The edition websites (2025.icros.org, 2026.icros.org) blocked automated access, so paper deadlines, paper length,
-  review process and fees could not be checked; the proceedings ISSN is the one printed on the ICROS domestic
-  conference list
-last_verified: 2026-11-07
+- The 2025 and 2026 edition websites (2025.icros.org, 2026.icros.org) blocked automated access and also failed in a
+  browser on 2026-12-23, so their paper deadlines could not be checked; paper length, review process and fees not
+  checked; the proceedings ISSN is the one printed on the ICROS domestic conference list
+last_verified: 2026-12-23

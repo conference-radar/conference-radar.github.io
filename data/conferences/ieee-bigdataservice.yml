@@ -12,8 +12,8 @@ organizer_country: [international]
 proceedings: IEEE Xplore
 archival: true
 typical:
-  deadline_months: [4]
-  conference_months: [7]
+  deadline_months: [2, 4]
+  conference_months: [6, 7]
 links:
   website: https://ieeebigdataservice.com/
 notes:
@@ -47,7 +47,18 @@ editions:
   end: 2027-06-11
   location: Oxford, UK (Oxford Brookes University, Headington Campus)
   url: https://ieee-cisose-congress.org/2027/bds/
+  deadlines:
+  - kind: abstract
+    date: 2027-01-25
+  - kind: submission
+    date: 2027-02-01
+  - kind: notification
+    date: 2027-04-15
+  - kind: camera_ready
+    date: 2027-05-15
+    label: Camera-ready and registration
 sources:
+- https://ieee-cisose-congress.org/2027/bds/important-dates/
 - https://ieeebigdataservice.com/
 - https://ieee-cisose-congress.org/
 - https://ieee-cisose-congress.org/2026/bds/
@@ -57,9 +68,7 @@ sources:
 - https://api.crossref.org/works/10.1109/bigdataservice70481.2026
 - https://api.crossref.org/works/10.1109/bigdataservice62917.2024
 - https://portal.core.edu.au/conf-ranks/?search=BigDataService&by=all&source=ICORE2026
-last_verified: 2026-10-31
+last_verified: 2026-12-23
 unverified:
-- BigDataService 2027 deadlines not announced as of 2026-10-31; the 2027 dates are the CISOSE 2027 congress dates from ieee-cisose-congress.org, the BDS 2027 page does not state them yet
 - The CISOSE 2026 congress page says July 15-18, 2026, but it is a leftover copy of the 2024 site; the BDS 2026 page, its important dates page and the IEEE proceedings metadata give July 27-30, 2026
-- Deadline time zone for 2026 not stated (2025 used AoE)
-- ieeebigdataservice.com redirects to cisose.fit.ac.jp/bds/, which was unreachable on 2026-10-31
+- Deadline time zone for 2026 and 2027 not stated (2025 used AoE)
