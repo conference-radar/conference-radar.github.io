@@ -10,6 +10,7 @@ Reasons:
   cfp-due     the next call for papers is expected (from the previous edition) within 45 days, or is
               already overdue, but no upcoming deadline is recorded
   deadline    an announced submission deadline falls within the next 30 days (re-check for extensions)
+  incomplete  the next edition is recorded without its place or its dates, and nobody has looked for 20 days
   unverified  last_verified is older than 120 days (or missing)
 """
 from __future__ import annotations
@@ -17,6 +18,7 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -24,6 +26,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build import Report, load_all  # noqa: E402
 
 SUB = ("abstract", "submission")
+TBA = re.compile(r"\bTB[ACD]\b|\bto be (?:announced|confirmed|decided)\b", re.I)
 
 
 def shift_years(iso: str, years: int) -> dt.date:
@@ -32,6 +35,22 @@ def shift_years(iso: str, years: int) -> dt.date:
         return d.replace(year=d.year + years)
     except ValueError:  # 29 Feb
         return d.replace(year=d.year + years, day=28)
+
+
+def missing_parts(rec: dict, today: dt.date) -> str | None:
+    """What the next edition still lacks, such as "2027 place" or "2027 dates and place"."""
+    for e in rec["editions"]:
+        start, year = e.get("start"), e.get("year") or 0
+        if start:
+            ahead = dt.date.fromisoformat(e.get("end") or start) >= today
+        else:
+            months = rec["typical"].get("conference_months") or [12]
+            ahead = year > today.year or (year == today.year and max(months) >= today.month)
+        place = e.get("location") or ""
+        lacks = [w for w, gone in (("dates", not start), ("place", not place or TBA.search(place))) if gone]
+        if ahead and lacks:
+            return f"{year} {' and '.join(lacks)}"
+    return None
 
 
 def assess(rec: dict, today: dt.date) -> list[dict]:
@@ -61,6 +80,10 @@ def assess(rec: dict, today: dt.date) -> list[dict]:
                           "detail": "usual deadline month is now or next month; no editions recorded"})
     lv = rec.get("last_verified")
     age = (today - dt.date.fromisoformat(lv)).days if lv else 9999
+    lacks = missing_parts(rec, today)
+    if lacks and age >= 20:
+        items.append({"reason": "incomplete", "when": lv or "never", "score": 31,
+                      "detail": f"{lacks} not recorded"})
     if age > 120:
         items.append({"reason": "unverified", "when": lv or "never", "score": 1000 - min(age, 999),
                       "detail": f"last verified {age} days ago" if lv else "never verified"})

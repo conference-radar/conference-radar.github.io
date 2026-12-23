@@ -60,8 +60,10 @@ should follow it too. Field definitions are in [CONTRIBUTING.md](CONTRIBUTING.md
 ## Weekly update procedure
 
 1. `pip install pyyaml` and run `python3 scripts/stale.py --all` for the work queue: venues whose next
-   call for papers is due or overdue but not recorded, venues with a deadline in the next 30 days, and venues
-   not verified for a long time.
+   call for papers is due or overdue but not recorded, venues with a deadline in the next 30 days, venues whose
+   next edition still lacks its place or dates (`incomplete`), and venues not verified for a long time. When the
+   official site does not give the place or dates yet, say so in `unverified` and set `last_verified`; the venue
+   comes back after 20 days.
 2. Work through the whole queue (most urgent first): open the official site, add the new edition and its
    deadlines, fix anything that changed, update `sources` and `last_verified`. There is no cap on how many
    venues one run handles; split the queue across parallel agents when it is long, each editing only its own
