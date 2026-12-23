@@ -11,6 +11,7 @@ organizer_country: [europe]
 proceedings: IEEE Xplore
 archival: true
 typical:
+  deadline_months: [4]
   conference_months: [6]
 links:
   website: https://www.sns-itrust6g.com/trust-6g-net-trust-for-service-oriented-6g-network-architecturw/
@@ -18,7 +19,7 @@ notes:
 - Full-day workshop co-located with IEEE NetSoft; first edition at NetSoft 2026 in Berlin (Monday June 29)
 - Co-sponsored by eight EU Smart Networks and Services (SNS) projects; page hosted by the iTrust6G project
 - Topics are AI-driven trust, autonomous assurance, verifiable trust and programmable security for 6G networks
-- Workshop papers appear in the IEEE NetSoft 2026 proceedings on IEEE Xplore
+- Papers up to 7 pages in IEEE format, submitted through EDAS; they appear in the IEEE NetSoft 2026 proceedings on IEEE Xplore
 - Not listed in CORE ICORE2026 or the CCF list
 editions:
 - year: 2026
@@ -27,14 +28,23 @@ editions:
   end: 2026-06-29
   location: Berlin, Germany (with IEEE NetSoft 2026)
   url: https://www.sns-itrust6g.com/trust-6g-net-trust-for-service-oriented-6g-network-architecturw/
+  deadlines:
+  - kind: submission
+    date: 2026-04-07
+    label: NetSoft workshop papers (extended, final)
+  - kind: notification
+    date: 2026-04-27
+  - kind: camera_ready
+    date: 2026-05-04
 sources:
 - https://www.sns-itrust6g.com/trust-6g-net-trust-for-service-oriented-6g-network-architecturw/
+- https://netsoft2026.ieee-netsoft.org/authors/call-workshop-papers
+- https://netsoft2026.ieee-netsoft.org/workshops
 - https://doi.org/10.1109/netsoft70012.2026.11603554
 - https://doi.org/10.1109/netsoft70012.2026.11603517
 - https://doi.org/10.1109/netsoft70012.2026.11603459
 - https://portal.core.edu.au/conf-ranks/?search=Trust+6G&by=all&source=ICORE2026
 unverified:
-- 2026 submission, notification and camera-ready deadlines (the NetSoft 2026 workshops page blocked automated access)
 - Whether Trust 6G-Net continues in 2027 is not announced
 - Region and organizer are based on the single 2026 edition
-last_verified: 2026-11-14
+last_verified: 2026-12-23

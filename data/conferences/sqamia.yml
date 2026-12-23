@@ -12,6 +12,7 @@ organizer_country: [europe]
 proceedings: CEUR-WS
 archival: true
 typical:
+  deadline_months: [6]
   conference_months: [9]
 links:
   website: https://perun.pmf.uns.ac.rs/sqamia/
@@ -20,6 +21,7 @@ notes:
 - Rotates around Central and Southeast Europe (2019 Ohrid, 2022 Novi Sad, 2023 Bratislava, 2024 Novi Sad, 2025 Maribor, 2026 Nis)
 - Proceedings in open-access CEUR-WS (Vol-3845 for 2024, Vol-4077 for 2025, Vol-4336 for 2026)
 - "Acceptance: 23 of 24 submissions (2026), 19 of 21 (2025)"
+- Papers of 6 to 12 pages in the CEURART template through EasyChair; under 10 pages counts as a short paper
 - Not listed in CORE ICORE2026 or the CCF list
 editions:
 - year: 2025
@@ -33,14 +35,24 @@ editions:
   end: 2026-09-18
   location: Nis, Serbia
   url: https://sqamia.elfak.rs/
+  deadlines:
+  - kind: submission
+    date: 2026-06-20
+    label: Updated deadline
+  - kind: notification
+    date: 2026-07-17
+  - kind: camera_ready
+    date: 2026-08-14
 sources:
 - https://perun.pmf.uns.ac.rs/sqamia/
+- https://perun.pmf.uns.ac.rs/sqamia/events.php
+- https://sqamia.elfak.rs/
+- https://sqamia.elfak.rs/authors.html
 - https://ceur-ws.org/Vol-4336/
 - https://ceur-ws.org/Vol-4077/
 - https://ceur-ws.org/Vol-3845/
 - https://portal.core.edu.au/conf-ranks/?search=SQAMIA&by=all&source=ICORE2026
-last_verified: 2026-12-04
+last_verified: 2026-12-23
 unverified:
-- The 2026 edition site (sqamia.elfak.rs) could not be reached on 2026-12-04, so no submission deadlines are recorded
-- 2025 dates and location are taken from the CEUR-WS proceedings volume (Vol-4077)
-- SQAMIA 2027 not announced as of 2026-12-04
+- 2025 deadlines not checked
+- SQAMIA 2027 not announced as of 2026-12-23

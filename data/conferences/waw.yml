@@ -14,9 +14,10 @@ archival: true
 rank:
   core: C
 typical:
+  deadline_months: [2]
   conference_months: [6]
 links:
-  website: https://www.fields.utoronto.ca/activities/25-26/WAW2026
+  website: https://math.torontomu.ca/waw2026/
 notes:
 - Formerly the Workshop on Algorithms and Models for the Web Graph; now the Workshop on Modelling and Mining Networks
 - Standalone annual workshop on graph-theoretic and algorithmic aspects of complex networks, random graph models and network mining
@@ -30,18 +31,27 @@ editions:
   end: 2025-07-03
   location: Vilnius, Lithuania
 - year: 2026
+  label: 21st WAW
   start: 2026-06-15
   end: 2026-06-19
   location: Fields Institute, Toronto, Canada
-  url: https://www.fields.utoronto.ca/activities/25-26/WAW2026
+  url: https://math.torontomu.ca/waw2026/
+  deadlines:
+  - kind: submission
+    date: 2026-02-01
+  - kind: notification
+    date: 2026-03-01
+  - kind: camera_ready
+    date: 2026-04-01
 sources:
+- https://math.torontomu.ca/waw2026/
+- https://math.torontomu.ca/waw2026/cfp.html
 - https://www.fields.utoronto.ca/activities/25-26/WAW2026
 - https://link.springer.com/book/10.1007/978-3-032-27193-8
 - https://link.springer.com/book/10.1007/978-3-031-92898-7
 - https://link.springer.com/book/10.1007/978-3-031-59205-8
 - https://portal.core.edu.au/conf-ranks/?search=WAW&by=all&source=ICORE2026
 unverified:
-- Submission deadlines (the WAW 2026 site at math.torontomu.ca/waw2026 was unreachable)
 - WAW 2025 dates taken from the Springer LNCS proceedings page, not an official site
 - WAW 2027 dates and location
-last_verified: 2026-11-14
+last_verified: 2026-12-23

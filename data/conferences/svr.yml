@@ -5,20 +5,24 @@ type: conference
 tier: minor
 areas: [vision, general]
 region: latin-america
+language: english
 frequency: annual
 organizer: SBC (Sociedade Brasileira de Computação)
 organizer_country: [other]
-proceedings: SBC OpenLib (SOL)
+proceedings: IEEE Xplore (main track, 2026); SBC OpenLib (SOL) in 2025
 archival: true
 typical:
+  deadline_months: [6, 7]
   conference_months: [9, 10]
 links:
   website: https://svr.sbc.org.br/2026/
 notes:
 - Described by SBC as the first virtual and augmented reality conference in Brazil; held annually by the Brazilian
   Computer Society (SBC); 28th edition in 2026
-- Proceedings (Anais) published open access in the SBC OpenLib (SOL); in 2025 the main track accepted 59 of 116
+- 2025 proceedings (Anais) are open access in the SBC OpenLib (SOL), where the main track accepted 59 of 116
   submissions (50.8%, double-blind), plus a JBCS journal track and tutorials
+- 2026 main track papers are published by Conference Publishing Services and submitted to IEEE Xplore
+- Main track papers are in English, 6 to 10 pages in IEEE format (review papers up to 12), double-blind
 - Itinerant across Brazilian cities; held jointly with SBGames and SIBGRAPI (Manaus 2024, Salvador 2025, Goiânia 2026)
 - Not ranked in CORE ICORE2026
 editions:
@@ -32,7 +36,29 @@ editions:
   end: 2026-10-02
   location: Goiânia, Brazil
   url: https://svr.sbc.org.br/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-05-17
+    label: JBCS journal track
+  - kind: abstract
+    date: 2026-07-01
+    time: "23:59"
+    tz: AoE
+    label: Main track paper registration (hard deadline, extended from 2026-06-15)
+  - kind: submission
+    date: 2026-07-05
+    time: "23:59"
+    tz: AoE
+    label: Main track upload (hard deadline, extended from 2026-06-15)
+  - kind: notification
+    date: 2026-08-01
+    label: Main track
+  - kind: camera_ready
+    date: 2026-08-30
+    label: Main track (moved from 2026-08-23)
 sources:
+- https://svr.sbc.org.br/2026/
+- https://svr.sbc.org.br/2026/call-for-contributions/main-track
 - https://www.sbc.org.br/svr2026
 - https://www.sbc.org.br/evento/xxviii-symposium-on-virtual-and-augmented-reality-svr-2026/
 - https://www.sbc.org.br/svr-symposium-on-virtual-and-augmented-reality/
@@ -41,6 +67,5 @@ sources:
 - https://sbgames.org/sbgames2026/
 - https://portal.core.edu.au/conf-ranks/?search=SVR&by=all&source=ICORE2026
 unverified:
-- SVR 2026 deadlines and paper language (the official site renders only with JavaScript and could not be read)
 - SVR 2027 dates and location
-last_verified: 2026-10-11
+last_verified: 2026-12-23
