@@ -1,0 +1,73 @@
+id: mlesp
+name: MLESP
+full_name: International Workshop on Machine Learning for EEG Signal Processing
+type: workshop
+tier: minor
+areas: [ai, data]
+region: worldwide
+language: english
+frequency: annual
+organizer: LIASD, University of Paris 8; co-located with IEEE BIBM
+organizer_country: [europe]
+proceedings: IEEE Xplore (IEEE BIBM proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [10]
+  conference_months: [12]
+links:
+  website: https://mlesp2026.sciencesconf.org/
+notes:
+- Workshop at IEEE BIBM on machine learning for EEG, such as brain-computer interfaces, epilepsy detection, neurofeedback and biometrics
+- 7th edition in 2026
+- Moves with BIBM (Lisbon 2024, Dallas 2026); online only in 2025, hybrid in 2026
+- Papers up to 8 pages in the IEEE two-column format including references, double-blind review in 2026
+- IEEE BIBM includes all accepted workshop papers in the main conference proceedings
+- The submission deadline was extended in 2024, 2025 and 2026
+- Not the IEEE MLSP workshop of the Signal Processing Society
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 6th edition, with IEEE BIBM 2025
+  start: 2025-12-15
+  end: 2025-12-18
+  location: Online (with IEEE BIBM 2025, Wuhan, China)
+  url: https://mlesp2025.sciencesconf.org/
+  deadlines:
+  - kind: submission
+    date: 2025-10-25
+    time: "23:59"
+    label: Extended from 2025-10-05
+  - kind: notification
+    date: 2025-11-01
+  - kind: camera_ready
+    date: 2025-11-10
+- year: 2026
+  label: 7th edition, with IEEE BIBM 2026
+  start: 2026-12-01
+  end: 2026-12-01
+  location: Dallas, USA (hybrid)
+  url: https://mlesp2026.sciencesconf.org/
+  deadlines:
+  - kind: submission
+    date: 2026-10-04
+    time: "23:59"
+    label: Extended from 2026-09-27
+  - kind: notification
+    date: 2026-10-25
+  - kind: camera_ready
+    date: 2026-11-08
+sources:
+- https://mlesp2026.sciencesconf.org/
+- https://mlesp2026.sciencesconf.org/page/customizable_page_2?lang=en
+- https://mlesp2026.sciencesconf.org/page/customizable_page_4?lang=en
+- https://mlesp2025.sciencesconf.org/
+- https://mlesp2024.sciencesconf.org/
+- https://www3.cs.stonybrook.edu/~bibm2026/CallforWorkshopProposals.html
+- https://www3.cs.stonybrook.edu/~bibm2026/BIBM2026_Workshop_Program_At_A_Glance.html
+- https://portal.core.edu.au/conf-ranks/?search=MLESP&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The site gives deadlines at 11:59 pm CST without saying which CST, so no time zone is recorded
+- Workshop day in 2025 not stated; the BIBM 2025 dates are shown

@@ -1,0 +1,55 @@
+id: triplet
+name: TRIPLET
+full_name: International Workshop on Extraction from Triplet Text-Table-Knowledge Graph and associated Challenge
+type: workshop
+tier: minor
+areas: [data, nlp, ai]
+region: europe
+language: english
+organizer: Orange, EURECOM and IRIT, held with ESWC
+organizer_country: [europe]
+proceedings: None
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [5]
+links:
+  website: https://ecladatta.github.io/triplet2026/
+notes:
+- Workshop at ESWC on extracting knowledge jointly from text, tables and knowledge graphs
+- The call states that the workshop is double-blind and non-archival, although papers use the CEUR layout
+- Full research papers are 12 to 15 pages, challenge papers 6 to 8 pages, both including references
+- Runs a shared challenge on table-text relatedness, joint relation extraction and inconsistency detection
+- Half-day event in 2026 with a keynote, a paper session and a challenge session
+- Supported by the ECLADATTA project of the French funding agency ANR
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-05-11
+  end: 2026-05-11
+  location: Dubrovnik, Croatia (with ESWC 2026)
+  url: https://ecladatta.github.io/triplet2026/
+  deadlines:
+  - kind: submission
+    date: 2026-03-13
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2026-03-03
+  - kind: notification
+    date: 2026-04-15
+  - kind: camera_ready
+    date: 2026-04-27
+    time: "23:59"
+    tz: AoE
+  - kind: other
+    date: 2026-04-28
+    label: Challenge system papers
+sources:
+- https://ecladatta.github.io/triplet2026/
+- https://portal.core.edu.au/conf-ranks/?search=TRIPLET&by=all&source=ICORE2026
+unverified:
+- No published proceedings volume found
+- Whether the workshop will be repeated in 2027
+last_verified: 2026-12-23

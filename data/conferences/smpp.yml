@@ -1,0 +1,51 @@
+id: smpp
+name: SMPP
+full_name: "Smart Medicine and Privacy Protection Workshop: Challenges and Frontiers in Biomedical and Health Informatics"
+type: workshop
+tier: minor
+areas: [security, ai, data]
+region: worldwide
+language: english
+frequency: annual
+organizer: Huazhong University of Science and Technology; co-located with IEEE BIBM
+organizer_country: [china]
+proceedings: IEEE Xplore (IEEE BIBM proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [9, 10]
+  conference_months: [12]
+links:
+  website: https://smppworkshop.github.io/
+notes:
+- Workshop at IEEE BIBM on privacy in medical AI, such as federated learning, homomorphic encryption, de-identification and genomic data governance
+- 2nd edition in 2026; the first was at IEEE BIBM 2025
+- The 2026 workshop was held online only, with a keynote and nine papers
+- IEEE BIBM includes all accepted workshop papers in the main conference proceedings
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 2nd edition, with IEEE BIBM 2026
+  start: 2026-12-01
+  end: 2026-12-01
+  location: Online (with IEEE BIBM 2026, Dallas, USA)
+  url: https://smppworkshop.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-09-30
+    label: Extended from 2026-09-27
+  - kind: notification
+    date: 2026-10-18
+  - kind: camera_ready
+    date: 2026-11-08
+sources:
+- https://smppworkshop.github.io/
+- https://www3.cs.stonybrook.edu/~bibm2026/CallforWorkshopProposals.html
+- https://www3.cs.stonybrook.edu/~bibm2026/BIBM2026_Workshop_Program_At_A_Glance.html
+- https://biod.whu.edu.cn/bibm2025/Accepted_Workshops.htm
+- https://portal.core.edu.au/conf-ranks/?search=SMPP&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadline time and time zone not stated
+- Whether a third edition is planned for 2027

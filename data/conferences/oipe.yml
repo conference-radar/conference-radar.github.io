@@ -1,0 +1,56 @@
+id: oipe
+name: OIPE
+full_name: International Workshop on Optimization and Inverse Problems in Electromagnetism
+type: conference
+tier: minor
+areas: [communications, general]
+region: europe
+language: english
+frequency: biennial
+organizer: OIPE International Steering Committee, with the University of Pisa in 2027
+organizer_country: [europe]
+proceedings: Workshop proceedings (two-page digests); extended versions of selected papers in COMPEL and IEEE J-MMCT
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4]
+  conference_months: [9]
+links:
+  website: https://www.oipe2027.ing.unipi.it/
+notes:
+- Standalone workshop on optimization and inverse methods for the design of electromagnetic devices, held in Europe since 1989
+- Usually every two years (Hall in Tirol 2018, Szczecin 2021, Graz 2023, Lodz 2025, Pisa 2027)
+- Peer-reviewed two-page digests go into the workshop proceedings
+- Authors of selected papers may submit extended versions to COMPEL or the IEEE Journal on Multiscale and Multiphysics Computational Techniques after the event
+- The 2027 edition puts special focus on topology optimization and optimal energy management, and ends with a PhD course on September 9
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 18th
+  start: 2025-09-08
+  end: 2025-09-12
+  location: Lodz, Poland
+  url: https://www.oipe2025.p.lodz.pl/
+- year: 2027
+  label: 19th
+  start: 2027-09-05
+  end: 2027-09-09
+  location: Pisa, Italy
+  url: https://www.oipe2027.ing.unipi.it/
+  deadlines:
+  - kind: submission
+    date: 2027-04-30
+    label: Two-page digest
+  - kind: notification
+    date: 2027-06-11
+sources:
+- https://www.oipe2027.ing.unipi.it/
+- https://www.oipe2027.ing.unipi.it/call-for-paper/
+- https://www.oipe2027.ing.unipi.it/submission-guidelines/
+- https://www.oipe2027.ing.unipi.it/publications/
+- https://www.oipe2025.p.lodz.pl/
+- https://portal.core.edu.au/conf-ranks/?search=OIPE&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadline time and time zone are not stated

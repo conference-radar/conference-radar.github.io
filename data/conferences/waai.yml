@@ -1,0 +1,72 @@
+id: waai
+name: WAAI
+full_name: International Workshop on Applied Artificial Intelligence
+type: workshop
+tier: minor
+areas: [ai, data]
+region: worldwide
+language: english
+frequency: annual
+organizer: Grupo GEMIS, Universidad Tecnologica Nacional, Facultad Regional Buenos Aires; co-located with ICAI (Applied Informatics)
+organizer_country: [other]
+proceedings: CEUR Workshop Proceedings (joint volume of the ICAI workshops)
+archival: true
+indexing: [DBLP, Scopus]
+rank:
+  core: Unranked
+typical:
+  deadline_months: [8]
+  conference_months: [10]
+links:
+  website: https://www.grupogemis.com/icai/waai/2026/
+notes:
+- Workshop on applications, tools and foundations of AI, organized by an Argentine research group; 7th edition in 2026
+- Part of the International Conference on Applied Informatics (ICAI) run by Universidad Distrital Francisco Jose de Caldas in Colombia
+- Full papers of 12 to 15 pages in the CEUR single-column style, anonymized, submitted through EasyChair
+- The 2026 papers are in CEUR-WS Vol-4290; 5 WAAI papers there, and 34 of 87 papers accepted across all ICAI 2026 workshops
+- Location follows ICAI (Ben Guerir 2025, Orlando 2026)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 6th edition, with ICAI 2025
+  start: 2025-10-08
+  end: 2025-10-11
+  location: Ben Guerir, Morocco
+  url: https://www.grupogemis.com/icai/waai/2025/
+  deadlines:
+  - kind: submission
+    date: 2025-08-17
+  - kind: notification
+    date: 2025-08-31
+  - kind: camera_ready
+    date: 2025-09-14
+- year: 2026
+  label: 7th edition, with ICAI 2026
+  start: 2026-10-13
+  end: 2026-10-17
+  location: Orlando, Florida, USA
+  url: https://www.grupogemis.com/icai/waai/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-08-23
+    label: Extended from 2026-08-09
+  - kind: notification
+    date: 2026-09-06
+    label: Moved from 2026-08-23
+  - kind: camera_ready
+    date: 2026-09-20
+sources:
+- https://www.grupogemis.com/icai/waai/2026/
+- https://www.grupogemis.com/icai/waai/2025/
+- https://easychair.org/cfp/WAAI2026
+- https://icai.itiud.org/2026/?pid=acceptedWorkshops
+- https://ceur-ws.org/Vol-4290/
+- https://portal.core.edu.au/conf-ranks/?search=WAAI&by=all&source=ICORE2026
+unverified:
+- The 2026 submission deadline is 2026-08-23 on the workshop site but 2026-08-22 on the EasyChair CFP page
+- The 2026 camera-ready date is from the EasyChair CFP page; the workshop site shows 2026-08-20, which is before the notification
+- Exact workshop day not stated; the dates are those of the whole ICAI conference
+- WAAI 2027 not announced (ICAI 2027 is planned for Mexico City)
+- Deadline time and time zone not stated
+- CCF 2026 list not checked directly
+last_verified: 2026-12-23

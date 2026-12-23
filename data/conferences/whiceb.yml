@@ -1,0 +1,65 @@
+id: whiceb
+name: WHICEB
+full_name: Wuhan International Conference on E-Business
+type: conference
+tier: minor
+areas: [data, general]
+region: china
+language: english
+frequency: annual
+organizer: China University of Geosciences (Wuhan), School of Economics and Management, with the Center for International Cooperation in E-Business
+organizer_country: [china]
+proceedings: Springer LNBIP; extended abstracts in the AIS eLibrary
+archival: true
+indexing: [EI, CPCI, Scopus]
+rank:
+  core: Unranked
+fee: 380 USD for AIS or CNAIS members, 430 USD for others, with LNBIP publication (2026, authors outside mainland China)
+typical:
+  deadline_months: [1]
+  conference_months: [5]
+links:
+  website: https://whiceb.cug.edu.cn/en/
+notes:
+- Information systems and e-business conference running since 2000, affiliated with the Association for Information Systems (AIS)
+- Usually in Wuhan; the 2027 edition moves to Suzhou with Xi'an Jiaotong-Liverpool University as a co-host
+- "Topics include e-commerce, digital platforms, generative AI and agentic commerce; the 2027 call has 16 tracks"
+- Full papers up to 12 pages in Springer LNBIP format, double-blind review
+- Authors who plan a journal version may publish only a three-page extended abstract in the AIS eLibrary (2026 rules)
+- An author may have at most three accepted papers
+- Doctoral consortium held with the conference
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 25th edition
+  start: 2026-05-28
+  end: 2026-05-31
+  location: Wuhan, China
+  url: https://whiceb.cug.edu.cn/en/registration
+- year: 2027
+  label: 26th edition
+  start: 2027-05-27
+  end: 2027-05-30
+  location: Suzhou, China
+  url: https://whiceb.cug.edu.cn/en/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-18
+    label: Full manuscript
+  - kind: notification
+    date: 2027-03-01
+  - kind: camera_ready
+    date: 2027-03-12
+    label: Camera-ready and author registration
+sources:
+- https://whiceb.cug.edu.cn/en/
+- https://whiceb.cug.edu.cn/en/submissions
+- https://whiceb.cug.edu.cn/en/registration
+- https://whiceb.cug.edu.cn/en/category/tracks-descriptions
+- https://portal.core.edu.au/conf-ranks/?search=WHICEB&by=all&source=ICORE2026
+unverified:
+- Deadline times and time zones not stated
+- The 2026 deadlines are no longer on the site
+- Fees for 2027 not published yet (the registration page still shows 2026)
+last_verified: 2026-12-23

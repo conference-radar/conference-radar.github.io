@@ -1,0 +1,51 @@
+id: wise-rcis
+name: WISE (RCIS)
+full_name: "International Workshop on Information Systems: Social and Environmental Sustainability"
+type: workshop
+tier: minor
+areas: [software, data]
+region: europe
+language: english
+organizer: Politecnico di Milano and Université Grenoble Alpes (workshop chairs), with RCIS and INFORSID
+organizer_country: [europe]
+proceedings: CEUR-WS (joint RCIS 2026 workshops volume, Vol-4214)
+archival: true
+rank:
+  core: Unranked
+acceptance_rate: 75% (2026, 3/4)
+typical:
+  deadline_months: [3, 4]
+  conference_months: [5]
+links:
+  website: https://www.rcis-conf.com/rcis2026/WISE.php
+notes:
+- Half-day workshop on social and environmental sustainability of information systems, shared by RCIS and the French INFORSID conference in 2026
+- Different from the WISE web information systems conference
+- Papers up to 5 pages, tool demos and practice-based tutorials, submitted through EasyChair
+- Very small first edition with 3 papers and one interactive session
+- Peer-reviewed papers appear in CEUR-WS
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition, with RCIS 2026
+  start: 2026-05-26
+  end: 2026-05-26
+  location: Toulouse, France
+  url: https://www.rcis-conf.com/rcis2026/WISE.php
+  deadlines:
+  - kind: submission
+    date: 2026-04-01
+    label: Extended from 2026-03-22
+  - kind: notification
+    date: 2026-04-20
+  - kind: camera_ready
+    date: 2026-04-30
+sources:
+- https://www.rcis-conf.com/rcis2026/WISE.php
+- https://inforsid2026.sciencesconf.org/page/atelier_wise?lang=fr
+- https://ceur-ws.org/Vol-4214/
+- https://portal.core.edu.au/conf-ranks/?search=WISE&by=all&source=ICORE2026
+unverified:
+- Whether a second edition is planned
+- Deadline times and time zones not stated
+last_verified: 2026-12-23

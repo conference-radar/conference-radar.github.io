@@ -1,0 +1,64 @@
+id: kace
+name: KACE Conference
+full_name: Korean Association of Computer Education Conference (summer and winter)
+name_local: 한국컴퓨터교육학회 학술대회 (하계/동계)
+type: conference
+tier: domestic
+areas: [general, ai]
+region: korea
+language: korean
+frequency: multiple-per-year
+organizer: Korean Association of Computer Education (KACE, 한국컴퓨터교육학회)
+organizer_country: [korea]
+proceedings: KACE proceedings (발표논문집, PDF linked from the society website)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6, 7, 12]
+  conference_months: [1, 8]
+links:
+  website: https://kace.re.kr/homepage/custom/conf
+notes:
+- Domestic conference of the Korean Association of Computer Education, held twice a year (winter in January, summer in August)
+- Covers computer and AI education, convergence education and computer science
+- The winter 2027 theme is putting AI and informatics education into practice
+- Winter 2026 was held jointly with the Korean Association of Information Education (한국정보교육학회)
+- Winter 2026 submissions were a reviewed abstract of about 500 characters, then a final paper of 2 to 4 pages or up to 20 slides
+- Undergraduate papers were accepted as posters only (winter 2026)
+- Proceedings are released as a web PDF without a printed edition (summer 2025 notice)
+- Not listed in CORE ICORE2026
+editions:
+- year: 2026
+  label: 58th (summer)
+  start: 2026-08-13
+  end: 2026-08-14
+  location: BEXCO, Busan, Korea
+  url: https://kace.re.kr/board/sboard/article/276792
+- year: 2027
+  label: 59th (winter)
+  start: 2027-01-21
+  end: 2027-01-22
+  location: Korea University, Seoul, Korea
+  url: https://kace.jams.or.kr/co/com/EgovMenu.kci?s_url=/ac/conference/main/jmMain.kci&s_MenuId=MENU-000000000030000&accnId=AC0000000058
+  deadlines:
+  - kind: abstract
+    date: 2026-12-23
+    label: Presentation application
+  - kind: submission
+    date: 2026-12-24
+    label: Paper
+  - kind: other
+    date: 2027-01-08
+    label: Pre-registration
+sources:
+- https://kace.re.kr/homepage/custom/conf
+- https://kace.jams.or.kr/co/com/EgovMenu.kci?s_url=/ac/conference/locationGuid/acAccnGuidView.kci&s_MenuId=MENU-000000000031000&s_tabId=1&accnId=AC0000000058
+- https://kace.re.kr/board/sboard/article/270203
+- https://kace.re.kr/board/sboard/article/270201
+- https://portal.core.edu.au/conf-ranks/?search=Computer+Education&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadline times for winter 2027 are not stated
+- Submission deadlines of the summer 2026 conference were not confirmed
+- Where the 2027 proceedings will be posted is not stated yet

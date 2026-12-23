@@ -1,0 +1,52 @@
+id: amai-bibm
+name: AMAI (BIBM)
+full_name: Workshop on Agentic Medical AI
+type: workshop
+tier: minor
+areas: [ai, nlp]
+region: online
+language: english
+organizer: Workshop organizers mainly from Xi'an Jiaotong-Liverpool University, with University of Liverpool, at IEEE BIBM
+organizer_country: [china, europe]
+proceedings: IEEE Xplore (IEEE BIBM proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [10]
+  conference_months: [12]
+links:
+  website: https://sites.google.com/view/amai-workshop/
+notes:
+- First edition in 2026, an online workshop co-located with IEEE BIBM 2026
+- Covers agent architectures for clinical tasks, human-AI collaboration, evaluation and safety, and governance
+- IEEE BIBM includes all accepted workshop papers in the main conference proceedings
+- 17 papers in the 2026 program
+- Not the MICCAI workshop AMAI (Applications of Medical Artificial Intelligence)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-12-01
+  end: 2026-12-02
+  location: Online (IEEE BIBM 2026, Dallas, USA)
+  url: https://sites.google.com/view/amai-workshop/
+  deadlines:
+  - kind: submission
+    date: 2026-10-20
+    time: "23:59"
+    tz: AoE
+    label: Final, extended from 2026-09-27
+  - kind: notification
+    date: 2026-10-30
+  - kind: camera_ready
+    date: 2026-11-08
+    time: "23:59"
+    tz: AoE
+sources:
+- https://sites.google.com/view/amai-workshop/
+- https://www3.cs.stonybrook.edu/~bibm2026/CallforWorkshopProposals.html
+- https://www3.cs.stonybrook.edu/~bibm2026/BIBM2026_Workshop_Program_At_A_Glance.html
+- https://portal.core.edu.au/conf-ranks/?search=AMAI&by=all&source=ICORE2026
+unverified:
+- Whether a second edition is planned
+last_verified: 2026-12-23

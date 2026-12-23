@@ -1,0 +1,72 @@
+id: aci
+name: ACI
+full_name: International Conference on Animal-Computer Interaction
+type: conference
+tier: minor
+areas: [general]
+region: worldwide
+language: english
+frequency: annual
+organizer: ACI community with a host university each year (FHNW School of Business in 2026), in cooperation with ACM SIGCHI
+organizer_country: [international]
+proceedings: ACM DL
+archival: true
+rank:
+  core: Unranked
+fee: Early 550 CHF, early student 450 CHF, virtual 350 CHF (2026)
+typical:
+  deadline_months: [5]
+  conference_months: [12]
+links:
+  website: https://www.aciconf.org/
+notes:
+- Main conference on designing and studying technology for and with animals; 13th edition in 2026
+- Proceedings in the ACM Digital Library, in cooperation with ACM SIGCHI
+- Research papers up to 10,000 words and emerging work papers up to 8,000 words, without references
+- Double-blind review by at least two reviewers, followed by a revision round
+- Authors must hand in a submission checklist; animal research needs ethical approval where required
+- Workshops and tutorials take place before the main conference days
+- Recent hosts were Newcastle 2022, North Carolina 2023, Glasgow 2024, Bloomington 2025 and Windisch 2026
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 13th edition
+  start: 2026-12-02
+  end: 2026-12-05
+  location: Brugg-Windisch, Switzerland
+  url: https://www.aciconf.org/aci2026
+  deadlines:
+  - kind: submission
+    date: 2026-05-22
+    tz: AoE
+    label: Research and emerging work papers
+  - kind: submission
+    date: 2026-06-01
+    tz: AoE
+    label: Workshop and tutorial proposals
+  - kind: notification
+    date: 2026-07-03
+    tz: AoE
+    label: Papers
+  - kind: other
+    date: 2026-08-02
+    tz: AoE
+    label: Revised papers and revision report
+  - kind: other
+    date: 2026-09-02
+    tz: AoE
+    label: Decision confirmation
+sources:
+- https://www.aciconf.org/aci2026
+- https://www.aciconf.org/important-dates
+- https://www.aciconf.org/call-for-contributions
+- https://www.aciconf.org/research-papers
+- https://www.aciconf.org/emergingwork
+- https://www.aciconf.org/registration
+- https://www.aciconf.org/past-editions
+- https://portal.core.edu.au/conf-ranks/?search=ACI&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No 2027 edition announced yet
+- The site gives the deadlines as midnight AoE without saying whether that is the start or the end of the day
+- Acceptance rate not found

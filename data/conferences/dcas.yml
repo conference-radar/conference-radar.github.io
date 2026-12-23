@@ -1,0 +1,73 @@
+id: dcas
+name: IEEE DCAS
+full_name: IEEE Dallas Circuits and Systems Conference
+type: conference
+tier: minor
+areas: [general, systems, communications]
+region: north-america
+language: english
+frequency: annual
+organizer: IEEE Dallas Section CAS chapter with local universities; co-sponsored by the IEEE CAS, Solid-State Circuits and Electron Devices Societies
+organizer_country: [usa]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1, 2]
+  conference_months: [4]
+links:
+  website: https://dcas2027.com/
+notes:
+- Regional circuits and systems conference held at universities in the Dallas area, Texas; 20th edition in 2027
+- Covers VLSI design, hardware security, analog and RF circuits, embedded AI, power electronics and biomedical circuits
+- Regular papers of 4 to 6 pages, short papers of 2 pages and posters of 1 page (2026)
+- Accepted regular and short papers are archived in IEEE Xplore
+- The paper deadline was extended to mid February in both 2025 and 2026
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-04-11
+  end: 2025-04-13
+  location: Arlington, Texas, USA
+  url: https://dcas2025.com/
+  deadlines:
+  - kind: submission
+    date: 2025-02-10
+    time: "23:59"
+    tz: UTC-6
+    label: Extended from 2025-01-08
+  - kind: notification
+    date: 2025-02-28
+  - kind: camera_ready
+    date: 2025-03-07
+- year: 2026
+  start: 2026-04-10
+  end: 2026-04-12
+  location: Dallas, Texas, USA
+  url: https://dcas2026.com/
+  deadlines:
+  - kind: submission
+    date: 2026-02-14
+    time: "23:59"
+    label: Extended from 2026-01-31
+  - kind: notification
+    date: 2026-03-06
+  - kind: camera_ready
+    date: 2026-03-15
+- year: 2027
+  start: 2027-04-23
+  end: 2027-04-25
+  location: University of North Texas, Texas, USA
+  url: https://dcas2027.com/
+sources:
+- https://dcas2027.com/
+- https://dcas2026.com/
+- https://dcas2026.com/cfp_dcas_2026V3.pdf
+- https://dcas2025.com/
+- https://portal.core.edu.au/conf-ranks/?search=DCAS&by=all&source=ICORE2026
+unverified:
+- All DCAS 2027 deadlines are still listed as TBA
+- The DCAS 2027 site does not name the campus or building of the University of North Texas
+- The 2026 deadline time zone is not stated
+last_verified: 2026-12-23

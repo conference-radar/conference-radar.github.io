@@ -1,0 +1,53 @@
+id: musekde
+name: MuseKDE
+full_name: Workshop on Multi-Sensor Trajectory Knowledge Discovery and Extraction
+type: workshop
+tier: minor
+areas: [data, ai]
+region: worldwide
+language: english
+organizer: MUSIT project (National Technical University of Athens, University of the Aegean, French Naval Academy Research Institute, CNR Italy); co-located with IEEE MDM
+organizer_country: [europe]
+proceedings: IEEE Xplore (with IEEE MDM, via IEEE CPS)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4]
+  conference_months: [6]
+links:
+  website: https://musit-project.eu/musekde-2026/
+notes:
+- Workshop on mining and fusing trajectory data from GPS, AIS, cameras, radar and satellites, for urban mobility and maritime surveillance
+- First edition in 2026 with IEEE MDM 2026 in Athens
+- Research papers up to 6 pages, short and vision papers of 2 to 4 pages, in IEEE format
+- Single-blind review with at least three reviewers
+- Organizers provide open maritime datasets for the submissions
+- Not listed in ICORE2026; the host conference IEEE MDM is CORE B
+editions:
+- year: 2026
+  label: 1st edition, with IEEE MDM 2026
+  start: 2026-06-29
+  end: 2026-06-29
+  location: Athens, Greece
+  url: https://musit-project.eu/musekde-2026/
+  deadlines:
+  - kind: submission
+    date: 2026-04-20
+    label: Extended from 2026-03-27
+  - kind: notification
+    date: 2026-05-06
+    label: Moved from 2026-04-15
+  - kind: camera_ready
+    date: 2026-05-15
+sources:
+- https://musit-project.eu/musekde-2026/
+- https://mdm-2026.github.io/workshops.html
+- https://mdm-2026.github.io/program_workshops.html
+- https://mdm-2026.github.io/callsWorkshop.html
+- https://portal.core.edu.au/conf-ranks/?search=MuseKDE&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The workshop page says only that IEEE publishes the proceedings; IEEE Xplore comes from the MDM 2026 workshop call
+- Deadline time and time zone not stated
+- Whether a second edition is planned

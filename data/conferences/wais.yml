@@ -1,0 +1,64 @@
+id: wais
+name: WAIS
+full_name: International Workshop on Advances in Information Security
+type: workshop
+tier: minor
+areas: [security, networking]
+region: worldwide
+language: english
+frequency: annual
+organizer: Fukuoka Institute of Technology, Indiana University Purdue University Indianapolis and Meiji University (workshop co-chairs), with IMIS
+organizer_country: [japan, usa]
+proceedings: Springer LNDECT (published together with the IMIS proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3, 4]
+  conference_months: [7]
+links:
+  website: https://voyager.ce.fit.ac.jp/conf/WAIS/2026/
+notes:
+- Security workshop of the IMIS conference, running since 2007
+- Covers network and protocol security, intrusion detection, key management, privacy and trust, secure system design
+- Papers up to 12 pages, submitted through the IMIS website
+- Published by Springer together with the IMIS proceedings
+- Location follows IMIS (Fukuoka 2025, Luxembourg 2026, Kitakyushu 2027)
+- Selected papers are considered for journal special issues
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 18th WAIS, with IMIS-2026
+  start: 2026-07-01
+  end: 2026-07-03
+  location: University of Luxembourg, Luxembourg
+  url: https://voyager.ce.fit.ac.jp/conf/WAIS/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-04-05
+    label: Hard deadline
+  - kind: notification
+    date: 2026-04-10
+  - kind: camera_ready
+    date: 2026-04-25
+- year: 2027
+  label: 19th WAIS, with IMIS-2027
+  start: 2027-07-07
+  end: 2027-07-09
+  location: Kitakyushu, Japan
+  url: https://voyager.ce.fit.ac.jp/conf/imis/2027/Workshops
+  status: confirmed
+sources:
+- https://voyager.ce.fit.ac.jp/conf/WAIS/2026/
+- https://voyager.ce.fit.ac.jp/conf/WAIS/2026/Important%20Dates.html
+- https://voyager.ce.fit.ac.jp/conf/WAIS/2026/Submission.html
+- https://voyager.ce.fit.ac.jp/conf/WAIS/2025/
+- https://voyager.ce.fit.ac.jp/conf/imis/2026/Workshops
+- https://voyager.ce.fit.ac.jp/conf/imis/2026/Papersummit
+- https://voyager.ce.fit.ac.jp/conf/imis/2027/Workshops
+- https://voyager.ce.fit.ac.jp/conf/imis/2027/
+- https://portal.core.edu.au/conf-ranks/?search=WAIS&by=all&source=ICORE2026
+unverified:
+- The WAIS-2027 page and deadline are not published yet; the IMIS-2027 main deadline is 2027-03-10
+- Exact workshop day not stated; the IMIS dates are shown
+last_verified: 2026-12-23

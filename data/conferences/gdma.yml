@@ -1,0 +1,77 @@
+id: gdma
+name: GDMA
+full_name: International Workshop on Graph Data Management and Analysis
+type: workshop
+tier: minor
+areas: [data, ai]
+region: asia-pacific
+language: english
+frequency: annual
+organizer: Peking University, Wuhan University, Tianjin University and Fudan University, at DASFAA
+organizer_country: [china]
+proceedings: Springer LNCS (DASFAA workshops volume)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [4, 5]
+links:
+  website: https://gdma2027.github.io/
+notes:
+- Half-day workshop on storing, querying, mining and learning from graph data
+- First held with APWeb-WAIM 2017 in Beijing, with DASFAA every year since 2018
+- Theme of 2026 was graph reasoning with LLMs; theme of 2027 is graph reasoning for agents
+- Papers up to 16 pages in LNCS format, single-blind review (2026 rules)
+- Expects 30 to 50 participants
+- Registration is through DASFAA
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 10th edition
+  start: 2026-04-26
+  end: 2026-04-26
+  location: Jeju, South Korea (DASFAA 2026)
+  url: https://gdma2026.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-01-05
+    time: "23:59"
+    tz: PST
+  - kind: notification
+    date: 2026-02-05
+  - kind: camera_ready
+    date: 2026-02-14
+    time: "23:59"
+    tz: PST
+- year: 2027
+  label: 11th edition
+  start: 2027-05-26
+  end: 2027-05-26
+  location: Shenyang, China (DASFAA 2027)
+  url: https://gdma2027.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-30
+    time: "23:59"
+    tz: PST
+  - kind: notification
+    date: 2027-03-01
+  - kind: camera_ready
+    date: 2027-03-15
+    time: "23:59"
+    tz: PST
+sources:
+- https://gdma2027.github.io/
+- https://gdma2027.github.io/Call_for_Papers.html
+- https://dasfaa2027.github.io/CallforWorkshops/list.htm
+- https://gdma2026.github.io/
+- https://gdma2026.github.io/Call_for_Papers.html
+- https://gdma2026.github.io/Paper_Submission.html
+- https://dasfaa2026.github.io/
+- https://portal.core.edu.au/conf-ranks/?search=GDMA&by=all&source=ICORE2026
+unverified:
+- The 2026 home page shows 27 to 30 April (the DASFAA dates); 26 April is from the 2026 call for papers
+- Submission link and detailed guidelines for 2027 not published yet
+last_verified: 2026-12-23

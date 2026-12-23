@@ -1,0 +1,65 @@
+id: iisw
+name: IISW
+full_name: International Image Sensor Workshop
+type: workshop
+tier: minor
+areas: [vision, general]
+region: worldwide
+language: english
+frequency: biennial
+organizer: International Image Sensor Society (IISS)
+organizer_country: [international]
+proceedings: IISS Online Library (imagesensors.org)
+rank:
+  core: Unranked
+typical:
+  deadline_months: [12]
+  conference_months: [6]
+links:
+  website: https://imagesensors.org/
+notes:
+- Biennial workshop on solid-state image sensors, held in odd years and run by the International Image Sensor Society
+- Topics cover pixel design, CMOS image sensors, circuits, new architectures and applications
+- Submission is an abstract of up to 500 words plus up to two pages of illustrations; accepted authors then send a 4-page paper
+- Papers and many slides of past workshops are free to read in the IISS Online Library; the 2025 papers have DOIs
+- MDPI Sensors has published special issues tied to recent workshops
+- Informal setting with limited attendance; people who present get priority
+- Moves between continents (Snowbird 2019, online 2021, Crieff 2023, Awaji 2025, Whistler 2027)
+- Grew out of the IEEE Workshop on CCDs and Advanced Image Sensors (name used until 2005)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-06-02
+  end: 2025-06-05
+  location: Awaji, Hyogo, Japan
+  url: https://imagesensors.org/2025-international-image-sensor-workshop/
+- year: 2027
+  start: 2027-06-13
+  end: 2027-06-17
+  location: Whistler, British Columbia, Canada
+  url: https://imagesensors.org/2027-international-image-sensor-workshop/
+  deadlines:
+  - kind: abstract
+    date: 2026-12-10
+    time: "23:59"
+    tz: PST
+  - kind: notification
+    date: 2027-02-12
+  - kind: camera_ready
+    date: 2027-03-20
+    label: Final 4-page paper
+  - kind: other
+    date: 2027-04-30
+    label: Presentation material
+sources:
+- https://imagesensors.org/
+- https://imagesensors.org/CFP2027/finalcfp2027.pdf
+- https://imagesensors.org/2027-international-image-sensor-workshop/
+- https://imagesensors.org/2025-international-image-sensor-workshop/
+- https://imagesensors.org/2025-papers/
+- https://imagesensors.org/past-workshops-library/
+- https://portal.core.edu.au/conf-ranks/?search=IISW&by=all&source=ICORE2026
+unverified:
+- Whether the society library counts as a formal (archival) publication
+- Registration fee for 2027 and acceptance rate
+last_verified: 2026-12-23

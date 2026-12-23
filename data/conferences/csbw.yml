@@ -1,0 +1,53 @@
+id: csbw
+name: CSBW
+full_name: Computational Structural Bioinformatics Workshop
+type: workshop
+tier: minor
+areas: [ai, data, general]
+region: north-america
+language: english
+frequency: annual
+organizer: Workshop chairs from the University of South Florida, University of Maryland and University of New Mexico; co-located with IEEE BIBM in 2026
+organizer_country: [usa]
+proceedings: IEEE Xplore (IEEE BIBM proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [9, 10]
+  conference_months: [12]
+links:
+  website: https://cs.wwu.edu/csbw
+notes:
+- Workshop since 2007 on computation for biomolecular structure, such as structure prediction, docking, protein design and cryo-EM
+- The host changes between ACM BCB (for example 2023 and 2025) and IEEE BIBM (2021, 2022, 2026), so the month and the proceedings change with it
+- Accepted papers appear in peer-reviewed proceedings alongside those of the host conference
+- Papers withdrawn from the BIBM main conference after the first review round may be submitted to the workshop
+- Past editions had journal special issues (Molecules, Biomolecules, Journal of Computational Biology)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 19th edition, with IEEE BIBM 2026
+  start: 2026-12-04
+  end: 2026-12-04
+  location: Dallas, Texas, USA
+  url: https://cs.wwu.edu/csbw
+  deadlines:
+  - kind: submission
+    date: 2026-10-04
+    label: Extended deadline
+  - kind: notification
+    date: 2026-10-27
+  - kind: camera_ready
+    date: 2026-11-08
+sources:
+- https://cs.wwu.edu/csbw
+- https://facultyweb.cs.wwu.edu/~jagodzf/csbw/dates.html
+- https://facultyweb.cs.wwu.edu/~jagodzf/csbw/organization.html
+- https://facultyweb.cs.wwu.edu/~jagodzf/csbw/past.html
+- https://www3.cs.stonybrook.edu/~bibm2026/workshopwebpges.html
+- https://www3.cs.stonybrook.edu/~bibm2026/BIBM2026_Workshop_Program_At_A_Glance.html
+- https://portal.core.edu.au/conf-ranks/?search=CSBW&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The workshop page says the papers are published alongside the IEEE BIBM proceedings but does not name IEEE Xplore

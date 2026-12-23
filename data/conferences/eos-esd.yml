@@ -1,0 +1,65 @@
+id: eos-esd
+name: EOS/ESD Symposium
+full_name: Electrical Overstress/Electrostatic Discharge Symposium
+type: conference
+tier: minor
+areas: [communications, general]
+region: north-america
+language: english
+frequency: annual
+organizer: EOS/ESD Association, Inc.
+organizer_country: [usa]
+proceedings: IEEE Xplore (EOS/ESD Symposium Proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [9, 10]
+links:
+  website: https://www.esda.org/events/49th-annual-eosesd-symposium-and-exhibits
+notes:
+- Annual symposium of the EOS/ESD Association on electrostatic discharge and electrical overstress; 49th edition in 2027
+- Covers on-chip ESD protection, latch-up, device testing, ESD design tools, system-level ESD and ESD control in manufacturing
+- "New from 2027: authors submit a camera-ready manuscript of 6 to 8 pages for peer review; until 2026 a 2 to 4 page abstract came first"
+- The presenting author must register
+- Held in the USA together with exhibits (Riverside 2025, Frisco 2026, Riverside 2027, Frisco 2028)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 48th edition
+  start: 2026-09-26
+  end: 2026-10-01
+  location: Frisco, Texas, USA
+  url: https://www.esda.org/assets/2026-Call-for-papersv2.pdf
+  deadlines:
+  - kind: abstract
+    date: 2026-02-06
+    label: Abstracts of 2 to 4 pages
+- year: 2027
+  label: 49th edition
+  start: 2027-09-20
+  end: 2027-09-22
+  location: Riverside, California, USA
+  url: https://www.esda.org/events/49th-annual-eosesd-symposium-and-exhibits
+  deadlines:
+  - kind: submission
+    date: 2027-03-12
+    label: Camera-ready manuscripts of 6 to 8 pages
+- year: 2028
+  label: 50th edition
+  start: 2028-10-08
+  end: 2028-10-13
+  location: Frisco, Texas, USA
+  url: https://www.esda.org/events/50th-annual-eosesd-symposium-and-exhibits
+sources:
+- https://www.esda.org/events/49th-annual-eosesd-symposium-and-exhibits
+- https://www.esda.org/assets/2027-Call-for-papersv2.pdf
+- https://www.esda.org/assets/2026-Call-for-papersv2.pdf
+- https://www.esda.org/events/50th-annual-eosesd-symposium-and-exhibits
+- https://www.proceedings.com/content/082/082726webtoc.pdf
+- https://portal.core.edu.au/conf-ranks/?search=Electrostatic+Discharge&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The call only says Symposium Proceedings; IEEE Xplore is taken from the front matter of the 2025 volume (IEEE catalog CFP25413)
+- The notification date for 2027 is not stated

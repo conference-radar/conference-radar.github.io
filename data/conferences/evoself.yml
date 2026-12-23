@@ -1,0 +1,69 @@
+id: evoself
+name: EvoSelf
+full_name: Evolving Self-Organisation Workshop
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: IT University of Copenhagen and Google Research; co-located with GECCO
+organizer_country: [europe]
+proceedings: ACM DL (GECCO Companion Volume)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4]
+  conference_months: [7]
+links:
+  website: https://evolving-self-organisation-workshop.github.io/gecco-2026
+notes:
+- Workshop at GECCO in 2025 and 2026 on evolutionary optimization of self-organizing systems
+- "Topics: neural cellular automata, developmental encodings, artificial life, fitness landscapes of self-organizing systems"
+- Full papers up to 8 pages without references, extended abstracts up to 4 pages with references
+- Accepted papers appear in the GECCO Companion in the ACM Digital Library
+- An ACM open access charge may apply to full papers when the institution is not in ACM Open; extended abstracts are free
+- Online participation was supported in 2026
+- Not listed in ICORE2026 (the host GECCO is ranked A)
+editions:
+- year: 2025
+  label: With GECCO 2025
+  start: 2025-07-15
+  end: 2025-07-15
+  location: Málaga, Spain
+  url: https://evolving-self-organisation-workshop.github.io/
+  deadlines:
+  - kind: submission
+    date: 2025-04-02
+  - kind: notification
+    date: 2025-04-28
+  - kind: camera_ready
+    date: 2025-05-05
+- year: 2026
+  label: With GECCO 2026
+  start: 2026-07-14
+  end: 2026-07-14
+  location: San José, Costa Rica
+  url: https://evolving-self-organisation-workshop.github.io/gecco-2026
+  deadlines:
+  - kind: submission
+    date: 2026-04-03
+    tz: AoE
+    label: Extended from 2026-03-27
+  - kind: notification
+    date: 2026-04-26
+    label: Moved from 2026-04-24 by GECCO
+  - kind: camera_ready
+    date: 2026-05-05
+sources:
+- https://evolving-self-organisation-workshop.github.io/gecco-2026
+- https://evolving-self-organisation-workshop.github.io/
+- https://gecco-2026.sigevo.org/Workshops
+- https://gecco-2026.sigevo.org/Workshop?itemId=8246
+- https://gecco-2026.sigevo.org/Call+for+Workshop+Papers
+- https://gecco-2027.sigevo.org/Important-Dates
+- "https://portal.core.edu.au/conf-ranks/?search=EvoSelf&by=all&source=ICORE2026"
+last_verified: 2026-12-23
+unverified:
+- The GECCO 2027 workshop list was not published yet, so a 2027 edition is not confirmed

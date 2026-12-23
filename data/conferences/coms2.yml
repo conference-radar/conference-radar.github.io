@@ -1,0 +1,56 @@
+id: coms2
+name: COMS2
+full_name: International Conference on Computing, Communication and Security
+type: conference
+tier: minor
+areas: [security, networking, communications, ai]
+region: south-asia
+language: english
+frequency: annual
+organizer: Ganpat University
+organizer_country: [india]
+proceedings: Springer CCIS
+archival: true
+indexing: [Scopus]
+rank:
+  core: Unranked
+acceptance_rate: 11% (2024, as stated by the organizer)
+typical:
+  deadline_months: [10]
+  conference_months: [12]
+links:
+  website: https://coms2.gnu.ac.in/
+notes:
+- Held every year since 2020 by Ganpat University in Gujarat, India
+- The Springer volumes use the name "Computing Science, Communication and Security"
+- Double-blind review; papers of 12 to 15 pages
+- Hybrid event; authors from Gujarat must present in person, others may ask for online participation
+- The month changes between editions (February 2024, September 2025, December 2026)
+- "Author registration 2026: 8,000 INR plus taxes for Indian academics, 250 USD for foreign academics"
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 7th edition
+  start: 2026-12-18
+  end: 2026-12-19
+  location: Ganpat University, Mehsana, Gujarat, India (hybrid)
+  url: https://coms2.gnu.ac.in/
+  deadlines:
+  - kind: submission
+    date: 2026-10-25
+    tz: IST
+  - kind: notification
+    date: 2026-11-25
+  - kind: camera_ready
+    date: 2026-12-08
+    tz: IST
+sources:
+- https://coms2.gnu.ac.in/
+- https://coms2.gnu.ac.in/important-dates
+- https://coms2.gnu.ac.in/paper-publications
+- https://coms2.gnu.ac.in/paper-submission
+- https://link.springer.com/conference/coms2
+- https://portal.core.edu.au/conf-ranks/?search=COMS2&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The home page gives December 18 to 19, 2026 while the important dates page gives only December 18

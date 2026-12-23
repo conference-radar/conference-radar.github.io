@@ -1,0 +1,67 @@
+id: mldads
+name: MLDADS
+full_name: Workshop on Machine Learning and Data Assimilation for Dynamical Systems
+type: workshop
+tier: minor
+areas: [ai, data]
+region: europe
+language: english
+frequency: annual
+organizer: Data Learning working group at Imperial College London, with co-organizers from CEREA (ENPC) and the European Space Agency; co-located with ICCS
+organizer_country: [europe]
+proceedings: Springer LNCS (ICCS workshops volumes)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2]
+  conference_months: [6, 7]
+links:
+  website: https://sites.google.com/view/rossella-arcucci/home/9th-edition-machine-learning-and-data-assimilation-for-dynamical-systems
+notes:
+- Thematic workshop of ICCS every year since 2019; 9th edition in 2027
+- Covers machine learning for dynamical systems, data assimilation, surrogate models and applications such as weather and climate
+- Supported by the Phi-Lab of the European Space Agency and a data assimilation group of the World Meteorological Organization
+- Papers appear in the Springer LNCS volumes of the ICCS workshops, separate from the main track volumes
+- Up to 15 pages, single-blind review, submitted through the ICCS EasyChair site
+- An abstract only option is presented but not published
+- Not listed in ICORE2026 (ICCS itself is a Multiconference there)
+editions:
+- year: 2026
+  label: 8th edition, with ICCS 2026
+  start: 2026-06-29
+  end: 2026-07-01
+  location: Hamburg, Germany
+  url: https://sites.google.com/view/rossella-arcucci/home/8th-edition-machine-learning-and-data-assimilation-for-dynamical-systems
+  deadlines:
+  - kind: submission
+    date: 2026-02-20
+    label: Extended from 2026-01-23
+  - kind: notification
+    date: 2026-03-23
+  - kind: camera_ready
+    date: 2026-04-10
+- year: 2027
+  label: 9th edition, with ICCS 2027
+  start: 2027-07-12
+  end: 2027-07-14
+  location: Krakow, Poland
+  url: https://sites.google.com/view/rossella-arcucci/home/9th-edition-machine-learning-and-data-assimilation-for-dynamical-systems
+  deadlines:
+  - kind: submission
+    date: 2027-02-05
+    tz: AoE
+  - kind: notification
+    date: 2027-04-05
+  - kind: camera_ready
+    date: 2027-04-23
+sources:
+- https://sites.google.com/view/rossella-arcucci/home/9th-edition-machine-learning-and-data-assimilation-for-dynamical-systems
+- https://sites.google.com/view/rossella-arcucci/home/8th-edition-machine-learning-and-data-assimilation-for-dynamical-systems
+- https://www.iccs-meeting.org/iccs2027/workshops/
+- https://www.iccs-meeting.org/iccs2027/important-dates/
+- https://www.iccs-meeting.org/iccs2027/call-for-papers/
+- https://portal.core.edu.au/conf-ranks/?search=MLDADS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Workshop day within ICCS not stated; the dates are those of the whole conference

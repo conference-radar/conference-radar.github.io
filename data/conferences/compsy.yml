@@ -1,0 +1,60 @@
+id: compsy
+name: ComPsy
+full_name: Workshop on Computational Psychology and Mental Health
+type: workshop
+tier: minor
+areas: [ai, general]
+region: europe
+language: english
+organizer: University of Amsterdam and Northeastern University; co-located with ICCS
+organizer_country: [europe, usa]
+proceedings: Springer LNCS (ICCS workshops volumes)
+archival: true
+indexing: [Scopus, EI, CPCI]
+paused: Not in the workshop list published for ICCS 2027 so far (checked 2026-12-23)
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2]
+  conference_months: [7]
+links:
+  website: https://compsy.computationalscience.nl/
+notes:
+- Thematic workshop of ICCS on computational models of psychological dynamics and mental health
+- Topics include agent-based models, symptom networks, digital phenotyping, digital twins and machine learning for mental health
+- Full papers 12 to 15 pages, short papers 6 to 8 pages; an abstract only option is presented but not published in LNCS
+- Selected papers are invited to a special issue of the Journal of Computational Science
+- Papers appear in the Springer LNCS volumes of the ICCS workshops, separate from the main track volumes
+- Submission through the ICCS EasyChair site; up to 15 pages
+- Not in the ICCS 2025 workshop list, so 2026 appears to be the first edition at ICCS
+- Not listed in ICORE2026 (ICCS itself is a Multiconference there)
+editions:
+- year: 2026
+  label: With ICCS 2026
+  start: 2026-07-01
+  end: 2026-07-01
+  location: DESY, Hamburg, Germany
+  url: https://compsy.computationalscience.nl/
+  deadlines:
+  - kind: submission
+    date: 2026-02-20
+    tz: AoE
+    label: ICCS papers (final extension)
+  - kind: notification
+    date: 2026-03-23
+  - kind: camera_ready
+    date: 2026-04-10
+sources:
+- https://compsy.computationalscience.nl/
+- https://www.iccs-meeting.org/iccs2026/workshops/
+- https://www.iccs-meeting.org/iccs2026/important-dates/
+- https://easychair.org/smart-program/ICCS2026/
+- https://www.iccs-meeting.org/iccs2026/call-for-papers/
+- https://www.iccs-meeting.org/iccs2025/workshops/
+- https://www.iccs-meeting.org/iccs2027/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=ComPsy&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The workshop page gives February 15, 2026 for papers in one place and February 27, 2026 for a draft abstract or paper in another; the final
+  ICCS deadline is used here
+- Whether the workshop returns at ICCS 2027 (Krakow, July 12 to 14, 2027); workshop proposals are open until 2027-01-15

@@ -1,0 +1,56 @@
+id: altismar
+name: alt'ISMAR
+full_name: "Alt'ISMAR: Alternative ISMAR"
+type: workshop
+tier: minor
+areas: [vision, general]
+region: worldwide
+language: english
+organizer: Workshop organizers from DTU, University of Utah, University of Central Florida and Davidson College, with IEEE ISMAR
+organizer_country: [europe, usa]
+proceedings: IEEE Xplore (ISMAR Adjunct Proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [10]
+links:
+  website: https://sites.google.com/view/altismar/startseite
+notes:
+- Half-day workshop at IEEE ISMAR 2026 for XR research that does not fit standard tracks, such as negative results, critical positions and previously rejected papers
+- Also discusses the review process itself, including AI-assisted reviewing
+- Original papers up to 8 pages excluding references, anonymous, with two human reviews plus AI-generated feedback
+- Previously published papers and lightning talks are only presented and discussed, not published again
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-10-06
+  end: 2026-10-06
+  location: Bari, Italy (IEEE ISMAR 2026)
+  url: https://sites.google.com/view/altismar/startseite
+  deadlines:
+  - kind: submission
+    date: 2026-07-10
+    time: "23:59"
+    tz: AoE
+    label: Papers (extended from 2026-07-03)
+  - kind: notification
+    date: 2026-07-17
+  - kind: camera_ready
+    date: 2026-07-31
+    time: "23:59"
+    tz: AoE
+  - kind: submission
+    date: 2026-09-05
+    time: "23:59"
+    tz: AoE
+    label: Lightning talk proposals (not published)
+sources:
+- https://sites.google.com/view/altismar/startseite
+- https://sites.google.com/view/altismar/program
+- https://www.ieeeismar.net/2026/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=ISMAR&by=all&source=ICORE2026
+unverified:
+- Whether a second edition is planned
+last_verified: 2026-12-23

@@ -1,0 +1,68 @@
+id: icc-in
+name: ICC (India)
+full_name: Indian Control Conference
+type: conference
+tier: minor
+areas: [general, systems, ai]
+region: south-asia
+language: english
+frequency: annual
+organizer: Control Society (India) with a host institute (2027 -> IIT Kharagpur)
+organizer_country: [india]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+fee: 15,000 INR or 200 USD regular, 6,000 INR or 80 USD student (2027)
+typical:
+  deadline_months: [6, 7]
+  conference_months: [12, 1]
+links:
+  website: https://controlsociety.org/icc/
+notes:
+- National control systems conference of India; first edition in January 2015 at IIT Madras, twelfth (ICC-12) in January 2027
+- Moves between Indian institutes, held in December or January
+- Technically co-sponsored by the IEEE Control Systems Society
+- Accepted papers appear in IEEE Xplore, subject to its scope and quality requirements
+- Peer review through PaperCept; at most six pages in IEEE double-column format
+- Papers already accepted by IEEE TAC, TCNS, TCST or L-CSS can be presented but do not enter the proceedings
+- Not related to IEEE ICC (International Conference on Communications)
+- Not listed in the CORE ICORE2026 portal
+editions:
+- year: 2025
+  start: 2025-12-18
+  end: 2025-12-20
+  location: Indian Institute of Science, Bengaluru, India
+- year: 2027
+  start: 2027-01-11
+  end: 2027-01-13
+  location: IIT Kharagpur, West Bengal, India
+  url: https://controlsociety.org/icc/
+  deadlines:
+  - kind: submission
+    date: 2026-07-22
+    label: Contributed papers (extended from 2026-06-30)
+  - kind: other
+    date: 2026-09-05
+    label: Workshop proposals (extended)
+  - kind: other
+    date: 2026-09-15
+    label: Journal paper abstracts
+  - kind: other
+    date: 2026-09-20
+    label: Experimental abstracts (extended)
+  - kind: notification
+    date: 2026-09-30
+  - kind: camera_ready
+    date: 2026-10-29
+sources:
+- https://controlsociety.org/icc/
+- https://controlsociety.org/icc/wp-content/uploads/2026/04/ICC12_CFP_v3.pdf
+- https://controlsociety.org/icc/author-information/
+- https://controlsociety.org/icc/registration/
+- https://controlsociety.org/
+- https://controls.papercept.net/conferences/conferences/ICC25/program/
+- https://portal.core.edu.au/conf-ranks/?search=Indian+Control&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Submission deadline of the December 2025 edition (ICC-11)

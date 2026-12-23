@@ -1,0 +1,86 @@
+id: rev-ai
+name: Rev-AI
+full_name: International Conference on Revolutionary Artificial Intelligence and Future Applications
+type: conference
+tier: minor
+areas: [ai, security]
+region: europe
+language: english
+frequency: annual
+organizer: Romanian-American University (host in 2027) with an international committee; co-sponsored by the IEEE Romania Section
+organizer_country: [europe]
+proceedings: IEEE Xplore (submitted after IEEE approval)
+archival: true
+rank:
+  core: Unranked
+fee: 750 USD (2027, early, non-IEEE member), 700 USD for IEEE members, 650 USD for student first authors
+typical:
+  deadline_months: [3, 4]
+  conference_months: [6]
+links:
+  website: https://rev-ai.org/
+notes:
+- Small hybrid conference; 2026 in Varna (Bulgaria), 2027 at the Romanian-American University in Bucharest
+- The 2026 edition was organized by the University of Ruse and EAEEIE, with the IEEE Bulgaria Section as co-sponsor
+- Similar in format to Cyber-AI, which was held at the same Bucharest university in 2026
+- Covers new AI architectures, efficient fine-tuning, agents, human-AI teaming, and AI for cybersecurity
+- Papers up to 8 pages including references in IEEE A4 format, submitted through Sparcly
+- Accepted, registered and presented papers, including those of its workshops, are submitted to IEEE Xplore; the 2027 site says IEEE approval has been applied for
+- The 2026 paper deadline was extended twice, from 15 February to 10 April
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition
+  start: 2026-06-03
+  end: 2026-06-05
+  location: Varna, Bulgaria (hybrid)
+  url: https://rev-ai.org/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-04-10
+    label: Final extension (from 2026-02-15, then 2026-03-15)
+  - kind: notification
+    date: 2026-04-20
+  - kind: camera_ready
+    date: 2026-05-01
+- year: 2027
+  label: 2nd edition
+  start: 2027-06-22
+  end: 2027-06-25
+  location: Bucharest, Romania (Romanian-American University, hybrid)
+  url: https://rev-ai.org/
+  deadlines:
+  - kind: submission
+    date: 2027-03-01
+    time: "23:59"
+    tz: UTC+2
+    label: Full papers
+  - kind: notification
+    date: 2027-04-15
+  - kind: camera_ready
+    date: 2027-04-30
+    time: "23:59"
+    tz: UTC+3
+  - kind: submission
+    date: 2027-05-11
+    time: "23:59"
+    tz: UTC+3
+    label: Workshop papers
+sources:
+- https://rev-ai.org/
+- https://rev-ai.org/dates.php
+- https://rev-ai.org/cfp.php
+- https://rev-ai.org/submission.php
+- https://rev-ai.org/venue.php
+- https://rev-ai.org/committee.php
+- https://rev-ai.org/registration.php
+- https://rev-ai.org/2026/
+- https://rev-ai.org/2026/calls.php
+- https://rev-ai.org/2026/organizers.php
+- https://portal.core.edu.au/conf-ranks/?search=Rev-AI&by=all&source=ICORE2026
+unverified:
+- IEEE approval of the 2027 edition is described as applied for
+- The 2026 proceedings were not checked in IEEE Xplore
+- Deadlines are at 23:59 Romanian time, written here as UTC+2 in March and UTC+3 from April
+- CCF 2026 list not checked directly
+last_verified: 2026-12-23

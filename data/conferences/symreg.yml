@@ -1,0 +1,61 @@
+id: symreg
+name: SymReg
+full_name: Workshop on Symbolic Regression and Equation Discovery
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: University of Applied Sciences Upper Austria (HEAL) with Universidade Federal do ABC, Harvard Medical School and University of Washington
+organizer_country: [international]
+proceedings: OpenReview (2026); GECCO Companion in the ACM DL until 2025
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4, 5]
+  conference_months: [6, 7]
+links:
+  website: https://heal.heuristiclab.com/research/symbolic-regression-workshop
+notes:
+- Workshop on symbolic regression and automated equation discovery from data, with evolutionary, neural and LLM-based methods
+- Held with GECCO from 2022 to 2025 as the Symbolic Regression Workshop, then with IEEE CEC at WCCI 2026
+- 2026 papers are published only on OpenReview and not in the WCCI/CEC proceedings
+- Until 2025 accepted papers appeared in the companion volume of the GECCO proceedings
+- Papers up to 6 pages in 2026 (8 pages in 2025); double-blind review
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-07-14
+  end: 2025-07-18
+  location: Malaga, Spain (with GECCO 2025), hybrid
+  url: https://heal.heuristiclab.com/research/symreg_workshop/GECCO_2025
+  deadlines:
+  - kind: submission
+    date: 2025-04-02
+    label: Extended from 2025-03-26
+  - kind: notification
+    date: 2025-04-28
+  - kind: camera_ready
+    date: 2025-05-05
+- year: 2026
+  start: 2026-06-22
+  end: 2026-06-22
+  location: Maastricht, Netherlands (with IEEE WCCI 2026)
+  url: https://heal.heuristiclab.com/research/symbolic-regression-workshop
+  deadlines:
+  - kind: submission
+    date: 2026-05-08
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2026-04-24
+sources:
+- https://heal.heuristiclab.com/research/symbolic-regression-workshop
+- https://heal.heuristiclab.com/research/symreg_workshop/GECCO_2025
+- https://portal.core.edu.au/conf-ranks/?search=SymReg&by=all&source=ICORE2026
+unverified:
+- No 2027 edition announced yet, and its host conference is not known
+- The 2025 dates are those of GECCO; the workshop day was not recorded
+- The 2026 notification date is given only as the end of May
+last_verified: 2026-12-23

@@ -1,0 +1,63 @@
+id: xr4or
+name: XR4OR
+full_name: IEEE VR Workshop on Extended Reality for the Operating Room
+type: workshop
+tier: minor
+areas: [general, vision]
+region: worldwide
+language: english
+paused: Not among the 24 workshops on the IEEE VR 2027 list (checked 2026-12-23)
+organizer: University of Bremen with co-organizers from Mahidol, Harvard, UCF, La Trobe and RWTH Aachen; co-located with IEEE VR
+organizer_country: [europe]
+proceedings: IEEE Xplore (with IEEE VR) for the archival track; the second track is not published
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [3]
+links:
+  website: https://cgvr.cs.uni-bremen.de/xr4or/
+notes:
+- Half-day workshop at IEEE VR 2026 on augmented and virtual reality used during surgery
+- Follows a Dagstuhl Seminar on the same topic
+- Archival track papers are published in IEEE Xplore; the non-archival track had a later deadline
+- Research papers of 4 to 6 pages, work in progress of 2 to 4 pages, position papers of 1 to 2 pages, plus references
+- Submissions are anonymized and reviewed by at least two experts
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: With IEEE VR 2026
+  start: 2026-03-22
+  end: 2026-03-22
+  location: Daegu, Korea
+  url: https://cgvr.cs.uni-bremen.de/xr4or/
+  deadlines:
+  - kind: submission
+    date: 2026-01-16
+    time: "23:59"
+    tz: AoE
+    label: Archival track
+  - kind: notification
+    date: 2026-01-22
+    time: "23:59"
+    tz: AoE
+    label: Archival track
+  - kind: camera_ready
+    date: 2026-01-29
+    time: "23:59"
+    tz: AoE
+    label: Archival track
+  - kind: submission
+    date: 2026-02-20
+    time: "23:59"
+    tz: AoE
+    label: Non-archival track (extended from 2026-02-06)
+sources:
+- https://cgvr.cs.uni-bremen.de/xr4or/
+- https://cgvr.cs.uni-bremen.de/xr4or/CfP.txt
+- https://ieeevr.org/2027/program/workshop/
+- https://portal.core.edu.au/conf-ranks/?search=XR4OR&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The first call for papers text gives 2026-01-14 for the archival track; the workshop page gives 2026-01-16, which is used here

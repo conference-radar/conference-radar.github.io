@@ -1,0 +1,66 @@
+id: deis-qrs
+name: DeIS (QRS)
+full_name: International Workshop on Dependable Intelligent Systems
+type: workshop
+tier: minor
+areas: [software, ai, systems]
+region: worldwide
+language: english
+frequency: annual
+organizer: Beihang University (general chair) with other Chinese universities; co-located with QRS
+organizer_country: [china]
+proceedings: QRS Companion proceedings (Springer LNCS in 2026)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5]
+  conference_months: [7]
+links:
+  website: https://qrs27.techconf.org/track/workshops/deis
+notes:
+- Workshop on dependability of intelligent systems such as driverless cars and drones, and on machine learning for dependability
+- Held every year since 2019, first with DASC 2019, then with DSA (2020 to 2023) and with QRS since 2024
+- Up to 10 pages, or up to 6 pages for short papers
+- The QRS 2026 Proceedings and Companion were announced for Springer LNCS
+- One author of each accepted paper must pay the full registration fee and present
+- Not listed in ICORE2026; QRS itself is CORE C and CCF C
+editions:
+- year: 2026
+  label: With QRS 2026
+  start: 2026-07-22
+  end: 2026-07-25
+  location: Florence, Italy
+  url: https://qrs26.techconf.org/track/workshops/deis
+  deadlines:
+  - kind: submission
+    date: 2026-05-15
+  - kind: notification
+    date: 2026-06-15
+  - kind: camera_ready
+    date: 2026-06-25
+- year: 2027
+  label: With QRS 2027
+  start: 2027-07-20
+  end: 2027-07-22
+  location: Paris, France
+  url: https://qrs27.techconf.org/track/workshops/deis
+  deadlines:
+  - kind: submission
+    date: 2027-05-13
+  - kind: notification
+    date: 2027-06-13
+  - kind: camera_ready
+    date: 2027-06-23
+sources:
+- https://qrs27.techconf.org/track/workshops/deis
+- https://qrs27.techconf.org/track/workshops
+- https://qrs27.techconf.org/
+- https://qrs26.techconf.org/track/workshops/deis
+- https://qrs26.techconf.org/
+- https://portal.core.edu.au/conf-ranks/?search=DeIS&by=all&source=ICORE2026
+unverified:
+- Exact workshop day not stated; the dates are those of QRS
+- The 2027 publisher is uncertain (the workshops page says IEEE CPS, but the 2026 page said the same before the move to Springer LNCS)
+- Deadline time zone not stated
+last_verified: 2026-12-23

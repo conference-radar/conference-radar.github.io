@@ -1,0 +1,69 @@
+id: smlhbd
+name: SMLHBD
+full_name: International Workshop on Scalable Machine Learning for Health and Biomedical Data
+type: workshop
+tier: minor
+areas: [ai, data]
+region: worldwide
+language: english
+organizer: Florida International University and University of North Texas; co-located with IEEE BIBM
+organizer_country: [usa]
+proceedings: None (no formal proceedings in 2026; selected papers invited to the journal Bioinformatics Advances)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [10]
+  conference_months: [12]
+links:
+  website: https://smlhbd.cs.fiu.edu/
+notes:
+- Workshop on scalable machine learning for omics, electronic health records, imaging and other biomedical data
+- 7th edition in 2026; called HPC-BOD (high performance computing for big omics data) until 2024
+- With IEEE BigData in 2024 and with IEEE BIBM since 2025
+- The 2026 page says there are no formal proceedings; the 2025 papers were announced for IEEE Xplore
+- Papers up to 10 pages in the IEEE two-column format including references, double-blind review
+- The submission deadline was extended in 2025 and 2026
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 6th edition, with IEEE BIBM 2025
+  start: 2025-12-15
+  end: 2025-12-15
+  location: Online (with IEEE BIBM 2025, Wuhan, China)
+  url: https://smlhbd.cs.fiu.edu/smlhbd-2025/
+  deadlines:
+  - kind: submission
+    date: 2025-10-27
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2025-10-15
+  - kind: notification
+    date: 2025-11-10
+  - kind: camera_ready
+    date: 2025-11-23
+- year: 2026
+  label: 7th edition, with IEEE BIBM 2026
+  start: 2026-12-01
+  end: 2026-12-01
+  location: Dallas, USA
+  url: https://smlhbd.cs.fiu.edu/
+  deadlines:
+  - kind: submission
+    date: 2026-10-18
+    tz: AoE
+    label: Extended from 2026-09-27
+  - kind: notification
+    date: 2026-11-01
+sources:
+- https://smlhbd.cs.fiu.edu/
+- https://smlhbd.cs.fiu.edu/smlhbd-2025/
+- https://smlhbd.cs.fiu.edu/hpc-bod-2024-2/
+- https://www3.cs.stonybrook.edu/~bibm2026/BIBM2026_Workshop_Program_At_A_Glance.html
+- https://www3.cs.stonybrook.edu/~bibm2026/CallforWorkshopProposals.html
+- https://portal.core.edu.au/conf-ranks/?search=SMLHBD&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The BIBM 2026 workshop call says all accepted workshop papers go into the IEEE proceedings, while the workshop page says it has no formal proceedings
+- Camera-ready date for 2026 was shown as TBD
+- The 2026 page writes the time zone as AEO, read here as AoE

@@ -1,0 +1,72 @@
+id: twepp
+name: TWEPP
+full_name: Topical Workshop on Electronics for Particle Physics
+type: conference
+tier: minor
+areas: [communications, systems]
+region: europe
+language: english
+frequency: annual
+organizer: CERN (scientific committee chair and secretary) with a local host each year
+organizer_country: [europe]
+proceedings: Journal of Instrumentation (JINST), proceedings section
+archival: true
+rank:
+  core: Unranked
+fee: 600 EUR early, 700 EUR late (2026)
+typical:
+  deadline_months: [4]
+  conference_months: [9, 10]
+links:
+  website: https://indico.cern.ch/event/1643631/
+notes:
+- Standalone workshop on electronics for particle and astroparticle physics experiments and accelerators
+- Covers ASICs, programmable logic, optical and electrical data links, packaging, radiation-tolerant electronics, power conversion, testing and design tools
+- Selection is based on an abstract (100 words) and a summary (500 words)
+- Each attendee may submit one abstract only, and the presenter must attend in person
+- Peer-reviewed papers of up to 5 pages are due about a month after the event; open access costs extra
+- Rethymno (Crete) 2025, Castelldefels (Barcelona) 2026
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-10-06
+  end: 2025-10-10
+  location: Rethymno, Greece
+  url: https://indico.cern.ch/event/1502285/
+  deadlines:
+  - kind: submission
+    date: 2025-04-30
+    time: "23:59"
+    tz: CET
+    label: Abstract and summary
+- year: 2026
+  start: 2026-09-28
+  end: 2026-10-02
+  location: Castelldefels, Spain
+  url: https://indico.cern.ch/event/1643631/
+  deadlines:
+  - kind: submission
+    date: 2026-04-30
+    time: "23:59"
+    tz: CET
+    label: Abstract and summary
+  - kind: notification
+    date: 2026-06-18
+  - kind: camera_ready
+    date: 2026-10-30
+    time: "23:59"
+    tz: CET
+    label: Full paper for the JINST proceedings
+sources:
+- https://indico.cern.ch/event/1643631/
+- https://indico.cern.ch/event/1643631/abstracts/
+- https://indico.cern.ch/event/1643631/page/41894-important-deadlines
+- https://indico.cern.ch/event/1643631/page/41433-proceedings-instruction-for-authors
+- https://indico.cern.ch/event/1643631/page/41434-twepp-scientific-committee
+- https://indico.cern.ch/event/1643631/page/41895-registration
+- https://indico.cern.ch/event/1502285/
+- https://indico.cern.ch/event/1502285/abstracts/
+- https://portal.core.edu.au/conf-ranks/?search=TWEPP&by=all&source=ICORE2026
+unverified:
+- 2027 place and dates not found
+last_verified: 2026-12-23

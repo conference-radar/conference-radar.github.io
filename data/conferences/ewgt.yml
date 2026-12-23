@@ -1,0 +1,76 @@
+id: ewgt
+name: EWGT
+full_name: Annual Conference of the EURO Working Group on Transportation
+type: conference
+tier: minor
+areas: [data, ai, general]
+region: europe
+language: english
+frequency: annual
+organizer: EURO Working Group on Transportation with a local host each year (Cracow University of Technology in 2026, University of Genoa in 2027)
+organizer_country: [europe]
+proceedings: Elsevier Transportation Research Procedia
+archival: true
+rank:
+  core: Unranked
+fee: 450 EUR regular, 250 EUR student (2026, early)
+typical:
+  deadline_months: [3]
+  conference_months: [9]
+links:
+  website: https://www.ewgt.org/EWGT_ORG2/
+notes:
+- Annual meeting of the transportation working group of EURO, the association of European operational research societies; 29th edition in 2027
+- "Topics: operations research, statistical models and algorithms for transport, traffic control, network modelling, data analytics, AI, connected vehicles and logistics"
+- "Two steps: extended abstract of up to 3 pages, then a full paper of up to 8 pages for accepted abstracts"
+- Reviewed full papers appear in Transportation Research Procedia (Elsevier); extended versions can go to journal special issues
+- Moves between European cities (Edinburgh 2025, Kraków 2026, Genoa 2027)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 28th edition
+  start: 2026-09-02
+  end: 2026-09-04
+  location: Kraków, Poland
+  url: https://ewgt2026.syskonf.pl/
+  deadlines:
+  - kind: abstract
+    date: 2026-03-22
+    label: Extended abstracts (final extension)
+  - kind: submission
+    date: 2026-05-31
+    label: Full papers for accepted abstracts
+  - kind: notification
+    date: 2026-07-02
+    label: Full papers
+- year: 2027
+  label: 29th edition
+  start: 2027-09-08
+  end: 2027-09-10
+  location: Genoa, Italy
+  url: https://ewgt2027.previews-fourclicks.com/
+  deadlines:
+  - kind: abstract
+    date: 2027-03-21
+    label: Extended abstracts
+  - kind: notification
+    date: 2027-04-11
+    label: Extended abstracts
+  - kind: submission
+    date: 2027-05-30
+    label: Full papers for accepted abstracts
+  - kind: notification
+    date: 2027-07-04
+    label: Full papers
+sources:
+- https://www.ewgt.org/EWGT_ORG2/
+- https://www.ewgt.org/EWGT_ORG2/2026/11/ewgt2027-euro-working-group-meeting-2027/
+- https://ewgt2026.syskonf.pl/
+- https://ewgt2026.syskonf.pl/abstrakty
+- https://ewgt2027.previews-fourclicks.com/
+- https://easychair.org/cfp/EWGT2025
+- https://portal.core.edu.au/conf-ranks/?search=EWGT&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 site is on a preview address, so its URL may change; its deadlines are not repeated on ewgt.org
+- The proceedings for 2027 are not stated yet; Transportation Research Procedia is from the 2026 author instructions

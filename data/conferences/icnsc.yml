@@ -1,0 +1,67 @@
+id: icnsc
+name: ICNSC
+full_name: International Conference on Networking, Sensing and Control
+type: conference
+tier: minor
+areas: [networking, systems, ai, communications]
+region: worldwide
+language: english
+frequency: annual
+organizer: Rotating host universities (Southwest University, China in 2026) with technical co-sponsorship by the IEEE SMC Society
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [8, 9]
+  conference_months: [10, 11]
+links:
+  website: https://cis.swu.edu.cn/ICNSC2026/
+notes:
+- Covers networked control, sensor networks, cyber-physical systems, discrete event systems and industrial IoT
+- International steering committee; the host changes every year (Marseille 2023, Hangzhou 2024, Oulu 2025, Chongqing 2026)
+- The 2023, 2024 and 2025 papers were published by IEEE
+- The 2025 edition was technically co-sponsored by the IEEE SMC Society and the IEEE Finland Section
+- Papers of up to six pages in IEEE format, submitted through EasyChair
+- Selected papers are recommended to journal special issues
+editions:
+- year: 2025
+  start: 2025-10-01
+  end: 2025-10-03
+  location: Oulu, Finland
+  url: https://www.oulu.fi/icnsc2025/
+  deadlines:
+  - kind: submission
+    date: 2025-08-20
+    label: Full paper (extended)
+  - kind: notification
+    date: 2025-09-08
+  - kind: camera_ready
+    date: 2025-09-21
+- year: 2026
+  start: 2026-11-27
+  end: 2026-11-29
+  location: Chongqing, China
+  url: https://cis.swu.edu.cn/ICNSC2026/
+  deadlines:
+  - kind: submission
+    date: 2026-09-30
+    label: Regular and special session papers
+  - kind: notification
+    date: 2026-10-30
+  - kind: camera_ready
+    date: 2026-11-12
+sources:
+- https://cis.swu.edu.cn/ICNSC2026/
+- https://www.oulu.fi/icnsc2025/
+- https://www.oulu.fi/icnsc2025/submission.html
+- https://doi.org/10.1109/icnsc66229.2025.00021
+- https://doi.org/10.1109/icnsc62968.2024.10760124
+- https://doi.org/10.1109/icnsc58704.2023.10318977
+- https://portal.core.edu.au/conf-ranks/?search=ICNSC&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2026 page requires the IEEE proceedings template but does not name IEEE Xplore; the publisher is taken from earlier editions
+- No 2027 edition announced yet
+- No deadline time or time zone stated

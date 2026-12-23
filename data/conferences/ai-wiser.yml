@@ -1,0 +1,52 @@
+id: ai-wiser
+name: AI-WISER
+full_name: Workshop on AI-Driven Web Information Systems for Disaster Monitoring and Smart Emergency Response
+type: workshop
+tier: minor
+areas: [data, ai]
+region: worldwide
+language: english
+organizer: Workshop organizers mainly from China University of Geosciences (Wuhan), with Edith Cowan University, at WISE
+organizer_country: [china, australia]
+proceedings: Springer LNCS (WISE proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [11]
+links:
+  website: https://conferences.sigappfr.org/wise2026/workshop-ai-wiser/
+notes:
+- Held on the workshop day of the WISE conference (Web Information Systems Engineering) in 2026
+- Covers spatiotemporal data, remote sensing, foundation models, knowledge graphs and decision support for disasters and emergencies
+- Papers up to 12 pages including references, double-blind review
+- 9 papers in two sessions in the 2026 program
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-11-01
+  end: 2026-11-01
+  location: Venice, Italy (WISE 2026)
+  url: https://conferences.sigappfr.org/wise2026/workshop-ai-wiser/
+  deadlines:
+  - kind: submission
+    date: 2026-07-31
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2026-06-17
+  - kind: notification
+    date: 2026-08-12
+  - kind: camera_ready
+    date: 2026-08-25
+    time: "23:59"
+    tz: AoE
+sources:
+- https://conferences.sigappfr.org/wise2026/workshop-ai-wiser/
+- https://conferences.sigappfr.org/wise2026/program-2/
+- https://conferences.sigappfr.org/wise2026/proceedings/
+- https://portal.core.edu.au/conf-ranks/?search=AI-WISER&by=all&source=ICORE2026
+unverified:
+- The workshop page says Springer LNCS; the WISE proceedings page mentions both LNCS and CCIS
+- Whether a second edition is planned
+last_verified: 2026-12-23

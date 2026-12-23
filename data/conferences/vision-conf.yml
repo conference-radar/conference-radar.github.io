@@ -1,0 +1,67 @@
+id: vision-conf
+name: Vision-Conf
+full_name: International Conference on Creative Computer Vision and Virtual Reality Applications
+type: conference
+tier: minor
+areas: [vision, ai]
+region: europe
+language: english
+organizer: Romanian-American University with an international committee
+organizer_country: [europe]
+proceedings: IEEE Xplore planned (IEEE approval pending)
+rank:
+  core: Unranked
+fee: 750 USD early, 700 USD for IEEE members, 650 USD for student first authors (2027)
+typical:
+  deadline_months: [3]
+  conference_months: [6]
+links:
+  website: https://vision-conf.org/
+notes:
+- First edition in 2027, hybrid, hosted by the Romanian-American University in Bucharest
+- Same dates, host and largely the same organizers as Rev-AI 2027
+- Some of the organizers ran the Vision-VI 2026 workshop with Rev-AI 2026 in Varna, Bulgaria
+- Covers computer vision, generative and multimodal AI, 3D vision, autonomous systems, biometrics and virtual reality
+- Papers up to 8 pages including references in IEEE A4 format, submitted through Sparcly
+- The site says accepted, registered and presented papers are submitted to IEEE Xplore, but IEEE approval has only been applied for
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: 1st edition
+  start: 2027-06-22
+  end: 2027-06-25
+  location: Bucharest, Romania (Romanian-American University, hybrid)
+  url: https://vision-conf.org/
+  deadlines:
+  - kind: submission
+    date: 2027-03-01
+    time: "23:59"
+    tz: UTC+2
+    label: Full papers
+  - kind: notification
+    date: 2027-04-15
+  - kind: camera_ready
+    date: 2027-04-30
+    time: "23:59"
+    tz: UTC+3
+  - kind: submission
+    date: 2027-05-11
+    time: "23:59"
+    tz: UTC+3
+    label: Workshop papers
+sources:
+- https://vision-conf.org/
+- https://vision-conf.org/dates.php
+- https://vision-conf.org/cfp.php
+- https://vision-conf.org/submission.php
+- https://vision-conf.org/venue.php
+- https://vision-conf.org/committee.php
+- https://vision-conf.org/registration.php
+- https://rev-ai.org/2026/workshop-CVRP.html
+- https://portal.core.edu.au/conf-ranks/?search=Vision-Conf&by=all&source=ICORE2026
+unverified:
+- IEEE sponsorship and publication in IEEE Xplore are not confirmed, so the archival status is left out; the site says both co-sponsored by and applied to the IEEE Romania Section
+- The IEEE conference record linked from the site could not be opened
+- Deadlines are at 23:59 Romanian time, written here as UTC+2 in March and UTC+3 from April
+- CCF 2026 list not checked directly
+last_verified: 2026-12-23

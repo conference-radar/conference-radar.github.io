@@ -1,0 +1,59 @@
+id: taapaai
+name: TAAPAAI
+full_name: Workshop on Trust, Autonomy and Accountability in PKG-Based Agentic AI
+type: workshop
+tier: minor
+areas: [ai, data, security]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Workshop chairs from The Open University, University of Chile, Vienna University of Economics and Business and Rensselaer Polytechnic Institute; co-located with ESWC or ISWC
+organizer_country: [international]
+proceedings: CEUR-WS (ESWC 2026 edition)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [5, 10, 11]
+links:
+  website: https://taapaai.github.io/
+notes:
+- Workshop on trust, autonomy and accountability of AI agents built on personal knowledge graphs (PKGs)
+- The 1st edition (TAPAI, ISWC 2025 in Nara) was a discussion workshop based on 1-page position statements
+- The 2nd edition at ESWC 2026 was a standard workshop with papers in CEUR-WS Vol-4210
+- "ESWC 2026: 10 submissions, 7 sent to review after desk rejection, 6 accepted"
+- A half-day discussion edition (Barstuhl) with lightning talks took place at ISWC 2026 in Bari on 26 October 2026, without a proceedings volume as its main output
+- Full papers up to 12 pages, position papers 4 to 6 pages, summaries of existing work 2 to 4 pages, excluding references (2026)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 2nd edition, with ESWC 2026
+  start: 2026-05-10
+  end: 2026-05-10
+  location: Dubrovnik, Croatia (with ESWC 2026)
+  url: https://taapaai.github.io/eswc2026/
+  deadlines:
+  - kind: submission
+    date: 2026-03-13
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2026-03-03
+  - kind: notification
+    date: 2026-03-31
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-04-26
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2026-04-15
+sources:
+- https://taapaai.github.io/eswc2026/
+- https://taapaai.github.io/
+- https://tapai-iswc25.github.io/
+- https://ceur-ws.org/Vol-4210/
+- https://portal.core.edu.au/conf-ranks/?search=TAAPAAI&by=all&source=ICORE2026
+unverified:
+- No 2027 edition announced yet, and whether the next one will publish papers is not known
+last_verified: 2026-12-23

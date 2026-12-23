@@ -1,0 +1,89 @@
+id: intermag
+name: INTERMAG
+full_name: IEEE International Magnetics Conference
+type: conference
+tier: major
+areas: [general]
+region: worldwide
+language: english
+frequency: annual
+organizer: IEEE Magnetics Society
+organizer_country: [international]
+proceedings: IEEE Xplore (2-page conference short papers); full papers in IEEE Transactions on Magnetics after journal review
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [12, 1]
+  conference_months: [4, 5]
+links:
+  website: https://www.intermag2027.org/html/
+notes:
+- Main magnetics conference of the IEEE Magnetics Society, from spintronics and magnetic materials to electrical machines, sensors and biomagnetics
+- Submission is a two-page digest; the accepted digest can be published unchanged as a conference short paper in IEEE Xplore with a DOI
+- Full papers go separately to IEEE Transactions on Magnetics with at least two peer reviews; papers not accepted there may be offered the IEEE Magnetics Society Conference Proceedings on IEEE Xplore
+- Some editions are joint with the MMM conference (New Orleans 2025, Vancouver 2028) and take place in January
+- Rotates worldwide (Sendai 2023, Rio de Janeiro 2024, New Orleans 2025, Manchester 2026, Jeju 2027)
+- Oral presentations must be in person; posters can be presented virtually
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-04-13
+  end: 2026-04-17
+  location: Manchester, UK
+  url: https://intermag2026.org/
+  deadlines:
+  - kind: submission
+    date: 2026-01-12
+    label: Digests
+  - kind: notification
+    date: 2026-02-13
+  - kind: other
+    date: 2026-02-28
+    label: Conference short papers
+  - kind: other
+    date: 2026-03-09
+    time: "23:59"
+    tz: EDT
+    label: Full papers (IEEE Transactions on Magnetics)
+- year: 2027
+  start: 2027-05-10
+  end: 2027-05-14
+  location: Jeju, Korea
+  url: https://www.intermag2027.org/html/
+  deadlines:
+  - kind: submission
+    date: 2026-12-31
+    label: Digests (final deadline)
+  - kind: notification
+    date: 2027-02-05
+  - kind: other
+    date: 2027-03-26
+    label: Conference short papers
+  - kind: other
+    date: 2027-04-05
+    time: "23:59"
+    tz: EDT
+    label: Full papers (IEEE Transactions on Magnetics)
+- year: 2028
+  label: Joint MMM-INTERMAG
+  start: 2028-01-10
+  end: 2028-01-14
+  location: Vancouver, Canada
+  url: https://www.intermag2027.org/html/?pmode=future_conferences
+sources:
+- https://www.intermag2027.org/html/?pmode=keydates
+- https://www.intermag2027.org/html/?pmode=Submissions
+- https://www.intermag2027.org/html/?pmode=Publications
+- https://www.intermag2027.org/html/?pmode=past_conferences
+- https://www.intermag2027.org/html/?pmode=future_conferences
+- https://cdn.medsoft.co.kr/451/data/INTERMAG2027_CFP.PDF
+- https://intermag2026.org/
+- https://intermag2026.org/key-dates/
+- https://intermag2026.org/publishing-your-work-at-intermag-2026/
+- https://portal.core.edu.au/conf-ranks/?search=INTERMAG&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 notification date is 2027-02-05 on the key dates page but 2027-01-29 on the digest submission page
+- The 2027 call for papers PDF still shows the earlier digest deadline of 2026-12-11 and notification of 2027-01-22
+- Time and time zone of the 2027 digest deadline not stated

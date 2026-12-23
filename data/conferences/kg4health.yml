@@ -1,0 +1,51 @@
+id: kg4health
+name: KG4Health
+full_name: International Workshop on Knowledge Graphs for Health
+type: workshop
+tier: minor
+areas: [data, ai, nlp]
+region: north-america
+language: english
+organizer: KG4Health organizers (Cape Breton University, Saint Mary's University), co-located with AIME
+organizer_country: [canada]
+proceedings: CEUR-WS (joint AIME 2026 workshops volume)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5]
+  conference_months: [7]
+links:
+  website: https://kg4health.github.io/
+notes:
+- Half-day workshop on knowledge graphs combined with AI for biomedicine and healthcare
+- 1st edition co-located with AIME 2026 (Artificial Intelligence in Medicine) at the University of Ottawa
+- The call announced Springer LNAI, but the workshop paper appeared in the joint AIME 2026 workshops volume, CEUR-WS Vol-4251
+- Very small so far, with one KG4Health paper in the 2026 volume; the other talks in the program have no paper there
+- Full papers of 6 to 8 pages; demo, short, position or vision papers of 4 to 6 pages
+- Not listed in CORE ICORE2026
+editions:
+- year: 2026
+  label: 1st
+  start: 2026-07-10
+  end: 2026-07-10
+  location: University of Ottawa, Ottawa, Canada (co-located with AIME 2026)
+  url: https://kg4health.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-05-11
+    label: Papers (extended from 2026-05-06)
+  - kind: notification
+    date: 2026-05-25
+    label: Moved from 2026-05-20
+  - kind: camera_ready
+    date: 2026-05-31
+sources:
+- https://kg4health.github.io/
+- https://ceur-ws.org/Vol-4251/
+- https://aime26.aimedicine.info/
+- https://portal.core.edu.au/conf-ranks/?search=KG4Health&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No second edition announced on the workshop site (checked 2026-12-23)
+- Time zone of the 2026 deadlines is not stated

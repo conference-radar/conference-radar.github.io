@@ -1,0 +1,62 @@
+id: aaboh
+name: AABOH
+full_name: Workshop on Analysing Algorithmic Behaviour of Optimisation Heuristics
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: LIACS (Leiden University), West University of Timisoara and Swansea University; co-located with GECCO
+organizer_country: [europe]
+proceedings: ACM DL (GECCO Companion Volume)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3, 4]
+  conference_months: [7]
+links:
+  website: https://aaboh.nl/
+notes:
+- Held at GECCO every year since 2021; the 2027 workshop is the 7th edition
+- On how optimisation heuristics behave during the run, for example structural bias, convergence, diversity and anytime performance
+- Accepted papers appear in the GECCO Companion Volume of the ACM proceedings
+- Papers up to 8 pages without references in the GECCO template; 2026 also took extended abstracts up to 4 pages
+- Double-blind review
+- An ACM open access charge may apply to full papers when the institution is not in ACM Open
+- GECCO 2027 is in person only
+- Not listed in ICORE2026 (the host GECCO is ranked A)
+editions:
+- year: 2026
+  label: 6th edition, with GECCO 2026
+  start: 2026-07-13
+  end: 2026-07-17
+  location: San José, Costa Rica
+  url: https://aaboh.nl/gecco-26-workshop/
+  deadlines:
+  - kind: submission
+    date: 2026-04-03
+    label: Extended from 2026-03-27
+  - kind: notification
+    date: 2026-04-26
+  - kind: camera_ready
+    date: 2026-05-05
+- year: 2027
+  label: 7th edition, with GECCO 2027
+  start: 2027-07-12
+  end: 2027-07-16
+  location: Kraków, Poland
+  url: https://aaboh.nl/
+sources:
+- https://aaboh.nl/
+- https://aaboh.nl/gecco-26-workshop/
+- https://aaboh.nl/history/
+- https://gecco-2026.sigevo.org/Workshop?itemId=8238
+- https://gecco-2026.sigevo.org/Important-Dates
+- https://gecco-2027.sigevo.org/HomePage
+- https://portal.core.edu.au/conf-ranks/?search=AABOH&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 submission deadline is only announced as April 2027
+- The dates are those of the host GECCO; the exact workshop day was not checked for 2026 and is not announced for 2027

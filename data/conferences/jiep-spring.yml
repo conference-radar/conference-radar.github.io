@@ -1,0 +1,81 @@
+id: jiep-spring
+name: JIEP Spring Annual Meeting
+full_name: Spring Annual Meeting of the Japan Institute of Electronics Packaging
+name_local: エレクトロニクス実装学会 春季講演大会
+type: conference
+tier: domestic
+areas: [general]
+region: japan
+language: japanese
+frequency: annual
+organizer: Japan Institute of Electronics Packaging (JIEP, エレクトロニクス実装学会)
+organizer_country: [japan]
+proceedings: JIEP meeting proceedings (予稿集, download for participants, printed copy on order)
+archival: false
+rank:
+  core: Unranked
+fee: 18,000 JPY member, 30,000 JPY non-member, free for student members, 4,000 JPY non-member student (2027, early)
+typical:
+  deadline_months: [12, 1]
+  conference_months: [3]
+links:
+  website: https://jiep.or.jp/event/convention.html
+notes:
+- Annual national meeting on electronics packaging, held every March
+- Topics include package substrates, 3D and chiplet technology, power electronics, thermal management, high-speed circuits and reliability
+- Short abstract (up to 350 characters) in December, then a paper of 1 to 4 pages in January
+- Open to non-members; talks are 15 minutes, in Japanese (English on request)
+- Speakers present on site; participants can also watch the talks online
+- About 150 talks, 15 posters and 30 exhibitors in 2026; more than 800 participants including online
+- JIEP also runs the international conference ICEP
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 40th meeting
+  start: 2026-03-10
+  end: 2026-03-12
+  location: Tokyo Tama Mirai Messe, Hachioji, Tokyo, Japan (hybrid)
+  url: https://www.jiep.or.jp/event/convention/jiep2026s/
+  deadlines:
+  - kind: abstract
+    date: 2025-12-19
+    time: "23:59"
+    tz: JST
+    label: Application and abstract
+  - kind: submission
+    date: 2026-01-16
+    time: "23:59"
+    tz: JST
+    label: Paper (1 to 4 pages)
+- year: 2027
+  label: 41st meeting
+  start: 2027-03-09
+  end: 2027-03-11
+  location: Takushoku University, Bunkyo Campus, Tokyo, Japan (hybrid)
+  url: https://www.jiep.or.jp/event/convention/jiep2027s/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-12-18
+    time: "23:59"
+    tz: JST
+    label: Application and abstract
+  - kind: submission
+    date: 2027-01-15
+    time: "23:59"
+    tz: JST
+    label: Paper (1 to 4 pages)
+sources:
+- https://www.jiep.or.jp/event/convention/jiep2027s/
+- https://www.jiep.or.jp/event/convention/jiep2027s/summary/
+- https://www.jiep.or.jp/event/convention/jiep2027s/collectsubject/
+- https://www.jiep.or.jp/event/convention/jiep2027s/assets/docs/pdf/cfp.pdf
+- https://www.jiep.or.jp/event/convention/jiep2027s/assets/docs/pdf/fee.pdf
+- https://www.jiep.or.jp/event/convention/jiep2027s/assets/docs/pdf/sanka_boshu.pdf
+- https://www.jiep.or.jp/event/convention/jiep2026s/summary/
+- https://www.jiep.or.jp/event/convention/jiep2026s/collectsubject/
+- https://portal.core.edu.au/conf-ranks/?search=JIEP&by=all&source=ICORE2026
+unverified:
+- The English name is a translation; no official English name was found
+- The site gives the deadline time as 24:00 on the day, recorded here as 23:59
+last_verified: 2026-12-23

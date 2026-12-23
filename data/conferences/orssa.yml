@@ -1,0 +1,53 @@
+id: orssa
+name: ORSSA
+full_name: Annual Conference of the Operations Research Society of South Africa
+type: conference
+tier: minor
+areas: [general]
+region: africa
+language: english
+frequency: annual
+organizer: Operations Research Society of South Africa (ORSSA)
+organizer_country: [other]
+proceedings: ORSSA conference proceedings (society website)
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [9]
+links:
+  website: https://www.orssa.org.za/conference
+notes:
+- National conference of the South African operations research society, held since 1969
+- Hosted by the Department of Logistics, Stellenbosch University in 2026, with a focus on combinatorial optimisation
+- Proceedings papers of up to 10 pages with double-blind review; mature work in progress is accepted
+- Selected papers are considered for a special edition of ORiON, the journal of the society, instead of the proceedings
+- Abstract-only presentations are also possible
+- The society's list of past conferences links proceedings for 2019 but shows none published for 2020 to 2024
+- The list has no 2025 edition; the 53rd was in 2024 and the 54th in 2026
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 54th
+  start: 2026-09-27
+  end: 2026-09-30
+  location: Stellenbosch, South Africa
+  url: https://www.orssa.org.za/conference
+  deadlines:
+  - kind: submission
+    date: 2026-07-17
+    label: Proceedings papers
+  - kind: abstract
+    date: 2026-08-12
+    label: Presentation abstracts (first announced as 2026-07-31)
+sources:
+- https://www.orssa.org.za/conference
+- https://www.orssa.org.za/confdates
+- https://www.orssa.org.za/confproceedings
+- https://www.orssa.org.za/confabstracts
+- https://www.orssa.org.za/pastconferences
+- https://portal.core.edu.au/conf-ranks/?search=ORSSA&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 conference is not announced yet
+- Whether the 2026 proceedings have been published could not be confirmed, so the archival status is open

@@ -1,0 +1,65 @@
+id: bigds
+name: BigDS
+full_name: Workshop on Big (and Small) Data in Science and Humanities
+type: workshop
+tier: minor
+areas: [data, ai]
+region: europe
+language: mixed
+frequency: biennial
+organizer: Universities of Bamberg, Jena, Erlangen-Nuremberg, Passau and Marburg (workshop organizers), with BTW of the GI
+organizer_country: [europe]
+proceedings: GI Lecture Notes in Informatics (LNI), BTW workshops volume
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [12, 1]
+  conference_months: [3]
+links:
+  website: https://btw2027.gi.de/workshops/bigds
+notes:
+- Workshop of the German database conference BTW on research data management, FAIR data, data pipelines and AI-ready data
+- Links the database community with the German research data infrastructure NFDI
+- Papers in German or English, reviewed by the program committee
+- Research and experience papers up to 10 pages, position papers up to 6 pages, demo proposals up to 2 pages (2027)
+- Authors of strong papers are invited to submit an extended version to the journal Datenbank Spektrum
+- Held with BTW every two years (Bamberg 2025, Munich 2027); 6th edition in 2027
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 5th BigDS, with BTW 2025
+  start: 2025-03-04
+  end: 2025-03-04
+  location: Bamberg, Germany
+  url: https://btw2025.gi.de/program/workshops/bigds
+  deadlines:
+  - kind: submission
+    date: 2024-12-29
+  - kind: notification
+    date: 2025-01-31
+  - kind: camera_ready
+    date: 2025-02-14
+- year: 2027
+  label: 6th BigDS, with BTW 2027
+  start: 2027-03-16
+  end: 2027-03-16
+  location: Munich, Germany
+  url: https://btw2027.gi.de/workshops/bigds
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-05
+    label: Extended from 2026-12-15
+  - kind: notification
+    date: 2027-02-09
+  - kind: camera_ready
+    date: 2027-02-22
+sources:
+- https://btw2027.gi.de/workshops/bigds
+- https://btw2025.gi.de/program/workshops/bigds
+- https://btw2027.gi.de/
+- https://portal.core.edu.au/conf-ranks/?search=BigDS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Time and time zone of the deadlines not stated

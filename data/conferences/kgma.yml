@@ -1,0 +1,59 @@
+id: kgma
+name: KGMA
+full_name: International Workshop on Knowledge Graph Management and Applications
+type: workshop
+tier: minor
+areas: [data, ai]
+region: china
+language: english
+frequency: annual
+organizer: KGMA organizers (Tongji University, Tianjin University), co-located with APWeb-WAIM
+organizer_country: [china]
+proceedings: Springer CCIS (APWeb-WAIM workshops volume)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6]
+  conference_months: [8, 9]
+links:
+  website: https://kgma-con.github.io/KGMA2026/
+notes:
+- Workshop on knowledge graph construction, storage, query processing, mining and applications
+- Held with APWeb-WAIM, usually in China; the 9th edition in 2026 moved with the conference to Danang, Vietnam
+- 2026 papers are in the APWeb-WAIM 2026 workshops volume, Springer CCIS 3188 (20 papers from 40 submissions over 3 workshops)
+- Up to 12 pages including references in LNCS format, submission via Microsoft CMT
+- Short session (90 minutes in 2026) with 4 research papers and 2 work-in-progress papers accepted in 2026
+- The workshop itself is not listed in CORE ICORE2026
+editions:
+- year: 2025
+  label: 8th
+  start: 2025-08-28
+  end: 2025-08-28
+  location: Shenyang, China (co-located with APWeb-WAIM 2025)
+  url: https://kgma-con.github.io/KGMA2025/
+- year: 2026
+  label: 9th
+  start: 2026-09-08
+  end: 2026-09-08
+  location: Danang, Vietnam (co-located with APWeb-WAIM 2026)
+  url: https://kgma-con.github.io/KGMA2026/
+  deadlines:
+  - kind: submission
+    date: 2026-06-25
+  - kind: notification
+    date: 2026-07-02
+  - kind: camera_ready
+    date: 2026-07-06
+sources:
+- https://kgma-con.github.io/KGMA2026/
+- https://kgma-con.github.io/KGMA2026/dates.html
+- https://kgma-con.github.io/KGMA2026/acc.html
+- https://kgma-con.github.io/KGMA2025/
+- https://conferences.sigappfr.org/apweb2026/
+- https://conferences.sigappfr.org/apweb2026/kgma/
+- https://link.springer.com/book/10.1007/978-981-92-6621-0
+- https://portal.core.edu.au/conf-ranks/?search=KGMA&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Time zone of the 2026 deadlines is not stated

@@ -1,0 +1,65 @@
+id: sss-iscie
+name: SSS (ISCIE)
+full_name: ISCIE International Symposium on Stochastic Systems Theory and Its Applications
+type: conference
+tier: minor
+areas: [general, ai, communications]
+region: japan
+language: english
+frequency: annual
+organizer: Institute of Systems, Control and Information Engineers (ISCIE)
+organizer_country: [japan]
+proceedings: J-STAGE
+archival: true
+rank:
+  core: Unranked
+fee: 30,000 JPY non-member and 11,000 JPY student early bird (2026)
+typical:
+  deadline_months: [7, 8, 9]
+  conference_months: [11, 12]
+links:
+  website: https://www.sci-sss.org/
+notes:
+- Long-running symposium held since 1968, 58th edition in 2026
+- Stochastic control, filtering, signal processing, time series, machine learning and quantum systems
+- Moves around Japan (Nara 2022, Tokyo 2023, Maizuru 2024, Kyoto 2025, Matsue 2026)
+- Peer-reviewed regular papers of 4 to 10 pages go to the proceedings on J-STAGE with a DOI
+- Extended abstracts of up to 2 pages appear only in the program booklet
+- In cooperation with SICE, IEEJ, IEICE, IPSJ and Japan chapters of the IEEE Control Systems and Signal Processing Societies
+- Different from the SSS symposium on distributed systems
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: SSS26, 58th edition
+  start: 2026-12-04
+  end: 2026-12-05
+  location: Matsue, Shimane, Japan
+  url: https://sss26.sci-sss.org/
+  status: confirmed
+  deadlines:
+  - kind: other
+    date: 2026-07-31
+    label: Organized session proposals
+  - kind: submission
+    date: 2026-09-18
+    label: Regular papers and extended abstracts (extended from 2026-08-28)
+  - kind: notification
+    date: 2026-10-05
+    label: Extended abstracts
+  - kind: camera_ready
+    date: 2026-12-25
+    label: Regular papers (extended from 2026-10-30)
+sources:
+- https://sss26.sci-sss.org/
+- https://sss26.sci-sss.org/info/callForPapers
+- https://sss26.sci-sss.org/info/submission
+- https://sss26.sci-sss.org/info/registration
+- https://sss25.sci-sss.org/info/callForPapers
+- https://www.sci-sss.org/
+- https://www.jstage.jst.go.jp/browse/sss/-char/en
+- https://portal.core.edu.au/conf-ranks/?search=SSS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadline time and time zone not stated
+- The regular paper notification was postponed to early December 2026 without an exact date
+- 2027 edition not announced yet

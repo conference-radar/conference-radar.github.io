@@ -1,0 +1,64 @@
+id: wf-pst
+name: IEEE WF-PST
+full_name: IEEE World Forum on Public Safety Technology
+type: conference
+tier: minor
+areas: [communications, networking, ai, security]
+region: north-america
+language: english
+frequency: annual
+organizer: IEEE Public Safety Technology Initiative (IEEE Future Directions)
+organizer_country: [usa]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+fee: 720 USD for author registration of IEEE members, 900 USD for non-members (2026)
+typical:
+  deadline_months: [5, 6]
+  conference_months: [9]
+links:
+  website: https://ieee-wfpst.org/
+notes:
+- Forum on technology for police, fire, medical and disaster response, mixing technical papers with panels, workshops, tutorials and demos
+- Topics include mission-critical communications, AI and digital twins, sensing, IoT and edge computing, transportation safety, security and privacy
+- Accepted and presented papers are published in IEEE Xplore; full papers up to 6 pages, short papers up to 4, posters and demos 1 page
+- Technical co-sponsors in 2026 were IEEE SSIT, VTS and EMBS
+- "Held in the United States: Herndon 2024 (May), Orlando 2025 (September), Boulder 2026 (September)"
+- One author per paper must pay the full member or non-member rate, even students; one registration covers up to three papers
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-09-23
+  end: 2025-09-25
+  location: Orlando, Florida, USA
+  url: https://ieee-wfpst.org/past-events/
+- year: 2026
+  start: 2026-09-21
+  end: 2026-09-24
+  location: Boulder, Colorado, USA
+  url: https://ieee-wfpst.org/
+  deadlines:
+  - kind: submission
+    date: 2026-06-03
+    label: Technical papers (extended from 2026-05-03)
+  - kind: notification
+    date: 2026-07-17
+  - kind: camera_ready
+    date: 2026-08-13
+sources:
+- https://ieee-wfpst.org/
+- https://ieee-wfpst.org/about/
+- https://ieee-wfpst.org/call-for-papers/
+- https://ieee-wfpst.org/call-for-papers/technical-papers/
+- https://ieee-wfpst.org/call-for-papers/author-guidelines/
+- https://ieee-wfpst.org/program/
+- https://ieee-wfpst.org/registration/
+- https://ieee-wfpst.org/past-events/
+- https://api.crossref.org/works?query.container-title=World+Forum+Public+Safety+Technology&filter=from-pub-date:2022,prefix:10.1109&rows=60&select=container-title,event
+- https://portal.core.edu.au/conf-ranks/?search=WF-PST&by=all&source=ICORE2026
+unverified:
+- The 2025 deadlines are not recorded
+- No 2027 edition announced on the official site as of 2026-12-23
+- Deadline times and time zones not stated
+last_verified: 2026-12-23

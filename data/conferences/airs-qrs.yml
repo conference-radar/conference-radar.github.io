@@ -1,0 +1,67 @@
+id: airs-qrs
+name: AIRS (QRS)
+full_name: International Workshop on AI Reliability and Security
+type: workshop
+tier: minor
+areas: [ai, security, software]
+region: worldwide
+language: english
+frequency: annual
+organizer: Chinese Academy of Sciences and Nanyang Technological University; co-located with QRS
+organizer_country: [china, singapore]
+proceedings: QRS Companion (Springer LNCS in 2026; IEEE CPS stated for 2027)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5]
+  conference_months: [7]
+links:
+  website: https://qrs27.techconf.org/track/workshops/airs
+notes:
+- Workshop on testing, robustness, verification and security of AI models, agents and systems
+- Held with QRS every year since 2024 (Cambridge 2024, Hangzhou 2025, Florence 2026)
+- Up to 10 pages, or up to 6 pages for short papers; at least three reviewers per paper
+- The QRS 2026 Proceedings and Companion were announced for Springer LNCS; earlier QRS workshops used IEEE CPS
+- One author of each accepted paper must pay the full registration fee and present
+- Not listed in ICORE2026; QRS itself is CORE C and CCF C
+editions:
+- year: 2026
+  label: With QRS 2026
+  start: 2026-07-22
+  end: 2026-07-25
+  location: Florence, Italy
+  url: https://qrs26.techconf.org/track/workshops/airs
+  deadlines:
+  - kind: submission
+    date: 2026-05-15
+  - kind: notification
+    date: 2026-06-15
+  - kind: camera_ready
+    date: 2026-06-25
+- year: 2027
+  label: With QRS 2027
+  start: 2027-07-20
+  end: 2027-07-22
+  location: Paris, France
+  url: https://qrs27.techconf.org/track/workshops/airs
+  deadlines:
+  - kind: submission
+    date: 2027-05-13
+  - kind: notification
+    date: 2027-06-13
+  - kind: camera_ready
+    date: 2027-06-23
+sources:
+- https://qrs27.techconf.org/track/workshops/airs
+- https://qrs27.techconf.org/track/workshops
+- https://qrs27.techconf.org/
+- https://qrs26.techconf.org/track/workshops/airs
+- https://qrs26.techconf.org/
+- https://qrs25.techconf.org/track/workshops
+- https://portal.core.edu.au/conf-ranks/?search=AIRS&by=all&source=ICORE2026
+unverified:
+- Exact workshop day not stated; the dates are those of QRS
+- The 2027 publisher is uncertain (the workshops page says IEEE CPS, but the same text was on the 2026 page before the move to Springer LNCS)
+- Deadline time zone not stated
+last_verified: 2026-12-23

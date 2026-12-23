@@ -1,0 +1,54 @@
+id: llmfwec
+name: LLMfwEC
+full_name: Workshop on Large Language Models for and with Evolutionary Computation
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Organizers from MIT, Tomas Bata University in Zlin, Leiden University and others; co-located with GECCO
+organizer_country: [international]
+proceedings: ACM DL (GECCO Companion)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3, 4]
+  conference_months: [7]
+links:
+  website: https://naco.liacs.nl/events/LLMfwEC2026/
+notes:
+- Held at GECCO every year since 2024
+- Two directions, language models used as operators inside evolutionary search and language models that design or configure algorithms
+- Accepted papers appear in the GECCO Companion proceedings of the ACM
+- Full papers up to 8 pages plus references, or extended abstracts up to 4 pages (2026)
+- An ACM open access charge may apply to full papers when the institution is not in ACM Open
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: With GECCO 2026
+  start: 2026-07-13
+  end: 2026-07-17
+  location: San José, Costa Rica
+  url: https://naco.liacs.nl/events/LLMfwEC2026/
+  deadlines:
+  - kind: submission
+    date: 2026-04-03
+    label: Extended from 2026-03-27
+  - kind: notification
+    date: 2026-04-26
+  - kind: camera_ready
+    date: 2026-05-05
+sources:
+- https://naco.liacs.nl/events/LLMfwEC2026/
+- https://gecco-2026.sigevo.org/Workshop?itemId=8250
+- https://naco.liacs.nl/events/LLMfwEC2025/
+- https://sites.google.com/view/llmfwec-2024
+- https://gecco-2027.sigevo.org/Workshops
+- https://portal.core.edu.au/conf-ranks/?search=LLMfwEC&by=all&source=ICORE2026
+unverified:
+- The dates are those of the host GECCO; the exact workshop day was not checked
+- GECCO 2027 (Kraków, July 12 to 16, 2027) had not published its workshop list yet (checked 2026-12-23)
+- Deadline time and time zone not stated
+last_verified: 2026-12-23

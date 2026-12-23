@@ -1,0 +1,54 @@
+id: cris
+name: CRIS
+full_name: International Conference on Current Research Information Systems
+type: conference
+tier: minor
+areas: [data, general]
+region: europe
+language: english
+frequency: biennial
+organizer: euroCRIS (2026 with FCCN/FCT and the University of the Azores)
+organizer_country: [europe]
+proceedings: EasyChair EPiC Series in Technology (post-proceedings, selected papers); extended abstracts in the euroCRIS repository
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2]
+  conference_months: [5]
+links:
+  website: https://eurocris.org/events/
+notes:
+- Biennial conference of euroCRIS, the association that maintains the CERIF research information format
+- Covers research information systems, metadata and identifiers, open science infrastructure, AI in research information and research evaluation
+- Submission is an extended abstract of 2 to 5 pages; accepted authors then prepare a full paper
+- "2026 post-proceedings: EPiC Series in Technology volume 5, 28 articles, published October 2026"
+- The 2022 and 2024 proceedings were published in Procedia Computer Science (volumes 211 and 249)
+- The audience includes librarians, research managers and funders as well as researchers
+- Recent places are Dubrovnik (2022), Vienna (2024) and Ponta Delgada (2026)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 17th edition
+  start: 2026-05-20
+  end: 2026-05-22
+  location: University of the Azores, Ponta Delgada, Portugal
+  url: https://eurocris.org/events/cris2026/
+  deadlines:
+  - kind: submission
+    date: 2026-02-15
+    label: Extended abstracts (extended deadline)
+  - kind: notification
+    date: 2026-03-15
+  - kind: camera_ready
+    date: 2026-06-15
+    label: Full papers for the post-proceedings
+sources:
+- https://eurocris.org/events/cris2026/
+- https://eurocris.org/events/
+- https://easychair.org/publications/volume/CRIS2026
+- https://easychair.org/publications/volume/CRIS2026/preface
+- https://portal.core.edu.au/conf-ranks/?search=CRIS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The euroCRIS events page gives May 19 to 22, 2026, while the conference page and the proceedings preface give May 20 to 22

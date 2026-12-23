@@ -1,0 +1,61 @@
+id: isko
+name: ISKO
+full_name: International ISKO Conference (International Society for Knowledge Organization)
+type: conference
+tier: minor
+areas: [data]
+region: worldwide
+language: english
+frequency: biennial
+organizer: International Society for Knowledge Organization (ISKO)
+organizer_country: [international]
+proceedings: Advances in Knowledge Organization (ISKO series, published on Galoa Proceedings in 2026)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [7, 8]
+links:
+  website: https://portal.isko.org/ISKO
+notes:
+- Main conference of the society for knowledge organization, a library and information science field
+- Topics include ontologies, taxonomies, thesauri, metadata standards, linked data and AI for knowledge organization
+- Held every two years; the 2020 meeting was cancelled because of the pandemic but its proceedings were published
+- "Recent places: Aalborg (2022), Wuhan (2024), Sao Paulo (2026)"
+- Accepts full papers, short papers, posters, doctoral colloquium contributions and workshop proposals
+- The 2026 volume has 96 papers with individual DOIs, downloadable by attendees and ISKO members; earlier volumes were published by Ergon / Nomos
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 19th edition
+  start: 2026-08-17
+  end: 2026-08-19
+  location: Sao Paulo, Brazil
+  url: https://www.isko2026.com.br/
+  deadlines:
+  - kind: submission
+    date: 2026-03-17
+    label: Extended
+  - kind: notification
+    date: 2026-04-25
+  - kind: camera_ready
+    date: 2026-07-05
+    label: Final extension
+- year: 2028
+  label: 20th edition (July 2028, exact dates to be announced)
+  location: Coimbra, Portugal
+  url: https://portal.isko.org/ISKO
+  status: tentative
+sources:
+- https://www.isko2026.com.br/
+- https://www.isko2026.com.br/isko-2026/page/6706-thematic-axes
+- https://portal.isko.org/ISKO
+- https://portal.isko.org/Advances-in-Knowledge-Organization
+- https://portal.isko.org/ISKO-News/13807558
+- https://proceedings.science/isko-international-conference/isko-2026
+- https://portal.core.edu.au/conf-ranks/?search=ISKO&by=all&source=ICORE2026
+unverified:
+- Deadline time zone is not stated
+- Exact 2028 dates (listed as July 2028, tentative)
+last_verified: 2026-12-23

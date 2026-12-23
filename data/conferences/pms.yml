@@ -1,0 +1,56 @@
+id: pms
+name: PMS
+full_name: International Workshop on Project Management and Scheduling
+type: workshop
+tier: minor
+areas: [general, ai]
+region: europe
+language: english
+frequency: biennial
+organizer: EURO Working Group on Project Management and Scheduling; hosted by LAAS-CNRS in 2026
+organizer_country: [europe]
+proceedings: HAL open archive (extended abstracts)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [11, 12]
+  conference_months: [4]
+links:
+  website: https://pms.euro-online.org/
+notes:
+- Long-running European workshop on project scheduling, machine scheduling and related optimization, started in Lisbon in 1988
+- Held every two years, usually in spring, in different European cities
+- Extended abstracts of up to 4 pages, all reviewed by the international program committee
+- The book of extended abstracts is on the workshop website, and the proceedings are published online through HAL
+- A special issue of the Journal of Scheduling is devoted to PMS 2026 (deadline 2026-12-01)
+- Best student paper award for PhD and MS students
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 20th edition
+  start: 2026-04-14
+  end: 2026-04-16
+  location: Toulouse, France (LAAS-CNRS)
+  url: https://pms2026.sciencesconf.org/
+  deadlines:
+  - kind: submission
+    date: 2025-12-15
+    label: Extended abstracts (extended from 2025-11-28)
+  - kind: notification
+    date: 2026-02-06
+  - kind: camera_ready
+    date: 2026-02-20
+sources:
+- https://pms2026.sciencesconf.org/
+- https://pms2026.sciencesconf.org/page/important_dates?lang=en
+- https://pms2026.sciencesconf.org/page/extended_abstract_submission?lang=en
+- https://pms2026.sciencesconf.org/page/committees?lang=en
+- https://pms2026.sciencesconf.org/page/special_issue?lang=en
+- https://pms.euro-online.org/upcomming-activities/
+- https://pms.euro-online.org/history/
+- https://portal.core.edu.au/conf-ranks/?search=PMS&by=all&source=ICORE2026
+unverified:
+- Place and dates of the next edition are not announced yet
+- Deadline time zone not stated
+last_verified: 2026-12-23

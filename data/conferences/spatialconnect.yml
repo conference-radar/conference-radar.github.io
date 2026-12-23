@@ -1,0 +1,72 @@
+id: spatialconnect
+name: SpatialConnect
+full_name: Workshop on Spatial Intelligence for Smart and Connected Communities
+type: workshop
+tier: minor
+areas: [data, ai]
+region: north-america
+language: english
+frequency: annual
+organizer: Workshop organizers (Florida State University, University of Alabama, Lehigh University, University of Texas at Dallas); co-located with ACM SIGSPATIAL
+organizer_country: [usa]
+proceedings: ACM DL
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [9]
+  conference_months: [11]
+links:
+  website: https://spatialconnect.github.io/
+notes:
+- Half-day workshop at ACM SIGSPATIAL, first held in 2025
+- Spatial computing for local communities, such as mobility, accessibility, disaster response and digital twins
+- Long papers of 8 to 10 pages, short papers of 4 pages and CIVIC statement papers of 2 pages
+- Single-blind review; accepted papers appear in the ACM Digital Library
+- ACM Open rules apply in 2026, so some papers need an article processing charge
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st edition, with ACM SIGSPATIAL 2025
+  start: 2025-11-03
+  end: 2025-11-03
+  location: Minneapolis, MN, USA
+  url: https://spatialconnect.github.io/2025/
+  deadlines:
+  - kind: submission
+    date: 2025-09-20
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2025-08-26
+  - kind: notification
+    date: 2025-09-26
+  - kind: camera_ready
+    date: 2025-10-10
+    time: "23:59"
+    tz: AoE
+- year: 2026
+  label: 2nd edition, with ACM SIGSPATIAL 2026
+  start: 2026-11-03
+  end: 2026-11-03
+  location: Riverside, CA, USA
+  url: https://spatialconnect.github.io/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-09-01
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-09-20
+  - kind: camera_ready
+    date: 2026-10-05
+    time: "23:59"
+    tz: AoE
+sources:
+- https://spatialconnect.github.io/2026/
+- https://spatialconnect.github.io/2026/organizer/
+- https://spatialconnect.github.io/2025/
+- https://sigspatial2025.sigspatial.org/
+- https://portal.core.edu.au/conf-ranks/?search=SpatialConnect&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2027 edition not announced yet

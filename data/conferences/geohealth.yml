@@ -1,0 +1,63 @@
+id: geohealth
+name: GeoHealth
+full_name: ACM SIGSPATIAL International Workshop on Geospatial Computing for Public Health
+type: workshop
+tier: minor
+areas: [data, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Workshop chairs from Emory University, George Mason University, HKUST (Guangzhou) and Texas State University, with ACM SIGSPATIAL
+organizer_country: [usa]
+proceedings: ACM DL
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [8]
+  conference_months: [11]
+links:
+  website: https://onspatial.github.io/geo-health-2026/
+notes:
+- Co-located with ACM SIGSPATIAL; first held in 2025 (Minneapolis), second in 2026 (Riverside)
+- Covers disease surveillance and forecasting, human mobility, environmental exposure and access to healthcare
+- Has its own proceedings volume in the ACM Digital Library
+- Full papers 8 to 10 pages, short papers 4 pages, single-blind review
+- At least one author must attend in person
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st edition, with ACM SIGSPATIAL 2025
+  start: 2025-11-03
+  end: 2025-11-03
+  location: Minneapolis, MN, USA
+  url: https://onspatial.github.io/geo-health-2025/
+  deadlines:
+  - kind: submission
+    date: 2025-08-22
+  - kind: notification
+    date: 2025-09-26
+  - kind: camera_ready
+    date: 2025-10-10
+- year: 2026
+  label: 2nd edition, with ACM SIGSPATIAL 2026
+  start: 2026-11-03
+  end: 2026-11-03
+  location: Riverside, CA, USA
+  url: https://onspatial.github.io/geo-health-2026/
+  deadlines:
+  - kind: submission
+    date: 2026-08-22
+  - kind: notification
+    date: 2026-09-15
+sources:
+- https://onspatial.github.io/geo-health-2026/
+- https://onspatial.github.io/geo-health-2025/
+- https://sigspatial2026.sigspatial.org/workshops.html
+- https://api.crossref.org/works/10.1145/3849731.3849824
+- https://api.crossref.org/works/10.1145/3764918.3770162
+- https://portal.core.edu.au/conf-ranks/?search=GeoHealth&by=all&source=ICORE2026
+unverified:
+- Deadline time and time zone not stated
+- A 2027 edition is not announced yet
+last_verified: 2026-12-23

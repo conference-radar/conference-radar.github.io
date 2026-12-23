@@ -1,0 +1,58 @@
+id: sti-japan
+name: STI Japan
+full_name: National Conference of the Society for Tourism Informatics
+name_local: 観光情報学会全国大会
+type: conference
+tier: domestic
+areas: [data, general]
+region: japan
+language: japanese
+frequency: annual
+organizer: Society for Tourism Informatics (観光情報学会)
+organizer_country: [japan]
+proceedings: J-STAGE
+archival: false
+fee: 10,000 JPY member, 24,000 JPY non-member for presenters (2026)
+typical:
+  deadline_months: [5, 6]
+  conference_months: [6, 7]
+links:
+  website: https://www.sti-jpn.org/
+notes:
+- Domestic conference on information technology for tourism
+- Moves around Japan (Kyoto 2025, Kitami 2026)
+- Two-page manuscripts in Japanese, 15 minute talk plus 5 minutes of questions, in person (2026)
+- Non-archival; the conference pages describe no peer review
+- Proceedings volumes are put on J-STAGE (Online ISSN 2760-1889)
+- The society also runs separate research meetings
+editions:
+- year: 2025
+  label: 21st edition
+  start: 2025-06-28
+  end: 2025-06-29
+  location: Kyoto, Japan
+  url: https://www.sti-jpn.org/event/
+- year: 2026
+  label: 22nd edition
+  start: 2026-07-11
+  end: 2026-07-12
+  location: Kitami, Hokkaido, Japan
+  url: https://tip.cs.kitami-it.ac.jp/sti2026/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-05-25
+    label: Presentation application (extended from 2026-05-18)
+  - kind: submission
+    date: 2026-06-15
+    label: Manuscript (extended from 2026-06-08)
+sources:
+- https://tip.cs.kitami-it.ac.jp/sti2026/
+- https://renewed-job-909602.framer.app/call-for-papers
+- https://www.sti-jpn.org/event/
+- https://www.sti-jpn.org/journal
+- https://www.jstage.jst.go.jp/browse/stizenkoku/-char/ja
+last_verified: 2026-12-23
+unverified:
+- 2027 edition not announced yet
+- The 2026 volume was not on J-STAGE yet when checked

@@ -1,0 +1,75 @@
+id: vocal
+name: VOCAL
+full_name: "VOCAL Optimization Conference: Advanced Algorithms"
+type: conference
+tier: minor
+areas: [general]
+region: europe
+language: english
+frequency: biennial
+organizer: Hungarian Operations Research Society with a host university (Szechenyi Istvan University in 2026)
+organizer_country: [europe]
+proceedings: VOCAL website (short paper proceedings with ISBN)
+archival: false
+rank:
+  core: Unranked
+fee: 280 EUR early, 250 EUR for students (2026)
+typical:
+  deadline_months: [3, 4]
+  conference_months: [6]
+links:
+  website: https://vocal.p-graph.org/
+notes:
+- Medium-size conference in Hungary on continuous and discrete optimization algorithms, their complexity and convergence, software and applications
+- 11th edition in 2026; held since 2004, every two years (no 2020 edition in the site's history list)
+- Talks are accepted on the basis of an abstract; a short paper of up to 6 pages is optional
+- Short papers are published as one PDF volume with an ISBN on the conference site; 9 papers in 2026
+- Special issue of the Journal of Optimization Theory and Applications after the 2026 conference (papers due 2026-11-30)
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 10th edition
+  start: 2024-06-05
+  end: 2024-06-07
+  location: Budapest, Hungary (Corvinus University of Budapest)
+  url: https://vocal.p-graph.org/vocal2024/index.html
+  deadlines:
+  - kind: abstract
+    date: 2024-04-07
+  - kind: submission
+    date: 2024-04-19
+    label: Short papers (optional)
+- year: 2026
+  label: 11th edition
+  start: 2026-06-10
+  end: 2026-06-12
+  location: Mosonmagyarovar, Hungary (Szechenyi Istvan University)
+  url: https://vocal.p-graph.org/
+  deadlines:
+  - kind: abstract
+    date: 2026-03-30
+    label: Abstracts (extended)
+  - kind: notification
+    date: 2026-03-31
+    label: Acceptance based on the abstract
+  - kind: submission
+    date: 2026-04-15
+    label: Short papers (optional)
+  - kind: camera_ready
+    date: 2026-05-15
+    label: Short paper revisions
+sources:
+- https://vocal.p-graph.org/
+- https://vocal.p-graph.org/short-paper.html
+- https://vocal.p-graph.org/publication.html
+- https://vocal.p-graph.org/committees.html
+- https://vocal.p-graph.org/registration_fees.html
+- https://vocal.p-graph.org/VOCAL2026_Short_Papers_ISBN.pdf
+- https://vocal.p-graph.org/vocal2024/index.html
+- https://portal.core.edu.au/conf-ranks/?search=VOCAL&by=all&source=ICORE2026
+unverified:
+- The site does not describe how short papers are reviewed, so the self-published proceedings are marked non-archival
+- Next edition (expected in 2028) not announced
+- Deadline time and time zone not stated
+- CCF 2026 list not checked directly
+last_verified: 2026-12-23

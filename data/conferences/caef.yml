@@ -1,0 +1,67 @@
+id: caef
+name: CAEF
+full_name: International Workshop on Computational Aspects of Energy Flexibility
+type: workshop
+tier: minor
+areas: [systems, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Tilburg University and University of Twente, with ACM e-Energy
+organizer_country: [europe]
+proceedings: ACM DL
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3, 4]
+  conference_months: [6]
+links:
+  website: https://sites.google.com/tilburguniversity.edu/caef2026
+notes:
+- Short workshop held with ACM e-Energy; first edition in Rotterdam in 2025, second in Banff in 2026
+- Covers modeling, coordination, markets, communication and security of flexible electricity demand and supply
+- Papers up to 6 pages (short position papers up to 4) in ACM double-column format including references; single-blind review
+- Small event with three talks in the 2026 program
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st edition
+  start: 2025-06-17
+  end: 2025-06-17
+  location: Rotterdam, Netherlands (ACM e-Energy 2025)
+  url: https://sites.google.com/utwente.nl/caef2025
+  deadlines:
+  - kind: submission
+    date: 2025-03-31
+    tz: AoE
+  - kind: notification
+    date: 2025-04-30
+    tz: AoE
+  - kind: camera_ready
+    date: 2025-05-07
+    tz: AoE
+- year: 2026
+  label: 2nd edition
+  start: 2026-06-22
+  end: 2026-06-22
+  location: Banff, Canada (ACM e-Energy 2026)
+  url: https://sites.google.com/tilburguniversity.edu/caef2026
+  deadlines:
+  - kind: submission
+    date: 2026-04-06
+    tz: AoE
+    label: Extended from 2026-03-29
+  - kind: notification
+    date: 2026-05-05
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-05-12
+    tz: AoE
+sources:
+- https://sites.google.com/tilburguniversity.edu/caef2026
+- https://sites.google.com/utwente.nl/caef2025
+- https://portal.core.edu.au/conf-ranks/?search=CAEF&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2027 edition not announced

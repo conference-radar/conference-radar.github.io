@@ -1,0 +1,58 @@
+id: xrag
+name: XRAG
+full_name: International Workshop on Agentic AI for Extended Reality
+type: workshop
+tier: minor
+areas: [ai, vision]
+region: worldwide
+language: english
+organizer: University of Macerata (VRAI Lab) with other Italian and Spanish universities; co-located with IEEE ISMAR
+organizer_country: [europe]
+proceedings: IEEE Xplore (ISMAR adjunct proceedings)
+archival: true
+rank:
+  core: Unranked
+acceptance_rate: 65% (2026, 13/20)
+typical:
+  deadline_months: [7]
+  conference_months: [10]
+links:
+  website: https://xrag-workshop.github.io/
+notes:
+- Half-day workshop at ISMAR on AI agents in augmented, mixed and virtual reality; first edition in 2026
+- Accepted papers go into the ISMAR adjunct proceedings and IEEE Xplore
+- Full papers up to 6 pages, short papers up to 4, position and demo papers of 2 to 4, all including references
+- Double-blind, at least two reviews per paper, IEEE VGTC format
+- At least one author must present on site
+- Selected best papers are invited to submit an extended version to the Springer journal Virtual Reality
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st, with IEEE ISMAR 2026
+  start: 2026-10-06
+  end: 2026-10-06
+  location: Bari, Italy
+  url: https://xrag-workshop.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-07-10
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-07-17
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-07-31
+    time: "23:59"
+    tz: AoE
+sources:
+- https://xrag-workshop.github.io/
+- https://xrag-workshop.github.io/data.json
+- https://easychair.org/cfp/XRAG26
+- https://www.ieeeismar.net/2026/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=XRAG&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The EasyChair call still shows the earlier dates 2026-07-03 and 2026-07-05; the workshop site gives 2026-07-10
+- No second edition announced yet, so the frequency is not known

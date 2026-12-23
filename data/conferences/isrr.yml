@@ -1,0 +1,55 @@
+id: isrr
+name: ISRR
+full_name: International Symposium of Robotics Research
+type: conference
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: biennial
+organizer: International Foundation of Robotics Research (IFRR)
+organizer_country: [international]
+proceedings: Springer Proceedings in Advanced Robotics (SPAR)
+archival: true
+rank:
+  core: C
+fee: 1100 USD early, 1400 USD regular, single rate for all attendees (2026)
+typical:
+  deadline_months: [5]
+  conference_months: [11]
+links:
+  website: http://ifrr.org/isrr
+  dblp: https://dblp.org/db/conf/isrr/
+notes:
+- Flagship symposium of the International Foundation of Robotics Research (IFRR), running since 1983
+- Small single-track meeting with about 40 papers and long discussions; attendance is limited, with priority for authors and invited participants
+- Papers up to 16 pages in Springer format, single-blind review through PaperCept
+- Proceedings are published as a book in the Springer SPAR series
+- Usually every two years, with a three-year gap between 2019 and 2022
+- "Recent places: Hanoi (2019), Geneva (2022), Long Beach (2024), Malacca (2026)"
+- Ranked C in ICORE2026
+editions:
+- year: 2026
+  start: 2026-11-16
+  end: 2026-11-20
+  location: Malacca, Malaysia
+  url: https://isrr2026.su.domains/
+  deadlines:
+  - kind: submission
+    date: 2026-05-31
+    label: Extended from 2026-05-15
+  - kind: notification
+    date: 2026-08-01
+  - kind: camera_ready
+    date: 2026-09-15
+    label: Revised version
+sources:
+- https://isrr2026.su.domains/
+- https://isrr2026.su.domains/paper-submission/
+- https://isrr2026.su.domains/registration/
+- http://ifrr.org/isrr
+- https://portal.core.edu.au/conf-ranks/?search=ISRR&by=all&source=ICORE2026
+unverified:
+- Next edition (expected 2028) not announced yet
+- Deadline time zone is not stated
+last_verified: 2026-12-23

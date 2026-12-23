@@ -1,0 +1,81 @@
+id: jsces
+name: JSCES Conference
+full_name: Conference on Computational Engineering and Science (JSCES)
+name_local: 計算工学講演会
+type: conference
+tier: domestic
+areas: [general, systems]
+region: japan
+language: japanese
+frequency: annual
+organizer: Japan Society for Computational Engineering and Science (JSCES, 日本計算工学会)
+organizer_country: [japan]
+proceedings: JSCES conference proceedings (計算工学講演会論文集, online on Confit)
+archival: false
+rank:
+  core: Unranked
+fee: 12,000 JPY member, 3,000 JPY student member (2027); speakers must be members of JSCES or a cooperating society
+typical:
+  deadline_months: [1]
+  conference_months: [6]
+links:
+  website: https://www.jsces.org/koenkai/32/
+notes:
+- National conference on computational engineering and simulation, held every year around June
+- Topics include numerical methods, structural and fluid analysis, optimization, parallel computing and HPC, machine learning and visualization
+- Apply with an outline by January, then submit a paper of 2 to 6 pages in April; Japanese or English
+- Talks are chosen in organized sessions or general sessions; industrial case studies are welcome
+- Non-members can apply if they join the society by the day of the conference
+- Participants can download the papers at the conference; the 31st conference site says the PDFs become open access about half a year later, as for the 30th
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 31st conference
+  start: 2026-06-03
+  end: 2026-06-05
+  location: WINC AICHI, Nagoya, Japan
+  url: https://www.jsces.org/koenkai/31/
+  deadlines:
+  - kind: abstract
+    date: 2026-01-30
+    time: "23:59"
+    tz: JST
+    label: Talk application (extended from 2026-01-16)
+  - kind: submission
+    date: 2026-04-03
+    time: "23:59"
+    tz: JST
+    label: Paper (2 to 6 pages)
+- year: 2027
+  label: 32nd conference
+  start: 2027-06-07
+  end: 2027-06-09
+  location: Sonic City, Saitama, Japan
+  url: https://www.jsces.org/koenkai/32/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2027-01-20
+    time: "23:59"
+    tz: JST
+    label: Talk application
+  - kind: submission
+    date: 2027-04-07
+    time: "23:59"
+    tz: JST
+    label: Paper (2 to 6 pages)
+sources:
+- https://www.jsces.org/koenkai/32/
+- https://www.jsces.org/koenkai/32/submission/
+- https://www.jsces.org/koenkai/32/files/templates/jscesconf2027_eng.pdf
+- https://www.jsces.org/koenkai/32/guide/
+- https://www.jsces.org/koenkai/32/attendees/
+- https://www.jsces.org/koenkai/32/papers/
+- https://www.jsces.org/koenkai/32/past_conferences/
+- https://www.jsces.org/koenkai/31/
+- https://www.jsces.org/koenkai/31/submission/
+- https://portal.core.edu.au/conf-ranks/?search=JSCES&by=all&source=ICORE2026
+unverified:
+- Acceptance notice is announced only as late February 2027
+- The open access plan is stated on the 2026 site; the 2027 site does not mention it yet
+last_verified: 2026-12-23

@@ -1,0 +1,70 @@
+id: isace
+name: ISACE
+full_name: International Sports Analytics Conference and Exhibition
+type: conference
+tier: minor
+areas: [ai, data, vision]
+region: worldwide
+language: english
+frequency: annual
+organizer: Organizing committee led from the National University of Singapore and Griffith University
+organizer_country: [singapore, australia]
+proceedings: Springer LNCS
+archival: true
+rank:
+  core: Unranked
+acceptance_rate: 41% (2026, 30/74 including 2 short papers)
+fee: USD 500 student, USD 600 regular early (2027, provisional)
+typical:
+  deadline_months: [2, 6]
+  conference_months: [6, 7, 9, 11]
+links:
+  website: https://formal-analysis.com/isace/2027/
+notes:
+- AI, computer vision, statistics and data analytics for sport, with a demo track and a graduate student symposium
+- Regular papers up to 15 pages and practical experience papers up to 6 pages, excluding references and appendices
+- Timed close to a major sporting event in the host city (Paris 2024, Shanghai 2025, Vancouver 2026, Shenzhen 2027)
+- Selected papers are invited to a special issue of the Springer Nature Computer Science journal
+- Started after a 2023 workshop in Singapore; first full edition in 2024
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 3rd edition
+  start: 2026-06-01
+  end: 2026-06-02
+  location: Vancouver, Canada
+  url: https://formal-analysis.com/isace/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-02-15
+    tz: AoE
+    label: Extended from 2026-02-01
+  - kind: notification
+    date: 2026-03-15
+  - kind: camera_ready
+    date: 2026-03-31
+    tz: AoE
+- year: 2027
+  label: 4th edition
+  start: 2027-11-08
+  end: 2027-11-09
+  location: Shenzhen, China
+  url: https://formal-analysis.com/isace/2027/
+  status: tentative
+  deadlines:
+  - kind: submission
+    date: 2027-06-08
+    tz: AoE
+  - kind: notification
+    date: 2027-07-23
+  - kind: camera_ready
+    date: 2027-08-08
+    tz: AoE
+sources:
+- https://formal-analysis.com/isace/2027/
+- https://formal-analysis.com/isace/2026/
+- https://link.springer.com/book/10.1007/978-3-032-27272-0
+- https://portal.core.edu.au/conf-ranks/?search=ISACE&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- All ISACE 2027 dates and deadlines are announced as proposed or provisional

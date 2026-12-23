@@ -1,0 +1,60 @@
+id: sipda
+name: SIPDA
+full_name: International Symposium on Lightning Protection
+type: conference
+tier: minor
+areas: [communications]
+region: worldwide
+language: english
+frequency: biennial
+organizer: Institute of Energy and Environment, University of Sao Paulo (IEE/USP)
+organizer_country: [other]
+proceedings: Symposium proceedings (the 2025 papers are published by IEEE)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [9]
+links:
+  website: https://sipda.com.br/
+notes:
+- Covers lightning physics, detection and location, lightning protection of power systems, grounding, electromagnetic compatibility and protection of electronic equipment
+- First held in 1988 in Sao Paulo; every two years
+- Full papers are reviewed by two referees, with a third if they disagree
+- Accepted papers must be presented by an author to be published in the symposium proceedings
+- In Brazil until 2019; then held jointly with ICLP in 2021 (online, Colombo) and with the CIGRE ICLPS in 2023 (Suzhou), and in Thessaloniki in 2025
+- Not the ICLP (International Conference on Lightning Protection), which is a separate series
+- The 2025 papers have IEEE DOIs
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: XVIII SIPDA
+  start: 2025-09-21
+  end: 2025-09-26
+  location: Thessaloniki, Greece
+- year: 2027
+  label: XIX SIPDA
+  start: 2027-09-19
+  end: 2027-09-24
+  location: Sao Paulo, Brazil
+  url: https://sipda.com.br/
+  deadlines:
+  - kind: submission
+    date: 2027-03-31
+    label: Full papers
+  - kind: notification
+    date: 2027-06-30
+  - kind: camera_ready
+    date: 2027-07-15
+sources:
+- https://sipda.com.br/
+- https://sipda.com.br/?q=important-dates
+- https://sipda.com.br/?q=about-sipda
+- https://sipda.com.br/?q=symposium-organization
+- https://doi.org/10.1109/sipda68639.2025.11296728
+- https://portal.core.edu.au/conf-ranks/?search=SIPDA&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 site mentions only the symposium proceedings; whether IEEE will publish the 2027 papers is not stated
+- Deadline time and time zone not stated

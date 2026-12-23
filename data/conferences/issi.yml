@@ -1,0 +1,69 @@
+id: issi
+name: ISSI
+full_name: International Conference on Scientometrics and Informetrics
+type: conference
+tier: minor
+areas: [data]
+region: worldwide
+language: english
+frequency: biennial
+organizer: International Society for Scientometrics and Informetrics (ISSI) with a host university; National Taiwan University in 2027
+organizer_country: [international]
+proceedings: ISSI Conference Proceedings (published by the society)
+archival: true
+indexing: [Web of Science, Scopus, EI]
+rank:
+  core: Unranked
+fee: 400 EUR early member, 500 EUR early non-member, 200 EUR early student (2027)
+typical:
+  deadline_months: [1]
+  conference_months: [6, 7]
+links:
+  website: https://www.issi-society.org/conferences/
+notes:
+- Main conference of the scientometrics society, held every two years since 1987
+- Topics include bibliometrics, science mapping, citation and altmetric data, AI for the science of science, and research evaluation
+- Accepts full papers, research-in-progress papers, posters, a doctoral forum, workshops and tutorials
+- The 2027 organizers say the proceedings will be indexed in Web of Science, Scopus and EI Compendex
+- "Recent places: Leuven (2021), Bloomington (2023), Yerevan (2025), Taipei (2027)"
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 20th edition
+  start: 2025-06-23
+  end: 2025-06-27
+  location: Yerevan, Armenia
+  url: https://www.issi-society.org/conferences/
+- year: 2027
+  label: 21st edition
+  start: 2027-06-28
+  end: 2027-07-02
+  location: Taipei, Taiwan (National Taiwan University)
+  url: https://issi2027.ntu.edu.tw/
+  deadlines:
+  - kind: submission
+    date: 2027-01-15
+    label: Full papers, research-in-progress papers and doctoral forum
+  - kind: submission
+    date: 2027-03-25
+    label: Posters
+  - kind: notification
+    date: 2027-03-15
+    label: Full papers, research-in-progress papers and doctoral forum
+  - kind: notification
+    date: 2027-04-20
+    label: Posters
+  - kind: camera_ready
+    date: 2027-04-30
+sources:
+- https://issi2027.ntu.edu.tw/
+- https://issi2027.ntu.edu.tw/proceedings
+- https://issi2027.ntu.edu.tw/submission-guidelines
+- https://issi2027.ntu.edu.tw/registration
+- https://www.issi-society.org/conferences/
+- https://www.issi-society.org/publications/issi-conference-proceedings/
+- https://portal.core.edu.au/conf-ranks/?search=Scientometrics&by=all&source=ICORE2026
+unverified:
+- Deadline time zone is not stated
+- 2025 submission deadline was not checked
+last_verified: 2026-12-23

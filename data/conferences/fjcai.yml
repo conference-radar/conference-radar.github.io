@@ -1,0 +1,73 @@
+id: fjcai
+name: FJCAI
+full_name: FISU Joint Conference on Artificial Intelligence
+name_local: Hội thảo khoa học Quốc gia về Trí tuệ nhân tạo
+type: conference
+tier: domestic
+areas: [ai, nlp, vision]
+region: southeast-asia
+language: mixed
+frequency: annual
+organizer: FISU Vietnam (Vietnam Association of Faculties-Institutes-Schools-Universities of ICT) with a host university each year
+organizer_country: [vietnam]
+proceedings: Proceedings with ISBN (Science and Technics Publishing House, planned for 2027)
+archival: true
+rank:
+  core: Unranked
+fee: 2,000,000 VND for presenting authors, 1,000,000 VND for students (2027)
+typical:
+  deadline_months: [12]
+  conference_months: [3, 4]
+links:
+  website: https://fjcai.org.vn/
+notes:
+- National Vietnamese AI conference, described by the organizers as an annual nationwide forum
+- Hosted by Can Tho University in 2026 and by VKU (University of Danang) in 2027
+- Papers of 6 to 8 pages in IEEE format, blind review by at least two experts
+- For 2027 papers must be written in English; talks can be in English or Vietnamese
+- The 2026 program had close to 200 papers according to VKU, and the proceedings were issued as an ebook
+- Selected papers are invited to Vietnamese journals such as the Journal of Computer Science and Cybernetics
+- Different from the Vietnamese IT conferences FAIR and VNICT
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-03-27
+  end: 2026-03-28
+  location: Can Tho, Vietnam (Can Tho University)
+  url: https://fjcai.ctu.edu.vn/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-12-30
+    label: Extended from 2025-12-01 and 2025-12-15
+  - kind: notification
+    date: 2026-01-30
+  - kind: camera_ready
+    date: 2026-02-15
+- year: 2027
+  start: 2027-04-08
+  end: 2027-04-09
+  location: Da Nang, Vietnam (VKU, University of Danang)
+  url: https://fjcai.org.vn/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-12-15
+    label: Extended from 2026-11-15
+  - kind: notification
+    date: 2027-01-15
+  - kind: camera_ready
+    date: 2027-02-01
+sources:
+- https://fjcai.org.vn/
+- https://fjcai.org.vn/submission/index.html
+- https://fjcai.org.vn/notifications/thong-bao-so-4/index.html
+- https://fjcai.org.vn/notifications/ky-yeu-tap-chi/index.html
+- https://fjcai.ctu.edu.vn/
+- https://fjcai.ctu.edu.vn/resources/cfp2.0.pdf
+- https://vku.udn.vn/?p=35158
+- https://portal.core.edu.au/conf-ranks/?search=FJCAI&by=all&source=ICORE2026
+unverified:
+- Deadline time and time zone not stated
+- Publisher of the 2026 proceedings ebook not confirmed (the call planned the Science and Technics Publishing House)
+last_verified: 2026-12-23

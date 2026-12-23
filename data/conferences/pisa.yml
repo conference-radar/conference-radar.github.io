@@ -1,0 +1,50 @@
+id: pisa
+name: IEEE PISA
+full_name: "IEEE Workshop on Physical Intelligence: Systems and Applications"
+type: workshop
+tier: minor
+areas: [ai, systems]
+region: north-america
+language: english
+organizer: Wayne State University (program chair), with a steering committee from University of Delaware, Arm and others; at IEEE MOST
+organizer_country: [usa]
+proceedings: IEEE Xplore (IEEE MOST proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [4]
+links:
+  website: https://ieee-physical-intelligence.org/PISA2027/
+notes:
+- "Second edition in 2027, a workshop of IEEE MOST (IEEE International Conference on Mobility: Operations, Services, and Technologies)"
+- Covers embodied AI, robotics, multimodal perception, vision-language-action models, hardware for edge systems and safe autonomy
+- Up to 6 pages without references, two columns, submitted through HotCRP
+- Accepted papers appear in the IEEE MOST 2027 proceedings; IEEE MOST says accepted and presented workshop papers are submitted to IEEE Xplore
+- At least one author of each accepted paper must register
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: 2nd edition
+  start: 2027-04-04
+  end: 2027-04-04
+  location: Pomona, California, USA (IEEE MOST 2027)
+  url: https://ieee-physical-intelligence.org/PISA2027/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-15
+  - kind: notification
+    date: 2027-02-15
+  - kind: camera_ready
+    date: 2027-03-15
+sources:
+- https://ieee-physical-intelligence.org/PISA2027/
+- https://www.ieeemobility.org/workshop.html
+- https://portal.core.edu.au/conf-ranks/?search=PISA&by=all&source=ICORE2026
+unverified:
+- The IEEE MOST workshop page gives general dates of 2027-01-25 for papers and 2027-02-25 for camera-ready; the workshop's own page says 2027-01-15 and 2027-03-15
+- Deadline time zone is not stated
+- No page for the first edition was found
+last_verified: 2026-12-23

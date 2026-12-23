@@ -1,0 +1,56 @@
+id: quantopt
+name: QuantOpt
+full_name: Quantum Optimization Workshop
+type: workshop
+tier: minor
+areas: [ai, general]
+region: worldwide
+language: english
+frequency: annual
+organizer: University of Exeter, D-Wave, University of Malaga, Tel-Hai College, Amherst College, Fujitsu and Inria; co-located with GECCO
+organizer_country: [europe, usa, japan, other]
+proceedings: ACM DL (GECCO Companion Volume)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4]
+  conference_months: [7]
+links:
+  website: https://gecco-2026.sigevo.org/Workshop?itemId=8254
+notes:
+- GECCO workshop on solving optimization problems with quantum annealers, gate computers and quantum-inspired methods
+- In the GECCO workshop lists every year from 2022 to 2026; the lists of 2022 to 2024 use the acronym QuantOpt
+- Topics include QUBO formulations, QAOA, Grover search, and quantum circuit optimization
+- Full papers up to 8 pages plus references; extended abstracts up to 4 pages have no ACM open access charge
+- Held on Tuesday 2026-07-14, 09:00 to 13:00, according to the GECCO 2026 short program (GECCO itself ran 2026-07-13 to 17)
+- Accepted papers appear in the GECCO Companion Proceedings
+- Not listed in ICORE2026 (the host GECCO is ranked A)
+editions:
+- year: 2026
+  label: With GECCO 2026
+  start: 2026-07-14
+  end: 2026-07-14
+  location: San José, Costa Rica
+  url: https://gecco-2026.sigevo.org/Workshop?itemId=8254
+  deadlines:
+  - kind: submission
+    date: 2026-04-03
+    label: Extended from 2026-03-27
+  - kind: notification
+    date: 2026-04-26
+  - kind: camera_ready
+    date: 2026-05-05
+sources:
+- https://gecco-2026.sigevo.org/Workshop?itemId=8254
+- https://gecco-2026.sigevo.org/Workshops
+- https://gecco-2026.sigevo.org/Program
+- https://gecco-2026.sigevo.org/Call+for+Workshop+Papers
+- https://gecco-2025.sigevo.org/Workshops.html
+- https://gecco-2024.sigevo.org/Workshops.html
+- https://gecco-2023.sigevo.org/Workshops.html
+- https://gecco-2022.sigevo.org/Workshops.html
+- https://portal.core.edu.au/conf-ranks/?search=QuantOpt&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The GECCO 2027 workshop list was not published yet, so a 2027 edition is not confirmed

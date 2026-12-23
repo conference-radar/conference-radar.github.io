@@ -1,0 +1,69 @@
+id: wadl
+name: WADL
+full_name: Web Archiving and Digital Libraries Workshop
+type: workshop
+tier: minor
+areas: [data]
+region: north-america
+language: english
+frequency: irregular
+organizer: Organizers from Drexel University and the University of Alberta; usually co-located with JCDL
+organizer_country: [usa, canada]
+proceedings: Workshop website and an open institutional repository
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7, 9]
+  conference_months: [9, 10]
+links:
+  website: https://wadlworkshop.github.io/2026/
+notes:
+- Workshop on collecting, preserving, analyzing and giving access to archived web content
+- Held since 2013, mostly with JCDL; online in 2020 and 2022, with ACM Hypertext in 2025; the site's history lists no 2021 or 2024 edition
+- Short and position papers of 2 to 4 pages plus references; posters and demos up to 2 pages
+- Reviewed by the program committee; hybrid, so remote presentation is possible
+- Informal proceedings (website, with a planned deposit in an open repository) that do not prevent a later archival publication of extended work
+- The 2025 papers are in the University of Alberta repository, with an invitation to extend them for the International Journal on Digital Libraries
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: With ACM Hypertext 2025
+  start: 2025-09-15
+  end: 2025-09-15
+  location: Chicago, Illinois, USA (hybrid)
+  url: https://wadlworkshop.github.io/2025/
+  deadlines:
+  - kind: submission
+    date: 2025-07-14
+    label: Extended from 2025-07-06
+  - kind: notification
+    date: 2025-08-03
+- year: 2026
+  label: With JCDL 2026
+  start: 2026-10-13
+  end: 2026-10-13
+  location: Dallas, Texas, USA (hybrid)
+  url: https://wadlworkshop.github.io/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-09-23
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2026-09-16
+  - kind: notification
+    date: 2026-10-08
+    label: Moved from 2026-10-01
+sources:
+- https://wadlworkshop.github.io/2026/
+- https://wadlworkshop.github.io/2026/content/0-cfp/
+- https://wadlworkshop.github.io/2026/content/1-organizers/
+- https://wadlworkshop.github.io/2026/content/2-history/
+- https://wadlworkshop.github.io/2025/
+- https://wadlworkshop.github.io/2025/content/0-cfp/
+- https://wadlworkshop.github.io/2025/content/3-acceptedpapers/
+- https://portal.core.edu.au/conf-ranks/?search=WADL&by=all&source=ICORE2026
+unverified:
+- Next edition not announced
+- CCF 2026 list not checked directly
+last_verified: 2026-12-23

@@ -1,0 +1,66 @@
+id: icr
+name: ICR
+full_name: International Conference on Interactive Collaborative Robotics
+type: conference
+tier: minor
+areas: [ai, systems]
+region: worldwide
+language: english
+frequency: annual
+organizer: St. Petersburg Federal Research Center of the Russian Academy of Sciences (SPC RAS) with a host institution
+organizer_country: [other]
+proceedings: Springer LNAI
+archival: true
+indexing: [Scopus]
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5, 6, 7]
+  conference_months: [8, 10, 11]
+links:
+  website: https://icr.nw.ru/
+notes:
+- Robotics conference run by SPC RAS in Russia, started in 2016 as a satellite of SPECOM
+- Covers collaborative, assistive, medical, educational and service robots, autonomous vehicles and robot control
+- Proceedings of every edition are in Springer LNCS/LNAI
+- "Recent places: Fuzhou (2022), Baku (2023), Mexico City (2024), Hanoi (2025), Vladivostok (2026), Hangzhou (2027)"
+- Hybrid; papers of 12 to 15 pages in English, at most two per author
+- Deadlines are often extended (2024, 2025 and 2026)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-08-17
+  end: 2026-08-20
+  location: Vladivostok, Russia (hybrid)
+  url: https://icr.nw.ru/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-07-01
+    label: Full papers (extended, earlier deadline 2026-04-20)
+- year: 2027
+  start: 2027-10-25
+  end: 2027-10-29
+  location: Hangzhou, China (hybrid)
+  url: https://icr.nw.ru/2027/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-05-01
+    label: Full papers
+  - kind: notification
+    date: 2027-06-15
+  - kind: camera_ready
+    date: 2027-06-30
+sources:
+- https://icr.nw.ru/2027/
+- https://icr.nw.ru/2027/participants/
+- https://icr.nw.ru/2026/
+- https://ia.spcras.ru/index.php/icr2026
+- https://icr.nw.ru/2025/
+- https://icr.nw.ru/2024/
+- https://icr.nw.ru/2023/
+- https://icr.nw.ru/2022/
+- https://portal.core.edu.au/conf-ranks/?search=ICR&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadline time zone not stated

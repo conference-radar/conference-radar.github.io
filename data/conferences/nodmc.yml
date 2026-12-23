@@ -1,0 +1,71 @@
+id: nodmc
+name: NoDMC
+full_name: Workshop on Novel Data Management Ideas on Heterogeneous Hardware Architectures
+type: workshop
+tier: minor
+areas: [data, systems]
+region: europe
+language: english
+frequency: biennial
+organizer: GI working group Data Management on Modern Hardware (DZHW, TU Dresden, TU Dortmund and Huawei Research), at BTW
+organizer_country: [europe]
+proceedings: GI Lecture Notes in Informatics (LNI), BTW proceedings
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [12, 1]
+  conference_months: [3]
+links:
+  website: https://sites.google.com/view/nodmcbtw2027
+notes:
+- One-day workshop of BTW, the German database conference held every two years; earlier editions in 2019, 2023 and 2025
+- Covers data processing on GPUs, processing-in-memory, high-bandwidth and non-volatile memory, and other heterogeneous hardware
+- Takes tutorials (4 to 8 pages), lightning talks (6 to 10 pages) and posters (2 to 4 pages) in LNI style, without references
+- Each submission is reviewed by at least three program committee members
+- Tutorials may build on already published material if they add something new
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 3rd edition
+  start: 2025-03-04
+  end: 2025-03-04
+  location: Bamberg, Germany (BTW 2025)
+  url: https://sites.google.com/view/nodmcbtw2025
+  deadlines:
+  - kind: submission
+    date: 2024-12-15
+    time: "23:59"
+    tz: CEST
+    label: Extended from 2024-11-29
+  - kind: notification
+    date: 2025-01-10
+  - kind: camera_ready
+    date: 2025-02-14
+    time: "23:59"
+    tz: CEST
+- year: 2027
+  label: 4th edition
+  start: 2027-03-15
+  end: 2027-03-16
+  location: Munich, Germany (BTW 2027)
+  url: https://sites.google.com/view/nodmcbtw2027
+  deadlines:
+  - kind: submission
+    date: 2027-01-15
+    time: "23:59"
+    tz: CEST
+    label: Extended from 2026-12-11
+  - kind: notification
+    date: 2027-02-12
+sources:
+- https://sites.google.com/view/nodmcbtw2027
+- https://sites.google.com/view/nodmcbtw2025
+- https://btw2027.gi.de/calls/workshops
+- https://btw2025.gi.de/program
+- https://portal.core.edu.au/conf-ranks/?search=NoDMC&by=all&source=ICORE2026
+unverified:
+- The 2027 dates are the two BTW workshop days; the exact day of NoDMC is not given
+- The page writes CEST for a January deadline, when Germany uses CET; CEST is kept as stated
+- The 2027 camera-ready date is not announced yet
+last_verified: 2026-12-23

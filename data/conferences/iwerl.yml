@@ -1,0 +1,57 @@
+id: iwerl
+name: IWERL
+full_name: International Workshop on Evolutionary Rule-based Machine Learning
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Workshop organizers led from the University of Augsburg; co-located with GECCO
+organizer_country: [europe, japan]
+proceedings: ACM DL (GECCO Companion)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3, 4]
+  conference_months: [7]
+links:
+  website: https://iwlcs.organic-computing.de
+notes:
+- Formerly the International Workshop on Learning Classifier Systems (IWLCS); the series started in 1992
+- Held yearly since 1999, at GECCO every year since 2003; the 2026 workshop is the 29th edition
+- On learning classifier systems, fuzzy rule-based systems and other evolutionary methods for interpretable rule learning
+- Full papers up to 8 pages excluding references, short papers up to 4 pages including references; submissions are anonymized
+- An ACM open access charge may apply to full papers; short papers are exempt
+- Online participation is possible
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 29th edition, with GECCO 2026
+  start: 2026-07-14
+  end: 2026-07-14
+  location: San José, Costa Rica
+  url: https://iwlcs.organic-computing.de
+  deadlines:
+  - kind: submission
+    date: 2026-04-03
+    label: Extended from 2026-03-27
+  - kind: notification
+    date: 2026-04-26
+  - kind: camera_ready
+    date: 2026-05-05
+sources:
+- https://iwlcs.organic-computing.de
+- https://iwlcs.organic-computing.de/history
+- https://iwlcs.organic-computing.de/2025-edition
+- https://gecco-2026.sigevo.org/Workshop?itemId=8289
+- https://gecco-2026.sigevo.org/Call+for+Workshop+Papers
+- https://gecco-2026.sigevo.org/Program
+- https://portal.core.edu.au/conf-ranks/?search=IWERL&by=all&source=ICORE2026
+- https://portal.core.edu.au/conf-ranks/?search=IWLCS&by=all&source=ICORE2026
+unverified:
+- The notification date is from the GECCO page; the workshop page says 24 April 2026
+- A 2027 edition is not announced on the workshop site yet
+- Deadline time and time zone not stated
+last_verified: 2026-12-23

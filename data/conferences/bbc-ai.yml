@@ -1,0 +1,74 @@
+id: bbc-ai
+name: BBC-AI
+full_name: Workshop on Bioinformatics, Biomedical Computing, Artificial Intelligence and Network Science
+type: workshop
+tier: minor
+areas: [ai, data]
+region: europe
+language: english
+frequency: annual
+organizer: University Magna Graecia of Catanzaro; co-located with ICCS
+organizer_country: [europe]
+proceedings: Springer LNCS (ICCS workshops volumes)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2]
+  conference_months: [6, 7]
+links:
+  website: https://sites.google.com/unicz.it/bbc-ai/program
+notes:
+- Thematic workshop of ICCS on bioinformatics, biomedical computing, AI and complex network analysis
+- "ICCS 2026 had two separate workshops led from the same university: BBC (Biomedical and Bioinformatics Challenges for Computer Science, 19th edition) and AI4NetBio (Artificial Intelligence for Network Analysis in Biology and Beyond)"
+- ICCS 2027 lists the single workshop BBC-AI, which covers the topics of both
+- Full papers of 12 to 15 pages or short papers of 6 to 8 pages through the ICCS EasyChair site; single-blind review
+- An abstract only option is presented but not published in LNCS
+- Best papers are invited to a special issue of the Journal of Computational Science
+- Not listed in ICORE2026 (ICCS itself is a Multiconference there)
+editions:
+- year: 2026
+  label: BBC (19th edition) and AI4NetBio, with ICCS 2026
+  start: 2026-06-29
+  end: 2026-07-01
+  location: Hamburg, Germany
+  url: https://sites.google.com/view/bbc-2026
+  deadlines:
+  - kind: submission
+    date: 2026-02-20
+    tz: AoE
+    label: Extended deadline
+  - kind: notification
+    date: 2026-03-23
+  - kind: camera_ready
+    date: 2026-04-10
+- year: 2027
+  label: BBC-AI, with ICCS 2027
+  start: 2027-07-12
+  end: 2027-07-14
+  location: Krakow, Poland
+  url: https://www.iccs-meeting.org/iccs2027/workshops/
+  deadlines:
+  - kind: submission
+    date: 2027-02-05
+    tz: AoE
+  - kind: notification
+    date: 2027-04-05
+  - kind: camera_ready
+    date: 2027-04-23
+sources:
+- https://www.iccs-meeting.org/iccs2027/workshops/
+- https://www.iccs-meeting.org/iccs2027/important-dates/
+- https://www.iccs-meeting.org/iccs2027/call-for-papers/
+- https://sites.google.com/unicz.it/bbc-ai/program
+- https://sites.google.com/view/bbc-2026
+- https://sites.google.com/unicz.it/aixna/
+- https://sites.google.com/unicz.it/aixna/important-dates
+- https://www.iccs-meeting.org/iccs2026/workshops/
+- https://www.iccs-meeting.org/iccs2026/important-dates/
+- https://portal.core.edu.au/conf-ranks/?search=BBC-AI&by=all&source=ICORE2026
+unverified:
+- The BBC-AI site still showed the ICCS 2026 text of AI4NetBio on 2026-12-23; the 2027 dates are the general ICCS 2027 dates
+- No official page says in words that BBC and AI4NetBio were merged
+- Workshop day within ICCS not stated; the dates are those of the whole conference
+last_verified: 2026-12-23

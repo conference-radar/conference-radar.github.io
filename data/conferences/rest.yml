@@ -1,0 +1,57 @@
+id: rest
+name: REST
+full_name: International Conference on Renewable Energies and Smart Technologies
+type: conference
+tier: minor
+areas: [general, systems]
+region: europe
+language: english
+frequency: biennial
+organizer: Qendra SUSALB (owner of the conference series) with the Polytechnic University of Tirana
+organizer_country: [europe]
+proceedings: IEEE Xplore (full papers), Book of Abstracts (abstracts)
+archival: true
+rank:
+  core: Unranked
+fee: 380 EUR (2026, early bird author, standard ticket), 300 EUR for student authors
+typical:
+  deadline_months: [5, 6]
+  conference_months: [9]
+links:
+  website: https://ic-rest.com/
+notes:
+- Series run from Albania; earlier editions in 2022 and 2024, 3rd edition in 2026
+- On renewable energy, smart grids, energy storage, and AI, IoT and cybersecurity for energy systems
+- Authors submit a full paper of up to 5 pages or an abstract of up to 400 words; both are reviewed
+- Only full papers go to IEEE Xplore; abstract-only submissions appear in the Book of Abstracts
+- The 2022 and 2024 proceedings are in IEEE Xplore
+- In person; a recorded video is allowed when travel is impossible
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 3rd edition
+  start: 2026-09-02
+  end: 2026-09-04
+  location: Tirana, Albania (Polytechnic University of Tirana)
+  url: https://ic-rest.com/
+  deadlines:
+  - kind: submission
+    date: 2026-06-15
+    label: Full papers and abstracts (extended from 2026-05-31)
+  - kind: notification
+    date: 2026-07-20
+sources:
+- https://ic-rest.com/
+- https://ic-rest.com/important-dates/
+- https://ic-rest.com/author-guidelines/
+- https://ic-rest.com/registration/
+- https://ic-rest.com/venue-location/
+- https://ic-rest.com/organizing-committee-2/
+- https://ic-rest.com/faq/
+- https://portal.core.edu.au/conf-ranks/?search=REST&by=all&source=ICORE2026
+unverified:
+- The site lists the camera-ready date as 2026-06-30, before the last notification date, so it is left out
+- The 2026 volume was not checked in IEEE Xplore
+- Deadline time and time zone not stated
+- CCF 2026 list not checked directly
+last_verified: 2026-12-23

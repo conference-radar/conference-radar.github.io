@@ -1,0 +1,52 @@
+id: iotbdh
+name: IoTBDH
+full_name: International Workshop on Internet of Things of Big Data for Healthcare
+type: workshop
+tier: minor
+areas: [data, ai, networking]
+region: worldwide
+language: english
+organizer: Xi'an Jiaotong-Liverpool University and University of Sheffield (workshop chairs), at IEEE BIBM
+organizer_country: [china, europe]
+proceedings: IEEE Xplore (IEEE BIBM proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [9]
+  conference_months: [12]
+links:
+  website: https://iotbdh.com/
+notes:
+- Workshop at IEEE BIBM on sensors, IoT systems, cloud, data mining, robotics and security for healthcare; 8th edition in 2026
+- IEEE BIBM includes all accepted workshop papers in the main conference proceedings
+- The site announced a hybrid format; the BIBM program lists the 2026 workshop as online with 9 papers
+- Not the conferences IoTBDS (Internet of Things, Big Data and Security) or BDIOT
+- The host conference IEEE BIBM is CCF B; the workshop itself is not listed in ICORE2026
+editions:
+- year: 2026
+  label: 8th edition
+  start: 2026-12-04
+  end: 2026-12-04
+  location: Online (IEEE BIBM 2026, Dallas, USA)
+  url: https://iotbdh.com/
+  deadlines:
+  - kind: submission
+    date: 2026-09-27
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-10-18
+  - kind: camera_ready
+    date: 2026-11-08
+    time: "23:59"
+    tz: AoE
+sources:
+- https://iotbdh.com/
+- https://www3.cs.stonybrook.edu/~bibm2026/CallforWorkshopProposals.html
+- https://www3.cs.stonybrook.edu/~bibm2026/BIBM2026_Workshop_Program_At_A_Glance.html
+- https://portal.core.edu.au/conf-ranks/?search=IoTBDH&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Whether a workshop is planned at IEEE BIBM 2027
+- Hosts and dates of the earlier editions not checked

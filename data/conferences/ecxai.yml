@@ -1,0 +1,68 @@
+id: ecxai
+name: ECXAI
+full_name: Workshop on Evolutionary Computing and Explainable AI
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Researchers from Newcastle, Stirling, Robert Gordon, Parma and Trento universities, with GECCO (ACM SIGEVO)
+organizer_country: [europe]
+proceedings: ACM DL (GECCO Companion)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3, 4]
+  conference_months: [7]
+links:
+  website: https://ecxai.github.io/ecxai/
+notes:
+- Held at GECCO every year since 2022; about how explainable AI can help evolutionary computation and the other way round
+- GECCO edition papers are published in the GECCO Companion proceedings in the ACM Digital Library
+- A second 2026 edition ran at PPSN in Trento; its papers are only published on the workshop site
+- GECCO edition takes position papers up to 4 pages and regular papers up to 8 pages; PPSN edition took up to 6 or 14 pages in LNCS format
+- Double-blind review
+- GECCO edition is on-site and streamed online (2025 and 2026)
+- Not listed in ICORE2026 (the host GECCO is CORE A)
+editions:
+- year: 2026
+  label: With GECCO 2026
+  start: 2026-07-13
+  end: 2026-07-13
+  location: San José, Costa Rica (hybrid)
+  url: https://ecxai.github.io/ecxai/workshop-2026
+  deadlines:
+  - kind: submission
+    date: 2026-04-03
+    label: Extended from 2026-03-27
+  - kind: notification
+    date: 2026-04-24
+  - kind: camera_ready
+    date: 2026-05-05
+- year: 2026
+  label: With PPSN 2026
+  start: 2026-08-29
+  end: 2026-08-29
+  location: Trento, Italy
+  url: https://ecxai.github.io/ecxai/workshop-ppsn-2026
+  deadlines:
+  - kind: submission
+    date: 2026-06-05
+  - kind: notification
+    date: 2026-06-30
+  - kind: camera_ready
+    date: 2026-07-31
+sources:
+- https://ecxai.github.io/ecxai/
+- https://ecxai.github.io/ecxai/workshop-2026
+- https://ecxai.github.io/ecxai/workshop-ppsn-2026
+- https://ecxai.github.io/ecxai/workshop-2025
+- https://doi.org/10.1145/3795101.3814708
+- https://portal.core.edu.au/conf-ranks/?search=ECXAI&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No 2027 edition announced yet (no page on the workshop site as of 2026-12-23)
+- Deadline time zone not stated
+- Acceptance rate not checked

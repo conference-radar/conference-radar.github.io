@@ -1,0 +1,61 @@
+id: iclp-lightning
+name: ICLP (Lightning Protection)
+full_name: International Conference on Lightning Protection
+type: conference
+tier: minor
+areas: [communications]
+region: worldwide
+language: english
+frequency: biennial
+organizer: ICLP Scientific Committee with a local organizing committee
+organizer_country: [international]
+proceedings: IEEE Xplore (2026)
+archival: true
+rank:
+  core: Unranked
+fee: 150000 JPY regular, 80000 JPY student (2026, after early bird)
+typical:
+  deadline_months: [10, 11]
+  conference_months: [5, 6]
+links:
+  website: https://www.iclp-centre.org/
+notes:
+- Covers lightning physics, lightning protection of buildings, power systems, telecommunication and electronic systems, and lightning testing
+- Not the International Conference on Logic Programming, which has the same acronym
+- Run for more than 50 years; normally held every two years
+- Full papers of four to six pages are submitted for review, not abstracts
+- The 2026 papers have IEEE DOIs; the 2024 proceedings were published by VDE Verlag
+- The organizers warn that WASET events using the same name have nothing to do with this conference
+editions:
+- year: 2026
+  start: 2026-05-31
+  end: 2026-06-05
+  location: Sapporo, Japan
+  url: https://www.iclp2026.org/
+  deadlines:
+  - kind: submission
+    date: 2025-11-30
+    tz: UTC
+    label: Full paper (extended from 2025-10-31)
+  - kind: notification
+    date: 2026-02-13
+  - kind: camera_ready
+    date: 2026-03-09
+- year: 2028
+  start: 2028-06-04
+  end: 2028-06-09
+  location: Thessaloniki, Greece
+  url: https://www.iclp-centre.org/
+sources:
+- https://www.iclp2026.org/
+- https://www.iclp2026.org/cfp.html
+- https://www.iclp2026.org/registration.html
+- https://www.iclp-centre.org/
+- https://www.iclp-centre.org/about/
+- https://doi.org/10.1109/iclp69767.2026.11759406
+- https://www.vde-verlag.de/books/456416/iclp-germany-2024.html
+- https://portal.core.edu.au/conf-ranks/?search=ICLP&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2026 site itself only mentions proceedings for registered participants; IEEE publication is taken from the DOI record
+- No submission deadline announced yet for the 2028 edition

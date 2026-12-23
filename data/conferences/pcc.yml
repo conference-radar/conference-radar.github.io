@@ -1,0 +1,61 @@
+id: pcc
+name: PCC (Polish Control)
+full_name: Polish Control Conference
+type: conference
+tier: minor
+areas: [general, systems]
+region: europe
+language: english
+frequency: irregular
+organizer: Poznan University of Technology (2026), under the auspices of the Committee of Automatic Control and Robotics of the Polish Academy of Sciences
+organizer_country: [europe]
+proceedings: Springer LNNS
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1, 2]
+  conference_months: [6, 7]
+links:
+  website: https://pcc2026.put.poznan.pl/
+notes:
+- Main meeting of the Polish automatic control community, held every three years; it grew out of the National Control Conference, first held in 1958
+- Automatic control, robotics, fault diagnosis, system identification, and machine learning for control
+- Papers of up to 12 pages, single-blind review by at least two reviewers, submission through PaperPlaza
+- Published in Springer Lecture Notes in Networks and Systems (2023 and 2026)
+- In-person presentation is required
+- Technically co-sponsored by the IEEE Control Systems Society in 2026
+- Not listed in ICORE2026
+editions:
+- year: 2023
+  label: 21st
+  start: 2023-06-26
+  end: 2023-06-29
+  location: Gliwice, Poland
+  url: https://link.springer.com/book/10.1007/978-3-031-35170-9
+- year: 2026
+  label: 22nd
+  start: 2026-07-01
+  end: 2026-07-03
+  location: Poznan, Poland
+  url: https://pcc2026.put.poznan.pl/
+  deadlines:
+  - kind: submission
+    date: 2026-02-23
+    label: Extended from 2026-01-31
+  - kind: notification
+    date: 2026-03-27
+  - kind: camera_ready
+    date: 2026-04-10
+    label: Revised papers
+sources:
+- https://pcc2026.put.poznan.pl/
+- https://pcc2026.put.poznan.pl/important-dates/
+- https://pcc2026.put.poznan.pl/submission/
+- https://pcc2026.put.poznan.pl/history/
+- https://link.springer.com/book/10.1007/978-3-031-35170-9
+- https://portal.core.edu.au/conf-ranks/?search=Polish&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The next edition, expected in 2029 from the three-year cycle, is not announced
+- Time zone of the 2026 deadlines is not stated

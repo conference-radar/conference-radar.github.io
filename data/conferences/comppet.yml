@@ -1,0 +1,58 @@
+id: comppet
+name: CompPet
+full_name: Workshop on Computational Methods for Petascale Research
+type: workshop
+tier: minor
+areas: [systems, data, ai]
+region: europe
+language: english
+organizer: DESY; co-located with ICCS
+organizer_country: [europe]
+proceedings: Springer LNCS (ICCS workshops volumes)
+archival: true
+indexing: [Scopus, EI, CPCI]
+paused: Not in the workshop list published for ICCS 2027 so far (checked 2026-12-23)
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2]
+  conference_months: [7]
+links:
+  website: https://iccs26-petascale-computing.desy.de
+notes:
+- Thematic workshop of ICCS for experiments and observatories that record petabytes of data or need petaflops of computing
+- Topics include data management at petabyte scale, data streaming, algorithms for GPUs and FPGAs, machine learning and digital twins
+- Accepts long papers, short papers and extended abstracts
+- Papers appear in the Springer LNCS volumes of the ICCS workshops, separate from the main track volumes
+- Submission through the ICCS EasyChair site; up to 15 pages
+- Not in the ICCS 2025 workshop list, so 2026 appears to be the first edition at ICCS
+- Not listed in ICORE2026 (ICCS itself is a Multiconference there)
+editions:
+- year: 2026
+  label: With ICCS 2026
+  start: 2026-07-01
+  end: 2026-07-01
+  location: DESY, Hamburg, Germany
+  url: https://iccs26-petascale-computing.desy.de
+  deadlines:
+  - kind: submission
+    date: 2026-02-20
+    tz: AoE
+    label: ICCS papers (final extension)
+  - kind: notification
+    date: 2026-03-23
+  - kind: camera_ready
+    date: 2026-04-10
+sources:
+- https://iccs26-petascale-computing.desy.de
+- https://iccs26-petascale-computing.desy.de/ProgrammeCommittee/
+- https://www.iccs-meeting.org/iccs2026/workshops/
+- https://www.iccs-meeting.org/iccs2026/important-dates/
+- https://easychair.org/smart-program/ICCS2026/
+- https://www.iccs-meeting.org/iccs2026/call-for-papers/
+- https://www.iccs-meeting.org/iccs2025/workshops/
+- https://www.iccs-meeting.org/iccs2027/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=CompPet&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Whether the workshop returns at ICCS 2027 (Krakow, July 12 to 14, 2027); workshop proposals are open until 2027-01-15

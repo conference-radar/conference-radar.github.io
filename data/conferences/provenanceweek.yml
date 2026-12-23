@@ -1,0 +1,74 @@
+id: provenanceweek
+name: ProvenanceWeek
+full_name: ProvenanceWeek (International Provenance and Annotation Workshop, IPAW, and Workshop on the Theory and Practice of Provenance, TaPP)
+type: workshop
+tier: minor
+areas: [data, systems, ai]
+region: worldwide
+language: english
+frequency: biennial
+organizer: Provenance research community (2027 chairs from University of Regensburg and University of Cincinnati)
+organizer_country: [international]
+proceedings: ACM DL (2025; the 2027 publisher is not stated yet)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [6]
+links:
+  website: https://provenanceweek.org/
+notes:
+- Joint event of the IPAW and TaPP workshops on data provenance, lineage, reproducibility and explanations
+- Held in 2014, 2016, 2018, 2020, 2021, 2023 and 2025; every two years since 2021
+- With the Web Conference in 2023 (Austin) and with SIGMOD in 2025 (Berlin)
+- The 2027 theme is Provenance for Trustworthy Data and AI Systems
+- Long papers up to 8 pages, short papers up to 4, application papers up to 6, all without references, in the ACM sigconf format
+- Also takes posters, demos and abstracts of already published papers (Best of the Rest)
+- Neither ProvenanceWeek, IPAW nor TaPP is listed in ICORE2026
+editions:
+- year: 2025
+  label: With SIGMOD 2025
+  start: 2025-06-27
+  end: 2025-06-27
+  location: Berlin, Germany
+  url: https://ucdbg.github.io/ProvenanceWeek2025/
+  deadlines:
+  - kind: submission
+    date: 2025-04-02
+    tz: AoE
+    label: Extended from 2025-03-31
+  - kind: notification
+    date: 2025-04-28
+    tz: AoE
+  - kind: camera_ready
+    date: 2025-05-19
+    tz: AoE
+- year: 2027
+  start: 2027-06-18
+  end: 2027-06-18
+  url: https://www.uni-regensburg.de/informatik-data-science/fakultaet/einrichtungen/data-engineering/provenanceweek2027
+  deadlines:
+  - kind: submission
+    date: 2027-03-12
+    tz: AoE
+  - kind: notification
+    date: 2027-04-09
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-04-30
+    tz: AoE
+sources:
+- https://www.uni-regensburg.de/informatik-data-science/fakultaet/einrichtungen/data-engineering/provenanceweek2027
+- https://www.uni-regensburg.de/informatik-data-science/fakultaet/einrichtungen/data-engineering/provenanceweek2027/call-for-papers
+- https://www.uni-regensburg.de/informatik-data-science/fakultaet/einrichtungen/data-engineering/provenanceweek2027/submission-instructions
+- https://provenanceweek.org/
+- https://ucdbg.github.io/ProvenanceWeek2025/
+- https://ucdbg.github.io/ProvenanceWeek2025/importantdates
+- https://doi.org/10.1145/3736229
+- https://portal.core.edu.au/conf-ranks/?search=IPAW&by=all&source=ICORE2026
+- https://portal.core.edu.au/conf-ranks/?search=TaPP&by=all&source=ICORE2026
+unverified:
+- The 2027 location is still to be announced; no host conference is named
+- The 2027 publisher and submission site are not stated yet
+last_verified: 2026-12-23

@@ -1,0 +1,61 @@
+id: dteo
+name: DTEO
+full_name: Workshop on Decomposition Techniques in Evolutionary Optimization
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: University of Lille, University of Exeter, RMIT University, INAOE and City University of Hong Kong; co-located with GECCO
+organizer_country: [international]
+proceedings: ACM DL (GECCO Companion)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3, 4]
+  conference_months: [7]
+links:
+  website: https://sites.google.com/view/dteo/
+notes:
+- Held at GECCO from 2018 to 2022 and again since 2025; the 2027 workshop is the 8th edition
+- "On splitting hard optimization problems into smaller ones: large-scale, multi-objective, parallel and surrogate-based decomposition"
+- Accepted papers appear in the GECCO Companion proceedings of the ACM
+- Full papers up to 8 pages plus references; GECCO 2026 also took extended abstracts up to 4 pages
+- An ACM open access charge may apply to full papers when the institution is not in ACM Open
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 7th edition, with GECCO 2026
+  start: 2026-07-13
+  end: 2026-07-17
+  location: San José, Costa Rica
+  url: https://sites.google.com/view/dteo/home/dteo-2026
+  deadlines:
+  - kind: submission
+    date: 2026-04-03
+    label: Extended from 2026-03-27
+  - kind: notification
+    date: 2026-04-26
+  - kind: camera_ready
+    date: 2026-05-05
+- year: 2027
+  label: 8th edition, with GECCO 2027
+  start: 2027-07-12
+  end: 2027-07-16
+  location: Kraków, Poland
+  url: https://sites.google.com/view/dteo/
+sources:
+- https://sites.google.com/view/dteo/
+- https://sites.google.com/view/dteo/home/dteo-2026
+- https://gecco-2026.sigevo.org/Workshop?itemId=8241
+- https://gecco-2026.sigevo.org/Workshops
+- https://gecco-2027.sigevo.org/HomePage
+- https://portal.core.edu.au/conf-ranks/?search=DTEO&by=all&source=ICORE2026
+unverified:
+- The 2027 deadlines are still TBA on the workshop site
+- GECCO 2027 had not published its workshop list yet; the 2027 edition is from the workshop site
+- The dates are those of the host GECCO; the exact workshop day was not checked
+- Deadline time and time zone not stated
+last_verified: 2026-12-23

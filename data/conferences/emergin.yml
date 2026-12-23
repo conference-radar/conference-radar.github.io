@@ -1,0 +1,59 @@
+id: emergin
+name: EmergIN
+full_name: IEEE International Conference on Emerging Technologies & Innovation for Sustainability
+type: conference
+tier: minor
+areas: [general, ai, communications, security]
+region: south-asia
+language: english
+organizer: Noida Institute of Engineering and Technology (NIET)
+organizer_country: [india]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [11]
+  conference_months: [2, 11]
+links:
+  website: https://www.niet.co.in/ieee-conference-2027/
+notes:
+- Run by NIET at its campus in Greater Noida, near Delhi, India; members of the IEEE UP Section are honorary chairs
+- 3rd edition in February 2027, after editions in 2024 and November 2025
+- Accepted papers are submitted for inclusion in IEEE Xplore subject to its scope and quality requirements; the 2025 proceedings are online there
+- Ten tracks including smart cities, wireless communication, AI and machine learning, cyber security, and VLSI and embedded systems
+- Full papers of 6 pages in IEEE format, at most 6 authors; submission via CMT
+- Notification starts only four days after the 2027 paper deadline
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-11-28
+  end: 2025-11-29
+  location: Greater Noida, India
+  url: https://ieeexplore.ieee.org/xpl/conhome/11450550/proceeding
+- year: 2027
+  start: 2027-02-05
+  end: 2027-02-06
+  location: Greater Noida, India
+  url: https://www.niet.co.in/ieee-conference-2027/
+  deadlines:
+  - kind: submission
+    date: 2026-11-23
+    time: "23:59"
+    tz: IST
+    label: Full papers (extended from 2026-11-22)
+  - kind: notification
+    date: 2026-11-27
+    label: Notification begins
+  - kind: camera_ready
+    date: 2026-12-31
+    time: "23:59"
+    tz: IST
+sources:
+- https://www.niet.co.in/ieee-conference-2027/
+- https://portal.core.edu.au/conf-ranks/?search=EmergIN&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Exact dates of the 2024 edition and the 2025 submission deadline not checked
+- Interval between editions is not regular so far, so the frequency is left out
+- Fees and acceptance rate not checked

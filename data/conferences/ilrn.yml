@@ -1,0 +1,76 @@
+id: ilrn
+name: iLRN
+full_name: International Conference of the Immersive Learning Research Network
+type: conference
+tier: minor
+areas: [general, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Immersive Learning Research Network (iLRN)
+organizer_country: [international]
+proceedings: Springer CCIS (full papers and selected short papers); iLRN Conference Proceedings with DOIs for the rest
+archival: true
+rank:
+  core: C
+typical:
+  deadline_months: [10]
+  conference_months: [6]
+links:
+  website: https://immersivelrn.org/
+  dblp: https://dblp.org/db/conf/ilrn
+notes:
+- Annual conference on learning with VR, AR, XR, games and simulations; running since 2015, 13th edition in 2027
+- Full papers (12 to 15 or more pages) and selected short papers are planned for Springer CCIS
+- Other short papers, extended abstracts and doctoral colloquium papers go to the iLRN proceedings, which have DOIs but are not indexed
+- Authors submit an abstract first and upload the paper two weeks later; double-blind review with 3 reviews
+- Separate iLEAD stream for practitioners with extended abstracts of 2 to 5 pages
+- Has an online part and an in-person part; the 2027 online part is 11 to 13 June, two weeks before the meeting in Daegu
+- CORE C in ICORE2026
+editions:
+- year: 2026
+  start: 2026-06-27
+  end: 2026-06-30
+  location: Athens, Greece (and online)
+  url: https://easychair.org/cfp/iLRN2026
+- year: 2027
+  start: 2027-06-26
+  end: 2027-06-29
+  location: Daegu, Korea (Kyungpook National University)
+  url: https://immersivelrn.org/ilrn2027/
+  deadlines:
+  - kind: abstract
+    date: 2026-10-11
+    label: Academic stream (extended from 2026-10-04)
+  - kind: submission
+    date: 2026-10-25
+    label: Academic stream papers (extended from 2026-10-18)
+  - kind: notification
+    date: 2026-12-15
+    label: Academic stream
+  - kind: submission
+    date: 2027-01-12
+    label: iLEAD stream extended abstracts
+  - kind: camera_ready
+    date: 2027-02-01
+    label: Academic stream
+  - kind: notification
+    date: 2027-02-08
+    label: iLEAD stream
+  - kind: camera_ready
+    date: 2027-03-01
+    label: iLEAD stream
+sources:
+- https://media.immersivelrn.org/ilrn2027/iLRN2027_Full_CFP.pdf
+- https://codex.immersivelrn.org/books/about-the-annual-ilrn-conference-sAp/page/submitting-and-chairing-a-special-track
+- https://codex.immersivelrn.org/books/about-the-annual-ilrn-conference-sAp/page/overview-of-the-ilrn-annual-conference
+- https://codex.immersivelrn.org/books/instructions-for-authors/page/academic-stream-submissions
+- https://publications.immersivelrn.org/index.php/academic/index
+- https://easychair.org/cfp/iLRN2026
+- https://portal.core.edu.au/conf-ranks/?search=iLRN&by=all&source=ICORE2026
+unverified:
+- The Springer CCIS volume for 2027 is marked as pending Springer confirmation in the call
+- The call PDF gives an older academic deadline (2026-10-01); the dates used are from the organizer's Codex page
+- The main website blocks scripts, so its own dates page was not checked
+- Deadline time and time zone not found
+last_verified: 2026-12-23

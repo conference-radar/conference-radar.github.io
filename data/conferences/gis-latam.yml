@@ -1,0 +1,63 @@
+id: gis-latam
+name: GIS LATAM
+full_name: Latin American Conference on Geographical Information Systems
+type: conference
+tier: minor
+areas: [data, ai, general]
+region: latin-america
+language: english
+frequency: annual
+organizer: GIS LATAM Group, UPIITA-IPN and ANTACOM
+organizer_country: [other]
+proceedings: Springer CCIS
+archival: true
+indexing: [Scopus]
+rank:
+  core: Unranked
+acceptance_rate: 41% (2026, 23/56); 34% (2025, 12/35)
+typical:
+  deadline_months: [5, 7]
+  conference_months: [9, 10]
+links:
+  website: https://gislatam.org/
+notes:
+- Conference on geographic information systems, GeoAI, remote sensing and spatial data science, run from Mexico
+- Papers are published in Springer CCIS; the 2026 volume has 23 full papers
+- Held in the Mexico City area, with virtual attendance possible (hybrid)
+- Double-blind review; papers have a minimum of 12 pages and no maximum
+- General attendance is free (2026)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-09-08
+  end: 2025-09-12
+  location: Mexico City, Mexico
+- year: 2026
+  label: 7th edition
+  start: 2026-10-05
+  end: 2026-10-09
+  location: State of Mexico, Mexico (Tecnologico de Monterrey, Campus Estado de Mexico; hybrid)
+  url: https://gislatam.org/
+  deadlines:
+  - kind: submission
+    date: 2026-07-03
+    tz: PDT
+    label: Extended from 2026-05-29
+  - kind: notification
+    date: 2026-07-23
+    tz: PDT
+    label: Moved from 2026-07-13
+  - kind: camera_ready
+    date: 2026-08-06
+sources:
+- https://gislatam.org/
+- https://gislatam.org/assets/CFP-GIS-LATAM-2026.pdf
+- https://link.springer.com/conference/gislatam
+- https://link.springer.com/book/10.1007/978-3-032-47767-5
+- https://link.springer.com/book/10.1007/978-3-032-06760-9
+- https://portal.core.edu.au/conf-ranks/?search=GIS+LATAM&by=all&source=ICORE2026
+unverified:
+- The site gives the 2026 dates as "Midnight PT" without saying whether that is the start or the end of the day
+- The 2026 notification and camera-ready dates are from the call for papers PDF; an older timeline, now hidden on the home page, had July 13 and July 27
+- A 2027 edition is not announced yet
+last_verified: 2026-12-23

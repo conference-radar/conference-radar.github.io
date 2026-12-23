@@ -1,0 +1,55 @@
+id: llma
+name: LLMA
+full_name: International Workshop on LLM-Driven Agents
+type: workshop
+tier: minor
+areas: [ai, nlp]
+region: worldwide
+language: english
+frequency: annual
+organizer: Tsinghua University, Henan University, CASIA, Nanjing University of Aeronautics and Astronautics and Tianjin University of Technology, at WISE
+organizer_country: [china]
+proceedings: Springer LNCS (WISE proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6, 7]
+  conference_months: [11, 12]
+links:
+  website: https://conferences.sigappfr.org/wise2026/workshop-on-llm-driven-agents/
+notes:
+- Second edition in 2026; the first one was announced for WISE 2025 in Marrakech
+- Workshop of the WISE conference (Web Information Systems Engineering) on planning, memory, safety, evaluation and applications of language model agents
+- Papers up to 12 pages including references, double-blind review
+- Very small; one session with 4 papers in the 2026 program
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 2nd edition
+  start: 2026-11-01
+  end: 2026-11-01
+  location: Venice, Italy (WISE 2026)
+  url: https://conferences.sigappfr.org/wise2026/workshop-on-llm-driven-agents/
+  deadlines:
+  - kind: submission
+    date: 2026-06-30
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2026-06-17
+  - kind: notification
+    date: 2026-07-30
+  - kind: camera_ready
+    date: 2026-08-25
+    time: "23:59"
+    tz: AoE
+sources:
+- https://conferences.sigappfr.org/wise2026/workshop-on-llm-driven-agents/
+- https://conferences.sigappfr.org/wise2026/program-2/
+- https://conferences.sigappfr.org/wise2026/proceedings/
+- https://easychair.org/cfp/WISE2025_LLMA
+- https://portal.core.edu.au/conf-ranks/?search=LLMA&by=all&source=ICORE2026
+unverified:
+- The workshop page says Springer LNCS; the WISE proceedings page mentions both LNCS and CCIS
+- Whether the workshop returns at the next WISE
+last_verified: 2026-12-23

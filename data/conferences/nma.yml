@@ -1,0 +1,59 @@
+id: nma
+name: NM&A
+full_name: International Conference on Numerical Methods and Applications
+type: conference
+tier: minor
+areas: [systems, general]
+region: europe
+language: english
+frequency: irregular
+organizer: Institute of Information and Communication Technologies, Bulgarian Academy of Sciences, with Sofia University
+organizer_country: [europe]
+proceedings: Springer LNCS (post-proceedings)
+archival: true
+rank:
+  core: Unranked
+fee: 360 EUR regular, 220 EUR student (2026, early)
+typical:
+  deadline_months: [7]
+  conference_months: [8, 9]
+links:
+  website: https://nma26.iict.bas.bg/
+notes:
+- Numerical analysis, numerical linear algebra, parallel algorithms, Monte Carlo methods and scientific computing applications
+- Held every four years (2010, 2014, 2018, 2022, 2026), so no yearly estimate is given
+- The last three editions were in Borovets, a mountain resort in Bulgaria
+- One-page abstract first; full papers of up to 12 pages are due after the conference, both by e-mail
+- Refereed and presented papers appear in a special volume of Springer LNCS
+- Not listed in ICORE2026
+editions:
+- year: 2022
+  label: 10th edition
+  start: 2022-08-22
+  end: 2022-08-26
+  location: Borovets, Bulgaria
+  url: https://www.math.bas.bg/nummeth/nma22/index.html
+- year: 2026
+  label: 11th edition
+  start: 2026-08-31
+  end: 2026-09-04
+  location: Borovets, Bulgaria
+  url: https://nma26.iict.bas.bg/
+  deadlines:
+  - kind: abstract
+    date: 2026-07-24
+    label: Extended from 2026-07-10
+  - kind: notification
+    date: 2026-07-31
+    label: Abstract acceptance
+  - kind: camera_ready
+    date: 2026-10-10
+    label: Full papers (after the conference)
+sources:
+- https://nma26.iict.bas.bg/
+- https://www.math.bas.bg/nummeth/nma22/index.html
+- https://nma18.fmi.uni-sofia.bg/
+- https://portal.core.edu.au/conf-ranks/?search=Numerical+Methods+and+Applications&by=all&source=ICORE2026
+unverified:
+- No time or time zone given for the deadlines
+last_verified: 2026-12-23

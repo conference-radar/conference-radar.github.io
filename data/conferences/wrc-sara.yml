@@ -1,0 +1,62 @@
+id: wrc-sara
+name: WRC SARA
+full_name: WRC Symposium on Advanced Robotics and Automation
+type: conference
+tier: minor
+areas: [ai, vision, general]
+region: china
+language: english
+frequency: annual
+organizer: Chinese Institute of Electronics
+organizer_country: [china]
+proceedings: IEEE Xplore
+archival: true
+indexing: [EI]
+rank:
+  core: Unranked
+fee: 235 USD IEEE member, 370 USD regular, 150 USD IEEE student member, 178 USD student (2026)
+typical:
+  deadline_months: [6]
+  conference_months: [8]
+links:
+  website: https://www.worldrobotconference.com/en/sara/
+notes:
+- One-day robotics and automation symposium held in Beijing during the World Robot Conference, since 2018
+- Technically sponsored by the IEEE Robotics and Automation Society
+- The organizer states that papers of the first seven sessions are all in IEEE Xplore and EI indexed
+- Topics include embodied intelligence, humanoid and medical robots, robot learning, robotic vision and brain-computer interfaces
+- A student registration covers one paper; a full registration covers up to two
+- Registration includes access to the World Robot Conference forum and exhibition
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-08-10
+  end: 2025-08-10
+  location: Beijing, China
+- year: 2026
+  label: 8th edition
+  start: 2026-08-21
+  end: 2026-08-21
+  location: Beijing, China
+  url: https://www.worldrobotconference.com/en/sara/
+  deadlines:
+  - kind: submission
+    date: 2026-06-29
+    label: Full papers (extended from 2026-06-14)
+  - kind: notification
+    date: 2026-07-19
+    label: Revised from 2026-07-12
+  - kind: camera_ready
+    date: 2026-07-26
+    label: Final submission and registration
+sources:
+- https://www.worldrobotconference.com/en/sara/
+- https://www.worldrobotconference.com/en/sara/contributions/callforpaper/
+- https://www.worldrobotconference.com/en/sara/registration/
+- https://api.crossref.org/works?query.container-title=WRC+Symposium+Advanced+Robotics+Automation&filter=from-pub-date:2022,prefix:10.1109&rows=60&select=container-title,event
+- https://portal.core.edu.au/conf-ranks/?search=SARA&by=all&source=ICORE2026
+unverified:
+- The 2025 date is from the publisher's Crossref record; the 2025 deadlines are not recorded
+- No 2027 edition announced as of 2026-12-23
+- Deadline times and time zones not stated
+last_verified: 2026-12-23

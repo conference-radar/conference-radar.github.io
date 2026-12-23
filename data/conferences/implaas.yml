@@ -1,0 +1,66 @@
+id: implaas
+name: ImplAAS
+full_name: Workshop on Implementing Asset Administration Shells
+type: workshop
+tier: minor
+areas: [software, systems, data]
+region: europe
+language: english
+frequency: annual
+organizer: Fraunhofer IESE, DFKI, ABB and RWTH Aachen University; co-located with IEEE ETFA
+organizer_country: [europe]
+proceedings: IEEE Xplore (ETFA proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5, 6]
+  conference_months: [9]
+links:
+  website: https://etfa2026.ieee-ies.org/workshops/ws6/index.html
+notes:
+- Full-day workshop at IEEE ETFA on digital twins built with the Asset Administration Shell (AAS), the Industry 4.0 standard format for asset data
+- 4th edition at ETFA 2025 in Porto, 5th at ETFA 2026 in Vasteras
+- Papers up to 8 pages in the ETFA format; accepted and presented papers appear in the ETFA proceedings on IEEE Xplore
+- Workshop deadlines follow the shared ETFA workshop schedule, which was extended in both 2025 and 2026
+- Not listed in ICORE2026; the host conference ETFA is CORE C
+editions:
+- year: 2025
+  label: 4th edition, with ETFA 2025
+  start: 2025-09-09
+  end: 2025-09-09
+  location: Porto, Portugal
+  url: https://etfa2025.ieee-ies.org/workshops/ws01/index.html
+  deadlines:
+  - kind: submission
+    date: 2025-06-09
+    tz: AoE
+    label: Extended from 2025-05-30
+- year: 2026
+  label: 5th edition, with ETFA 2026
+  start: 2026-09-08
+  end: 2026-09-08
+  location: Vasteras, Sweden
+  url: https://etfa2026.ieee-ies.org/workshops/ws6/index.html
+  deadlines:
+  - kind: submission
+    date: 2026-06-12
+    label: Extended from 2026-05-31 (firm)
+  - kind: notification
+    date: 2026-07-10
+  - kind: camera_ready
+    date: 2026-07-17
+sources:
+- https://etfa2026.ieee-ies.org/workshops/ws6/index.html
+- https://etfa2026.ieee-ies.org/pdf/ETFA2026_WS06_CfP.pdf
+- https://etfa2026.ieee-ies.org/workshops/index.html
+- https://etfa2026.ieee-ies.org/for_authors/index.html
+- https://etfa2025.ieee-ies.org/workshops/ws01/index.html
+- https://etfa2025.ieee-ies.org/workshops/index.html
+- https://etfa2025.ieee-ies.org/for_authors/index.html
+- https://portal.core.edu.au/conf-ranks/?search=ImplAAS&by=all&source=ICORE2026
+unverified:
+- The workshop call PDF still shows the earlier dates (submission May 31, notification June 19, final July 4, 2026); the ETFA dates page is used
+- ETFA 2027 workshops are not announced yet
+- 2026 deadline time and time zone not stated
+last_verified: 2026-12-23

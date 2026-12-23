@@ -1,0 +1,62 @@
+id: issj
+name: ISSJ
+full_name: Annual Conference of the Information Systems Society of Japan
+name_local: 情報システム学会 全国大会・研究発表大会
+type: conference
+tier: domestic
+areas: [general]
+region: japan
+language: japanese
+frequency: annual
+organizer: Information Systems Society of Japan (ISSJ, 情報システム学会)
+organizer_country: [japan]
+proceedings: ISSJ website (情報システム学会 全国大会論文集, participants first, public after one year)
+archival: false
+rank:
+  core: Unranked
+fee: 8,000 JPY member, 11,000 JPY non-member, 1,000 JPY student member, 3,000 JPY student non-member (2026)
+typical:
+  deadline_months: [9, 10]
+  conference_months: [11, 12]
+links:
+  website: https://www.issj.net/conf/
+notes:
+- Yearly national meeting of the Japanese society for information systems, which stresses human-centered information systems
+- Apply first, then submit the paper about a month later; long, short and poster presentations share one template
+- Acceptance is mailed after the application deadline, before the paper is written
+- At least one author must be a society member
+- Proceedings are electronic only; participants download them with a password and they become public after about one year
+- Awards for best paper, student papers and posters
+- "Recent places: Aoyama Gakuin University (2025), Kanto Gakuin University (2026)"
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 22nd edition
+  start: 2026-11-28
+  end: 2026-11-28
+  location: Kanto Gakuin University, Yokohama, Japan
+  url: https://www.issj.net/conf/issj2026/
+  deadlines:
+  - kind: submission
+    date: 2026-10-05
+    label: Application, long and short sessions (extended from 2026-09-28)
+  - kind: submission
+    date: 2026-11-09
+    label: Application, posters
+  - kind: camera_ready
+    date: 2026-11-03
+    label: Paper, long and short sessions
+  - kind: camera_ready
+    date: 2026-11-16
+    label: Paper, posters
+sources:
+- https://www.issj.net/conf/issj2026/
+- https://www.issj.net/conf/issj2026/regpre.htm
+- https://www.issj.net/conf/issj2026/regatt.htm
+- https://www.issj.net/conf/issj2026/access.htm
+- https://www.issj.net/conf/issj2025/
+- https://www.issj.net/conf/
+- https://portal.core.edu.au/conf-ranks/?search=ISSJ&by=all&source=ICORE2026
+unverified:
+- 2027 edition not announced yet
+last_verified: 2026-12-23

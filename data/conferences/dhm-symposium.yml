@@ -1,0 +1,73 @@
+id: dhm-symposium
+name: DHM
+full_name: International Digital Human Modeling Symposium
+type: conference
+tier: minor
+areas: [general, vision]
+region: worldwide
+language: english
+frequency: irregular
+organizer: IEA Technical Committee on Digital Human Modelling and Simulation with a host university each year (University of Maribor in 2026)
+organizer_country: [international]
+proceedings: Springer LNNS (Lecture Notes in Networks and Systems)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [12, 2, 3]
+  conference_months: [7]
+links:
+  website: https://dhm2026.fs.um.si/
+notes:
+- Symposium on 3D human body models, motion capture and simulation, virtual humans, digital twins, ergonomics and VR
+- Two steps; a 250-word abstract first, then a full paper of 6 to 9 pages with double-blind review
+- Papers appear in the Springer volumes Advances in Digital Human Modeling (volume III for 2026, LNNS 2173)
+- Iowa 2022, Antwerp 2023, Loughborough 2025, Maribor 2026; no edition in 2024
+- Not the DHM conference affiliated with HCI International
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 9th edition
+  start: 2025-07-29
+  end: 2025-07-31
+  location: Loughborough, UK
+  deadlines:
+  - kind: abstract
+    date: 2024-12-16
+    label: Extended deadline
+  - kind: submission
+    date: 2025-03-03
+    label: Full papers
+  - kind: camera_ready
+    date: 2025-04-29
+- year: 2026
+  label: 10th edition
+  start: 2026-07-01
+  end: 2026-07-03
+  location: Maribor, Slovenia
+  url: https://dhm2026.fs.um.si/
+  deadlines:
+  - kind: abstract
+    date: 2025-12-05
+  - kind: submission
+    date: 2026-02-06
+    label: Full papers
+  - kind: notification
+    date: 2026-03-13
+    label: Review comments on full papers
+  - kind: camera_ready
+    date: 2026-03-27
+sources:
+- https://dhm2026.fs.um.si/
+- https://dhm2026.fs.um.si/submission-process/
+- https://dhm2026.fs.um.si/symposium/conference-board/
+- https://link.springer.com/book/10.1007/978-3-032-30159-8
+- https://link.springer.com/book/10.1007/978-3-032-00839-8
+- https://easychair.org/cfp/DHM2025
+- https://iti.uiowa.edu/dhm2022
+- https://link.springer.com/book/10.1007/978-3-031-37848-5
+- https://portal.core.edu.au/conf-ranks/?search=DHM&by=all&source=ICORE2026
+unverified:
+- No date or place found for the 11th edition
+- Deadline time zone not stated
+last_verified: 2026-12-23

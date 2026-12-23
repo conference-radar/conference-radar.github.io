@@ -1,0 +1,66 @@
+id: sch-chase
+name: SCH (CHASE)
+full_name: Workshop on Sensing and Computing for Smart and Connected Health
+type: workshop
+tier: minor
+areas: [systems, ai, networking]
+region: north-america
+language: english
+frequency: annual
+organizer: Workshop organizers from North Carolina State University and Kennesaw State University, at IEEE/ACM CHASE (Connected Health)
+organizer_country: [usa]
+proceedings: IEEE/ACM CHASE conference proceedings
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2, 4]
+  conference_months: [6, 8]
+links:
+  website: https://conferences.computer.org/chase2026/workshop_smart_connected.html
+notes:
+- Workshop at the IEEE/ACM Connected Health conference since 2025 (not the ICSE workshop CHASE)
+- Covers wearable and ambient sensing, on-device AI, medical device security, federated learning and health applications
+- Papers of 4 to 6 pages including references in IEEE conference format, peer-reviewed
+- Strong papers are invited to submit an extended version to a special issue of the Elsevier Smart Health journal
+- Half-day afternoon session in 2026
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st
+  start: 2025-06-24
+  end: 2025-06-26
+  location: New York, USA (IEEE/ACM CHASE 2025)
+  url: https://conferences.computer.org/chase2025/workshop_smart_connected.html
+  deadlines:
+  - kind: submission
+    date: 2025-02-16
+    label: Firm
+  - kind: notification
+    date: 2025-03-10
+  - kind: camera_ready
+    date: 2025-03-17
+- year: 2026
+  label: 2nd
+  start: 2026-08-06
+  end: 2026-08-06
+  location: Pittsburgh, USA (IEEE/ACM CHASE 2026)
+  url: https://conferences.computer.org/chase2026/workshop_smart_connected.html
+  deadlines:
+  - kind: submission
+    date: 2026-04-19
+    label: Firm
+  - kind: notification
+    date: 2026-05-21
+  - kind: camera_ready
+    date: 2026-05-31
+sources:
+- https://conferences.computer.org/chase2026/workshop_smart_connected.html
+- https://conferences.computer.org/chase2026/program.html
+- https://conferences.computer.org/chase2025/workshop_smart_connected.html
+- https://portal.core.edu.au/conf-ranks/?search=SCH&by=all&source=ICORE2026
+unverified:
+- Deadline time zone is not stated
+- The 2025 dates are those of the whole CHASE conference; the workshop day was not checked
+- Whether a third edition is planned
+last_verified: 2026-12-23

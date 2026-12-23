@@ -1,0 +1,66 @@
+id: powers
+name: POWERs
+full_name: Perspectival Ontology Workshop on Entities that can be Realized
+type: workshop
+tier: minor
+areas: [ai, data]
+region: worldwide
+language: english
+frequency: annual
+organizer: University at Buffalo, CNRS IRIT and Federal University of Rio Grande do Sul (workshop chairs); part of JOWO
+organizer_country: [usa, europe, other]
+proceedings: CEUR-WS (JOWO volume, IAOA series)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6]
+  conference_months: [9]
+links:
+  website: https://powers-workshop.github.io/
+notes:
+- Workshop on dispositions, functions, roles, capabilities and other realizable entities in formal ontology and knowledge representation
+- Held in 2025 and 2026 as part of the Joint Ontology Workshops (JOWO), with the FOIS conference
+- Full papers of 10 to 14 pages and short papers of 6 to 9 pages in the one-column CEUR style
+- Abstracts of 2 to 3 pages are for presentation only and are not in the proceedings
+- The 2026 papers are in the JOWO 2026 volume (CEUR-WS Vol-4344)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st edition
+  start: 2025-09-08
+  end: 2025-09-08
+  location: Catania, Italy (JOWO 2025, with FOIS 2025)
+  url: https://powers-workshop.github.io/previous-editions/2025/
+  deadlines:
+  - kind: submission
+    date: 2025-06-14
+    label: Extended from 2025-05-25
+  - kind: notification
+    date: 2025-07-14
+  - kind: camera_ready
+    date: 2025-09-01
+- year: 2026
+  label: 2nd edition
+  start: 2026-09-21
+  end: 2026-09-22
+  location: Vitoria, Brazil (JOWO 2026, with FOIS 2026)
+  url: https://powers-workshop.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-06-17
+    label: Extended from 2026-06-03
+  - kind: notification
+    date: 2026-07-15
+  - kind: camera_ready
+    date: 2026-07-31
+sources:
+- https://powers-workshop.github.io/
+- https://powers-workshop.github.io/previous-editions/2025/
+- https://ceur-ws.org/Vol-4344/
+- https://portal.core.edu.au/conf-ranks/?search=POWERs&by=all&source=ICORE2026
+unverified:
+- The workshop page does not fix the exact day in 2026; the JOWO dates are shown
+- Deadline time zone not stated
+- No 2027 edition announced yet
+last_verified: 2026-12-23

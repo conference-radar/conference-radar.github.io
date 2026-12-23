@@ -1,0 +1,61 @@
+id: wipda-europe
+name: WiPDA-Europe
+full_name: IEEE Workshop on Wide Bandgap Power Devices and Applications in Europe
+type: conference
+tier: minor
+areas: [communications]
+region: europe
+language: english
+frequency: biennial
+organizer: IEEE with a local host university (Aalborg University in 2026)
+organizer_country: [europe]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+fee: 300 EUR IEEE member, 350 EUR non-member, 180 EUR PhD student (2026)
+typical:
+  deadline_months: [5]
+  conference_months: [9]
+links:
+  website: https://wipda-europe.org/
+notes:
+- European counterpart of the US WiPDA workshop, on wide bandgap (SiC, GaN) and ultra-wide bandgap power devices, packaging and converters
+- "Held every second year: Coventry 2022, Cardiff 2024, Aalborg 2026"
+- Selection by a two to four page digest without author names, double-blind review, then a final paper for IEEE Xplore
+- Technical and special sessions, tutorials, keynotes, industry round tables and an exhibition
+- Sister events are WiPDA (USA, annual) and WiPDA-Asia
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 2nd edition
+  start: 2024-09-16
+  end: 2024-09-18
+  location: Cardiff, United Kingdom
+  url: https://wipda-europe.org/
+- year: 2026
+  label: 3rd edition
+  start: 2026-09-20
+  end: 2026-09-22
+  location: Aalborg, Denmark
+  url: https://www.aaudxp-cms.aau.dk/media/zxnicll2/wipda-europe-2026-call-for-papers.pdf
+  deadlines:
+  - kind: submission
+    date: 2026-05-18
+    label: Two to four page digest
+  - kind: notification
+    date: 2026-07-01
+  - kind: camera_ready
+    date: 2026-08-01
+    label: Final paper with IEEE copyright transfer
+sources:
+- https://www.aaudxp-cms.aau.dk/media/zxnicll2/wipda-europe-2026-call-for-papers.pdf
+- https://wipda-europe.org/
+- https://api.crossref.org/works?query.container-title=Wide+Bandgap+Power+Devices+Applications+Europe+WiPDA+Europe&filter=from-pub-date:2022,prefix:10.1109&rows=40&select=container-title,event
+- https://portal.core.edu.au/conf-ranks/?search=WiPDA&by=all&source=ICORE2026
+unverified:
+- wipda-europe.org still shows the 2024 edition; the 2026 deadlines are from the call for papers PDF, and any later extension could not be checked
+- The 2022 date and place are from the publisher's Crossref records
+- The 2028 edition is not announced
+- Deadline times and time zones not stated
+last_verified: 2026-12-23

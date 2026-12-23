@@ -1,0 +1,60 @@
+id: aihpc4as
+name: AIHPC4AS
+full_name: Workshop on Artificial Intelligence and High-Performance Computing for Advanced Simulations
+type: workshop
+tier: minor
+areas: [ai, systems, general]
+region: europe
+language: english
+frequency: annual
+organizer: AGH University of Krakow, with co-chairs from Curtin University, UPV/EHU, Tsinghua University and Monash University; co-located with ICCS
+organizer_country: [europe]
+proceedings: Springer LNCS (ICCS workshops volumes)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2]
+  conference_months: [6, 7]
+links:
+  website: http://home.agh.edu.pl/iacs
+notes:
+- Workshop of ICCS; the organizers trace it back to meetings held with ICCS every year since 2004
+- Covers AI and HPC for simulations, such as PDE solvers, isogeometric analysis, inverse problems and multi-agent simulation
+- Papers go through the ICCS EasyChair site and appear in the Workshops on Computational Science volumes of Springer LNCS
+- The best workshop papers are nominated for the ICCS conference
+- Location follows ICCS (Singapore 2025, Hamburg 2026, Krakow 2027)
+- Not listed in ICORE2026 (ICCS itself is a Multiconference there)
+editions:
+- year: 2026
+  label: With ICCS 2026
+  start: 2026-06-29
+  end: 2026-07-01
+  location: Hamburg, Germany
+  url: https://www.iccs-meeting.org/iccs2026/workshops/
+- year: 2027
+  label: With ICCS 2027
+  start: 2027-07-12
+  end: 2027-07-14
+  location: Krakow, Poland
+  url: http://home.agh.edu.pl/iacs
+  deadlines:
+  - kind: submission
+    date: 2027-02-05
+    tz: AoE
+    label: Full papers
+  - kind: notification
+    date: 2027-04-05
+  - kind: camera_ready
+    date: 2027-04-23
+sources:
+- http://home.agh.edu.pl/iacs
+- https://www.iccs-meeting.org/iccs2027/workshops/
+- https://www.iccs-meeting.org/iccs2027/important-dates/
+- https://www.iccs-meeting.org/iccs2026/workshops/
+- https://www.iccs-meeting.org/iccs2026/important-dates/
+- https://portal.core.edu.au/conf-ranks/?search=AIHPC4AS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Workshop day within ICCS not stated; the dates are those of the whole conference
+- The time zone (AoE) is from the ICCS 2027 important dates page, not the workshop page

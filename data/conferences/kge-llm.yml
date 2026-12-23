@@ -1,0 +1,53 @@
+id: kge-llm
+name: KGE-LLM
+full_name: International Workshop on Knowledge Graph Engineering in the Era of Large Language Models
+type: workshop
+tier: minor
+areas: [data, nlp, ai]
+region: asia-pacific
+language: english
+organizer: KGE-LLM organizers (Osaka Electro-Communication University, Aoyama Gakuin University, Fujitsu/AIST, SIIT Thammasat University), co-located with IJCKG
+organizer_country: [japan, thailand]
+proceedings: CEUR-WS (joint IJCKG posters, demos and workshops volume)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [9]
+  conference_months: [11]
+links:
+  website: https://ijckg2026.aiat.or.th/call-for-workshops#kge-llm
+notes:
+- Workshop on using LLMs for knowledge graph and ontology engineering, and knowledge graphs for LLMs (GraphRAG, grounding, agents)
+- Held with IJCKG 2026 (International Joint Conference on Knowledge Graphs) in Bangkok, on the second conference day
+- Papers in the joint volume IJCKG-PDW 2026, CEUR-WS Vol-4316, with 4 KGE-LLM papers (3 full, 1 short)
+- Regular papers of 10 to 16 pages, short papers of 5 to 9 pages, CEUR-WS template, submission via EasyChair
+- Not listed in CORE ICORE2026
+editions:
+- year: 2026
+  start: 2026-11-20
+  end: 2026-11-20
+  location: Bangkok, Thailand (co-located with IJCKG 2026)
+  url: https://ijckg2026.aiat.or.th/call-for-workshops#kge-llm
+  deadlines:
+  - kind: submission
+    date: 2026-09-10
+    time: "23:59"
+    tz: AoE
+    label: Papers (extended from 2026-09-05)
+  - kind: notification
+    date: 2026-09-25
+  - kind: camera_ready
+    date: 2026-10-07
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2026-09-30
+sources:
+- https://ijckg2026.aiat.or.th/call-for-workshops
+- https://ijckg2026.aiat.or.th/program
+- https://ijckg2026.aiat.or.th/
+- https://ceur-ws.org/Vol-4316/
+- https://portal.core.edu.au/conf-ranks/?search=KGE&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No earlier or later edition of the workshop was found on the official pages (checked 2026-12-23)

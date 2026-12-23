@@ -1,0 +1,57 @@
+id: ggp
+name: GGP
+full_name: Graph-based Genetic Programming Workshop
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Researchers from Rochester Institute of Technology, University of Toulouse, Sorbonne University, Politecnico di Torino and INRAE; co-located with GECCO
+organizer_country: [europe, usa]
+proceedings: ACM DL (GECCO Companion)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3, 4]
+  conference_months: [7]
+links:
+  website: https://graphgp.com/
+notes:
+- Held at GECCO every year since 2023; the 2026 workshop is the 4th edition
+- On genetic programming with graph representations, with applications such as circuit design, cryptography and image analysis
+- Accepted papers appear in the GECCO Companion proceedings of the ACM
+- Short papers only, up to 4 pages without references; early-stage work is welcome
+- Papers of this length are not subject to the ACM open access charge
+- Program mixes invited talks with short oral presentations
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 4th edition, with GECCO 2026
+  start: 2026-07-13
+  end: 2026-07-17
+  location: San José, Costa Rica
+  url: https://graphgp.com/
+  deadlines:
+  - kind: submission
+    date: 2026-04-03
+    label: Extended from 2026-03-27
+  - kind: notification
+    date: 2026-04-26
+  - kind: camera_ready
+    date: 2026-05-05
+sources:
+- https://graphgp.com/
+- https://graphgp.com/cfp/
+- https://graphgp.com/about/
+- https://graphgp.com/2025/cfp/
+- https://gecco-2026.sigevo.org/Workshop?itemId=8247
+- https://gecco-2026.sigevo.org/
+- https://portal.core.edu.au/conf-ranks/?search=GGP&by=all&source=ICORE2026
+unverified:
+- The notification date is from the GECCO page; the workshop page says 24 April 2026
+- The dates are those of the host GECCO; the exact workshop day was not checked
+- A 2027 edition is not announced on the workshop site yet
+- Deadline time and time zone not stated
+last_verified: 2026-12-23
