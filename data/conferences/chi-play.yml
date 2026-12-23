@@ -1,0 +1,90 @@
+id: chi-play
+name: CHI PLAY
+full_name: Annual Symposium on Computer-Human Interaction in Play
+type: conference
+tier: major
+areas: [general]
+region: worldwide
+language: english
+frequency: annual
+organizer: ACM SIGCHI
+organizer_country: [international]
+proceedings: ACM DL (full papers in the PACMHCI journal, GAMES track; Companion Proceedings for the other tracks)
+archival: true
+rank:
+  core: Journal Published
+fee: 700 GBP non-member, 600 GBP ACM/SIGCHI member, 425 GBP student non-member (2026, on site, from August 28)
+typical:
+  deadline_months: [2]
+  conference_months: [10, 11]
+links:
+  website: https://chiplay.acm.org/
+  dblp: https://dblp.org/db/conf/chiplay/
+notes:
+- ACM SIGCHI conference on games, play and player-computer interaction; 2027 is the 14th edition
+- Full papers are journal articles in Proceedings of the ACM on Human-Computer Interaction (PACMHCI), GAMES track, and
+  accepted authors are invited to present at the conference
+- Two review rounds; authors asked to revise have about five weeks before the final decision
+- Work-in-Progress papers are archived in the CHI PLAY Companion Proceedings in the ACM Digital Library
+- Recent places are Pittsburgh (2025), York (2026) and Montreal (2027)
+- ICORE2026 lists it as Journal Published; not on the CCF 2026 list
+editions:
+- year: 2026
+  start: 2026-11-02
+  end: 2026-11-05
+  location: University of York, York, United Kingdom
+  url: https://chiplay.acm.org/2026/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-02-18
+    time: "23:59"
+    tz: AoE
+    label: Full papers
+  - kind: notification
+    date: 2026-04-15
+    label: First round
+  - kind: other
+    date: 2026-06-03
+    time: "23:59"
+    tz: AoE
+    label: Revisions due
+  - kind: notification
+    date: 2026-07-02
+    label: Final notification
+- year: 2027
+  start: 2027-10-03
+  end: 2027-10-06
+  location: Concordia University Conference Centre, Montreal, Canada
+  url: https://chiplay.acm.org/2027/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-02-17
+    time: "23:59"
+    tz: AoE
+    label: Full papers
+  - kind: notification
+    date: 2027-04-21
+    label: First round
+  - kind: other
+    date: 2027-05-26
+    time: "23:59"
+    tz: AoE
+    label: Revisions due
+  - kind: notification
+    date: 2027-06-23
+    label: Final notification
+sources:
+- https://chiplay.hosting.acm.org/2027/
+- https://chiplay.hosting.acm.org/2027/full-papers/
+- https://chiplay.hosting.acm.org/2026/full-papers/
+- https://chiplay.hosting.acm.org/2026/york-information/
+- https://chiplay.hosting.acm.org/2026/registration/
+- https://chiplay.hosting.acm.org/2025/full-papers/
+- https://sigchi.org/events/chi-play-2026/
+- https://portal.core.edu.au/conf-ranks/?search=CHI+PLAY&by=all&source=ICORE2026
+unverified:
+- CHI PLAY 2027 deadlines for Work-in-Progress and other companion tracks (the pages still say TBD)
+- CHI PLAY 2027 registration fees
+last_verified: 2026-12-23

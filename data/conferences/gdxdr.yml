@@ -1,0 +1,77 @@
+id: gdxdr
+name: GDxDR
+full_name: Workshop on Bridging Graph Drawing and Dimensionality Reduction
+type: workshop
+tier: minor
+areas: [vision, data]
+region: europe
+language: english
+frequency: annual
+organizer: Linnaeus University and Eindhoven University of Technology, co-located with EuroVis (Eurographics)
+organizer_country: [europe]
+proceedings: Eurographics Digital Library
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2]
+  conference_months: [6]
+links:
+  website: https://claudiodgl.github.io/GDxDR/2027/
+notes:
+- Half-day EuroVis workshop connecting the graph drawing and dimensionality reduction communities
+- First edition at EuroVis 2026 in Nottingham with six papers; second at EuroVis 2027 in Stuttgart
+- Short papers of up to 4 pages including references, published in the Eurographics Digital Library
+- At least two reviewers per paper; authors choose single-blind or double-blind; submission through PCS
+- Selected papers are invited to a special issue of the Information Visualization journal
+- Not listed in CORE ICORE2026
+editions:
+- year: 2026
+  label: 1st edition, with EuroVis 2026
+  start: 2026-06-08
+  end: 2026-06-08
+  location: Nottingham, United Kingdom (with EuroVis 2026)
+  url: https://sites.google.com/view/gdxdr26/home
+  deadlines:
+  - kind: submission
+    date: 2026-02-28
+    time: "23:59"
+    tz: AoE
+    label: Extended from February 15
+  - kind: notification
+    date: 2026-03-31
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-04-15
+    time: "23:59"
+    tz: AoE
+- year: 2027
+  label: 2nd edition, with EuroVis 2027
+  start: 2027-05-31
+  end: 2027-06-04
+  location: Stuttgart, Germany (with EuroVis 2027)
+  url: https://claudiodgl.github.io/GDxDR/2027/
+  deadlines:
+  - kind: submission
+    date: 2027-02-15
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-03-31
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-04-15
+    time: "23:59"
+    tz: AoE
+sources:
+- https://claudiodgl.github.io/GDxDR/2027/
+- https://sites.google.com/view/gdxdr26/home
+- https://sites.google.com/view/gdxdr26/call-for-papers
+- https://diglib.eg.org/handle/10.2312/3607331
+- https://eurovis27.github.io/web/
+- https://portal.core.edu.au/conf-ranks/?search=GDxDR&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 workshop is a half day; its day within EuroVis (May 31 to June 4) is not announced

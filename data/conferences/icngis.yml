@@ -1,0 +1,57 @@
+id: icngis
+name: ICNGIS
+full_name: International Conference on Next Generation Intelligent Systems
+type: conference
+tier: minor
+areas: [ai, communications, networking, security, general]
+region: south-asia
+language: english
+frequency: irregular
+organizer: Rajiv Gandhi Institute of Technology (RIT), Kottayam; technical co-sponsors IEEE Kerala Section and IEEE Industry Applications Society
+organizer_country: [india]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+fee: 5,000 INR Indian author, 200 USD foreign author (2026, IEEE member, early bird)
+typical:
+  deadline_months: [6]
+  conference_months: [11]
+links:
+  website: https://icngis2026.rit.ac.in/
+notes:
+- Government engineering college conference in Kottayam, Kerala, India
+- Editions so far in 2016, 2022 and 2026, so there is no fixed cycle
+- The 2016 and 2022 papers have IEEE DOIs; the 2026 proceedings will be submitted to IEEE Xplore
+- Single-blind review; papers up to 6 pages in IEEE format
+- Six tracks, from energy systems and next generation networks to computing, manufacturing and microelectronics
+- Online presentation is possible for international and out of state participants
+editions:
+- year: 2026
+  label: 3rd ICNGIS
+  start: 2026-11-19
+  end: 2026-11-21
+  location: Rajiv Gandhi Institute of Technology, Kottayam, India
+  url: https://icngis2026.rit.ac.in/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-06-15
+    tz: IST
+    label: Draft papers (extended from 2026-05-30)
+  - kind: notification
+    date: 2026-07-25
+    label: Moved from 2026-07-15
+  - kind: camera_ready
+    date: 2026-09-15
+    tz: IST
+    label: Moved from 2026-08-30
+sources:
+- https://icngis2026.rit.ac.in/
+- https://api.crossref.org/works/10.1109/icngis54955.2022.10079746
+- https://api.crossref.org/works/10.1109/icngis.2016.7854078
+- https://portal.core.edu.au/conf-ranks/?search=ICNGIS&by=all&source=ICORE2026
+unverified:
+- No deadline time stated (the site only says that dates are in Indian Standard Time)
+- Next edition not announced
+last_verified: 2026-12-23

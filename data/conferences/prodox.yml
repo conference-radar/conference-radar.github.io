@@ -1,0 +1,53 @@
+id: prodox
+name: ProDox (CHI)
+full_name: "The Proactivity Paradox: Rethinking Initiative, Agency, and Control in Human-AI Interactions (CHI Workshop)"
+type: workshop
+tier: minor
+areas: [ai, general]
+region: worldwide
+language: english
+organizer: Organizers from Salesforce, University of Washington, Cornell University, Carnegie Mellon University, Stanford University and NYU Shanghai; co-located with ACM CHI
+organizer_country: [usa]
+proceedings: CEUR-WS (planned, archival track only)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2]
+  conference_months: [5]
+links:
+  website: https://proactivity-paradox.github.io/
+notes:
+- ACM CHI 2027 workshop on when proactive AI should act, ask, defer or stay silent
+- Archival track with short papers of 5 to 9 CEUR standard pages, intended for CEUR-WS subject to publisher approval
+- Non-archival track with papers of 2 to 4 pages (references excluded) in ACM single-column format, also open to already published work
+- Each submission needs a short first-hand account (about 100 to 250 words) of an interaction with proactive AI
+- Submission through OpenReview; half-day, in person only, at least one author must attend
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: With CHI 2027
+  start: 2027-05-10
+  end: 2027-05-14
+  location: Pittsburgh, USA (with CHI 2027)
+  url: https://proactivity-paradox.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-02-08
+    time: "23:59"
+    tz: AoE
+    label: Archival and non-archival tracks
+  - kind: notification
+    date: 2027-02-25
+    time: "23:59"
+    tz: AoE
+sources:
+- https://proactivity-paradox.github.io/
+- https://chi2027.acm.org/authors/workshops/accepted-workshops/
+- https://portal.core.edu.au/conf-ranks/?search=ProDox&by=all&source=ICORE2026
+unverified:
+- The workshop day is not announced yet; the dates shown are those of CHI 2027
+- CEUR-WS publication is planned but not confirmed
+- Whether further editions are planned
+last_verified: 2026-12-23

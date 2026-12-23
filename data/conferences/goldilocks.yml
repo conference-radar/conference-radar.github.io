@@ -1,0 +1,62 @@
+id: goldilocks
+name: Goldilocks
+full_name: Goldilocks' Workshop on Finding "Just Right" in AI
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Goldilocks workshop organizers (National University of Singapore, CUHK-Shenzhen, Google DeepMind and others), co-located with ICLR
+organizer_country: [international]
+proceedings: None (non-archival; accepted papers on OpenReview)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2]
+  conference_months: [4]
+links:
+  website: https://goldilocks-workshop.github.io/
+notes:
+- ICLR 2027 workshop on sweet spots in agentic AI systems, covering saturation, budget allocation and synergy between components
+- Non-archival; accepted papers are public on OpenReview and the workshop site
+- Main track with full papers up to 8 pages and short papers up to 4 pages; Tiny Papers track up to 2 pages; double-blind review in the main track
+- Collaboration track for 2-page papers that build on an accepted workshop paper with a new collaborator; not peer reviewed
+- Each submission must nominate one reciprocal reviewer; papers already published at archival venues are not considered
+- Full day, in person; travel grants available
+- Not listed in CORE ICORE2026
+editions:
+- year: 2027
+  label: with ICLR 2027
+  start: 2027-04-29
+  end: 2027-04-30
+  location: San Francisco, California, USA (with ICLR 2027)
+  url: https://goldilocks-workshop.github.io/
+  deadlines:
+  - kind: submission
+    date: 2027-02-01
+    time: "23:59"
+    tz: AoE
+    label: Main and Tiny Papers tracks
+  - kind: notification
+    date: 2027-02-26
+    time: "23:59"
+    tz: AoE
+    label: Main and Tiny Papers tracks
+  - kind: camera_ready
+    date: 2027-04-01
+    time: "23:59"
+    tz: AoE
+    label: Main and Tiny Papers tracks
+  - kind: submission
+    date: 2027-04-27
+    time: "23:59"
+    tz: AoE
+    label: Collaboration track
+sources:
+- https://goldilocks-workshop.github.io/
+- https://portal.core.edu.au/conf-ranks/?search=Goldilocks&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The workshop is one day, April 29 or 30; the day is still to be set by ICLR

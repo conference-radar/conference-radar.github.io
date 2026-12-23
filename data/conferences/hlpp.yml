@@ -1,0 +1,68 @@
+id: hlpp
+name: HLPP
+full_name: International Symposium on High-Level Parallel Programming and Applications
+type: conference
+tier: minor
+areas: [systems, software]
+region: europe
+language: english
+frequency: annual
+organizer: HLPP Steering Committee; the host changes every year (2026 chairs from Huawei Paris, Mines Paris PSL and Université Paris-Est Créteil)
+organizer_country: [europe]
+proceedings: Special issue of the International Journal of Parallel Programming (Springer)
+archival: false
+rank:
+  core: C
+typical:
+  deadline_months: [4, 5]
+  conference_months: [7]
+links:
+  website: http://hlpp.net/
+notes:
+- Small two-day symposium held every July in Europe (Pisa 2024, Innsbruck 2025, Paris 2026)
+- Authors of accepted papers submit an extended version to a special issue of the International Journal of Parallel Programming, with a new full journal review
+- The 2026 site also links a proceedings document in the French open archive HAL; no publisher volume was found
+- Covers high-level parallel programming models, languages, compilers, runtime systems and tools for multicore, accelerators and clusters
+- Papers up to 20 pages in Springer Nature journal format; single-blind review with at least three reviewers
+- CORE lists it as International workshop on High-Level Parallel Programming and Applications
+editions:
+- year: 2025
+  start: 2025-07-03
+  end: 2025-07-04
+  location: Innsbruck, Austria
+  url: https://hlpp-conference.github.io/hlpp-2025/
+  deadlines:
+  - kind: abstract
+    date: 2025-05-02
+    tz: AoE
+  - kind: submission
+    date: 2025-05-09
+    tz: AoE
+  - kind: notification
+    date: 2025-06-06
+- year: 2026
+  start: 2026-07-09
+  end: 2026-07-10
+  location: Institut Henri Poincaré, Paris, France
+  url: https://sites.google.com/view/hlpp-2026/hlpp-2026
+  deadlines:
+  - kind: submission
+    date: 2026-04-26
+    tz: AoE
+    label: Extended from 2026-04-10
+  - kind: notification
+    date: 2026-05-31
+sources:
+- https://sites.google.com/view/hlpp-2026/hlpp-2026
+- https://sites.google.com/view/hlpp-2026/hlpp-2026/call-for-papers
+- https://sites.google.com/view/hlpp-2026/hlpp-2026/organization
+- https://sites.google.com/view/hlpp-2026/hlpp-2026/venue
+- https://hlpp-conference.github.io/hlpp-2025/
+- https://hlpp-conference.github.io/hlpp-2025/dates/
+- https://hlpp-conference.github.io/hlpp-2025/cfp/
+- http://hlpp.net/
+- https://portal.core.edu.au/conf-ranks/?search=HLPP&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The HAL proceedings document could not be opened (the site blocks automated access)
+- Next edition not announced yet

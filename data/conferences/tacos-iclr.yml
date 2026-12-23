@@ -1,0 +1,50 @@
+id: tacos-iclr
+name: TACoS
+full_name: Workshop on Trusting AI Co-Scientists in Experimental Life Sciences
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: irregular
+organizer: TACoS organizers (EMBL, Human Technopole, Genentech, Stanford University, Uppsala University); co-located with ICLR
+organizer_country: [europe, usa]
+proceedings: None (non-archival; accepted papers public on OpenReview)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [4]
+links:
+  website: https://tacos-workshop.github.io/
+notes:
+- ICLR 2027 workshop on evaluating AI co-scientists in experimental life science
+- Non-archival; accepted papers are public on OpenReview and listed on the workshop site
+- ML methods papers up to 8 pages; experimental applications, negative results and position papers up to 4 pages; demos with a 2-page description
+- Double-blind review with at least two reviews per paper; one author of each submission reviews up to three papers
+- Every submission must state its validation level, from retrospective to prospective wet lab
+- Biological foundation models studied in isolation and clinical decision support are out of scope
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: with ICLR 2027
+  location: San Francisco, USA (ICLR 2027)
+  url: https://tacos-workshop.github.io/
+  deadlines:
+  - kind: submission
+    date: 2027-01-27
+    tz: AoE
+  - kind: notification
+    date: 2027-02-23
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-03-25
+    tz: AoE
+sources:
+- https://tacos-workshop.github.io/
+- https://tacos-workshop.github.io/cfp.html
+- https://portal.core.edu.au/conf-ranks/?search=TACoS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Exact workshop day not assigned yet (April 29 or 30, 2027)

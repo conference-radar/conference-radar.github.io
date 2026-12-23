@@ -1,0 +1,63 @@
+id: dgpf
+name: DGPF Jahrestagung
+full_name: Scientific-Technical Annual Meeting of the German Society for Photogrammetry, Remote Sensing and Geoinformation (DGPF)
+name_local: Wissenschaftlich-Technische Jahrestagung der DGPF
+type: conference
+tier: domestic
+areas: [vision, ai]
+region: europe
+language: mixed
+frequency: annual
+organizer: DGPF (German Society for Photogrammetry, Remote Sensing and Geoinformation) with a local host university
+organizer_country: [europe]
+proceedings: DGPF Tagungsband (online, with DOI)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [11, 1]
+  conference_months: [3, 5]
+links:
+  website: https://www.dgpf.de/con/jt2027.html
+notes:
+- National German conference on photogrammetry, remote sensing and geoinformation; 2027 is the 47th edition, hosted by Leibniz University Hannover
+- Abstracts of up to 500 words are reviewed; full papers (5 to 12 pages) follow after acceptance and appear in the online proceedings with a DOI
+- Counted as non-archival here because only the abstracts are reviewed and the society publishes the proceedings itself
+- Contributions in German or English, as talks or posters
+- The two best proceedings papers receive awards of 1000 EUR each
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2026
+  start: 2026-03-25
+  end: 2026-03-27
+  location: Darmstadt, Germany
+  url: https://www.dgpf.de/con/jt2026.html
+  deadlines:
+  - kind: abstract
+    date: 2025-11-30
+  - kind: notification
+    date: 2025-12-18
+  - kind: submission
+    date: 2026-01-31
+    label: Full papers of accepted abstracts
+- year: 2027
+  start: 2027-05-19
+  end: 2027-05-21
+  location: Hannover, Germany
+  url: https://www.dgpf2027.uni-hannover.de/
+  deadlines:
+  - kind: abstract
+    date: 2027-01-15
+  - kind: notification
+    date: 2027-02-15
+  - kind: submission
+    date: 2027-03-31
+    label: Full papers of accepted abstracts
+sources:
+- https://www.dgpf2027.uni-hannover.de/
+- https://www.dgpf2027.uni-hannover.de/termine
+- https://www.dgpf2027.uni-hannover.de/beitragseinreichung
+- https://www.dgpf.de/src/tagung/jt2027/DGPF_call_english.pdf
+- https://www.dgpf.de/con/jt2026/termine.html
+- https://portal.core.edu.au/conf-ranks/?search=DGPF&by=all&source=ICORE2026
+last_verified: 2026-12-23

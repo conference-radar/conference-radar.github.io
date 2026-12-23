@@ -1,0 +1,69 @@
+id: qml-icoin
+name: QML (ICOIN)
+full_name: Workshop on Quantum Machine Learning (ICOIN)
+type: workshop
+tier: minor
+areas: [ai, networking, communications]
+region: southeast-asia
+language: english
+frequency: annual
+organizer: Korea University, Ajou University, Sookmyung Women's University and Chung-Ang University, co-located with ICOIN (KIISE)
+organizer_country: [korea]
+proceedings: IEEE Xplore (ICOIN proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [9, 10]
+  conference_months: [1]
+links:
+  website: https://icoin.org/workshop_qml
+notes:
+- Workshop of ICOIN, the information networking conference run by KIISE (Korea)
+- Quantum machine learning, quantum optimization and quantum communications for networks and learning systems
+- Full papers of 5 to 6 pages or short papers of 3 to 4 pages, submitted through EDAS
+- Chaired by Joongheon Kim (Korea University), who also co-chairs QML@ICCCN; the ICOIN workshop counts its own editions, 2nd in 2027
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition, with ICOIN 2026
+  start: 2026-01-16
+  end: 2026-01-16
+  location: Hanoi, Vietnam (with ICOIN 2026)
+  url: https://public.thinkonweb.com/sites/icoin2026/workshop_qml
+  deadlines:
+  - kind: submission
+    date: 2025-09-26
+  - kind: notification
+    date: 2025-11-15
+  - kind: camera_ready
+    date: 2025-12-05
+- year: 2027
+  label: 2nd edition, with ICOIN 2027
+  start: 2027-01-14
+  end: 2027-01-14
+  location: Nha Trang, Vietnam (with ICOIN 2027)
+  url: https://icoin.org/workshop_qml
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-10-23
+    label: Full and short papers (firm)
+  - kind: notification
+    date: 2026-11-13
+    label: ICOIN 2027 date
+  - kind: camera_ready
+    date: 2026-12-04
+    label: ICOIN 2027 date
+sources:
+- https://icoin.org/workshop_qml
+- https://icoin.org/program_glance
+- https://icoin.org/program_final
+- https://public.thinkonweb.com/sites/icoin2026/workshop_qml
+- https://public.thinkonweb.com/sites/icoin2026/program_glance
+- https://icoin.org/about_info
+- https://icoin.org/authors_paperSubmission
+- https://portal.core.edu.au/conf-ranks/?search=QML&by=all&source=ICORE2026
+unverified:
+- The workshop page does not name the proceedings; ICOIN states that its accepted and presented papers go to IEEE Xplore
+last_verified: 2026-12-23

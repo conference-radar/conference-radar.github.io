@@ -1,0 +1,54 @@
+id: snr-games
+name: SNR
+full_name: International Workshop on Symbolic and Numerical Reasoning about games
+type: workshop
+tier: minor
+areas: [software, general]
+region: europe
+language: english
+frequency: irregular
+organizer: Organizers from University of Liverpool, UMONS and University of Colorado Boulder, with CONFEST
+organizer_country: [europe, usa]
+proceedings: EPTCS (selected authors invited to submit full versions after the workshop)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6, 7]
+  conference_months: [9]
+links:
+  website: https://confest-2026.github.io/workshops/snr/
+notes:
+- Symbolic and numerical techniques for reasoning about games, with applications in verification, synthesis, reactive systems and probabilistic models
+- Submissions are extended abstracts of up to 2 pages without references (LIPIcs style) with lightweight peer review; ongoing work and already published work are welcome
+- Authors of selected original work are invited to submit a full version to formal proceedings in EPTCS
+- Earlier editions (2015 to 2022) ran as Symbolic and Numerical Methods for Reachability Analysis and as Symbolic-Numeric Methods for Reasoning about CPS and IoT
+- No edition between the 8th (2022) and the 9th (2026)
+- Co-located with other events (CAV, CPSWeek, ETAPS, CPS-IoT Week, then QONFEST and CONFEST since 2020)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 9th edition
+  start: 2026-09-05
+  end: 2026-09-05
+  location: Liverpool, United Kingdom (CONFEST 2026)
+  url: https://confest-2026.github.io/workshops/snr/
+  deadlines:
+  - kind: submission
+    date: 2026-07-09
+    tz: AoE
+    label: Extended abstracts (extended from June 29)
+  - kind: notification
+    date: 2026-07-20
+    tz: AoE
+sources:
+- https://confest-2026.github.io/workshops/snr/
+- https://confest-2026.github.io/program/snr/
+- https://easychair.org/cfp/snr26
+- https://mail.cmi.ac.in/mailman3/hyperkitty/list/fmindia@cmi.ac.in/thread/KADWJLRRF4FI766RIF7O5YF4EVBVUOQF/
+- https://cgi.cse.unsw.edu.au/~eptcs/forthcoming.cgi
+- https://portal.core.edu.au/conf-ranks/?search=SNR&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- EPTCS volume for 2026 is listed as forthcoming, not published yet; its full paper deadline is not public
+- Next edition not announced

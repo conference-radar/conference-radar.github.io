@@ -1,0 +1,53 @@
+id: ent
+name: EnT
+full_name: "International Workshop on Engineering Technologies and Computer Science: Innovation & Application"
+type: conference
+tier: minor
+areas: [general, ai]
+region: europe
+language: mixed
+frequency: irregular
+organizer: Institute for the History of Science and Technology (Russian Academy of Sciences), IEEE Computer Society Russian Chapter and University of Belgrade
+organizer_country: [other, europe]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [8, 9]
+  conference_months: [9, 10]
+links:
+  website: http://eh-t.ru/
+notes:
+- Standalone small event, called a workshop in 2017, 2025 and 2026 and a conference in between
+- Proceedings of 2017 to 2021 and 2025 are in IEEE Xplore
+- No edition between 2021 and 2025; the 2017 to 2021 editions were in Moscow, 2025 in Saint Petersburg and 2026 in Belgrade
+- The 2026 theme was digital humanism, AI ethics and social impact, with a computer science section
+- Abstracts are reviewed first; recommended papers of 3 to 8 pages in English are submitted after the event
+- Talks in English, Russian or Serbian; partly online
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 7th EnT
+  start: 2026-09-15
+  end: 2026-09-16
+  location: Belgrade, Serbia (partly online)
+  url: http://eh-t.ru/
+  deadlines:
+  - kind: abstract
+    date: 2026-08-16
+  - kind: notification
+    date: 2026-08-30
+  - kind: camera_ready
+    date: 2026-09-27
+    label: Final paper
+sources:
+- http://eh-t.ru/
+- http://eh-t.ru/ent2025.shtml
+- https://api.crossref.org/works?query.container-title=2021+Engineering+Technologies+and+Computer+Science+EnT&filter=type:proceedings-article
+- https://portal.core.edu.au/conf-ranks/?search=engineering+technologies+and+computer&by=title&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2026 page promises an electronic library indexed in Scopus but does not name IEEE Xplore for the 2026 volume itself
+- Deadline time zone not stated
+- Next edition not announced yet

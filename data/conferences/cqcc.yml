@@ -1,0 +1,61 @@
+id: cqcc
+name: CQCC
+full_name: CCF Quantum Computation Conference
+name_local: CCF量子计算大会
+type: conference
+tier: domestic
+areas: [general, ai, crypto]
+region: china
+language: mixed
+frequency: annual
+organizer: CCF (China Computer Federation), Technical Committee on Quantum Computing; 2026 jointly with the Chinese Physical Society
+organizer_country: [china]
+proceedings: Springer CCIS
+archival: true
+acceptance_rate: 22% (2025, 11 of 50 in the CCIS volume)
+fee: 1100 to 1400 CNY for CCF student members, 1300 to 1600 CNY for non-member students, 3200 to 4000 CNY for other non-members (2026)
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4]
+  conference_months: [7, 8]
+links:
+  website: https://conf.ccf.org.cn/CQCC2026
+notes:
+- National quantum computing conference of the China Computer Federation (CCF); 2026 was the 5th edition, held together with the 5th Greater Bay Area Quantum Science Forum
+- The 2025 papers are in Springer CCIS volume 2733 (Quantum Computation)
+- For 2026, original full papers (10 to 12 pages) were tentatively planned for a Springer LNCS or CCIS volume, only when the authors agree; otherwise they are presented without publication
+- Already published work can be presented from a 1 to 2 page extended abstract, which is not published
+- Covers quantum hardware, software and theory, quantum algorithms, and AI for quantum research
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2025
+  start: 2025-07-21
+  end: 2025-07-23
+  location: Chengdu, China
+  url: https://doi.org/10.1007/978-981-95-4791-3
+- year: 2026
+  start: 2026-08-03
+  end: 2026-08-05
+  location: Shenzhen, China
+  url: https://conf.ccf.org.cn/CQCC2026
+  deadlines:
+  - kind: submission
+    date: 2026-04-30
+    label: CQCC papers
+  - kind: notification
+    date: 2026-05-25
+  - kind: camera_ready
+    date: 2026-06-10
+    label: Original full papers
+  - kind: submission
+    date: 2026-07-01
+    label: Greater Bay Area Quantum Science Forum (no proceedings)
+sources:
+- https://conf.ccf.org.cn/CQCC2026
+- https://conf.ccf.org.cn/web/html7/HYJS.html?channelId=4c793959704e4346b0edb5da6a731842&globalId=m1452684893506113536176638866819
+- https://doi.org/10.1007/978-981-95-4791-3
+- https://portal.core.edu.au/conf-ranks/?search=CQCC&by=all&source=ICORE2026
+unverified:
+- Whether the 2026 papers appear in Springer LNCS or CCIS (the call says tentative)
+last_verified: 2026-12-23

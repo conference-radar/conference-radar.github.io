@@ -1,0 +1,72 @@
+id: fmlds
+name: FMLDS
+full_name: IEEE International Conference on Future Machine Learning and Data Science
+type: conference
+tier: minor
+areas: [ai, data]
+region: worldwide
+language: english
+frequency: annual
+organizer: Global Circle for Scientific, Technological and Management Research (GCSTMR, Sydney), sponsored by IEEE NSW Section
+organizer_country: [australia]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+fee: 700 EUR (2027, early, non-IEEE author); 600 EUR IEEE author; 500 EUR non-IEEE student author
+typical:
+  deadline_months: [2, 7, 8]
+  conference_months: [7, 11]
+links:
+  website: https://fmlds.org/
+notes:
+- Organized by GCSTMR, a Sydney-based organization, with a local university host each year
+- Sponsored by the IEEE New South Wales Section; the IEEE Germany Section is technical sponsor in 2027
+- Held in Los Angeles in 2025 and Kobe (University of Hyogo) in 2026; Darmstadt in July 2027 with THM as local organizer
+- Papers of the 2024 and 2025 editions are published by IEEE; 2027 papers are submitted to IEEE Xplore subject to its scope and quality requirements
+- Regular papers of 4 to 6 pages or 1-page abstracts, reviewed by at least two referees; oral, poster and virtual presentation
+- Deadlines were extended or a second round was opened in 2025 and 2026
+- Moves from November to July in 2027
+- Not listed in CORE ICORE2026
+editions:
+- year: 2026
+  start: 2026-11-20
+  end: 2026-11-23
+  location: University of Hyogo, Kobe, Japan
+  url: https://fmlds.org/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-07-31
+    time: "23:59"
+    tz: AoE
+    label: 2nd round
+  - kind: notification
+    date: 2026-08-30
+    label: 2nd round
+  - kind: camera_ready
+    date: 2026-09-27
+- year: 2027
+  start: 2027-07-12
+  end: 2027-07-15
+  location: Maritim Hotel, Darmstadt, Germany
+  url: https://fmlds.org/2027/
+  deadlines:
+  - kind: submission
+    date: 2027-02-28
+    label: Full papers and abstracts
+  - kind: notification
+    date: 2027-04-15
+  - kind: camera_ready
+    date: 2027-05-15
+sources:
+- https://fmlds.org/2027/
+- https://fmlds.org/2027/registration.php
+- https://fmlds.org/2027/committee.php
+- https://fmlds.org/2026/
+- https://fmlds.org/2026/calls.php
+- https://fmlds.org/2025/
+- https://api.crossref.org/works?query.container-title=Future+Machine+Learning+and+Data+Science+FMLDS
+- https://portal.core.edu.au/conf-ranks/?search=FMLDS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- First-round deadline of the 2026 edition

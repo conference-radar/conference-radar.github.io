@@ -1,0 +1,81 @@
+id: icsc-systems-control
+name: IEEE ICSC (Systems and Control)
+full_name: International Conference on Systems and Control
+type: conference
+tier: minor
+areas: [systems, ai, general]
+region: worldwide
+language: english
+frequency: annual
+organizer: Yearly local hosts under a mostly French steering committee (2026 ISEP, Polytechnic of Porto; 2027 LIS, University of Caen Normandy and ENSICAEN)
+organizer_country: [europe]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6, 9]
+  conference_months: [10, 11, 12]
+links:
+  website: https://icsc.conference.univ-poitiers.fr/
+notes:
+- Control theory conference held in France, North Africa and Portugal; listed in the IEEE Control Systems Society calendar in 2025
+- Recent places were Marseille 2022, Sousse 2023, Batna 2024, Marrakesh 2025, Porto 2026 and Caen 2027
+- Papers of the 2021 to 2025 editions have IEEE DOIs
+- Peer reviewed; six pages in IEEE format, up to two extra pages at 40 EUR each
+- Covers robust, nonlinear and intelligent control, fault diagnosis, robotics, networks and power systems
+- Not the IEEE ICSC on Semantic Computing
+editions:
+- year: 2025
+  label: 13th ICSC
+  start: 2025-10-22
+  end: 2025-10-24
+  location: Marrakesh, Morocco
+  url: https://ieeecss.org/event/ieee-2025-13th-international-conference-systems-and-control
+  status: confirmed
+- year: 2026
+  label: 14th ICSC
+  start: 2026-12-16
+  end: 2026-12-18
+  location: Porto, Portugal
+  url: https://www.gecad.isep.ipp.pt/cfp-30-09-2026-ieee-icsc-2026/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-09-30
+  - kind: notification
+    date: 2026-11-10
+  - kind: camera_ready
+    date: 2026-11-30
+- year: 2027
+  label: 15th ICSC
+  start: 2027-10-27
+  end: 2027-10-29
+  location: Caen, France
+  url: https://icsc.conference.univ-poitiers.fr/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-06-15
+  - kind: other
+    date: 2027-06-30
+    label: Invited session summaries
+  - kind: notification
+    date: 2027-07-30
+  - kind: camera_ready
+    date: 2027-09-30
+sources:
+- https://icsc.conference.univ-poitiers.fr/
+- https://icsc.conference.univ-poitiers.fr/callForPapers.php
+- https://icsc.conference.univ-poitiers.fr/committees.php
+- https://www.gecad.isep.ipp.pt/cfp-30-09-2026-ieee-icsc-2026/
+- https://www.gecad.isep.ipp.pt/wp-content/uploads/2026/06/ICSC26-Call-for-papers.pdf
+- https://ieeecss.org/event/ieee-2025-13th-international-conference-systems-and-control
+- https://api.crossref.org/works/10.1109/icsc67755.2025.11334733
+- https://api.crossref.org/works/10.1109/icsc57768.2022.9993914
+- https://portal.core.edu.au/conf-ranks/?search=ICSC&by=all&source=ICORE2026
+unverified:
+- No deadline time or time zone stated
+- The 2027 pages do not yet mention IEEE Xplore or name the technical co-sponsor
+- The 2026 call for papers PDF marked its dates as tentative; the organizer's web page gives the same dates without that mark
+last_verified: 2026-12-23

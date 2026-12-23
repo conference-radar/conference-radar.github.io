@@ -1,0 +1,57 @@
+id: q-set
+name: Q-SET
+full_name: International Workshop on Quantum Software Engineering and Technology
+type: workshop
+tier: minor
+areas: [software]
+region: north-america
+language: english
+organizer: University of Castilla-La Mancha, University of Extremadura, University of Jyvaskyla and National University of La Plata; co-located with IEEE Quantum Week (QCE)
+organizer_country: [europe, other]
+proceedings: IEEE Xplore (QCE proceedings, Volume 2)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6, 7]
+  conference_months: [9]
+links:
+  website: https://athena.spilab.es/q-set-2026-home/
+notes:
+- One-day workshop of IEEE Quantum Week on engineering methods for quantum software (design, testing, services, tooling)
+- 6th edition in 2026; the first was held online with QCE 2020
+- Papers of 4 pages including references, in IEEE format, reviewed by at least three reviewers
+- Accepted papers are included in Volume 2 of the QCE proceedings
+- At least one author must register for QCE and present
+- Different from Q-SE, the quantum software engineering workshop at ICSE
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 6th edition, with IEEE QCE 2026
+  start: 2026-09-16
+  end: 2026-09-16
+  location: Toronto, Canada (with IEEE QCE 2026)
+  url: https://athena.spilab.es/q-set-2026-home/
+  deadlines:
+  - kind: abstract
+    date: 2026-06-29
+    label: Extended from June 22
+  - kind: submission
+    date: 2026-07-09
+    label: Extended from June 29
+  - kind: notification
+    date: 2026-07-20
+  - kind: camera_ready
+    date: 2026-07-27
+sources:
+- https://athena.spilab.es/q-set-2026-home/
+- https://athena.spilab.es/q-set-2026-organizers/
+- https://athena.spilab.es/q-set-2026-program/
+- https://qce.quantum.ieee.org/2026/wp-content/uploads/sites/13/2026/08/QCE26-WKS-TUT-PN-BOF-Schedule-V267.pdf
+- https://quset.github.io/
+- https://portal.core.edu.au/conf-ranks/?search=Q-SET&by=all&source=ICORE2026
+unverified:
+- Next edition not announced
+- Deadline time zone not stated
+- The workshop page names the QCE proceedings but not IEEE Xplore, where QCE proceedings appear
+last_verified: 2026-12-23

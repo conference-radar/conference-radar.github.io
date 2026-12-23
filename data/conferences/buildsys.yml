@@ -1,0 +1,89 @@
+id: buildsys
+name: BuildSys
+full_name: ACM International Conference on Systems for Energy-Efficient Buildings, Cities, and Transportation
+type: conference
+tier: major
+areas: [systems, networking, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: ACM (SIGEnergy)
+organizer_country: [international]
+proceedings: ACM DL
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1, 2]
+  conference_months: [6]
+links:
+  website: https://buildsys.acm.org/
+notes:
+- Single-track ACM conference on sensing, computing and control systems for buildings, cities and transportation
+- Began as a workshop at ACM SenSys (2009 to 2013); a conference since 2014
+- Held in November in 2025 and in June since 2026, when it joined ACM e-Energy in ACM Sustainability Week; 2027 is part of FCRC in Atlanta
+- Regular papers up to 10 pages and notes papers up to 4 pages, excluding references; double-blind review with a one-shot revision
+- Proceedings in the ACM Digital Library
+- ACM open access fees apply to authors whose institution is not in ACM Open (500 USD for ACM or SIG members, 750 USD otherwise in 2027)
+- Recent editions in Boston (2022), Istanbul (2023), Hangzhou (2024), Golden, Colorado (2025) and Banff (2026)
+- Posters, demos, workshops and tutorials have separate calls; 2027 poster and demo abstracts are due 2027-03-23
+- Not listed in ICORE2026; it was ranked A in CORE2018 and removed from the list in 2020
+editions:
+- year: 2026
+  label: 13th edition
+  start: 2026-06-22
+  end: 2026-06-25
+  location: Banff, Alberta, Canada
+  url: https://www.buildsys.energy.hosting.acm.org/2026/
+  deadlines:
+  - kind: abstract
+    date: 2026-01-22
+    time: "23:59"
+    tz: AoE
+  - kind: submission
+    date: 2026-02-05
+    time: "23:59"
+    tz: AoE
+    label: Papers (extended from 2026-01-29)
+  - kind: notification
+    date: 2026-04-03
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-05-12
+- year: 2027
+  label: 14th edition
+  start: 2027-06-06
+  end: 2027-06-09
+  location: Atlanta, GA, USA
+  url: https://www.buildsys.energy.hosting.acm.org/2027/
+  deadlines:
+  - kind: abstract
+    date: 2027-01-07
+    time: "23:59"
+    tz: AoE
+  - kind: submission
+    date: 2027-01-14
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-03-19
+    time: "23:59"
+    tz: AoE
+  - kind: other
+    date: 2027-03-26
+    tz: AoE
+    label: One-shot revision
+  - kind: camera_ready
+    date: 2027-04-02
+    tz: AoE
+sources:
+- https://www.buildsys.energy.hosting.acm.org/
+- https://www.buildsys.energy.hosting.acm.org/2027/
+- https://www.buildsys.energy.hosting.acm.org/2027/cfp/
+- https://www.buildsys.energy.hosting.acm.org/2026/
+- https://www.buildsys.energy.hosting.acm.org/2026/cfp/
+- https://www.buildsys.energy.hosting.acm.org/2025/
+- https://portal.core.edu.au/conf-ranks/2175
+- https://portal.core.edu.au/conf-ranks/?search=BuildSys&by=all&source=ICORE2026
+last_verified: 2026-12-23

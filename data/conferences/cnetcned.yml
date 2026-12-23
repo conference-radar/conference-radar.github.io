@@ -1,0 +1,60 @@
+id: cnetcned
+name: CNETCNED
+full_name: CCF Symposium on Computer Network Teaching and Computer Network Engineering Discipline Construction
+name_local: 全国高校计算机网络教学暨网络工程专业建设研讨会
+type: conference
+tier: minor
+areas: [networking, security, general]
+region: china
+language: mixed
+frequency: annual
+organizer: CCF (China Computer Federation), technical committees on Internet, computer education, and network and data
+  communications
+organizer_country: [china]
+proceedings: Springer CCIS
+archival: true
+indexing: [EI]
+rank:
+  core: Unranked
+fee: 1800 CNY non-member, 1500 CNY CCF member (2026, from August 1)
+typical:
+  deadline_months: [6, 7]
+  conference_months: [8]
+links:
+  website: https://conf.ccf.org.cn/cnetcned2026
+notes:
+- National symposium on teaching computer networks and running network engineering programs, held since 2008; 2026 was the
+  17th edition, hosted with Suzhou University of Technology
+- Mostly about education, but also takes papers on network technologies, AI and cybersecurity
+- English papers are published by Springer (the 2025 volume is in Communications in Computer and Information Science)
+- Good Chinese papers are recommended to journals such as Computer Education
+- The Springer volume of 2025 (Dalian) has 14 full papers from 50 submissions
+- Not ranked in CORE ICORE2026
+editions:
+- year: 2026
+  label: 17th CNETCNED
+  start: 2026-08-08
+  end: 2026-08-10
+  location: Hotel Nikko Changshu, Changshu, China
+  url: https://conf.ccf.org.cn/cnetcned2026
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-07-20
+    label: Papers (extended)
+  - kind: notification
+    date: 2026-07-25
+  - kind: camera_ready
+    date: 2026-08-05
+sources:
+- https://conf.ccf.org.cn/cnetcned2026
+- https://conf.ccf.org.cn/web/html6/GYHY.html?channelId=45b1e1143bb140c7aaed1da4e9221d4e&globalId=m1496516587413442560177683895837
+- https://conf.ccf.org.cn/web/html6/TYMB.html?channelId=8a9e3a9d9d6d3b2f019db508e6ca0330&globalId=m1496516587413442560177683895837
+- https://link.springer.com/book/10.1007/978-981-95-7124-6
+- https://api.crossref.org/works/10.1007/978-981-95-7124-6
+- https://portal.core.edu.au/conf-ranks/?search=CNETCNED&by=all&source=ICORE2026
+unverified:
+- The original 2026 deadline differs between the Chinese call (June 22) and the English call (July 18); both give July 20
+  as the extended date
+- The 2026 call says Springer without naming the series; CCIS is taken from the 2025 volume
+last_verified: 2026-12-23

@@ -1,0 +1,78 @@
+id: pcc-ccf
+name: PCC (CCF)
+full_name: National Conference on Pervasive Computing
+name_local: 全国普适计算学术会议
+type: conference
+tier: domestic
+areas: [general, systems, networking]
+region: china
+language: mixed
+frequency: annual
+organizer: CCF (China Computer Federation), Technical Committee on Pervasive Computing
+organizer_country: [china]
+proceedings: Springer proceedings (English papers)
+archival: true
+indexing: [EI]
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6]
+  conference_months: [8]
+links:
+  website: https://hhme.ccf.org.cn/ZGTZ_PCC_Eng.html
+notes:
+- National Chinese conference on pervasive and ubiquitous computing, sensing and mobile systems
+- Held inside the CCF HHME joint conference together with CHCI, the Chinese HCI conference, but with its own call and program chairs
+- Long papers of 8 to 10 pages and short papers of 4 to 6 pages, in Chinese or English
+- Accepted original English papers go to Springer proceedings indexed by EI; selected papers are recommended to journals such as CCF Transactions on Pervasive Computing and Interaction
+- Also takes 1-page extended abstracts, exchange papers (recent work from UbiComp, MobiCom, SenSys, PerCom and similar) and tech demos
+- Different from PCC, the Polish Control Conference
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 21st PCC (HHME 2025)
+  start: 2025-08-21
+  end: 2025-08-25
+  location: Dalian, China
+  url: https://hhme.ccf.org.cn/history/2025/ZGTZ_PCC.html
+  deadlines:
+  - kind: submission
+    date: 2025-06-15
+    tz: UTC+8
+  - kind: notification
+    date: 2025-07-15
+    tz: UTC+8
+- year: 2026
+  label: 22nd PCC (HHME 2026)
+  start: 2026-08-15
+  end: 2026-08-17
+  location: Changsha, China
+  url: https://hhme.ccf.org.cn/ZGTZ_PCC_Eng.html
+  deadlines:
+  - kind: submission
+    date: 2026-06-20
+    time: "23:59"
+    tz: UTC+8
+  - kind: notification
+    date: 2026-07-01
+    time: "23:59"
+    tz: UTC+8
+  - kind: camera_ready
+    date: 2026-07-09
+    time: "23:59"
+    tz: UTC+8
+  - kind: other
+    date: 2026-06-30
+    time: "23:59"
+    tz: UTC+8
+    label: Tech demo submission
+sources:
+- https://hhme.ccf.org.cn/ZGTZ_PCC_Eng.html
+- https://hhme.ccf.org.cn/ZGTZ_PCC.html
+- https://hhme.ccf.org.cn/history/2025/ZGTZ_PCC.html
+- https://portal.core.edu.au/conf-ranks/?search=PCC&by=all&source=ICORE2026
+unverified:
+- Springer series of the 2026 proceedings is not named in the call
+- Where accepted Chinese papers appear, apart from journal recommendations
+- PCC 2027 dates and location not announced
+last_verified: 2026-12-23

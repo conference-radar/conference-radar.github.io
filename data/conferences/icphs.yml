@@ -1,0 +1,79 @@
+id: icphs
+name: ICPhS
+full_name: International Congress of Phonetic Sciences
+type: conference
+tier: minor
+areas: [nlp]
+region: worldwide
+language: english
+frequency: irregular
+organizer: International Phonetic Association (IPA)
+organizer_country: [international]
+proceedings: ICPhS proceedings (International Phonetic Association website)
+archival: true
+rank:
+  core: Unranked
+fee: 525 CAD member student, 625 CAD non-member student (2027, early bird)
+typical:
+  deadline_months: [1, 10]
+  conference_months: [8]
+links:
+  website: https://www.internationalphoneticassociation.org/content/icphs
+notes:
+- Main international congress on phonetics, held once every four years under the International Phonetic Association
+- Mostly phonetics and linguistics; speech technology is one of the scientific areas and a theme in 2027
+- Recent congresses drew 800 to 1000 participants each
+- Double-blind review of full papers, up to four pages plus one page for references
+- Congress proceedings are free on the association website
+- Location rotates worldwide (Hong Kong 2011, Glasgow 2015, Melbourne 2019, Prague 2023, Victoria 2027)
+- An individual may be first author on only one paper
+editions:
+- year: 2023
+  label: 20th ICPhS
+  start: 2023-08-07
+  end: 2023-08-11
+  location: Prague, Czech Republic
+  url: https://fu.ff.cuni.cz/icphs2023/www.icphs2023.org/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2023-01-02
+    tz: CET
+    label: Extended from 2022-12-01
+  - kind: submission
+    date: 2023-01-06
+    tz: CET
+    label: Full papers (extended from 2022-12-08)
+  - kind: notification
+    date: 2023-03-31
+    label: Moved from 2023-02-28
+  - kind: camera_ready
+    date: 2023-04-28
+    label: Moved from 2023-04-10
+- year: 2027
+  label: 21st ICPhS
+  start: 2027-08-09
+  end: 2027-08-13
+  location: Victoria, British Columbia, Canada
+  url: https://icphs2027.ca/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-10-09
+    label: Full papers
+  - kind: notification
+    date: 2027-01-30
+    label: Delayed from 2026-12-15
+  - kind: camera_ready
+    date: 2027-03-07
+    label: Final revised papers
+sources:
+- https://icphs2027.ca/
+- https://icphs2027.ca/call-for-papers/
+- https://icphs2027.ca/registration/
+- https://www.internationalphoneticassociation.org/content/icphs
+- https://fu.ff.cuni.cz/icphs2023/www.icphs2023.org/
+- https://portal.core.edu.au/conf-ranks/?search=ICPhS&by=all&source=ICORE2026
+unverified:
+- No deadline time or time zone stated for 2027
+last_verified: 2026-12-23

@@ -1,0 +1,51 @@
+id: ccf-harsh-environment
+name: CCF Harsh Environment Computers Conference
+full_name: National Annual Conference on Harsh Environment Computers
+name_local: 全国抗恶劣环境计算机学术年会
+type: conference
+tier: domestic
+areas: [systems, networking, software]
+region: china
+language: chinese
+frequency: annual
+organizer: CCF (China Computer Federation) Technical Committee on Harsh Environment Computers
+organizer_country: [china]
+proceedings: Conference proceedings volume (论文集); papers are also recommended to the journal Computer Engineering and Design
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [8]
+  conference_months: [11]
+links:
+  website: https://conf.ccf.org.cn/1aGUi7F
+notes:
+- National conference of the China Computer Federation (CCF) on rugged and embedded computers; 2026 was the 36th edition and marked 40 years of the technical committee
+- Topics include edge and embedded computing, space computing, time-sensitive networking, compilers, hardware and software security, and hardening
+- Papers of about 5000 to 10000 Chinese characters, submitted through the CCF system
+- Papers must be unclassified, and the first author's institution must supply a confidentiality review certificate
+- No formal publisher is named for the proceedings volume
+- The English name is a translation of the Chinese name
+editions:
+- year: 2026
+  label: 36th edition
+  start: 2026-11-13
+  end: 2026-11-15
+  location: Changsha, China
+  url: https://conf.ccf.org.cn/1aGUi7F
+  deadlines:
+  - kind: submission
+    date: 2026-08-15
+  - kind: camera_ready
+    date: 2026-10-16
+    label: Revised papers
+sources:
+- https://conf.ccf.org.cn/1aGUi7F
+- https://conf.ccf.org.cn/web/api/meetingInfo.action?meetingId=m1481550971007012864177327087737
+- https://portal.core.edu.au/conf-ranks/?by=all&source=ICORE2026&search=Harsh
+unverified:
+- Official English name
+- The CCF submission system stayed open until 2026-11-15, later than the deadline in the call for papers
+- The call for papers gives November 14 to 15; the later event page gives November 13 to 15 (registration on November 13)
+- 2027 dates and location
+last_verified: 2026-12-23

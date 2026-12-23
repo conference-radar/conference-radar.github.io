@@ -1,0 +1,52 @@
+id: ml4d
+name: ML4D
+full_name: Machine Learning for Defence
+type: conference
+tier: minor
+areas: [ai, security, systems]
+region: europe
+language: english
+organizer: Fraunhofer IOSB and FKIE, Helmut Schmidt University Hamburg, German Aerospace Center (DLR) and University of the Bundeswehr Munich
+organizer_country: [europe]
+proceedings: openHSU (Helmut Schmidt University Press)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [12]
+  conference_months: [3]
+links:
+  website: https://www.hsu-hh.de/imb/en/organized-events/ml4d
+notes:
+- New German research conference on AI and machine learning for security and defence; the 1st edition is in March 2027
+- Held at the Fraunhofer Forum in Berlin, jointly with the 10th ML4CPS conference on the day before
+- Topics include autonomy and agentic AI, neuro-symbolic AI, sensor fusion, assurance and certification, scarce and synthetic data, edge AI and AI for cyber defence
+- Single-blind peer review, up to 8 pages plus 2 pages for references
+- Accepted papers are published by Helmut Schmidt University Press (openHSU) with a DOI
+- All submissions must be unclassified and cleared for public release by the authors' organisations
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: 1st edition
+  start: 2027-03-12
+  end: 2027-03-12
+  location: Berlin, Germany (Fraunhofer Forum)
+  url: https://www.hsu-hh.de/imb/en/organized-events/ml4d
+  deadlines:
+  - kind: abstract
+    date: 2026-12-09
+    label: Title and abstract registration
+  - kind: submission
+    date: 2026-12-16
+    label: Full paper
+  - kind: notification
+    date: 2027-01-18
+  - kind: camera_ready
+    date: 2027-02-26
+sources:
+- https://www.hsu-hh.de/imb/en/organized-events/ml4d
+- https://portal.core.edu.au/conf-ranks/?search=ML4D&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- First edition; not known whether it will recur every year
+- Time and time zone of the deadlines not stated

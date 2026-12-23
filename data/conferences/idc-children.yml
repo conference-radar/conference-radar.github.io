@@ -1,0 +1,87 @@
+id: idc-children
+name: ACM IDC
+full_name: ACM Interaction Design and Children Conference
+type: conference
+tier: major
+areas: [general]
+region: worldwide
+language: english
+frequency: annual
+organizer: ACM SIGCHI
+organizer_country: [international]
+proceedings: ACM DL
+archival: true
+rank:
+  core: B
+  ccf: C
+typical:
+  deadline_months: [1]
+  conference_months: [6]
+links:
+  website: https://idc.hosting.acm.org/2027/
+notes:
+- ACM SIGCHI conference on child-centered design, learning and interaction technology for ages 0 to 18
+- CORE ICORE2026 rank B; class C on the CCF 2026 list (human-computer interaction)
+- Full papers under 10000 words and short papers under 6000 words, excluding references; anonymized submission through PCS
+- All accepted full and short papers are archival ACM publications in the ACM Digital Library
+- Every paper needs a section on the selection and participation of children
+- Planned for 2027 (pending ACM approval), a limit on first-author submissions and three reviews from the authors of each submission
+- ACM open access charges apply to full and short papers unless the institution is an ACM Open member or a waiver is granted
+- Other tracks include pictorials, work in progress, demos, workshops and a doctoral consortium
+- Not related to IDC, the International Symposium on Intelligent Distributed Computing
+editions:
+- year: 2026
+  label: 25th conference
+  start: 2026-06-22
+  end: 2026-06-25
+  location: Brighton, UK
+  url: https://idc.acm.org/2026/
+  deadlines:
+  - kind: abstract
+    date: 2026-01-20
+    tz: AoE
+    label: Full and short papers
+  - kind: submission
+    date: 2026-01-27
+    tz: AoE
+    label: Full and short papers
+  - kind: notification
+    date: 2026-03-26
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-04-21
+    tz: AoE
+- year: 2027
+  label: 26th conference
+  start: 2027-06-21
+  end: 2027-06-24
+  location: University of Washington, Seattle, USA
+  url: https://idc.hosting.acm.org/2027/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2027-01-18
+    tz: AoE
+    label: Full and short papers
+  - kind: submission
+    date: 2027-01-25
+    tz: AoE
+    label: Full and short papers
+  - kind: notification
+    date: 2027-03-22
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-04-19
+    tz: AoE
+sources:
+- https://idc.hosting.acm.org/2027/
+- https://idc.hosting.acm.org/2027/calls/full-and-short-papers/
+- https://idc.hosting.acm.org/2027/calls/
+- https://idc.hosting.acm.org/2026/index.php
+- https://idc.hosting.acm.org/2026/calls/full-and-short-papers/
+- https://portal.core.edu.au/conf-ranks/?search=IDC&by=all&source=ICORE2026
+- https://github.com/ccfddl/ccf-deadlines/blob/main/.readme_assets/ccf_recommended_2026.pdf
+unverified:
+- ACM article processing charge rates for 2027 to be confirmed
+- CCF rank checked via the ccfddl mirror of the CCF 2026 list PDF, not on ccf.org.cn directly (site behind a captcha)
+last_verified: 2026-12-23

@@ -1,0 +1,70 @@
+id: cpss-konvens
+name: CPSS (NLP)
+full_name: Workshop on Computational Linguistics for the Political and Social Sciences
+type: workshop
+tier: minor
+areas: [nlp, ai]
+region: europe
+language: english
+frequency: annual
+organizer: CPSS special interest group of the GSCL (German Society for Computational Linguistics and Language Technology), co-located with KONVENS
+organizer_country: [europe]
+proceedings: ACL Anthology
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6, 7]
+  conference_months: [9]
+links:
+  website: https://sites.google.com/view/cpss2026konvens/home-page
+notes:
+- Workshop on NLP and text-as-data methods for political and social science, held with KONVENS every year since 2021
+- Archival long papers (8 pages) and short papers (4 pages), published in the ACL Anthology according to the 2026 call; submissions are anonymized
+- Papers already reviewed on OpenReview (ARR) can be committed directly
+- Non-archival 1-page abstracts and 2-page PhD project abstracts are also accepted
+- 2026 special theme was human perspectives and LLMs, with a new PhD Forum
+- Supported by GESIS (Leibniz Institute for the Social Sciences)
+- Not the ACM Cyber-Physical System Security Workshop, which has the same acronym
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-09-10
+  end: 2025-09-11
+  location: Hildesheim, Germany (with KONVENS 2025)
+  url: https://cpss-sig.github.io/CPSS-2025/
+  deadlines:
+  - kind: submission
+    date: 2025-06-20
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2025-08-04
+  - kind: camera_ready
+    date: 2025-08-15
+- year: 2026
+  start: 2026-09-14
+  end: 2026-09-15
+  location: Hamburg, Germany (with KONVENS 2026)
+  url: https://sites.google.com/view/cpss2026konvens/home-page
+  deadlines:
+  - kind: submission
+    date: 2026-07-10
+    label: Direct submission (archival and non-archival)
+  - kind: submission
+    date: 2026-07-15
+    label: ARR commitment (archival only)
+  - kind: notification
+    date: 2026-08-07
+  - kind: camera_ready
+    date: 2026-08-15
+sources:
+- https://sites.google.com/view/cpss2026konvens/home-page
+- https://sites.google.com/view/cpss2026konvens/call-for-papers
+- https://cpss-sig.github.io/CPSS-2025/
+- https://aclanthology.org/venues/cpss/
+- https://portal.core.edu.au/conf-ranks/?search=CPSS&by=all&source=ICORE2026
+unverified:
+- The ACL Anthology venue page lists only the 2023 and 2024 volumes so far; the 2025 and 2026 volumes were not there on 2026-12-23
+- Time zone of the 2026 deadlines (not stated)
+last_verified: 2026-12-23

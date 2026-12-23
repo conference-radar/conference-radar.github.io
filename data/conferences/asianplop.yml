@@ -1,0 +1,100 @@
+id: asianplop
+name: AsianPLoP
+full_name: Asian Conference on Pattern Languages of Programs, People, and Practices
+type: conference
+tier: minor
+areas: [software]
+region: asia-pacific
+language: mixed
+frequency: annual
+organizer: The Hillside Group with local hosts (2027 with SEAT and National Taiwan Ocean University)
+organizer_country: [usa, taiwan]
+proceedings: Hillside Group proceedings (plopcon.org)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [12, 1]
+  conference_months: [3]
+links:
+  website: https://plopcon.org/asianplop
+notes:
+- Asian edition of the PLoP conference on patterns and pattern languages, started in 2010; sister venues are PLoP and EuroPLoP
+- Covers patterns in software and AI systems as well as organizations, education and other designed systems
+- Papers in English, Chinese or Japanese; Chinese and Japanese papers need an English title and abstract
+- Papers are screened, shepherded by an experienced author, peer reviewed, then discussed in Writers' Workshops at the conference; the proceedings version is due afterwards
+- 2027 adds an interactive presentation track (talk or poster) with a later deadline
+- Published in the Hillside proceedings series; the 2010 and 2011 proceedings are listed in the ACM Digital Library, later ones only on the PLoP site
+- Selected computing papers in English are invited to a special issue of the Journal of Information Science and Engineering (2027)
+- Recent editions alternate between Japan (2024, 2026) and Taiwan (2025, 2027)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 12th AsianPLoP
+  start: 2026-03-27
+  end: 2026-03-30
+  location: Yokohama, Japan
+  url: https://plopcon.org/asianplop2026/
+  deadlines:
+  - kind: submission
+    date: 2026-01-05
+    tz: AoE
+    label: Papers (extended from 2025-12-22)
+  - kind: other
+    date: 2026-01-25
+    tz: AoE
+    label: Focus group proposals
+  - kind: notification
+    date: 2026-02-28
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-04-30
+    tz: AoE
+    label: Proceedings version
+- year: 2027
+  label: 13th AsianPLoP
+  start: 2027-03-26
+  end: 2027-03-29
+  location: National Taiwan Ocean University, Keelung, Taiwan
+  url: https://plopcon.org/asianplop2027/
+  deadlines:
+  - kind: submission
+    date: 2026-12-28
+    tz: AoE
+    label: Papers for Writers' Workshops (extended from 2026-12-21, firm)
+  - kind: submission
+    date: 2027-01-11
+    tz: AoE
+    label: Presentation papers
+  - kind: other
+    date: 2027-01-25
+    tz: AoE
+    label: Focus group proposals
+  - kind: other
+    date: 2027-02-15
+    tz: AoE
+    label: Updated papers
+  - kind: notification
+    date: 2027-02-22
+    tz: AoE
+  - kind: other
+    date: 2027-03-08
+    tz: AoE
+    label: Conference version of paper
+  - kind: camera_ready
+    date: 2027-05-31
+    tz: AoE
+    label: Proceedings version
+sources:
+- https://plopcon.org/asianplop2027/
+- https://plopcon.org/asianplop2027/submissions/
+- https://plopcon.org/asianplop2027/organizers/
+- https://plopcon.org/asianplop2026/
+- https://plopcon.org/asianplop2025/
+- https://plopcon.org/proceedings/asianplop/2024/
+- https://plopcon.org/asianplop
+- https://plopcon.org/plop-proceedings/
+- https://portal.core.edu.au/conf-ranks/?search=PLoP&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Whether the 2027 papers will also be listed in the ACM Digital Library is not stated

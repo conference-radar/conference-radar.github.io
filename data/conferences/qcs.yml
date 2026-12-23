@@ -1,0 +1,52 @@
+id: qcs
+name: ACM QCS
+full_name: ACM SIGARCH International Conference on Quantum Computing and Systems
+type: conference
+tier: minor
+areas: [systems, software, general]
+region: north-america
+language: english
+organizer: ACM SIGARCH, in cooperation with SIGPLAN, SIGHPC and SIGDA
+organizer_country: [international]
+proceedings: ACM DL
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [6]
+links:
+  website: https://sites.google.com/view/qcs2027/
+notes:
+- New SIGARCH conference on the quantum computing stack, from architecture, compilers and runtime systems to error correction and networking
+- 2027 is co-located with the ACM Federated Computing Research Conference (FCRC) in Atlanta
+- Papers up to 10 pages excluding references, double-blind review
+- Papers must be registered by the abstract deadline and presented in person with a full registration
+- ACM open access rules apply; authors outside ACM Open institutions pay 500 USD (ACM or SIG members) or 750 USD (2027)
+- Different from IEEE QSys and from QCAS, the ICCAD workshop
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  start: 2027-06-10
+  end: 2027-06-11
+  location: Atlanta, USA (with ACM FCRC 2027)
+  url: https://sites.google.com/view/qcs2027/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2027-01-15
+    tz: AoE
+  - kind: submission
+    date: 2027-01-22
+    tz: AoE
+  - kind: notification
+    date: 2027-03-08
+sources:
+- https://sites.google.com/view/qcs2027/
+- https://sites.google.com/view/qcs2027/submit-work
+- https://sites.google.com/view/qcs2027/qcs-committees
+- https://www.sigarch.org/call-contributions/acm-sigarch-international-conference-on-quantum-computing-and-systems-qcs-2027/
+- https://portal.core.edu.au/conf-ranks/?search=QCS&by=all&source=ICORE2026
+unverified:
+- No earlier edition found; the site does not state the edition number or how often it will be held
+last_verified: 2026-12-23

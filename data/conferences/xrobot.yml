@@ -1,0 +1,68 @@
+id: xrobot
+name: XRobot
+full_name: Workshop on Extended Reality (XR) and Robotics
+type: workshop
+tier: minor
+areas: [ai, vision]
+region: worldwide
+language: english
+organizer: Wright State University and Santa Clara University, with IEEE AIxVR
+organizer_country: [usa]
+proceedings: IEEE Xplore (IEEE AIxVR proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [11, 12]
+  conference_months: [1]
+links:
+  website: https://tars-home.github.io/xrobot2027/
+notes:
+- Workshop co-located with IEEE AIxVR; also part of the 2026 program as Workshop on Extended Reality (XR) in Robotics
+- Covers XR for robot data collection, simulation, digital twins, immersive teleoperation and human-robot interaction
+- Full papers of 8 pages and short papers of 4 pages, excluding references (2027)
+- Double-blind review with at least two reviews per paper; submission through EasyChair
+- Accepted papers are submitted to IEEE Xplore as part of the IEEE AIxVR proceedings
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-01-26
+  end: 2026-01-26
+  location: Osaka, Japan (with IEEE AIxVR 2026)
+  url: https://sites.google.com/view/xrobot2025/home
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-12-01
+    tz: AoE
+  - kind: notification
+    date: 2025-12-12
+    tz: AoE
+  - kind: camera_ready
+    date: 2025-12-18
+    tz: AoE
+- year: 2027
+  start: 2027-01-25
+  end: 2027-01-27
+  location: Vancouver, Canada (with IEEE AIxVR 2027)
+  url: https://tars-home.github.io/xrobot2027/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-11-30
+    label: Extended from 2026-11-23
+  - kind: notification
+    date: 2026-12-08
+  - kind: camera_ready
+    date: 2026-12-15
+sources:
+- https://tars-home.github.io/xrobot2027/
+- https://sites.google.com/view/xrobot2025/home
+- https://sites.google.com/view/xrobot2025/call-for-papers
+- https://aivr.science.uu.nl/2027/aixvr2027_workshops.html
+- https://portal.core.edu.au/conf-ranks/?search=XRobot&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The workshop takes place on one of the AIxVR 2027 days (25 to 27 January); the exact day is not announced yet
+  (the page header gives 25 to 26 January, its dates section any of the three days)
+- Time zone of the 2027 deadlines not stated

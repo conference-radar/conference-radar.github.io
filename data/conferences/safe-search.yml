@@ -1,0 +1,54 @@
+id: safe-search
+name: SAFE-SEARCH
+full_name: Workshop on Safety, Accountability, Faithfulness, and Evaluation in Conversational Search (ECIR Workshop)
+type: workshop
+tier: minor
+areas: [data, ai, nlp, security]
+region: europe
+language: english
+organizer: Organizers from Walmart Global Tech, Missouri University of Science and Technology, UMass Amherst and University of Wisconsin-Madison, among others; co-located with ECIR
+organizer_country: [usa]
+proceedings: CEUR-WS (planned)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [3]
+links:
+  website: https://safe-search-workshop.github.io/ecir-2027/
+notes:
+- Half-day, in-person workshop on guardrails for multi-turn conversational search, RAG and search agents
+- Covers multi-turn attacks, prompt injection, corpus poisoning, privacy, grounding and evaluation
+- Short papers of 5 to 9 pages and full papers of 10 to 15 pages, references excluded, in CEURART single-column format
+- Double-blind review by at least two reviewers; one author of each paper must also review
+- CEUR-WS publication is planned, subject to eligibility
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: With ECIR 2027
+  start: 2027-03-25
+  end: 2027-03-25
+  location: Southampton, UK (with ECIR 2027)
+  url: https://safe-search-workshop.github.io/ecir-2027/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-15
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-02-23
+  - kind: camera_ready
+    date: 2027-03-09
+    time: "23:59"
+    tz: AoE
+sources:
+- https://safe-search-workshop.github.io/ecir-2027/
+- https://safe-search-workshop.github.io/ecir-2027/submit/
+- https://www.ecir2027.co.uk/accepted-tracks
+- https://portal.core.edu.au/conf-ranks/?search=SAFE-SEARCH&by=all&source=ICORE2026
+unverified:
+- CEUR-WS publication is planned but not confirmed
+- Whether the workshop was held before 2027
+last_verified: 2026-12-23

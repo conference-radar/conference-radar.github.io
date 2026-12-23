@@ -1,0 +1,72 @@
+id: lfa-fg
+name: LFA (FG)
+full_name: Workshop on Learning with Few or No Annotated Face, Body, and Gesture Data
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Université Haute-Alsace, IMT Nord Europe, University of Florence, University of Modena and Reggio Emilia, and Mines Paris-PSL; co-located with IEEE FG
+organizer_country: [europe]
+proceedings: IEEE Xplore (in the IEEE FG proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1, 4]
+  conference_months: [4, 5]
+links:
+  website: https://sites.google.com/view/lfa-fg2027/
+notes:
+- IEEE FG workshop on learning from little annotated data for face, body and gesture analysis
+- Topics include few-shot and zero-shot learning, self-supervision, domain adaptation, synthetic data and vision-language models
+- Held with every IEEE FG since 2023 (Waikoloa 2023, Istanbul 2024, Clearwater 2025, Kyoto 2026)
+- Papers up to 8 pages; double-blind review by at least two reviewers; submission through the FG Microsoft CMT site
+- Workshop papers are published as part of the FG proceedings
+- Not related to the French fuzzy logic conference LFA
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 4th edition
+  start: 2026-05-29
+  end: 2026-05-29
+  location: Kyoto, Japan (IEEE FG 2026)
+  url: https://sites.google.com/view/lfa-fg2026/
+  deadlines:
+  - kind: submission
+    date: 2026-04-11
+    label: Extended from 2026-03-20 and 2026-04-05
+  - kind: notification
+    date: 2026-04-18
+  - kind: camera_ready
+    date: 2026-04-21
+- year: 2027
+  label: 5th edition
+  location: Marrakesh, Morocco (IEEE FG 2027)
+  url: https://sites.google.com/view/lfa-fg2027/
+  deadlines:
+  - kind: submission
+    date: 2027-01-11
+  - kind: notification
+    date: 2027-02-12
+  - kind: camera_ready
+    date: 2027-02-26
+    tz: AoE
+sources:
+- https://sites.google.com/view/lfa-fg2027/
+- https://sites.google.com/view/lfa-fg2027/important-dates
+- https://sites.google.com/view/lfa-fg2027/submission
+- https://sites.google.com/view/lfa-fg2027/committees
+- https://sites.google.com/view/lfa-fg2026/
+- https://sites.google.com/view/lfa-fg2026/important-dates
+- https://sites.google.com/view/lfa-fg2025/
+- https://sites.google.com/view/lfa-fg2024/
+- https://fg2023.ieee-biometrics.org/talks/workshop4/
+- https://fg2027.ieee-biometrics.org/call-for-workshop-papers/
+- https://portal.core.edu.au/conf-ranks/?search=LFA&by=all&source=ICORE2026
+unverified:
+- Exact workshop day not confirmed (April 26 or 30, 2027)
+- Time zone of the 2027 paper deadline not stated on the workshop site
+- The workshop page says only FG proceedings; IEEE Xplore is taken from the other FG 2027 workshops in the same proceedings
+last_verified: 2026-12-23

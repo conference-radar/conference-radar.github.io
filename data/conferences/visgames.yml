@@ -1,0 +1,66 @@
+id: visgames
+name: VisGames
+full_name: EuroVis Workshop on Visualization Play, Games, and Activities
+type: workshop
+tier: minor
+areas: [vision, general]
+region: europe
+language: english
+frequency: annual
+organizer: Organizers from TU Wien, St. Pölten University of Applied Sciences and University of Applied Sciences Upper Austria, with EuroVis (Eurographics)
+organizer_country: [europe]
+proceedings: Eurographics Digital Library
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [6]
+links:
+  website: https://visgames.netlify.app/
+notes:
+- Workshop on games and playful activities for data visualization, including education, co-design and stakeholder engagement
+- Co-located with EuroVis every year since 2025 (Luxembourg 2025, Nottingham 2026, Stuttgart 2027)
+- Half-day hands-on format where participants play the submitted visualization games
+- Extended abstracts of 2 to 6 pages, reviewed by at least two committee members and one organizer; anonymization is optional
+- Extended abstracts are published in the Eurographics Digital Library and the Nightingale blog of the Data Visualization Society
+- Small program with five accepted papers in 2026 and six in 2025
+- The EuroVis 2027 site writes the name as VisGam3s
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 2nd edition
+  start: 2026-06-08
+  end: 2026-06-08
+  location: Nottingham, United Kingdom (EuroVis 2026)
+  url: https://visgames.netlify.app/
+- year: 2027
+  label: 3rd edition
+  start: 2027-05-31
+  end: 2027-06-04
+  location: Stuttgart, Germany (EuroVis 2027)
+  url: https://visgames.netlify.app/
+  deadlines:
+  - kind: submission
+    date: 2027-03-07
+    time: "23:59"
+    tz: AoE
+    label: Extended abstracts
+  - kind: notification
+    date: 2027-04-18
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-05-02
+    time: "23:59"
+    tz: AoE
+sources:
+- https://visgames.netlify.app/
+- https://eurovis27.github.io/web/
+- https://eurovis27.github.io/web/program/workshops
+- https://www.cg.tuwien.ac.at/research/publications/2026/stoiber-2026-v2e/
+- https://portal.core.edu.au/conf-ranks/?search=VisGames&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Workshop day in 2027 not announced; the dates are those of the whole EuroVis conference
+- Submission deadline of the 2026 edition

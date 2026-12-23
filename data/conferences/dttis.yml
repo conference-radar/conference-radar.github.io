@@ -1,0 +1,65 @@
+id: dttis
+name: IEEE DTTIS
+full_name: IEEE International Conference on Design, Test and Technology of Integrated Systems
+type: conference
+tier: minor
+areas: [systems, communications]
+region: worldwide
+language: english
+frequency: annual
+organizer: DTTIS Steering Committee with IEEE technical sponsorship; 2026 chaired by the National Engineering School of Sfax (ENIS)
+organizer_country: [europe, other]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5, 7]
+  conference_months: [10, 11]
+links:
+  website: https://dttis2026.si2e.tn/
+notes:
+- Merger of two older conferences, DTIS (Design and Technology of Integrated Systems in Nanoscale Era) and DTS (Design and Test of Integrated Systems); 2026 was the 21st edition
+- Covers integrated circuit design, test, reliability, chiplets and 3D integration, AI accelerators and embedded AI
+- Held every year in a Mediterranean country (Athens 2025, Hammamet 2026)
+- Accepted and presented papers are submitted to IEEE Xplore; best papers may be invited to a journal special issue
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2025
+  start: 2025-10-15
+  end: 2025-10-17
+  location: Athens, Greece
+  url: https://dttis2025.uniwa.gr/
+  deadlines:
+  - kind: submission
+    date: 2025-07-18
+    label: Extended from 2025-06-26
+  - kind: notification
+    date: 2025-08-08
+  - kind: camera_ready
+    date: 2025-09-25
+- year: 2026
+  start: 2026-11-04
+  end: 2026-11-06
+  location: Hammamet, Tunisia
+  url: https://dttis2026.si2e.tn/
+  deadlines:
+  - kind: abstract
+    date: 2026-05-15
+  - kind: submission
+    date: 2026-05-20
+  - kind: notification
+    date: 2026-07-01
+  - kind: camera_ready
+    date: 2026-09-10
+    label: Date on the conference home page; the call for papers said 2026-07-15
+sources:
+- https://dttis2026.si2e.tn/
+- https://enotice.vtools.ieee.org/public/191172
+- https://dttis2026.si2e.tn/Steering_Committee.php
+- https://dttis2025.uniwa.gr/
+- https://doi.org/10.1109/DTTIS62212.2024
+- https://portal.core.edu.au/conf-ranks/?search=DTTIS&by=all&source=ICORE2026
+unverified:
+- Whether the abstract and paper deadlines of 2026 were extended (the dates come from the call for contributions)
+last_verified: 2026-12-23

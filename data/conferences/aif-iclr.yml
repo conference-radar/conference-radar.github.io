@@ -1,0 +1,50 @@
+id: aif-iclr
+name: AIF (ICLR)
+full_name: "AI Forgetting: The Intentional and Unintentional Sides of Knowledge Evolution (ICLR Workshop)"
+type: workshop
+tier: minor
+areas: [ai, security]
+region: worldwide
+language: english
+organizer: Workshop organizers (UT Austin, DEVCOM ARL, UC San Diego, Apple, Johns Hopkins University, UIUC); co-located with ICLR
+organizer_country: [usa]
+proceedings: None (non-archival)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2]
+  conference_months: [4]
+links:
+  website: https://ai-forgetting.github.io
+notes:
+- ICLR workshop on what AI systems should keep and what they should forget
+- Covers catastrophic forgetting, continual learning, machine unlearning, model editing, privacy audits and agent memory
+- Full papers up to 8 pages and tiny papers up to 2 pages, excluding references and appendices
+- Double-blind review on OpenReview; concurrent submissions are welcome where the other venue permits
+- Non-archival; accepted papers are public on OpenReview
+- The organizers say the submission deadline will not be extended
+- Not related to the International Workshop on AI Forensics, also called AIF
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: With ICLR 2027
+  start: 2027-04-29
+  end: 2027-04-30
+  location: San Francisco, USA (with ICLR 2027)
+  url: https://ai-forgetting.github.io
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-02-01
+    tz: AoE
+  - kind: notification
+    date: 2027-02-26
+    tz: AoE
+sources:
+- https://ai-forgetting.github.io
+- https://portal.core.edu.au/conf-ranks/?search=AIF&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Single-day workshop on either 29 or 30 April 2027; the exact day is not announced yet
+- Camera-ready date given only as March 2027

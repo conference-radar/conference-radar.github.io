@@ -1,0 +1,59 @@
+id: icia
+name: IEEE ICIA
+full_name: IEEE International Conference on Information and Automation
+type: conference
+tier: minor
+areas: [ai, vision, general]
+region: china
+language: english
+organizer: IEEE Robotics and Automation Society
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+indexing: [EI]
+fee: 600 USD IEEE member, 725 USD non-member (2026, early bird)
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5]
+  conference_months: [8]
+links:
+  website: https://ieeeicia.org/
+notes:
+- Sponsored by the IEEE Robotics and Automation Society; the 2026 event is the 18th of the series
+- Papers of up to 6 pages, published in IEEE Xplore
+- Topics include robotics, automation, AI, image processing, computer vision and biomedical engineering
+- Recent editions all held in China (Ningbo 2016, Macau 2017, Wuyishan 2018, Lanzhou 2025, Yinchuan 2026)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-08-28
+  end: 2025-08-31
+  location: Lanzhou, China
+  url: https://doi.org/10.1109/icia64617.2025.11277741
+- year: 2026
+  start: 2026-08-05
+  end: 2026-08-08
+  location: Yinchuan, China
+  url: https://ieeeicia.org/
+  deadlines:
+  - kind: submission
+    date: 2026-05-15
+    label: Full papers (extended from 2026-05-01)
+  - kind: notification
+    date: 2026-06-01
+  - kind: camera_ready
+    date: 2026-06-15
+sources:
+- https://ieeeicia.org/
+- https://api.crossref.org/works/10.1109/icia69307.2026.11780116
+- https://api.crossref.org/works/10.1109/icia64617.2025.11277741
+- https://api.crossref.org/works/10.1109/icinfa.2018.8812525
+- https://api.crossref.org/works/10.1109/icinfa.2017.8078952
+- https://api.crossref.org/works/10.1109/icinfa.2016.7832034
+- https://portal.core.edu.au/conf-ranks/?search=ICIA&by=all&source=ICORE2026
+unverified:
+- Editions between 2019 and 2024 not checked, so the frequency is left out
+- ICIA 2027 not announced as of 2026-12-23
+- CCF 2026 list not checked directly on ccf.org.cn
+last_verified: 2026-12-23

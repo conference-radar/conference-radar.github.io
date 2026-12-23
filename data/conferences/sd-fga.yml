@@ -1,0 +1,58 @@
+id: sd-fga
+name: SD-FGA
+full_name: International Workshop on Synthetic Data for Face and Gesture Analysis
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: University of Ljubljana, University of Western Australia, University of Warwick and Fraunhofer IGD; co-located with IEEE FG
+organizer_country: [europe, australia]
+proceedings: IEEE Xplore (IEEE FG proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [4, 5]
+links:
+  website: https://sites.google.com/view/fg2027-sd-fga
+notes:
+- IEEE FG workshop on generating and using synthetic data for face, gesture and human behavior analysis
+- 4th edition in 2027; the 2nd was at FG 2025 in Clearwater, Florida and the 3rd at FG 2026 in Kyoto
+- The 2027 focus is on multimodal synthetic human behavior, synthetic-to-real generalization and reliability of AI-generated biometric data
+- Papers up to 8 pages with unlimited references; double-blind review through CMT
+- Accepted and presented papers appear in the main IEEE FG proceedings on IEEE Xplore
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 3rd edition
+  start: 2026-05-29
+  end: 2026-05-29
+  location: Kyoto, Japan (with IEEE FG 2026)
+  url: https://fg2026.ieee-biometrics.org/sessions/3rd-international-workshop-on-synthetic-data-for-face-and-gesture-analysis-sd-fga-sd-fga_workshop/
+- year: 2027
+  label: 4th edition
+  start: 2027-04-26
+  end: 2027-04-30
+  location: Marrakesh, Morocco (with IEEE FG 2027)
+  url: https://sites.google.com/view/fg2027-sd-fga
+  deadlines:
+  - kind: submission
+    date: 2027-01-11
+  - kind: notification
+    date: 2027-02-12
+  - kind: camera_ready
+    date: 2027-02-26
+    tz: AoE
+sources:
+- https://sites.google.com/view/fg2027-sd-fga
+- https://fg2027.ieee-biometrics.org/dates/
+- https://fg2026.ieee-biometrics.org/sessions/3rd-international-workshop-on-synthetic-data-for-face-and-gesture-analysis-sd-fga-sd-fga_workshop/
+- https://sites.google.com/view/sd-fga-2025/home
+- https://portal.core.edu.au/conf-ranks/?search=SD-FGA&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Exact 2027 workshop day; FG 2027 holds workshops on April 26 and April 30, and the workshop page lists February 26 (same as the camera-ready date), which conflicts with its own statement of April 26 to 30
+- Submission deadline time zone is not stated on the workshop page

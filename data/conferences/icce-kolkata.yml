@@ -1,0 +1,58 @@
+id: icce-kolkata
+name: ICCE (Kolkata)
+full_name: International Conference for Convergence in Engineering
+type: conference
+tier: minor
+areas: [communications, ai, general]
+region: south-asia
+language: english
+frequency: irregular
+organizer: Netaji Subhash Engineering College (NSEC) with IEEE AP-MTT Kolkata Chapter and IEEE Kolkata Section
+organizer_country: [india]
+proceedings: IEEE Xplore
+archival: true
+acceptance_rate: 40% (2020, 97/242)
+rank:
+  core: Unranked
+typical:
+  deadline_months: [8]
+  conference_months: [9, 11]
+links:
+  website: https://icce.org.in/
+notes:
+- Organized by Netaji Subhash Engineering College in Kolkata, India, with the IEEE Kolkata Section as technical co-sponsor
+- The 2020 papers are in IEEE Xplore; accepted and presented 2026 papers are submitted for possible publication there
+- Only two editions so far, 2020 (virtual) and 2026 (hybrid)
+- Broad scope covering computing and AI, electronics and communications, power systems, and interdisciplinary engineering
+- Different from IEEE ICCE on consumer electronics and from ICCE on computers in education (the ICCE ranked in ICORE2026)
+editions:
+- year: 2020
+  label: 1st ICCE
+  start: 2020-09-04
+  end: 2020-09-06
+  location: Kolkata, India (virtual)
+  url: https://icce.org.in/archive
+- year: 2026
+  label: 2nd ICCE
+  start: 2026-11-19
+  end: 2026-11-21
+  location: Kolkata, India (hybrid)
+  url: https://icce.org.in/
+  deadlines:
+  - kind: submission
+    date: 2026-08-10
+  - kind: notification
+    date: 2026-09-08
+  - kind: camera_ready
+    date: 2026-09-20
+sources:
+- https://icce.org.in/
+- https://icce.org.in/cfp
+- https://icce.org.in/archive
+- https://api.crossref.org/works/10.1109/icce50343.2020.9290598
+- https://portal.core.edu.au/conf-ranks/?search=ICCE&by=all&source=ICORE2026
+unverified:
+- 2026 papers not confirmed in IEEE Xplore yet
+- No third edition announced as of 2026-12-23
+- CCF 2026 list not checked directly on ccf.org.cn
+last_verified: 2026-12-23

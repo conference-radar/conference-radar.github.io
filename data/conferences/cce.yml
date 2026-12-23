@@ -1,0 +1,64 @@
+id: cce
+name: CCE
+full_name: International Conference on Electrical Engineering, Computing Science and Automatic Control
+type: conference
+tier: minor
+areas: [general, communications, ai, systems]
+region: latin-america
+language: english
+frequency: annual
+organizer: Department of Electrical Engineering, Cinvestav (Center for Research and Advanced Studies, Mexico)
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+acceptance_rate: 54% (2026, 94/174)
+rank:
+  core: Unranked
+fee: Free registration (2026)
+typical:
+  deadline_months: [5]
+  conference_months: [9, 10]
+links:
+  website: https://cce.cinvestav.mx/
+notes:
+- Broad electrical engineering, computing and control conference run by Cinvestav in Mexico City
+- Started in 1995 as a national conference and became international in 2004
+- Topics include automatic control, robotics, AI, computer security, communications, biomedical engineering, electron devices and power electronics
+- Full papers up to 6 pages, with a minimum of three reviews in two review phases, submitted on Microsoft CMT
+- Compliant papers are submitted for inclusion in IEEE Xplore
+- Hybrid event with free registration in 2026
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 23rd CCE
+  start: 2026-09-09
+  end: 2026-09-11
+  location: Mexico City, Mexico (Cinvestav Zacatenco, hybrid)
+  url: https://cce.cinvestav.mx/
+  deadlines:
+  - kind: submission
+    date: 2026-05-22
+    time: "23:59"
+    tz: UTC-6
+    label: Full manuscript (extended from 2026-05-15)
+  - kind: notification
+    date: 2026-06-26
+    label: Phase 1 review results (extended from 2026-06-19)
+  - kind: camera_ready
+    date: 2026-07-17
+    time: "23:59"
+    tz: UTC-6
+    label: Final revised manuscript
+  - kind: notification
+    date: 2026-07-31
+    label: Final notification (phase 2)
+sources:
+- https://cce.cinvestav.mx/
+- https://cce.cinvestav.mx/index.php/author-guidelines.html
+- https://cce.cinvestav.mx/index.php/about-cce.html
+- https://cce.cinvestav.mx/index.php/topics.html
+- https://portal.core.edu.au/conf-ranks/?by=all&source=ICORE2026&search=CCE
+unverified:
+- The 2026 site says IEEE and IEEE EDS authorization was still being obtained, so IEEE Xplore publication of the 2026 papers is not confirmed
+- 2027 dates
+last_verified: 2026-12-23

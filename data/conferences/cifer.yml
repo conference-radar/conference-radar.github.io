@@ -1,0 +1,78 @@
+id: cifer
+name: IEEE CIFEr
+full_name: IEEE Symposium on Computational Intelligence for Financial Engineering and Economics
+type: conference
+tier: minor
+areas: [ai, nlp, data]
+region: worldwide
+language: english
+organizer: IEEE
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: C
+fee: 143,000 JPY regular, 99,000 JPY student (2026, non-member, late rate)
+typical:
+  deadline_months: [5, 8, 9]
+links:
+  website: https://attend.ieee.org/ssci-2027/symposia/financial-engineering-economics/
+  dblp: https://dblp.org/db/conf/cifer/
+notes:
+- IEEE symposium on computational intelligence in finance and economics, running since 1995
+- Held alone in some years (Helsinki 2022, Hoboken 2024, Tokyo 2026) and as one of the symposia of IEEE SSCI in others
+  (Trondheim 2025, Gold Coast 2027), so the month and the deadline move a lot
+- The 2026 edition had blind review, papers up to 8 pages, and long and short paper categories
+- The 2027 edition uses the common IEEE SSCI call; only full papers (up to 6 pages plus 1 page of references) go into
+  the proceedings, short papers are presented as posters
+- CORE C in ICORE2026, listed there as IEEE Symposium on Computational Intelligence for Financial Engineering
+editions:
+- year: 2026
+  start: 2026-09-10
+  end: 2026-09-11
+  location: Seikei University, Tokyo, Japan
+  url: https://cifer2026.pages.dev/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-05-15
+    tz: AoE
+  - kind: notification
+    date: 2026-07-14
+  - kind: camera_ready
+    date: 2026-08-14
+    tz: AoE
+- year: 2027
+  start: 2027-02-14
+  end: 2027-02-17
+  location: Gold Coast, Australia
+  url: https://attend.ieee.org/ssci-2027/symposia/financial-engineering-economics/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-09-10
+    label: Papers via IEEE SSCI 2027 (extended from 2026-08-10)
+  - kind: other
+    date: 2026-11-01
+    label: Late-breaking papers and poster-only abstracts (not in the proceedings)
+  - kind: notification
+    date: 2026-11-10
+  - kind: camera_ready
+    date: 2026-11-24
+sources:
+- https://cifer2026.pages.dev/
+- https://cifer2026.pages.dev/cfp
+- https://cifer2026.pages.dev/registration
+- https://attend.ieee.org/ssci-2027/
+- https://attend.ieee.org/ssci-2027/symposia/financial-engineering-economics/
+- https://attend.ieee.org/ssci-2027/submissions/call-for-papers/
+- https://api.crossref.org/works/10.1109/cifer67845.2026
+- https://api.crossref.org/works/10.1109/cifer64978.2025
+- https://api.crossref.org/works/10.1109/cifer62890.2024
+- https://api.crossref.org/works/10.1109/cifer52523.2022
+- https://portal.core.edu.au/conf-ranks/?search=CIFEr&by=all&source=ICORE2026
+unverified:
+- The 2026 site gives the notification date as July 14 on the home page and July 15 in the call for papers; the news
+  item says notices were sent on July 14
+- The 2026 site does not mention IEEE Xplore; the IEEE proceedings volume is confirmed by its Crossref record
+last_verified: 2026-12-23

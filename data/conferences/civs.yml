@@ -1,0 +1,61 @@
+id: civs
+name: CIVS
+full_name: CCF Intelligent Vehicles Symposium
+name_local: CCF智能汽车学术年会
+type: conference
+tier: minor
+areas: [ai, vision, security, systems]
+region: china
+language: mixed
+frequency: annual
+organizer: CCF (China Computer Federation), Intelligent Vehicles branch
+organizer_country: [china]
+proceedings: Springer CCIS
+archival: true
+indexing: [EI, Scopus, DBLP]
+rank:
+  core: Unranked
+fee: 3300 CNY non-member, 2500 CNY CCF member (2026, author registration, from August 20)
+typical:
+  deadline_months: [6, 7]
+  conference_months: [8, 9, 10]
+links:
+  website: https://conf.ccf.org.cn/civs2026
+notes:
+- Annual CCF conference on intelligent vehicles, started in 2023; 2026 was the 4th edition
+- Covers automotive security, autonomous driving, automotive chips and sensors, simulation and testing, and smart cockpits
+- English papers are published in Springer Communications in Computer and Information Science (CCIS) as "Intelligent
+  Vehicles"; good Chinese papers are recommended to journals
+- Double-blind review with at least three reviewers per paper; research papers and shorter vision papers
+- The Springer volume of 2025 has 30 full papers from 60 submissions
+- Earlier editions include Wuhan (2024) and Hangzhou (2025); not the same as IEEE IV or ACIVS
+- Not ranked in CORE ICORE2026
+editions:
+- year: 2026
+  label: 4th CIVS
+  start: 2026-09-19
+  end: 2026-09-21
+  location: Hyatt Regency, Jinan, China
+  url: https://conf.ccf.org.cn/civs2026
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-07-03
+    time: "23:59"
+    tz: UTC+8
+    label: Papers (extended from 2026-06-19)
+  - kind: notification
+    date: 2026-07-26
+sources:
+- https://conf.ccf.org.cn/civs2026
+- https://conf.ccf.org.cn/web/html6/GYHY.html?channelId=b004aaa5e3e74a3ab55a84b7cddcb5c4&globalId=m1465366666283192320176941223843
+- https://conf.ccf.org.cn/web/html6/detail.html?channelId=c884127fcca44dbda216d4c6f9e6da58&CmsId=b72d052d7d514f6e8f8dcc818a6a52ab&globalId=m1465366666283192320176941223843
+- https://conf.ccf.org.cn/web/html6/detail.html?channelId=8a9e3a9d9b062e32019c28445b3506cd&CmsId=b783049e1a664b499b88daad121ef159&globalId=m1465366666283192320176941223843
+- https://link.springer.com/book/10.1007/978-981-95-4875-0
+- https://api.crossref.org/works/10.1007/978-981-95-0848-8
+- https://portal.core.edu.au/conf-ranks/?search=CIVS&by=all&source=ICORE2026
+unverified:
+- CIVS 2026 notification date (the extension notice and the English call say July 26, the conference introduction page says
+  August 1)
+- CIVS 2027 dates and place (no 2027 page on the CCF conference site yet)
+last_verified: 2026-12-23

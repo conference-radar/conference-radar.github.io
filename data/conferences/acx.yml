@@ -1,0 +1,66 @@
+id: acx
+name: ACX
+full_name: Workshop on Advanced Computing and Experimental Sciences
+type: workshop
+tier: minor
+areas: [systems, ai]
+region: asia-pacific
+language: english
+frequency: annual
+organizer: Argonne National Laboratory, with SupercomputingAsia
+organizer_country: [usa]
+proceedings: ACM DL (SupercomputingAsia proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [3]
+links:
+  website: https://sca27.sc-asia.org/acx-workshop
+notes:
+- Workshop on using HPC, AI and automation in experimental science such as light sources, astronomy and biomedical labs
+- Topics include agentic AI for experiments, workflow systems, digital twins, data management and edge computing
+- Organized by Justin Wozniak, Nicholas Schwarz and Hannah Parraga (Argonne National Laboratory)
+- First held in 2026 as a half-day workshop at SCA/HPCAsia 2026 in Osaka
+- The 2026 call asked for full papers of 8 pages or short papers of 4 pages in the ACM style
+- SCA2027 accepts workshop papers in its conference proceedings, for which ACM is the designated publisher
+- Presenters must attend in person
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition, with SCA/HPCAsia 2026
+  start: 2026-01-29
+  end: 2026-01-29
+  location: Osaka, Japan
+  url: https://www.sc-asia.org/2026/program.html
+  status: confirmed
+- year: 2027
+  label: With SCA2027
+  start: 2027-03-01
+  end: 2027-03-01
+  location: Singapore (with SCA2027)
+  url: https://sca27.sc-asia.org/acx-workshop
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-04
+    tz: AoE
+    label: Common SCA2027 workshop paper date (extended from 2026-11-24)
+  - kind: notification
+    date: 2027-01-13
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-01-31
+    tz: AoE
+sources:
+- https://sca27.sc-asia.org/acx-workshop
+- https://sca27.sc-asia.org/submit/call-for-workshops/
+- https://sca27.sc-asia.org/submit/call-for-papers/
+- https://www.sc-asia.org/2026/program.html
+- https://easychair.org/cfp/ACX-2026
+- https://portal.core.edu.au/conf-ranks/?search=ACX&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 deadlines are the common SCA2027 workshop dates; SCA2027 says individual workshops may differ, and the workshop's own site could not be opened on 2026-12-23
+- 2026 deadlines left out because the EasyChair call (26 October 2025) may have been extended later

@@ -1,0 +1,57 @@
+id: icicke
+name: ICICKE
+full_name: International Conference on Intelligent Computing and Knowledge Extraction
+type: conference
+tier: minor
+areas: [ai, data, networking, general]
+region: south-asia
+language: english
+frequency: annual
+organizer: CMR University, Bengaluru
+organizer_country: [india]
+proceedings: IEEE Xplore
+archival: true
+fee: 150 USD IEEE member, 250 USD non-member for foreign authors (2026)
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [6, 9]
+links:
+  website: https://icicke.in/index.php
+notes:
+- Held at CMR University in Bengaluru, India; first edition in 2025
+- Both the 2025 and 2026 proceedings are in IEEE Xplore
+- Papers of 4 to 8 pages, submitted through Microsoft CMT; similarity limit 30%
+- In-person presentation
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st ICICKE
+  start: 2025-06-06
+  end: 2025-06-07
+  location: Bengaluru, India
+  url: https://ieeexplore.ieee.org/xpl/conhome/11136178/proceeding
+- year: 2026
+  label: 2nd ICICKE
+  start: 2026-09-25
+  end: 2026-09-26
+  location: CMR University, Bengaluru, India
+  url: https://icicke.in/index.php
+  deadlines:
+  - kind: submission
+    date: 2026-07-15
+  - kind: notification
+    date: 2026-09-05
+sources:
+- https://icicke.in/index.php
+- https://icicke.in/date.php
+- https://icicke.in/call-for-paper.php
+- https://icicke.in/registration.php
+- https://api.crossref.org/works/10.1109/icicke65317.2025.11136561
+- https://api.crossref.org/works/10.1109/icicke70053.2026.11796331
+- https://portal.core.edu.au/conf-ranks/?search=ICICKE&by=all&source=ICORE2026
+unverified:
+- ICICKE 2027 not announced as of 2026-12-23
+- CCF 2026 list not checked directly on ccf.org.cn
+last_verified: 2026-12-23

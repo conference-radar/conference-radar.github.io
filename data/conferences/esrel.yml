@@ -1,0 +1,77 @@
+id: esrel
+name: ESREL
+full_name: European Safety and Reliability Conference
+type: conference
+tier: minor
+areas: [systems, general]
+region: europe
+language: english
+frequency: annual
+organizer: European Safety and Reliability Association (ESRA) with a local host (ETH Zurich and Paul Scherrer Institute in 2027)
+organizer_country: [europe]
+proceedings: Research Publishing Services, Singapore (open access)
+archival: true
+rank:
+  core: Unranked
+fee: 650 EUR ESRA member, 750 EUR non-member, 350 EUR student (2027, early bird, preliminary)
+typical:
+  deadline_months: [11, 12]
+  conference_months: [6]
+links:
+  website: https://esra.website/esrel
+notes:
+- Large yearly European conference on safety, reliability, risk and resilience engineering; the 2027 edition received more than 800 abstracts
+- Reliability engineering in general, not computing only; tracks include AI and data-driven risk analysis, cyber-physical systems, prognostics, critical infrastructure and security
+- Abstract first, then a full paper of 5 to 8 pages or an extended abstract of up to 3 pages (2027)
+- Full papers are peer reviewed and published with an open-access licence
+- Hosted in Southampton 2023, Cracow 2024, Stavanger 2025, Braga 2026 and Zurich 2027
+- ESREL World 2027 (Chongqing, China, April 2027) is a separate new event of the same association
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-06-14
+  end: 2026-06-19
+  location: Forum Braga, Braga, Portugal
+  url: https://www.esrel2026.com/
+  deadlines:
+  - kind: abstract
+    date: 2025-11-16
+    label: Abstract (extended)
+  - kind: submission
+    date: 2026-02-06
+    label: Full paper after abstract acceptance (extended)
+  - kind: notification
+    date: 2026-04-15
+    label: Full paper
+- year: 2027
+  label: 37th ESREL
+  start: 2027-06-06
+  end: 2027-06-10
+  location: ETH Zurich, Zurich, Switzerland
+  url: https://esrel2027prd.ethz.ch/
+  deadlines:
+  - kind: abstract
+    date: 2026-12-15
+    label: Abstract (extended from 2026-11-30, late abstracts still accepted)
+  - kind: submission
+    date: 2027-02-15
+    label: Full paper or extended abstract
+  - kind: camera_ready
+    date: 2027-03-31
+sources:
+- https://esra.website/esrel
+- https://esra.website/events/2027-06-06-esrel-2027
+- https://esrel2027prd.ethz.ch/
+- https://esrel2027prd.ethz.ch/submissionsdeadlines/
+- https://esrel2027prd.ethz.ch/registration/
+- https://esrel2027prd.ethz.ch/wp-content/uploads/2026/09/ESREL-2027-call-for-papers.pdf
+- https://www.esrel2026.com/about/important-dates
+- https://www.esrel2026.com/submissions-deadlines/submissions
+- https://www.esrel2026.com/about/methodology-and-application-areas
+- https://rpsonline.com.sg/proceedings/esrel2026/
+- https://portal.core.edu.au/conf-ranks/?search=ESREL&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 call PDF gives 2027-02-28 for full papers, while the conference and ESRA web pages give 2027-02-15; the web date is used
+- The publisher of the 2027 proceedings is not named yet; Research Publishing Services is the 2026 publisher
+- Deadline time zone not stated

@@ -1,0 +1,66 @@
+id: spavle
+name: SpaVLE
+full_name: Workshop on Space in Vision, Language, and Embodied AI
+type: workshop
+tier: minor
+areas: [ai, vision, nlp]
+region: north-america
+language: english
+frequency: irregular
+organizer: SpaVLE organizers (Michigan State University, University of Illinois Urbana-Champaign, University of Pennsylvania, Amazon); held as an ICLR or NeurIPS workshop
+organizer_country: [usa]
+proceedings: None (non-archival; accepted papers public on OpenReview)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1, 9]
+  conference_months: [4, 12]
+links:
+  website: https://spavle-iclr-2027.github.io/
+notes:
+- Spatial representation, reasoning and evaluation across computer vision, NLP, robotics and cognitive science
+- First held at NeurIPS 2025 in San Diego, next at ICLR 2027 in San Francisco
+- The site lists the SpLU-RoboNLP workshops (2017 to 2024, at NLP conferences with ACL Anthology proceedings) as past events; they are a separate entry here (splu-robonlp)
+- Non-archival, no proceedings; accepted papers are public on OpenReview
+- Tracks are regular papers (9 pages), short and position papers (4 pages), tiny papers (2 pages) and a Spatial Failure Atlas (2 pages)
+- Double-blind review; previously published papers are welcome in the regular and short tracks
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: with NeurIPS 2025
+  start: 2025-12-07
+  end: 2025-12-07
+  location: San Diego, USA (NeurIPS 2025)
+  url: https://spavle-iclr-2027.github.io/2025/
+  deadlines:
+  - kind: submission
+    date: 2025-09-01
+    label: Extended from August 23
+  - kind: notification
+    date: 2025-09-22
+  - kind: camera_ready
+    date: 2025-10-25
+- year: 2027
+  label: with ICLR 2027
+  location: San Francisco, USA (ICLR 2027)
+  url: https://spavle-iclr-2027.github.io/
+  deadlines:
+  - kind: submission
+    date: 2027-01-25
+    tz: AoE
+    label: All tracks
+  - kind: notification
+    date: 2027-02-26
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-03-19
+    tz: AoE
+    label: Tentative
+sources:
+- https://spavle-iclr-2027.github.io/
+- https://spavle-iclr-2027.github.io/2025/
+- https://portal.core.edu.au/conf-ranks/?search=SpaVLE&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Exact workshop day not announced (April 29 or 30, 2027)

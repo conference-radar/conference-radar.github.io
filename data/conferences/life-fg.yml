@@ -1,0 +1,52 @@
+id: life-fg
+name: LIFE-FG
+full_name: "Workshop on Lifelong Face and Gesture Models: Updating Deployed Systems"
+type: workshop
+tier: minor
+areas: [vision, ai, security]
+region: worldwide
+language: english
+organizer: University of Trento and University of Florence; co-located with IEEE FG
+organizer_country: [europe]
+proceedings: IEEE Xplore (in the IEEE FG workshop proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [4]
+links:
+  website: https://life-fg.github.io/
+notes:
+- IEEE FG 2027 workshop on updating deployed face and gesture recognition models without breaking what they already do
+- Topics include backward-compatible representations, data-free continual learning, machine unlearning and biometric template protection
+- Long papers up to 8 pages excluding references, short papers of 4 pages plus 1 page of references
+- Double-blind review with at least three reviews, submission through the FG 2027 Microsoft CMT site
+- A separate non-archival track takes recently published work as posters
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: With IEEE FG 2027
+  location: Marrakesh, Morocco (IEEE FG 2027)
+  url: https://life-fg.github.io/
+  deadlines:
+  - kind: submission
+    date: 2027-01-11
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-02-12
+  - kind: camera_ready
+    date: 2027-02-26
+    time: "23:59"
+    tz: AoE
+sources:
+- https://life-fg.github.io/
+- https://life-fg.github.io/call-for-papers.html
+- https://life-fg.github.io/organizers.html
+- https://fg2027.ieee-biometrics.org/call-for-workshop-papers/
+- https://portal.core.edu.au/conf-ranks/?search=LIFE-FG&by=all&source=ICORE2026
+unverified:
+- Exact workshop day not confirmed (April 26 or 30, 2027)
+- No earlier edition found, so frequency is not known
+last_verified: 2026-12-23

@@ -1,0 +1,57 @@
+id: cdfc
+name: CDFC
+full_name: CCF Digital Finance Conference
+name_local: CCF中国数字金融大会
+type: conference
+tier: domestic
+areas: [ai, data, security, general]
+region: china
+language: mixed
+frequency: annual
+organizer: CCF (China Computer Federation) Digital Finance branch, with Guangdong University of Finance and CCF Guangzhou (2026)
+organizer_country: [china]
+proceedings: Springer (English papers, CCIS format); accepted Chinese papers are recommended to partner journals
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6]
+  conference_months: [8, 11]
+links:
+  website: https://conf.ccf.org.cn/CDFC2026
+notes:
+- China Computer Federation (CCF) conference on computing for finance, first held in 2024
+- Topics include large language models, blockchain, financial risk management, quantitative trading, financial security and digital currency
+- English papers go into proceedings published by Springer and submitted to EI, except selected ones recommended to English journals
+- Chinese papers are recommended to partner journals such as Computer Science and Computer Engineering
+- Double-blind review; one author of each accepted paper must register in the professional category
+- Also has a separate call for industry cases
+- Held in Shanghai in August 2025 and Guangzhou in November 2026
+editions:
+- year: 2025
+  label: 2nd CDFC
+  start: 2025-08-15
+  end: 2025-08-17
+  location: Shanghai, China
+- year: 2026
+  label: 3rd CDFC
+  start: 2026-11-06
+  end: 2026-11-08
+  location: Guangzhou, China
+  url: https://conf.ccf.org.cn/CDFC2026
+  deadlines:
+  - kind: submission
+    date: 2026-06-30
+  - kind: notification
+    date: 2026-08-30
+sources:
+- https://conf.ccf.org.cn/CDFC2026
+- https://conf.ccf.org.cn/web/api/meetingInfo.action?meetingId=m1484673156378660864177401526437
+- https://conf.ccf.org.cn/web/api/newsAll.action?channelId=8a9e3a9d9b062e32019d0dfd2b570ee6
+- https://conf.ccf.org.cn/web/api/newsAll.action?channelId=8a9e3a9d9b062e32019d0dfeb0150eee
+- https://portal.core.edu.au/conf-ranks/?by=all&source=ICORE2026&search=CDFC
+unverified:
+- The CCF submission system stayed open until 2026-10-09, later than the deadline in the call for papers
+- Springer series is not named in the call (only the CCIS format)
+- 2027 dates and location
+last_verified: 2026-12-23

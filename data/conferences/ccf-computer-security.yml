@@ -1,0 +1,51 @@
+id: ccf-computer-security
+name: CCF Computer Security Conference
+full_name: CCF National Computer Security Academic Exchange Conference
+name_local: 全国计算机安全学术交流会
+type: conference
+tier: domestic
+areas: [security, crypto]
+region: china
+language: chinese
+frequency: annual
+organizer: CCF (China Computer Federation) Technical Committee on Computer Security
+organizer_country: [china]
+proceedings: No own proceedings; accepted papers appear in partner Chinese journals (Netinfo Security, Computer Science, Journal of Cyber Security and others) and in CNKI
+archival: false
+rank:
+  core: Unranked
+fee: 2000 CNY, 400 CNY off for CCF members (2026)
+typical:
+  deadline_months: [6]
+  conference_months: [9, 10]
+links:
+  website: https://conf.ccf.org.cn/infosec41
+notes:
+- Long-running national security conference of the China Computer Federation (CCF); 2026 was the 41st edition
+- Covers AI security, cloud and blockchain security, network and data security, software and system security, and security governance and law
+- Papers are at most 6000 Chinese characters, checked for similarity and then reviewed by an expert group
+- Accepted papers are published in partner journals and included in CNKI; authors of the best category of papers are invited to present
+- The program is mostly invited talks and forums (AI security, applied cryptography, vehicle security and cloud security in 2026)
+- The English name is a translation of the Chinese name
+editions:
+- year: 2026
+  label: 41st edition
+  start: 2026-10-14
+  end: 2026-10-17
+  location: Haikou, China
+  url: https://conf.ccf.org.cn/infosec41
+  deadlines:
+  - kind: submission
+    date: 2026-06-15
+    time: "23:59"
+    tz: UTC+8
+sources:
+- https://conf.ccf.org.cn/infosec41
+- https://conf.ccf.org.cn/web/api/meetingInfo.action?meetingId=m1481575524441657344177327673136
+- https://conf.ccf.org.cn/web/api/newsAll.action?channelId=a644ec092c9547aca1b76c010691f6db
+- https://portal.core.edu.au/conf-ranks/?by=all&source=ICORE2026&search=Computer+Security
+unverified:
+- Official English name
+- Notification date
+- 2027 dates and location
+last_verified: 2026-12-23

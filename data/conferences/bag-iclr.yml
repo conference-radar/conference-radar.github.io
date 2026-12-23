@@ -1,0 +1,46 @@
+id: bag-iclr
+name: BAG
+full_name: "Barbarians at the Gate: AI for System Design and Autonomous Optimization"
+type: workshop
+tier: minor
+areas: [ai, systems]
+region: worldwide
+language: english
+frequency: irregular
+organizer: BAG workshop organizers (Bauplan, Together AI, Datadog, Columbia University, TU Darmstadt and others); co-located with ICLR
+organizer_country: [usa, europe]
+proceedings: None (non-archival; accepted papers on OpenReview)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2]
+  conference_months: [4]
+links:
+  website: https://bauplanlabs.github.io/BAG-workshop/
+notes:
+- ICLR 2027 workshop on using AI agents to design, optimize and maintain computer systems
+- Topics include GPU kernels, query engines, schedulers, end-to-end system synthesis, evaluation loops and verification
+- Non-archival; accepted papers are public on OpenReview and listed on the workshop site
+- Research and position papers up to 4 pages, tiny papers up to 3 pages, all plus references
+- Single-blind review; submissions do not need to be anonymized
+- Accepted papers are posters, with some invited for contributed talks
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  location: San Francisco, USA (ICLR 2027)
+  url: https://bauplanlabs.github.io/BAG-workshop/
+  deadlines:
+  - kind: submission
+    date: 2027-02-01
+    tz: AoE
+  - kind: notification
+    date: 2027-02-26
+    tz: AoE
+sources:
+- https://bauplanlabs.github.io/BAG-workshop/
+- https://iclr.cc/Conferences/2027/Dates
+- https://portal.core.edu.au/conf-ranks/?search=BAG&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Exact workshop day not announced (April 29 or 30, 2027)

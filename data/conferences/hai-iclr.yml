@@ -1,0 +1,55 @@
+id: hai-iclr
+name: HAI (ICLR)
+full_name: "How Agents Investigate: Evaluating Inquiry, Evidence, and Reasoning under Deception"
+type: workshop
+tier: minor
+areas: [ai, nlp]
+region: worldwide
+language: english
+frequency: irregular
+organizer: HAI workshop organizers (National University of Singapore, Nanyang Technological University, University of Washington, University of Copenhagen and others), co-located with ICLR
+organizer_country: [international]
+proceedings: None (non-archival; accepted papers on OpenReview)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [4]
+links:
+  website: https://how-agents-investigate.github.io/
+notes:
+- ICLR 2027 workshop on evaluating how language-model agents gather evidence, choose sources and reason when others deceive them
+- All tracks are non-archival; accepted papers are hosted on OpenReview and the workshop site
+- Main track up to 8 pages; Blueprint and Position tracks up to 4 pages, excluding references and appendices
+- Double-blind review with at least two reviews per paper
+- Optional shared task on grounded reasoning against deceptive actors
+- Different from HAI, the International Conference on Human-Agent Interaction
+- Not listed in CORE ICORE2026 (the HAI entry there is Human-Agent Interaction)
+editions:
+- year: 2027
+  label: with ICLR 2027
+  start: 2027-04-29
+  end: 2027-04-30
+  location: San Francisco, California, USA (with ICLR 2027)
+  url: https://how-agents-investigate.github.io/
+  deadlines:
+  - kind: submission
+    date: 2027-01-22
+    time: "23:59"
+    tz: AoE
+    label: All paper tracks
+  - kind: notification
+    date: 2027-02-22
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-03-12
+    time: "23:59"
+    tz: AoE
+sources:
+- https://how-agents-investigate.github.io/
+- https://portal.core.edu.au/conf-ranks/?search=HAI&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The workshop is one day, April 29 or 30; the day is not announced yet

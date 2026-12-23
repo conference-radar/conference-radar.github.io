@@ -1,0 +1,51 @@
+id: ftcs
+name: FTCS (Circuits)
+full_name: International Conference on Frontiers Technology in Circuits and Systems
+type: conference
+tier: minor
+areas: [communications, ai, general]
+region: china
+language: english
+frequency: annual
+organizer: Chongqing University and IEEE Circuits and Systems Society Chongqing Chapter
+organizer_country: [china]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [11]
+  conference_months: [11]
+links:
+  website: https://www.ic-ftcs.org/
+notes:
+- Organized by Chongqing University and the IEEE CASS Chongqing Chapter; both editions so far held in Chongqing
+- Integrated circuits, biomedical electronics, and artificial intelligence technologies
+- FTCS 2025 proceedings are in IEEE Xplore; the organizers plan the same for 2026, with submission to EI Compendex and Scopus
+- Review by 2 to 3 reviewers; in 2026 the paper deadline was only 10 days before the conference
+- Papers in English of at least 4 pages; pages beyond 5 cost 60 USD each
+- Unrelated to the former Fault-Tolerant Computing Symposium (FTCS), now DSN
+- Not listed in CORE ICORE2026
+editions:
+- year: 2026
+  label: 2nd edition
+  start: 2026-11-20
+  end: 2026-11-22
+  location: Chongqing, China
+  url: https://www.ic-ftcs.org/
+  deadlines:
+  - kind: submission
+    date: 2026-11-10
+    label: Full papers
+  - kind: camera_ready
+    date: 2026-11-19
+sources:
+- https://www.ic-ftcs.org/
+- https://ieeexplore.ieee.org/xpl/conhome/11405442/proceeding
+- https://api.crossref.org/works?query.container-title=Frontiers+Technology+in+Circuits+and+Systems+FTCS
+- https://portal.core.edu.au/conf-ranks/?search=FTCS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Notification date and time zone of the 2026 deadlines are not stated
+- The 2026 proceedings are not yet confirmed in IEEE Xplore
+- No 2027 edition announced as of 2026-12-23

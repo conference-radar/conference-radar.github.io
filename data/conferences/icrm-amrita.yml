@@ -1,0 +1,61 @@
+id: icrm-amrita
+name: ICRM (Amrita)
+full_name: IEEE International Conference on Robotics and Mechatronics
+type: conference
+tier: minor
+areas: [ai, systems, general]
+region: south-asia
+language: english
+frequency: annual
+organizer: Humanitarian Technology (HuT) Labs and Department of ECE, Amrita Vishwa Vidyapeetham, Amritapuri; technical co-sponsor IEEE Kerala Section
+organizer_country: [india]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+fee: 200 USD international student author, 300 USD international author (2026, IEEE member, early bird, plus 18% GST)
+typical:
+  deadline_months: [7]
+  conference_months: [11, 12]
+links:
+  website: https://www.amrita.edu/events/icrm/
+notes:
+- University conference on robotics and mechatronics at the Amritapuri campus in Kerala, India; first held in 2025
+- Hybrid; papers presented onsite or online will be submitted to IEEE Xplore
+- The 2025 papers have IEEE DOIs
+- Submission through Microsoft CMT
+- Not related to ROBOMECH of JSME or to ICMRE
+editions:
+- year: 2025
+  label: 1st ICRM
+  start: 2025-11-07
+  end: 2025-11-08
+  location: Amrita Vishwa Vidyapeetham, Amritapuri, India
+  url: https://www.amrita.edu/events/icrm-2025/
+  status: confirmed
+- year: 2026
+  label: 2nd ICRM
+  start: 2026-12-17
+  end: 2026-12-19
+  location: Amrita Vishwa Vidyapeetham, Amritapuri, India (hybrid)
+  url: https://www.amrita.edu/events/icrm/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-07-30
+    label: Full papers (extended from 2026-07-15)
+  - kind: notification
+    date: 2026-09-30
+    label: Moved from 2026-09-15
+  - kind: camera_ready
+    date: 2026-11-30
+    label: Moved from 2026-11-07
+sources:
+- https://www.amrita.edu/events/icrm/
+- https://www.amrita.edu/events/icrm-2025/
+- https://api.crossref.org/works/10.1109/icrm66809.2025.11349001
+- https://portal.core.edu.au/conf-ranks/?search=ICRM&by=all&source=ICORE2026
+unverified:
+- No deadline time or time zone stated
+- Next edition not announced
+last_verified: 2026-12-23

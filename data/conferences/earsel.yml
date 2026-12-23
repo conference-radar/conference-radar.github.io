@@ -1,0 +1,66 @@
+id: earsel
+name: EARSeL Symposium
+full_name: Symposium of the European Association of Remote Sensing Laboratories (EARSeL)
+type: conference
+tier: minor
+areas: [vision, ai]
+region: europe
+language: english
+frequency: annual
+organizer: EARSeL (European Association of Remote Sensing Laboratories) with a local host university
+organizer_country: [europe]
+proceedings: ISPRS Archives (International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences), optional
+archival: true
+indexing: [Scopus, EI]
+fee: Early bird 680 EUR, or 400 EUR for young scientists up to 32 (2027, non-members)
+rank:
+  core: Unranked
+typical:
+  deadline_months: [12, 2]
+  conference_months: [6, 9]
+links:
+  website: https://symposium.earsel.org/46th-symposium-Turin/
+notes:
+- Annual European symposium on remote sensing and Earth observation; 2027 is the 46th edition, hosted by the University of Turin
+- Selection is by reviewed abstract; authors may then publish a 6 to 8 page paper in the ISPRS Archives, without further review of the paper
+- Includes workshops and special sessions, for example on GeoAI, agriculture, forests, UAVs and hyperspectral sensing
+- At most two submissions per submitting author; no remote participation in 2027
+- Young Scientist Award for PhD and MSc students
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2026
+  start: 2026-09-29
+  end: 2026-10-02
+  location: Athens, Greece
+  url: https://athens2026.earsel.org/
+  deadlines:
+  - kind: submission
+    date: 2026-02-18
+    label: Abstracts (extended)
+  - kind: notification
+    date: 2026-05-05
+  - kind: camera_ready
+    date: 2026-10-16
+    label: Optional full papers
+- year: 2027
+  start: 2027-06-01
+  end: 2027-06-04
+  location: Turin, Italy
+  url: https://symposium.earsel.org/46th-symposium-Turin/
+  deadlines:
+  - kind: submission
+    date: 2026-12-08
+    label: Abstracts (extended from 2026-11-30)
+  - kind: notification
+    date: 2027-01-30
+  - kind: camera_ready
+    date: 2027-07-05
+    label: Optional full papers for the ISPRS Archives
+sources:
+- https://symposium.earsel.org/46th-symposium-Turin/?page_id=43
+- https://symposium.earsel.org/46th-symposium-Turin/?page_id=45
+- https://symposium.earsel.org/46th-symposium-Turin/?page_id=385
+- https://symposium.earsel.org/46th-symposium-Turin/?page_id=47
+- https://athens2026.earsel.org/?page_id=43
+- https://portal.core.edu.au/conf-ranks/?search=EARSeL&by=all&source=ICORE2026
+last_verified: 2026-12-23
