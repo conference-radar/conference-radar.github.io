@@ -15,7 +15,7 @@ archival: false
 rank:
   core: Unranked
 typical:
-  deadline_months: [5, 6]
+  deadline_months: [2, 5, 6]
   conference_months: [5, 11]
 links:
   website: https://simidat.ujaen.es/caepia26/es/conferencias/maeb
@@ -32,8 +32,16 @@ editions:
   start: 2025-05-28
   end: 2025-05-30
   location: Donostia-San Sebastián, Spain (UPV/EHU)
-  url: https://www.uik.eus/es/node/8452/pdf
+  url: https://www.uik.eus/es/curso/xvi-congreso-espanol-metaheuristicas-algoritmos-evolutivos-bioinspirados
   status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-02-28
+    label: Extended from Feb 22
+  - kind: notification
+    date: 2025-03-20
+  - kind: camera_ready
+    date: 2025-03-28
 - year: 2026
   label: 17th edition, with CAEPIA 2026
   start: 2026-11-11
@@ -63,13 +71,13 @@ editions:
 sources:
 - https://simidat.ujaen.es/caepia26/es/conferencias/maeb
 - https://simidat.ujaen.es/caepia26/es/cfp
+- https://www.uik.eus/es/curso/xvi-congreso-espanol-metaheuristicas-algoritmos-evolutivos-bioinspirados
 - https://www.uik.eus/es/node/8452/pdf
 - https://sci2s.ugr.es/caepia18/maeb.html
 - https://caepia20-21.uma.es/committee_es.html
 - https://caesium.lcc.uma.es/Bio4Res/?p=1466
 - https://portal.core.edu.au/conf-ranks/?search=MAEB&by=all&source=ICORE2026
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 unverified:
 - 2026 deadlines are those of the joint CAEPIA 2026 call, which covers the federated conferences and prints no year next to them
-- 2025 deadlines not checked because the 2025 website could not be opened
 - 2027 edition not announced yet
