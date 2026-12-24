@@ -47,25 +47,28 @@ editions:
   deadlines:
   - kind: abstract
     date: 2026-09-08
+    time: "23:59"
+    tz: AoE
     label: Short abstract and submission registration
   - kind: submission
     date: 2026-09-15
+    time: "23:59"
+    tz: AoE
     label: Proceedings papers and extended abstracts
   - kind: notification
     date: 2026-11-02
   - kind: other
-    date: 2026-11-09
+    date: 2026-11-12
     label: Posters
   - kind: camera_ready
     date: 2026-11-23
 sources:
+- https://www.siam.org/conferences-events/siam-conferences/acda27/
+- https://www.siam.org/conferences-events/siam-conferences/acda27/submissions/
 - https://dmatheorynet.blogspot.com/2026/08/dmanet-second-call-for-papers-siam.html
 - https://easychair.org/cfp/ACDA27
 - https://easychair.org/cfp/ACDA25
 - https://portal.core.edu.au/conf-ranks/?search=ACDA&by=all&source=ICORE2026
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 unverified:
-- "https://www.siam.org/conferences-events/siam-conferences/acda27/ could not be opened on 2026-12-24 (HTTP 403 block page)"
-- siam.org could not be opened; 2027 dates come from the organizers' second call for papers (August 2026) and their EasyChair call
-- The EasyChair header lists February 22 to 26, 2027, but its text and the second call say February 22 to 24
-- Deadline time zone is not stated in the call
+- The SIAM deadline list gives 2026-11-12 for posters, but the important dates section of its submissions page still says 2026-11-09

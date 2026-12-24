@@ -47,19 +47,35 @@ editions:
   start: 2027-06-20
   end: 2027-06-23
   location: Toronto, Canada
-  url: https://nemo.asee.org/
+  url: https://www.asee.org/events/Conferences-and-Meetings/2027-Annual-Conference-Exposition
   deadlines:
   - kind: abstract
     date: 2026-10-14
+    time: "23:59"
+    tz: EDT
   - kind: submission
     date: 2027-01-20
+    time: "23:59"
+    tz: EST
     label: Draft papers (accepted abstracts only)
   - kind: other
-    date: 2027-02-17
+    date: 2027-02-24
+    time: "23:59"
+    tz: EST
     label: Revised papers (if required)
   - kind: camera_ready
     date: 2027-04-28
+    time: "23:59"
+    tz: EDT
+- year: 2028
+  start: 2028-06-11
+  end: 2028-06-14
+  location: Pittsburgh, Pennsylvania, USA
+  url: https://www.asee.org/events/Conferences-and-Meetings/FUTURE-CONFERENCE-DATES
 sources:
+- https://www.asee.org/events/Conferences-and-Meetings/2027-Annual-Conference-Exposition
+- https://www.asee.org/events/Conferences-and-Meetings/2027-Annual-Conference-Exposition/Important-Deadlines
+- https://www.asee.org/events/Conferences-and-Meetings/FUTURE-CONFERENCE-DATES
 - https://nemo.asee.org/uploads_public/conferences/session_owner/call_for_papers_file/0000/3363/CFP_Final.pdf
 - https://nemo.asee.org/uploads_public/conferences/session_owner/call_for_papers_file/0000/3354/DEEDCFP2027.pdf
 - https://nemo.asee.org/uploads_public/conferences/session_owner/call_for_papers_file/0000/3384/MilVetDivision_24AUG.pdf
@@ -69,7 +85,6 @@ sources:
 - https://engr.charlotte.edu/all-roads-lead-to-unc-charlotte/
 - https://portal.core.edu.au/conf-ranks/?search=ASEE&by=all&source=ICORE2026
 unverified:
-- "https://www.asee.org/events could not be opened on 2026-12-24 (HTTP 403 bot check)"
-- The deadlines come from the official calls of single divisions, because asee.org could not be opened on 2026-12-23
-- "Deadline time: the 2026 Computers in Education call says midnight Eastern Time; the 2027 calls state no time"
-last_verified: 2026-12-23
+- The 2026 deadlines come from the official calls of single divisions; the 2026 Computers in Education call says midnight Eastern Time
+- Some 2027 division calls give 2027-02-17 for revised papers; the date here is the one on the ASEE deadlines page
+last_verified: 2026-12-24

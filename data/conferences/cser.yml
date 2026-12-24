@@ -17,11 +17,11 @@ typical:
   deadline_months: [11, 12]
   conference_months: [3, 4]
 links:
-  website: https://www.incose.org/events/cser
+  website: https://www.incose.org/cser/
 notes:
 - Academic conference on systems engineering, established in 2003
 - Topics include model-based systems engineering, digital twins, AI for systems engineering, systems of systems and cybersecurity
-- Full papers up to 10 pages and short papers up to 4 pages are peer reviewed; 2-page abstracts for posters and lightning talks
+- In 2026 full papers up to 10 pages and short papers up to 4 pages were peer reviewed, with 2-page abstracts for posters and lightning talks; 2027 papers have up to 7000 words
 - Accepted and presented full papers are published by Springer with DOIs; the 2023, 2024 and 2025 volumes are in its CSER series
 - Hosted by George Mason University in 2026; founded with Stevens Institute of Technology and the University of Southern California
 - Not the same event as IWSER, SoSE or IEEE ISSE; not listed in ICORE2026
@@ -43,8 +43,18 @@ editions:
   start: 2027-04-11
   end: 2027-04-14
   location: Huntsville, AL, USA
-  url: https://sercuarc.org/event/incose-annual-conference-on-systems-engineering-research-2027/
+  url: https://www.incose.org/cser/
+  deadlines:
+  - kind: submission
+    date: 2026-11-15
+    label: Full papers (extended)
+  - kind: other
+    date: 2027-01-15
+    label: Extended abstracts and posters
 sources:
+- https://www.incose.org/cser/
+- https://www.incose.org/call-for-papers/
+- https://sercuarc.org/event/incose-annual-conference-on-systems-engineering-research-2027/
 - https://easychair.org/cfp/CSER2026
 - https://sercuarc.org/events/
 - https://content.gmu.edu/news/2026-05/all-systems-go-george-mason-hosts-world-class-conference
@@ -52,9 +62,8 @@ sources:
 - https://link.springer.com/book/9783032123084
 - https://link.springer.com/book/9783031625534
 - https://portal.core.edu.au/conf-ranks/?search=CSER&by=all&source=ICORE2026
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 unverified:
-- "https://www.incose.org/events/cser could not be opened on 2026-12-24 (HTTP 403 bot check)"
-- "2027 deadlines are not recorded because the INCOSE pages could not be opened; search results for its call for papers page show 2026-11-15 for papers and 2027-01-15 for extended abstracts and posters"
+- 2027 notification and camera-ready dates are not on the INCOSE pages
 - The 2026 Springer volume was not found yet
 - Deadline time and time zone not stated
