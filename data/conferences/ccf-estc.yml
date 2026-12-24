@@ -1,0 +1,70 @@
+id: ccf-estc
+name: CCF ESTC
+full_name: CCF National Conference on Embedded Systems
+name_local: CCF全国嵌入式系统大会
+type: conference
+tier: domestic
+areas: [systems, ai, software]
+region: china
+language: mixed
+frequency: annual
+organizer: CCF (China Computer Federation) Technical Committee on Embedded Systems, with a local host university
+organizer_country: [china]
+proceedings: No own proceedings; accepted papers are recommended to partner journals (Journal of Computer Research and Development, Computer Science, Journal of Systems Architecture, Journal of Circuits Systems and Computers and others)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7, 8]
+  conference_months: [8, 9]
+links:
+  website: https://ccf.org.cn/ESTC2026
+notes:
+- National conference on embedded systems of the China Computer Federation (CCF), running since 2001
+- Topics include edge AI, accelerators, real-time operating systems, IoT, cyber-physical systems and embedded security
+- Accepts full papers in Chinese or English; accepted papers must be presented on site
+- Papers are reviewed by the technical committee and the better ones are recommended to partner journals; some journals also take direct submissions for the conference
+- About 400 participants and 12 forums planned in 2026
+- Held in a different Chinese city each year (Zhangye 2023, Shenzhen 2024, Xi'an 2025, Xiong'an 2026)
+- Different from the IEEE ESTC conference on electronics packaging
+editions:
+- year: 2025
+  label: 23rd edition
+  start: 2025-08-15
+  end: 2025-08-17
+  location: Xi'an, China
+  url: https://ccf.org.cn/ESTC2025
+  deadlines:
+  - kind: submission
+    date: 2025-07-25
+    label: Extended from 2025-06-30
+  - kind: notification
+    date: 2025-07-31
+    label: Moved from 2025-07-15
+- year: 2026
+  label: 24th edition
+  start: 2026-09-18
+  end: 2026-09-20
+  location: Xiong'an, China
+  url: https://ccf.org.cn/ESTC2026
+  deadlines:
+  - kind: submission
+    date: 2026-08-31
+    label: Conference submission system
+  - kind: other
+    date: 2026-08-15
+    label: Direct submission to the partner journals Computer Science and Integrated Circuits and Embedded Systems
+sources:
+- https://ccf.org.cn/ESTC2026
+- https://conf.ccf.org.cn/web/api/newsAll.action?channelId=3f269d6e5b9d43c2b5f069823a021637
+- https://conf.ccf.org.cn/paper/draftlist/meetinga_article_info.action?meetingId=m1521225101570347008178272992721
+- https://ccf.org.cn/ESTC2025
+- https://conf.ccf.org.cn/paper/draftlist/meetinga_article_info.action?meetingId=m1375877165152866304174807627873
+- https://conf.ccf.org.cn/web/api/show.action?code=api_channel&meetingId=m1375877165152866304174807627873
+- https://portal.core.edu.au/conf-ranks/?search=Embedded+Systems&by=all&source=ICORE2026
+unverified:
+- "2026 deadline: the submission system says August 31, while the call on the conference site still says August 15 with notification on August 30"
+- The English name is a translation
+- Deadline time not stated
+- 2027 dates and location
+last_verified: 2026-12-23

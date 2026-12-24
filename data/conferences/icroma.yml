@@ -1,0 +1,69 @@
+id: icroma
+name: ICROMA
+full_name: International Conference on Railway Operations Modelling and Analysis
+type: conference
+tier: minor
+areas: [general, ai]
+region: worldwide
+language: english
+frequency: biennial
+organizer: International Association of Railway Operations Research (IAROR) with a local university
+organizer_country: [international]
+proceedings: None (participants only)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [10, 11]
+  conference_months: [4]
+links:
+  website: https://www.iaror.org/
+notes:
+- Main conference of IAROR on railway timetabling, traffic management, simulation and optimization
+- Each edition is named after its host city, for example RailBelgrade 2023, RailDresden 2025, RailSanya 2027
+- Held every two years since 2005, mostly in Europe, also in Tokyo, Beijing and Sanya
+- Full papers of up to 15 pages are reviewed; industrial papers have up to 10 pages
+- Only a Book of Abstracts is made; full papers go to participants, and authors may submit them elsewhere afterwards
+- The top 10 papers are invited to a special issue of the Journal of Rail Transport Planning and Management
+- RailSanya 2027 is hosted by Beijing Jiaotong, Southwest Jiaotong and Tongji universities
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-04-01
+  end: 2025-04-04
+  location: Dresden, Germany
+  url: https://tu-dresden.de/bu/verkehr/die-fakultaet/veranstaltungen/raildresden2025
+  deadlines:
+  - kind: submission
+    date: 2024-10-28
+    label: Full papers (extended)
+  - kind: camera_ready
+    date: 2025-02-01
+- year: 2027
+  start: 2027-04-12
+  end: 2027-04-15
+  location: Sanya, China
+  url: https://www.railsanya.org/en
+  deadlines:
+  - kind: submission
+    date: 2026-11-15
+    label: Full papers (extended from Oct 31)
+  - kind: abstract
+    date: 2026-11-30
+    label: Poster session (extended)
+  - kind: notification
+    date: 2026-12-18
+  - kind: camera_ready
+    date: 2027-01-31
+sources:
+- https://www.railsanya.org/en
+- https://www.railsanya.org/submission/important-dates
+- https://www.railsanya.org/submission/call-for-papers
+- https://www.railsanya.org/submission/guide
+- https://www.railsanya.org/about/iaror
+- https://www.railsanya.org/about/organizers
+- https://www.iaror.org/
+- https://tu-dresden.de/bu/verkehr/die-fakultaet/veranstaltungen/raildresden2025/call-for-papers
+- https://tu-dresden.de/bu/verkehr/die-fakultaet/veranstaltungen/raildresden2025/important-dates
+- https://portal.core.edu.au/conf-ranks/?search=ICROMA&by=all&source=ICORE2026
+last_verified: 2026-12-23

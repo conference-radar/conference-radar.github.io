@@ -1,0 +1,79 @@
+id: kiiee-conference
+name: KIIEE Conference
+full_name: Korean Institute of Illuminating and Electrical Installation Engineers Annual Spring and Autumn Conferences
+name_local: 한국조명·전기설비학회 춘계·추계학술대회
+type: conference
+tier: domestic
+areas: [communications, general]
+region: korea
+language: korean
+frequency: multiple-per-year
+organizer: KIIEE (Korean Institute of Illuminating and Electrical Installation Engineers, 한국조명·전기설비학회)
+organizer_country: [korea]
+proceedings: KIIEE conference proceedings (학술대회논문집, handed to participants only; DBpia also has a page for the series)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4, 9]
+  conference_months: [5, 10]
+links:
+  website: https://www.kiiee.or.kr/
+notes:
+- Domestic conferences of KIIEE, two a year (spring and autumn); the autumn one includes the general meeting
+- Electrical engineering and lighting venue, at the edge of the EECS scope
+- Lighting topics include light sources, optics, IoT connected lighting and media facades
+- Electrical topics include smart electrical installations, power systems, high voltage, power electronics and electrical machines
+- Two-step submission (paper title, then the full paper)
+- The society site searches past conference papers through DBpia
+- The autumn conference includes a capstone design contest for undergraduates
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: Spring 2026
+  start: 2026-05-13
+  end: 2026-05-15
+  location: Pyeongchang, Korea (Phoenix Pyeongchang)
+  url: https://www.kiiee.or.kr/html/past_event.vm
+  deadlines:
+  - kind: abstract
+    date: 2026-03-31
+    label: Paper title (extended from 2026-03-23)
+  - kind: submission
+    date: 2026-04-06
+    label: Full paper
+  - kind: other
+    date: 2026-04-27
+    time: "18:00"
+    tz: KST
+    label: Pre-registration closes
+- year: 2026
+  label: Autumn 2026
+  start: 2026-10-28
+  end: 2026-10-30
+  location: Gwangju, Korea (Kim Daejung Convention Center)
+  url: https://www.kiiee.or.kr/html/this_event.vm
+  deadlines:
+  - kind: abstract
+    date: 2026-09-14
+    label: Paper title
+  - kind: submission
+    date: 2026-09-28
+    label: Full paper
+  - kind: other
+    date: 2026-10-12
+    label: Pre-registration closes
+sources:
+- https://www.kiiee.or.kr/html/this_event.vm
+- https://www.kiiee.or.kr/html/past_event.vm
+- https://www.kiiee.or.kr/html/journal.vm
+- https://www.kiiee.or.kr/html/search_paper3.vm
+- https://www.dbpia.co.kr/journal/publicationDetail?publicationId=PLCT00000844
+- https://www.kiiee.or.kr/english/conference.vm
+- https://portal.core.edu.au/conf-ranks/?search=KIIEE&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Whether the 2026 proceedings are in DBpia
+- Page limit, registration fees and whether papers are peer reviewed
+- Paper deadline time and time zone not stated
+- 2027 dates (not announced)

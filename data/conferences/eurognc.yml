@@ -1,0 +1,71 @@
+id: eurognc
+name: EuroGNC
+full_name: CEAS Conference on Guidance, Navigation and Control
+type: conference
+tier: minor
+areas: [general, ai]
+region: europe
+language: english
+frequency: biennial
+organizer: Council of European Aerospace Societies (CEAS), Technical Committee on Guidance, Navigation and Control; co-sponsored by AIAA
+organizer_country: [europe]
+proceedings: EuroGNC Paper Library (CEAS, open access, e-ISSN 3118-3603)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [10]
+  conference_months: [5]
+links:
+  website: https://eurognc.ceas.org/
+notes:
+- European conference on guidance, navigation and control, mainly for aircraft and spacecraft
+- Also takes robotics, automotive, underwater and wind energy work with similar control problems; topics include AI in aerospace and unmanned systems
+- Full draft papers are reviewed by at least two reviewers, single-blind
+- Papers are published open access (CC-BY 4.0) in the online EuroGNC Paper Library; 2026 is volume 8
+- From 2011 to 2017 only a selection of the best papers was published, in Springer books
+- Small conference, usually 100 to 150 participants
+- Held every two years in a different European city, for example Berlin 2022, Bristol 2024, Madrid 2026
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-05-05
+  end: 2026-05-07
+  location: Madrid, Spain
+  url: https://eurognc.ceas.org/archive/EuroGNC2026/index.html
+  deadlines:
+  - kind: abstract
+    date: 2025-09-30
+    label: Extended 2-page abstract (required)
+  - kind: submission
+    date: 2025-10-30
+    label: Full draft paper
+- year: 2028
+  location: Dresden, Germany
+  url: https://eurognc.ceas.org/
+  status: tentative
+  deadlines:
+  - kind: submission
+    date: 2027-10-30
+    label: Full draft paper
+  - kind: notification
+    date: 2028-01-20
+  - kind: abstract
+    date: 2028-02-08
+    label: Student poster session
+  - kind: camera_ready
+    date: 2028-04-08
+sources:
+- https://eurognc.ceas.org/
+- https://eurognc.ceas.org/key_dates/
+- https://eurognc.ceas.org/paper_submission/
+- https://eurognc.ceas.org/paper_library/
+- https://eurognc.ceas.org/history-past-editions/
+- https://eurognc.ceas.org/orga_and_committees/
+- https://eurognc.ceas.org/guidelines-for-reviewers/
+- https://eurognc.ceas.org/archive/EuroGNC2026/index.html
+- https://portal.core.edu.au/conf-ranks/?search=EuroGNC&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Exact dates of the 2028 edition are not announced yet, only spring 2028
+- The key dates page gives 2027-10-30 as the 2028 paper deadline, while the home page still says around September 2027

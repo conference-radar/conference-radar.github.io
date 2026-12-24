@@ -1,0 +1,65 @@
+id: ccf-stc
+name: CCF STC
+full_name: CCF Intelligent Transportation Systems Conference
+name_local: CCF数字交通大会
+type: conference
+tier: domestic
+areas: [ai, networking, general]
+region: china
+language: mixed
+frequency: annual
+organizer: CCF (China Computer Federation) Smart Transportation Branch, with Chang'an University and Beijing Jiaotong University (2026)
+organizer_country: [china]
+proceedings: No own proceedings; accepted papers are recommended to partner journals (Computer Science, Computer Engineering, China Journal of Highway and Transport, Chinese Journal of Electronics, Data Science and Engineering and others)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [9]
+  conference_months: [11]
+links:
+  website: https://ccf.org.cn/stc2026
+notes:
+- Conference on digital and intelligent transportation of the China Computer Federation (CCF)
+- Topics include connected vehicles, autonomous driving, traffic data and large models, digital twins, and traffic data security and privacy
+- Tracks for research papers, industry practice, datasets and one-page topic abstracts
+- Double-blind review for the paper, practice and dataset tracks
+- Chinese papers of 6 to 8 pages or English papers of up to 10 pages
+- Accepted papers are recommended to partner journals by language, topic and quality
+- Each accepted paper with a final version gets one free registration (2026)
+- Second edition in Chongqing in 2025, third in Xi'an in 2026
+editions:
+- year: 2025
+  label: 2nd edition
+  start: 2025-11-14
+  end: 2025-11-16
+  location: Chongqing, China
+  url: https://ccf.org.cn/stc2025
+- year: 2026
+  label: 3rd edition
+  start: 2026-11-13
+  end: 2026-11-15
+  location: Xi'an, China
+  url: https://ccf.org.cn/stc2026
+  deadlines:
+  - kind: submission
+    date: 2026-09-25
+    time: "23:59"
+    tz: UTC+8
+  - kind: notification
+    date: 2026-10-20
+  - kind: camera_ready
+    date: 2026-10-31
+    time: "23:59"
+    tz: UTC+8
+sources:
+- https://ccf.org.cn/stc2026
+- https://conf.ccf.org.cn/web/api/newsAll.action?channelId=8a9e3a9d9d6d3b2f019e2522b55104dc
+- https://conf.ccf.org.cn/paper/draftlist/meetinga_article_info.action?meetingId=m1486423622066245632177443260791
+- https://ccf.org.cn/stc2025
+- https://conf.ccf.org.cn/web/api/show.action?code=api_channel&meetingId=m1424033582984335360175955766344
+- https://portal.core.edu.au/conf-ranks/?search=Transportation&by=all&source=ICORE2026
+unverified:
+- The call says September 25, 2026, but the submission system was set to accept papers until September 30; no notice of an extension was found
+- 2027 dates and location
+last_verified: 2026-12-23

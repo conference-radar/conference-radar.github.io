@@ -1,0 +1,62 @@
+id: incose-is
+name: INCOSE IS
+full_name: Annual INCOSE International Symposium
+type: conference
+tier: minor
+areas: [systems, software]
+region: worldwide
+language: english
+frequency: annual
+organizer: International Council on Systems Engineering (INCOSE)
+organizer_country: [international]
+proceedings: Wiley Online Library (INCOSE International Symposium proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [6, 7]
+links:
+  website: https://www.incose.org/symposium
+notes:
+- Main yearly meeting of the systems engineering community, held every year since 1991
+- Mixes research papers with practitioner papers, presentations, panels and tutorials
+- Papers of up to 7000 words are published in the symposium proceedings, which Wiley publishes as one volume per year
+- The best papers are fast tracked to the Systems Engineering journal or the INCOSE case studies journal
+- Presentation proposals only need an extended abstract of up to 1000 words
+- Papers were reviewed by at least 3 members of the INCOSE review team (2025 call)
+- Accepted presenters must attend in person in 2027
+- INCOSE is also linked to CSER, a smaller research conference; not listed in ICORE2026
+editions:
+- year: 2026
+  label: 36th edition
+  start: 2026-06-13
+  end: 2026-06-18
+  location: Yokohama, Japan
+  url: https://sercuarc.org/event/incose-international-symposium-2026/
+  status: confirmed
+- year: 2027
+  label: 37th edition
+  start: 2027-07-17
+  end: 2027-07-22
+  location: Washington, DC, USA
+  url: https://www.incose.org/wp-content/uploads/2026/06/IS2027-Call-for-Submissions.pdf
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-11
+  - kind: notification
+    date: 2027-03-05
+sources:
+- https://www.incose.org/wp-content/uploads/2026/06/IS2027-Call-for-Submissions.pdf
+- https://sercuarc.org/event/incose-international-symposium-2026/
+- https://events.incose.org/event/is26
+- https://easychair.org/cfp/incoseis2025
+- https://api.crossref.org/journals/2334-5837/works
+- https://portal.core.edu.au/conf-ranks/?search=INCOSE&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 call does not name the publisher; Crossref lists the 2026 papers under Wiley (volume 36)
+- 2026 deadlines not recorded because the 2026 call on incose.org could not be opened
+- 2027 final paper deadline not given in the call
+- Deadline time and time zone not stated

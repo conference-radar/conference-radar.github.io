@@ -1,0 +1,71 @@
+id: ceect
+name: CEECT
+full_name: International Conference on Electrical Engineering and Control Technologies
+type: conference
+tier: minor
+areas: [general]
+region: china
+language: english
+frequency: annual
+organizer: Rotating host university (KMUTT, Thailand in 2026; Chongqing University in 2025), with the Asia Pacific Institute of Science and Engineering (APISE)
+organizer_country: [china, thailand]
+proceedings: IEEE Xplore
+archival: true
+indexing: [EI, Scopus]
+rank:
+  core: Unranked
+fee: 650 USD regular, 500 USD IEEE member, 450 USD student (2026, early); 70 USD per page over 5
+typical:
+  deadline_months: [6, 8]
+  conference_months: [12]
+links:
+  website: https://www.ceect.org/
+notes:
+- Conference on power systems, electrical engineering and control, held every December since 2019
+- Mostly held in China (Chengdu 2023, Shenzhen 2024, Chongqing 2025; online in 2021 and 2022); Bangkok in 2026
+- The host university changes each year; the conference secretary uses an APISE address
+- 2020 to 2025 proceedings are linked on IEEE Xplore; the 2019 papers are in IOP Conference Series
+- Full papers of 5 to 10 pages, double-blind review by 2 to 3 experts
+- Two submission rounds in 2026
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 7th edition
+  start: 2025-12-18
+  end: 2025-12-21
+  location: Chongqing, China
+  url: https://www.ceect.org/history.html
+- year: 2026
+  label: 8th edition
+  start: 2026-12-17
+  end: 2026-12-20
+  location: Bangkok, Thailand
+  url: https://www.ceect.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-06-15
+    time: "23:59"
+    tz: UTC+8
+    label: Full papers, first round
+  - kind: notification
+    date: 2026-07-15
+    label: First round
+  - kind: submission
+    date: 2026-08-20
+    time: "23:59"
+    tz: UTC+8
+    label: Full papers, second round
+  - kind: notification
+    date: 2026-09-20
+    label: Second round
+sources:
+- https://www.ceect.org/
+- https://www.ceect.org/sub.html
+- https://www.ceect.org/pub.html
+- https://www.ceect.org/reg.html
+- https://www.ceect.org/history.html
+- https://portal.core.edu.au/conf-ranks/?search=CEECT&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Next edition (2027) not announced as of 2026-12-23

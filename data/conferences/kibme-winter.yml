@@ -1,0 +1,80 @@
+id: kibme-winter
+name: KIBME Winter
+full_name: Korean Institute of Broadcast and Media Engineers Winter Conference
+name_local: 한국방송·미디어공학회 동계학술대회
+type: conference
+tier: domestic
+areas: [vision, communications, ai]
+region: korea
+language: korean
+frequency: annual
+organizer: KIBME (Korean Institute of Broadcast and Media Engineers)
+organizer_country: [korea]
+proceedings: None (participants only, proceedings and paper PDFs on a password-protected online page)
+archival: false
+rank:
+  core: Unranked
+fee: 240,000 KRW regular member, 170,000 KRW student member, 210,000 KRW student non-member, 110,000 KRW undergraduate (2027, pre-registration)
+typical:
+  deadline_months: [11, 12]
+  conference_months: [12, 2]
+links:
+  website: https://www.kibme.org/
+notes:
+- Domestic winter conference of KIBME, the Korean society for broadcast and media engineering
+- First held in December 2025; the next edition is in February 2027
+- Both editions are at Phoenix Pyeongchang in Gangwon
+- Topics include video and audio coding, holography, AR/VR, broadcast transmission, AI based signal processing and media generation
+- Short papers of 1 to 2 A4 pages in Korean or English; non-members may submit
+- The 2025 proceedings page was open to registrants for about a month (2025-12-28 to 2026-01-29)
+- About 140 papers in 2025, with all regular papers presented as posters
+- Includes a paper contest for undergraduate and high school students (posters only in 2027)
+- KIBME also holds a Summer conference (June, Jeju) and a Fall conference (November, Seoul)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st edition
+  start: 2025-12-29
+  end: 2025-12-30
+  location: Phoenix Pyeongchang, Pyeongchang, South Korea
+  url: https://www.kibme.org/academic/academicDetail?ae_idx=2385&ae_type=0
+  deadlines:
+  - kind: submission
+    date: 2025-11-25
+  - kind: notification
+    date: 2025-11-28
+  - kind: other
+    date: 2025-12-15
+    label: Pre-registration closes
+- year: 2027
+  start: 2027-02-01
+  end: 2027-02-03
+  location: Phoenix Pyeongchang, Pyeongchang, South Korea
+  url: https://www.kibme.org/academic/academicDetail?ae_idx=2399&ae_type=0
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-12-23
+    time: "23:59"
+    tz: KST
+    label: Paper submission (extended from 2026-12-11)
+  - kind: notification
+    date: 2026-12-28
+  - kind: camera_ready
+    date: 2027-01-04
+  - kind: other
+    date: 2027-01-18
+    label: Author pre-registration closes
+  - kind: other
+    date: 2027-01-21
+    label: General pre-registration closes
+sources:
+- https://www.kibme.org/academic/academicList?ae_type=0
+- https://www.kibme.org/academic/academicDetail?ae_idx=2399&ae_type=0
+- https://www.kibme.org/academic/download?&af_idx=469&af_name=20261211094746175.pdf&af_name_server=2027동계학술대회_논문모집(연장).pdf
+- https://www.kibme.org/academic/academicDetail?ae_idx=2385&ae_type=0
+- https://www.kibme.org/academic/download?&af_idx=357&af_name=20251218143327182.pdf&af_name_server=2025동계학술_Program.pdf
+- https://portal.core.edu.au/conf-ranks/?search=KIBME&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 pages do not mention the proceedings; the value here follows the 2025 program book

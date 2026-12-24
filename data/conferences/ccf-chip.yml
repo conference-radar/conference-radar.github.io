@@ -1,0 +1,56 @@
+id: ccf-chip
+name: CCF Chip
+full_name: CCF Chip Conference
+name_local: 中国计算机学会芯片大会
+type: conference
+tier: domestic
+areas: [systems, security, ai]
+region: china
+language: mixed
+frequency: biennial
+organizer: CCF (China Computer Federation) technical committees on fault-tolerant computing, computer engineering, computer architecture and integrated circuit design, with local host universities
+organizer_country: [china]
+proceedings: Electronic conference proceedings for attendees (no copyright transfer); accepted papers can be recommended to partner journals
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5, 6]
+  conference_months: [7]
+links:
+  website: https://ccf.org.cn/ccfchip2026
+notes:
+- National chip conference of the China Computer Federation (CCF), held every two years (Nanjing 2022, Shanghai 2024, Wuxi 2026)
+- Brings together CCF CTC (test), CCF DAC (design automation) and CCF ACA (computer architecture)
+- Topics include EDA tools, processor architecture, AI chips, hardware security and fault tolerance, and test and packaging
+- Papers in Chinese or English with no page limit; accepted papers are presented orally
+- The call says all submissions get a strict academic review
+- Partner journals include Journal of Electronics and Information Technology, Chinese Journal of Network and Information Security, and Computer Engineering and Science; strong English papers can go to special issues of ACM TODAES and IEEE Design and Test, after a further journal review
+- About 3000 participants expected in 2026
+editions:
+- year: 2026
+  label: 3rd edition
+  start: 2026-07-17
+  end: 2026-07-20
+  location: Wuxi, China
+  url: https://ccf.org.cn/ccfchip2026
+  deadlines:
+  - kind: submission
+    date: 2026-06-05
+    label: Extended from 2026-05-15
+  - kind: notification
+    date: 2026-06-20
+    label: Moved from 2026-06-10
+  - kind: camera_ready
+    date: 2026-06-27
+    label: Revised papers (moved from 2026-06-20)
+sources:
+- https://ccf.org.cn/ccfchip2026
+- https://conf.ccf.org.cn/web/api/show.action?code=api_channel&meetingId=m1478733396288081920177259911521
+- https://conf.ccf.org.cn/web/api/newsAll.action?channelId=8a9e3a9d9b062e32019ce10fa12e0c13
+- https://conf.ccf.org.cn/chip2024
+- https://conf.ccf.org.cn/chip2022
+- https://portal.core.edu.au/conf-ranks/?search=Chip&by=all&source=ICORE2026
+unverified:
+- Deadline time not stated
+last_verified: 2026-12-23

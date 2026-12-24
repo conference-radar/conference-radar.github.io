@@ -1,0 +1,80 @@
+id: icsis
+name: ICSIS
+full_name: IEEE International Conference on Sustainability, Innovation, and Society
+type: conference
+tier: minor
+areas: [general, ai]
+region: europe
+language: english
+frequency: annual
+organizer: ICSIS steering committee (Intelligent Systems Events, organizer of HAXD and HCAI)
+organizer_country: [europe]
+proceedings: IEEE Xplore (possible inclusion, subject to IEEE requirements)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2, 3]
+  conference_months: [6]
+links:
+  website: https://intelligent-systems.net/icsis2027/
+notes:
+- Conference on technology for sustainability and society, including green software, edge AI, IoT, cybersecurity and HCI
+- The 2027 call asks for a clear technical contribution; papers only on policy or management are out of scope
+- Held next to HAXD in Valencia in 2026, and on the same dates in Naples in 2027
+- Accepted papers are submitted for possible inclusion in IEEE Xplore; the site links a 2026 volume there
+- Single-blind review; long papers 7 to 8 pages, short papers 4 to 6 pages, posters 1 to 2 pages
+- Hybrid format
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-06-09
+  end: 2026-06-12
+  location: Valencia, Spain
+  url: https://intelligent-systems.net/icsis2026/
+  deadlines:
+  - kind: submission
+    date: 2026-03-10
+    tz: AoE
+    label: Full papers (extended from Feb 20)
+  - kind: notification
+    date: 2026-04-15
+  - kind: camera_ready
+    date: 2026-05-15
+- year: 2027
+  start: 2027-06-14
+  end: 2027-06-16
+  location: Naples, Italy
+  url: https://intelligent-systems.net/icsis2027/
+  deadlines:
+  - kind: other
+    date: 2027-02-01
+    tz: AoE
+    label: Workshop proposals
+  - kind: submission
+    date: 2027-02-20
+    tz: AoE
+    label: Full papers
+  - kind: notification
+    date: 2027-04-15
+    label: Full papers
+  - kind: submission
+    date: 2027-04-28
+    tz: AoE
+    label: Workshop papers
+  - kind: camera_ready
+    date: 2027-05-05
+    label: Full papers
+sources:
+- https://intelligent-systems.net/icsis2027/
+- https://intelligent-systems.net/icsis2027/dates.php
+- https://intelligent-systems.net/icsis2027/cfp.php
+- https://intelligent-systems.net/icsis2027/submission.php
+- https://intelligent-systems.net/icsis2027/versions.php
+- https://intelligent-systems.net/icsis2026/
+- https://intelligent-systems.net/icsis2026/dates.php
+- https://portal.core.edu.au/conf-ranks/?search=ICSIS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The content of the 2026 volume in IEEE Xplore could not be opened
+- Some pages of the 2027 site still show text from earlier editions, so dates were taken from the dates page

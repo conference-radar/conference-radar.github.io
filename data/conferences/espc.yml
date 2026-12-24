@@ -1,0 +1,78 @@
+id: espc
+name: ESPC
+full_name: European Space Power Conference
+type: conference
+tier: minor
+areas: [general]
+region: europe
+language: english
+frequency: irregular
+organizer: European Space Agency (ESA) Power Systems Division
+organizer_country: [europe]
+proceedings: IEEE Xplore (optional for authors)
+archival: true
+rank:
+  core: Unranked
+fee: 960 EUR regular (early), 480 EUR student (2026)
+typical:
+  deadline_months: [3, 4]
+  conference_months: [10]
+links:
+  website: https://atpi.eventsair.com/espc2026/
+notes:
+- ESA conference on electrical power for space (power management, solar generators, energy storage, nuclear power), with an industrial exhibition
+- 'Held every few years: 12th edition in 2019, 13th in 2023, 14th in 2026'
+- Selection by digest; final papers follow the IEEE format with no page limit and get only plagiarism and AI-content checks
+- Authors choose after the conference whether to send the paper to IEEE; all registered participants get the full papers
+- The 2023 papers are in IEEE Xplore
+- Not listed in ICORE2026
+editions:
+- year: 2023
+  label: 13th edition
+  start: 2023-10-02
+  end: 2023-10-06
+  location: Elche, Spain
+  url: https://atpi.eventsair.com/espc2023
+  deadlines:
+  - kind: abstract
+    date: 2023-04-11
+    label: Digest
+  - kind: camera_ready
+    date: 2023-07-15
+    label: Final paper
+- year: 2026
+  label: 14th edition
+  start: 2026-10-05
+  end: 2026-10-09
+  location: Estoril, Portugal
+  url: https://atpi.eventsair.com/espc2026/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-03-30
+    label: Digest, extended from 2026-03-16
+  - kind: notification
+    date: 2026-06-05
+    label: Moved from 2026-05-18
+  - kind: camera_ready
+    date: 2026-07-31
+    label: Final paper
+  - kind: other
+    date: 2026-10-31
+    label: Optional submission to IEEE
+sources:
+- https://atpi.eventsair.com/espc2026/
+- https://atpi.eventsair.com/espc2026/calemdar-of-events
+- https://atpi.eventsair.com/espc2026/final-paper-instructions
+- https://atpi.eventsair.com/espc2026/guidelines-for-ieee
+- https://atpi.eventsair.com/espc2026/registrationpage
+- https://www.esa.int/ESA_Multimedia/Images/2019/10/European_Space_Power_Conference_2019
+- https://atpi.eventsair.com/espc2023
+- https://atpi.eventsair.com/espc2023/calendar-of-events
+- https://atpi.eventsair.com/espc2023/guidelines-for-ieee
+- https://portal.core.edu.au/conf-ranks/?search=ESPC&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Next edition not announced as of 2026-12-23
+- Whether the 2026 papers are in IEEE Xplore yet
+- Deadline time and time zone not stated

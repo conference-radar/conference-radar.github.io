@@ -1,0 +1,81 @@
+id: eits
+name: EITS
+full_name: International Conference on Emerging and Intelligent Technologies and Systems
+type: conference
+tier: minor
+areas: [ai, networking, security, general]
+region: europe
+language: english
+frequency: annual
+organizer: Independent organizing committee shared with GACLM, technically co-sponsored by the IEEE Spain Section (2026)
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3, 5]
+  conference_months: [6, 8]
+links:
+  website: https://eits-conference.org/
+notes:
+- Young conference on generative AI, networking and IoT, cybersecurity, robotics and emerging applications
+- Uses the same contact address as GACLM; the first edition was co-located with GACLM 2025
+- Both editions were held in Valencia, Spain; the 2026 edition was hybrid
+- Papers of up to 8 pages in the IEEE format, reviewed by at least three reviewers; short papers of up to 6 pages
+- Accepted papers are submitted to IEEE Xplore; the 2026 volume has IEEE catalog number CFP266BK
+- Special track for short papers, posters, position papers, a PhD symposium and surveys
+- The 2026 main deadline moved from February 20 to March 15
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st edition, with GACLM 2025
+  start: 2025-08-18
+  end: 2025-08-21
+  location: Valencia, Spain
+  url: https://gaclm.org/2025/Workshops/EITS2025/
+  deadlines:
+  - kind: submission
+    date: 2025-05-10
+    label: Firm and final
+  - kind: notification
+    date: 2025-06-05
+  - kind: camera_ready
+    date: 2025-07-20
+- year: 2026
+  label: 2nd edition
+  start: 2026-06-09
+  end: 2026-06-12
+  location: Valencia, Spain (hybrid)
+  url: https://eits-conference.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-03-15
+    label: Main track, extended from 2026-02-20
+  - kind: notification
+    date: 2026-04-15
+    label: Main track
+  - kind: camera_ready
+    date: 2026-05-15
+    label: Main track
+  - kind: submission
+    date: 2026-05-20
+    label: Special track and workshops
+  - kind: notification
+    date: 2026-05-25
+    label: Special track and workshops
+  - kind: camera_ready
+    date: 2026-05-30
+    label: Special track and workshops
+sources:
+- https://eits-conference.org/
+- https://easychair.org/cfp/eits2026
+- https://gaclm.org/2025/Workshops/EITS2025/
+- https://www.proceedings.com/content/086/086636webtoc.pdf
+- https://portal.core.edu.au/conf-ranks/?search=EITS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Next edition (2027) not announced as of 2026-12-23
+- Whether the 2025 papers appeared in IEEE Xplore
+- Deadline time and time zone not stated

@@ -1,0 +1,75 @@
+id: oncon
+name: IEEE ONCON
+full_name: IEEE Industrial Electronics Society Annual Online Conference
+type: conference
+tier: minor
+areas: [general, systems, ai]
+region: online
+language: english
+frequency: annual
+organizer: IEEE Industrial Electronics Society (IES)
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+fee: 200 USD IES member, 225 USD other IEEE member, 400 USD non-member, 100 USD IEEE student (2026, early)
+typical:
+  deadline_months: [10]
+  conference_months: [12]
+links:
+  website: https://iesoncon.com/
+notes:
+- Fully online conference of the IEEE Industrial Electronics Society, held every December since 2022; not the same as IECON
+- Topics include power electronics, drives, smart grid, control and robotics, industrial automation and networking, embedded systems and AI for industrial electronics
+- Papers up to 6 pages in IEEE double-column format; 2-page extended abstracts also accepted
+- Proceedings of the 2025 edition are on IEEE Xplore
+- The organizers keep the registration fee low; no travel needed
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 4th edition
+  start: 2025-12-11
+  end: 2025-12-13
+  location: Online
+  url: https://iten.ieee-ies.org/externalrssfeed/2025/2025-oncon-ieee-ies-annual-online-conference/
+- year: 2026
+  label: 5th edition
+  start: 2026-12-11
+  end: 2026-12-13
+  location: Online
+  url: https://iesoncon.com/
+  deadlines:
+  - kind: submission
+    date: 2026-10-16
+    tz: EDT
+    label: Full papers
+  - kind: notification
+    date: 2026-11-01
+    label: Notifications start
+  - kind: camera_ready
+    date: 2026-11-10
+    tz: EST
+- year: 2027
+  label: 6th edition
+  start: 2027-12-10
+  end: 2027-12-12
+  location: Online
+  url: https://www.ieee-ies.org/conferences
+  status: tentative
+sources:
+- https://iesoncon.com/
+- https://iesoncon.com/call-for-paper/
+- https://iesoncon.com/registration-fees-link/
+- https://iesoncon.com/wp-content/uploads/2026/12/program-2.pdf
+- https://www.ieee-ies.org/conferences
+- https://iten.ieee-ies.org/tag/2026-oncon/
+- https://iten.ieee-ies.org/tag/oncon
+- https://doi.org/10.1109/ONCON68412.2025
+- https://portal.core.edu.au/conf-ranks/?search=ONCON&by=all&source=ICORE2026
+unverified:
+- The 2026 site does not name IEEE Xplore; it is taken from the 2025 proceedings
+- The IEEE IES conference list shows 08-10 December for 2026, but the conference site and program say 11-13 December
+- Deadline time not stated (the call only says New York time)
+- 2027 dates come only from the IEEE IES conference list, which names Columbia, USA as the place; no conference site yet
+last_verified: 2026-12-23

@@ -1,0 +1,74 @@
+id: asee
+name: ASEE Annual Conference
+full_name: ASEE Annual Conference & Exposition (American Society for Engineering Education)
+type: conference
+tier: minor
+areas: [general]
+region: north-america
+language: english
+frequency: annual
+organizer: ASEE (American Society for Engineering Education)
+organizer_country: [usa]
+proceedings: ASEE Conference Proceedings (ASEE PEER repository)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [10]
+  conference_months: [6]
+links:
+  website: https://www.asee.org/events
+notes:
+- Main annual conference of the American Society for Engineering Education; the topic is teaching and learning in engineering, not technical EECS results
+- Papers are submitted to a division, for example Computers in Education, and each division publishes its own call; there is also a cybersecurity committee
+- "Publish to present: only papers accepted for the ASEE Conference Proceedings can be presented"
+- An abstract is reviewed first, then a draft paper; reviews are double-blind in several divisions
+- The authors of a paper are asked to review other submissions in some divisions
+- "The 2026 conference had nearly 4,100 attendees and over 2,500 papers"
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-06-21
+  end: 2026-06-24
+  location: Charlotte, North Carolina, USA
+  url: https://www.asee.org/events/Conferences-and-Meetings/2026-Annual-Conference-Exposition
+  deadlines:
+  - kind: abstract
+    date: 2025-10-15
+  - kind: submission
+    date: 2026-01-21
+    label: Draft papers (accepted abstracts only)
+  - kind: other
+    date: 2026-02-18
+    label: Revised papers
+  - kind: camera_ready
+    date: 2026-04-29
+- year: 2027
+  start: 2027-06-20
+  end: 2027-06-23
+  location: Toronto, Canada
+  url: https://nemo.asee.org/
+  deadlines:
+  - kind: abstract
+    date: 2026-10-14
+  - kind: submission
+    date: 2027-01-20
+    label: Draft papers (accepted abstracts only)
+  - kind: other
+    date: 2027-02-17
+    label: Revised papers (if required)
+  - kind: camera_ready
+    date: 2027-04-28
+sources:
+- https://nemo.asee.org/uploads_public/conferences/session_owner/call_for_papers_file/0000/3363/CFP_Final.pdf
+- https://nemo.asee.org/uploads_public/conferences/session_owner/call_for_papers_file/0000/3354/DEEDCFP2027.pdf
+- https://nemo.asee.org/uploads_public/conferences/session_owner/call_for_papers_file/0000/3384/MilVetDivision_24AUG.pdf
+- https://nemo.asee.org/uploads_public/conferences/session_owner/call_for_papers_file/0000/3432/CYBCC_CFP.pdf
+- https://nemo.asee.org/uploads_public/conferences/session_owner/call_for_papers_file/0000/3225/ASEE_DEEDCFP2025-2026.pdf
+- https://nemo.asee.org/uploads_public/conferences/session_owner/call_for_papers_file/0000/3219/ASEE-CoED-2026-CFP.pdf
+- https://engr.charlotte.edu/all-roads-lead-to-unc-charlotte/
+- https://portal.core.edu.au/conf-ranks/?search=ASEE&by=all&source=ICORE2026
+unverified:
+- The deadlines come from the official calls of single divisions, because asee.org could not be opened on 2026-12-23
+- "Deadline time: the 2026 Computers in Education call says midnight Eastern Time; the 2027 calls state no time"
+last_verified: 2026-12-23

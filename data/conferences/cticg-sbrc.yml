@@ -1,0 +1,80 @@
+id: cticg-sbrc
+name: CTICG (formerly WTG)
+full_name: Contest of Undergraduate Research and Graduation Papers (SBRC)
+name_local: Concurso de Trabalhos de Iniciação Científica e de Graduação, formerly Workshop de Trabalhos de Iniciação Científica e de Graduação (WTG)
+type: workshop
+tier: domestic
+areas: [networking, systems]
+region: latin-america
+language: mixed
+frequency: annual
+organizer: SBC (Sociedade Brasileira de Computação), co-located with SBRC
+organizer_country: [other]
+proceedings: SBC OpenLib (SOL), Anais Estendidos do SBRC
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [5]
+links:
+  website: https://sbrc.sbc.org.br/2027/index.php/cticg/
+notes:
+- Undergraduate research event of SBRC, the Brazilian Symposium on Computer Networks and Distributed Systems
+- Held as the WTG workshop through its 9th edition in 2026; replaced by the CTICG contest from SBRC 2027
+- For 2027, open to authors doing undergraduate research or who defended a graduation project in 2026
+- Papers in Portuguese or English, up to 8 pages plus 2 extra pages for references and appendices (2027)
+- Submission through JEMS3 with proof of enrollment or diploma; reviewed by at least three committee members (2027)
+- Accepted papers must be presented orally and appear open access in the SBRC extended proceedings in SBC OpenLib (SOL)
+- The three best papers compete for an award
+- Not the same as WTICG, the undergraduate workshop of SBSeg
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 9th WTG
+  start: 2026-05-28
+  end: 2026-05-28
+  location: Praia do Forte, Bahia, Brazil (SBRC 2026)
+  url: https://sbrc.sbc.org.br/2026/wtg/
+  deadlines:
+  - kind: submission
+    date: 2026-03-27
+    label: Later of two dates listed (first 2026-03-20)
+  - kind: notification
+    date: 2026-04-10
+  - kind: camera_ready
+    date: 2026-04-17
+- year: 2027
+  label: 1st CTICG
+  start: 2027-05-17
+  end: 2027-05-21
+  location: Foz do Iguaçu, Paraná, Brazil (SBRC 2027)
+  url: https://sbrc.sbc.org.br/2027/index.php/cticg/
+  deadlines:
+  - kind: other
+    date: 2027-03-19
+    time: "23:59"
+    tz: UTC-3
+    label: Paper registration
+  - kind: submission
+    date: 2027-03-21
+    time: "23:59"
+    tz: UTC-3
+  - kind: notification
+    date: 2027-04-18
+  - kind: camera_ready
+    date: 2027-04-25
+    time: "23:59"
+    tz: UTC-3
+sources:
+- https://sbrc.sbc.org.br/2027/index.php/cticg/
+- https://sbrc.sbc.org.br/2027/index.php/sobre-o-evento/
+- https://sbrc.sbc.org.br/2026/wtg/
+- https://sbrc.sbc.org.br/2026/programacao-geral/
+- https://sol.sbc.org.br/index.php/sbrc_estendido/issue/view/1687
+- https://portal.core.edu.au/conf-ranks/?search=CTICG&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Exact CTICG day within SBRC 2027 (the 2027 edition dates are those of SBRC)
+- Acceptance rate for WTG 2026 (the proceedings page gives 8 of 17 papers but also 63.1%)
+- The English name is a translation; the 2027 page is in Portuguese

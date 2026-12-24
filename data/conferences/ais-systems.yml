@@ -1,0 +1,67 @@
+id: ais-systems
+name: AIS (AI Systems)
+full_name: International Conference on Artificial Intelligence Systems
+type: conference
+tier: minor
+areas: [ai, nlp, vision, security]
+region: worldwide
+language: english
+frequency: annual
+organizer: AIS organizing committee (linked to the GACLM conference), sponsored by Texas A&M University-San Antonio and IEEE in 2026
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [5]
+links:
+  website: https://ais-conference.org/
+notes:
+- Conference on AI systems, machine learning, generative AI, NLP, vision and AI security
+- Started in 2025 as a workshop of GACLM 2025 in Valencia; a separate conference since 2026
+- 2026 edition held in hybrid format, technically co-sponsored by the IEEE Lone Star Section (EasyChair call)
+- Papers up to 8 pages, plus two extra pages for a fee; double-blind review
+- 2026 papers are published by IEEE (DOI prefix 10.1109/AIS69919.2026)
+- Not the same as the IADIS conference AIS (Artificial Intelligence in Society)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st edition, workshop at GACLM 2025
+  start: 2025-08-18
+  end: 2025-08-21
+  location: Valencia, Spain
+  url: https://gaclm.org/2025/Workshops/AIS2025/
+  deadlines:
+  - kind: submission
+    date: 2025-05-10
+    label: Final and firm deadline
+  - kind: notification
+    date: 2025-06-05
+  - kind: camera_ready
+    date: 2025-07-20
+- year: 2026
+  label: 2nd edition
+  start: 2026-05-12
+  end: 2026-05-15
+  location: San Antonio, USA (hybrid)
+  url: https://ais-conference.org/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-03-10
+    label: Final and firm deadline
+  - kind: notification
+    date: 2026-03-25
+  - kind: camera_ready
+    date: 2026-04-20
+sources:
+- https://ais-conference.org/2026/
+- https://ais-conference.org/2026/committee.php
+- https://easychair.org/cfp/ais2026
+- https://gaclm.org/2025/Workshops/AIS2025/
+- https://doi.org/10.1109/ais69919.2026.11621070
+- https://portal.core.edu.au/conf-ranks/?search=AIS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No 2027 edition announced

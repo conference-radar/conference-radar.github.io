@@ -1,0 +1,69 @@
+id: numelec
+name: NUMELEC
+full_name: European Conference on Numerical Methods in Electromagnetism
+name_local: Conférence Européenne sur les Méthodes Numériques en Électromagnétisme
+type: conference
+tier: minor
+areas: [general]
+region: europe
+language: mixed
+frequency: biennial
+organizer: French electromagnetics laboratories with a European scientific committee (G2Elab Grenoble for 2026)
+organizer_country: [europe]
+proceedings: None announced (extended papers may be submitted to a special issue of COMPEL, Emerald)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3, 6]
+  conference_months: [7, 11]
+links:
+  website: https://numelec2026.sciencesconf.org/
+notes:
+- Mostly French conference that brings together the low-frequency and high-frequency computational electromagnetics communities
+- Topics include finite element and integral methods, large solvers, material modeling, coupled problems, optimization and machine learning for electromagnetics
+- Official languages are French and English
+- Submission is a two-page digest in IEEE two-column format, with oral and poster sessions
+- No conference proceedings named; presented work can go to a COMPEL special issue after normal journal review (2024 also offered EPJ Applied Physics)
+- 10th edition in Toulouse in July 2024, 11th in Grenoble in November 2026
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 10th edition
+  start: 2024-07-08
+  end: 2024-07-10
+  location: Toulouse, France
+  url: https://numelec2024.sciencesconf.org/
+  deadlines:
+  - kind: submission
+    date: 2024-03-03
+    label: Two-page digests (final deadline)
+- year: 2026
+  label: 11th edition
+  start: 2026-11-18
+  end: 2026-11-20
+  location: Grenoble, France
+  url: https://numelec2026.sciencesconf.org/
+  deadlines:
+  - kind: submission
+    date: 2026-06-26
+    label: Two-page digests (extended from June 15)
+  - kind: notification
+    date: 2026-09-08
+  - kind: other
+    date: 2027-03-15
+    label: Extended papers for the COMPEL special issue (opens 2026-12-15)
+sources:
+- https://numelec2026.sciencesconf.org/
+- https://numelec2026.sciencesconf.org/data/pages/Call_NUMELEC_3.pdf
+- https://numelec2026.sciencesconf.org/page/numelec2026_instructions_auteurs?lang=fr
+- https://numelec2026.sciencesconf.org/page/page_personnalisable_2?lang=fr
+- https://numelec2024.sciencesconf.org/
+- https://numelec2024.sciencesconf.org/page/important_dates
+- https://numelec2024.sciencesconf.org/page/extended_submissions
+- https://portal.core.edu.au/conf-ranks/?search=NUMELEC&by=all&source=ICORE2026
+unverified:
+- Biennial rhythm inferred from the 2024 and 2026 editions
+- Whether the digests are published after the event is not stated
+- Deadline time and time zone not stated
+last_verified: 2026-12-23

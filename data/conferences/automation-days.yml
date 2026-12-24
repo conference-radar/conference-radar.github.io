@@ -1,0 +1,59 @@
+id: automation-days
+name: Automation Days
+full_name: Automation Days (seminar of the Finnish Society of Automation)
+name_local: Automaatiopäivät
+type: conference
+tier: minor
+areas: [general, ai]
+region: europe
+language: mixed
+frequency: biennial
+organizer: Finnish Society of Automation (Suomen Automaatioseura ry)
+organizer_country: [europe]
+proceedings: Finnish Society of Automation website (online proceedings and extended abstracts with ISBN)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [12, 1]
+  conference_months: [3, 4]
+links:
+  website: https://www.automaatioseura.fi/automationdays2027/
+notes:
+- National automation seminar of the Finnish Society of Automation, with both scientific and industrial papers
+- Topics include AI and machine learning, control theory, IoT and edge computing, information security in automation, robotics and digital twins
+- Scientific papers are in English and accepted on an extended abstract, which is published in the conference publication
+- Authors of accepted scientific papers are invited to submit a full article to a special issue of the journal Open Engineering, where it is peer reviewed
+- Industrial and short papers can be in Finnish, Swedish or English
+- No parallel sessions in 2027; most scientific papers are shown as a poster with a short pitch
+- Held in odd years (Tampere 2025, Turku 2027)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-03-25
+  end: 2025-03-26
+  location: Tampere, Finland
+  url: https://www.automaatioseura.fi/julkaisut-kirjakauppa/seminaarijulkaisut/automaatiopaivat-2025-automation-days-2025/
+- year: 2027
+  start: 2027-04-20
+  end: 2027-04-21
+  location: Turku, Finland
+  url: https://www.automaatioseura.fi/automationdays2027/
+  deadlines:
+  - kind: submission
+    date: 2027-01-15
+    label: Title and abstract (final extension from 2026-12-14)
+  - kind: notification
+    date: 2027-03-01
+  - kind: camera_ready
+    date: 2027-04-05
+    label: Final papers and extended abstracts
+sources:
+- https://www.automaatioseura.fi/automationdays2027/
+- https://www.automaatioseura.fi/automationdays2027/call-for-papers/
+- https://www.automaatioseura.fi/site/assets/files/5148/automationdays2027_cfp_eng.pdf
+- https://www.automaatioseura.fi/julkaisut-kirjakauppa/seminaarijulkaisut/
+- https://portal.core.edu.au/conf-ranks/?search=Automation&by=all&source=ICORE2026
+unverified:
+- Deadline time not stated
+last_verified: 2026-12-23

@@ -1,0 +1,67 @@
+id: pcbbe
+name: PCBBE
+full_name: Polish Conference on Biocybernetics and Biomedical Engineering
+name_local: Krajowa Konferencja Biocybernetyki i Inżynierii Biomedycznej (KBIB)
+type: conference
+tier: minor
+areas: [general, ai]
+region: europe
+language: english
+frequency: biennial
+organizer: Committee on Biocybernetics and Biomedical Engineering of the Polish Academy of Sciences, with the Polish Society for Biomaterials and AGH University of Krakow (2027)
+organizer_country: [europe]
+proceedings: Springer conference proceedings volume (optional full papers); one-page abstracts in the Book of Abstracts
+archival: true
+rank:
+  core: Unranked
+fee: 2,300 PLN regular, 1,800 PLN student (2027, early-bird)
+typical:
+  deadline_months: [1, 2]
+  conference_months: [6, 9]
+links:
+  website: https://pcbbe2027.agh.edu.pl/
+notes:
+- Polish biomedical engineering conference held since 1976, international since 2017, hosted by a different Polish centre each time
+- Topics include biomedical signal processing, medical image processing, AI in healthcare, sensors and instrumentation, bioinformatics and medical IoT
+- A one-page abstract is mandatory; full papers are optional and go to a Springer proceedings volume or recommended journals
+- Springer volumes exist for 2023 and 2025; the 2025 edition in Warsaw was joint with the 20th Nordic-Baltic Conference on Biomedical Engineering
+- Abstracts are reviewed on a rolling basis, with an answer within about two weeks
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 24th edition (joint with NBC 2025)
+  start: 2025-06-16
+  end: 2025-06-18
+  location: Warsaw, Poland
+  url: https://nbc2025.ibib.waw.pl/
+- year: 2027
+  label: 25th edition
+  start: 2027-06-23
+  end: 2027-06-25
+  location: Krakow, Poland
+  url: https://pcbbe2027.agh.edu.pl/
+  deadlines:
+  - kind: abstract
+    date: 2027-01-31
+  - kind: notification
+    date: 2027-02-15
+    label: Abstracts (latest)
+  - kind: submission
+    date: 2027-02-28
+    label: Full papers (optional, Springer proceedings)
+sources:
+- https://pcbbe2027.agh.edu.pl/
+- https://pcbbe2027.agh.edu.pl/participants/important-dates/
+- https://pcbbe2027.agh.edu.pl/participants/abstract-submission/
+- https://pcbbe2027.agh.edu.pl/participants/full-paper-submission/
+- https://pcbbe2027.agh.edu.pl/participants/registration/
+- https://pcbbe2027.agh.edu.pl/about/organizers/
+- https://pcbbe2027.agh.edu.pl/about/history/
+- https://nbc2025.ibib.waw.pl/
+- https://link.springer.com/book/10.1007/978-3-031-96538-8
+- https://link.springer.com/book/10.1007/978-3-031-38430-1
+- https://portal.core.edu.au/conf-ranks/?search=PCBBE&by=all&source=ICORE2026
+unverified:
+- Springer series, paper format and review process for 2027 not announced yet
+- Deadline time and time zone not stated
+last_verified: 2026-12-23

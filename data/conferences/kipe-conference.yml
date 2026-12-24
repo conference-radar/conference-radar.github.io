@@ -1,0 +1,77 @@
+id: kipe-conference
+name: KIPE Conference
+full_name: Korean Institute of Power Electronics Annual Conference and Autumn Conference
+name_local: 전력전자학회 전력전자학술대회·추계학술대회
+type: conference
+tier: domestic
+areas: [communications, general]
+region: korea
+language: korean
+frequency: multiple-per-year
+organizer: KIPE (Korean Institute of Power Electronics, 전력전자학회)
+organizer_country: [korea]
+proceedings: KIPE online conference proceedings (ISSN 2636-1620), then DBpia
+archival: false
+rank:
+  core: Unranked
+fee: "Annual 2026: 210,000 KRW regular member, 130,000 KRW master's student member, 290,000 KRW non-member; Autumn 2026: 80,000, 40,000 and 160,000 KRW (pre-registration)"
+typical:
+  deadline_months: [5, 10]
+  conference_months: [7, 11]
+links:
+  website: https://conf.kipe.or.kr/
+notes:
+- Domestic conferences of KIPE, two a year; the main Power Electronics Annual Conference in July and a half-day autumn conference with the general meeting in November
+- Power electronics venue, at the edge of the EECS scope
+- Topics include motor drives and inverters, power converters, power quality and control, renewable energy and batteries, modeling and simulation, power semiconductors
+- Two-step submission (abstract, then the full paper); oral papers are 3 pages and poster papers 2 pages
+- All authors must be KIPE members with paid dues
+- Undergraduate and master's students giving an oral talk need their advisor present
+- Papers go to DBpia after the event; papers that were not presented are left out
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: Annual Conference 2026
+  start: 2026-07-13
+  end: 2026-07-16
+  location: Gyeongju, Korea (Hwabaek International Convention Center)
+  url: http://conf2026s.kipe.or.kr/
+  deadlines:
+  - kind: abstract
+    date: 2026-04-27
+    label: Extended from 2026-04-20
+  - kind: submission
+    date: 2026-05-28
+    label: Full paper (extended from 2026-05-22)
+  - kind: other
+    date: 2026-06-15
+    label: Pre-registration closes
+- year: 2026
+  label: Autumn 2026
+  start: 2026-11-27
+  end: 2026-11-27
+  location: Seoul, Korea (Korea Science and Technology Center, Gangnam)
+  url: https://conf.kipe.or.kr/2026f/
+  deadlines:
+  - kind: abstract
+    date: 2026-10-06
+    label: Extended from 2026-09-28
+  - kind: submission
+    date: 2026-10-21
+    label: Full paper (extended from 2026-10-16)
+  - kind: other
+    date: 2026-11-16
+    label: Pre-registration closes (extended from 2026-11-13)
+sources:
+- http://conf2026s.kipe.or.kr/2026s/pages/outline.vm
+- http://conf2026s.kipe.or.kr/2026s/pages/conference_paperinfo.vm
+- http://conf2026s.kipe.or.kr/2026s/pages/conference_reginfo.vm
+- https://conf.kipe.or.kr/2026f/
+- https://conf.kipe.or.kr/2026f/pages/conference_paperinfo.vm
+- https://conf.kipe.or.kr/2026f/pages/conference_reginfo.vm
+- https://portal.core.edu.au/conf-ranks/?search=KIPE&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Whether papers are peer reviewed (no review step is mentioned)
+- Deadline time and time zone not stated
+- 2027 dates (not announced)

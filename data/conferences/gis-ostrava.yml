@@ -1,0 +1,66 @@
+id: gis-ostrava
+name: GIS Ostrava
+full_name: GIS Ostrava Conference on Geographic Information Systems and Geoinformation Technologies
+name_local: Konference GIS Ostrava
+type: conference
+tier: domestic
+areas: [data, ai]
+region: europe
+language: mixed
+frequency: biennial
+organizer: Department of Geoinformatics, VSB - Technical University of Ostrava, under the auspices of the Czech Association for Geoinformation (CAGI)
+organizer_country: [europe]
+proceedings: GIS Ostrava online proceedings (VSB-TUO, ISBN and DOI)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [12, 1]
+  conference_months: [3]
+links:
+  website: https://gisak.vsb.cz/gisostrava/
+notes:
+- Czech geoinformatics conference for academia, public administration and companies, held every two years in Ostrava
+- The website and program are mainly in Czech; abstracts are published in Czech or Slovak and in English
+- Topics include open geodata, geoportals, cloud GIS, digital twins and AI in geoinformatics
+- Scientific papers are reviewed by at least two anonymous reviewers
+- Talks without a paper are accepted on the abstract only and are not peer-reviewed papers
+- Online proceedings with an ISBN, and a DOI for each accepted scientific paper
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-03-05
+  end: 2025-03-06
+  location: Ostrava, Czechia
+  url: https://gisak.vsb.cz/GIS_Ostrava/GIS_Ova_2025/sbornik/
+- year: 2027
+  start: 2027-03-03
+  end: 2027-03-04
+  location: Ostrava, Czechia
+  url: https://gisak.vsb.cz/gisostrava/
+  deadlines:
+  - kind: abstract
+    date: 2026-12-11
+    label: Talk registration with abstract
+  - kind: notification
+    date: 2027-01-07
+    label: Talks
+  - kind: submission
+    date: 2027-01-15
+    label: Reviewed papers
+  - kind: notification
+    date: 2027-01-29
+    label: Reviewed papers
+  - kind: camera_ready
+    date: 2027-03-20
+    label: Proceedings closing date
+sources:
+- https://gisak.vsb.cz/gisostrava/
+- https://gisak.vsb.cz/gisostrava/dulezita-data
+- https://gisak.vsb.cz/gisostrava/pro-autory
+- https://gisak.vsb.cz/gisostrava/vize
+- https://gisak.vsb.cz/GIS_Ostrava/GIS_Ova_2025/sbornik/
+- https://portal.core.edu.au/conf-ranks/?search=Ostrava&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The deadlines of the 2025 edition were not found on the current site

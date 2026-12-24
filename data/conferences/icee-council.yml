@@ -1,0 +1,60 @@
+id: icee-council
+name: ICEE (International Council)
+full_name: International Council on Electrical Engineering Conference
+type: conference
+tier: minor
+areas: [general, communications]
+region: asia-pacific
+language: english
+frequency: annual
+organizer: KIEE (Korea), IEEJ (Japan), CSEE (China) and HKIE (Hong Kong)
+organizer_country: [korea, japan, china]
+proceedings: ICEE e-Proceedings
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [7]
+links:
+  website: https://www.icee2026.org/
+notes:
+- Joint yearly conference of the electrical engineering societies of Korea, Japan, China and Hong Kong, since 1995
+- The four hosts take turns, for example Hong Kong 2023, Kitakyushu 2024, Wuhan 2025, Seoul 2026
+- Mostly power systems, power electronics and energy, with a track on control, automation and AI
+- Acceptance is based on a 500-word abstract; the final paper needs at least 2 pages
+- Papers appear in the conference e-Proceedings; no external publisher is named
+- Selected papers can go to the Journal of Electrical Engineering and Technology or Energies
+- Over 550 participants each year according to the organizers
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-07-05
+  end: 2026-07-09
+  location: Seoul, Korea
+  url: https://www.icee2026.org/
+  deadlines:
+  - kind: abstract
+    date: 2026-01-15
+    time: "23:59"
+    tz: KST
+  - kind: notification
+    date: 2026-02-10
+    label: Abstracts
+  - kind: submission
+    date: 2026-03-31
+    label: Final papers (accepted abstracts only)
+  - kind: notification
+    date: 2026-04-10
+    label: Final papers
+sources:
+- https://www.icee2026.org/
+- https://www.icee2026.org/main/ci_overview.htm
+- https://www.icee2026.org/main/ci_welcome.htm
+- https://www.icee2026.org/main/su_abstract.htm
+- https://www.icee2026.org/main/su_paper.htm
+- https://www.icee2026.org/main/pr_topics.htm
+- https://portal.core.edu.au/conf-ranks/?search=ICEE&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No official page for the 2027 edition was found

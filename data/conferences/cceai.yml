@@ -1,0 +1,68 @@
+id: cceai
+name: CCEAI
+full_name: International Conference on Control Engineering and Artificial Intelligence
+type: conference
+tier: minor
+areas: [ai, general]
+region: asia-pacific
+language: english
+frequency: annual
+organizer: Shanghai Jiao Tong University (2027 host), with the Asia Pacific Institute of Science and Engineering (APISE)
+organizer_country: [china]
+proceedings: ACM DL (ACM International Conference Proceedings Series)
+archival: true
+indexing: [EI, Scopus]
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7, 9]
+  conference_months: [1]
+links:
+  website: https://www.cceai.org/
+notes:
+- Run every year since 2017 by APISE, usually in January, with a changing host university (Fudan 2024, Hong Kong PolyU 2026, Shanghai Jiao Tong 2027)
+- Proceedings in the ACM ICPS series since 2021; the 2017 to 2020 volumes were in Journal of Physics Conference Series
+- The site says each paper is reviewed by 2 or 3 reviewers
+- Two submission rounds in 2027, and the second deadline was extended by three months
+- Authors may have to pay an ACM open access charge if their institution is not in ACM Open
+- Selected papers can be extended for journal special issues
+- Mostly in China, with Ho Chi Minh City in 2025
+- Different from CAICE (Computer, Artificial Intelligence and Control Engineering)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 10th edition
+  start: 2026-01-30
+  end: 2026-02-01
+  location: Hong Kong, China
+  url: https://www.cceai.org/history.html
+- year: 2027
+  label: 11th edition
+  start: 2027-01-15
+  end: 2027-01-17
+  location: Shanghai, China
+  url: https://www.cceai.org/
+  deadlines:
+  - kind: submission
+    date: 2026-07-15
+    label: Round 1
+  - kind: notification
+    date: 2026-08-15
+    label: Round 1
+  - kind: submission
+    date: 2026-12-20
+    label: Round 2 (extended from 2026-09-20)
+  - kind: notification
+    date: 2026-12-31
+    label: Round 2 (moved from 2026-10-20)
+sources:
+- https://www.cceai.org/
+- https://www.cceai.org/history.html
+- https://www.cceai.org/Pub.html
+- https://www.cceai.org/CFP.html
+- https://www.cceai.org/Pro.html
+- https://portal.core.edu.au/conf-ranks/?search=CCEAI&by=all&source=ICORE2026
+unverified:
+- Acceptance rate not published
+- Deadline time not stated
+last_verified: 2026-12-23

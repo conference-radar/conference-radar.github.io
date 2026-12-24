@@ -1,0 +1,68 @@
+id: agcs
+name: AGCS
+full_name: IEEE International Conference on Agentic, Generative, and Cognitive AI Systems
+type: conference
+tier: minor
+areas: [ai, systems]
+region: europe
+language: english
+organizer: AGCS organizing committee, held in conjunction with FLTA; local organizers from ESIEA (France)
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7, 8]
+  conference_months: [10]
+links:
+  website: https://agcs-conference.org/
+notes:
+- New conference on agentic, generative and cognitive AI systems; first edition in 2026
+- Held in Paris in conjunction with FLTA 2026, with shared organizers
+- Full papers up to 8 pages and short papers up to 4 pages; double-blind review
+- Accepted and registered papers are submitted to IEEE for inclusion in IEEE Xplore
+- On-site or online presentation
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition
+  start: 2026-10-27
+  end: 2026-10-30
+  location: Paris, France
+  url: https://agcs-conference.org/
+  deadlines:
+  - kind: submission
+    date: 2026-08-05
+    time: "23:59"
+    tz: AoE
+    label: Main track (final, extended from July 1 and July 30)
+  - kind: notification
+    date: 2026-09-08
+    tz: AoE
+    label: Main track
+  - kind: submission
+    date: 2026-08-02
+    time: "23:59"
+    tz: AoE
+    label: Workshop papers
+  - kind: notification
+    date: 2026-09-15
+    tz: AoE
+    label: Workshop papers
+  - kind: camera_ready
+    date: 2026-09-25
+    time: "23:59"
+    tz: AoE
+sources:
+- https://agcs-conference.org/
+- https://agcs-conference.org/dates.php
+- https://agcs-conference.org/submission.php
+- https://agcs-conference.org/camera-ready.php
+- https://agcs-conference.org/committee.php
+- https://portal.core.edu.au/conf-ranks/?search=AGCS&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Frequency unknown; no 2027 edition announced
+- 2026 proceedings not yet confirmed in IEEE Xplore
+- The submission page still shows the original July 1 deadline
