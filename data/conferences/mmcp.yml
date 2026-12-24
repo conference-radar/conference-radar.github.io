@@ -1,0 +1,83 @@
+id: mmcp
+name: MMCP
+full_name: Workshop on Multi-scale, Multi-physics, Coupled Problems and AI enhanced simulations on HPC
+type: workshop
+tier: minor
+areas: [systems, ai]
+region: asia-pacific
+language: english
+frequency: annual
+organizer: Workshop chairs Sabine Roller, Neda Ebrahimi Pour and Ryoji Takaki; hosted by the German Aerospace Center (DLR), co-located with HPC Asia
+organizer_country: [europe]
+proceedings: ACM DL (HPC Asia 2025 Workshops proceedings); 2027 publisher not announced
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [11, 12]
+  conference_months: [1, 2]
+links:
+  website: https://www.dlr.de/en/sp/latest/events/working_copy_of_workshop-multi-scale-multi-physics-coupled-problems-and-ai-enhanced-simulations-on-hpc-mmcp-1
+notes:
+- Half-day workshop on running coupled engineering simulations, and AI models that support them, efficiently on supercomputers
+- Held with HPC Asia (Hsinchu 2025, Osaka 2026, Seoul 2027)
+- The workshop page says accepted papers are published as proceedings
+- Camera-ready papers up to 12 pages in the ACM double-column format, including figures and references
+- Submission via EasyChair
+- Not listed in ICORE2026 (HPC Asia itself is CORE C)
+editions:
+- year: 2025
+  label: With HPC Asia 2025
+  start: 2025-02-19
+  end: 2025-02-21
+  location: Hsinchu, Taiwan (with HPC Asia 2025)
+  url: https://www.dlr.de/en/sp/latest/events/workshop-multi-scale-multi-physics-coupled-problems-and-ai-enhanced-simulations-on-hpc-mmcp
+  deadlines:
+  - kind: submission
+    date: 2024-12-22
+    label: Extended
+  - kind: notification
+    date: 2025-01-12
+  - kind: camera_ready
+    date: 2025-01-15
+- year: 2026
+  label: With SCA/HPCAsia 2026
+  start: 2026-01-26
+  end: 2026-01-29
+  location: Osaka, Japan (with SCA/HPCAsia 2026)
+  url: https://www.dlr.de/en/sp/latest/events/workshop-multi-scale-multi-physics-coupled-problems-and-ai-enhanced-simulations-on-hpc-mmcp-1
+  deadlines:
+  - kind: submission
+    date: 2025-11-09
+  - kind: notification
+    date: 2025-12-08
+  - kind: camera_ready
+    date: 2025-12-15
+- year: 2027
+  label: With HPC Asia 2027
+  start: 2027-02-19
+  end: 2027-02-19
+  location: Seoul, Korea (Yonsei University, with HPC Asia 2027)
+  url: https://www.dlr.de/en/sp/latest/events/working_copy_of_workshop-multi-scale-multi-physics-coupled-problems-and-ai-enhanced-simulations-on-hpc-mmcp-1
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-12-05
+  - kind: notification
+    date: 2026-12-30
+  - kind: camera_ready
+    date: 2027-01-08
+sources:
+- https://www.dlr.de/en/sp/latest/events/working_copy_of_workshop-multi-scale-multi-physics-coupled-problems-and-ai-enhanced-simulations-on-hpc-mmcp-1
+- https://www.dlr.de/en/sp/latest/events/workshop-multi-scale-multi-physics-coupled-problems-and-ai-enhanced-simulations-on-hpc-mmcp-1
+- https://www.dlr.de/en/sp/latest/events/workshop-multi-scale-multi-physics-coupled-problems-and-ai-enhanced-simulations-on-hpc-mmcp
+- https://hpcasia2027.org/2027/pages_program/workshops.vm
+- https://hpcasia2027.org/2027/pages_submission/call_for_workshops.vm
+- https://api.crossref.org/works/10.1145/3703001.3724387
+- https://portal.core.edu.au/conf-ranks/?search=MMCP&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 publisher is not named; the HPC Asia 2027 call for workshops says the conference proceedings will not include workshop papers and leaves publication to the workshop organizers
+- ACM DL for 2025 is taken from a paper by the workshop chairs in the HPC Asia 2025 Workshops volume; the 2026 volume was not checked
+- The 2025 and 2026 dates are those of the whole conference; the exact workshop day was not found
+- The 2027 day comes from the HPC Asia program; the DLR page gives only 17 to 19 February

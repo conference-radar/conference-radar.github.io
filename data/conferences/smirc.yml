@@ -1,0 +1,67 @@
+id: smirc
+name: SMIRC
+full_name: Student Multidisciplinary Innovation and Research Conference
+type: conference
+tier: minor
+areas: [general, ai]
+region: middle-east
+language: english
+frequency: annual
+organizer: University of Dubai (Research Office), in collaboration with the IEEE UAE Section
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+indexing: [Scopus]
+rank:
+  core: Unranked
+fee: 50 USD IEEE student member, 100 USD other student (2027)
+typical:
+  deadline_months: [3, 5]
+  conference_months: [5, 6]
+links:
+  website: https://smirc.ae/
+notes:
+- Conference for undergraduate and graduate students, run by the University of Dubai with the IEEE UAE Section
+- The first author and the presenter must be students; faculty can be co-authors
+- Topics cover computing (AI, security, cloud, IoT) and engineering, but also business, law and education
+- 2026 proceedings are in IEEE Xplore and indexed in Scopus
+- Papers of 4 to 6 pages in the IEEE two-column format, submitted on EDAS; up to 2 extra pages at 100 USD each
+- Hybrid; authors can present online
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-06-13
+  end: 2026-06-14
+  location: Dubai, UAE (hybrid)
+  url: https://2026.smirc.ae/
+  deadlines:
+  - kind: submission
+    date: 2026-05-20
+  - kind: notification
+    date: 2026-05-27
+  - kind: camera_ready
+    date: 2026-06-12
+- year: 2027
+  start: 2027-05-29
+  end: 2027-05-30
+  location: Dubai, UAE (University of Dubai, hybrid)
+  url: https://smirc.ae/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-03-01
+  - kind: notification
+    date: 2027-04-01
+  - kind: camera_ready
+    date: 2027-05-01
+sources:
+- https://smirc.ae/
+- https://2026.smirc.ae/
+- https://api.crossref.org/works/10.1109/smirc70459.2026
+- https://portal.core.edu.au/conf-ranks/?search=SMIRC&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- IEEE approval for 2027 is still pending, so IEEE Xplore publication of the 2027 papers is not confirmed
+- The site says each edition has two sessions per year (fall and spring), but only one date is given per year
+- Deadline time zone not stated
+- No edition before 2026 found

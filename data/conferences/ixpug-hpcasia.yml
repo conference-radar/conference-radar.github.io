@@ -1,0 +1,79 @@
+id: ixpug-hpcasia
+name: IXPUG@HPC Asia
+full_name: IXPUG Workshop at HPC Asia (Intel eXtreme Performance Users Group)
+type: workshop
+tier: minor
+areas: [systems]
+region: asia-pacific
+language: english
+frequency: annual
+organizer: IXPUG (Intel eXtreme Performance Users Group), held with HPC Asia
+organizer_country: [international]
+proceedings: ACM DL
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [11, 12]
+  conference_months: [1, 2]
+links:
+  website: https://ixpug-hpc.github.io/hpcasia27/
+notes:
+- Half-day workshop at HPC Asia on HPC, machine learning and data analytics on Intel technologies
+- Held at every HPC Asia from 2020 to 2026 (Fukuoka, Jeju online, online, Singapore, Nagoya, Hsinchu, Osaka)
+- Mix of invited talks, site updates and contributed papers
+- Regular papers of 8 to 10 pages and short papers of 4 to 5 pages including references, in the ACM proceedings style (2027)
+- Review is not double-blind
+- The 2027 call says all accepted papers will be included in the ACM Digital Library
+- Separate from the IXPUG workshop at ISC High Performance
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-01-26
+  end: 2026-01-26
+  location: Osaka, Japan (with SCA/HPCAsia 2026)
+  url: https://ixpug-hpc.github.io/events/ixpug-hpc-asia-2026/
+  deadlines:
+  - kind: submission
+    date: 2025-11-17
+    tz: AoE
+  - kind: notification
+    date: 2025-12-01
+    tz: AoE
+  - kind: camera_ready
+    date: 2025-12-12
+    tz: AoE
+- year: 2027
+  start: 2027-02-17
+  end: 2027-02-17
+  location: Seoul, Korea (Yonsei University, with HPC Asia 2027)
+  url: https://ixpug-hpc.github.io/hpcasia27/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-12-11
+    tz: AoE
+  - kind: notification
+    date: 2026-12-25
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-01-18
+    tz: AoE
+sources:
+- https://ixpug-hpc.github.io/hpcasia27/
+- https://hpcasia2027.org/2027/pages_program/workshops.vm
+- https://easychair.org/cfp/ixpugworkshopathpcasia2027
+- https://ixpug-hpc.github.io/events/ixpug-hpc-asia-2026/
+- https://ixpug-hpc.github.io/events/ixpug-hpc-asia-2025/
+- https://ixpug-hpc.github.io/events/ixpug-hpc-asia-2024/
+- https://ixpug-hpc.github.io/events/ixpug-hpc-asia-2023/
+- https://ixpug-hpc.github.io/events/ixpug-hpc-asia-2022/
+- https://ixpug-hpc.github.io/events/ixpug-hpc-asia-2021/
+- https://ixpug-hpc.github.io/events/ixpug-hpc-asia-2020/
+- https://hpcasia2027.org/2027/pages_submission/call_for_workshops.vm
+- https://portal.core.edu.au/conf-ranks/?search=IXPUG&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2027 camera-ready conflict; the workshop page says 18 January 2027, the EasyChair call says 8 January 2027
+- The workshop page still says the day is to be announced; 17 February 2027, 13:30 to 17:15 KST comes from the HPC Asia 2027 workshop schedule
+- HPC Asia 2027 says its conference proceedings do not include workshop papers, so the ACM volume for this workshop is not known yet

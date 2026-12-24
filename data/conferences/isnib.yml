@@ -1,0 +1,61 @@
+id: isnib
+name: ISNIB
+full_name: International Symposium on iNnovative Informatics of Biskra
+type: conference
+tier: minor
+areas: [general, ai, vision, software, networking, data]
+region: africa
+language: english
+frequency: irregular
+organizer: Mohamed Khider University of Biskra
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [8]
+  conference_months: [12, 1]
+links:
+  website: https://isnib.univ-biskra.dz/
+notes:
+- Computer science symposium at Mohamed Khider University in Biskra, Algeria
+- International since 2022; it continues the national SNIB series that started in 1995
+- Six tracks; AI, image and artificial life, software engineering, computer networks, data mining and optimization, and parallel computing
+- Editions in December 2022, January 2025 and December 2026, so there is no fixed yearly slot
+- Double-blind review by three program committee members (2026)
+- Papers of up to 6 pages in the IEEE format, up to 2 extra pages for a fee, submitted on Microsoft CMT
+- The 2025 proceedings are registered with IEEE; the 2026 program is titled IEEE ISNIB-2026
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-01-28
+  end: 2025-01-30
+  location: Biskra, Algeria
+  url: https://isnib.univ-biskra.dz/ISNIB25/
+- year: 2026
+  start: 2026-12-09
+  end: 2026-12-10
+  location: Biskra, Algeria (Mohamed Khider University)
+  url: https://isnib.univ-biskra.dz/
+  deadlines:
+  - kind: submission
+    date: 2026-08-25
+    label: Extended from 2026-08-10
+  - kind: notification
+    date: 2026-09-15
+  - kind: camera_ready
+    date: 2026-10-01
+sources:
+- https://isnib.univ-biskra.dz/
+- https://isnib.univ-biskra.dz/cfp.php
+- https://isnib.univ-biskra.dz/program.pdf
+- https://isnib.univ-biskra.dz/ISNIB25/
+- https://isnib.univ-biskra.dz/ISNIB22/
+- https://api.crossref.org/works/10.1109/isnib64820.2025
+- https://portal.core.edu.au/conf-ranks/?search=ISNIB&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2026 pages promise publication in the ISNIB 2026 proceedings but do not visibly name IEEE Xplore; the value here follows the 2025 edition
+- Next edition not announced
+- Deadline time zone not stated

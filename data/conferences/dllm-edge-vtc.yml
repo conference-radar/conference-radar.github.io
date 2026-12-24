@@ -1,0 +1,57 @@
+id: dllm-edge-vtc
+name: Distributed LLMs at the Edge (VTC)
+full_name: "Workshop on Distributed LLMs at the Edge: Communication, Computation, and Mobility Constraints"
+type: workshop
+tier: minor
+areas: [communications, networking, ai]
+region: europe
+language: english
+organizer: Workshop organizers from EURECOM, with IEEE VTC (IEEE VTS)
+organizer_country: [europe]
+proceedings: IEEE Xplore (IEEE VTC proceedings)
+archival: true
+rank:
+  core: Unranked
+paused: Not in the IEEE VTC2026-Fall or VTC2027-Spring workshop lists (checked 2026-12-23)
+typical:
+  deadline_months: [2]
+  conference_months: [6]
+links:
+  website: https://events.vtsociety.org/vtc2026-spring/conference-sessions/workshops-currently-available/w23-distributed-llms-at-the-edge-communication-computation-and-mobility-constraints/
+notes:
+- W23 at IEEE VTC2026-Spring in Nice; ran as an online session with three papers
+- Covers running large language models across vehicles, drones and edge nodes, including model partitioning, edge offloading, quantization, semantic communication and resource allocation under mobility
+- The name has no official acronym; the short name here is descriptive
+- Papers of 5 pages, up to 2 extra pages at 100 USD each
+- VTC papers go to IEEE Xplore and may be removed if not presented at the conference
+- The 2026 papers are registered with IEEE in the main VTC2026-Spring volume
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-06-09
+  end: 2026-06-09
+  location: Nice, France (with IEEE VTC2026-Spring, online session)
+  url: https://events.vtsociety.org/vtc2026-spring/conference-sessions/workshops-currently-available/w23-distributed-llms-at-the-edge-communication-computation-and-mobility-constraints/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-02-18
+    label: Extended, common VTC2026-Spring workshop deadline
+  - kind: notification
+    date: 2026-03-18
+  - kind: camera_ready
+    date: 2026-04-07
+    label: Extended
+sources:
+- https://events.vtsociety.org/vtc2026-spring/conference-sessions/workshops-currently-available/w23-distributed-llms-at-the-edge-communication-computation-and-mobility-constraints/
+- https://events.vtsociety.org/vtc2026-spring/conference-sessions/workshops-currently-available/
+- http://events.vtsociety.org/vtc2026-spring/wp-content/uploads/sites/47/2026/06/vtc2026spring_final-program.pdf
+- https://events.vtsociety.org/vtc2026-fall/conference-sessions/current-workshops-available/
+- https://events.vtsociety.org/vtc2027-spring/current-workshops/
+- https://ieeeexpressconferencepublishing.ieee.org/confid/author-instructions-for-vtc2026-spring/
+- https://api.crossref.org/works/10.1109/vtc2026-spring68026.2026.11757728
+- https://portal.core.edu.au/conf-ranks/?search=Distributed%20LLMs&by=all&source=ICORE2026
+unverified:
+- 2026 submission deadline conflict; the VTC2026-Spring workshops page extends all workshops to 18 February 2026, but the W23 page says extended to 8 February 2026
+- Deadline time zone not stated
+last_verified: 2026-12-23

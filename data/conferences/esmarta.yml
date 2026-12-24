@@ -1,0 +1,57 @@
+id: esmarta
+name: eSmarTA
+full_name: International Conference on Emerging Smart Technologies and Applications
+type: conference
+tier: minor
+areas: [general, ai, networking, security]
+region: middle-east
+language: english
+frequency: annual
+organizer: eSmarTA organizers with a different Yemeni host university each year (Thamar University in 2026)
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3, 4]
+  conference_months: [8]
+links:
+  website: https://esmarta.yostr.org/
+notes:
+- Broad computing conference in Yemen; AI and data science, IoT, computer vision, cybersecurity, communications, software engineering, robotics and smart energy
+- Hybrid, on site at the host university and online
+- Held in Sana'a (2024), Ibb (2025) and Dhamar (2026), each time in early August
+- Papers of up to 8 pages including references, submitted on EasyChair
+- The site says accepted papers are submitted to IEEE Xplore; the 2024, 2025 and 2026 volumes are registered with IEEE
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 6th edition
+  start: 2026-08-04
+  end: 2026-08-05
+  location: Dhamar, Yemen (Thamar University, hybrid)
+  url: https://esmarta.yostr.org/
+  deadlines:
+  - kind: submission
+    date: 2026-04-15
+    label: Extended from 2026-03-30
+  - kind: notification
+    date: 2026-05-30
+  - kind: camera_ready
+    date: 2026-06-30
+sources:
+- https://esmarta.yostr.org/
+- https://esmarta.yostr.org/deadlines
+- https://esmarta.yostr.org/publication
+- https://esmarta.yostr.org/call-for-papers
+- https://esmarta.yostr.org/registration
+- https://api.crossref.org/works/10.1109/esmarta70636.2026
+- https://api.crossref.org/works/10.1109/esmarta66764.2025
+- https://api.crossref.org/works/10.1109/esmarta62850.2024
+- https://portal.core.edu.au/conf-ranks/?search=eSmarTA&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2026 camera-ready conflict; the deadlines page says 30 June 2026, the registration page says 1 July 2026
+- 2027 edition not announced on the site
+- Deadline time zone not stated

@@ -1,0 +1,64 @@
+id: icaase
+name: ICAASE
+full_name: International Conference on Advanced Aspects of Software Engineering
+type: conference
+tier: minor
+areas: [software, ai, security]
+region: africa
+language: english
+frequency: biennial
+organizer: LIRE Laboratory, University of Constantine 2 - Abdelhamid Mehri
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6, 9]
+  conference_months: [11]
+links:
+  website: https://www.univ-constantine2.dz/icaase2026/
+notes:
+- Software engineering conference in Constantine, Algeria, held every two years since 2014
+- Three topic groups; software engineering, applied AI, and security and privacy
+- Regular papers of up to 8 pages and PhD short papers of up to 4 pages in the IEEE format, submitted on Microsoft CMT
+- 2026 had an early submission round in June and a regular round in September
+- Accepted papers are submitted for possible inclusion in IEEE Xplore; the 2016, 2020, 2022 and 2024 volumes are registered with IEEE
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  start: 2024-11-09
+  end: 2024-11-10
+  location: Constantine, Algeria
+- year: 2026
+  label: 7th edition
+  start: 2026-11-14
+  end: 2026-11-15
+  location: Constantine, Algeria (University of Constantine 2)
+  url: https://www.univ-constantine2.dz/icaase2026/
+  deadlines:
+  - kind: submission
+    date: 2026-06-07
+    label: Early submission
+  - kind: notification
+    date: 2026-07-07
+    label: Early submission
+  - kind: submission
+    date: 2026-09-07
+    label: Regular submission
+  - kind: notification
+    date: 2026-10-07
+    label: Regular submission
+  - kind: camera_ready
+    date: 2026-10-25
+sources:
+- https://www.univ-constantine2.dz/icaase2026/
+- https://api.crossref.org/works/10.1109/icaase64542.2024
+- https://api.crossref.org/works/10.1109/icaase56196.2022
+- https://api.crossref.org/works/10.1109/icaase51408.2020
+- https://api.crossref.org/works/10.1109/icaase39185.2016
+- https://portal.core.edu.au/conf-ranks/?search=ICAASE&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2026 papers were not checked in IEEE Xplore; the site promises submission, not inclusion
+- Deadline time zone not stated

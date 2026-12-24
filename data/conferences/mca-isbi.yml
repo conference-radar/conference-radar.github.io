@@ -1,0 +1,56 @@
+id: mca-isbi
+name: MCA
+full_name: Workshop on Multimodal AI Agents for Biomedical Imaging and Clinical Decision Support
+type: workshop
+tier: minor
+areas: [ai, vision]
+region: worldwide
+language: english
+organizer: Organizers from New York University Abu Dhabi and Khalifa University, at IEEE ISBI
+organizer_country: [other]
+proceedings: Workshop website (accepted papers posted online, no formal proceedings)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [5]
+links:
+  website: https://clinicalmultimodalaiagents.github.io/
+notes:
+- Workshop at IEEE ISBI 2027 on AI agents that combine medical images with patient records, vital signs and clinical text
+- First edition in 2027; the site also uses the name Multimodal Clinical Agents
+- Non-archival; accepted papers appear on the workshop website only
+- Papers up to 4 pages in the IEEE ISBI format plus one page for references, submitted on OpenReview
+- Work under review elsewhere is accepted if the other venue allows it
+- The paper deadline is set by ISBI for all its workshops, with no extensions
+- At least one author must register for ISBI 2027 and present in person
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: 1st edition, with ISBI 2027
+  start: 2027-05-25
+  end: 2027-05-25
+  location: Lausanne, Switzerland (with IEEE ISBI 2027)
+  url: https://clinicalmultimodalaiagents.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-26
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-02-23
+  - kind: camera_ready
+    date: 2027-03-09
+    time: "23:59"
+    tz: AoE
+sources:
+- https://clinicalmultimodalaiagents.github.io/
+- https://openreview.net/group?id=ieee.org/ISBI/2027/Workshop/MCA
+- https://biomedicalimaging.org/2027/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=MCA&by=all&source=ICORE2026
+last_verified: 2026-12-24
+unverified:
+- The ISBI 2027 workshops page lists six workshops and this one is not among them (checked 2026-12-24); the date and venue come from the workshop site and its OpenReview page under ieee.org/ISBI/2027
+- The page asks for anonymized papers but calls the review single-blind

@@ -1,0 +1,80 @@
+id: dtur
+name: D-TUR
+full_name: Workshop on Designing Transparent and Understandable Robots
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: D-TUR organizers (2027 from KTH, UMass Lowell, University of Oxford, King's College London and Imperial College London); co-located with ACM/IEEE HRI
+organizer_country: [europe, usa]
+proceedings: Workshop website (accepted papers posted online, no formal proceedings)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1, 2]
+  conference_months: [3]
+links:
+  website: https://dtur-hri.github.io/workshop2027/
+notes:
+- Half-day hybrid workshop at the HRI conference on robots that people can understand; first edition at HRI 2026, second at HRI 2027
+- Covers explaining robot actions, legible behavior, LLMs for explanations, uncertainty and failures, and evaluation of understandability
+- Papers of up to 6 pages excluding references in the ACM sigconf format, submitted on OpenReview
+- Double-blind review
+- An early-bird round is timed for the early HRI registration deadline; a regular round follows
+- Accepted papers are short talks and are posted on the workshop website only
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition, with HRI 2026
+  start: 2026-03-16
+  end: 2026-03-16
+  location: Edinburgh, United Kingdom (with HRI 2026, hybrid)
+  url: https://dtur-hri.github.io/workshop2026/
+  deadlines:
+  - kind: submission
+    date: 2026-01-18
+    label: Early-bird submission
+  - kind: notification
+    date: 2026-01-22
+    label: Early-bird submission
+  - kind: submission
+    date: 2026-02-20
+    label: Regular submission
+  - kind: notification
+    date: 2026-02-25
+    label: Regular submission
+  - kind: camera_ready
+    date: 2026-03-06
+- year: 2027
+  label: 2nd edition, with HRI 2027
+  start: 2027-03-08
+  end: 2027-03-08
+  location: Santa Clara, California, USA (with HRI 2027, hybrid)
+  url: https://dtur-hri.github.io/workshop2027/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-11
+    label: Early-bird submission
+  - kind: notification
+    date: 2027-01-15
+    label: Early-bird submission
+  - kind: submission
+    date: 2027-02-10
+    label: Regular submission
+  - kind: notification
+    date: 2027-02-16
+    label: Regular submission
+  - kind: camera_ready
+    date: 2027-03-01
+sources:
+- https://dtur-hri.github.io/workshop2027/
+- https://dtur-hri.github.io/workshop2026/
+- https://humanrobotinteraction.org/2027/
+- https://portal.core.edu.au/conf-ranks/?search=D-TUR&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Deadline time zone not stated
