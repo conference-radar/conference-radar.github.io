@@ -1,0 +1,50 @@
+id: susai-ijcnn
+name: SusAI (IJCNN)
+full_name: Workshop on Sustainable AI for NLP and Foundation Models
+type: workshop
+tier: minor
+areas: [nlp, ai]
+region: worldwide
+language: english
+organizer: National Research Council of Italy (CNR); co-located with IJCNN
+organizer_country: [europe]
+proceedings: IEEE Xplore (IJCNN proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [6]
+links:
+  website: https://ijcnn.org/2027/authors/workshops
+notes:
+- Workshop on compact language models, efficient fine-tuning, pruning, distillation, quantization, edge deployment and energy evaluation
+- Half-day workshop of IJCNN 2027 in Cape Town
+- Full papers up to 6 pages in IJCNN format; accepted papers are considered for the IJCNN 2027 proceedings under the conference rules
+- Negative results and analyses of efficiency trade-offs are welcome
+- Different from SusAI-WCN, a workshop on wireless networks
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: With IJCNN 2027
+  start: 2027-06-18
+  end: 2027-06-18
+  location: Cape Town, South Africa
+  url: https://ijcnn.org/2027/authors/workshops
+  deadlines:
+  - kind: submission
+    date: 2027-01-31
+    label: IJCNN 2027 workshop papers for the proceedings
+  - kind: notification
+    date: 2027-03-15
+  - kind: camera_ready
+    date: 2027-04-12
+sources:
+- https://ijcnn.org/2027/authors/workshops
+- https://ijcnn.org/2027/authors/call-for-workshops
+- https://portal.core.edu.au/conf-ranks/?search=SusAI&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- No separate workshop website found; the dates are the common IJCNN 2027 workshop dates
+- Whether earlier editions took place is not stated
+- Deadline time zone not stated

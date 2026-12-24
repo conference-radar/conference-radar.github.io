@@ -1,0 +1,59 @@
+id: dspa
+name: DSPA
+full_name: International Conference on Digital Signal Processing and its Applications
+type: conference
+tier: minor
+areas: [communications, vision, ai]
+region: europe
+language: mixed
+frequency: annual
+organizer: A.S. Popov Russian Science and Technical Society (RNTORES), with the Trapeznikov Institute of Control Sciences, the Kotelnikov Institute of Radio Engineering and Electronics and Autex
+organizer_country: [other]
+proceedings: IEEE Xplore (IEEE track); RNTORES digest in eLibrary (other track)
+archival: true
+rank:
+  core: Unranked
+fee: 15,000 RUB for IEEE papers submitted by January 31, 18,000 RUB after that (2027); RNTORES papers 1,500 to 5,000 RUB
+typical:
+  deadline_months: [1, 2]
+  conference_months: [3]
+links:
+  website: http://dspa-conf.org/pages/home
+notes:
+- Russian signal processing conference, held in Moscow
+- Nine sections covering signal theory, communications, radio systems, image processing, biomedical signals, hardware implementation, machine vision, robotics and AI, and measurement
+- Authors choose the IEEE digest (IEEE electronic library, Scopus) or the RNTORES digest (eLibrary); papers for both are reviewed
+- IEEE papers are 4 to 6 pages; papers rejected for the IEEE digest can be moved to the RNTORES digest
+- Working languages are Russian and English
+- In 2026 participants from abroad joined online on a separate day
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: 29th edition
+  start: 2027-03-24
+  end: 2027-03-26
+  location: Moscow, Russia
+  url: http://dspa-conf.org/pages/home
+  deadlines:
+  - kind: submission
+    date: 2027-01-31
+    label: Full papers, first deadline
+  - kind: submission
+    date: 2027-02-15
+    label: Full papers, second deadline with higher fee
+  - kind: notification
+    date: 2027-03-07
+  - kind: camera_ready
+    date: 2027-03-15
+sources:
+- http://dspa-conf.org/pages/home
+- http://dspa-conf.org/pages/news
+- http://dspa-conf.org/pages/important-dates
+- http://dspa-conf.org/pages/paper-publishing
+- http://dspa-conf.org/pages/payment
+- http://dspa-conf.org/pages/work-in-progress
+- https://portal.core.edu.au/conf-ranks/?search=DSPA&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Venue within Moscow and the format for foreign participants in 2027
+- Deadline time zone not stated
