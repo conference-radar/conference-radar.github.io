@@ -33,6 +33,21 @@ editions:
   end: 2024-06-26
   location: Luxembourg, Luxembourg
   url: https://www.pedg2024.lu/
+- year: 2026
+  label: 17th edition
+  start: 2026-06-21
+  end: 2026-06-24
+  location: Vina del Mar, Valparaiso, Chile
+  url: https://www.pedg2026.com/
+  deadlines:
+  - kind: submission
+    date: 2026-04-10
+    label: Digests
+  - kind: notification
+    date: 2026-05-09
+  - kind: camera_ready
+    date: 2026-06-15
+    label: Final papers
 - year: 2027
   label: 18th PEDG, joint with the 12th IEEE eGrid
   start: 2027-06-13
@@ -50,18 +65,20 @@ editions:
   - kind: notification
     date: 2027-04-01
   - kind: camera_ready
-    date: 2027-05-15
+    date: 2027-05-01
     label: Final papers
 sources:
 - https://attend.ieee.org/pedg-2027/
 - https://attend.ieee.org/pedg-2027/call-for-papers/
 - https://attend.ieee.org/pedg-2027/about/
 - https://attend.ieee.org/pedg-2027/committee/
+- https://www.pedg2026.com/
+- https://www.pedg2026.com/call-for-papers/
+- https://www.pedg2026.com/conference-venue/
 - https://www.pedg2024.lu/
 - https://www.ieee-pedg2023.org/
 - https://portal.core.edu.au/conf-ranks/?search=PEDG&by=all&source=ICORE2026
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 unverified:
 - The 2027 call does not name IEEE Xplore itself; this is taken from the official 2023 and 2024 sites
-- The official PEDG 2026 site could not be opened, so the place and dates of the 2026 edition are not recorded
 - Deadline times and time zone not stated
