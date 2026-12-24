@@ -31,14 +31,18 @@ editions:
   status: confirmed
   deadlines:
   - kind: submission
-    date: 2026-09-20
-    label: Paper submission (open from 2026-07-20)
+    date: 2026-11-10
+    label: Paper submission (extended from 2026-09-20)
+  - kind: notification
+    date: 2026-12-30
+  - kind: camera_ready
+    date: 2027-01-10
 sources:
+- https://irses2027.org/
+- https://irses2027.org/call-for-papers.html
 - https://daiict.ac.in/events/7160
 - https://portal.core.edu.au/conf-ranks/?search=IRSES&by=all&source=ICORE2026
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 unverified:
-- "https://irses2027.org/ could not be opened on 2026-12-24 (HTTP 429 bot check)"
-- The conference site irses2027.org blocks automated access, so a deadline extension and the notification date could not be checked; dates are from the host university page
 - Deadline time and time zone not stated
 - No earlier edition found; frequency not known
