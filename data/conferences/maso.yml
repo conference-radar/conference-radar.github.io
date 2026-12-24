@@ -1,0 +1,56 @@
+id: maso
+name: MASO
+full_name: International Workshop on Multi-Agent and Agentic Systems in Organizations
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+organizer: University of Luxembourg, UTBM, Umea University and Luxembourg Institute of Science and Technology (LIST); held with PRIMA
+organizer_country: [europe]
+proceedings: Springer CCIS
+archival: true
+indexing: [Scopus, EI, DBLP]
+rank:
+  core: Unranked
+typical:
+  deadline_months: [10]
+  conference_months: [12]
+links:
+  website: https://maso.uno/
+notes:
+- First edition in 2026, a one-day workshop co-located with PRIMA 2026 in Kumamoto
+- Covers coordination, governance and human collaboration of LLM-based and multi-agent systems inside organizations
+- Full papers up to 16 pages and short papers up to 8 pages, references excluded, in the Springer LNCS format
+- Anonymised submissions, at least two reviewers per paper
+- At least one author must register for the workshop and for PRIMA
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: with PRIMA 2026
+  start: 2026-12-14
+  end: 2026-12-14
+  location: Kumamoto, Japan
+  url: https://maso.uno/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-10-17
+    time: "23:59"
+    tz: AoE
+    label: Extended from Oct 10
+  - kind: notification
+    date: 2026-11-12
+  - kind: camera_ready
+    date: 2026-11-26
+    time: "23:59"
+    tz: AoE
+sources:
+- https://maso.uno/
+- https://maso.uno/call-for-papers.php
+- https://maso.uno/program.php
+- https://maso.uno/committee.php
+- https://portal.core.edu.au/conf-ranks/?search=MASO&by=all&source=ICORE2026
+unverified:
+- Next edition not announced yet; region and typical months rest on the 2026 edition only
+last_verified: 2026-12-23

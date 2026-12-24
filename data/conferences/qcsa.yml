@@ -1,0 +1,79 @@
+id: qcsa
+name: QCSA
+full_name: International Conference on Quantum Computing Systems and Applications
+type: conference
+tier: minor
+areas: [systems, security, ai, general]
+region: worldwide
+language: english
+organizer: Emerging Technologies Network (emergingtechnet.org); 2027 general chairs from Texas A&M University-San Antonio
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [3]
+links:
+  website: https://emergingtechnet.org/QCSA2027/index.php
+notes:
+- Hosted on the Emerging Technologies Network site, which also hosts CSTA, FMEC and SNAMS
+- The first edition was a symposium with CCSS 2026 in Paris; 2027 has its own site and dates
+- Accepted, registered and presented papers are submitted to IEEE Xplore, subject to IEEE scope and quality requirements
+- Full papers up to 8 pages in the IEEE A4 template, 2 extra pages for a fee; blind review
+- At least one author must register and present, on site or remotely
+- Topics include quantum algorithms, architectures, software, machine learning, networking and quantum-safe security
+- Different from QCAS (Quantum Computing Applications and Systems Workshop)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: with CCSS 2026
+  start: 2026-10-27
+  end: 2026-10-30
+  location: Paris, France (hybrid)
+  url: https://css-conference.org/2026/QCSA.php
+  deadlines:
+  - kind: submission
+    date: 2026-10-05
+  - kind: notification
+    date: 2026-10-12
+  - kind: camera_ready
+    date: 2026-10-20
+- year: 2027
+  start: 2027-03-15
+  end: 2027-03-18
+  location: San Antonio, Texas, USA
+  url: https://emergingtechnet.org/QCSA2027/index.php
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-10
+    label: Full papers
+  - kind: notification
+    date: 2027-02-01
+    label: Full papers
+  - kind: camera_ready
+    date: 2027-02-15
+    label: Full papers
+  - kind: submission
+    date: 2027-01-15
+    label: Workshop papers
+  - kind: camera_ready
+    date: 2027-02-28
+    label: Workshop papers
+sources:
+- https://emergingtechnet.org/QCSA2027/index.php
+- https://emergingtechnet.org/QCSA2027/authors.php
+- https://emergingtechnet.org/QCSA2027/committee.php
+- https://emergingtechnet.org/QCSA2027/venue.php
+- https://css-conference.org/2026/QCSA.php
+- https://css-conference.org/2026/camera-ready.php
+- https://portal.core.edu.au/conf-ranks/?search=QCSA&by=all&source=ICORE2026
+unverified:
+- The publication paragraph on the 2027 site still names QCSA 2026; IEEE sponsorship of the 2027 edition not confirmed
+- The 2027 registration and hotel pages still show details of another 2026 event, so fees and hotel are not confirmed
+- The site prints the 2027 workshop notification date as 15 February 2026, so it is left out
+- Time and time zone of the deadlines not stated
+- Only two editions so far, so region and typical months may change
+last_verified: 2026-12-23

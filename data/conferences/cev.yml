@@ -1,0 +1,64 @@
+id: cev
+name: CEV
+full_name: Congreso Español de Videojuegos (Spanish Conference on Video Games)
+type: conference
+tier: domestic
+areas: [ai, general]
+region: europe
+language: mixed
+frequency: annual
+organizer: Sociedad Española para las Ciencias del Videojuego (SECiVi)
+organizer_country: [europe]
+proceedings: SECiVi (open PDF proceedings with ISBN)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6]
+  conference_months: [9]
+links:
+  website: https://secivi.org/cev/
+notes:
+- Spanish national conference on video game research and development, run by SECiVi
+- Papers may be written in Spanish or English
+- Continues the CoSECiVi series (2014 to 2021) under a new name since 2022
+- The 2026 edition ran alongside IEEE CoG 2026 in Madrid and shared some plenary sessions
+- Topics include AI for games, procedural generation, graphics, virtual reality, serious games and education
+- Regular papers up to 12 pages and short papers up to 4 pages, both in the proceedings; 17 papers in the 2026 proceedings
+- Already published work and student theses can be presented but are not in the proceedings
+- The 2026 proceedings were published by SECiVi with ISBN 978-84-09-93175-0; the 2022 and 2023 editions used CEUR-WS
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 5th edition
+  start: 2026-09-03
+  end: 2026-09-04
+  location: Madrid, Spain (Universidad Complutense de Madrid)
+  url: https://secivi.org/cev/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-06-23
+    label: Regular and short papers (extended from 2026-06-14)
+  - kind: submission
+    date: 2026-07-12
+    label: Published work and theses (not in the proceedings)
+  - kind: notification
+    date: 2026-07-15
+    label: Regular and short papers
+  - kind: camera_ready
+    date: 2026-07-25
+sources:
+- https://secivi.org/cev/
+- https://secivi.org/cev/submit.html
+- https://secivi.org/cev/actas.html
+- https://secivi.org/cev/actas/actas_cev_26.pdf
+- https://secivi.org/cev/edanteriores.html
+- https://secivi.org/cev/2023/
+- https://ceur-ws.org/Vol-3305/
+- https://ceur-ws.org/Vol-3599/
+- https://portal.core.edu.au/conf-ranks/?search=Videojuegos&by=all&source=ICORE2026
+unverified:
+- Deadline time and time zone not stated
+- No 2027 edition announced yet
+last_verified: 2026-12-23

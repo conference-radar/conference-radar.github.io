@@ -1,0 +1,51 @@
+id: icmisi
+name: ICMISI
+full_name: IEEE International Conference on Machine Intelligence and Smart Innovation
+type: conference
+tier: minor
+areas: [ai, general]
+region: africa
+language: english
+frequency: annual
+organizer: Arab Academy for Science, Technology and Maritime Transport (AASTMT)
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [12]
+  conference_months: [5]
+links:
+  website: https://aast.edu/en/conferences/ICMSI2026/
+notes:
+- Held every May since 2024 at the AASTMT main campus in Alexandria, Egypt
+- Covers AI and machine learning, biomedical, security, IoT, energy and smart grid, and quantum computing
+- Accepted and presented papers that meet IEEE requirements are submitted to IEEE Xplore
+- Regular papers of 6 pages, blind review
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 3rd edition
+  start: 2026-05-09
+  end: 2026-05-12
+  location: Alexandria, Egypt
+  url: https://aast.edu/en/conferences/ICMSI2026/
+  deadlines:
+  - kind: submission
+    date: 2025-12-25
+  - kind: notification
+    date: 2026-03-15
+  - kind: camera_ready
+    date: 2026-03-31
+    label: Camera-ready and registration
+sources:
+- https://aast.edu/en/conferences/ICMSI2026/
+- https://api.crossref.org/works/10.1109/icmisi69868.2026
+- https://api.crossref.org/works/10.1109/icmisi65108.2025
+- https://api.crossref.org/works/10.1109/icmisi61517.2024
+- https://portal.core.edu.au/conf-ranks/?search=ICMISI&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2027 edition not announced on the official site yet
+- Deadline time zone not stated
