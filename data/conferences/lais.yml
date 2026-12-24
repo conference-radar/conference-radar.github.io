@@ -1,0 +1,62 @@
+id: lais
+name: LAIS
+full_name: Workshop on Lightweight AI-based Services
+type: workshop
+tier: minor
+areas: [ai, systems]
+region: worldwide
+language: english
+frequency: irregular
+organizer: INSTICC (ICAART workshop in 2027); chairs from the University of Sfax and the University of Marburg
+organizer_country: [europe, other]
+proceedings: SCITEPRESS (2027); Springer LNCS in 2024
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [10, 12]
+  conference_months: [2, 12]
+links:
+  website: https://icaart.scitevents.org/LAIS.aspx
+notes:
+- Workshop on efficient AI services for edge and IoT devices, with topics such as pruning, quantization, distillation, TinyML, lightweight foundation models and efficient inference
+- First held with ICSOC 2024 in Tunis; the second edition is with ICAART 2027 (INSTICC) in Valletta, Malta
+- 2027 papers go in the ICAART proceedings and the SCITEPRESS Digital Library with a DOI; 2024 papers are in the Springer ICSOC 2024 workshops volume
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 1st edition
+  start: 2024-12-03
+  end: 2024-12-03
+  location: Tunis, Tunisia (with ICSOC 2024)
+  url: https://redcad.org/events/lais2024/
+  deadlines:
+  - kind: submission
+    date: 2024-10-13
+    label: Extended
+  - kind: notification
+    date: 2024-10-30
+  - kind: camera_ready
+    date: 2024-11-05
+    label: Camera ready and registration
+- year: 2027
+  label: 2nd edition
+  start: 2027-02-26
+  end: 2027-02-26
+  location: Valletta, Malta (with ICAART 2027)
+  url: https://icaart.scitevents.org/LAIS.aspx
+  deadlines:
+  - kind: submission
+    date: 2026-12-08
+  - kind: notification
+    date: 2026-12-21
+  - kind: camera_ready
+    date: 2027-01-08
+    label: Camera ready and registration
+sources:
+- https://icaart.scitevents.org/LAIS.aspx
+- https://icaart.scitevents.org/Workshops.aspx
+- https://redcad.org/events/lais2024/
+- https://link.springer.com/book/10.1007/978-981-96-7238-7
+- https://portal.core.edu.au/conf-ranks/?search=LAIS&by=all&source=ICORE2026
+last_verified: 2026-12-23

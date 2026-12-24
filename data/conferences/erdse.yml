@@ -1,0 +1,69 @@
+id: erdse
+name: ERDSE
+full_name: Workshop on Emerging Results in Data Science and Engineering
+type: workshop
+tier: minor
+areas: [data, ai]
+region: japan
+language: english
+frequency: irregular
+organizer: Researchers from Hokkaido University, Hitotsubashi University and Nagoya City University, with IEEE BigComp in 2027
+organizer_country: [japan]
+proceedings: IEEE Xplore (post-proceedings, 2027); Springer LNCS in 2024
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4, 12]
+  conference_months: [1, 7]
+links:
+  website: https://erdse.github.io/
+notes:
+- Workshop on the overlap of data science and data engineering, aimed at young researchers and students
+- Moves between host conferences, with DASFAA in 2024 (Gifu) and IEEE BigComp in 2027 (Fukuoka)
+- Research papers of 6 to 8 pages and work-in-progress papers of 2 to 4 pages in IEEE format; single-blind
+- Authors of accepted papers can choose archival publication or a non-archival presentation in 2027
+- The 2027 edition also invites selected papers that were not accepted to the BigComp main conference, based on their reviews there
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  start: 2024-07-02
+  end: 2024-07-02
+  location: Nagaragawa Convention Center, Gifu, Japan (with DASFAA 2024)
+  url: https://erdse.github.io/2024/
+  deadlines:
+  - kind: submission
+    date: 2024-04-05
+    tz: AoE
+    label: Extended from 2024-03-22
+  - kind: notification
+    date: 2024-05-03
+    tz: AoE
+    label: Extended from 2024-04-26
+- year: 2027
+  start: 2027-01-25
+  end: 2027-01-25
+  location: Fukuoka International Congress Center, Fukuoka, Japan (with IEEE BigComp 2027)
+  url: https://erdse.github.io/2027/
+  deadlines:
+  - kind: abstract
+    date: 2026-12-02
+    tz: AoE
+  - kind: submission
+    date: 2026-12-04
+    tz: AoE
+  - kind: notification
+    date: 2026-12-14
+  - kind: camera_ready
+    date: 2026-12-20
+    time: "23:59"
+    tz: PST
+    label: Archival papers only
+sources:
+- https://erdse.github.io/
+- https://erdse.github.io/2027/
+- https://erdse.github.io/2024/
+- https://portal.core.edu.au/conf-ranks/?search=ERDSE&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 page says papers are expected to appear in IEEE Xplore, so publication is not confirmed yet

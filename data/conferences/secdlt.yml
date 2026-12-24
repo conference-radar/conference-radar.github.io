@@ -1,0 +1,56 @@
+id: secdlt
+name: SecDLT (ICDCN)
+full_name: Workshop on Security and Privacy in Distributed Ledger-enabled Communication Networks
+type: workshop
+tier: minor
+areas: [security, networking, systems]
+region: south-asia
+language: english
+organizer: Workshop organizers from IIIT Allahabad, IIT Gandhinagar and Lancaster University; co-located with ICDCN
+organizer_country: [india, europe]
+proceedings: ACM DL (ACM ICPS, companion volume to the ICDCN proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [9]
+  conference_months: [1]
+links:
+  website: https://icdcn27-secdlt.github.io/secdlt2027/
+notes:
+- Workshop held with ICDCN 2027 at NITK Surathkal; the ICDCN workshop list marks it as new
+- Covers security and privacy of blockchain and other distributed ledgers in IoT, 5G/6G, vehicular and edge networks
+- Papers up to 6 pages in ACM double-column format; double-blind, at least 3 reviews per paper
+- Acceptance rate is capped at 40% by ICDCN steering committee policy
+- Published in ACM ICPS; authors outside the ACM Open program may have to pay an article processing charge
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  start: 2027-01-04
+  end: 2027-01-04
+  location: Surathkal (Mangaluru), India (with ICDCN 2027)
+  url: https://icdcn27-secdlt.github.io/secdlt2027/
+  deadlines:
+  - kind: submission
+    date: 2026-09-20
+    tz: AoE
+    label: Extended from 2026-09-01 (ICDCN workshop deadline)
+  - kind: notification
+    date: 2026-10-15
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-10-29
+    tz: AoE
+    label: Camera ready and registration
+sources:
+- https://icdcn27-secdlt.github.io/secdlt2027/
+- https://icdcn27-secdlt.github.io/secdlt2027/dates.html
+- https://icdcn27-secdlt.github.io/secdlt2027/submission.html
+- https://icdcn27-secdlt.github.io/secdlt2027/organizers.html
+- https://cs3-lab.github.io/icdcn/index.html
+- https://cs3-lab.github.io/icdcn/workshops.html
+- https://cs3-lab.github.io/icdcn/assets/ICDCN_2027_Satellite_Event_Details.pdf
+- https://portal.core.edu.au/conf-ranks/?search=SecDLT&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The extended deadline (2026-09-20) is from the ICDCN homepage and workshops page, which give one deadline for all workshops; the SecDLT page still shows 2026-09-01

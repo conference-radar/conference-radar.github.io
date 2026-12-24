@@ -1,0 +1,63 @@
+id: qaio
+name: QAIO (ICAART)
+full_name: Workshop on Quantum Artificial Intelligence and Optimization
+type: workshop
+tier: minor
+areas: [ai]
+region: europe
+language: english
+frequency: annual
+organizer: INSTICC (ICAART workshop); chairs from LMU Munich
+organizer_country: [europe]
+proceedings: SCITEPRESS
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [12]
+  conference_months: [2, 3]
+links:
+  website: https://icaart.scitevents.org/QAIO.aspx
+notes:
+- Workshop held with ICAART (INSTICC); 2025 in Porto, 2026 in Marbella, 2027 in Valletta
+- Topics include quantum machine learning, quantum optimization, hybrid quantum-classical computing, quantum circuit design with AI and quantum generative models
+- Accepted papers go in a special section of the ICAART proceedings; papers presented at the venue are in the SCITEPRESS Digital Library with a DOI
+- Different from the QC+AI workshop (AAAI) and the IEEE QAI conference
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-03-08
+  end: 2026-03-08
+  location: Marbella, Spain (with ICAART 2026)
+  url: https://icaart.scitevents.org/QAIO.aspx?y=2026
+  deadlines:
+  - kind: submission
+    date: 2025-12-17
+  - kind: notification
+    date: 2026-01-14
+  - kind: camera_ready
+    date: 2026-01-22
+    label: Camera ready and registration
+- year: 2027
+  start: 2027-02-26
+  end: 2027-02-26
+  location: Valletta, Malta (with ICAART 2027)
+  url: https://icaart.scitevents.org/QAIO.aspx
+  deadlines:
+  - kind: submission
+    date: 2026-12-03
+    tz: AoE
+  - kind: notification
+    date: 2026-12-21
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-01-08
+    tz: AoE
+    label: Camera ready and registration
+sources:
+- https://icaart.scitevents.org/QAIO.aspx
+- https://icaart.scitevents.org/QAIO.aspx?y=2026
+- https://icaart.scitevents.org/QAIO.aspx?y=2025
+- https://icaart.scitevents.org/ImportantDates.aspx
+- https://portal.core.edu.au/conf-ranks/?search=QAIO&by=all&source=ICORE2026
+last_verified: 2026-12-23

@@ -1,0 +1,62 @@
+id: ppt
+name: PPT
+full_name: International Workshop on Personalizing Persuasive Technologies
+type: workshop
+tier: minor
+areas: [general, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Researchers from UBC, TU Eindhoven, Dalhousie University and York University, at the Persuasive Technology conference
+organizer_country: [international]
+proceedings: Springer CCIS
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [3]
+links:
+  website: https://ppt2027.netlify.app/
+notes:
+- Full-day workshop held with the International Conference on Persuasive Technology since 2016; 10th edition in 2027
+- "Topics: AI-driven personalization, LLM-based conversational agents, evaluation and long-term effects, and ethics, privacy and trust in adaptive persuasive systems"
+- Double-blind review by at least two reviewers; papers of 5 to 12 pages in Springer CCIS format (2027)
+- At least one author must register for the conference and attend in person
+- Not listed in ICORE2026
+- Not related to PPT-PQC, the post-quantum cryptography workshop
+editions:
+- year: 2026
+  start: 2026-03-10
+  end: 2026-03-10
+  location: Future University Hakodate, Hakodate, Japan (with Persuasive Technology 2026)
+  url: https://ppt2026.netlify.app/
+  deadlines:
+  - kind: submission
+    date: 2026-01-11
+    tz: AoE
+- year: 2027
+  label: 10th edition
+  start: 2027-03-16
+  end: 2027-03-16
+  location: Santiago de Compostela, Spain (with Persuasive Technology 2027)
+  url: https://ppt2027.netlify.app/
+  deadlines:
+  - kind: submission
+    date: 2027-01-10
+    tz: AoE
+  - kind: notification
+    date: 2027-01-25
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-02-04
+    tz: AoE
+sources:
+- https://ppt2027.netlify.app/
+- https://ppt2026.netlify.app/
+- https://2027.persuasivetech.org/workshops-tutorials/
+- https://2027.persuasivetech.org/call-for-workshops-tutorials/
+- https://portal.core.edu.au/conf-ranks/?search=PPT&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- The 2027 page says publication in Springer CCIS is subject to agreement with the conference

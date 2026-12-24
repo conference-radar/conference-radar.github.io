@@ -1,0 +1,65 @@
+id: wdte
+name: WDTE (ICEIS)
+full_name: International Workshop on Digital Transformation in the Enterprise
+type: workshop
+tier: minor
+areas: [software, data]
+region: europe
+language: english
+organizer: INSTICC (ICEIS workshop); chairs from the Polytechnic Institutes of Viana do Castelo, Beja, and Cavado and Ave
+organizer_country: [europe]
+proceedings: SCITEPRESS
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2, 3]
+  conference_months: [4, 5]
+links:
+  website: https://iceis.scitevents.org/WDTE.aspx
+notes:
+- Workshop held with ICEIS (INSTICC); 9th edition in 2027 in Rome
+- The 8th edition in 2026 ran as a special session of ICEIS in Benidorm
+- Topics include enterprise software engineering, digital transformation management, digital twins and IoT in the enterprise, cloud services, enterprise and IIoT cybersecurity, and distributed ledgers for traceability
+- Accepted papers go in a special section of the ICEIS proceedings; papers presented at the venue are in the SCITEPRESS Digital Library with a DOI
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 8th edition, special session
+  start: 2026-05-22
+  end: 2026-05-24
+  location: Benidorm, Spain (with ICEIS 2026)
+  url: https://iceis.scitevents.org/WDTE.aspx?y=2026
+  deadlines:
+  - kind: submission
+    date: 2026-03-31
+  - kind: notification
+    date: 2026-04-07
+  - kind: camera_ready
+    date: 2026-04-15
+    label: Camera ready and registration
+- year: 2027
+  label: 9th edition
+  start: 2027-04-20
+  end: 2027-04-22
+  location: Rome, Italy (with ICEIS 2027)
+  url: https://iceis.scitevents.org/WDTE.aspx
+  deadlines:
+  - kind: submission
+    date: 2027-02-16
+    tz: AoE
+  - kind: notification
+    date: 2027-03-02
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-03-10
+    tz: AoE
+    label: Camera ready and registration
+sources:
+- https://iceis.scitevents.org/WDTE.aspx
+- https://iceis.scitevents.org/WDTE.aspx?y=2026
+- https://iceis.scitevents.org/ImportantDates.aspx
+- https://portal.core.edu.au/conf-ranks/?search=WDTE&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- Exact workshop day within ICEIS 2027 (the page gives the conference dates)

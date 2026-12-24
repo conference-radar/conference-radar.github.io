@@ -1,0 +1,93 @@
+id: caadria
+name: CAADRIA
+full_name: International Conference on Computer-Aided Architectural Design Research in Asia
+type: conference
+tier: minor
+areas: [general, ai]
+region: asia-pacific
+language: english
+frequency: annual
+organizer: CAADRIA (Association for Computer-Aided Architectural Design Research in Asia) with a local host university
+organizer_country: [international]
+proceedings: CAADRIA proceedings (open access, CumInCAD)
+archival: true
+indexing: [CumInCAD]
+rank:
+  core: C
+typical:
+  deadline_months: [8, 11]
+  conference_months: [3, 4]
+links:
+  website: https://caadria.org/
+notes:
+- Conference on computational design, machine learning, simulation, digital fabrication and robotics for architecture and urban design
+- Annual since 1996; the host rotates in Asia and Oceania (Singapore 2024, Tokyo 2025, Hsinchu 2026, Suzhou 2027)
+- Two stages, an abstract first and then a full paper for accepted abstracts; double-blind review at both
+- Open access proceedings archived in CumInCAD; authors keep the copyright
+- Applied computing venue with an architecture audience, not a core computer science one
+- Listed as CORE C in ICORE2026
+editions:
+- year: 2026
+  label: 31st edition
+  start: 2026-04-26
+  end: 2026-05-02
+  location: National Yang Ming Chiao Tung University, Hsinchu, Taiwan
+  url: https://www.caadria2026.org/
+  deadlines:
+  - kind: abstract
+    date: 2025-08-25
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2025-08-15
+  - kind: notification
+    date: 2025-09-22
+    label: Abstract acceptance
+  - kind: submission
+    date: 2025-11-14
+    time: "23:59"
+    tz: AoE
+    label: Full papers, extended from 2025-11-07
+  - kind: notification
+    date: 2025-12-19
+    label: Full paper acceptance
+  - kind: camera_ready
+    date: 2026-01-23
+    tz: AoE
+- year: 2027
+  label: 32nd edition
+  start: 2027-03-31
+  end: 2027-04-02
+  location: Xi'an Jiaotong-Liverpool University, Suzhou, China
+  url: https://www.caadria2027.org/
+  deadlines:
+  - kind: abstract
+    date: 2026-08-03
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2026-07-27
+  - kind: notification
+    date: 2026-09-07
+    label: Abstract acceptance
+  - kind: submission
+    date: 2026-11-02
+    time: "23:59"
+    tz: AoE
+    label: Full papers
+  - kind: notification
+    date: 2026-12-12
+    label: Full paper acceptance
+  - kind: camera_ready
+    date: 2027-01-11
+    time: "23:59"
+    tz: AoE
+sources:
+- https://www.caadria2027.org/
+- https://www.caadria2026.org/
+- https://www.caadria2026.org/call-for-abstracts
+- https://caadria.org/
+- https://caadria.org/past-conferences/
+- https://caadria.org/publication-protocol/
+- https://portal.core.edu.au/conf-ranks/?search=CAADRIA&by=all&source=ICORE2026
+last_verified: 2026-12-23
+unverified:
+- 2027 registration fees are not announced yet
