@@ -24,7 +24,7 @@ from urllib.parse import urlsplit
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from api import write_api  # noqa: E402
+from api import LICENSE_NOTE, write_api  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "conferences"
@@ -420,6 +420,7 @@ def build(out: Path, records: list[dict], cfg: dict) -> None:
         "generated_at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "count": len(records),
         "data_updated": max(checked) if checked else None,
+        "license": LICENSE_NOTE,
     }
     payload = {"meta": meta, "conferences": records}
     (out / "conferences.json").write_text(

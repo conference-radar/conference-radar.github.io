@@ -111,3 +111,18 @@ Initial data was collected from official conference and CFP pages, the
 [sec-deadlines](https://sec-deadlines.github.io/), [ccf-deadlines](https://github.com/ccfddl/ccf-deadlines),
 [Hugging Face AI deadlines](https://huggingface.co/spaces/huggingface/ai-deadlines) and WikiCFP.
 Each file lists its sources and the date it was last verified.
+
+## License
+
+| What | License | In short |
+| --- | --- | --- |
+| Data: `data/`, and everything generated from it (`conferences.json`, `api/v1/`, `llms.txt`) | [CC BY-NC 4.0](LICENSE-DATA) | Free for non-commercial use with credit. Commercial use needs permission. |
+| Code: `scripts/`, `site/`, `.github/` | [MIT](LICENSE-CODE) | Free for any use. Keep the copyright notice. |
+
+- **Credit**: name Conference Radar, link to https://conference-radar.github.io/ and to the
+  [license](https://creativecommons.org/licenses/by-nc/4.0/), and say if you changed the data. For example:
+  "Conference data from [Conference Radar](https://conference-radar.github.io/) by Jongmin Lee and contributors,
+  [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)".
+- **Commercial use of the data** (for example inside a paid product or service): ask first at jongmin@jaist.ac.jp.
+- **Not covered**: CORE and CCF ranks belong to their publishers, and conference names and logos to their owners.
+  Check their terms if you reuse those parts.

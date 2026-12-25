@@ -29,6 +29,10 @@ OFFSET_RE = re.compile(r"^(?:UTC|GMT)\s*([+-])\s*(\d{1,2})(?::?(\d{2}))?$")
 SUB = ("abstract", "submission")
 API_VERSION = 1
 
+# Repeated in every JSON file, so that a copy taken from the API still carries its terms (see README, License).
+LICENSE_NOTE = ("Data: CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/), credit Conference Radar with a "
+                "link. Commercial use needs permission: jongmin@jaist.ac.jp. CORE and CCF ranks are not covered.")
+
 # CORE rank -> file slug. Everything else (C, national, unranked, missing) goes to core/other.json.
 CORE_SLUGS = {"A*": "a-star", "A": "a", "B": "b", "C": "c"}
 CORE_ORDER = {"A*": 0, "A": 1, "B": 2, "C": 3}
@@ -304,6 +308,7 @@ def write_api(out: Path, records: list[dict], meta: dict, base_url: str) -> dict
                 "tentative. Always confirm on the official site. Deadlines close at 23:59 in their time zone "
                 "(AoE when none is given). Files are rebuilt weekly; compare dates with today yourself.",
         "docs": f"{base_url}llms.txt",
+        "license": LICENSE_NOTE,
     }
 
     summaries, all_rows = [], []
@@ -413,6 +418,14 @@ def llms_txt(meta: dict, base: str, areas: list[str], summaries: list[dict], fil
         "- submission_month / conference.month: YYYY-MM when only the usual month is known.",
         "- In rounds, notification is the first notification on or after that submission date in the same edition "
         "(multi-round venues: check the label).",
+        "",
+        "## License",
+        "",
+        "- Data (every file listed here): CC BY-NC 4.0, https://creativecommons.org/licenses/by-nc/4.0/. "
+        f"Non-commercial use is free with credit: name Conference Radar and link to {base}",
+        "- Commercial use of the data (for example inside a paid product or service) needs permission: jongmin@jaist.ac.jp",
+        "- CORE and CCF ranks belong to their publishers and are not covered by this license.",
+        "- Code: MIT.",
         "",
         "## Source",
         "",

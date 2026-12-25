@@ -83,3 +83,9 @@ Aim for what the lab seminar slides said about each venue: the organizer, procee
 it is held, reputation, acceptance rate, cost, and anything unusual (non-archival, biennial, double-blind,
 several review cycles, domestic session plus international session, and so on). Plain English, one fact per
 bullet.
+
+## License of contributions
+
+By contributing (a pull request, the form or an issue) you agree that your data is published under
+[CC BY-NC 4.0](LICENSE-DATA) and your code under [MIT](LICENSE-CODE), and that the maintainer may also permit
+commercial use of the data. Only send text you wrote yourself or are allowed to share.
