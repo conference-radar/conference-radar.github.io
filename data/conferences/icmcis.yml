@@ -12,12 +12,14 @@ organizer_country: [international]
 proceedings: IEEE Xplore
 archival: true
 typical:
+  deadline_months: [12]
   conference_months: [4, 5]
 links:
   website: https://www.sto.nato.int/icmcis/
 notes:
 - NATO conference on military communications and information technology systems
 - Recent editions were in Skopje (May 2023), Koblenz (April 2024), Oeiras (May 2025) and Bath (May 2026)
+- The 2027 edition in Tartu is co-hosted by Tallinn University of Technology and the Norwegian Defence Research Establishment (FFI)
 - Papers cover tactical networks, 5G for military use, software-defined networking, edge cloud and quantum-enabled networking
 - More than 90 submissions in 2025, with blind review by three experts
 - Also written "Military Communications and Information Systems"; not the same event as IEEE MILCOM
@@ -35,7 +37,17 @@ editions:
   location: Bath, UK
   url: https://doi.org/10.1109/icmcis70639.2026
   status: confirmed
+- year: 2027
+  start: 2027-05-11
+  end: 2027-05-12
+  location: Tartu, Estonia
+  url: https://www.sto.nato.int/icmcis/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-12-18
 sources:
+- https://www.sto.nato.int/icmcis/
 - https://api.crossref.org/works/10.1109/icmcis70639.2026.11771369
 - https://www.proceedings.com/content/080/080817webtoc.pdf
 - https://www.proceedings.com/content/074/074817webtoc.pdf
@@ -43,5 +55,6 @@ sources:
 - https://mod.gov.ua/en/news/mo-d-unit-s-scientific-work-recognized-among-nato-s-top-10-papers-of-2025
 - https://portal.core.edu.au/conf-ranks/?search=ICMCIS&by=all&source=ICORE2026
 unverified:
-- The official site could not be opened by our tools, so the 2027 edition and all deadlines are missing; the 2026 dates come from the IEEE proceedings record
-last_verified: 2027-01-01
+- The 2027 notification and camera-ready dates (not on the web page; the linked PDF call was not checked)
+- The 2026 dates come from the IEEE proceedings record, and the 2025 and 2026 deadlines are missing
+last_verified: 2027-01-02

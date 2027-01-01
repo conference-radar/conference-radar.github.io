@@ -11,7 +11,9 @@ organizer: Universitas Negeri Malang
 organizer_country: [indonesia]
 proceedings: IEEE Xplore
 archival: true
+fee: 400 USD onsite or 300 USD online for overseas professionals, 350 or 250 USD for overseas students (2027, non-IEEE members)
 typical:
+  deadline_months: [6]
   conference_months: [9]
 links:
   website: https://iceeie.um.ac.id/
@@ -27,15 +29,31 @@ editions:
   start: 2025-09-02
   end: 2025-09-03
   location: Mataram, Indonesia
+  url: https://iceeie.um.ac.id/previous-converence-2025/
+- year: 2027
+  label: 10th ICEEIE
+  start: 2027-09-16
+  end: 2027-09-17
+  location: Batu, East Java, Indonesia (onsite and online)
   url: https://iceeie.um.ac.id/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-06-01
+    label: Regular papers
+  - kind: notification
+    date: 2027-07-25
+  - kind: camera_ready
+    date: 2027-08-25
+    label: Camera ready and recorded video
 sources:
+- https://iceeie.um.ac.id/
+- https://iceeie.um.ac.id/steering-committee/
 - https://www.proceedings.com/content/083/083159webtoc.pdf
 - https://api.crossref.org/works?query.bibliographic=ICEEIE+Mataram&filter=member:263
 - https://api.crossref.org/works?query=ICEEIE+2023+Malang&filter=member:263,from-pub-date:2023-09,until-pub-date:2024-03
 - https://portal.core.edu.au/conf-ranks/?search=ICEEIE&by=all&source=ICORE2026
-last_verified: 2027-01-01
+last_verified: 2027-01-02
 unverified:
-- The conference website refused access when checked; the 2025 dates come from the front matter of the IEEE proceedings
-- Organizer inferred from the website domain (um.ac.id)
-- Submission deadlines and fees of the 2025 edition
+- The 2025 dates come from the front matter of the IEEE proceedings; the 2025 deadlines are not on the website
 - CCF 2026 list not checked directly on ccf.org.cn

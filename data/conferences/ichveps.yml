@@ -12,11 +12,12 @@ organizer_country: [indonesia]
 proceedings: IEEE Xplore
 archival: true
 indexing: [IEEE Xplore, Scopus]
+fee: 550 USD regular, 500 USD IEEE member, 350 USD student for overseas participants (2027, normal rate); 50 USD less for early bird
 typical:
-  deadline_months: [5, 8]
+  deadline_months: [3]
   conference_months: [11]
 links:
-  website: https://stei.itb.ac.id/en/event/call-for-papers-ichveps-2025/
+  website: https://www.powerconf.org/detail-conference/ichveps2027
 notes:
   - Indonesian conference on high voltage engineering and power systems, held in odd years since 2017, mostly in Bali
     (virtual from Bandung in 2021)
@@ -24,7 +25,8 @@ notes:
     electronics, renewable energy and electric vehicles
   - Technically sponsored by the IEEE Indonesia Section and the Indonesian chapters of IEEE PES and IEEE PELS (2025)
   - Around 300 participants from more than 15 countries in 2025
-  - Abstract first, then full paper; proceedings in IEEE Xplore indexed by Scopus
+  - Full papers of 4 to 6 pages; the 2025 call asked for an abstract first, the 2027 dates list only full papers
+  - Proceedings in IEEE Xplore indexed by Scopus
   - Selected papers are recommended to the International Journal on Electrical Engineering and Informatics (IJEEI)
   - Not the same as ICHVE (IEEE International Conference on High Voltage Engineering and Application)
   - Not listed in ICORE2026
@@ -55,11 +57,34 @@ editions:
       - kind: other
         date: 2025-10-24
         label: Final registration
+  - year: 2027
+    label: 6th edition
+    start: 2027-11-02
+    end: 2027-11-04
+    location: Bali, Indonesia (Prama Sanur Beach)
+    url: https://www.powerconf.org/detail-conference/ichveps2027
+    status: confirmed
+    deadlines:
+      - kind: submission
+        date: 2027-03-31
+        label: Full papers
+      - kind: notification
+        date: 2027-07-30
+        label: Full paper acceptance
+      - kind: camera_ready
+        date: 2027-09-03
+      - kind: other
+        date: 2027-08-13
+        label: Early bird registration
+      - kind: other
+        date: 2027-09-17
+        label: Final registration
 sources:
+  - https://www.powerconf.org/detail-conference/ichveps2027
+  - https://www.powerconf.org/detail-conference/ichveps2025
   - https://stei.itb.ac.id/en/event/call-for-papers-ichveps-2025/
   - https://stei.itb.ac.id/en/stei-itb-selenggarakan-the-5th-international-conference-on-high-voltage-engineering-and-power-systems-ichveps-2025/
   - https://portal.core.edu.au/conf-ranks/?search=ICHVEPS&by=all&source=ICORE2026
 unverified:
-  - Registration fee (the conference's own site could not be opened)
-  - Next edition not announced yet (expected in 2027)
-last_verified: 2027-01-01
+  - The end date of the 2027 edition; the page header and venue section say November 2 to 4, the introduction says November 2 to 6
+last_verified: 2027-01-02
