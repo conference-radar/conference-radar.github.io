@@ -6,20 +6,21 @@ tier: domestic
 areas: [communications, general]
 region: europe
 language: mixed
-frequency: irregular
+frequency: biennial
+organizer: DECHEMA, with the AMA association for the proceedings
 organizer_country: [europe]
 proceedings: AMA Science (with DOI)
 archival: true
 typical:
   conference_months: [11, 12]
 links:
-  website: https://www.ama-science.org/proceedings/listing/568
+  website: https://dechema.de/dss18.html
 notes:
-- Sensor technology symposium held in Dresden, Germany; the 17th edition was in November 2024
+- Sensor technology symposium held in Dresden, Germany; the 18th edition was in November 2026
 - Most talks are in German, some are in English
 - Proceedings are published by AMA Service on the AMA Science site, open access, and each paper has a DOI
 - The 2024 programme committee has members from German universities, companies, DECHEMA and the AMA association
-- Held every second year from 2011 to 2021, then in 2022 and 2024
+- Held every second year from 2011 to 2021, then in 2022, 2024 and 2026
 - 2024 topics include explainable AI, biosensors, sensor networks and gas analysis
 - Not listed in ICORE2026
 editions:
@@ -35,7 +36,23 @@ editions:
   end: 2024-11-27
   location: Dresden, Germany
   url: https://www.ama-science.org/proceedings/listing/5770
+  deadlines:
+  - kind: camera_ready
+    date: 2024-11-01
+    label: Full manuscript for the proceedings
+- year: 2026
+  label: 18th edition
+  start: 2026-11-23
+  end: 2026-11-25
+  location: Dresden, Germany
+  url: https://dechema.de/dss18.html
+  deadlines:
+  - kind: camera_ready
+    date: 2026-11-08
+    label: Full manuscript for the proceedings
 sources:
+- https://dechema.de/dss18.html
+- https://dechema.de/dss17.html
 - https://www.ama-science.org/proceedings/listing/568
 - https://www.ama-science.org/proceedings/details/6557
 - https://www.ama-science.org/proceedings/getFile/AwH1Aj==
@@ -43,7 +60,7 @@ sources:
 - https://www.ama-science.org/proceedings/details/4259
 - https://www.ama-science.org/proceedings/details/4106
 - https://portal.core.edu.au/conf-ranks/?search=Dresdner&by=all&source=ICORE2026
-last_verified: 2027-01-01
+last_verified: 2027-01-02
 unverified:
-- Organizer and submission deadlines (the 2024 booklet points to www.dechema.de/DSS17, which could not be opened)
-- Whether an 18th edition took place or is planned
+- Abstract submission deadlines (the DECHEMA pages of the 2024 and 2026 editions give only the date for the full manuscripts)
+- The 19th edition is not announced yet (checked 2027-01-02)
