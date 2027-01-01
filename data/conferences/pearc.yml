@@ -18,8 +18,8 @@ links:
   website: https://pearc.acm.org/
 notes:
 - Annual ACM conference for the research computing and data community (HPC systems, applications, research software engineering, training)
-- Held in the United States (Providence 2024, Columbus 2025, Minneapolis 2026)
-- Four paper tracks in 2026 (Applications, Systems, Workforce Development, Research Software Engineering), each with full and short papers
+- Held in the United States (Providence 2024, Columbus 2025, Minneapolis 2026, Raleigh 2027)
+- Three paper tracks in 2027 (Applications and Software, Systems and Infrastructure, Workforce Development), each with full papers (12 pages) and short papers (6 pages); single-blind review
 - Also takes posters, visualizations, panels, BoFs, tutorials, workshops and presentation-only abstracts
 - SIGHPC offers the Ewing "Rusty" Lusk travel scholarship to graduate students attending PEARC
 - Not listed in ICORE2026
@@ -67,7 +67,50 @@ editions:
     date: 2026-06-22
     time: "23:59"
     tz: EDT
+- year: 2027
+  start: 2027-07-11
+  end: 2027-07-15
+  location: Raleigh, North Carolina, USA
+  url: https://pearc.acm.org/pearc27/
+  deadlines:
+  - kind: submission
+    date: 2027-02-15
+    time: "23:59"
+    tz: EST
+    label: Full papers (all tracks)
+  - kind: submission
+    date: 2027-02-15
+    time: "23:59"
+    tz: EST
+    label: Tutorials and workshops
+  - kind: notification
+    date: 2027-03-22
+    label: Full papers, tutorials and workshops
+  - kind: submission
+    date: 2027-03-29
+    time: "23:59"
+    tz: EDT
+    label: Posters and visualizations
+  - kind: submission
+    date: 2027-04-05
+    time: "23:59"
+    tz: EDT
+    label: Short papers (all tracks)
+  - kind: submission
+    date: 2027-04-05
+    time: "23:59"
+    tz: EDT
+    label: Presentation-only abstracts, panels and BoFs
+  - kind: notification
+    date: 2027-05-03
+    label: Short papers, posters, visualizations, abstracts, panels and BoFs
 sources:
+- https://pearc.acm.org/
+- https://pearc.acm.org/pearc27/
+- https://pearc.acm.org/pearc27/important-dates/
+- https://pearc.acm.org/pearc27/submission-guidelines/
+- https://pearc.acm.org/pearc27/cfp-track-1-applications-software/
+- https://pearc.acm.org/pearc27/cfp-tutorials-workshops/
 - https://easychair.org/cfp/pearc26
 - https://api.crossref.org/works/10.1145/3785462
 - https://api.crossref.org/works/10.1145/3708035
@@ -77,6 +120,6 @@ sources:
 - https://casc.org/policy-publications/casc-brings-strong-presence-to-pearc26-in-minneapolis/
 - https://portal.core.edu.au/conf-ranks/?search=PEARC&by=all&source=ICORE2026
 unverified:
-- The conference site (pearc.acm.org) blocks automated access, so the PEARC27 dates and place could not be checked
-- The PEARC26 call gives 26 to 30 July 2026; a CASC notice says 27 to 31 July
-last_verified: 2027-01-01
+- The PEARC27 camera-ready date is still to be announced on the conference site
+- The PEARC27 dates page also gives 8 February 2027 for tutorials and workshops in one place; its table and the tutorials call say 15 February
+last_verified: 2027-01-02
