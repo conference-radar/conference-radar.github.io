@@ -30,16 +30,85 @@ editions:
   - year: 2025
     start: 2025-01-12
     end: 2025-01-15
-    location: Hilton Head Island, South Carolina, USA (Sonesta Resort)
-    url: https://sigchi.org/events/group-2025/
+    location: Hilton Head Island, South Carolina, USA (Omni Hilton Head Oceanfront Resort)
+    url: https://group.acm.org/conferences/group25/
     status: confirmed
+    deadlines:
+      - kind: submission
+        date: 2023-06-07
+        time: "23:59"
+        tz: AoE
+        label: Full papers, first wave
+      - kind: abstract
+        date: 2024-05-01
+        time: "23:59"
+        tz: AoE
+        label: Full papers, second wave
+      - kind: submission
+        date: 2024-05-08
+        time: "23:59"
+        tz: AoE
+        label: Full papers, second wave
+      - kind: notification
+        date: 2024-07-24
+        label: Second wave, first round
+      - kind: notification
+        date: 2024-10-02
+        label: Second wave, final decision
   - year: 2027
     start: 2027-01-10
     end: 2027-01-13
     location: St. Simons Island, Georgia, USA (Sea Palms Resort)
     url: https://group.acm.org/conferences/group27/
     status: confirmed
+    deadlines:
+      - kind: abstract
+        date: 2025-07-08
+        time: "23:59"
+        tz: AoE
+        label: Full papers, first wave
+      - kind: submission
+        date: 2025-07-15
+        time: "23:59"
+        tz: AoE
+        label: Full papers, first wave
+      - kind: notification
+        date: 2025-09-30
+        label: First wave, first round
+      - kind: notification
+        date: 2025-12-09
+        label: First wave, final decision
+      - kind: abstract
+        date: 2026-03-24
+        time: "23:59"
+        tz: AoE
+        label: Full papers, second wave
+      - kind: submission
+        date: 2026-03-31
+        time: "23:59"
+        tz: AoE
+        label: Full papers, second wave
+      - kind: notification
+        date: 2026-06-05
+        label: Second wave, first round
+      - kind: notification
+        date: 2026-08-25
+        label: Second wave, final decision
+      - kind: submission
+        date: 2026-08-05
+        label: Posters, demos and case studies
+      - kind: submission
+        date: 2026-09-21
+        time: "23:59"
+        tz: AoE
+        label: Doctoral consortium
 sources:
+  - https://group.acm.org/conferences/group27/
+  - https://group.acm.org/conferences/group27/papers.php
+  - https://group.acm.org/conferences/group27/posters.php
+  - https://group.acm.org/conferences/group27/dc.php
+  - https://group.acm.org/conferences/group25/
+  - https://group.acm.org/conferences/group25/attend.php
   - https://sigchi.org/events/group-2027/
   - https://sigchi.org/events/group-2025/
   - https://doi.org/10.1145/3859387
@@ -47,6 +116,4 @@ sources:
   - https://doi.org/10.1145/3633066
   - https://portal.core.edu.au/conf-ranks/?search=GROUP&by=all&source=ICORE2026
   - https://www.ccf.org.cn/Academic_Evaluation/HCIAndPC/
-unverified:
-  - Paper deadlines for GROUP 2025 and 2027 (the conference site group.acm.org could not be opened on 2027-01-01)
-last_verified: 2027-01-01
+last_verified: 2027-01-02
