@@ -1,0 +1,70 @@
+id: icpami
+name: ICPAMI
+full_name: International Conference on Pattern Analysis and Machine Intelligence
+type: conference
+tier: minor
+areas: [vision, ai]
+region: china
+language: english
+frequency: annual
+organizer: Conference secretariat in China; the 2024 edition was organized by Shanghai Jiao Tong University with Zhejiang University of Technology
+organizer_country: [china]
+proceedings: Springer CCIS
+archival: true
+indexing: [EI, Scopus]
+fee: 500 USD regular author, 450 USD student (2027, early bird before 2027-04-11)
+typical:
+  deadline_months: [1]
+  conference_months: [6, 8, 10]
+links:
+  website: https://www.icpami.org/
+notes:
+- Pattern recognition, machine learning, computer vision and image processing
+- Started in 2024 in Shanghai; second edition in Dalian in 2025; no edition dated 2026
+- The accepted papers of 2025 were published in Springer Communications in Computer and Information Science and indexed in EI Compendex and Scopus
+- Not related to the journal IEEE TPAMI
+- Papers of at least 8 pages with hidden author names; abstract-only presentation is possible without publication
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 2nd ICPAMI
+  start: 2025-10-31
+  end: 2025-11-02
+  location: Dalian, China
+  url: https://www.icpami.org/history2025.html
+  status: confirmed
+- year: 2027
+  label: 3rd ICPAMI
+  start: 2027-06-11
+  end: 2027-06-13
+  location: China (city not announced)
+  url: https://www.icpami.org/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2027-01-11
+    label: Second round
+  - kind: submission
+    date: 2027-01-26
+    label: Second round, full paper
+  - kind: notification
+    date: 2027-03-09
+  - kind: other
+    date: 2027-04-09
+    label: Registration
+  - kind: camera_ready
+    date: 2027-05-09
+sources:
+- https://www.icpami.org/
+- https://www.icpami.org/Submission.html
+- https://www.icpami.org/Registration.html
+- https://www.icpami.org/coferencehistory.html
+- https://www.icpami.org/history2024.html
+- https://www.icpami.org/history2025.html
+- https://www.icpami.org/news_info/363.html
+- https://www.icpami.org/news_info/364.html
+- https://portal.core.edu.au/conf-ranks/?search=ICPAMI&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The publisher of the 2027 proceedings is not named on the site; Springer CCIS is taken from the 2025 edition
+- Host city of 2027 and deadline time zone not stated

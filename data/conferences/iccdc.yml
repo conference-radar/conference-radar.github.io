@@ -1,0 +1,70 @@
+id: iccdc
+name: ICCDC
+full_name: International Conference on Communication, Devices and Computing
+type: conference
+tier: minor
+areas: [communications, networking, general]
+region: south-asia
+language: english
+frequency: biennial
+organizer: Department of Electronics and Communication Engineering, Haldia Institute of Technology
+organizer_country: [india]
+proceedings: Springer LNEE
+archival: true
+fee: 250 USD or 8000 INR regular, 150 USD or 7000 INR student (2027, early bird)
+typical:
+  deadline_months: [7, 9]
+  conference_months: [11]
+links:
+  website: https://iccdc2027.ecehithaldia.in/
+notes:
+- Communication, electronic devices and computing conference hosted by Haldia Institute of Technology in West Bengal
+- Held every two years since 2017; proceedings of all five past editions are with Springer
+- The 2025 submission deadline was extended by six weeks
+- Not listed in the CORE ICORE2026 portal
+editions:
+- year: 2025
+  label: 5th
+  start: 2025-11-06
+  end: 2025-11-07
+  location: Haldia, India
+  url: https://iccdc2025.ecehithaldia.in/
+  deadlines:
+  - kind: submission
+    date: 2025-09-20
+    label: Papers (extended from 2025-08-08)
+  - kind: notification
+    date: 2025-09-22
+  - kind: other
+    date: 2025-10-10
+    label: Early bird registration
+- year: 2027
+  label: 6th
+  start: 2027-11-11
+  end: 2027-11-12
+  location: Haldia, India
+  url: https://iccdc2027.ecehithaldia.in/
+  deadlines:
+  - kind: submission
+    date: 2027-07-18
+    label: Papers
+  - kind: notification
+    date: 2027-09-10
+  - kind: other
+    date: 2027-10-10
+    label: Early bird registration
+  - kind: other
+    date: 2027-10-15
+    label: Late registration
+sources:
+- https://iccdc2027.ecehithaldia.in/
+- https://iccdc2027.ecehithaldia.in/important-dates
+- https://iccdc2027.ecehithaldia.in/publication
+- https://iccdc2027.ecehithaldia.in/registration
+- https://iccdc2027.ecehithaldia.in/organizing-committee
+- https://iccdc2025.ecehithaldia.in/
+- "https://api.crossref.org/works?filter=isbn:9783032184702"
+- "https://portal.core.edu.au/conf-ranks/?search=ICCDC&by=all&source=ICORE2026"
+last_verified: 2027-01-01
+unverified:
+- The 2027 publication page names Springer LNEE but says the approval is still under process

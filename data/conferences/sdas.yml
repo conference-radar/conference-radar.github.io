@@ -1,0 +1,62 @@
+id: sdas
+name: SDaS
+full_name: International Conference on Sensors, Devices and Systems
+type: conference
+tier: minor
+areas: [general, ai]
+region: europe
+language: english
+frequency: irregular
+organizer: Cherkasy State Technological University, Department of Instrumentation, Mechatronics and Computerized Technologies
+organizer_country: [europe]
+proceedings: Springer Lecture Notes in Electrical Engineering (LNEE)
+archival: true
+fee: No fee if a co-author reviews two other papers, otherwise 2,000 UAH per paper (50 USD for authors from outside Ukraine)
+typical:
+  deadline_months: [4]
+  conference_months: [5, 9]
+links:
+  website: https://pmkt.chdtu.edu.ua/datchyky-prylady-i-systemy/
+notes:
+- Conference on sensors, instrumentation, micro- and nanoelectronics, embedded systems, signal processing, robotics and control, and smart devices, including cybersecurity in sensor networks
+- Hybrid format in Cherkasy, Ukraine; papers can be presented in person, remotely or as a video
+- Papers have 8 to 10 pages in the Springer format, and each paper should have at least one author from abroad
+- The 2025 proceedings are two LNEE volumes; for the next edition the page says proceedings will be considered for LNEE
+- Dedicated to the memory of Prof. Valery Sharapov
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2025
+  start: 2025-09-18
+  end: 2025-09-19
+  location: Cherkasy, Ukraine
+  url: https://pmkt.chdtu.edu.ua/datchyky-prylady-i-systemy/
+  status: confirmed
+- year: 2027
+  label: SDaS-2026
+  start: 2027-05-20
+  end: 2027-05-21
+  location: Cherkasy, Ukraine (hybrid)
+  url: https://pmkt.chdtu.edu.ua/datchyky-prylady-i-systemy/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-04-12
+  - kind: other
+    date: 2027-04-23
+    label: Recommendation notification
+  - kind: notification
+    date: 2027-04-26
+    label: Acceptance notification (2027-04-29 in another list on the same page)
+  - kind: camera_ready
+    date: 2027-05-04
+sources:
+- https://pmkt.chdtu.edu.ua/datchyky-prylady-i-systemy/
+- https://api.crossref.org/works/10.1007/978-3-032-18415-3_1 (publisher record with the 2025 dates and place)
+- https://api.crossref.org/works/10.1007/978-3-032-18415-3 (LNEE, SDaS 2025, Volume 1)
+- https://api.crossref.org/works/10.1007/978-3-032-23369-1 (LNEE, SDaS 2025, Volume 2)
+- https://portal.core.edu.au/conf-ranks/?search=SDaS&by=all&source=ICORE2026
+- https://github.com/ccfddl/ccf-deadlines (CCF 2026 list mirror)
+last_verified: 2027-01-01
+unverified:
+- The page names the May 2027 event SDaS-2026, and its author guidelines still give a paper deadline of 2026-08-09, which does not match the 2027 date list used here
+- Deadlines of the 2025 edition

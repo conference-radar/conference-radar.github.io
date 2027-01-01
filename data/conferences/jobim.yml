@@ -1,0 +1,73 @@
+id: jobim
+name: JOBIM
+full_name: Journées Ouvertes en Biologie, Informatique et Mathématiques
+type: conference
+tier: domestic
+areas: [data, ai, general]
+region: europe
+language: mixed
+frequency: annual
+organizer: French Society of Bioinformatics (SFBI) with the French Institute of Bioinformatics (IFB) and the CNRS research network GDR BIMMM
+organizer_country: [europe]
+proceedings: JOBIM proceedings (long papers) and book of abstracts on the conference website
+archival: false
+fee: 330 EUR permanent academic, 130 EUR student or postdoc, 600 EUR industry, 15 EUR online (2026, excl. tax; lower for SFBI members)
+typical:
+  deadline_months: [3]
+  conference_months: [6, 7]
+links:
+  website: https://jobim2027.sciencesconf.org/
+notes:
+- Annual meeting of the French bioinformatics community, held in a different French city each year (Toulouse 2024, Bordeaux 2025, Strasbourg 2026, Grenoble 2027)
+- Topics include sequence algorithms, machine learning and statistics for biology and health, databases and visualization, workflows and reproducibility
+- "Submission types in 2026: 2-page original work, already published work, long papers of 4 to 5 pages for the proceedings, platforms and services, posters and demos"
+- Long papers can be submitted jointly to Peer Community In (PCI) Genomics or PCI Mathematical and Computational Biology
+- Submissions, slides and posters had to be in English in 2026
+- Part of the talks can be followed online, but one author of each accepted contribution must attend in person (2026)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-07-08
+  end: 2025-07-11
+  location: Talence (Bordeaux), France
+  url: https://jobim2025.labri.fr/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-03-31
+    label: All contributions except mini-symposia
+  - kind: notification
+    date: 2025-05-15
+- year: 2026
+  start: 2026-06-30
+  end: 2026-07-03
+  location: Strasbourg, France
+  url: https://premc.org/jobim-2026/
+  status: confirmed
+  deadlines:
+  - kind: notification
+    date: 2026-04-30
+- year: 2027
+  start: 2027-07-06
+  end: 2027-07-09
+  location: Saint-Martin-d'Hères (Grenoble), France
+  url: https://jobim2027.sciencesconf.org/
+  status: confirmed
+  deadlines:
+  - kind: other
+    date: 2026-12-11
+    time: "23:59"
+    label: Mini-symposium proposals
+sources:
+- https://jobim2027.sciencesconf.org/
+- https://jobim2027.sciencesconf.org/page/call_for_proposal?lang=fr
+- https://jobim2027.sciencesconf.org/page/page_organisation?lang=fr
+- https://premc.org/jobim-2026/
+- https://premc.org/doc/JOBIM2026/Soumissions_JOBIM_FR.pdf.pdf
+- https://jobim2025.labri.fr/
+- https://jobim2024.sciencesconf.org/
+- https://portal.core.edu.au/conf-ranks/?search=JOBIM&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Talk and poster deadlines for 2027 are still marked as to be announced
+- The 2026 submission deadline is no longer shown on the conference site

@@ -1,0 +1,65 @@
+id: cosconf
+name: COS Conference
+full_name: Chinese Optical Society Conference
+name_local: 中国光学学会学术大会
+type: conference
+tier: domestic
+areas: [communications, general]
+region: china
+language: chinese
+frequency: annual
+organizer: Chinese Optical Society
+organizer_country: [china]
+proceedings: None (abstracts; selected papers recommended to society journals)
+archival: false
+typical:
+  deadline_months: [1, 7]
+  conference_months: [4, 6, 9]
+links:
+  website: https://conf.cncos.org.cn/site/cosconf2027
+notes:
+- General meeting of the Chinese Optical Society, covering optics and optical engineering in 30 topics in 2027
+- Relevant topics include fiber and integrated optics, optoelectronic devices and systems, holography and optical information processing, and quantum optics
+- Optics venue, at the edge of the EECS scope
+- Submissions are abstracts, accepted as talks or posters
+- Papers can be recommended to journals such as Acta Optica Sinica, Chinese Journal of Lasers and Chinese Optics Letters, which review them separately
+- The 2025 edition had about 2000 participants, 921 talks and 291 posters
+- "Held every two years from 2011 to 2025, then in 2026 and 2027; recent places: Changchun 2025, Shenzhen 2026, Hangzhou 2027"
+- The 2026 edition was held together with the China International Optoelectronic Exposition (CIOE)
+editions:
+- year: 2026
+  start: 2026-09-10
+  end: 2026-09-12
+  location: Shenzhen, China
+  url: https://meeting.cncos.org.cn/cosconf2026/index.htm
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-07-15
+  - kind: notification
+    date: 2026-07-22
+- year: 2027
+  start: 2027-04-17
+  end: 2027-04-19
+  location: Zhejiang University (Zijingang Campus), Hangzhou, China
+  url: https://conf.cncos.org.cn/site/cosconf2027
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2027-01-31
+  - kind: notification
+    date: 2027-03-10
+  - kind: other
+    date: 2027-02-28
+    label: Full papers for the special issue of Spectroscopy and Spectral Analysis
+sources:
+- https://conf.cncos.org.cn/site/cosconf2027
+- https://conf.cncos.org.cn/site/cosconf2027/submission
+- https://conf.cncos.org.cn/site/cosconf2027/topics
+- https://conf.cncos.org.cn/site/cosconf2027/travel
+- https://meeting.cncos.org.cn/cosconf2026/index.htm
+- https://www.cncos.org.cn/Content/view/id/1902.html
+last_verified: 2027-01-01
+unverified:
+- English name is a translation; the site is in Chinese
+- Fees for 2027 not checked

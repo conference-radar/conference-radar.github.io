@@ -1,0 +1,60 @@
+id: acee
+name: ACEE
+full_name: Asia Conference on Electronics Engineering
+type: conference
+tier: minor
+areas: [general, communications, systems]
+region: asia-pacific
+language: english
+frequency: irregular
+organizer: University of Electronic Science and Technology of China (UESTC), School of Integrated Circuit Science and Engineering (2027)
+organizer_country: [china]
+proceedings: ACEE conference proceedings (publisher not named for 2027; IEEE in 2024)
+archival: true
+fee: 550 USD author, 500 USD student author, early rate (2027)
+typical:
+  deadline_months: [2]
+  conference_months: [4, 7]
+links:
+  website: https://www.acee.net/
+notes:
+- Small conference on microelectronics, integrated circuits, optoelectronics, communication devices, embedded systems, sensing and electronic system security
+- Singapore 2023 (virtual) and 2024, Seoul 2025, Chengdu 2027; no 2026 edition is listed in the site history
+- The 2024 papers have IEEE DOIs; selected 2023 papers went to the journal IJEETC; the 2027 call promises ACEE 2027 proceedings without naming a publisher
+- Each paper is sent to 2 or 3 reviewers; full papers need at least 4 pages, and abstract-only talks are not published
+- More than 50 submissions in 2025, according to the site
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  start: 2027-07-09
+  end: 2027-07-11
+  location: UESTC Qingshuihe Campus, Chengdu, China
+  url: https://www.acee.net/
+  deadlines:
+  - kind: submission
+    date: 2027-02-15
+    label: Full papers and abstracts
+  - kind: notification
+    date: 2027-03-15
+  - kind: camera_ready
+    date: 2027-03-31
+- year: 2025
+  start: 2025-04-19
+  end: 2025-04-21
+  location: Seoul, South Korea
+  url: https://www.acee.net/2025.html
+sources:
+- https://www.acee.net/
+- https://www.acee.net/acee_cfp.pdf
+- https://www.acee.net/sub.html
+- https://www.acee.net/reg.html
+- https://www.acee.net/venue.html
+- https://www.acee.net/2025.html
+- https://www.acee.net/2024.html
+- https://www.acee.net/2023.html
+- https://api.crossref.org/works/10.1109/acee62618.2024.00007
+- https://portal.core.edu.au/conf-ranks/?search=ACEE&by=all&source=ICORE2026
+unverified:
+- The publisher and indexing of the 2027 proceedings are not stated on the site
+- Where the 2025 papers were published is not stated on the site
+last_verified: 2027-01-01

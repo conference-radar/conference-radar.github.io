@@ -1,0 +1,51 @@
+id: genai-hri
+name: GenAI-HRI
+full_name: Workshop on Generative Modeling Meets Human-Robot Interaction
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: irregular
+paused: Not among the RSS 2026 workshops and no 2026 edition on the workshop website (checked 2027-01-01)
+organizer: Researchers from MIT, NUS, Disney Research Zurich and NVIDIA; held as an RSS workshop
+organizer_country: [international]
+proceedings: None (non-archival; accepted papers are posted on the workshop website)
+archival: false
+typical:
+  deadline_months: [6]
+  conference_months: [6, 7]
+links:
+  website: https://sites.google.com/view/gai-hri
+notes:
+- Workshop on generative models (diffusion models, LLMs, VLMs) for human-robot interaction, co-located with Robotics Science and Systems (RSS)
+- Held at RSS 2024 (Delft, 2024-07-15) and RSS 2025 (Los Angeles)
+- Short papers of 3 to 4 pages excluding references in the RSS format, single-blind review through OpenReview
+- Accepted papers are presented as posters, selected ones also as spotlight talks
+- Small workshop, 10 accepted papers listed in 2025
+editions:
+- year: 2025
+  label: 2nd edition, at RSS 2025
+  start: 2025-06-25
+  end: 2025-06-25
+  location: Los Angeles, USA
+  url: https://sites.google.com/view/gai-hri
+  deadlines:
+  - kind: submission
+    date: 2025-06-02
+    tz: AoE
+    label: Short papers
+  - kind: notification
+    date: 2025-06-15
+    tz: AoE
+    label: Extended from 2025-06-12
+  - kind: camera_ready
+    date: 2025-06-23
+    tz: AoE
+    label: Extended from 2025-06-18
+sources:
+- https://sites.google.com/view/gai-hri
+- https://sites.google.com/view/gai-hri-2024
+- https://roboticsconference.org/2025/program/workshops/
+- https://roboticsconference.org/2026/program/workshops/
+last_verified: 2027-01-01

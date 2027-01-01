@@ -1,0 +1,55 @@
+id: ifac-aac
+name: IFAC AAC
+full_name: IFAC Symposium on Advances in Automotive Control
+type: conference
+tier: minor
+areas: [systems, ai]
+region: worldwide
+language: english
+frequency: irregular
+organizer: IFAC (International Federation of Automatic Control), Technical Committee 7.1 on Automotive Control
+organizer_country: [international]
+proceedings: IFAC-PapersOnLine (Elsevier ScienceDirect)
+archival: true
+indexing: [EI, Scopus, Web of Science, INSPEC]
+fee: 795 EUR regular, 500 EUR student (2025, normal registration)
+typical:
+  deadline_months: [12]
+  conference_months: [6]
+links:
+  website: https://aac2025.tue.nl/
+notes:
+- Held every three years, interlaced with the IFAC E-CoSM workshop and the IFAC World Congress
+- Topics include powertrain and energy management control, automated and connected vehicles, safety of AI-enabled systems, V2X communications and charging infrastructure
+- Contributed papers of 4 to 6 pages are published in the open access IFAC-PapersOnLine series
+- Discussion and industry papers of 2 to 4 pages appear in the symposium preprints only
+- Recent hosts are Munich, Tokyo, Kolmarden, Orleans, Columbus and Eindhoven
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2025
+  label: 11th AAC
+  start: 2025-06-16
+  end: 2025-06-18
+  location: Eindhoven, Netherlands
+  url: https://aac2025.tue.nl/
+  deadlines:
+  - kind: submission
+    date: 2024-12-08
+    label: Draft papers (extended from 2024-11-14)
+  - kind: notification
+    date: 2025-02-15
+  - kind: camera_ready
+    date: 2025-04-01
+  - kind: other
+    date: 2025-03-30
+    label: Early registration
+sources:
+- https://aac2025.tue.nl/
+- https://aac2025.tue.nl/?page_id=32
+- https://aac2025.tue.nl/?page_id=41
+- https://tc.ifac-control.org/7/1
+- https://portal.core.edu.au/conf-ranks/?search=Automotive+Control&by=all&source=ICORE2026
+- https://github.com/ccfddl/ccf-deadlines/blob/main/.readme_assets/ccf_recommended_2026.pdf
+unverified:
+- The 12th edition is not announced on the Technical Committee 7.1 page (checked 2027-01-01); the three-year cycle points to 2028
+last_verified: 2027-01-01

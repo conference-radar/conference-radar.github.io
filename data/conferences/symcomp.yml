@@ -1,0 +1,61 @@
+id: symcomp
+name: SYMCOMP
+full_name: "International Conference on Numerical and Symbolic Computation: Developments and Applications"
+type: conference
+tier: minor
+areas: [general, ai]
+region: europe
+language: english
+frequency: biennial
+organizer: ISEL / Polytechnic University of Lisbon and IDMEC / Instituto Superior Técnico, as an ECCOMAS Thematic Conference with APMTAC
+organizer_country: [europe]
+proceedings: ECCOMAS website (with ISBN)
+archival: true
+fee: EUR 500 regular, EUR 300 student, in person (2027, early)
+typical:
+  deadline_months: [2, 3]
+  conference_months: [3, 4]
+links:
+  website: https://symcomp2027.isel.pt/
+notes:
+- ECCOMAS thematic conference on numerical and symbolic computation and its applications; series started in 2013, 8th edition in 2027
+- Topics include computational methods, AI and data science, electrical and control engineering, computational mechanics and mathematical software
+- Full papers are optional; each gets a DOI through Zenodo, and the proceedings get an ISBN
+- Extended versions can go to special issues of Mathematics in Computer Science (Springer) and two MDPI journals
+- Online presentation is possible at a lower fee
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  start: 2027-03-16
+  end: 2027-03-18
+  location: Lisbon, Portugal (Instituto Superior Técnico)
+  url: https://symcomp2027.isel.pt/
+  status: confirmed
+  deadlines:
+  - kind: other
+    date: 2027-01-18
+    label: Mini-symposium proposals
+  - kind: abstract
+    date: 2027-02-08
+  - kind: submission
+    date: 2027-03-01
+    label: Full papers (optional) and author registration
+- year: 2025
+  start: 2025-04-10
+  end: 2025-04-11
+  location: Lisbon, Portugal
+  url: https://symcomp2025.isel.pt/
+  status: confirmed
+sources:
+- https://symcomp2027.isel.pt/
+- https://symcomp2027.isel.pt/important-dates/
+- https://symcomp2027.isel.pt/objectives/
+- https://symcomp2027.isel.pt/instructions-to-authors/
+- https://symcomp2027.isel.pt/special-issues/
+- https://symcomp2027.isel.pt/registration/
+- https://symcomp2027.isel.pt/support/
+- https://symcomp2025.isel.pt/
+- https://portal.core.edu.au/conf-ranks/?search=SYMCOMP&by=all&source=ICORE2026
+unverified:
+- "The dates page lists the abstract deadline twice, 2027-02-08 and 2027-02-10; the earlier one is used here"
+last_verified: 2027-01-01

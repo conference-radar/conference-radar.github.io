@@ -1,0 +1,62 @@
+id: cri-cm
+name: CRI (Cameroon)
+full_name: Conference on Research in Computer Science (Conférence de Recherche en Informatique)
+type: conference
+tier: minor
+areas: [general, ai, security, software]
+region: africa
+language: english
+frequency: biennial
+organizer: University of Yaounde I, under the African Society in Digital Sciences (ASDS)
+organizer_country: [other]
+proceedings: Springer CCIS
+archival: true
+acceptance_rate: 22% (2023, 16/72)
+typical:
+  deadline_months: [7, 8]
+  conference_months: [12]
+links:
+  website: http://cri-info.cm/
+notes:
+- General computer science conference in Yaounde, Cameroon, held every odd year, in December since 2019 (late November in 2017)
+- Hybrid since at least 2023; papers can be presented in person or online
+- Anonymous submissions in English, long papers up to 10 pages and short papers up to 6 pages
+- Topics include AI, NLP for African languages, security and cryptography, steganography, databases, networks and software engineering
+- CRI 2023 is in Springer CCIS volume 2085; the 2025 call also names CCIS
+- Extended versions of the best papers go to the ARIMA journal after another review
+- The 2025 edition had two workshops the day before, TALAI (African languages) and AIME (marine ecology)
+- Not the same event as CARI, which is also run under the ASDS, or CNRIA in Senegal
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 7th edition
+  start: 2025-12-16
+  end: 2025-12-17
+  location: Yaounde, Cameroon (hybrid)
+  url: http://cri-info.cm/?page_id=370
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2025-06-30
+  - kind: submission
+    date: 2025-08-18
+    label: Papers (extended)
+  - kind: notification
+    date: 2025-11-03
+  - kind: camera_ready
+    date: 2025-11-24
+sources:
+- http://cri-info.cm/
+- http://cri-info.cm/?page_id=370
+- http://cri-info.cm/?page_id=433
+- http://cri-info.cm/?page_id=270
+- http://cri-info.cm/?p=83
+- http://cri-info.cm/?p=145
+- http://cri-info.cm/?p=235
+- https://link.springer.com/book/10.1007/978-3-031-63110-8
+- https://portal.core.edu.au/conf-ranks/?search=CRI&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The Springer volume of CRI 2025 was not found yet
+- The 2027 edition is not announced yet
+- The https address of the site has a certificate problem; the http address works

@@ -1,0 +1,66 @@
+id: lowi
+name: LoWi (ICRA)
+full_name: Workshop on Long-term Deployments in the Wild
+type: workshop
+tier: minor
+areas: [ai, vision]
+region: worldwide
+language: english
+frequency: annual
+organizer: Workshop organizers (led from ENSTA, Institut Polytechnique de Paris), co-located with IEEE ICRA
+organizer_country: [europe]
+proceedings: None (accepted papers posted on the workshop website)
+archival: false
+typical:
+  deadline_months: [3, 4]
+  conference_months: [5, 6]
+links:
+  website: https://mobile-robotics-hub.github.io/workshop2027/
+notes:
+- Perception, learning and navigation for robots that operate for long periods in complex outdoor and changing environments
+- Held with ICRA since 2026; the first edition had 23 papers and more than 100 attendees
+- The 2027 edition is held together with the Spatio-Temporal Intelligence workshop, in a debate format
+- "Accepted in 2027: position papers and extended abstracts (1 to 2 pages) and full papers (4 to 8 pages) in the ICRA template, submitted through CMT"
+- Double-blind review in 2026
+- Non-archival, so papers can be submitted elsewhere later
+- Selected full papers of 2026 were invited to a special issue of the IEEE Transactions on Field Robotics
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st LoWi
+  start: 2026-06-01
+  end: 2026-06-01
+  location: Vienna, Austria (with ICRA 2026)
+  url: https://mobile-robotics-hub.github.io/workshop2026/
+  deadlines:
+  - kind: submission
+    date: 2026-04-17
+    time: "23:59"
+    tz: AoE
+    label: Papers (extended from 2026-03-20)
+  - kind: notification
+    date: 2026-05-01
+    label: Notification (moved from 2026-04-22)
+- year: 2027
+  label: 2nd LoWi
+  start: 2027-05-24
+  end: 2027-05-28
+  location: Seoul, South Korea (with ICRA 2027)
+  url: https://mobile-robotics-hub.github.io/workshop2027/
+  status: tentative
+  deadlines:
+  - kind: submission
+    date: 2027-03-31
+    time: "23:59"
+    tz: AoE
+    label: Papers
+  - kind: notification
+    date: 2027-04-24
+sources:
+- https://mobile-robotics-hub.github.io/workshop2027/
+- https://mobile-robotics-hub.github.io/workshop2026/
+- https://2027.ieee-icra.org/
+- https://portal.core.edu.au/conf-ranks/?search=LoWi&by=all&source=ICORE2026
+unverified:
+- The workshop is one full day, 2027-05-24 or 2027-05-28 (not fixed yet); the dates shown are those of ICRA 2027
+last_verified: 2027-01-01

@@ -1,0 +1,63 @@
+id: informs-ios
+name: IOS (INFORMS)
+full_name: INFORMS Optimization Society Conference
+type: conference
+tier: minor
+areas: [general, ai, data]
+region: north-america
+language: english
+frequency: biennial
+organizer: INFORMS Optimization Society
+organizer_country: [usa]
+proceedings: IOS Refereed Proceedings (optional; open access with DOIs on Zenodo in 2026)
+archival: true
+typical:
+  deadline_months: [11]
+  conference_months: [3]
+links:
+  website: https://connect.informs.org/optimizationsociety/conferences
+notes:
+- Flagship meeting of the INFORMS Optimization Society, held in March of even years in the USA, plus a virtual edition in 2021
+- Operations research venue, at the edge of the EECS scope
+- Tracks include computational, discrete, global, conic, network and nonlinear optimization, optimization in data science and optimization under uncertainty
+- Talks are chosen from abstracts of at most 200 words, in invited or contributed sessions; one talk per attendee
+- Optional refereed proceedings since 2024; most talks have an abstract only and are not published as papers
+- The 2026 refereed papers were anonymized extended abstracts of at most 14 pages plus references, submitted on OpenReview
+- Accepted papers that are journal-ready may go to an expedited review at the INFORMS Journal on Optimization
+- "Recent editions: Clemson University 2022, Rice University 2024, Georgia Tech 2026"
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-03-20
+  end: 2026-03-22
+  location: Atlanta, Georgia, USA
+  url: https://ios2026.isye.gatech.edu/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2025-11-15
+    label: Talks
+  - kind: submission
+    date: 2025-11-30
+    label: Optional refereed papers (extended from 2025-11-15)
+  - kind: notification
+    date: 2025-12-15
+    label: Talks
+  - kind: notification
+    date: 2026-02-15
+    label: Refereed papers
+  - kind: other
+    date: 2025-12-31
+    label: Early registration ends
+sources:
+- https://ios2026.isye.gatech.edu/
+- https://ios2026.isye.gatech.edu/refereed-proceedings
+- https://ios2026.isye.gatech.edu/abstract-submission
+- https://zenodo.org/communities/ios2026/records
+- https://ios2024.rice.edu/
+- https://ios2024.rice.edu/refereed-papers/
+- https://connect.informs.org/optimizationsociety/conferences
+- https://portal.core.edu.au/conf-ranks/?search=Optimization&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The next edition (2028) is not announced yet

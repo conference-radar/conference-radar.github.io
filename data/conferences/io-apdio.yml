@@ -1,0 +1,66 @@
+id: io-apdio
+name: IO (APDIO)
+full_name: Congresso da Associação Portuguesa de Investigação Operacional
+type: conference
+tier: domestic
+areas: [general, ai, data]
+region: europe
+language: mixed
+frequency: irregular
+organizer: Associação Portuguesa de Investigação Operacional (APDIO)
+organizer_country: [europe]
+proceedings: Book of abstracts (2025); the 2024 edition also published refereed papers in Springer PROMS
+archival: false
+fee: "Early 350 EUR member, 480 EUR non-member; students 235 EUR member, 285 EUR non-member (2027)"
+typical:
+  deadline_months: [2]
+  conference_months: [3, 9]
+links:
+  website: https://www.apdio.pt/
+notes:
+- National congress of the Portuguese operational research society; 2027 is the 25th
+- Operations research venue, at the edge of the EECS scope
+- The 2027 theme is operational research in real time, deciding at the speed of data
+- Abstracts of at most 200 words in Portuguese or English, without references or formulas
+- The 2027 call asks for abstracts only; the 2024 edition also took full papers in English, reviewed by the program committee, for Springer Proceedings in Mathematics and Statistics
+- EstudIO is a competition for bachelor and master students with an extended abstract of at most two pages
+- "No fixed interval: recent editions were in 2018, 2019, 2021, 2022, 2024, 2025 and 2027"
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 24th edition
+  start: 2025-09-07
+  end: 2025-09-09
+  location: Amarante, Portugal
+  url: https://apdio-conferences.deec.uc.pt/apdio2025/home.html
+  status: confirmed
+- year: 2027
+  label: 25th edition
+  start: 2027-03-21
+  end: 2027-03-23
+  location: Leiria, Portugal
+  url: https://www.apdio.pt/io2027/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2027-02-01
+  - kind: submission
+    date: 2027-01-25
+    label: EstudIO student competition (extended abstracts)
+  - kind: notification
+    date: 2027-02-13
+  - kind: other
+    date: 2027-02-21
+    label: Early registration ends
+sources:
+- https://www.apdio.pt/io2027/
+- https://www.apdio.pt/io2027/datas/
+- https://www.apdio.pt/io2027/submissoes-de-resumos/
+- https://www.apdio.pt/io2027/submissoes-ao-estudio/
+- https://www.apdio.pt/io2027/registo/
+- https://apdio-conferences.deec.uc.pt/apdio2025/home.html
+- https://www.apdio.pt/
+- https://apdio-conferences.deec.uc.pt/apdio2024/apdio.pt/web/io2024/submissoes-de-artigos.html
+- https://apdio-conferences.deec.uc.pt/apdio2025/indico-fccn/index.html
+- https://portal.core.edu.au/conf-ranks/?search=Operational+Research&by=all&source=ICORE2026
+last_verified: 2027-01-01

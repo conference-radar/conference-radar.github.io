@@ -1,0 +1,80 @@
+id: cmbe
+name: CMBE
+full_name: International Conference on Computational and Mathematical Biomedical Engineering
+type: conference
+tier: minor
+areas: [general, ai]
+region: worldwide
+language: english
+frequency: irregular
+organizer: CMBE conference series (chairs and editors from Swansea University), with a host university each time
+organizer_country: [europe]
+proceedings: CMBE Proceedings (own series, ISSN 2227-3085 print and 2227-9385 online)
+archival: true
+rank:
+  core: Unranked
+fee: "2027 early registration: 650 EUR (standard), 450 EUR (student), 200 EUR per additional abstract"
+typical:
+  deadline_months: [2]
+  conference_months: [6]
+links:
+  website: https://compbiomed.net/
+notes:
+- Conference series on computational biomedical engineering, started at Swansea University in 2009; 10th edition in 2027
+- Topics include cardiovascular mechanics, medical imaging, AI and digital twins, multiscale modelling and high-performance computing
+- Submissions are extended abstracts of 2 to 4 pages with single-blind peer review, sent through Microsoft CMT
+- Accepted papers go into the CMBE Proceedings, free to download from the conference site
+- Authors are invited to submit full papers to a special issue of the International Journal for Numerical Methods in Biomedical Engineering (Wiley)
+- One paper per registered presenter unless an extra fee is paid
+- Held every two to three years until 2026 (Milan 2022, Arlington 2024, Kobe 2026), then one year later in Groningen (2027)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 9th edition
+  start: 2026-06-22
+  end: 2026-06-24
+  location: Kobe, Japan
+  url: https://compbiomed.net/CMBE/cmbe2026/
+  deadlines:
+  - kind: submission
+    date: 2026-02-28
+    label: Extended abstracts (extended from 2026-02-16)
+  - kind: notification
+    date: 2026-03-16
+  - kind: camera_ready
+    date: 2026-03-30
+- year: 2027
+  label: 10th edition
+  start: 2027-06-21
+  end: 2027-06-23
+  location: Groningen, Netherlands (University of Groningen)
+  url: https://compbiomed.net/CMBE/cmbe2027/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-02-11
+    time: "23:59"
+    tz: UTC
+    label: Extended abstracts
+  - kind: notification
+    date: 2027-03-18
+  - kind: camera_ready
+    date: 2027-03-30
+    time: "23:59"
+    tz: UTC+1
+  - kind: other
+    date: 2027-04-15
+    time: "23:59"
+    tz: UTC+1
+    label: Early registration (required for authors)
+sources:
+- https://compbiomed.net/CMBE/cmbe2027/
+- https://compbiomed.net/CMBE/cmbe2026/
+- https://compbiomed.net/about/
+- https://compbiomed.net/cmbe-proceedings/
+- https://compbiomed.net/abstract-submission/
+- https://compbiomed.net/abstract-submission/registration-policy/
+- https://portal.core.edu.au/conf-ranks/?search=CMBE&by=all&source=ICORE2026
+unverified:
+- "The 2027 page gives two time zones for the abstract deadline: 23:59 Pacific Time in the banner and 23:59 UK time in the dates table (used here)"
+last_verified: 2027-01-01

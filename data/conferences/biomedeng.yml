@@ -1,0 +1,81 @@
+id: biomedeng
+name: BioMedEng
+full_name: BioMedEng Conference (annual conference of The BioMedEng Association)
+type: conference
+tier: minor
+areas: [ai, general]
+region: europe
+language: english
+frequency: annual
+organizer: The BioMedEng Association (UK registered charity) with a different host university each year
+organizer_country: [europe]
+proceedings: None (abstract booklet only)
+archival: false
+fee: 325 GBP non-member, 250 GBP member (2026, early bird)
+typical:
+  deadline_months: [5]
+  conference_months: [9]
+links:
+  website: https://www.biomedeng.org/conference/
+notes:
+- Annual conference of the UK association of biomedical engineers, described by the organizers as the largest gathering of its kind in the UK; 500 people or more
+- Held each September at a new host university in the UK (Glasgow 2025, Liverpool 2026, Leicester 2027, Imperial College London planned for 2028)
+- Topics include AI and machine learning in healthcare, biomedical imaging and signal processing, wearables, digital twins, robotics, biomaterials and biomechanics
+- Abstract submission only, for oral or poster presentation; the 2026 abstracts came out as an abstract booklet on the conference site
+- A Frontiers journal special issue on orthopaedic engineering was tied to the 2026 edition
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: BioMedEng26
+  start: 2026-09-03
+  end: 2026-09-04
+  location: University of Liverpool, Liverpool, UK
+  url: https://www.biomedeng.org/conference/biomedeng26/
+  deadlines:
+  - kind: submission
+    date: 2026-05-14
+    time: "23:59"
+    tz: UTC+1
+    label: Abstracts (extended from 2026-05-01)
+  - kind: notification
+    date: 2026-07-01
+  - kind: submission
+    date: 2026-07-20
+    time: "23:59"
+    tz: UTC+1
+    label: Late-breaking abstracts
+- year: 2027
+  label: BioMedEng27
+  start: 2027-09-02
+  end: 2027-09-03
+  location: University of Leicester, Leicester, UK
+  url: https://www.biomedeng.org/conference/biomedeng27/
+  deadlines:
+  - kind: submission
+    date: 2027-05-03
+    label: Abstracts
+  - kind: notification
+    date: 2027-07-01
+  - kind: other
+    date: 2027-08-02
+    label: Early bird registration
+  - kind: other
+    date: 2027-08-20
+    label: Registration for presenters
+sources:
+- https://www.biomedeng.org/conference/
+- https://www.biomedeng.org/about/
+- https://www.biomedeng.org/conference/biomedeng27/
+- https://www.biomedeng.org/conference/biomedeng27/keydates/
+- https://www.biomedeng.org/conference/biomedeng28/
+- https://www.biomedeng.org/conference/biomedeng26/
+- https://www.biomedeng.org/conference/biomedeng26/keydates/
+- https://www.biomedeng.org/conference/biomedeng26/abstractsubmission/
+- https://www.biomedeng.org/conference/biomedeng26/programme/
+- https://www.biomedeng.org/conference/biomedeng26/registration/
+- https://www.biomedeng.org/conference/biomedeng26/orthopaediceng/
+- https://www.biomedeng.org/conference/biomedeng25/
+- https://portal.core.edu.au/conf-ranks/?search=BioMedEng&by=all&source=ICORE2026
+unverified:
+- 2027 deadline time and time zone, and 2027 fees, not stated yet
+last_verified: 2027-01-01

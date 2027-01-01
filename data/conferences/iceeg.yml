@@ -1,0 +1,63 @@
+id: iceeg
+name: ICEEG
+full_name: International Conference on E-Commerce, E-Business and E-Government
+type: conference
+tier: minor
+areas: [data, general]
+region: worldwide
+language: english
+frequency: annual
+organizer: Host university (University of Western Australia in 2026 and 2027)
+organizer_country: [australia, international]
+proceedings: ACM DL
+archival: true
+indexing: [EI, Scopus]
+fee: 550 USD early, 580 USD standard (2027, regular author; 500 and 530 USD for students)
+typical:
+  deadline_months: [6]
+  conference_months: [11]
+links:
+  website: https://www.iceeg.org/
+notes:
+- E-commerce, e-business and e-government systems (AI in online retail, blockchain, digital transformation, cybersecurity and data privacy)
+- Proceedings in the ACM Digital Library through 2024; the 2026 volume is announced as an ACM volume and still to appear there
+- Double-blind review; papers of at least 8 pages, abstracts for presentation only are not published
+- Held in Hong Kong 2018, Lyon 2019, online 2020 to 2022, Plymouth 2023, online 2024 (planned for Ajman) and Perth 2026
+- No 2025 edition in the official history; it had been announced for Plymouth in June 2025
+- Selected papers can go to the Journal of Advances in Information Technology after another review
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 9th ICEEG
+  start: 2026-11-16
+  end: 2026-11-18
+  location: University of Western Australia, Perth, Australia
+  url: https://www.iceeg.org/iceeg2026.html
+- year: 2027
+  label: 10th ICEEG
+  start: 2027-11-15
+  end: 2027-11-17
+  location: University of Western Australia, Perth, Australia
+  url: https://www.iceeg.org/
+  deadlines:
+  - kind: submission
+    date: 2027-06-20
+  - kind: notification
+    date: 2027-07-20
+  - kind: other
+    date: 2027-08-05
+    label: Registration deadline
+sources:
+- https://www.iceeg.org/
+- https://www.iceeg.org/cfp.html
+- https://www.iceeg.org/reg.html
+- https://www.iceeg.org/news.html
+- https://www.iceeg.org/iceeg2026.html
+- https://www.iceeg.org/iceeg2024.html
+- https://www.iceeg.org/iceeg2023.html
+- https://portal.core.edu.au/conf-ranks/?search=ICEEG&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2027 page only says papers go into the conference proceedings; ACM is assumed from the past editions
+- CCF 2026 list not checked directly on ccf.org.cn
+- 2026 submission deadline is no longer on the site

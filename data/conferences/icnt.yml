@@ -1,0 +1,70 @@
+id: icnt
+name: ICNT
+full_name: International Conference on Network Technology
+type: workshop
+tier: minor
+areas: [networking, communications]
+region: worldwide
+language: english
+frequency: annual
+paused: No ICNT 2027 on the ICNT site, and the site of its host conference ICSIE 2027 (2027-01-15 to 17) does not mention it (checked 2027-01-01)
+organizer: The British University in Egypt (sponsor), University of Hyogo and University of Derby (2026)
+organizer_country: [other, japan, europe]
+proceedings: ACM DL (ICPS), as a special chapter of the conference proceedings
+archival: true
+fee: 350 USD regular author, 320 USD student (2026, early bird by 2025-11-15), plus the ACM open access charge where it applies
+typical:
+  deadline_months: [11]
+  conference_months: [1, 11, 12]
+links:
+  website: https://www.icnt.org/
+notes:
+- Internetworking, wireless and reconfigurable networks, high-speed networks and intelligent systems
+- Runs as a workshop of ICSIE (International Conference on Software and Information Engineering)
+- Held in Cairo (2018, 2019), online (2020 to 2022), Sharm El-Sheikh (2023), Derby (2024) and Kobe (2026)
+- No edition dated 2025 (ICNT 2024 in December 2024, ICNT 2026 in January 2026)
+- Papers of at least 8 pages in one column or 4 pages in two columns; abstract-only presentation is possible without publication
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 7th ICNT
+  start: 2024-12-02
+  end: 2024-12-04
+  location: Derby, UK
+  url: https://www.icnt.org/2024.html
+  status: confirmed
+- year: 2026
+  label: 8th ICNT
+  start: 2026-01-16
+  end: 2026-01-18
+  location: University of Hyogo, Kobe, Japan (with ICSIE 2026)
+  url: https://www.icnt.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-11-30
+  - kind: notification
+    date: 2025-12-15
+  - kind: other
+    date: 2025-12-20
+    label: Registration
+sources:
+- https://www.icnt.org/
+- https://www.icnt.org/cfp.html
+- https://www.icnt.org/sub.html
+- https://www.icnt.org/reg.html
+- https://www.icnt.org/venue.html
+- https://www.icnt.org/news.html
+- https://www.icnt.org/2018.html
+- https://www.icnt.org/2019.html
+- https://www.icnt.org/2020.html
+- https://www.icnt.org/2021.html
+- https://www.icnt.org/2022.html
+- https://www.icnt.org/2023.html
+- https://www.icnt.org/2024.html
+- https://www.icsie.org/
+- https://portal.core.edu.au/conf-ranks/?search=ICNT&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- ACM ICPS is named on the registration page; the published 2026 proceedings were not checked in the ACM Digital Library
+- Time zone of the deadlines not stated

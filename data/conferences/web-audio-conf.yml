@@ -1,0 +1,67 @@
+id: web-audio-conf
+name: WAC (Web Audio)
+full_name: Web Audio Conference
+type: conference
+tier: minor
+areas: [general, software]
+region: europe
+language: english
+frequency: irregular
+organizer: Rotating hosts (IRCAM and Mozilla in 2025)
+organizer_country: [international]
+proceedings: WAC proceedings (open access, ISSN 2663-5844, Zenodo)
+archival: true
+fee: 350 EUR early, 150 EUR students and independent artists or researchers (2025)
+typical:
+  deadline_months: [6]
+  conference_months: [11]
+links:
+  website: https://webaudioconf.com/
+notes:
+- Research, development, design and standards for web audio technologies such as the Web Audio API, WebRTC, WebSockets and JavaScript
+- Mixes academic papers with practitioner talks, demos, performances and workshops
+- Long papers of 6 to 10 pages, short papers of 2 to 4 pages (posters), or extended abstracts of 1 to 2 pages for the other tracks
+- Single-blind review; open access under Creative Commons
+- Held in 2015 (Paris), 2016 (Atlanta), 2017 (London), 2018 (Berlin), 2019 (Trondheim), 2021 (online, Barcelona), 2022 (Cannes), 2024 (Purdue University, USA) and 2025 (Paris)
+- The 2025 site says the next edition is in Brazil in 2027
+- Travel was not required to publish and present in 2025
+- Not the WAC workshop on attacks in cryptography nor the Web-as-Corpus workshop (WaC)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 9th edition
+  start: 2025-11-19
+  end: 2025-11-21
+  location: IRCAM, Paris, France
+  url: https://wac-2025.ircam.fr/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2025-06-13
+    tz: AoE
+    label: Short and long papers
+  - kind: submission
+    date: 2025-06-25
+    tz: AoE
+    label: (extended from 2025-06-13)
+  - kind: notification
+    date: 2025-07-25
+    label: Practitioner talks, demos, performances and workshops
+  - kind: notification
+    date: 2025-07-28
+    label: Short and long papers
+  - kind: camera_ready
+    date: 2025-09-30
+    tz: AoE
+sources:
+- https://wac-2025.ircam.fr/
+- https://wac-2025.ircam.fr/important-dates.html
+- https://wac-2025.ircam.fr/call-for-contributions.html
+- https://wac-2025.ircam.fr/registrations-instructions.html
+- https://webaudioconf.com/
+- https://webaudioconf.com/proceedings
+- https://webaudioconf.com/past
+- https://portal.core.edu.au/conf-ranks/?search=WAC&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Dates, city and call of the 2027 edition in Brazil are not announced on the pages checked

@@ -1,0 +1,73 @@
+id: asita
+name: ASITA
+full_name: Italian Conference on Geomatics and Geospatial Technologies
+name_local: Conferenza Italiana di Geomatica e Tecnologie Geospaziali
+type: conference
+tier: domestic
+areas: [vision, data, ai]
+region: europe
+language: mixed
+frequency: annual
+organizer: Federazione ASITA (Italian societies AIC, AIT, AM/FM/GIS Italia and SIFET)
+organizer_country: [europe]
+proceedings: Springer CCIS (English papers); Atti ASITA (Italian papers, ISBN)
+archival: true
+indexing: [Scopus]
+fee: 350 EUR regular author, 300 EUR society member, 150 EUR student; free for people without a paper (2026)
+typical:
+  deadline_months: [6, 9]
+  conference_months: [11, 12]
+links:
+  website: https://www.asita.it/en/home-english/
+notes:
+- National Italian conference on geomatics, run by the federation of the cartography, remote sensing, GIS and photogrammetry societies
+- Covers GeoAI, remote sensing, photogrammetry, satellite navigation, spatial data infrastructure, GIS and building information modeling
+- "Two steps: an abstract in Italian or English first, then a full paper after acceptance"
+- English papers (12 to 15 pages) go through single-blind review for Springer CCIS; Italian papers (2 to 8 pages) and papers not accepted for Springer go to the Atti ASITA volume
+- "Some editions are online only as ASITA Academy (2021, 2023, 2025); on-site editions were in Genoa 2022, Padua 2024 and Bologna 2026"
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: ASITA Academy 2025 (virtual)
+  start: 2025-12-16
+  end: 2025-12-17
+  location: Online
+  url: https://www.asita.it/asita-academy-2025-virtual-conference/
+- year: 2026
+  start: 2026-11-17
+  end: 2026-11-20
+  location: Palazzo D'Accursio, Bologna, Italy
+  url: https://sciforum.net/event/ASITA2026
+  deadlines:
+  - kind: abstract
+    date: 2026-06-29
+    label: (extended from 2026-05-31)
+  - kind: notification
+    date: 2026-06-29
+    label: Abstracts
+  - kind: submission
+    date: 2026-09-30
+    label: Springer full papers (English)
+  - kind: submission
+    date: 2026-10-15
+    label: Atti ASITA papers (Italian)
+  - kind: notification
+    date: 2026-11-10
+    label: Springer papers
+  - kind: camera_ready
+    date: 2026-11-30
+    label: Springer papers
+sources:
+- https://www.asita.it/en/home-english/
+- https://www.asita.it/en/asita2026-conference/
+- https://sciforum.net/event/ASITA2026
+- https://sciforum.net/event/ASITA2026/instructions-for-authors
+- https://sciforum.net/event/ASITA2026/registration
+- https://www.asita.it/asita-academy-2025-virtual-conference/
+- https://www.asita.it/en/the-federation/
+- https://www.asita.it/en/the-federation/publications/
+- https://portal.core.edu.au/conf-ranks/?search=ASITA&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- "The official pages disagree on two 2026 dates: abstracts 2026-06-15 on asita.it but extended to 2026-06-29 on the conference site, and Springer papers 2026-09-15 in one list but 2026-09-30 elsewhere"
+- No 2027 edition announced yet

@@ -1,0 +1,50 @@
+id: vph
+name: VPH
+full_name: International Conference on the Virtual Physiological Human
+type: conference
+tier: minor
+areas: [general, ai]
+region: europe
+language: english
+frequency: biennial
+organizer: VPH Society (Society for In Silico Medicine), with a host university for each edition
+organizer_country: [europe]
+proceedings: Conference abstract book (online)
+archival: false
+fee: "2026 late registration without networking events: 700 EUR (non-member), 410 EUR (non-member student)"
+typical:
+  conference_months: [8, 9]
+links:
+  website: https://vph-society.org/what-we-do/vph-conference/
+notes:
+- Main conference of the in silico medicine community, on computer models, simulation, AI and digital twins of the human body; 9th edition in 2026
+- Topics include knowledge-driven and data-driven models, clinical decision support, verification and validation of digital twins, trusted AI, imaging, neuroinformatics and brain-computer interfaces
+- One-page abstracts only (about 500 words), presented as talks or posters; the abstract book is published on the conference site
+- "Held every two years in Europe: Porto 2022, Stuttgart 2024, Milan 2026, Delft 2028"
+- About 650 participants in 2026 and 400 in 2024
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 9th edition
+  start: 2026-09-01
+  end: 2026-09-04
+  location: Politecnico di Milano, Milan, Italy
+  url: https://vph-conference.org/
+  status: confirmed
+- year: 2028
+  start: 2028-08-28
+  end: 2028-08-30
+  location: Delft University of Technology, Delft, Netherlands
+  url: https://vph-society.org/what-we-do/vph-conference/
+  status: confirmed
+sources:
+- https://vph-society.org/what-we-do/vph-conference/
+- https://vph-society.org/in-silico-medicine/
+- https://vph-conference.org/
+- https://vph-conference.org/abstract-submission/
+- https://vph-conference.org/registration/
+- https://portal.core.edu.au/conf-ranks/?search=VPH&by=all&source=ICORE2026
+unverified:
+- The 2026 pages give two abstract deadlines (2026-03-09 on the home page and 2026-06-28 on the submission page), so none is listed
+- Abstract deadline for 2028 (not announced as of 2027-01-01)
+last_verified: 2027-01-01

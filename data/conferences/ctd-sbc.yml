@@ -1,0 +1,80 @@
+id: ctd-sbc
+name: CTD (SBC)
+full_name: SBC Thesis and Dissertation Contest (CSBC)
+name_local: Concurso de Teses e Dissertações da SBC
+type: workshop
+tier: domestic
+areas: [general]
+region: latin-america
+language: mixed
+frequency: annual
+organizer: SBC (Sociedade Brasileira de Computação), held within CSBC
+organizer_country: [other]
+proceedings: SBC OpenLib (SOL), Anais do CTD
+archival: true
+acceptance_rate: 13.6% PhD (6/44) and 18.5% master's (10/54) (2026)
+typical:
+  deadline_months: [3]
+  conference_months: [7, 8]
+links:
+  website: https://csbc.sbc.org.br/2027/eventos/ctd/
+notes:
+- Contest of the Brazilian Computer Society (SBC) for the best PhD theses and master's dissertations in computing; 40th edition in 2027
+- A base event of CSBC, the annual congress of SBC
+- The 2027 edition takes works in computing from Brazil defended and approved between 2026-01-01 and 2026-12-31
+- Prior registration in JEMS is mandatory (4 to 29 January in 2027), before the full submission
+- Summary paper of up to 10 pages in the SBC template, in Portuguese or English, sent with a list of products, the full work and proof of defense
+- Up to 6 theses and 10 dissertations are selected; authors must present in person to compete for the awards, which go to the top three of each category
+- Selected papers appear in the CTD proceedings in SBC OpenLib (SOL) with DOIs
+- Not the same as the area contests CTDBD, CTDR, CTDSeg, CTDIAC and CTD-IE
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 39th edition
+  start: 2026-07-22
+  end: 2026-07-22
+  location: Gramado, Brazil (with CSBC 2026)
+  url: https://csbc.sbc.org.br/2026/index.php/ctd
+  deadlines:
+  - kind: other
+    date: 2026-01-31
+    label: Mandatory prior registration
+  - kind: submission
+    date: 2026-03-09
+    label: Full submission (marked as a new date)
+  - kind: notification
+    date: 2026-05-04
+  - kind: camera_ready
+    date: 2026-05-18
+- year: 2027
+  label: 40th edition
+  start: 2027-08-04
+  end: 2027-08-04
+  location: Manaus, Brazil (Centro de Convenções do Amazonas Vasco Vasques, with CSBC 2027)
+  url: https://csbc.sbc.org.br/2027/eventos/ctd/
+  status: tentative
+  deadlines:
+  - kind: other
+    date: 2027-01-29
+    tz: UTC-4
+    label: Mandatory prior registration (opens 2027-01-04)
+  - kind: submission
+    date: 2027-03-05
+    tz: UTC-4
+    label: Full submission
+  - kind: notification
+    date: 2027-05-10
+  - kind: camera_ready
+    date: 2027-05-24
+    tz: UTC-4
+sources:
+- https://csbc.sbc.org.br/2026/index.php/ctd
+- https://csbc.sbc.org.br/2027/eventos/ctd/
+- https://csbc.sbc.org.br/2027/
+- https://sol.sbc.org.br/index.php/ctd/issue/view/1699
+- https://sol.sbc.org.br/index.php/ctd/issue/archive
+- https://portal.core.edu.au/conf-ranks/?search=CTD&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The day of the 2027 oral presentations (2027-08-04) is marked as planned on the contest page; CSBC 2027 runs from 2027-08-01 to 2027-08-05
+- The English name is a translation

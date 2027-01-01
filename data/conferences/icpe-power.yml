@@ -1,0 +1,65 @@
+id: icpe-power
+name: ICPE (Power Engineering)
+full_name: International Conference on Power Engineering
+type: conference
+tier: minor
+areas: [communications, general]
+region: china
+language: english
+frequency: annual
+organizer: Host university changes each year (Harbin University of Science and Technology in 2027, Northwestern Polytechnical University in 2025), with the Science and Engineering Institute (SCIEI)
+organizer_country: [china]
+proceedings: IEEE Xplore
+archival: true
+indexing: [EI, Scopus]
+fee: 550 USD regular, 500 USD student (2027, full paper, early)
+typical:
+  deadline_months: [7]
+  conference_months: [12]
+links:
+  website: https://www.icpe.net/
+notes:
+- Annual power engineering conference in China since 2020, hosted by a different university most years
+- Covers power and energy systems, power system planning, operation and control, electrical machines, power electronics, energy storage, power quality and power system security
+- Proceedings are in IEEE Xplore for 2023 to 2025; the 2020 to 2022 papers appeared in the journal Energy Reports
+- "Places: Macau (2023), Shanghai (2024), Xi'an (2025), Jilin (2026), Harbin (2027)"
+- Nearly 120 delegates in 2024, held in hybrid form
+- Double-blind review; an abstract-only track allows a talk without publication
+- Different from ICPE (ACM/SPEC performance engineering) and ICPE (ECCE Asia, power electronics)
+- Not listed in ICORE2026 (the ICPE there is the ACM/SPEC conference)
+editions:
+- year: 2025
+  label: 6th edition
+  start: 2025-12-05
+  end: 2025-12-07
+  location: Xi'an, China
+  url: https://www.icpe.net/2025xian.html
+- year: 2027
+  label: 8th edition
+  start: 2027-12-17
+  end: 2027-12-19
+  location: Harbin, China
+  url: https://www.icpe.net/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-07-30
+    label: Abstract and full paper
+  - kind: notification
+    date: 2027-08-30
+  - kind: other
+    date: 2027-10-10
+    label: Special session and workshop proposals
+sources:
+- https://www.icpe.net/
+- https://www.icpe.net/date.html
+- https://www.icpe.net/paper.html
+- https://www.icpe.net/review.html
+- https://www.icpe.net/2025xian.html
+- https://www.icpe.net/2024shanghai.html
+- https://www.icpe.net/2023macau.html
+- https://portal.core.edu.au/conf-ranks/?search=ICPE&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The site lists ICPE 2026 in Jilin, but its page still shows the 2025 text, so the 2026 dates are left out
+- The registration deadline is given as 2027-09-20 in English and 2027-09-30 in Chinese, so it is left out

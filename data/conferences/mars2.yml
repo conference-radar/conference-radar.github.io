@@ -1,0 +1,67 @@
+id: mars2
+name: MARS2
+full_name: "Workshop on Multimodal Reasoning and Slow Thinking in the Large Model Era: Towards System 2 and Beyond"
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Researchers from Tsinghua University, University of Oxford, Nanyang Technological University, INSAIT and others
+organizer_country: [international]
+proceedings: "ICCV Workshops proceedings (CVF Open Access and IEEE Xplore) in 2025; series for 2026 not stated"
+archival: true
+typical:
+  deadline_months: [7, 8]
+  conference_months: [9, 10]
+links:
+  website: https://mars2workshop.github.io/eccv2026/
+notes:
+- Computer vision workshop on multimodal reasoning, long-chain reasoning, visual grounding and evaluation of large models
+- Held with ICCV 2025 in Honolulu and ECCV 2026 in Malmo
+- Runs a challenge with cash prizes on EvalAI; the 2026 tracks covered advertisement videos, temporal grounding and marketing strategy
+- "The 2025 edition used double-blind review with papers up to 8 pages, and also took abstracts and already accepted papers as posters only"
+- The 2026 schedule listed 4 oral papers and 15 posters
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2025
+  label: With ICCV 2025
+  start: 2025-10-20
+  end: 2025-10-20
+  location: Honolulu, USA (with ICCV 2025)
+  url: https://mars2workshop.github.io/iccv2025/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-07-01
+  - kind: notification
+    date: 2025-07-11
+  - kind: camera_ready
+    date: 2025-08-18
+- year: 2026
+  label: With ECCV 2026
+  start: 2026-09-09
+  end: 2026-09-09
+  location: Malmo, Sweden (with ECCV 2026)
+  url: https://mars2workshop.github.io/eccv2026/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-08-01
+    time: "23:59"
+    tz: UTC
+  - kind: notification
+    date: 2026-08-08
+  - kind: camera_ready
+    date: 2026-08-12
+sources:
+- https://mars2workshop.github.io/eccv2026/
+- https://mars2workshop.github.io/iccv2025/
+- https://eccv.ecva.net/Conferences/2026/Workshops
+- https://iccv.thecvf.com/virtual/2025/events/workshop
+- https://openaccess.thecvf.com/ICCV2025_workshops/MARS2
+- https://portal.core.edu.au/conf-ranks/?by=all&source=ICORE2026&search=MARS2
+last_verified: 2027-01-01
+unverified:
+- Where the 2026 papers are published is not stated on the workshop site
+- No 2027 edition announced as of 2027-01-01

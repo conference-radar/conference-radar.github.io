@@ -1,0 +1,57 @@
+id: spie-optics-photonics
+name: SPIE Optics + Photonics
+full_name: SPIE Optics + Photonics
+type: conference
+tier: minor
+areas: [communications, vision, general]
+region: north-america
+language: english
+frequency: annual
+organizer: SPIE
+organizer_country: [usa]
+proceedings: Proceedings of SPIE (SPIE Digital Library)
+archival: true
+typical:
+  deadline_months: [2]
+  conference_months: [8, 9]
+links:
+  website: https://spie.org/conferences-and-exhibitions/optics-and-photonics
+notes:
+- Large annual SPIE meeting in San Diego made of several symposia, each with many parallel conferences
+- The most relevant part is Optical Engineering + Applications, with 26 conferences on optical design and testing, signal, image and data processing, photonic devices, remote sensing, and X-ray and particle technologies
+- The other symposia are Nanoscience + Engineering, Organic Photonics + Electronics and, every two years, Astronomical Applications
+- Has an AI/ML application track across all conferences
+- Submission is a 200 to 300 word abstract reviewed by the conference chairs; accepted authors send a manuscript about three weeks before the event
+- Papers and recorded talks are published in the SPIE Digital Library
+- A three-day exhibition runs next to the technical conferences
+- Optics in general, at the edge of the EECS scope
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  location: San Diego, California, USA
+  url: https://spie.org/conferences-and-exhibitions/optics-and-photonics/attend/highlights
+- year: 2027
+  start: 2027-08-29
+  end: 2027-09-02
+  location: San Diego, California, USA
+  url: https://spie.org/conferences-and-exhibitions/optics-and-photonics
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-02-17
+    label: Abstracts
+  - kind: notification
+    date: 2027-05-10
+  - kind: camera_ready
+    date: 2027-08-11
+    label: Manuscripts due
+sources:
+- https://spie.org/conferences-and-exhibitions/optics-and-photonics
+- https://spie.org/conferences-and-exhibitions/optics-and-photonics/presenters/abstract-submission-guidelines
+- https://spie.org/conferences-and-exhibitions/optics-and-photonics/program/conferences/optical-engineering--applications
+- https://spie.org/conferences-and-exhibitions/optics-and-photonics/attend/highlights
+- https://api.crossref.org/works/10.1117/12.3114352
+- https://portal.core.edu.au/conf-ranks/?search=SPIE&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Exact dates of the 2026 edition (the Crossref record of its proceedings gives 2026-08-23 to 2026-08-28; no SPIE page with the dates could be opened)

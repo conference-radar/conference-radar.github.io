@@ -1,0 +1,51 @@
+id: mobiuk
+name: MobiUK
+full_name: UK Mobile, Wearable and Ubiquitous Systems Research Symposium
+type: conference
+tier: minor
+areas: [systems, networking, ai]
+region: europe
+language: english
+frequency: annual
+organizer: MobiUK steering committee (UK universities)
+organizer_country: [europe]
+proceedings: None (one-page abstracts on the symposium website)
+archival: false
+typical:
+  deadline_months: [5]
+  conference_months: [6, 7]
+links:
+  website: https://mobiuk.org/
+notes:
+- Symposium of the UK mobile, wearable and ubiquitous systems research community (8th edition in 2026)
+- One-page presentation abstracts, which may describe already published or preliminary work, reviewed for scope; some are invited as posters
+- Preference is given to early career researchers when there are too many submissions
+- Held at a different UK university each summer (Lancaster 2023, Southampton 2024, Edinburgh 2025, Cambridge 2026)
+- The 2026 edition was co-located with MobiSys
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 8th edition
+  start: 2026-06-25
+  end: 2026-06-26
+  location: University of Cambridge, Cambridge, UK
+  url: https://mobiuk.org/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-05-11
+    time: "23:59"
+    tz: UTC
+    label: One-page abstracts (extended from 2026-04-29)
+  - kind: camera_ready
+    date: 2026-06-19
+    label: Final abstracts
+sources:
+- https://mobiuk.org/2026/
+- https://mobiuk.org/2026/programme.html
+- https://mobiuk.org/2025/
+- https://mobiuk.org/2024/
+- https://mobiuk.org/2023/
+- https://portal.core.edu.au/conf-ranks/?search=MobiUK&by=all&source=ICORE2026
+unverified:
+- No 2027 edition announced as of 2027-01-01
+last_verified: 2027-01-01

@@ -1,0 +1,62 @@
+id: icbbe
+name: ICBBE
+full_name: International Conference on Biomedical and Bioinformatics Engineering
+type: conference
+tier: minor
+areas: [ai, data, vision]
+region: japan
+language: english
+frequency: annual
+organizer: ICBBE committee chaired from Ritsumeikan University, National Taipei University of Technology, The University of Tokyo and East China Normal University; secretariat at CBEES
+organizer_country: [china]
+proceedings: ACM ICPS
+archival: true
+indexing: [EI Compendex, Scopus]
+fee: 720 USD regular author, 660 USD student author; 650 and 590 USD early (2026)
+typical:
+  deadline_months: [10]
+  conference_months: [11, 12]
+links:
+  website: https://www.icbbe.com/
+notes:
+- Covers biomedical image and signal processing, bioinformatics, health data analytics and medical devices
+- In Japan every year since 2023 (Kyoto, Osaka, Tokyo, Sapporo); online from 2020 to 2022
+- Abstract only presentation without publication is also offered
+- Submission runs through a conference secretariat (cbees.net, iconf.org)
+- Different from ICBBT, the International Conference on Bioinformatics and Biomedical Technology
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 12th
+  start: 2025-11-27
+  end: 2025-11-30
+  location: Tokyo, Japan (The University of Tokyo)
+  url: https://www.icbbe.com/history.html
+- year: 2026
+  label: 13th
+  start: 2026-12-25
+  end: 2026-12-28
+  location: Sapporo, Hokkaido, Japan
+  url: https://www.icbbe.com/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-10-30
+    label: Full paper or abstract
+  - kind: notification
+    date: 2026-11-15
+  - kind: camera_ready
+    date: 2026-11-20
+    label: Final paper and registration
+sources:
+- https://www.icbbe.com/
+- https://www.icbbe.com/date.html
+- https://www.icbbe.com/cfp.html
+- https://www.icbbe.com/reg.html
+- https://www.icbbe.com/com.html
+- https://www.icbbe.com/venue.html
+- https://www.icbbe.com/news.html
+- https://www.icbbe.com/history.html
+- https://api.crossref.org/works/10.1145/3794209
+- https://portal.core.edu.au/conf-ranks/?search=ICBBE&by=all&source=ICORE2026
+last_verified: 2027-01-01

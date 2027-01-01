@@ -1,0 +1,49 @@
+id: lisat
+name: IEEE LISAT
+full_name: IEEE Long Island Systems, Applications and Technology Conference
+type: conference
+tier: minor
+areas: [general, networking, communications, systems]
+region: north-america
+language: english
+frequency: irregular
+organizer: IEEE Long Island Section and IEEE Region 1, with Farmingdale State College (SUNY)
+organizer_country: [usa]
+proceedings: IEEE Xplore
+archival: true
+fee: 175 USD IEEE member, 225 USD non-member, 100 USD student member (2024, early bird, attendee)
+typical:
+  deadline_months: [9]
+  conference_months: [11]
+links:
+  website: https://ieee.li/lisat/
+notes:
+- One-day regional IEEE conference on Long Island, New York, with parallel technical tracks and an exhibits hall
+- Topics include computer networks, wireless, cybersecurity, signal and image processing, quantum computing, microwave and energy
+- Peer-reviewed six-page papers go to IEEE Xplore only if they are presented at the conference
+- Some tutorial and application talks are accepted without publication
+- 2024 was the 18th edition; on 2027-01-01 the official site still showed 2024 and no later edition
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 18th LISAT
+  start: 2024-11-15
+  end: 2024-11-15
+  location: Holtsville, New York, USA (Zebra Technologies)
+  url: https://ieee.li/lisat/
+  deadlines:
+  - kind: submission
+    date: 2024-09-12
+    label: Full papers
+  - kind: notification
+    date: 2024-09-30
+  - kind: camera_ready
+    date: 2024-10-15
+sources:
+- https://ieee.li/lisat/
+- https://ieee.li/lisat/forauthors
+- https://ieee.li/lisat/register
+- https://portal.core.edu.au/conf-ranks/?search=LISAT&by=all&source=ICORE2026
+unverified:
+- No edition after 2024 is announced on the official site; the series may be paused
+last_verified: 2027-01-01

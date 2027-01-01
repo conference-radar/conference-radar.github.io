@@ -1,0 +1,72 @@
+id: icvrt
+name: ICVRT
+full_name: International Conference on Virtual Reality Technology
+type: conference
+tier: minor
+areas: [vision, general]
+region: china
+language: english
+frequency: annual
+organizer: Harbin University of Science and Technology (host in 2025 and 2026)
+organizer_country: [china]
+proceedings: ACM DL (ICPS)
+archival: true
+indexing: [EI, Scopus]
+fee: 600 USD regular author, 570 USD student author (2026, after early bird)
+typical:
+  deadline_months: [8, 10, 11]
+  conference_months: [11, 12]
+links:
+  website: https://www.icvrt.org/
+notes:
+- Covers virtual, augmented and mixed reality, interaction in VR, and VR for industry, education and health; 9th edition in 2026
+- Held in China or online from China since 2021 (Wuhan 2021, online 2022, Harbin 2023, Ningbo 2024, Harbin 2025 and 2026)
+- Proceedings of 2024 and 2025 are in the ACM Digital Library and indexed in EI Compendex and Scopus
+- Full papers need at least 8 single-column pages, and pages beyond 10 cost extra; an abstract alone is enough for a talk without publication
+- The submission deadline is usually extended, several times in 2024 and 2026
+- Different from ICVR (International Conference on Virtual Reality) and ICVRV (Virtual Reality and Visualization)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-12-05
+  end: 2025-12-07
+  location: Harbin, China
+  url: https://www.icvrt.org/2025.html
+  deadlines:
+  - kind: submission
+    date: 2025-08-20
+    label: Full papers and abstracts (extended, as announced on 2025-07-01)
+- year: 2026
+  start: 2026-12-25
+  end: 2026-12-27
+  location: Harbin, China
+  url: https://www.icvrt.org/
+  deadlines:
+  - kind: submission
+    date: 2026-11-20
+    label: Full papers and abstracts (extended from 2026-09-20, first deadline 2026-07-30)
+  - kind: notification
+    date: 2026-12-05
+  - kind: other
+    date: 2026-12-10
+    label: Registration deadline
+sources:
+- https://www.icvrt.org/
+- https://www.icvrt.org/cfp.html
+- https://www.icvrt.org/sub.html
+- https://www.icvrt.org/reg.html
+- https://www.icvrt.org/news.html
+- https://www.icvrt.org/Files/ICVRT_CFP.pdf
+- https://www.icvrt.org/2025.html
+- https://www.icvrt.org/2024.html
+- https://www.icvrt.org/2023.html
+- https://www.icvrt.org/2022.html
+- https://www.icvrt.org/2021.html
+- https://api.crossref.org/works/10.1145/3787364
+- https://api.crossref.org/works/10.1145/3711496
+- https://portal.core.edu.au/conf-ranks/?search=ICVRT&by=all&source=ICORE2026
+unverified:
+- The 2026 notification date is December 5 on the call for papers page but December 10 on the home page
+- No 2027 edition announced yet
+- No deadline time or time zone stated
+last_verified: 2027-01-01

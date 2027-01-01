@@ -1,0 +1,61 @@
+id: llvm-performance
+name: LLVM Performance Workshop
+full_name: LLVM Performance Workshop at CGO
+type: workshop
+tier: minor
+areas: [software, systems]
+region: worldwide
+language: english
+frequency: annual
+organizer: LLVM community program committee (members from AMD and Lawrence Livermore National Laboratory, among others), held with CGO
+organizer_country: [usa]
+proceedings: None (slides on llvm.org, recordings on YouTube)
+archival: false
+typical:
+  deadline_months: [1, 12]
+  conference_months: [1, 2, 3]
+links:
+  website: https://llvm.org/devmtg/
+notes:
+- One-day workshop on improving the performance of LLVM and of the code it generates, open to any work on LLVM and its sub-projects (clang, MLIR, Polly, OpenMP)
+- Proposals can be an extended abstract, a full paper or slides; formats include talks and BoF sessions
+- Held on a Saturday with CGO (2024 to 2026), which is co-located with CC, HPCA and PPoPP
+- Hosted in Edinburgh 2024, Las Vegas 2025 and Sydney 2026
+- Travel grants are available on request (2026)
+- Different from LLVM-HPC, which is held with SC and has proceedings
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 9th edition
+  start: 2025-03-01
+  end: 2025-03-01
+  location: Las Vegas, Nevada, USA (with CGO 2025)
+  url: https://llvm.org/devmtg/2025-03/
+  deadlines:
+  - kind: submission
+    date: 2025-02-01
+    label: Talk proposals (extended from 2025-01-25)
+  - kind: notification
+    date: 2025-02-02
+- year: 2026
+  label: 10th edition
+  start: 2026-01-31
+  end: 2026-01-31
+  location: Sydney, Australia (with CGO 2026)
+  url: https://llvm.org/devmtg/2026-01/
+  deadlines:
+  - kind: submission
+    date: 2025-12-23
+    label: Talk proposals (extended from 2025-12-16)
+  - kind: notification
+    date: 2025-12-24
+sources:
+- https://llvm.org/devmtg/
+- https://llvm.org/devmtg/2026-01/
+- https://llvm.org/devmtg/2025-03/
+- https://llvm.org/devmtg/2024-03/
+- https://2027.cgo.org/track/cgo-2027-workshops-and-tutorials
+- https://portal.core.edu.au/conf-ranks/?search=LLVM&by=all&source=ICORE2026
+unverified:
+- A 2027 edition is not announced; the CGO 2027 workshop list (still marked "More TBA" on 2027-01-01) does not name it yet
+last_verified: 2027-01-01

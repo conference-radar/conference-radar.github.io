@@ -1,0 +1,51 @@
+id: sgre
+name: SGRE
+full_name: International Conference on Smart Grid and Renewable Energy
+type: conference
+tier: minor
+areas: [general, communications]
+region: middle-east
+language: english
+frequency: irregular
+paused: "Official website still shows only SGRE-2024 and no later edition (checked 2027-01-01)"
+organizer: SGC-Q and Texas A&M University at Qatar
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  deadline_months: [11]
+  conference_months: [1]
+links:
+  website: https://www.sgre-qa.org/
+notes:
+- Conference on smart grids, renewable energy, power electronics, transport electrification and cyber-physical systems for the grid, held in Doha, Qatar
+- The website calls it a biannual event; the 4th edition took place in January 2024
+- Papers up to 6 pages, plus up to 2 extra pages at 160 USD each, 180 USD after the early bird date (2024)
+- Not listed in ICORE2026
+- Not the same as IEEE PESGRE in India
+editions:
+- year: 2024
+  label: 4th SGRE
+  start: 2024-01-08
+  end: 2024-01-10
+  location: Doha, Qatar
+  url: https://www.sgre-qa.org/
+  deadlines:
+  - kind: submission
+    date: 2023-11-15
+    label: Papers (final deadline)
+  - kind: notification
+    date: 2023-11-20
+  - kind: camera_ready
+    date: 2023-12-10
+sources:
+- https://www.sgre-qa.org/
+- https://www.sgre-qa.org/for-authors/call-for-papers/
+- https://www.sgre-qa.org/for-authors/submission-registration/
+- https://www.sgre-qa.org/conference-details/committees/
+- https://www.sgre-qa.org/about/sponsors-and-organizers/
+- https://doi.org/10.1109/sgre59715.2024.10429010
+- https://portal.core.edu.au/conf-ranks/?search=SGRE&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Whether a 5th edition is planned

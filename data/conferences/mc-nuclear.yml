@@ -1,0 +1,67 @@
+id: mc-nuclear
+name: M&C
+full_name: International Conference on Mathematics and Computational Methods Applied to Nuclear Science and Engineering
+type: conference
+tier: minor
+areas: [software, systems, general]
+region: north-america
+language: english
+frequency: biennial
+organizer: American Nuclear Society (ANS), Mathematics and Computation Division
+organizer_country: [usa]
+proceedings: ANS conference proceedings
+archival: true
+fee: 1,499 USD non-member, 1,199 USD ANS member, 600 USD student member (2027, early bird)
+typical:
+  deadline_months: [9, 11]
+  conference_months: [4]
+links:
+  website: https://www.ans.org/meetings/mc2027/
+notes:
+- Topical meeting of the ANS Mathematics and Computation Division, held every two years
+- Covers numerical methods, computer codes, computer architectures and benchmarks for nuclear science and engineering
+- Sessions include high-performance and GPU computing, machine learning, uncertainty quantification, digital twins, and quantum computing for nuclear applications
+- Scientific computing venue for one application field, at the edge of the EECS scope
+- Full papers of up to 10 pages; accepted and presented papers go into the proceedings
+- The ANS journal Nuclear Science and Engineering plans a special issue of papers derived from the 2027 conference
+- Has student best paper awards with cash prizes
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2025
+  start: 2025-04-27
+  end: 2025-04-30
+  location: Denver, USA
+  url: https://www.ans.org/meetings/mc2025/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2024-11-15
+    label: Full papers
+  - kind: notification
+    date: 2024-12-13
+  - kind: camera_ready
+    date: 2025-01-10
+- year: 2027
+  start: 2027-04-18
+  end: 2027-04-21
+  location: Columbus, USA
+  url: https://www.ans.org/meetings/mc2027/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-09-18
+    label: Full papers
+  - kind: notification
+    date: 2026-10-28
+  - kind: camera_ready
+    date: 2026-12-11
+sources:
+- https://www.ans.org/meetings/mc2027/
+- https://www.ans.org/meetings/file/view-1628/
+- https://www.ans.org/meetings/mc2027/pricing/
+- https://www.ans.org/meetings/mc2025/
+- https://www.ans.org/meetings/cfp/view-mc2025/
+- https://portal.core.edu.au/conf-ranks/?by=all&source=ICORE2026&search=Mathematics+and+Computation
+last_verified: 2027-01-01
+unverified:
+- The 2027 call for papers PDF gives 18 to 22 April 2027; the conference page gives 18 to 21 April, used here

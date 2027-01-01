@@ -1,0 +1,55 @@
+id: aadeca
+name: AADECA
+full_name: Congreso Argentino de Control Automático (Argentine Congress of Automatic Control)
+name_local: Congreso Argentino de Control Automático
+type: conference
+tier: domestic
+areas: [general]
+region: latin-america
+language: mixed
+frequency: biennial
+organizer: AADECA (Asociación Argentina de Control Automático)
+organizer_country: [other]
+proceedings: AADECA congress proceedings (digital, congress website)
+archival: false
+typical:
+  deadline_months: [5, 7]
+  conference_months: [8]
+links:
+  website: https://congreso.aadeca.org/
+notes:
+- National congress of the Argentine automatic control association, held every two years; the 30th edition in 2027 is part of the Semana AADECA with an industry exhibition
+- Covers control, industrial automation, instrumentation, robotics, signal and image processing, distributed systems and communication networks
+- Official language is Spanish; papers may be in Spanish or English, up to 6 pages in the IEEE conference format
+- Academic, student and industrial paper categories
+- Accepted papers go into the digital congress proceedings; academic papers in English with enough positive reviews may opt for IEEE Xplore (extra cost) or ISA Transactions
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  start: 2027-08-10
+  end: 2027-08-12
+  location: Universidad de Palermo, Buenos Aires, Argentina
+  url: https://aadeca.org/presentacion-de-trabajos/
+  deadlines:
+  - kind: submission
+    date: 2027-05-10
+- year: 2025
+  start: 2025-08-26
+  end: 2025-08-28
+  location: Universidad Nacional de Córdoba, Córdoba, Argentina
+  url: https://congreso.aadeca.org/
+  deadlines:
+  - kind: submission
+    date: 2025-07-31
+  - kind: camera_ready
+    date: 2025-08-15
+sources:
+- https://aadeca.org/presentacion-de-trabajos/
+- https://aadeca.org/confirmada-la-semana-aadeca-2027-se-realizara-del-10-al-12-de-agosto-en-la-universidad-de-palermo/
+- https://congreso.aadeca.org/
+- https://congreso.aadeca.org/presentacion-de-trabajos/
+- https://congreso.aadeca.org/trabajos-presentados/
+- https://portal.core.edu.au/conf-ranks/?search=AADECA&by=all&source=ICORE2026
+unverified:
+- Dates for the preliminary full version and the final version in 2027 are still to be announced
+last_verified: 2027-01-01

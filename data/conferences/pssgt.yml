@@ -1,0 +1,66 @@
+id: pssgt
+name: PSSGT
+full_name: International Conference on Power System and Smart Grid Technologies
+type: conference
+tier: minor
+areas: [systems, general]
+region: china
+language: english
+frequency: annual
+organizer: Chongqing University (China) and the University of Tokyo (Japan)
+organizer_country: [china, japan]
+proceedings: IEEE Xplore
+archival: true
+indexing: [EI Compendex]
+fee: 520 USD regular author, 500 USD IEEE member, 480 USD student (2026, early registration, 5 pages)
+typical:
+  deadline_months: [9]
+  conference_months: [10]
+links:
+  website: https://pssgt.org/
+notes:
+- Young and small conference on power systems and smart grids; the first edition was in Chongqing in April 2025 and the second there in October 2026
+- Topics include smart grid architectures, microgrids, energy storage, renewable energy, grid communication and control, and smart grid cyber and physical security
+- Hosted by Chongqing University and the University of Tokyo, which also provide the two conference chairs
+- The 2025 proceedings are in IEEE Xplore and indexed by EI Compendex, according to the conference site
+- Papers of up to 5 pages, each extra page 60 USD; abstract-only presentations are not published
+- Very short review time in 2026, with ten days between the deadline and the notification
+- The site says 20% of the 2026 papers will be recommended to IEEE Transactions on Industry Applications, after extension
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st edition
+  start: 2025-04-11
+  end: 2025-04-13
+  location: Chongqing, China
+  url: https://pssgt.org/2025.html
+- year: 2026
+  label: 2nd edition
+  start: 2026-10-17
+  end: 2026-10-19
+  location: Holiday Inn Chongqing High-Tech Zone, Chongqing, China
+  url: https://pssgt.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-09-20
+  - kind: notification
+    date: 2026-09-30
+  - kind: camera_ready
+    date: 2026-10-05
+    label: Camera-ready and registration
+sources:
+- https://pssgt.org/
+- https://pssgt.org/cfp.html
+- https://pssgt.org/sub.html
+- https://pssgt.org/reg.html
+- https://pssgt.org/venue.html
+- https://pssgt.org/organizing.html
+- https://pssgt.org/2025.html
+- https://pssgt.org/PSSGT2026-Flyer.pdf
+- https://portal.core.edu.au/conf-ranks/?search=PSSGT&by=all&source=ICORE2026
+unverified:
+- PSSGT 2027 not announced yet
+- Whether the 2026 papers are already in IEEE Xplore
+- Deadline time and time zone (not stated)
+last_verified: 2027-01-01

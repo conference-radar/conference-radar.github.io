@@ -1,0 +1,51 @@
+id: icgbc
+name: ICGBC
+full_name: International Conference of Granular-Ball Computing
+type: conference
+tier: minor
+areas: [ai, data]
+region: china
+language: english
+frequency: annual
+organizer: Chongqing University of Posts and Telecommunications
+organizer_country: [china]
+proceedings: IEEE (submitted to IEEE Xplore)
+archival: true
+fee: 570 USD or 3800 CNY per paper (2026); free for students without a paper
+typical:
+  deadline_months: [9]
+  conference_months: [10]
+links:
+  website: https://icgbc.org/
+notes:
+- New conference on granular-ball computing, a multi-granularity approach to machine learning; the first edition was in 2026
+- Topics include granular-ball clustering, classification, rough sets, deep learning and graph learning
+- The 2026 edition had 4 keynotes, 4 parallel sessions and 28 oral presentations
+- The organizers say they look forward to meeting again in 2027
+editions:
+- year: 2026
+  label: 1st edition
+  start: 2026-10-16
+  end: 2026-10-18
+  location: Chongqing, China
+  url: https://icgbc.org/
+  deadlines:
+  - kind: submission
+    date: 2026-09-30
+    label: Full paper
+  - kind: notification
+    date: 2026-10-10
+  - kind: other
+    date: 2026-10-01
+    label: Registration
+sources:
+- https://icgbc.org/
+- https://icgbc.org/call_for_paper
+- https://icgbc.org/Publication
+- https://icgbc.org/registration
+- https://icgbc.org/lkicmrvx
+last_verified: 2027-01-01
+unverified:
+- Dates and place of a 2027 edition are not announced yet
+- The site gives a final paper date (2026-09-16) earlier than the submission deadline, so it is left out
+- Inclusion of the 2026 proceedings in IEEE Xplore not confirmed yet

@@ -1,0 +1,65 @@
+id: nemi
+name: NEMI
+full_name: New England Mechanistic Interpretability Workshop
+type: workshop
+tier: minor
+areas: [ai, nlp]
+region: north-america
+language: english
+frequency: annual
+organizer: Researchers at Boston University, Northeastern University and other New England universities
+organizer_country: [usa]
+proceedings: None
+archival: false
+typical:
+  deadline_months: [8]
+  conference_months: [8]
+links:
+  website: https://nemiconf.github.io/
+notes:
+- One-day standalone workshop in Boston on mechanistic interpretability of machine learning models, for academic and industry researchers in New England
+- No proceedings; the website lists the titles and presenters of accepted work
+- The 2024 call asked for an abstract of at most 500 words and accepted work in progress or already published work
+- Keynotes, student talks, two poster sessions and a panel
+- Submissions from graduate students at New England universities are especially encouraged
+- Short review cycle, with the deadline about two weeks before the event
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2025
+  label: 2nd
+  start: 2025-08-22
+  end: 2025-08-22
+  location: Northeastern University, Boston, MA, USA
+  url: https://nemiconf.github.io/summer25/
+  deadlines:
+  - kind: other
+    date: 2025-08-04
+    tz: AoE
+    label: Registration
+  - kind: submission
+    date: 2025-08-09
+    tz: AoE
+  - kind: notification
+    date: 2025-08-12
+    tz: AoE
+- year: 2026
+  label: 3rd
+  start: 2026-08-14
+  end: 2026-08-14
+  location: Boston University, Boston, MA, USA
+  url: https://nemiconf.github.io/summer26/
+  deadlines:
+  - kind: other
+    date: 2026-07-27
+    label: Registration
+  - kind: submission
+    date: 2026-08-01
+sources:
+- https://nemiconf.github.io/summer26/
+- https://nemiconf.github.io/summer26/accepted_work.html
+- https://nemiconf.github.io/summer25/
+- https://nemiconf.github.io/summer24/
+- https://portal.core.edu.au/conf-ranks/?search=NEMI&by=all&source=ICORE2026
+unverified:
+- 2027 edition not announced as of 2027-01-01
+last_verified: 2027-01-01

@@ -1,0 +1,45 @@
+id: icaus
+name: ICAUS
+full_name: International Conference on Autonomous Unmanned Systems
+type: conference
+tier: minor
+areas: [ai, systems, communications]
+region: china
+language: english
+frequency: annual
+proceedings: Springer LNEE
+archival: true
+typical:
+  conference_months: [9, 10]
+links:
+  website: http://www.icaus.cn/
+notes:
+- Conference on autonomous unmanned systems such as drones and ground robots, including their control and cooperation
+- Since 2023 the proceedings fill seven volumes of Springer Lecture Notes in Electrical Engineering each year
+- "Recent places: Changsha (2021), Xi'an (2022), Nanjing (2023), Shenyang (2024), Shanghai (2025)"
+- Different from IEEE ICUS (International Conference on Unmanned Systems) and ICUAS (International Conference on Unmanned Aircraft Systems)
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 4th
+  start: 2024-09-19
+  end: 2024-09-21
+  location: Shenyang, China
+  url: https://doi.org/10.1007/978-981-96-3592-4
+- year: 2025
+  label: 5th
+  start: 2025-10-17
+  end: 2025-10-19
+  location: Shanghai, China
+  url: https://doi.org/10.1007/978-981-95-7664-7
+sources:
+- https://api.crossref.org/works/10.1007/978-981-95-7664-7_1
+- https://api.crossref.org/works/10.1007/978-981-96-3592-4_1
+- https://api.crossref.org/works/10.1007/978-981-97-1083-6_1
+- https://api.crossref.org/works/10.1007/978-981-99-0479-2_1
+- https://api.crossref.org/works/10.1007/978-981-16-9492-9_1
+- https://portal.core.edu.au/conf-ranks/?search=ICAUS&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The conference site refused automated access (2027-01-01), so dates and places come from the metadata Springer registered for the proceedings
+- Organizer, paper deadlines and whether a 2026 edition took place

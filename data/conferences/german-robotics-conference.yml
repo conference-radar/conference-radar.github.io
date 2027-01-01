@@ -1,0 +1,62 @@
+id: german-robotics-conference
+name: GRC
+full_name: German Robotics Conference
+type: conference
+tier: minor
+areas: [ai, general]
+region: europe
+language: english
+frequency: annual
+organizer: Robotics Institute Germany (RIG)
+organizer_country: [europe]
+proceedings: GRC proceedings (PDF files shared on the conference website)
+archival: false
+typical:
+  deadline_months: [1]
+  conference_months: [3]
+links:
+  website: https://robotics-institute-germany.de/event/grc2027/
+notes:
+- Conference of the German robotics community with a focus on AI-powered robotics, run by the Robotics Institute Germany (14 universities and research institutions, funded by the federal research ministry)
+- Not peer reviewed; supervisors are responsible for the quality of their group's contributions
+- Extended abstracts of up to 2 pages plus references, stand-alone videos, and half-day workshop or tutorial proposals, submitted through PaperPlaza
+- Accepted abstracts are presented as short spotlight talks or in interactive sessions
+- Held in Nuremberg (2025, over 500 participants) and Cologne (2026, next to the RoboCup Germany Open); Munich in 2027
+editions:
+- year: 2026
+  start: 2026-03-11
+  end: 2026-03-13
+  location: Cologne, Germany
+  url: https://robotics-institute-germany.de/event/grc/
+  deadlines:
+  - kind: submission
+    date: 2026-01-15
+    label: Extended abstracts, videos and workshop proposals
+  - kind: notification
+    date: 2026-01-23
+  - kind: camera_ready
+    date: 2026-02-07
+- year: 2027
+  start: 2027-03-17
+  end: 2027-03-19
+  location: Munich, Germany
+  url: https://robotics-institute-germany.de/event/grc2027/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-29
+    label: Extended abstracts, videos and workshop proposals
+  - kind: notification
+    date: 2027-02-05
+  - kind: camera_ready
+    date: 2027-02-12
+sources:
+- https://robotics-institute-germany.de/event/grc2027/
+- https://robotics-institute-germany.de/grc-2027-call-for-contributions/
+- https://robotics-institute-germany.de/event/grc/
+- https://robotics-institute-germany.de/grc-2026-call-for-contributions/
+- https://robotics-institute-germany.de/event/first-german-robotics-conference/
+- https://robotics-institute-germany.de/about-us/
+unverified:
+- The 2027 registration fees are not published yet (checked 2027-01-01)
+last_verified: 2027-01-01

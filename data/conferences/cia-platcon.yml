@@ -1,0 +1,63 @@
+id: cia-platcon
+name: CIA (PlatCon)
+full_name: International Workshop on Computer Image and its Applications (workshop of PlatCon, International Conference on Platform Technology and Service)
+type: workshop
+tier: minor
+areas: [vision, general]
+region: korea
+language: english
+frequency: annual
+organizer: ICRP and PlatCon Steering Committee; general chairs from Hanshin University and Chung-Ang University
+organizer_country: [korea]
+proceedings: PlatCon program book (2-page extended abstracts); extended full papers in Platform Technology Letters
+archival: false
+fee: 600 USD non-member author, 550 USD IEEE member, 500 USD IEEE student member (2026, PlatCon)
+typical:
+  deadline_months: [7]
+  conference_months: [8]
+links:
+  website: https://www.platcon.org/ws/cia2026
+notes:
+- Workshop of PlatCon on computer graphics, image processing, rendering, virtual reality, 3D vision and related applications
+- It follows Track 2 of PlatCon, so authors submit only 2-page extended abstracts through EDAS
+- The abstracts are not in the IEEE proceedings; after the conference, extended papers of 3 or more pages go to Platform Technology Letters (ISSN 2288-8195)
+- Some selected papers are recommended to journals such as Computers, Materials & Continua and Electronics
+- Held since 2010; every August with PlatCon since 2021, in Jeju except for Busan in 2023
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-08-25
+  end: 2025-08-27
+  location: Jeju, Korea (Booyoung Jeju Hotel & Resort)
+  url: https://www.platcon.org/previous
+  status: confirmed
+- year: 2026
+  start: 2026-08-24
+  end: 2026-08-26
+  location: Jeju, Korea
+  url: https://www.platcon.org/ws/cia2026
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-07-31
+    time: "23:59"
+    tz: KST
+    label: 2-page abstracts (extended from 2026-06-24 and 2026-07-17)
+  - kind: notification
+    date: 2026-08-07
+    time: "23:59"
+    tz: KST
+  - kind: camera_ready
+    date: 2026-08-10
+    time: "23:59"
+    tz: KST
+sources:
+- https://www.platcon.org/ws/cia2026
+- https://www.platcon.org/dates
+- https://www.platcon.org/rpp/t2submission
+- https://www.platcon.org/registration
+- https://www.platcon.org/previous
+- https://portal.core.edu.au/conf-ranks/?search=PlatCon&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Dates and place of the 2027 edition

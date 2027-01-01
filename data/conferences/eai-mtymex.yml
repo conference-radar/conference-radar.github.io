@@ -1,0 +1,53 @@
+id: eai-mtymex
+name: EAI MTYMEX
+full_name: EAI International Conference on Smart Technology
+type: conference
+tier: minor
+areas: [general, ai, security]
+region: online
+language: english
+frequency: irregular
+organizer: EAI (European Alliance for Innovation)
+organizer_country: [europe]
+proceedings: EAI/Springer Innovations in Communication and Computing (Springer)
+archival: true
+paused: The official site still shows the 2024 edition as the latest, no later edition announced (checked 2027-01-01)
+typical:
+  deadline_months: [1]
+  conference_months: [3]
+links:
+  website: https://mtymex.eai-conferences.org/2024/
+notes:
+- EAI conference on smart technologies and innovation management, with tracks on AI, blockchain and cybersecurity
+- "The 2024 call also uses the name International Conference on Smart Technologies and Innovation Management"
+- "Editions: Monterrey, Mexico (2017), online (2021), online from Vancouver (2024)"
+- The 2024 proceedings are in the EAI/Springer Innovations in Communication and Computing book series
+- The 2024 edition was a single online day with a small program
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 3rd edition
+  start: 2024-03-29
+  end: 2024-03-29
+  location: Online (from Vancouver, Canada)
+  url: https://mtymex.eai-conferences.org/2024/
+  deadlines:
+  - kind: submission
+    date: 2024-01-30
+    label: Tracks 1 to 5; also workshop tracks (extended from 2024-01-25)
+  - kind: notification
+    date: 2024-02-20
+    label: Tracks 1 to 5; also workshop tracks (extended from 2024-02-10)
+  - kind: camera_ready
+    date: 2024-03-10
+    label: Workshop tracks (extended from 2024-03-01)
+  - kind: camera_ready
+    date: 2024-03-25
+    label: Tracks 1 to 5
+sources:
+- https://mtymex.eai-conferences.org/2024/
+- https://mtymex.eai-conferences.org/2024/full-program/index.html
+- https://mtymex.eai-conferences.org/2024/call-for-papers/index.html
+- https://doi.org/10.1007/978-3-031-64957-8
+- https://portal.core.edu.au/conf-ranks/?search=MTYMEX&by=all&source=ICORE2026
+last_verified: 2027-01-01

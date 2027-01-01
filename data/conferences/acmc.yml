@@ -1,0 +1,54 @@
+id: acmc
+name: ACMC
+full_name: Australasian Computer Music Conference
+type: conference
+tier: minor
+areas: [ai, general]
+region: oceania
+language: english
+frequency: annual
+organizer: Australasian Computer Music Association (ACMA)
+organizer_country: [australia, new-zealand]
+proceedings: ACMC Proceedings (ACMA website)
+archival: true
+typical:
+  deadline_months: [9]
+  conference_months: [10, 12]
+links:
+  website: https://computermusic.org.au/conferences/
+notes:
+- Annual gathering of ACMA, held in Australia or New Zealand since 1993, with papers, artist talks, concerts, installations and workshops; no 2025 edition is listed
+- Papers can be abstract only (up to 2500 characters) or full text (2000 to 5000 words)
+- Single-blind review with two reviews and a meta-review; music works with programme notes are also reviewed
+- Proceedings are open access on the ACMA website; the 2026 volume consists of abstracts and programme notes
+- Remote presentation has been possible since 2020
+- 17 papers and abstracts and 59 creative works in 2026, 29 and 89 in 2024
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-12-07
+  end: 2026-12-08
+  location: University of Queensland, Brisbane, Australia
+  url: https://computermusic.org.au/conferences/acmc2026/
+  deadlines:
+  - kind: submission
+    date: 2026-09-07
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-10-17
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-11-17
+    time: "23:59"
+    tz: AoE
+sources:
+- https://computermusic.org.au/conferences/
+- https://computermusic.org.au/conferences/acmc2026/
+- https://computermusic.org.au/conferences/acmc2024/
+- https://computermusic.org.au/proceedings/
+- https://computermusic.org.au/hosting-acmc/
+- https://portal.core.edu.au/conf-ranks/?search=ACMC&by=all&source=ICORE2026
+unverified:
+- The next edition is not announced yet
+last_verified: 2027-01-01

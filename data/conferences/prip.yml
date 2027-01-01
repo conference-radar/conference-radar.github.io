@@ -1,0 +1,76 @@
+id: prip
+name: PRIP
+full_name: International Conference on Pattern Recognition and Information Processing
+type: conference
+tier: minor
+areas: [ai, vision]
+region: europe
+language: english
+frequency: biennial
+organizer: United Institute of Informatics Problems of the National Academy of Sciences of Belarus, Belarusian State University and BSUIR
+organizer_country: [europe]
+proceedings: Conference website (open access, CC BY 4.0)
+archival: true
+rank:
+  core: Unranked
+fee: 600 BYN (about 200 USD) speaker, 200 BYN from CIS countries, lightning talks 150 or 50 BYN (2025)
+typical:
+  deadline_months: [6, 9]
+  conference_months: [9, 10]
+links:
+  website: https://prip.by/
+notes:
+- Long-running conference in Minsk, held since 1991 and every two years since 2019
+- Hosting rotates among the three Belarusian organizers
+- Topics include machine learning, computer vision, signal processing, information retrieval, embedded systems and cloud computing
+- Short papers, up to 4 pages for session talks and 2 pages for lightning talks by young researchers (2025)
+- Peer reviewed; the 2025 proceedings have 113 papers selected from around 200 submissions
+- The proceedings are released by the organizers, not by a commercial publisher
+- Selected papers are invited in extended form to journals such as Pattern Recognition and Image Analysis
+- Hybrid, with online speakers allowed (2023 and 2025)
+- Not listed in ICORE2026
+editions:
+- year: 2023
+  label: 16th PRIP
+  start: 2023-10-17
+  end: 2023-10-19
+  location: Belarusian State University, Minsk, Belarus (hybrid)
+  url: https://prip.by/2023/
+  deadlines:
+  - kind: submission
+    date: 2023-09-24
+    label: Paper (last call)
+  - kind: notification
+    date: 2023-10-01
+  - kind: camera_ready
+    date: 2023-10-08
+- year: 2025
+  label: 17th PRIP
+  start: 2025-09-16
+  end: 2025-09-18
+  location: Conference Center IBB, Minsk, Belarus (hybrid)
+  url: https://prip.by/2025/
+  deadlines:
+  - kind: submission
+    date: 2025-06-01
+    label: Session talks
+  - kind: submission
+    date: 2025-06-15
+    label: Lightning talks
+  - kind: notification
+    date: 2025-07-01
+  - kind: camera_ready
+    date: 2025-07-15
+sources:
+- https://prip.by/
+- https://prip.by/history.html
+- https://prip.by/2025/
+- https://prip.by/2025/assets/files/PRIP2025_leaflet.pdf
+- https://prip.by/2025/assets/files/PRIP2025_regrules_EN.pdf
+- https://prip.by/2025/proceedings.html
+- https://prip.by/2023/
+- https://portal.core.edu.au/conf-ranks/?search=PRIP&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2025 deadlines come from the conference leaflet; the website no longer shows the final dates, so later extensions are not confirmed
+- PRIP 2027 was not announced as of 2027-01-01

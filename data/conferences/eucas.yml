@@ -1,0 +1,68 @@
+id: eucas
+name: EUCAS
+full_name: European Conference on Applied Superconductivity
+type: conference
+tier: minor
+areas: [communications]
+region: europe
+language: english
+frequency: biennial
+organizer: European Society for Applied Superconductivity (ESAS)
+organizer_country: [europe]
+proceedings: IEEE Transactions on Applied Superconductivity (2025 special issue with selected peer-reviewed papers, on IEEE Xplore)
+archival: false
+typical:
+  deadline_months: [3]
+  conference_months: [9]
+links:
+  website: https://www.esas.org/events/eucas/
+notes:
+- Flagship event of ESAS, held every two years since 1993
+- Covers superconducting electronics, materials and large-scale applications, with contributions on modelling and industrial relevance
+- Held in odd years, mostly in September (Glasgow 2019, Moscow 2021 as a virtual event, Bologna 2023, Porto 2025, Heidelberg 2027)
+- Authors may submit a manuscript after presenting, which was optional in 2025; only work presented at the conference is considered
+- Takes place in the years between the editions of the US-based Applied Superconductivity Conference (ASC)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 17th
+  start: 2025-09-21
+  end: 2025-09-25
+  location: Porto, Portugal
+  url: https://eucas2025.esas.org/
+  status: confirmed
+  deadlines:
+  - kind: other
+    date: 2025-10-13
+    time: "23:59"
+    tz: EST
+    label: Manuscripts for the journal special issue
+- year: 2027
+  label: 18th
+  start: 2027-09-05
+  end: 2027-09-10
+  location: Heidelberg, Germany (Heidelberg Congress Center)
+  url: https://eucas2027.esas.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-03-17
+    label: Conference submissions (open from 2027-01-04)
+  - kind: notification
+    date: 2027-04-21
+  - kind: other
+    date: 2027-08-20
+    label: Presenting author registration
+  - kind: other
+    date: 2027-09-12
+    label: Paper submission after the conference
+sources:
+- https://eucas2027.esas.org/
+- https://eucas2027.esas.org/programme/
+- https://www.esas.org/events/eucas/
+- https://eucas2025.esas.org/
+- https://eucas2025.esas.org/publication/
+- https://portal.core.edu.au/conf-ranks/?search=Superconductivity&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Where the 2027 papers will be published is not stated yet on the 2027 website

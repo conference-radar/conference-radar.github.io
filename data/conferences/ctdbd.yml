@@ -1,0 +1,55 @@
+id: ctdbd
+name: CTDBD
+full_name: Thesis and Dissertation Contest in Databases (SBBD)
+name_local: Concurso de Teses e Dissertações em Banco de Dados
+type: workshop
+tier: domestic
+areas: [data]
+region: latin-america
+language: mixed
+frequency: annual
+organizer: SBC (Sociedade Brasileira de Computação), co-located with SBBD
+organizer_country: [other]
+proceedings: SBC OpenLib (SOL), Anais Estendidos do SBBD
+archival: true
+acceptance_rate: 50% (7 of 14, 2026)
+typical:
+  deadline_months: [5]
+  conference_months: [9]
+links:
+  website: https://sbbd.org.br/2026/ctdbd/
+notes:
+- Annual contest for the best PhD thesis and best master's dissertation in databases, held with SBBD, the Brazilian Symposium on Databases
+- For finished works only; the 2026 edition took works defended between 2025-05-01 and 2026-03-31
+- Submission through JEMS of an executive summary, proof of defense and the full thesis or dissertation
+- At least three reviewers per work, then up to 3 theses and 3 dissertations go to public online talks (June 22 to 26 in 2026)
+- Winners present in person at SBBD; extended abstracts appear in the SBBD extended proceedings (ISSN 2966-3946) in SBC OpenLib with DOIs
+- Not the same as WTDBD, the SBBD workshop for ongoing thesis work
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-09-09
+  end: 2026-09-09
+  location: São Carlos, Brazil (ICMC, University of São Paulo, with SBBD 2026)
+  url: https://sbbd.org.br/2026/ctdbd/
+  deadlines:
+  - kind: abstract
+    date: 2026-05-08
+    label: Abstract registration (extended from 2026-04-20)
+  - kind: submission
+    date: 2026-05-08
+    label: Documents (extended from 2026-05-04)
+  - kind: notification
+    date: 2026-06-08
+    label: Selection for the online phase
+  - kind: camera_ready
+    date: 2026-07-10
+sources:
+- https://sbbd.org.br/2026/ctdbd/
+- https://sbbd.org.br/2026/programacao/
+- https://sol.sbc.org.br/index.php/sbbd_estendido/issue/view/1724
+- https://portal.core.edu.au/conf-ranks/?search=CTDBD&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- CTDBD 2027 (SBBD 2027) dates and location not yet announced
+- Languages accepted (not stated on the contest page)

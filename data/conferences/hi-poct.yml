@@ -1,0 +1,68 @@
+id: hi-poct
+name: IEEE HI-POCT
+full_name: IEEE-EMBS Conference on Healthcare Innovation and Point-of-Care Technologies
+type: conference
+tier: minor
+areas: [systems, general]
+region: north-america
+language: english
+frequency: irregular
+organizer: IEEE EMBS
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+fee: 375 USD IEEE member, 400 USD nonmember, 200 USD student nonmember (2024, early)
+typical:
+  deadline_months: [8]
+  conference_months: [9]
+links:
+  website: https://hipoct.embs.org/2024/
+notes:
+- Run by the IEEE Engineering in Medicine and Biology Society (EMBS); topics include intelligent biosensing, telemedicine and in-home diagnostics, health informatics and technologies for low-resource settings
+- Full papers are 4 pages and appear in IEEE Xplore; 1-page conference abstracts and prototype demo abstracts are not published there
+- Strong focus on clinical translation and commercialization, with clinicians and industry attending
+- Recent editions in Houston (March 2022) and Tucson (September 2024)
+- Excellent papers are invited to extend their work for partner journals such as the IEEE Open Journal of Engineering in Medicine and Biology
+- Not listed in CORE ICORE2026
+editions:
+- year: 2024
+  start: 2024-09-19
+  end: 2024-09-20
+  location: Tucson, AZ, USA (University of Arizona)
+  url: https://hipoct.embs.org/2024/
+  deadlines:
+  - kind: submission
+    date: 2024-08-10
+    time: "23:59"
+    tz: PST
+    label: Full papers (4 pages)
+  - kind: notification
+    date: 2024-08-19
+    label: Full papers
+  - kind: submission
+    date: 2024-08-24
+    time: "23:59"
+    tz: PST
+    label: 1-page conference and prototype demo abstracts
+  - kind: camera_ready
+    date: 2024-08-30
+    label: Full papers
+  - kind: notification
+    date: 2024-09-05
+    label: Abstracts
+  - kind: submission
+    date: 2024-09-06
+    time: "23:59"
+    tz: PST
+    label: Late-breaking abstracts
+sources:
+- https://hipoct.embs.org/2024/
+- https://hipoct.embs.org/2024/contributors/papers/
+- https://hipoct.embs.org/2024/info/venue/
+- https://hipoct.embs.org/2024/registration-information/
+- https://api.crossref.org/works/10.1109/hi-poct64255.2024.10876202
+- https://api.crossref.org/works/10.1109/hi-poct54491.2022.9744063
+- https://portal.core.edu.au/conf-ranks/?search=point-of-care&by=all&source=ICORE2026
+unverified:
+- No edition after 2024 found on the EMBS conference site (checked 2027-01-01)
+last_verified: 2027-01-01

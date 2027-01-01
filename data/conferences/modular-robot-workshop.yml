@@ -1,0 +1,49 @@
+id: modular-robot-workshop
+name: Modular Robot Workshop (IROS)
+full_name: Workshop on Challenges and Application Prospects for Reconfigurable Modular Robots
+type: workshop
+tier: minor
+areas: [ai, systems]
+region: worldwide
+language: english
+frequency: annual
+organizer: Researchers from several universities and institutes, including the Italian Institute of Technology; co-located with IROS
+organizer_country: [international]
+proceedings: None (abstracts on the workshop website with the authors' consent)
+archival: false
+typical:
+  deadline_months: [9]
+  conference_months: [9, 10]
+links:
+  website: https://modular-robot-workshop.github.io/iros2026-modular-robot-workshop-site/
+notes:
+- Full-day IROS workshop on the design, control, planning and use of modular reconfigurable robots (first edition at IROS 2025 in Hangzhou, second at IROS 2026)
+- Extended abstracts of up to 4 pages in IROS format, shown as 5-minute spotlight talks, or poster presentations
+- Submissions are peer reviewed through OpenReview; hardware demonstrations are encouraged
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 2nd edition, with IROS 2026
+  start: 2026-09-27
+  end: 2026-09-27
+  location: Pittsburgh, PA, USA (with IROS 2026)
+  url: https://modular-robot-workshop.github.io/iros2026-modular-robot-workshop-site/
+  deadlines:
+  - kind: submission
+    date: 2026-09-12
+    time: "23:59"
+    tz: AoE
+    label: Extended abstracts and posters (extended from 2026-09-01)
+  - kind: notification
+    date: 2026-09-16
+    label: Notification (moved from 2026-09-15)
+  - kind: camera_ready
+    date: 2026-09-23
+    label: Final materials
+sources:
+- https://modular-robot-workshop.github.io/iros2026-modular-robot-workshop-site/
+- https://sites.google.com/view/iros2025-modularrobot/home
+- https://portal.core.edu.au/conf-ranks/?search=Modular&by=all&source=ICORE2026
+unverified:
+- No workshop at IROS 2027 announced as of 2027-01-01
+last_verified: 2027-01-01

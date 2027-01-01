@@ -1,0 +1,77 @@
+id: ashpc
+name: ASHPC
+full_name: Austrian-Slovenian HPC Meeting
+type: conference
+tier: minor
+areas: [systems, ai]
+region: europe
+language: english
+frequency: annual
+organizer: Jožef Stefan Institute (2027) and ASC Research Center, TU Wien (2026), with the Austrian HPC Association
+organizer_country: [europe]
+proceedings: ASHPC Booklet of Abstracts (DOI and ISBN, CC BY 4.0)
+archival: false
+typical:
+  deadline_months: [1, 2]
+  conference_months: [4]
+links:
+  website: https://ashpc.eu/
+notes:
+- Meeting of users and providers of supercomputers in Austria and Slovenia; also covers AI systems and the European HPC landscape
+- Continues the Austrian HPC Meetings (2015 to 2020); joint with Slovenia since 2021
+- Only abstracts are submitted (LaTeX template); accepted ones appear in an open booklet, so it is non-archival
+- Talks of 15 to 20 minutes and A0 posters
+- Special technical track on the architecture and operation of HPC and AI supercomputers
+- "A few student scholarships (200 EUR each for 2027, at most 5 students); they have an earlier abstract deadline"
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: ASHPC26
+  start: 2026-04-08
+  end: 2026-04-10
+  location: TU Wien, Vienna, Austria
+  url: https://ashpc.eu/event/27/
+  deadlines:
+  - kind: submission
+    date: 2026-02-22
+    label: Abstracts (extended)
+  - kind: notification
+    date: 2026-03-02
+- year: 2027
+  label: ASHPC27
+  start: 2027-04-05
+  end: 2027-04-08
+  location: Rimske Terme, Slovenia
+  url: https://ashpc.eu/event/29/
+  status: confirmed
+  deadlines:
+  - kind: other
+    date: 2026-12-20
+    label: Abstracts for student scholarships
+  - kind: other
+    date: 2027-01-14
+    label: Registration (no guaranteed hotel rooms afterwards)
+  - kind: submission
+    date: 2027-01-31
+    time: "23:59"
+    tz: CET
+    label: Abstracts (extended from 2026-12-20)
+  - kind: notification
+    date: 2027-01-11
+    label: Abstracts received until 2027-01-03
+  - kind: notification
+    date: 2027-02-15
+    label: All other abstracts
+sources:
+- https://ashpc.eu/
+- https://ashpc.eu/event/29/
+- https://ashpc.eu/event/29/abstracts/
+- https://ashpc.eu/event/29/page/42-organizers
+- https://ashpc.eu/event/27/
+- https://ashpc.eu/event/27/abstracts/
+- https://ashpc.eu/event/27/page/28-organizers
+- https://portal.core.edu.au/conf-ranks/?search=ASHPC&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Registration fee not found on the public pages
+- Original 2026 abstract deadline before the extension is not stated

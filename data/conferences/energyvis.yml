@@ -1,0 +1,57 @@
+id: energyvis
+name: EnergyVis
+full_name: Workshop on Energy Data Visualization
+type: workshop
+tier: minor
+areas: [data, vision]
+region: worldwide
+language: english
+frequency: irregular
+paused: Not among the IEEE VIS 2025 or IEEE VIS 2026 workshops and no newer edition on the workshop site (checked 2027-01-01)
+organizer: EnergyVis organizers from NREL, Monash University and partner universities, held with IEEE VIS
+organizer_country: [usa, australia, canada, europe]
+proceedings: IEEE Xplore (optional for accepted papers)
+archival: true
+typical:
+  deadline_months: [7]
+  conference_months: [10]
+links:
+  website: https://energyvis.org/
+notes:
+- Half-day workshop on visualization of energy data, smart grids and energy systems, with a focus on decision support in 2024
+- Short papers of up to 4 pages plus 1 to 2 pages of references; authors can choose to publish in IEEE Xplore
+- "Held with ACM e-Energy in 2020 and 2021, then with IEEE VIS in 2023 and 2024"
+- The 2024 edition was moved fully online because of hurricanes Helene and Milton
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 4th edition
+  start: 2024-10-14
+  end: 2024-10-14
+  location: Online (planned for St. Pete Beach, USA, with IEEE VIS 2024)
+  url: https://energyvis.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2024-07-05
+    tz: AoE
+    label: Short papers (extended from 2024-06-28)
+  - kind: notification
+    date: 2024-08-02
+    label: Extended from 2024-07-26
+  - kind: camera_ready
+    date: 2024-08-16
+    tz: AoE
+    label: Extended from 2024-08-09
+sources:
+- https://energyvis.org/
+- https://energyvis.org/EV2023.html
+- https://energyvis.org/EV2021.html
+- https://energyvis.org/EV2020.html
+- https://ieeevis.org/year/2024/info/workshops
+- https://ieeevis.org/year/2025/info/program/workshops
+- https://ieeevis.org/year/2026/info/program/workshops
+- https://portal.core.edu.au/conf-ranks/?search=EnergyVis&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2024 page gives the notification as August 2 in one place and August 1 in another

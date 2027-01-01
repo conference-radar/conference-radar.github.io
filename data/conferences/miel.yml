@@ -1,0 +1,39 @@
+id: miel
+name: MIEL
+full_name: International Conference on Microelectronics (Nis)
+type: conference
+tier: minor
+areas: [communications, general]
+region: europe
+language: english
+frequency: biennial
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [10]
+links:
+  website: https://miel.elfak.ni.ac.rs/
+notes:
+- Microelectronics conference held in Nis, Serbia, in autumn of odd years (October in 2023 and 2025, September in 2019 and 2021)
+- 2025 was the 34th edition and 2023 the 33rd
+- The 2023 and 2025 papers have IEEE DOIs and are in the IEEE proceedings of the conference
+- Not the same as ICM, the IEEE International Conference on Microelectronics held mostly in the Middle East and North Africa
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2023
+  label: 33rd MIEL
+  start: 2023-10-16
+  end: 2023-10-18
+  location: Nis, Serbia
+- year: 2025
+  label: 34th MIEL
+  start: 2025-10-13
+  end: 2025-10-16
+  location: Nis, Serbia
+sources:
+- https://api.crossref.org/works/10.1109/miel66332.2025.11261103
+- https://api.crossref.org/works/10.1109/miel58498.2023.10315807
+- https://portal.core.edu.au/conf-ranks/?search=MIEL&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The conference site miel.elfak.ni.ac.rs could not be opened securely on 2027-01-01 (incomplete TLS certificate chain), so the 2027 dates and deadlines announced there are not listed; the 2023 and 2025 dates come from the IEEE record of the papers

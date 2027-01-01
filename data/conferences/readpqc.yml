@@ -1,0 +1,58 @@
+id: readpqc
+name: ReAdPQC
+full_name: Workshop on Recent Advances in Post-Quantum Cryptography
+type: workshop
+tier: minor
+areas: [crypto, security]
+region: europe
+language: english
+frequency: annual
+organizer: Researchers from Italian and other universities (Marche Polytechnic, Genoa, Bari, Trento, Grenoble Alpes, Florida Atlantic); co-located with CIFRIS
+organizer_country: [europe]
+proceedings: De Cifris Koine (two-page abstracts, De Cifris Press)
+archival: false
+typical:
+  deadline_months: [8]
+  conference_months: [9, 10]
+links:
+  website: https://www.decifris.it/cifris26/workshops/
+notes:
+- Permanent workshop of CIFRIS, the Italian national cryptography conference; on its program every year since the first CIFRIS in December 2023
+- Covers multivariate, code-based, hash-based, lattice-based and isogeny-based cryptography
+- The 2026 edition was an afternoon session with four talks of 45 minutes
+- In 2025 there was an open call for talks, with abstracts of up to 2 pages and rolling review until the program was full
+- Each talk gets a two-page abstract in the De Cifris Koine book series, which is open access but not indexed, so the full paper can still be published elsewhere
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: ReAdPQC25, with CIFRIS25
+  start: 2025-09-12
+  end: 2025-09-12
+  location: Roma Tre University, Rome, Italy
+  url: https://www.decifris.it/cifris25/ReAdPQC25/
+  deadlines:
+  - kind: submission
+    date: 2025-08-10
+    label: Talk abstracts (rolling review from 2025-07-15)
+- year: 2026
+  label: ReAdPQC26, with CIFRIS26
+  start: 2026-10-05
+  end: 2026-10-05
+  location: Roma Tre University, Rome, Italy
+  url: https://www.decifris.it/cifris26/workshops/
+  deadlines:
+  - kind: camera_ready
+    date: 2026-09-04
+    label: Two-page abstract for Koine (accepted talks)
+sources:
+- https://www.decifris.it/cifris26/workshops/
+- https://www.decifris.it/cifris26/proceedings/
+- https://www.decifris.it/cifris25/ReAdPQC25/
+- https://www.decifris.it/cifris25/workshops/
+- https://www.decifris.it/cifris24/
+- https://www.decifris.it/cifris23/program/
+- https://portal.core.edu.au/conf-ranks/?search=ReAdPQC&by=all&source=ICORE2026
+unverified:
+- No call for talks found for 2026; the speakers may have been invited
+- ReAdPQC 2027 not announced yet
+last_verified: 2027-01-01

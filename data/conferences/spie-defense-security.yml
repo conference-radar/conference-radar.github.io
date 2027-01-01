@@ -1,0 +1,58 @@
+id: spie-defense-security
+name: SPIE Defense + Security
+full_name: SPIE Defense + Security
+type: conference
+tier: minor
+areas: [vision, ai, communications, security]
+region: north-america
+language: english
+frequency: annual
+organizer: SPIE
+organizer_country: [usa]
+proceedings: Proceedings of SPIE (SPIE Digital Library)
+archival: true
+fee: 980 USD SPIE member, 1,170 USD non-member, 540 USD student member until 2027-04-02, higher after (2027)
+typical:
+  deadline_months: [10]
+  conference_months: [4]
+links:
+  website: https://spie.org/conferences-and-exhibitions/defense-and-security
+notes:
+- Large annual SPIE symposium on sensors, infrared and spectral imaging, radar, lidar and laser systems for defense and security
+- Many parallel conferences in four tracks, including AI and machine learning for security and defense, autonomous sensing systems, target detection and pattern recognition, and multi-domain operations
+- Application tracks in 2027 are AI/ML, Counter-Tech, Microelectronics, Space and Sustainability
+- Submission is a 200 to 300 word abstract reviewed by the conference chairs; accepted authors send a manuscript about three weeks before the event
+- Papers and recorded talks are published in the SPIE Digital Library
+- Some conferences accept abstracts after the deadline
+- An exhibition runs next to the technical conferences
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  location: National Harbor, Maryland, USA
+  url: https://spie.org/Publications/Proceedings/Volume/14030
+- year: 2027
+  start: 2027-04-18
+  end: 2027-04-22
+  location: Orlando, Florida, USA
+  url: https://spie.org/conferences-and-exhibitions/defense-and-security
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-10-07
+    label: Abstracts (some conferences still accept late abstracts)
+  - kind: notification
+    date: 2027-01-06
+  - kind: camera_ready
+    date: 2027-03-31
+    label: Manuscripts due
+sources:
+- https://spie.org/conferences-and-exhibitions/defense-and-security
+- https://spie.org/conferences-and-exhibitions/defense-and-security/presenters/abstract-submission-guidelines
+- https://spie.org/conferences-and-exhibitions/defense-and-security/program/conferences
+- https://spie.org/conferences-and-exhibitions/defense-and-security/attend/registration
+- https://spie.org/Publications/Proceedings/Volume/14030
+- https://api.crossref.org/works/10.1117/12.3093582
+- https://portal.core.edu.au/conf-ranks/?search=SPIE&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Exact dates of the 2026 edition (the Crossref record of its proceedings gives 2026-04-26 to 2026-05-01 in National Harbor; no SPIE page with the dates could be opened)

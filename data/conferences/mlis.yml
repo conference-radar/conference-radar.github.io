@@ -1,0 +1,74 @@
+id: mlis
+name: MLIS
+full_name: International Conference on Machine Learning and Intelligent Systems
+type: conference
+tier: minor
+areas: [ai, data, vision]
+region: asia-pacific
+language: english
+frequency: annual
+organizer: MLIS Organizing Committee (secretariat in China)
+organizer_country: [china]
+proceedings: IOS Press, Frontiers in Artificial Intelligence and Applications (FAIA)
+archival: true
+indexing: [EI, Scopus]
+fee: 700 USD regular, 600 USD student (2027, early registration until 2027-09-15)
+typical:
+  deadline_months: [3, 9, 10]
+  conference_months: [11]
+links:
+  website: http://www.machinelearningconf.org/
+notes:
+- Annual since 2019; 2026 was the 8th edition, held together with CECNet 2026
+- Covers machine learning methods, data mining and knowledge systems, and vision and intelligent systems
+- Full papers go to the IOS Press FAIA book series (volume 420 for 2025, volume 393 for 2024); some are recommended to journals
+- Single-blind review with at least two reviewers per full paper
+- One registration covers a paper of up to 7 pages, 60 USD for each extra page
+- Abstract-only submissions are possible but are not formally published
+- Small event, with around 50 participants and about 35 proceedings papers in 2026
+- Recent hosts are Macao (2023), Kampar in Malaysia (2024), Hong Kong (2025) and Sanya (2026); online from 2020 to 2022
+- Run by its own organizing committee; the site names no society as sponsor
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2025
+  label: 7th MLIS
+  start: 2025-11-24
+  end: 2025-11-26
+  location: Hong Kong
+  url: https://www.pastconf.com/mlis/2025/
+  deadlines:
+  - kind: submission
+    date: 2025-09-20
+    label: Third round
+- year: 2026
+  label: 8th MLIS
+  start: 2026-11-25
+  end: 2026-11-28
+  location: Sanya, China
+  url: https://www.pastconf.com/mlis/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-10-10
+    label: Last round
+- year: 2027
+  label: 9th MLIS
+  start: 2027-11-17
+  end: 2027-11-20
+  location: Matsue, Japan
+  url: http://www.machinelearningconf.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-03-20
+    label: First round, full papers and abstracts
+sources:
+- http://www.machinelearningconf.org/
+- http://www.machinelearningconf.org/history.html
+- http://www.machinelearningconf.org/registration.html
+- http://www.machinelearningconf.org/author-guidelines.html
+- https://www.pastconf.com/mlis/2026/
+- https://www.pastconf.com/mlis/2025/
+- https://portal.core.edu.au/conf-ranks/?search=MLIS&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Later 2027 submission rounds (the site says a further round follows if needed)

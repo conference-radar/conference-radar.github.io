@@ -1,0 +1,73 @@
+id: ivmem
+name: IVMEM
+full_name: Ivannikov Memorial Workshop
+name_local: Международная конференция «Иванниковские чтения»
+type: conference
+tier: minor
+areas: [software, systems, security, data, ai]
+region: europe
+language: mixed
+frequency: annual
+organizer: Ivannikov Institute for System Programming of the Russian Academy of Sciences (ISP RAS)
+organizer_country: [other]
+proceedings: Proceedings of ISP RAS (Trudy ISP RAN) journal, ISSN 2079-8156
+archival: true
+indexing: [RSCI]
+fee: Free, including publication (2026)
+typical:
+  deadline_months: [4, 5]
+  conference_months: [5, 6]
+links:
+  website: https://ivannikov-ws.org/
+notes:
+- Annual conference in memory of V.P. Ivannikov, founder of ISP RAS, moving between cities; the site lists no 2023 edition
+- Sections on program analysis and operating systems, intelligent autonomous systems, data management and AI, linguistic analysis systems, and open source software for continuum mechanics
+- Since 2026 held together with SYRCoSE, a software engineering colloquium for young researchers
+- Papers of 8 to 20 pages in Russian or 7 to 15 pages in English, double-blind review through EasyChair
+- "Earlier places: Yerevan, Veliky Novgorod (2024), Orel, Nizhny Novgorod, Kazan and Irkutsk (2025)"
+- Separate from the ISP RAS Open Conference, which the same institute holds in Moscow in December
+- Not listed in the CORE ICORE2026 portal
+editions:
+- year: 2025
+  start: 2025-06-26
+  end: 2025-06-27
+  location: Irkutsk, Russia
+  url: https://ivannikov-ws.org/2025/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-05-22
+    time: "23:59"
+    tz: UTC+3
+  - kind: notification
+    date: 2025-06-02
+  - kind: camera_ready
+    date: 2025-07-11
+- year: 2026
+  start: 2026-05-28
+  end: 2026-05-30
+  location: Etnomir, Kaluga region, Russia
+  url: https://ivannikov-ws.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-04-15
+    time: "23:59"
+    tz: UTC+3
+    label: Papers (extended from 2026-04-10)
+  - kind: notification
+    date: 2026-04-30
+  - kind: other
+    date: 2026-05-11
+    label: Registration
+sources:
+- https://ivannikov-ws.org/
+- https://ivannikov-ws.org/en/
+- https://ivannikov-ws.org/2025/
+- https://ivannikov-ws.org/2024/
+- https://www.ispras.ru/events/mezhdunarodnaya_konferentsiya_ivannikovskie_chteniya/
+- https://portal.core.edu.au/conf-ranks/?search=Ivannikov&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2027 edition is not announced on the official site
+- CCF 2026 rank checked only in a mirrored copy of the list (not listed there); the ccf.org.cn page did not open

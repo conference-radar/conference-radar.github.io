@@ -1,0 +1,67 @@
+id: cipcv
+name: CIPCV
+full_name: International Conference on Intelligent Perception and Computer Vision
+type: conference
+tier: minor
+areas: [vision, ai]
+region: china
+language: english
+frequency: irregular
+organizer: Society of Advanced Science and Engineering
+organizer_country: [china]
+proceedings: IEEE Xplore (CPS) for 2025; the 2027 publisher is not named
+archival: true
+fee: 580 USD regular author, 520 USD student author (2027, early bird)
+typical:
+  deadline_months: [2]
+  conference_months: [5, 8]
+links:
+  website: https://www.cipcv.org/
+notes:
+- Small conference on computer vision, pattern recognition and intelligent perception, chaired from Shanghai Jiao Tong University
+- "Held in Xi'an (2023), Xiamen (2024) and Hangzhou (2025); the 4th edition is in Shanghai in 2027, with no 2026 edition listed"
+- The site says the 2023 to 2025 proceedings were published by CPS and indexed by Ei Compendex and Scopus
+- Full papers of 5 to 10 pages in English, reviewed by at least two experts; extra fee from the sixth page
+- An abstract-only option allows a talk without publication
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 3rd edition
+  start: 2025-05-16
+  end: 2025-05-18
+  location: Hangzhou, China
+  url: https://www.cipcv.org/2025.html
+- year: 2027
+  label: 4th edition
+  start: 2027-08-20
+  end: 2027-08-22
+  location: Shanghai, China
+  url: https://www.cipcv.org/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2027-02-20
+    tz: AoE
+  - kind: submission
+    date: 2027-02-25
+    tz: AoE
+    label: Full papers
+  - kind: notification
+    date: 2027-03-25
+    tz: AoE
+  - kind: other
+    date: 2027-04-25
+    tz: AoE
+    label: Registration
+sources:
+- https://www.cipcv.org/
+- https://www.cipcv.org/submission.html
+- https://www.cipcv.org/registration.html
+- https://www.cipcv.org/organzing.html
+- https://www.cipcv.org/2025.html
+- https://www.cipcv.org/2024.html
+- https://www.cipcv.org/2023.html
+- https://portal.core.edu.au/conf-ranks/?search=CIPCV&by=all&source=ICORE2026
+unverified:
+- Country of the sponsoring society is not stated; China assumed from the chairs and the venues
+last_verified: 2027-01-01

@@ -1,0 +1,73 @@
+id: ood-robotics
+name: OOD Robotics
+full_name: Workshop on Out-of-Distribution Generalization in Robotics
+type: workshop
+tier: minor
+areas: [ai]
+region: north-america
+language: english
+frequency: irregular
+organizer: Researchers from Stanford University and other institutions
+organizer_country: [usa]
+proceedings: None (non-archival, papers on the workshop website)
+archival: false
+typical:
+  deadline_months: [6, 10]
+  conference_months: [6, 11]
+links:
+  website: https://sites.google.com/stanford.edu/ood-workshop-rss-25/home
+notes:
+- Workshop on reliable robot learning under distribution shift, subtitled Towards Reliable Learning-Based Autonomy
+- First held at CoRL 2023 in Atlanta, then at RSS 2025 in Los Angeles
+- Topics include detecting distribution shift, uncertainty quantification, domain adaptation, continual learning and risk-aware decision making
+- Papers of up to 6 pages (2025; 4 pages in 2023) plus references and appendices, double-blind review on OpenReview
+- Work under review or already published elsewhere can be submitted
+- Accepted papers get a short spotlight talk and a poster, on site only
+editions:
+- year: 2023
+  label: 1st edition, at CoRL 2023
+  start: 2023-11-06
+  end: 2023-11-06
+  location: Atlanta, Georgia, USA
+  url: https://sites.google.com/stanford.edu/corl2023ood
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2023-10-11
+    time: "23:59"
+    tz: AoE
+    label: Papers (extended from 2023-10-06)
+  - kind: notification
+    date: 2023-10-16
+  - kind: camera_ready
+    date: 2023-10-30
+    time: "23:59"
+    tz: AoE
+- year: 2025
+  label: 2nd edition, at RSS 2025
+  start: 2025-06-25
+  end: 2025-06-25
+  location: Los Angeles, California, USA
+  url: https://sites.google.com/stanford.edu/ood-workshop-rss-25/home
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-06-01
+    time: "23:59"
+    tz: AoE
+    label: Papers (extended from 2025-05-25)
+  - kind: notification
+    date: 2025-06-09
+  - kind: camera_ready
+    date: 2025-06-18
+    time: "23:59"
+    tz: AoE
+    label: Camera-ready (extended from 2025-06-13)
+sources:
+- https://sites.google.com/stanford.edu/ood-workshop-rss-25/home
+- https://sites.google.com/stanford.edu/ood-workshop-rss-25/call-for-papers
+- https://sites.google.com/stanford.edu/corl2023ood
+- https://sites.google.com/stanford.edu/corl2023ood/call-for-papers
+last_verified: 2027-01-01
+unverified:
+- No edition after 2025 found

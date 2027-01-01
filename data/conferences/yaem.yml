@@ -1,0 +1,58 @@
+id: yaem
+name: YAEM
+full_name: National Congress on Operations Research and Industrial Engineering (Turkey)
+name_local: Yöneylem Araştırması ve Endüstri Mühendisliği Ulusal Kongresi
+type: conference
+tier: domestic
+areas: [general, ai, data]
+region: middle-east
+language: mixed
+frequency: annual
+organizer: Yöneylem Araştırması Derneği (YAD, the Turkish operations research society) with a host university
+organizer_country: [other]
+proceedings: Book of abstracts (PDF on the congress website)
+archival: false
+fee: 7,200 TRY early, 8,000 TRY late; students 3,600 / 4,000 TRY (2026)
+typical:
+  deadline_months: [5]
+  conference_months: [6, 7]
+links:
+  website: https://www.yad.org.tr/en/yaem/kongreler/
+notes:
+- Turkish national congress on operations research and industrial engineering, hosted by a different university each year
+- Operations research venue, at the edge of the EECS scope
+- Topics include optimization, metaheuristics, simulation, machine learning, data mining, decision support and generative AI
+- Submission is by abstract through Microsoft CMT; the 2026 book has abstracts in Turkish and English
+- Includes a student project competition, an applied project award and a session for early career researchers
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 45th edition
+  start: 2026-06-29
+  end: 2026-07-01
+  location: Istanbul, Turkey (Istanbul Technical University, Maçka Campus)
+  url: https://yaem2026.itu.edu.tr/
+  deadlines:
+  - kind: submission
+    date: 2026-05-15
+    label: Abstracts
+  - kind: notification
+    date: 2026-05-25
+  - kind: other
+    date: 2026-06-08
+    label: Early registration
+- year: 2027
+  label: Planned for June 2027 (days not yet announced)
+  location: Ankara, Turkey (Hacettepe University)
+  url: https://www.yad.org.tr/en/yaem/kongreler/
+  status: tentative
+sources:
+- https://yaem2026.itu.edu.tr/
+- https://yaem2026.itu.edu.tr/download/YAEM2026_Proceedings.pdf
+- https://www.yad.org.tr/en/yaem/kongreler/
+- https://www.yad.org.tr/en/hakkinda/
+- https://portal.core.edu.au/conf-ranks/?search=YAEM&by=all&source=ICORE2026
+unverified:
+- The 2027 days and deadlines are not announced
+- Deadline time and time zone not stated
+last_verified: 2027-01-01

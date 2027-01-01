@@ -1,0 +1,59 @@
+id: icrca
+name: ICRCA
+full_name: International Conference on Robotics, Control and Automation
+type: conference
+tier: minor
+areas: [ai, systems]
+region: asia-pacific
+language: english
+frequency: annual
+organizer: Conference secretariat (company not named), co-sponsored by the IEEE Control Systems Society and the University of Aizu (2027)
+proceedings: IEEE Xplore
+archival: true
+indexing: [EI Compendex, Scopus]
+fee: 620 USD regular, 360 USD student (2027, early)
+typical:
+  deadline_months: [1]
+  conference_months: [1, 3]
+links:
+  website: https://www.icrca.org/
+notes:
+- Annual conference on intelligent control, robotics, signal processing, sensors and automation, held since 2016
+- Proceedings are in IEEE Xplore since 2022; the 2017 to 2021 editions were in the ACM International Conference Proceeding Series
+- "Recent places: Shanghai (2024 and 2025), Osaka (2026), Aizuwakamatsu (2027)"
+- Shared the dates and place with ICRMV from 2017 to 2026
+- Papers of at least 4 pages, extra pages charged above 6; an abstract-only track allows a talk without publication
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 10th edition
+  start: 2026-03-28
+  end: 2026-03-30
+  location: Osaka, Japan
+  url: https://www.icrca.org/history.html
+- year: 2027
+  label: 11th edition
+  start: 2027-03-26
+  end: 2027-03-28
+  location: Aizuwakamatsu, Japan
+  url: https://www.icrca.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-20
+    label: Full paper or abstract
+  - kind: notification
+    date: 2027-02-15
+  - kind: camera_ready
+    date: 2027-03-01
+    label: Camera-ready and registration
+sources:
+- https://www.icrca.org/
+- https://www.icrca.org/sub.html
+- https://www.icrca.org/reg.html
+- https://www.icrca.org/history.html
+- https://portal.core.edu.au/conf-ranks/?search=ICRCA&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The organizing company is not named, so organizer_country is left out
+- Deadline time and time zone not stated

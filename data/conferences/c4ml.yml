@@ -1,0 +1,56 @@
+id: c4ml
+name: C4ML
+full_name: Workshop on Compilers for Machine Learning
+type: workshop
+tier: minor
+areas: [systems, ai, software]
+region: worldwide
+language: english
+frequency: annual
+organizer: Researchers from Google, Nvidia, Intel and the University of Münster (2027), co-located with CGO
+organizer_country: [international]
+proceedings: None (no formal proceedings; papers and slides optionally on the website)
+archival: false
+typical:
+  deadline_months: [1]
+  conference_months: [2, 3]
+links:
+  website: https://c4ml.org/
+notes:
+- Workshop at CGO on compilers for machine learning; 8th edition in 2027
+- Topics include ML compilers, code generation for GPUs and accelerators, hardware-software co-design, verification of ML compiler passes, and ML used inside compilers
+- Extended abstracts or papers of 1 to 4 double-column pages, submitted through HotCRP
+- Informal forum open to work in progress; the 2026 program had 10 presentations
+- Previous editions in Washington DC 2019, San Diego 2020, online 2021, Montreal 2023, Edinburgh 2024, Las Vegas 2025 and Sydney 2026; no 2022 edition in the archive
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 7th C4ML
+  start: 2026-02-01
+  end: 2026-02-01
+  location: Sydney, Australia
+  url: https://c4ml.org/2026/
+- year: 2027
+  label: 8th C4ML (one day, 20 or 21 March)
+  start: 2027-03-20
+  end: 2027-03-21
+  location: Salt Lake City, Utah, USA
+  url: https://c4ml.org/
+  status: tentative
+  deadlines:
+  - kind: submission
+    date: 2027-01-22
+    tz: AoE
+    label: Extended abstracts and papers
+  - kind: notification
+    date: 2027-01-29
+sources:
+- https://c4ml.org/
+- https://c4ml.org/2026/
+- https://conf.researchr.org/home/cgo-2027
+- https://conf.researchr.org/track/cgo-2027/cgo-2027-workshops-and-tutorials
+- https://portal.core.edu.au/conf-ranks/?search=C4ML&by=all&source=ICORE2026
+unverified:
+- The 2027 day (Saturday 20 or Sunday 21 March) is not fixed yet, and the site calls its deadlines tentative until the CGO 2027 workshop schedule is final
+- "The CGO 2027 workshop page does not list C4ML yet (it names two workshops and says more to be announced, checked 2027-01-01)"
+last_verified: 2027-01-01

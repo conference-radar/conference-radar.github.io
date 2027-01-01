@@ -1,0 +1,60 @@
+id: ctdr
+name: CTDR
+full_name: National Contest of PhD and MSc Theses on Robotics (SBR)
+name_local: Concurso de Teses e Dissertações em Robótica
+type: workshop
+tier: domestic
+areas: [ai]
+region: latin-america
+language: mixed
+frequency: annual
+organizer: SBC (Sociedade Brasileira de Computação), co-located with SBR
+organizer_country: [other]
+proceedings: SBC OpenLib (SOL), Anais Estendidos do SBR e WRE
+archival: true
+typical:
+  deadline_months: [8]
+  conference_months: [10, 11]
+links:
+  website: https://www.natalnet.br/sbr2026/ctdr.html
+notes:
+- Contest for the best PhD and master's theses in robotics finished at Brazilian universities, held with SBR and WRE
+- The 2026 edition took works finished between November 2024 and November 2026
+- Papers of up to 12 pages in SBC format, in English or Portuguese, sent with the full thesis through JEMS
+- The advisor and co-advisors are the only co-authors allowed
+- The five best papers per category are presented at CTDR, the others with the SBR papers; finalists get 20 minutes plus 10 for questions
+- All CTDR papers are published in SBC OpenLib (SOL) with a DOI; 7 papers in the 2025 volume
+- At least one of the top three works is invited to the Journal of Intelligent and Robotic Systems
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-10-13
+  end: 2025-10-15
+  location: Vitória, Brazil (with SBR 2025)
+  url: https://sol.sbc.org.br/index.php/sbrlars_estendido/issue/view/1608
+- year: 2026
+  start: 2026-11-23
+  end: 2026-11-23
+  location: João Pessoa, Brazil (with SBR 2026)
+  url: https://www.natalnet.br/sbr2026/ctdr.html
+  deadlines:
+  - kind: submission
+    date: 2026-08-30
+    label: Extended from 2026-08-23
+  - kind: notification
+    date: 2026-10-09
+    label: Extended from 2026-10-04
+  - kind: camera_ready
+    date: 2026-11-13
+    label: Extended from 2026-10-25
+sources:
+- https://www.natalnet.br/sbr2026/ctdr.html
+- https://www.natalnet.br/sbr2026/
+- https://sol.sbc.org.br/index.php/sbrlars_estendido/issue/current
+- https://sol.sbc.org.br/index.php/sbrlars_estendido/issue/archive
+- https://portal.core.edu.au/conf-ranks/?search=CTDR&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2026 volume was not yet in the SBC OpenLib archive on 2027-01-01
+- CTDR 2027 (SBR 2027) dates and location not yet announced
+- Exact CTDR day within SBR 2025 (the edition dates are those of SBR)

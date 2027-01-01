@@ -1,0 +1,55 @@
+id: key-symposium
+name: KeY Symposium
+full_name: KeY Symposium (Deductive Program Verification)
+type: workshop
+tier: minor
+areas: [software]
+region: europe
+language: english
+frequency: annual
+organizer: The KeY Project (2026 scientific program by TU Darmstadt and KIT, local organizer Thomas Baar)
+organizer_country: [europe]
+proceedings: None (talks only)
+archival: false
+typical:
+  deadline_months: [5, 6]
+  conference_months: [8]
+links:
+  website: https://www.key-project.org/key-symposium/
+notes:
+- Annual workshop of the KeY project, which develops a theorem prover for the deductive verification of Java programs
+- Open to researchers interested in KeY and related topics such as program logics, specification and verification tools
+- No paper submission; participants register a standard talk (25 to 30 minutes) or a short talk (15 minutes)
+- Small meeting with a keynote, breakout or developer sessions and a hike
+- Held since 2002 with a gap from 2020 to 2022; Bergen 2023, Bad Herrenalb 2024, Manigod 2025, Berlin 2026
+editions:
+- year: 2025
+  start: 2025-08-05
+  end: 2025-08-08
+  location: Manigod, France (Chalet Giersch)
+  url: https://www.key-project.org/key-symposium-2025/
+  deadlines:
+  - kind: other
+    date: 2025-05-19
+    label: Registration
+- year: 2026
+  start: 2026-08-05
+  end: 2026-08-07
+  location: Berlin, Germany (HTW Berlin, Campus Wilhelminenhof)
+  url: https://www.key-project.org/key-symposium-2026/
+  deadlines:
+  - kind: other
+    date: 2026-05-18
+    label: Registration
+  - kind: submission
+    date: 2026-06-22
+    label: Talk registration
+sources:
+- https://www.key-project.org/key-symposium/
+- https://www.key-project.org/key-symposium-2026/
+- https://www.key-project.org/key-symposium-2026/schedule/
+- https://www.key-project.org/key-symposium-2025/
+last_verified: 2027-01-01
+unverified:
+- No proceedings are mentioned on the symposium pages, which only ask for talks
+- 2027 dates (not announced)

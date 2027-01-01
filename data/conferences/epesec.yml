@@ -1,0 +1,59 @@
+id: epesec
+name: EPESec
+full_name: International Workshop on Electrical Power and Energy Systems Safety, Security and Resilience
+type: workshop
+tier: minor
+areas: [security]
+region: europe
+language: english
+frequency: annual
+paused: Not among the workshops listed for ARES 2026 (checked 2027-01-01)
+organizer: Chairs from NTNU, inCITES Consulting, TNO and ENCS (co-located workshop of ARES)
+organizer_country: [europe]
+proceedings: ACM DL (ICPS, with ARES 2024)
+archival: true
+typical:
+  deadline_months: [5]
+  conference_months: [7, 8]
+links:
+  website: https://2024.ares-conference.eu/epesec
+notes:
+- Workshop of the ARES EU Projects Symposium, held with ARES (International Conference on Availability, Reliability and Security)
+- Security, safety and resilience of power grids and energy systems, including operational technology, digital twins, threat detection and incident response
+- 2024 papers had at least three reviewers, a target acceptance rate below 50%, and the same submission guidelines as ARES
+- The 2025 edition was a 90-minute session of presentations by the EU project eFORT, with no papers listed in the program
+- Different from EPES-SPR, the workshop on a similar topic at IEEE CSR
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 5th edition
+  start: 2024-07-30
+  end: 2024-07-30
+  location: Vienna, Austria
+  url: https://2024.ares-conference.eu/epesec
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2024-05-15
+    label: Workshop papers (extended)
+  - kind: notification
+    date: 2024-05-29
+  - kind: camera_ready
+    date: 2024-06-18
+- year: 2025
+  label: 6th edition
+  start: 2025-08-11
+  end: 2025-08-11
+  location: Ghent, Belgium
+  url: https://2025.ares-conference.eu/program/workshops/
+  status: confirmed
+sources:
+- https://2024.ares-conference.eu/epesec
+- https://2025.ares-conference.eu/program/workshops/
+- https://2025.ares-conference.eu/data/sessions.json
+- https://www.ares-conference.eu/conference/workshops
+- https://www.ares-conference.eu/archive
+- https://portal.core.edu.au/conf-ranks/?search=EPESec&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Whether the workshop returns at ARES 2027 (Venice, 24 to 27 August 2027); its workshop list is not published yet

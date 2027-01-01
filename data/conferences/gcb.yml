@@ -1,0 +1,61 @@
+id: gcb
+name: GCB
+full_name: German Conference on Bioinformatics
+type: conference
+tier: minor
+areas: [data, ai]
+region: europe
+language: english
+frequency: annual
+organizer: DECHEMA with a German host university
+organizer_country: [europe]
+proceedings: None (participants only)
+archival: false
+typical:
+  deadline_months: [5]
+  conference_months: [9]
+links:
+  website: https://gcb2027.de/
+notes:
+- Annual international meeting of the bioinformatics community in Germany; the 2026 edition marked its 40th anniversary
+- About 270 participants in recent years
+- Contributions are abstracts for talks or posters; poster abstracts have a later last-minute deadline
+- Abstracts are given to participants in the DECHEMA event app; the 2026 site mentions no proceedings volume
+- Hands-on workshops on the first day, for example on pangenomics, workflows and trustworthy machine learning
+- Moves between German universities (Düsseldorf 2025, Saarbrücken 2026, Tübingen 2027)
+- Supported by the de.NBI network and the German bioinformatics special interest group (Fachgruppe Bioinformatik)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-09-22
+  end: 2026-09-25
+  location: Saarland University, Saarbrücken, Germany
+  url: https://gcb2026.de/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-05-03
+    label: Abstracts for talks
+  - kind: submission
+    date: 2026-08-06
+    label: Last-minute poster abstracts
+- year: 2027
+  start: 2027-09-20
+  end: 2027-09-22
+  location: University of Tübingen (Hörsaalzentrum Morgenstelle), Tübingen, Germany
+  url: https://gcb2027.de/
+  status: confirmed
+sources:
+- https://gcb2027.de/
+- https://gcb2027.de/Info/Venue.html
+- https://gcb2026.de/
+- https://gcb2026.de/gcb2026_programme.html
+- https://gcb2026.de/gcb2026_programme/_/GCB-Programm-overview-2026_web+-+Kopie.pdf
+- https://gcb2026.de/gcb2026_workshops.html
+- https://gcb2026.de/gcb2026_support.html
+- https://dechema.converia.de/frontend/index.php?sub=867
+- https://gcb2025.de/
+- https://portal.core.edu.au/conf-ranks/?search=Bioinformatics&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Submission deadlines for 2027 are not announced yet

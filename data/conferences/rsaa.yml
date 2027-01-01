@@ -1,0 +1,59 @@
+id: rsaa
+name: RSAA (formerly RSEAA)
+full_name: Research Software Asia Australia Conference
+type: conference
+tier: minor
+areas: [software]
+region: online
+language: english
+frequency: annual
+organizer: RSE Asia Association and RSE Association of Australia and New Zealand
+organizer_country: [australia, new-zealand, international]
+proceedings: None (talk abstracts on the conference website)
+archival: false
+typical:
+  deadline_months: [5, 6]
+  conference_months: [8, 9]
+links:
+  website: https://rseaa.org/
+notes:
+- Online conference of the research software engineering communities in Asia, Australia and New Zealand; fifth edition in 2026
+- Called the RSE Asia Australia Unconference (RSEAA) until 2024
+- Submissions are abstracts of 150 to 300 words for lightning talks (5 min), demos (10 min) or presentations (15 min); reviewed through Microsoft CMT
+- Beginners and early-career speakers are encouraged to submit
+- Scholarships for free participation and accessibility micro-grants of 50 AUD were offered in 2026
+editions:
+- year: 2025
+  label: RSAA25
+  start: 2025-09-17
+  end: 2025-09-19
+  location: Online
+  url: https://rseaa.org/RSEAA25
+  deadlines:
+  - kind: submission
+    date: 2025-06-22
+    label: Call for proposals
+  - kind: notification
+    date: 2025-07-31
+- year: 2026
+  label: RSAA26
+  start: 2026-08-25
+  end: 2026-08-28
+  location: Online
+  url: https://rseaa.org/RSEAA26
+  deadlines:
+  - kind: submission
+    date: 2026-05-29
+    label: Call for proposals
+  - kind: notification
+    date: 2026-07-07
+sources:
+- https://rseaa.org/
+- https://rseaa.org/RSEAA26
+- https://rseaa.org/RSEAA25
+- https://rseaa.org/RSEAA24
+- https://rseaa.org/rsaa26_author_guidelines
+- https://rseaa.org/rsaa26_program
+unverified:
+- The 2027 edition is not announced yet (checked 2027-01-01)
+last_verified: 2027-01-01

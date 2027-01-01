@@ -1,0 +1,63 @@
+id: edhpc
+name: EDHPC
+full_name: European Data Handling & Data Processing Conference
+type: conference
+tier: minor
+areas: [systems, communications, ai]
+region: europe
+language: english
+frequency: biennial
+organizer: European Space Agency (ESA)
+organizer_country: [europe]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  deadline_months: [3]
+  conference_months: [10]
+links:
+  website: https://atpi.eventsair.com/edhpc-2027
+notes:
+- ESA conference on on-board computers, data handling, data processing, microelectronics and flight software for space
+- Topics include AI on space hardware, FPGAs and processors, neuromorphic computing, on-board networks, secure on-board architectures and RF signal processing
+- Held every two years since 2023, with tutorials and an industrial exhibition
+- Selection is by abstract; the full paper is due a few weeks before the conference
+- The 2023 proceedings are in IEEE Xplore
+- Held in Juan-les-Pins (2023), Elche (2025) and Turin (2027)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 2nd edition
+  start: 2025-10-13
+  end: 2025-10-17
+  location: Elche, Spain
+  url: https://atpi.eventsair.com/edhpc-2025
+  status: confirmed
+- year: 2027
+  label: 3rd edition
+  start: 2027-10-25
+  end: 2027-10-29
+  location: Turin, Italy
+  url: https://atpi.eventsair.com/edhpc-2027
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2027-03-15
+  - kind: notification
+    date: 2027-05-13
+    label: Abstract acceptance
+  - kind: submission
+    date: 2027-09-16
+    label: Full paper (accepted abstracts)
+sources:
+- https://atpi.eventsair.com/edhpc-2027
+- https://atpi.eventsair.com/edhpc-2027/calendar-of-events
+- https://atpi.eventsair.com/edhpc-2027/call-for-abstracts
+- https://atpi.eventsair.com/edhpc-2027/topics
+- https://atpi.eventsair.com/edhpc-2025
+- https://indico.esa.int/event/445/
+- https://portal.core.edu.au/conf-ranks/?search=EDHPC&by=all&source=ICORE2026
+unverified:
+- The publisher is confirmed for 2023 only; the 2025 and 2027 sites do not name one
+- The 2025 deadlines are no longer shown on the 2025 site
+- Deadline time and time zone not stated
+last_verified: 2027-01-01

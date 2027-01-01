@@ -1,0 +1,73 @@
+id: orbel
+name: ORBEL
+full_name: Belgian Conference on Operations Research (Annual Conference of the Belgian Operational Research Society)
+type: conference
+tier: minor
+areas: [general, ai, data]
+region: europe
+language: english
+frequency: annual
+organizer: Belgian Operational Research Society (ORBEL) with a host university (Ghent University in 2027)
+organizer_country: [europe]
+proceedings: None (booklet of abstracts)
+archival: false
+fee: "100 EUR student, 220 EUR regular, 190 EUR retired, including ORBEL membership; dinner 100 EUR (2027)"
+typical:
+  deadline_months: [11]
+  conference_months: [1, 2]
+links:
+  website: https://www.orbel.be/activities-orbel.php
+notes:
+- Yearly meeting of the Belgian operations research society, covering optimization, simulation, data science and decision making
+- Operations research venue, at the edge of the EECS scope
+- Extended abstracts in English of at most two pages, in LaTeX; one submission per presenter
+- The society says the 2027 abstract deadline is earlier than in previous years
+- More than one hundred researchers take part each year, many of them young researchers
+- The best master thesis in operations research receives the ORBEL award at the conference
+- Usually held in late January or early February; the 2022 and 2023 editions were in September and May
+- The 2025 edition was a joint conference with the Dutch NGB in Maastricht
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 40th edition
+  start: 2026-02-05
+  end: 2026-02-06
+  location: KU Leuven, Belgium
+  url: https://feb.kuleuven.be/orbel40
+  status: confirmed
+  deadlines:
+  - kind: notification
+    date: 2026-01-09
+- year: 2027
+  label: 41st edition
+  start: 2027-02-02
+  end: 2027-02-03
+  location: Ghent University, Ghent, Belgium
+  url: https://orbel2027.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-11-27
+    label: Extended abstracts
+  - kind: notification
+    date: 2026-12-11
+  - kind: other
+    date: 2026-12-18
+    label: Registration
+sources:
+- https://orbel2027.org/
+- https://orbel2027.org/call
+- https://orbel2027.org/registration
+- https://orbel2027.org/practical
+- https://www.orbel.be/news-letter-display.php?id=724
+- https://www.orbel.be/activities-orbel.php
+- https://feb.kuleuven.be/orbel40/important-dates
+- https://www.orbel.be/orbel36/progdetail.php
+- https://www.orbel.be/orbel37/program.php
+- https://www.maastrichtuniversity.nl/events/joint-orbel-ngb-conference-operations-research-maastricht-university/conference-programme
+- https://portal.core.edu.au/conf-ranks/?search=ORBEL&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The booklet of abstracts is confirmed for 2022, 2023 and 2025; the 2027 pages do not say how abstracts are published
+- The 2026 site only shows abstract submission as closed, so that deadline is not listed
+- The 2027 site calls 2026-12-18 the registration deadline, while the society news calls it the end of early registration

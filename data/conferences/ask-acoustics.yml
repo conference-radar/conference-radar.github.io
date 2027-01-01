@@ -1,0 +1,82 @@
+id: ask-acoustics
+name: ASK Conference (Acoustics)
+full_name: Acoustical Society of Korea Spring and Autumn Conferences
+name_local: 한국음향학회 춘계/추계 학술발표대회
+type: conference
+tier: domestic
+areas: [communications, ai]
+region: korea
+language: korean
+frequency: multiple-per-year
+organizer: Acoustical Society of Korea (ASK, 한국음향학회)
+organizer_country: [korea]
+proceedings: ASK conference proceedings (extended abstracts, searchable on the society website for members)
+archival: false
+fee: "Early registration: 260,000 KRW member, 130,000 KRW student member, 310,000 KRW non-member, 150,000 KRW non-member student (2026 autumn)"
+typical:
+  deadline_months: [3, 9]
+  conference_months: [4, 5, 11]
+links:
+  website: http://www.ask.or.kr/
+notes:
+- National meeting of the Acoustical Society of Korea (founded in 1981), held every spring and autumn
+- Covers all of acoustics, including speech, AI for audio, acoustic signal processing, underwater acoustics and sonar, noise control and ultrasound
+- The spring meeting is held together with the underwater acoustics conference (41st in 2026); the autumn meeting includes the society's general assembly
+- "Two steps: a talk application, then an extended abstract of 1 to 4 pages a few days later"
+- The society's journal (JASK) is a separate publication, listed in Scopus and ESCI
+- The autumn 2025 meeting was joint with the Korean Society for Music Perception and Cognition
+- Not the KIPS Annual Symposium, which also uses the short name ASK
+editions:
+- year: 2026
+  label: Spring 2026
+  start: 2026-05-20
+  end: 2026-05-22
+  location: Booyoung Hotel & Resort, Seogwipo, Jeju, Korea
+  url: http://www.ask.or.kr/bbs/board.php?bo_table=notice&wr_id=368
+  deadlines:
+  - kind: abstract
+    date: 2026-03-27
+    label: Talk application
+  - kind: submission
+    date: 2026-04-03
+    label: Extended abstract (1 to 4 pages)
+  - kind: other
+    date: 2026-04-27
+    label: Early registration closes
+- year: 2026
+  label: Autumn 2026
+  start: 2026-11-09
+  end: 2026-11-11
+  location: BEXCO, Busan, Korea
+  url: http://www.ask.or.kr/bbs/board.php?bo_table=notice&wr_id=382
+  deadlines:
+  - kind: abstract
+    date: 2026-09-28
+    label: Talk application
+  - kind: submission
+    date: 2026-09-30
+    label: Extended abstract (1 to 4 pages)
+  - kind: other
+    date: 2026-10-19
+    label: Early registration closes
+- year: 2027
+  label: Spring 2027
+  start: 2027-04-21
+  end: 2027-04-23
+  location: Booyoung Hotel & Resort, Seogwipo, Jeju, Korea
+  url: http://www.ask.or.kr/
+  status: confirmed
+sources:
+- http://www.ask.or.kr/
+- http://www.ask.or.kr/bbs/content.php?co_id=academic_info
+- http://www.ask.or.kr/bbs/board.php?bo_table=notice&wr_id=382
+- http://www.ask.or.kr/bbs/board.php?bo_table=notice&wr_id=387
+- http://www.ask.or.kr/bbs/board.php?bo_table=notice&wr_id=368
+- http://www.ask.or.kr/bbs/board.php?bo_table=notice&wr_id=373
+- http://www.ask.or.kr/bbs/group.php?gr_id=conference
+- http://www.ask.or.kr/bbs/content2.php?co_id=library
+- https://portal.core.edu.au/conf-ranks/?search=Acoustic&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Deadlines for spring 2027 not yet published
+- Borderline scope; part of the program is non-EE acoustics (architectural, vehicle noise, vibration)

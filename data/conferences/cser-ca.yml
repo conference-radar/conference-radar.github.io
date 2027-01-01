@@ -1,0 +1,58 @@
+id: cser-ca
+name: CSER (Canada)
+full_name: Consortium for Software Engineering Research Meeting
+type: workshop
+tier: minor
+areas: [software, ai]
+region: north-america
+language: english
+frequency: multiple-per-year
+organizer: Consortium for Software Engineering Research (CSER) with a host university
+organizer_country: [canada]
+proceedings: None (talks and posters only)
+archival: false
+typical:
+  deadline_months: [5, 10]
+  conference_months: [5, 11]
+links:
+  website: https://www.cser.ca/
+notes:
+- Meeting of the software engineering research community in Canada, held twice a year in spring and fall
+- The fall meeting is usually on the Monday of IEEE CASCON, and a CASCON registration is needed; the spring meeting moves between Canadian universities
+- No papers are asked for; proposals for short research talks, student talks and posters need only a title and a short text
+- Student talks last about 10 to 15 minutes; new faculty members are invited to introduce their research
+- Recent topics include LLM coding agents, log analysis, testing and AI infrastructure bugs
+- Not the same event as the Conference on Systems Engineering Research, also called CSER
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: Spring 2026
+  start: 2026-05-26
+  end: 2026-05-27
+  location: Edmonton, Canada
+  url: https://www.cser.ca/2026s/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-05-12
+    label: Research talk and student proposals
+- year: 2026
+  label: Fall 2026, with IEEE CASCON 2026
+  start: 2026-11-09
+  end: 2026-11-09
+  location: Toronto, Canada
+  url: https://www.cser.ca/2026f/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-10-23
+    label: Research talk and student proposals
+sources:
+- https://www.cser.ca/
+- https://www.cser.ca/2026f/
+- https://www.cser.ca/2026s/
+- https://www.cser.ca/2025f/
+- https://portal.core.edu.au/conf-ranks/?search=CSER&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The spring 2027 meeting is not announced yet

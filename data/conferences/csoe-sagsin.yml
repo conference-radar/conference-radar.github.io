@@ -1,0 +1,58 @@
+id: csoe-sagsin
+name: CSOE SAGSIN Conference
+full_name: Space-Air-Ground-Sea Integrated Information Network Conference (Chinese Society for Optical Engineering)
+name_local: 空天地海一体化信息网络大会
+type: conference
+tier: minor
+areas: [communications, networking, vision]
+region: china
+language: mixed
+frequency: annual
+organizer: Chinese Society for Optical Engineering (CSOE)
+organizer_country: [china]
+proceedings: SPIE Proceedings (English papers); partner Chinese journals (selected Chinese papers)
+archival: true
+indexing: [EI]
+fee: 3263 CNY regular, 2063 CNY student, 200 CNY less for early birds; 2500 CNY page charge per paper (2027)
+typical:
+  deadline_months: [2, 10]
+  conference_months: [3, 11]
+links:
+  website: https://b2b.csoe.org.cn/meeting/KTDH2027.html
+notes:
+- National conference on integrated satellite, air, ground and sea networks with a focus on optical technology; 6th edition in 2027
+- Topics include space laser links, satellite internet, 6G and satellite-ground networking, ocean and underwater optical communication, quantum communication, remote sensing and integrated sensing and communication
+- English papers start with a 400 to 500 word abstract; after acceptance the full paper goes to the SPIE proceedings (EI indexed)
+- Chinese papers are submitted in full, and selected ones are recommended to EI or Chinese core journals
+- Presenting without a paper is possible; review usually takes 2 to 3 weeks with rolling notification
+- Has academic and industry tracks; earlier editions were held in cities such as Xi'an, Shanghai and Wuxi
+- The site uses the code KTDH for the series
+- Different from the SAGSIN workshops at IEEE conferences
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 5th edition
+  start: 2025-11-01
+  end: 2025-11-02
+  location: Wuxi, China
+  url: https://b2b.csoe.org.cn/meeting/KTDH2025.html
+  deadlines:
+  - kind: submission
+    date: 2025-10-25
+- year: 2027
+  label: 6th edition
+  start: 2027-03-26
+  end: 2027-03-28
+  location: Beijing, China
+  url: https://b2b.csoe.org.cn/meeting/KTDH2027.html
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-02-28
+    label: English abstracts or Chinese full papers
+sources:
+- https://b2b.csoe.org.cn/meeting/KTDH2027.html
+- https://b2b.csoe.org.cn/meeting/KTDH2025.html
+- https://b2b.csoe.org.cn/meeting/KTDH2024.html
+- https://portal.core.edu.au/conf-ranks/?search=Space-Air&by=all&source=ICORE2026
+last_verified: 2027-01-01

@@ -1,0 +1,65 @@
+id: ml4molecules
+name: ML4Molecules
+full_name: ELLIS Workshop on Machine Learning for Molecules (ML4Molecules)
+type: workshop
+tier: minor
+areas: [ai]
+region: europe
+language: english
+frequency: annual
+organizer: ELLIS research program Machine Learning for Molecule Discovery
+organizer_country: [europe]
+proceedings: None (non-archival; papers reviewed on OpenReview)
+archival: false
+typical:
+  deadline_months: [8, 10]
+  conference_months: [12]
+links:
+  website: https://moleculediscovery.github.io/workshop2026/
+notes:
+- Workshop on machine learning for molecules, with a yearly theme (generative models and LLMs in 2025, agentic systems in 2026)
+- Organized by researchers from ELLIS units and industry (JKU Linz, Chalmers, Microsoft Research, Novartis, AstraZeneca in 2026)
+- 2025 was the 5th-year edition, held at the ELLIS UnConference in Copenhagen; 2026 was a NeurIPS 2026 workshop in Paris
+- Non-archival, so papers under review elsewhere are welcome
+- Double-blind review on OpenReview; papers of up to 5 pages in the NeurIPS format (2026)
+- Accepted papers are posters, with some selected for talks by early-career first authors
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2025
+  label: ML4Molecules 2025
+  start: 2025-12-02
+  end: 2025-12-02
+  location: Copenhagen, Denmark (ELLIS UnConference)
+  url: https://moleculediscovery.github.io/workshop2025/
+  deadlines:
+  - kind: submission
+    date: 2025-10-15
+    time: "23:59"
+    tz: UTC
+    label: Papers and extended abstracts (extended deadline)
+  - kind: notification
+    date: 2025-10-31
+- year: 2026
+  label: ML4Molecules 2026
+  start: 2026-12-13
+  end: 2026-12-13
+  location: Paris, France (NeurIPS 2026)
+  url: https://moleculediscovery.github.io/workshop2026/
+  deadlines:
+  - kind: submission
+    date: 2026-08-29
+    tz: AoE
+  - kind: notification
+    date: 2026-09-29
+  - kind: camera_ready
+    date: 2026-10-31
+    tz: AoE
+sources:
+- https://moleculediscovery.github.io/workshop2026/
+- https://moleculediscovery.github.io/workshop2026/call-for-papers/
+- https://moleculediscovery.github.io/workshop2026/venue/
+- https://moleculediscovery.github.io/workshop2025/
+- https://portal.core.edu.au/conf-ranks/?search=ML4Molecules&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Next edition (2027) not announced when checked

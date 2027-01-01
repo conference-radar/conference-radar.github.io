@@ -1,0 +1,66 @@
+id: wamps
+name: WAMPS
+full_name: Workshop Anual do MPS (Annual Workshop of the MPS Software Process Improvement Programme)
+type: workshop
+tier: domestic
+areas: [software]
+region: latin-america
+language: mixed
+frequency: annual
+organizer: Softex (MPS.BR programme), supported by SBC (Sociedade Brasileira de Computação)
+organizer_country: [other]
+proceedings: SBC OpenLib (SOL)
+archival: true
+typical:
+  deadline_months: [9]
+  conference_months: [11]
+links:
+  website: https://mpsbr.softex.br/wamps/
+notes:
+- Brazilian workshop on improving software, service and people-management processes around the MPS reference models; 21st edition in 2025
+- Close to industry; brings together companies, government, researchers and the MPS technical team, with technical papers and experience reports
+- Proceedings (Anais) are published in the SBC OpenLib (SOL) digital library; authors choose whether their extended abstract is included
+- Extended abstracts of up to 5 pages in the SBC template; the 2024 papers had single-blind peer review (12 papers in 2024, 9 in 2025)
+- Mostly in Portuguese, with a few papers in English
+- Also runs a contest for PhD theses, master's dissertations, undergraduate final projects and undergraduate research
+- One-day, in-person event held in the same city and week as SBQS, the Brazilian software quality symposium (Salvador 2024, São José dos Campos 2025, Maringá 2026)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 21st edition
+  start: 2025-11-03
+  end: 2025-11-03
+  location: Instituto Tecnológico de Aeronáutica (ITA), São José dos Campos, Brazil
+  url: https://mpsbr.softex.br/wamps/wamps2025/
+- year: 2026
+  start: 2026-11-10
+  end: 2026-11-10
+  location: Universidade Estadual de Maringá (UEM), Maringá, Paraná, Brazil
+  url: https://mpsbr.softex.br/wamps/wamps2026/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-09-16
+    label: Thesis, dissertation and student project contest
+  - kind: submission
+    date: 2026-09-21
+    label: Technical papers and experience reports
+  - kind: notification
+    date: 2026-10-05
+  - kind: camera_ready
+    date: 2026-10-19
+    label: Technical papers and experience reports
+sources:
+- https://mpsbr.softex.br/wamps/
+- https://mpsbr.softex.br/wamps/wamps2025/
+- https://mpsbr.softex.br/wamps/wamps2026/
+- https://mpsbr.softex.br/wamps/wamps2026/chamada-de-trabalhos-2026/
+- https://sol.sbc.org.br/index.php/wamps/about
+- https://sol.sbc.org.br/index.php/wamps/issue/archive
+- https://sol.sbc.org.br/index.php/wamps/issue/view/1677
+- https://sol.sbc.org.br/index.php/wamps/issue/view/1444
+- https://portal.core.edu.au/conf-ranks/?search=WAMPS&by=all&source=ICORE2026
+unverified:
+- The 2026 proceedings were not yet in the SBC OpenLib archive on 2027-01-01
+- WAMPS 2027 date and location (not announced as of 2027-01-01)
+last_verified: 2027-01-01

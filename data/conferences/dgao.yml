@@ -1,0 +1,61 @@
+id: dgao
+name: DGaO Jahrestagung
+full_name: Annual Meeting of the German Society of Applied Optics
+name_local: Jahrestagung der Deutschen Gesellschaft für angewandte Optik
+type: conference
+tier: domestic
+areas: [communications, vision]
+region: europe
+language: mixed
+frequency: annual
+organizer: Deutsche Gesellschaft für angewandte Optik (DGaO), with a local host each year
+organizer_country: [europe]
+proceedings: DGaO-Proceedings (open access, DOI, ISSN 1614-8436)
+archival: false
+typical:
+  deadline_months: [1]
+  conference_months: [5, 6]
+links:
+  website: https://dgao.de/jahrestagung/
+notes:
+- Annual meeting of the German applied optics society, held in a different German city each year
+- The conference language is German; contributions in English are welcome
+- Focus topics for 2027 include optical metrology and sensing, computational imaging, photonic integrated circuits, AI methods in optics and optical methods for AI
+- Submissions are abstracts of up to 1200 characters for a 12-minute talk or a poster
+- Authors can publish an optional 2-page paper in the DGaO-Proceedings after the meeting; it is marked non-archival here because these are short papers written after an abstract-only selection
+- Longer versions can go to a peer-reviewed DGaO article collection in the journal JEOS:RP, with a publication fee
+- Recent editions in Berlin (2023), Aachen (2024), Stuttgart (2025) and Hamburg (2026)
+editions:
+- year: 2026
+  label: 127th meeting
+  start: 2026-05-26
+  end: 2026-05-29
+  location: Hamburg, Germany
+  url: https://dgao.de/127-jahrestagung/
+  status: confirmed
+- year: 2027
+  label: 128th meeting
+  start: 2027-05-18
+  end: 2027-05-22
+  location: Wetzlar, Germany
+  url: https://dgao.de/jahrestagung/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-10
+    label: Abstracts for talks and posters
+  - kind: notification
+    date: 2027-02-14
+  - kind: other
+    date: 2027-04-18
+    label: End of early-bird registration
+sources:
+- https://dgao.de/jahrestagung/
+- https://dgao.de/127-jahrestagung/
+- https://dgao.de/126-jahrestagung/
+- https://dgao.de/proceedings-2/
+- https://dgao-proceedings.de/
+- https://dgao-proceedings.de/einreichen
+last_verified: 2027-01-01
+unverified:
+- Deadlines of the 2026 meeting are no longer on its page

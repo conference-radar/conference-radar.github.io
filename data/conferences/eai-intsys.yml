@@ -1,0 +1,83 @@
+id: eai-intsys
+name: EAI INTSYS
+full_name: EAI International Conference on Intelligent Transport Systems
+type: conference
+tier: minor
+areas: [networking, ai, general]
+region: worldwide
+language: english
+frequency: annual
+organizer: EAI (European Alliance for Innovation)
+organizer_country: [europe]
+proceedings: Springer LNICST
+archival: true
+acceptance_rate: 42% (2025, 10/24 full papers)
+typical:
+  deadline_months: [8, 9, 10]
+  conference_months: [12]
+links:
+  website: https://futuretransport.eai-conferences.org/2025/
+notes:
+- Intelligent transport systems, including connected and automated vehicles, V2X communication, driver assistance, smart cities and EV charging
+- Proceedings in Springer LNICST (volume 717 for 2025); the 2025 volume came out ten months after the conference
+- Held in Molde, Norway (2023) and Pisa, Italy (2024); the 2025 edition at Marietta, GA, USA was held online
+- Papers of 12 to 20 pages in Springer format; selected papers invited to Mobile Networks and Applications (MONET)
+- Main track, late track and a poster and demo track, each with its own deadline
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 8th edition
+  start: 2024-12-05
+  end: 2024-12-06
+  location: Pisa, Italy
+  url: https://futuretransport.eai-conferences.org/2024/
+  deadlines:
+  - kind: submission
+    date: 2024-10-05
+    label: Main track
+  - kind: submission
+    date: 2024-10-20
+    label: Late track
+- year: 2025
+  label: 9th edition
+  start: 2025-12-10
+  end: 2025-12-10
+  location: Online (Marietta, GA, USA)
+  url: https://futuretransport.eai-conferences.org/2025/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-08-01
+    label: Main track
+  - kind: notification
+    date: 2025-09-10
+    label: Main track
+  - kind: submission
+    date: 2025-09-15
+    label: Late track
+  - kind: submission
+    date: 2025-09-30
+    label: Posters and demos
+  - kind: notification
+    date: 2025-10-15
+    label: Late track
+  - kind: notification
+    date: 2025-10-20
+    label: Posters and demos
+  - kind: camera_ready
+    date: 2025-11-15
+    label: Posters and demos
+  - kind: camera_ready
+    date: 2025-11-25
+    label: Main and late tracks
+sources:
+- https://futuretransport.eai-conferences.org/2025/
+- https://futuretransport.eai-conferences.org/2025/call-for-paper/
+- https://futuretransport.eai-conferences.org/2025/call-for-posters-and-demos/
+- https://futuretransport.eai-conferences.org/2024/
+- https://futuretransport.eai-conferences.org/2023/
+- https://link.springer.com/book/10.1007/978-3-032-38705-9
+- https://portal.core.edu.au/conf-ranks/?search=INTSYS&by=all&source=ICORE2026
+unverified:
+- No 2026 or 2027 edition on the official site (checked 2027-01-01)
+last_verified: 2027-01-01

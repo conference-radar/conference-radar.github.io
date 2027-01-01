@@ -1,0 +1,67 @@
+id: icmsce
+name: ICMSCE
+full_name: International Conference on Mechatronics Systems and Control Engineering
+type: conference
+tier: minor
+areas: [systems, ai]
+region: asia-pacific
+language: english
+frequency: annual
+organizer: Smaller series run by an acm-sg.org secretariat; 2026 chaired from Tokai University and Chuo University
+proceedings: Springer LNEE (2026); ACM DL (2024)
+archival: true
+indexing: [EI Compendex, Scopus]
+fee: 580 USD regular, 530 USD student (2026, full paper)
+typical:
+  deadline_months: [6]
+  conference_months: [8]
+links:
+  website: https://icmsce.com/
+notes:
+- Covers mechatronics, control theory, automation, robotics, electrical and electronic technology, and manufacturing
+- Recent editions in Japan (2026) and Singapore (2024, 2025); online in 2021 and 2022, Nice in 2019
+- The month changes from year to year (September 2024, April 2025, August 2026)
+- Reviewed by at least two reviewers; abstract-only presentations accepted
+- Not listed in ICORE2026
+- Different from the ICMSCE on mathematical and statistical physics, computational science, education and communication (icmsce.net)
+editions:
+- year: 2025
+  label: 7th ICMSCE
+  start: 2025-04-16
+  end: 2025-04-18
+  location: Singapore
+  url: https://icmsce.com/2025.html
+- year: 2026
+  label: 8th ICMSCE
+  start: 2026-08-18
+  end: 2026-08-20
+  location: Tokai University (Shonan Campus), Hiratsuka, Japan
+  url: https://icmsce.com/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-06-30
+  - kind: notification
+    date: 2026-07-15
+  - kind: camera_ready
+    date: 2026-07-25
+    label: Revised papers
+sources:
+- https://icmsce.com/
+- https://icmsce.com/cfp.html
+- https://icmsce.com/submission.html
+- https://icmsce.com/registration.html
+- https://icmsce.com/committee.html
+- https://icmsce.com/news.html
+- https://icmsce.com/2025.html
+- https://icmsce.com/2024.html
+- https://icmsce.com/2022.html
+- https://icmsce.com/2021.html
+- https://icmsce.com/2019.html
+- https://portal.core.edu.au/conf-ranks/?search=ICMSCE&by=all&source=ICORE2026
+unverified:
+- No 2027 edition announced yet on the official site (checked 2027-01-01)
+- Publisher of the 2025 proceedings not stated on the official site
+- Organizing company and its country not stated, so organizer_country is left out
+- No deadline time or time zone stated
+last_verified: 2027-01-01

@@ -1,0 +1,62 @@
+id: isics
+name: ISICS
+full_name: International Symposium on Intelligent Computing Systems
+type: conference
+tier: minor
+areas: [ai, vision]
+region: worldwide
+language: english
+frequency: biennial
+organizer: Universidad Autonoma de Yucatan and Universidad de Chile, with a host institution (Higher Colleges of Technology, UAE, in 2024)
+organizer_country: [other]
+proceedings: Springer CCIS
+archival: true
+fee: 150 USD early and 200 USD regular for paper authors (2024); students 100 and 150 USD; attendance without a paper was free
+typical:
+  deadline_months: [8]
+  conference_months: [11]
+links:
+  website: https://isics.cedai.cl/
+notes:
+- "Past editions: Merida, Mexico 2016 and 2018, United Arab Emirates 2020, online from Chile 2022, United Arab Emirates 2024"
+- Topics include machine learning, computer vision, image processing, robotics, language and speech processing, and AI-based security
+- Papers of 10 to 15 pages in the Springer format, double-blind review by at least three reviewers
+- Also a poster track based on an extended abstract
+- The 2024 edition was announced for Sharjah and moved to the Dubai campus of the host
+- Not listed in the CORE ICORE2026 portal
+editions:
+- year: 2024
+  label: 5th edition
+  start: 2024-11-06
+  end: 2024-11-07
+  location: Dubai, United Arab Emirates (Higher Colleges of Technology, Academic City)
+  url: https://isics.cedai.cl/2024/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2024-08-31
+    time: "23:59"
+    tz: UTC+4
+    label: Papers (extended from 2024-07-15)
+  - kind: notification
+    date: 2024-09-23
+  - kind: camera_ready
+    date: 2024-10-04
+  - kind: submission
+    date: 2024-10-18
+    time: "23:59"
+    tz: UTC+4
+    label: Posters
+sources:
+- https://isics.cedai.cl/2024/
+- https://isics.cedai.cl/2024/main/about-isics
+- https://isics.cedai.cl/2024/authors/important-dates
+- https://isics.cedai.cl/2024/authors/guidelines-for-authors
+- https://isics.cedai.cl/2024/authors/proceedings
+- https://isics.cedai.cl/2024/registration
+- https://isics.cedai.cl/2024/venue/conference-venue
+- https://portal.core.edu.au/conf-ranks/?search=ISICS&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- No 2026 or later edition was found on the official site, which still shows 2024
+- CCF 2026 rank checked only in a mirrored copy of the list (not listed there); the ccf.org.cn page did not open

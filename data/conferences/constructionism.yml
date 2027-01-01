@@ -1,0 +1,71 @@
+id: constructionism
+name: Constructionism
+full_name: Constructionism Conference
+type: conference
+tier: minor
+areas: [general]
+region: worldwide
+language: english
+frequency: biennial
+organizer: Constructionism community with a rotating host; Cyprus University of Technology, Cyprus College and CTL Eurocollege in 2027
+organizer_country: [international]
+proceedings: Constructionism Conference Proceedings (OAPublishing, open access with DOIs)
+archival: true
+typical:
+  deadline_months: [2, 3]
+  conference_months: [6, 11]
+links:
+  website: https://constructionismconf.org
+notes:
+- Computing education venue on learning by making and programming; its roots are in the Logo programming language
+- Topics include computational thinking, creative computing, AI in learning, robotics, tangible computing and digital fabrication
+- Education research venue, at the edge of the EECS scope
+- "2027 formats: full papers (8 to 10 pages), short papers (4 to 6), posters (2), practitioner reports (4 to 10), workshops (4) and symposia (up to 8)"
+- Papers, practitioner reports and posters are reviewed double-blind; workshop and symposium proposals are not anonymised
+- Presenters must attend in person
+- Held every two years from 2010 to 2020 and again in 2023 and 2025; the next one is in 2027
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-06-24
+  end: 2025-06-27
+  location: Zurich, Switzerland
+  url: https://constructionism2025.inf.ethz.ch/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-02-05
+    time: "23:59"
+    tz: AoE
+    label: Full and short papers (extended from 2025-01-15)
+  - kind: submission
+    date: 2025-02-05
+    time: "23:59"
+    tz: AoE
+    label: Symposia, posters and workshops (extended from 2025-01-31)
+  - kind: notification
+    date: 2025-03-25
+- year: 2027
+  start: 2027-11-10
+  end: 2027-11-13
+  location: Limassol, Cyprus
+  url: https://cyprusconferences.org/constructionism2027/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-03-15
+    label: Full papers, short papers, posters, workshops and symposia
+  - kind: notification
+    date: 2027-05-15
+  - kind: camera_ready
+    date: 2027-07-10
+sources:
+- https://constructionism2025.inf.ethz.ch/
+- https://constructionism2025.inf.ethz.ch/index.php?c=cfp
+- https://cyprusconferences.org/constructionism2027/
+- https://cyprusconferences.org/constructionism2027/call-for-abstracts/
+- https://constructionism.oapublishing.ch/index.php/con/issue/view/4
+- https://portal.core.edu.au/conf-ranks/?search=Constructionism&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2027 deadline list does not name practitioner reports separately and gives no time zone

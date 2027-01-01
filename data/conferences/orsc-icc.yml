@@ -1,0 +1,68 @@
+id: orsc-icc
+name: ORSC ICC
+full_name: Annual Conference of the Intelligent Computing Branch of the Operations Research Society of China
+name_local: 中国运筹学会智能计算分会年会
+type: conference
+tier: domestic
+areas: [ai]
+region: china
+language: chinese
+frequency: annual
+organizer: Intelligent Computing Branch, Operations Research Society of China (ORSC)
+organizer_country: [china]
+proceedings: None (non-archival; talk submissions only)
+archival: false
+fee: 1800 RMB for members and for all speakers, 2300 RMB for non-members (2027)
+typical:
+  deadline_months: [3, 4]
+  conference_months: [4]
+links:
+  website: https://conf.orsc.org.cn/conferences/detail?id=69
+notes:
+- Annual meeting of the intelligent computing branch of the Chinese operations research society; the branch calls it ICC (ICC2025, ICC2026), not related to IEEE ICC
+- Topics are heuristic and evolutionary algorithms, machine learning, uncertainty theory, and data-driven decision making and optimization
+- Each edition adds a forum theme from the host university (smart transportation in 2026, smart civil aviation in 2027)
+- Moves between Chinese cities; hosted by Yanshan University in 2025, Fujian University of Technology in 2026 and Civil Aviation University of China in 2027
+- Speakers submit a talk report on the society's conference system; no proceedings volume is mentioned
+editions:
+- year: 2025
+  label: 19th
+  start: 2025-04-18
+  end: 2025-04-21
+  location: Qinhuangdao, Hebei, China
+  url: https://conf.orsc.org.cn/conferences/detail?id=30
+  deadlines:
+  - kind: submission
+    date: 2025-04-10
+    label: Talk submission closes
+- year: 2026
+  label: 20th
+  start: 2026-04-24
+  end: 2026-04-26
+  location: Pingtan, Fuzhou, Fujian, China
+  url: https://conf.orsc.org.cn/conferences/detail?id=46
+  deadlines:
+  - kind: submission
+    date: 2026-04-09
+    label: Talk submission closes
+- year: 2027
+  label: 21st
+  start: 2027-04-23
+  end: 2027-04-26
+  location: Tianjin, China
+  url: https://conf.orsc.org.cn/conferences/detail?id=69
+  status: confirmed
+  deadlines:
+  - kind: other
+    date: 2027-03-15
+    label: Registration form
+sources:
+- https://conf.orsc.org.cn/conferences/detail?id=69
+- https://conf.orsc.org.cn/conferences/index?id=69
+- https://conf.orsc.org.cn/paper/index?id=69
+- https://conf.orsc.org.cn/conferences/detail?id=46
+- https://conf.orsc.org.cn/conferences/detail?id=30
+last_verified: 2027-01-01
+unverified:
+- The talk submission deadline for 2027 is not announced yet (the system was not open for submissions)
+- The 2026 page gives 2026-04-24 to 2026-04-26 in its header and schedule box, but its introduction still says 2026-04-17 to 2026-04-20

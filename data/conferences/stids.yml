@@ -1,0 +1,67 @@
+id: stids
+name: STIDS
+full_name: International Conference on Semantic Technology for Intelligence, Defense, and Security
+type: conference
+tier: minor
+areas: [ai, data, security]
+region: north-america
+language: english
+frequency: irregular
+organizer: National Center for Ontological Research (NCOR)
+organizer_country: [usa]
+proceedings: CEUR-WS
+archival: true
+typical:
+  deadline_months: [3]
+  conference_months: [5, 6, 10]
+links:
+  website: https://ncor-network.org/events/stids2027
+notes:
+- Forum for academia, government and industry on ontologies, knowledge graphs and semantic technology for defense, intelligence and security
+- "Earlier proceedings are in CEUR-WS, most recently Vol-4175 for the 12th edition (Woodbridge, VA, October 22 to 23, 2024)"
+- The 2027 call says only that the organizers plan to publish proceedings
+- The 13th edition (2026) was followed by a classified session on May 29
+- The 2027 call takes extended abstracts (1 to 3 pages), short and demo papers (5 to 9 pages) and long papers (10 to 14 pages)
+- At least two reviews per submission; an author must present in person
+- The 2027 edition moves to London; the 2024 and 2026 editions were in Virginia, USA
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  start: 2027-06-21
+  end: 2027-06-23
+  location: London, UK (City St George's, University of London)
+  url: https://ncor-network.org/events/stids2027
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2027-03-01
+    time: "23:59"
+    tz: AoE
+    label: Title and abstract registration
+  - kind: submission
+    date: 2027-03-15
+    time: "23:59"
+    tz: AoE
+    label: Manuscript upload
+  - kind: notification
+    date: 2027-04-30
+  - kind: camera_ready
+    date: 2027-05-15
+    time: "23:59"
+    tz: AoE
+- year: 2026
+  start: 2026-05-27
+  end: 2026-05-28
+  location: Arlington, VA, USA (George Mason University)
+  url: https://ncor-network.org/events/stids2026
+  status: confirmed
+sources:
+- https://ncor-network.org/events/stids2027
+- https://ncor-network.org/files/stids2027/call-for-papers.pdf
+- https://ncor-network.org/events/stids2026
+- https://ceur-ws.org/Vol-4175/
+- https://portal.core.edu.au/conf-ranks/?search=STIDS&by=all&source=ICORE2026
+unverified:
+- Where the 2026 and 2027 proceedings appear is not stated
+- Submission deadlines of the 2026 edition
+last_verified: 2027-01-01

@@ -1,0 +1,83 @@
+id: ish
+name: ISH
+full_name: International Symposium on High Voltage Engineering
+type: conference
+tier: minor
+areas: [general]
+region: worldwide
+language: english
+frequency: biennial
+organizer: ISH International Steering Committee with a local host; 2027 host High Voltage Laboratory, Aristotle University of Thessaloniki
+organizer_country: [international]
+proceedings: IET proceedings volume in the IET digital library (2027); IEEE Xplore announced for 2025
+archival: true
+fee: 650 EUR early and 750 EUR late (2027, regular); students 350 and 450 EUR
+typical:
+  deadline_months: [3]
+  conference_months: [8, 9]
+links:
+  website: https://ish2027.gr/
+notes:
+- First held in Munich in 1972; now every two years, moving between continents
+- "Recent editions: Xi'an 2021, Glasgow 2023, Karuizawa 2025"
+- Topics include electromagnetic fields and transients, high voltage measurement, insulation systems, monitoring and diagnostics, HVDC and future power grids
+- Abstract first, then a peer-reviewed full paper of up to 6 pages
+- In-person event; papers for 2027 must be presented on site to be published
+- On 2026-11-10 the 2025 organizers reported that the 2025 proceedings were still not available in IEEE Xplore
+- Not listed in the CORE ICORE2026 portal
+- Not the IEEE conference ICHVE, which covers the same field
+editions:
+- year: 2025
+  label: 24th edition
+  start: 2025-08-24
+  end: 2025-08-29
+  location: Karuizawa, Japan
+  url: https://ish2025.org/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2024-11-18
+    label: Abstract, up to 300 words (extended from 2024-11-04)
+  - kind: notification
+    date: 2024-12-06
+    label: Abstract acceptance
+  - kind: submission
+    date: 2025-03-17
+    label: Full papers of accepted abstracts (extended from 2025-03-03)
+- year: 2027
+  label: 25th edition
+  start: 2027-08-29
+  end: 2027-09-03
+  location: Thessaloniki, Greece
+  url: https://ish2027.gr/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-11-22
+  - kind: notification
+    date: 2026-12-22
+    label: Abstract acceptance (announced as 15 to 22 December)
+  - kind: submission
+    date: 2027-03-01
+    label: Full papers of accepted abstracts
+  - kind: notification
+    date: 2027-05-01
+    label: Final paper acceptance
+  - kind: other
+    date: 2027-06-05
+    label: Early registration
+sources:
+- https://ish2027.gr/
+- https://ish2027.gr/important-dates
+- https://ish2027.gr/submission
+- https://ish2027.gr/registration
+- https://ish2027.gr/about/about-ish
+- https://ish2027.gr/about/organisers
+- https://ish2025.org/
+- https://ish2025.org/common/files/Call_for_Papers_ISH2025.pdf
+- https://ish2025.org/submission/full_paper_submission/index.html
+- https://ish2025.org/notice/20261110/index.html
+- https://portal.core.edu.au/conf-ranks/?search=ISH&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- CCF 2026 rank checked only in a mirrored copy of the list (not listed there); the ccf.org.cn page did not open

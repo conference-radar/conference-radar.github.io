@@ -1,0 +1,41 @@
+id: icrc-rebooting
+name: IEEE ICRC
+full_name: IEEE International Conference on Rebooting Computing
+type: conference
+tier: minor
+areas: [systems, general]
+region: north-america
+language: english
+frequency: irregular
+organizer: IEEE Computer Society Task Force on Rebooting Computing
+organizer_country: [usa]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [12]
+links:
+  website: https://icrc.ieee.org/
+notes:
+- Conference on new computing approaches beyond Moore's Law, such as neuromorphic, approximate, quantum, cryogenic, reversible and analog computing
+- Covers the whole stack from devices and circuits to architectures, system software and algorithms
+- Grew out of the IEEE Rebooting Computing summits that began in 2013
+- Proceedings are in IEEE Xplore
+- The 2023 and 2024 editions were both held in San Diego in December
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 9th edition
+  start: 2024-12-16
+  end: 2024-12-17
+  location: San Diego, USA
+  url: https://icrc.ieee.org/
+sources:
+- https://rebootingcomputing.ieee.org/
+- https://rebootingcomputing.ieee.org/events/
+- https://api.crossref.org/works/10.1109/icrc64395.2024.10937025
+- https://api.crossref.org/works/10.1109/icrc60800.2023.10386939
+- https://portal.core.edu.au/conf-ranks/?search=ICRC&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- No edition after 2024 found; the IEEE Rebooting Computing events page still shows the 9th edition (2024) as the latest
+- The conference site icrc.ieee.org did not open (certificate error), so the 2024 dates come from the publication record that IEEE registered with Crossref

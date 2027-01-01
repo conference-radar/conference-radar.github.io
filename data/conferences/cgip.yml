@@ -1,0 +1,62 @@
+id: cgip
+name: CGIP
+full_name: International Conference on Computer Graphics and Image Processing
+type: conference
+tier: minor
+areas: [vision]
+region: worldwide
+language: english
+frequency: annual
+organizer: CGIP conference secretariat; sponsored by Stuttgart Media University in 2026
+organizer_country: [international]
+proceedings: IEEE Xplore (IEEE CPS)
+archival: true
+indexing: [EI, Scopus]
+fee: 560 USD regular author, 520 USD student author (2026)
+typical:
+  deadline_months: [6]
+  conference_months: [7]
+links:
+  website: https://www.cgip.org/
+notes:
+- Small conference series running since 2023, with a different host university each time
+- Tokyo in January 2023, Kyoto in January 2024, Tianjin in July 2025, Stuttgart in July 2026
+- Papers of 4 to 5 pages, extra pages at 50 USD each; double-blind review by 2 or 3 reviewers
+- Abstract-only submissions are presented but not published
+- Selected papers can be recommended to the Journal of Image and Graphics or Optoelectronics Letters
+- Not ICGIP (SPIE proceedings) or the Taiwanese CVGIP
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 3rd
+  start: 2025-07-11
+  end: 2025-07-13
+  location: Tianjin, China (Tianjin University of Technology, hybrid)
+  url: https://www.cgip.org/history.html
+- year: 2026
+  label: 4th
+  start: 2026-07-30
+  end: 2026-08-01
+  location: Stuttgart, Germany (Stuttgart Media University)
+  url: https://www.cgip.org/
+  deadlines:
+  - kind: submission
+    date: 2026-06-10
+    label: Full papers and abstracts
+  - kind: notification
+    date: 2026-06-25
+  - kind: other
+    date: 2026-06-30
+    label: Registration
+sources:
+- https://www.cgip.org/
+- https://www.cgip.org/dates.html
+- https://www.cgip.org/history.html
+- https://www.cgip.org/register.html
+- https://www.cgip.org/publication.html
+- https://www.cgip.org/submission.html
+- https://portal.core.edu.au/conf-ranks/?search=CGIP&by=all&source=ICORE2026
+unverified:
+- Whether the 2026 papers are in IEEE Xplore yet
+- 2027 dates (not announced)
+last_verified: 2027-01-01

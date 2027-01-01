@@ -1,0 +1,71 @@
+id: bdci
+name: BDCI
+full_name: International Conference on Big Data and Computational Intelligence
+type: conference
+tier: minor
+areas: [data, ai]
+region: asia-pacific
+language: english
+frequency: annual
+organizer: Science and Engineering Institute (SCIEI)
+proceedings: WCSE conference proceedings (SCIEI, open access) announced for 2027; ACM DL for the 2023 to 2025 editions
+archival: true
+indexing: [EI Compendex, Scopus]
+fee: 600 USD regular, 550 USD student (2027, full paper)
+typical:
+  deadline_months: [1]
+  conference_months: [6]
+links:
+  website: https://www.bdci.org/
+notes:
+- Smaller conference on big data analytics, machine learning and data-driven applications, run since 2021
+- Online in 2021 and 2022, then Tokyo (2023), Kyoto (2024) and Okayama (2025); the site also lists Fukuoka for 2026, without details
+- Was a workshop of WSSE (World Symposium on Software Engineering) in 2023, 2024 and 2025, in September or October; the 2027 edition is in June
+- The WSSE editions were published in the ACM proceedings; the 2027 edition goes to the WCSE proceedings, which SCIEI publishes itself
+- Double-blind review by the conference committee per the site; abstract-only presentation without publication is possible
+- The fee covers 6 pages, then 50 USD per extra page
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 5th edition, with WSSE 2025
+  start: 2025-10-24
+  end: 2025-10-26
+  location: Okayama, Japan
+  url: https://www.bdci.org/2025-Okayama.html
+- year: 2027
+  label: 7th edition
+  start: 2027-06-25
+  end: 2027-06-27
+  location: Seoul, South Korea
+  url: https://www.bdci.org/
+  deadlines:
+  - kind: submission
+    date: 2027-01-30
+    label: Full papers and abstracts
+  - kind: notification
+    date: 2027-02-25
+  - kind: other
+    date: 2027-03-10
+    label: Registration
+  - kind: other
+    date: 2027-04-15
+    label: Special session and workshop proposals
+  - kind: camera_ready
+    date: 2027-06-15
+sources:
+- https://www.bdci.org/
+- https://www.bdci.org/dates.html
+- https://www.bdci.org/cfp.html
+- https://www.bdci.org/submit.html
+- https://www.bdci.org/registration.html
+- https://www.bdci.org/2026-Fukuoka.html
+- https://www.bdci.org/2025-Okayama.html
+- https://www.bdci.org/2024-Kyoto.html
+- https://www.bdci.org/2023-Tokyo.html
+- https://www.wcse.org/
+- https://portal.core.edu.au/conf-ranks/?search=BDCI&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The dates and proceedings of the 2026 Fukuoka edition (its history page still shows the 2025 text)
+- Country of SCIEI not stated, so organizer_country is left out
+- The 2027 venue is not announced yet

@@ -1,0 +1,62 @@
+id: eunis
+name: EUNIS
+full_name: EUNIS Annual Congress (European University Information Systems)
+type: conference
+tier: minor
+areas: [general]
+region: europe
+language: english
+frequency: annual
+organizer: EUNIS (European University Information Systems organisation)
+organizer_country: [europe]
+proceedings: EasyChair EPiC Series in Computing
+archival: true
+typical:
+  deadline_months: [2, 3]
+  conference_months: [6]
+links:
+  website: https://eunis.org/events/eunis-congress/
+notes:
+- Annual congress on digitalisation and IT in higher education, for university IT leaders, practitioners and researchers
+- "Three tracks: learning, teaching and research; governance and policy; IT and infrastructure (including security and AI platforms)"
+- Two separate routes, peer-reviewed scientific papers (published) and session proposals such as talks, workshops and panels (not papers)
+- "2026 proceedings: EPiC Series in Computing volume 109, 22 papers"
+- Research papers, case studies, short papers and demonstrations are accepted
+- Hosted by a different European university each June (Athens 2024, Belfast 2025, Timisoara 2026, Riga 2027)
+- The 2028 congress is planned for Malaga, Spain, from May 29 to June 1, 2028
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-06-02
+  end: 2026-06-04
+  location: West University of Timisoara, Timisoara, Romania
+  url: https://eunis.org/eunis2026/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-03-01
+    label: Scientific papers and session proposals
+- year: 2027
+  start: 2027-06-01
+  end: 2027-06-03
+  location: Rīga Stradiņš University, Riga, Latvia
+  url: https://eunis.org/eunis2027/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-02-22
+    label: Scientific papers and session proposals (stated as midnight)
+  - kind: notification
+    date: 2027-03-31
+sources:
+- https://eunis.org/events/eunis-congress/
+- https://eunis.org/eunis2027/
+- https://eunis.org/eunis2027/call-for-submissions/
+- https://eunis.org/eunis2026/
+- https://eunis.org/eunis2026/call-for-submissions/
+- https://easychair.org/publications/volume/EUNIS_2026
+- https://eunis.org/calendar/eunis28-congress/
+- https://portal.core.edu.au/conf-ranks/?search=EUNIS&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Time zone of the 2027 deadline not stated

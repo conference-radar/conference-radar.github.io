@@ -1,0 +1,57 @@
+id: bulef
+name: BulEF
+full_name: Electrical Engineering Faculty Conference, Energetics and Efficiency
+type: conference
+tier: minor
+areas: [communications, general]
+region: europe
+language: english
+frequency: annual
+organizer: Faculty of Electrical Engineering, Technical University of Sofia, with IEEE
+organizer_country: [europe]
+proceedings: IEEE Xplore
+archival: true
+indexing: [Scopus]
+fee: 350 EUR with one paper, 300 EUR for IEEE members (2026, VAT and 3 hotel nights included)
+typical:
+  deadline_months: [7]
+  conference_months: [9]
+links:
+  website: https://bulef.org/
+notes:
+- Annual since 2009, organized by the Faculty of Electrical Engineering of the Technical University of Sofia; 18th edition in 2026
+- Covers the power sector, energy efficiency, renewable energy, lighting, process analysis and electrical engineering education
+- Abstract first, full paper due right after the conference; two reviewers per paper
+- Papers in English; the archive page links IEEE Xplore for each edition from 2018 to 2025, and the site states Scopus indexing
+- Traditionally in September; the 2026 edition was at the Golden Sands resort near Varna on the Black Sea
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 18th edition
+  start: 2026-09-09
+  end: 2026-09-12
+  location: Golden Sands, Varna, Bulgaria
+  url: https://bulef.org/
+  deadlines:
+  - kind: abstract
+    date: 2026-07-10
+  - kind: notification
+    date: 2026-07-31
+  - kind: other
+    date: 2026-09-13
+    label: Full paper (accepted abstracts, after the conference)
+  - kind: camera_ready
+    date: 2026-09-25
+sources:
+- https://bulef.org/
+- https://bulef.org/index.php/about/
+- https://bulef.org/index.php/deadlines/
+- https://bulef.org/index.php/publication/
+- https://bulef.org/index.php/fees/
+- https://bulef.org/index.php/venue/
+- https://bulef.org/index.php/archives/
+- https://portal.core.edu.au/conf-ranks/?search=BulEF&by=all&source=ICORE2026
+unverified:
+- 2027 edition not announced yet
+- Deadline time and time zone not stated
+last_verified: 2027-01-01

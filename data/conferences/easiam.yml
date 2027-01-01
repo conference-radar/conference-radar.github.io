@@ -1,0 +1,79 @@
+id: easiam
+name: EASIAM
+full_name: East Asia Section of SIAM Annual Meeting
+type: conference
+tier: minor
+areas: [general, ai]
+region: asia-pacific
+language: english
+frequency: annual
+organizer: East Asia Section of SIAM (EASIAM)
+organizer_country: [international]
+proceedings: Book of abstracts (PDF on the conference website)
+archival: false
+fee: 350 USD early, 400 USD regular; students 200 and 250 USD (2026)
+typical:
+  deadline_months: [4, 6]
+  conference_months: [6, 7, 8]
+links:
+  website: https://easiam.org/conferences.html
+notes:
+- Annual meeting of the East Asia Section of SIAM, also called the EASIAM Conference, for applied mathematics in East and Southeast Asia
+- Covers all areas of applied mathematics, including numerical analysis, scientific computing and mathematics of machine learning
+- Talks and posters are chosen from abstracts, submitted to a minisymposium or as a contributed talk
+- Student paper prizes (300 USD each, normally up to three) are awarded every year to PhD students in East or Southeast Asia
+- "Recent hosts: Wuhan (2019), online (2021, 2022), Macau (2024), Manila (2025), Jeju (2026); in 2023 there was a minisymposium at ICIAM in Tokyo instead"
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 18th edition
+  start: 2025-06-30
+  end: 2025-07-04
+  location: Manila, Philippines (De La Salle University)
+  url: https://easiam2025inmanila.github.io/easiam2025inmanila/
+  deadlines:
+  - kind: abstract
+    date: 2025-04-30
+    label: Abstracts (extended from 2025-03-31)
+- year: 2026
+  label: 19th edition
+  start: 2026-08-23
+  end: 2026-08-27
+  location: Jeju, Korea (Oriental Hotel)
+  url: https://easiam26.github.io/
+  deadlines:
+  - kind: other
+    date: 2026-04-15
+    label: Minisymposium proposals
+  - kind: notification
+    date: 2026-04-22
+    label: Minisymposium acceptance
+  - kind: abstract
+    date: 2026-06-14
+    tz: KST
+    label: Contributed talks and posters
+  - kind: other
+    date: 2026-06-14
+    label: Student paper prize
+  - kind: abstract
+    date: 2026-07-15
+    tz: KST
+    label: Minisymposium talks (extended from 2026-06-30)
+  - kind: notification
+    date: 2026-07-15
+    label: Abstract acceptance
+  - kind: other
+    date: 2026-07-31
+    label: Early registration (extended from 2026-06-30)
+sources:
+- https://easiam.org/conferences.html
+- https://easiam26.github.io/
+- https://easiam26.github.io/submission
+- https://easiam26.github.io/minisymposia
+- https://easiam26.github.io/registration
+- https://easiam26.github.io/student-paper-prize
+- https://easiam2025inmanila.github.io/easiam2025inmanila/
+- https://portal.core.edu.au/conf-ranks/?search=EASIAM&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- 2027 host and dates (not announced on the pages checked)

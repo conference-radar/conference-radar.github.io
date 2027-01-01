@@ -1,0 +1,58 @@
+id: wcds-smics
+name: WCDS (SMICS)
+full_name: Workshop on Cryptology and Data Security (at SMICS)
+type: workshop
+tier: minor
+areas: [crypto, security]
+region: europe
+language: english
+frequency: annual
+organizer: Ivan Franko National University of Lviv; co-located with SMICS
+organizer_country: [europe]
+proceedings: CEUR-WS
+archival: true
+acceptance_rate: 100% (2025, 14/14)
+typical:
+  deadline_months: [9]
+  conference_months: [9, 10]
+links:
+  website: https://smics.lnu.edu.ua/en/tracks
+notes:
+- Workshop at SMICS, the Ukrainian and Polish conference on security of information and communication systems
+- Called Cryptology and Data Security (CDS) in the 2026 call
+- Covers post-quantum cryptography, protocols, blockchain and zero-knowledge proofs, homomorphic encryption, privacy-preserving computation, cryptanalysis and side channels
+- Papers must be longer than 9 A4 pages in the CEUR-WS template and are sent through Microsoft CMT
+- The first author must have at least 5 papers in DBLP
+- The 2025 papers are in CEUR-WS Vol-4191
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-10-16
+  end: 2025-10-18
+  location: Lviv, Ukraine (with SMICS 2025)
+  url: https://ceur-ws.org/Vol-4191/
+  status: confirmed
+- year: 2026
+  start: 2026-09-24
+  end: 2026-09-25
+  location: Krakow, Poland (with SMICS 2026)
+  url: https://smics.lnu.edu.ua/en/tracks
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-09-10
+    label: Registration form for workshop papers
+  - kind: notification
+    date: 2026-09-10
+sources:
+- https://ceur-ws.org/Vol-4191/
+- https://smics.lnu.edu.ua/en/tracks
+- https://smics.lnu.edu.ua/en/dates
+- https://smics.lnu.edu.ua/en/authors
+- https://portal.core.edu.au/conf-ranks/?search=WCDS&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The CEUR-WS volume of the 2026 workshop was not found yet
+- The dates shown are those of the host conference; the workshop day is not stated
+- The official dates page gives the same day for submission and notification in 2026
+- 2027 edition not announced yet

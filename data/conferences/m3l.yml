@@ -1,0 +1,68 @@
+id: m3l
+name: M3L (NeurIPS)
+full_name: Workshop on Mathematics of Modern Machine Learning
+type: workshop
+tier: minor
+areas: [ai]
+region: north-america
+language: english
+frequency: annual
+paused: "No 2025 or 2026 edition; absent from the NeurIPS 2025 and NeurIPS 2026 workshop lists (checked 2027-01-01)"
+organizer: Workshop organizers (from TTIC, Stanford, Princeton, UC Berkeley and others), co-located with NeurIPS
+organizer_country: [usa]
+proceedings: None (non-archival)
+archival: false
+typical:
+  deadline_months: [9, 10]
+  conference_months: [12]
+links:
+  website: https://sites.google.com/view/m3l-2024/home
+notes:
+- Theory that explains and guides the practice of deep learning, such as optimization, generalization and foundation models
+- Held with NeurIPS in 2023 (New Orleans) and 2024 (Vancouver)
+- Double-blind review through OpenReview; papers of at most 6 pages recommended, more than 10 pages rejected (2024)
+- Non-archival with no official proceedings, so papers can be submitted elsewhere
+- The 2024 contributed talks focused on mathematical models for deep learning phenomena
+- Not listed in ICORE2026
+editions:
+- year: 2023
+  start: 2023-12-16
+  end: 2023-12-16
+  location: New Orleans, LA, USA (with NeurIPS 2023)
+  url: https://sites.google.com/view/m3l-2023/home
+  deadlines:
+  - kind: submission
+    date: 2023-10-04
+    time: "23:59"
+    tz: AoE
+    label: Papers (extended from 2023-10-02)
+  - kind: notification
+    date: 2023-10-27
+    time: "23:59"
+    tz: AoE
+- year: 2024
+  start: 2024-12-14
+  end: 2024-12-14
+  location: Vancouver, Canada (with NeurIPS 2024)
+  url: https://sites.google.com/view/m3l-2024/home
+  deadlines:
+  - kind: submission
+    date: 2024-10-01
+    tz: AoE
+    label: Papers (extended from 2024-09-29)
+  - kind: notification
+    date: 2024-10-09
+  - kind: camera_ready
+    date: 2024-12-01
+sources:
+- https://sites.google.com/view/m3l-2024/home
+- https://sites.google.com/view/m3l-2024/call-for-papers
+- https://sites.google.com/view/m3l-2023/home
+- https://sites.google.com/view/m3l-2023/call-for-papers
+- https://neurips.cc/virtual/2025/loc/san-diego/events/workshop
+- https://neurips.cc/virtual/2025/loc/mexico-city/events/workshop
+- https://neurips.cc/virtual/2026/loc/atlanta/events/workshop
+- https://neurips.cc/virtual/2026/loc/paris/events/workshop
+- https://neurips.cc/virtual/2026/loc/sydney/events/workshop
+- https://portal.core.edu.au/conf-ranks/?search=M3L&by=all&source=ICORE2026
+last_verified: 2027-01-01

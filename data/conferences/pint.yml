@@ -1,0 +1,68 @@
+id: pint
+name: PinT
+full_name: Workshop on Parallel-in-Time Integration
+type: workshop
+tier: minor
+areas: [general, systems]
+region: europe
+language: english
+frequency: annual
+organizer: PinT Scientific Committee with a local host (Tianyuan Mathematical Center in Northeast China and Jilin University in 2027)
+organizer_country: [international]
+proceedings: None (book of abstracts)
+archival: false
+fee: Free, registration required (2026 and 2027)
+typical:
+  deadline_months: [4, 5]
+  conference_months: [7]
+links:
+  website: https://parallel-in-time.org/events/
+notes:
+- Workshop series on parallel-in-time methods, which compute the time steps of large simulations in parallel on high performance computers
+- Brings together researchers in mathematics, computer science and computational science; started in 2011
+- At the edge of the EECS scope, between numerical mathematics and parallel computing
+- Talks and posters are chosen from abstracts; the 2027 organizers say they accept most talks and all posters in scope
+- No proceedings; the 2027 edition has a special issue in the Journal of Information and Computing Science with separate peer review
+- Mostly in Europe (Marseille 2022, Hamburg 2023, Bruges 2024, Edinburgh 2025, Linz 2026); Changchun, China in 2027
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 15th Workshop on Parallel-in-Time Integration
+  start: 2026-07-06
+  end: 2026-07-10
+  location: Linz, Austria
+  url: https://www.ricam.oeaw.ac.at/events/workshops/pint2026/
+  deadlines:
+  - kind: abstract
+    date: 2026-05-24
+  - kind: notification
+    date: 2026-06-07
+- year: 2027
+  label: 16th Workshop on Parallel-in-Time Integration
+  start: 2027-07-19
+  end: 2027-07-23
+  location: Changchun, China
+  url: https://tianyuanmc.jlu.edu.cn/pint2027/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2027-04-19
+    label: Abstracts and registration
+  - kind: notification
+    date: 2027-05-19
+  - kind: other
+    date: 2027-07-05
+    label: Posters
+sources:
+- https://parallel-in-time.org/events/
+- https://parallel-in-time.org/events/15th-pint-workshop/
+- https://parallel-in-time.org/events/16th-pint-workshop/
+- https://parallel-in-time.org/events/bylaws.html
+- https://www.ricam.oeaw.ac.at/events/workshops/pint2026/
+- https://tianyuanmc.jlu.edu.cn/pint2027/
+- https://tianyuanmc.jlu.edu.cn/pint2027/registration.html
+- https://tianyuanmc.jlu.edu.cn/pint2027/program.html
+- https://portal.core.edu.au/conf-ranks/?search=PinT&by=all&source=ICORE2026
+unverified:
+- Deadline times and time zones not stated
+last_verified: 2027-01-01

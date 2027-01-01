@@ -1,0 +1,71 @@
+id: shda
+name: SHDA
+full_name: Workshop on Software and Hardware Co-design of Deep Learning Systems in Future Architectures
+type: workshop
+tier: minor
+areas: [ai, systems]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Oak Ridge National Laboratory with RIKEN R-CCS and University of North Texas
+organizer_country: [usa, japan]
+proceedings: ACM DL (host conference workshop proceedings)
+archival: true
+typical:
+  deadline_months: [4, 8, 11]
+  conference_months: [1, 6, 11]
+links:
+  website: https://shda-workshop.github.io/
+notes:
+- Half-day workshop on co-design of deep learning systems and accelerators, including neuromorphic, quantum and other emerging hardware
+- Changes host conference each time, SC23 in Denver, ICS 2025 in Salt Lake City and SCA/HPCAsia 2026 in Osaka
+- 2026 papers are in the ACM workshop proceedings of SCA/HPCAsia; the 2025 edition took only 2-page extended abstracts
+- 6 to 18 pages in single-column ACM format in 2026, single-blind review by at least three reviewers
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 2nd SHDA
+  start: 2025-06-08
+  end: 2025-06-08
+  location: Salt Lake City, Utah, USA (with ICS 2025)
+  url: https://shda-workshop.github.io/ICS25/index.html
+  deadlines:
+  - kind: submission
+    date: 2025-04-11
+    tz: AoE
+    label: Extended abstracts (extended from 2025-03-31)
+  - kind: notification
+    date: 2025-05-02
+    tz: AoE
+    label: Extended from 2025-04-07
+- year: 2026
+  label: 3rd SHDA
+  start: 2026-01-26
+  end: 2026-01-26
+  location: Osaka, Japan (with SCA/HPCAsia 2026)
+  url: https://shda-workshop.github.io/
+  deadlines:
+  - kind: submission
+    date: 2025-11-21
+    tz: AoE
+    label: Papers (extended from 2025-11-07)
+  - kind: notification
+    date: 2025-12-05
+    tz: AoE
+    label: Extended from 2025-11-28
+  - kind: camera_ready
+    date: 2025-12-12
+    tz: AoE
+sources:
+- https://shda-workshop.github.io/html/main.html
+- https://shda-workshop.github.io/html/call4papers.html
+- https://shda-workshop.github.io/html/committee.html
+- https://shda-workshop.github.io/ICS25/html/main.html
+- https://shda-workshop.github.io/ICS25/html/call4papers.html
+- https://shda-workshop.github.io/2023/html/main.html
+- https://doi.org/10.1145/3784828.3786360
+- https://sca27.sc-asia.org/programme/
+- https://portal.core.edu.au/conf-ranks/?search=SHDA&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- No 4th edition announced on the workshop site, and it is not among the confirmed SCA2027 workshops as of 2027-01-01

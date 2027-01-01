@@ -1,0 +1,67 @@
+id: informs-ics
+name: ICS (INFORMS)
+full_name: INFORMS Computing Society Conference
+type: conference
+tier: minor
+areas: [general, ai]
+region: north-america
+language: english
+frequency: biennial
+organizer: INFORMS Computing Society
+organizer_country: [usa]
+proceedings: None (talks only)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [1, 3]
+links:
+  website: https://connect.informs.org/computing/conferences
+notes:
+- Conference of the INFORMS Computing Society on the border of computer science, AI and operations research
+- Talks are chosen from abstracts of up to 150 words; the calls ask for presentations, not papers
+- "Topics: integer programming, solvers and modeling languages, machine learning with optimization, LLMs for optimization, quantum computing"
+- Normally every two years in the USA or Canada, in odd years; Knoxville 2019, Tampa 2022, Toronto 2025, Pittsburgh 2027
+- Not the ACM International Conference on Supercomputing, which is also called ICS
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 18th ICS
+  start: 2025-03-14
+  end: 2025-03-16
+  location: Toronto, Canada
+  url: https://sites.google.com/view/ics-2025
+  deadlines:
+  - kind: abstract
+    date: 2025-01-03
+    label: Talk abstract (extended from 2024-12-29)
+  - kind: notification
+    date: 2025-01-15
+    label: Contributed talks (extended from 2025-01-10)
+- year: 2027
+  label: 19th ICS
+  start: 2027-03-08
+  end: 2027-03-10
+  location: Carnegie Mellon University, Pittsburgh, USA
+  url: https://sites.google.com/andrew.cmu.edu/ics-2027/home
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2027-01-08
+    label: Talk abstract
+  - kind: notification
+    date: 2027-01-18
+  - kind: other
+    date: 2027-02-01
+    label: Speaker registration
+sources:
+- https://connect.informs.org/computing/conferences
+- https://sites.google.com/andrew.cmu.edu/ics-2027/home
+- https://sites.google.com/andrew.cmu.edu/ics-2027/submission
+- https://sites.google.com/view/ics-2025
+- https://sites.google.com/view/ics-2025/submission
+- https://portal.core.edu.au/conf-ranks/?search=INFORMS&by=all&source=ICORE2026
+unverified:
+- The 2027 fees were not published yet on 2027-01-01
+last_verified: 2027-01-01

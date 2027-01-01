@@ -1,0 +1,45 @@
+id: claib
+name: CLAIB
+full_name: Latin American Congress on Biomedical Engineering (Congreso Latinoamericano de Ingeniería Biomédica)
+type: conference
+tier: minor
+areas: [general, ai]
+region: latin-america
+language: mixed
+frequency: irregular
+organizer: Regional Council of Biomedical Engineering for Latin America (CORAL) with the national society of the host country
+organizer_country: [international]
+proceedings: Springer IFMBE Proceedings
+archival: true
+typical:
+  conference_months: [10, 11]
+links:
+  website: https://coralib.org/eventos-regionales/claib/
+notes:
+- Regional congress on biomedical engineering, held every two to four years since 1998, supported by IFMBE and IEEE EMBS
+- Topics for 2027 include biomedical signals and images, AI and data science, digital health, connectivity and cybersecurity, sensors, robotics and digital twins
+- The 2027 edition is joint with the Argentine bioengineering congress SABI and its clinical engineering meeting
+- "Recent hosts: Cancún 2019, Florianópolis 2022, Panama City 2024; Buenos Aires in 2027"
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 10th edition
+  start: 2024-10-02
+  end: 2024-10-05
+  location: Panama City, Panama
+- year: 2027
+  label: 11th edition
+  start: 2027-11-10
+  end: 2027-11-12
+  location: Instituto Tecnológico de Buenos Aires (ITBA), Buenos Aires, Argentina
+  url: https://claib2027.com.ar/
+  status: confirmed
+sources:
+- https://claib2027.com.ar/
+- https://coralib.org/eventos-regionales/claib/
+- https://api.crossref.org/works/10.1007/978-3-031-89510-4
+- https://portal.core.edu.au/conf-ranks/?search=CLAIB&by=all&source=ICORE2026
+unverified:
+- The 2027 site lists the submission and notification dates as still to be defined
+- The 2027 site mentions proceedings but does not name the publisher; IFMBE Proceedings is from the 2024 and earlier editions
+last_verified: 2027-01-01

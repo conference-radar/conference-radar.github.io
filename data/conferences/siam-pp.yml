@@ -1,0 +1,45 @@
+id: siam-pp
+name: SIAM PP
+full_name: SIAM Conference on Parallel Processing for Scientific Computing
+type: conference
+tier: minor
+areas: [systems, software]
+region: worldwide
+language: english
+frequency: biennial
+organizer: SIAM (Activity Group on Supercomputing)
+organizer_country: [usa]
+proceedings: SIAM (SIAM Publications Library)
+archival: true
+typical:
+  conference_months: [2, 3]
+links:
+  website: https://meetings.siam.org/program.cfm?CONFCODE=PP26
+  dblp: https://dblp.org/db/conf/ppsc/
+notes:
+- SIAM meeting on parallel algorithms, high-performance computing and scientific software, held in even years
+- Mostly talks in minisymposia and contributed lecture sessions; only the proceedings paper sessions have published papers
+- The proceedings are small, 8 papers in 2026
+- Topics in 2026 included mixed precision, GPU solvers, graph algorithms, Julia, and large language models for HPC
+- The SIAM International Meshing Roundtable ran alongside it in 2024 and 2026
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: PP26
+  start: 2026-03-03
+  end: 2026-03-06
+  location: Berlin, Germany (Zuse Institute Berlin and Free University of Berlin)
+  url: https://meetings.siam.org/program.cfm?CONFCODE=PP26
+  status: confirmed
+sources:
+- https://meetings.siam.org/program.cfm?CONFCODE=PP26
+- https://meetings.siam.org/program.cfm?CONFCODE=PP24
+- https://meetings.siam.org/program.cfm?CONFCODE=PP22
+- https://meetings.siam.org/program.cfm?CONFCODE=PP20
+- https://api.crossref.org/works?filter=isbn:9781611979022
+- https://internationalmeshingroundtable.com/imr34/
+- https://portal.core.edu.au/conf-ranks/?search=SIAM&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- PP26 submission deadlines, because the siam.org conference pages did not open
+- The next edition is not in the SIAM list of open conferences as of 2027-01-01

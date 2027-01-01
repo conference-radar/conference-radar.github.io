@@ -1,0 +1,60 @@
+id: cordi
+name: CoRDI
+full_name: Conference on Research Data Infrastructure
+type: conference
+tier: minor
+areas: [data, systems]
+region: europe
+language: english
+frequency: biennial
+organizer: German National Research Data Infrastructure (NFDI) association with a rotating host; TIB and Leibniz University Hannover in 2027
+organizer_country: [europe]
+proceedings: Proceedings of the Conference on Research Data Infrastructure (TIB Open Publishing) in 2023; conference proceedings of 500-word abstracts, CC BY, in 2025
+archival: false
+typical:
+  deadline_months: [4]
+  conference_months: [8, 9, 10]
+links:
+  website: https://www.nfdi.de/cordi-2027/?lang=en
+notes:
+- Conference of the German NFDI on research data management and the infrastructure and software behind it
+- Cross-disciplinary tracks on RDM infrastructures, context, impact and education, plus tracks for the humanities and social, natural, life and engineering sciences
+- 2025 submissions were abstracts of 500 words with links to materials such as data sets and software, which was also the final form for the proceedings
+- Conference language is English; German submissions were also accepted in 2025
+- Almost 700 people attended in 2025
+- "Held in Germany every two years: Karlsruhe 2023, Aachen 2025, Hannover 2027"
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 2nd edition
+  start: 2025-08-26
+  end: 2025-08-28
+  location: Aachen, Germany
+  url: https://www.nfdi.de/cordi-2025/?lang=en
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2025-04-29
+    tz: UTC
+    label: Abstract submissions (extended from 2025-04-17)
+  - kind: notification
+    date: 2025-05-27
+- year: 2027
+  label: 3rd edition
+  start: 2027-10-05
+  end: 2027-10-07
+  location: Hannover, Germany
+  url: https://www.nfdi.de/cordi-2027/?lang=en
+  status: confirmed
+sources:
+- https://www.nfdi.de/cordi-2027/?lang=en
+- https://www.nfdi.de/cordi-2025/?lang=en
+- https://www.nfdi.de/cordi-2025/call/?lang=en
+- https://www.nfdi.de/rdm-in-action-highlights-der-cordi-2025/?lang=en
+- https://www.tib-op.org/ojs/index.php/CoRDI/issue/view/12
+- https://www.tib-op.org/ojs/index.php/CoRDI/issue/archive
+- https://portal.core.edu.au/conf-ranks/?search=CoRDI&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The call for submissions for 2027 is not published yet
+- The 2025 contributions are linked from the NFDI site to a Zenodo community that could not be opened

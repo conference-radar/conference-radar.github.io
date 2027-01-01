@@ -1,0 +1,70 @@
+id: eai-saseiot
+name: EAI SaSeIoT
+full_name: EAI International Conference on Safety and Security in Internet of Things
+type: conference
+tier: minor
+areas: [security, networking]
+region: worldwide
+language: english
+frequency: irregular
+organizer: EAI (European Alliance for Innovation)
+organizer_country: [europe]
+proceedings: EAI/Springer Innovations in Communication and Computing (Springer)
+archival: true
+paused: The official site still shows the 2024 edition as the latest, no later edition announced (checked 2027-01-01)
+typical:
+  deadline_months: [8]
+  conference_months: [10]
+links:
+  website: https://securityiot.eai-conferences.org/2024/
+notes:
+- EAI conference on IoT security and privacy, lightweight cryptography, blockchain for IoT and AI for IoT safety
+- "Editions: Rome 2014 and 2015, Paris 2016, Valencia 2017, online 2021, Bratislava 2023; Danang was announced for 2024"
+- The 2023 edition was part of the EAI Smart Life Summit in Bratislava
+- The 2021 and 2023 proceedings are in the EAI/Springer Innovations in Communication and Computing book series
+- Regular papers up to 14 pages, work-in-progress and tool papers up to 7 pages, without references (2024)
+- Not listed in ICORE2026
+editions:
+- year: 2023
+  label: 7th edition
+  start: 2023-10-24
+  end: 2023-10-26
+  location: Bratislava, Slovakia
+  url: https://securityiot.eai-conferences.org/2023/
+  deadlines:
+  - kind: submission
+    date: 2023-08-20
+    label: Full papers
+  - kind: submission
+    date: 2023-08-30
+    label: Late track
+  - kind: notification
+    date: 2023-09-05
+    label: Full papers
+  - kind: notification
+    date: 2023-09-20
+    label: Late track
+  - kind: camera_ready
+    date: 2023-10-05
+    label: Late track
+  - kind: camera_ready
+    date: 2023-10-10
+    label: Full papers
+- year: 2024
+  label: 8th edition
+  start: 2024-10-22
+  end: 2024-10-24
+  location: Danang, Vietnam
+  url: https://securityiot.eai-conferences.org/2024/
+sources:
+- https://securityiot.eai-conferences.org/2024/
+- https://securityiot.eai-conferences.org/2024/submission/index.html
+- https://securityiot.eai-conferences.org/2023/
+- https://smartlife.eai-summits.org/2023/location/index.html
+- https://smartlife.eai-summits.org/2023/technical-conferences/index.html
+- https://doi.org/10.1007/978-3-031-53028-9
+- https://link.springer.com/conference/saseiot
+- https://portal.core.edu.au/conf-ranks/?search=SASEIOT&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Whether the 2024 edition took place; its site has placeholder text instead of deadlines, and no 2024 proceedings volume was found

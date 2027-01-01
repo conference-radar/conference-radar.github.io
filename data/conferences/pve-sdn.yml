@@ -1,0 +1,57 @@
+id: pve-sdn
+name: PVE-SDN
+full_name: International Workshop on Performance Issues in Virtualized Environments and Software Defined Networking
+type: workshop
+tier: minor
+areas: [networking, systems]
+region: worldwide
+language: english
+frequency: irregular
+paused: Not among the workshops of IEEE NetSoft 2025 or NetSoft 2026, and no newer edition on the series page (checked 2027-01-01)
+organizer: IEEE P1916.1 working group (SDN and NFV performance)
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  deadline_months: [4]
+  conference_months: [6]
+links:
+  website: https://sagroups.ieee.org/1916-1/pve-sdn/
+notes:
+- Workshop of the IEEE P1916.1 standards working group, co-located with IEEE NetSoft in 2024
+- Held in Toronto 2017, Montreal 2018, Paris 2019, Milan 2022, Madrid 2023 and St. Louis 2024
+- Also written as Performance Evaluation of Next Generation Virtualized Environments and Software-Defined Networks in the 2024 call
+- Topics are performance models and measurement for SDN and NFV, edge-to-cloud, QoS and QoE, service function chaining and programmable networks
+- Papers up to 6 pages in IEEE format; accepted papers go into the NetSoft proceedings in IEEE Xplore
+- Very small in 2024, a half day joint with the SDWN workshop on software defined wireless networks, with one keynote and four papers
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 6th edition, with IEEE NetSoft 2024
+  start: 2024-06-24
+  end: 2024-06-24
+  location: Saint Louis University, St. Louis, USA
+  url: https://sagroups.ieee.org/1916-1/pve-sdn/ieee-pve-sdn-2024/
+  deadlines:
+  - kind: submission
+    date: 2024-04-12
+    label: (extended from 2024-03-08)
+  - kind: notification
+    date: 2024-04-24
+  - kind: camera_ready
+    date: 2024-05-20
+    label: (extended from 2024-05-08)
+sources:
+- https://sagroups.ieee.org/1916-1/pve-sdn/
+- https://sagroups.ieee.org/1916-1/pve-sdn/ieee-pve-sdn-2024/
+- https://sagroups.ieee.org/1916-1/pve-sdn/ieee-pve-sdn-2024/cfp2024/
+- https://sagroups.ieee.org/1916-1/pve-sdn/ieee-pve-sdn-2024/program/
+- https://netsoft2024.ieee-netsoft.org/program/workshops
+- https://netsoft2024.ieee-netsoft.org/authors/call-workshop-papers.html
+- https://netsoft2025.ieee-netsoft.org/program/workshops
+- https://netsoft2026.ieee-netsoft.org/workshops
+- https://portal.core.edu.au/conf-ranks/?search=PVE-SDN&by=all&source=ICORE2026
+unverified:
+- The workshop's own page gives a tentative 2024-04-15 submission deadline; the dates of the NetSoft 2024 page are used
+- The workshop list of NetSoft 2027 is not published yet
+last_verified: 2027-01-01

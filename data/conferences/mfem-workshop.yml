@@ -1,0 +1,51 @@
+id: mfem-workshop
+name: MFEM Workshop
+full_name: MFEM Community Workshop
+type: workshop
+tier: minor
+areas: [software, systems, general]
+region: north-america
+language: english
+frequency: annual
+organizer: MFEM team at Lawrence Livermore National Laboratory (LLNL) with a host university; Georgia Tech in 2026
+organizer_country: [usa]
+proceedings: None (slides, posters and videos on the MFEM website)
+archival: false
+typical:
+  conference_months: [9, 10]
+links:
+  website: https://mfem.org/workshop/
+notes:
+- Yearly workshop for users and developers of MFEM, an open-source library for finite element methods
+- Talks cover library development, GPU performance, solvers, automatic differentiation and large-scale applications
+- Scientific computing venue, at the edge of the EECS scope
+- No papers; the 2026 edition had talks, student talks, a poster session, a hands-on tutorial and a simulation and visualization contest
+- Held since 2021; hybrid in recent years (LLNL 2024, Portland State University 2025, Georgia Tech 2026)
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2025
+  start: 2025-09-10
+  end: 2025-09-11
+  location: Portland, USA (hybrid)
+  url: https://mfem.org/workshop25/
+  status: confirmed
+- year: 2026
+  start: 2026-09-22
+  end: 2026-09-25
+  location: Atlanta, USA (hybrid)
+  url: https://mfem.org/workshop/
+  status: confirmed
+  deadlines:
+  - kind: other
+    date: 2026-09-11
+    label: Registration
+sources:
+- https://mfem.org/workshop/
+- https://mfem.org/workshop25/
+- https://mfem.org/workshop24/
+- https://mfem.org/news/
+- https://portal.core.edu.au/conf-ranks/?by=all&source=ICORE2026&search=MFEM
+last_verified: 2027-01-01
+unverified:
+- Talk proposal deadlines are not stated on the workshop pages
+- No 2027 edition announced as of 2027-01-01

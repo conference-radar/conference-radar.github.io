@@ -1,0 +1,66 @@
+id: ltp-iros
+name: LTP (IROS)
+full_name: Workshop on Long-Term Perception for Human-Centric Autonomy
+type: workshop
+tier: minor
+areas: [ai, vision]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Workshop organizers (led from the Massachusetts Institute of Technology), co-located with IEEE/RSJ IROS
+organizer_country: [usa, canada, europe]
+proceedings: None (accepted papers posted on OpenReview or the workshop website)
+archival: false
+typical:
+  deadline_months: [7, 8, 9]
+  conference_months: [9, 10]
+links:
+  website: https://mit-spark.github.io/Longterm-Perception-WS/
+notes:
+- Long-term and dynamic scene understanding, mapping and prediction for robots that share spaces with people
+- Held with IROS in 2024 and 2026; the 2024 title was Long-Term Perception for Autonomy in Dynamic Human-shared Environments
+- "Three tracks in 2026: Ideas (new short papers of 2 to 4 pages without references), Showcase (posters on published work) and Demo (videos)"
+- Single-blind review through OpenReview; two submission rounds in 2026, the early one meant for authors who need time to arrange travel
+- Accepted contributions are shown as posters, with three finalists giving spotlight talks for a best contribution award
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 1st LTP
+  start: 2024-10-14
+  end: 2024-10-14
+  location: Abu Dhabi, UAE (with IROS 2024)
+  url: https://mit-spark.github.io/Longterm-Perception-WS/2024_IROS/
+  deadlines:
+  - kind: submission
+    date: 2024-09-21
+    label: Contributions (extended from 2024-09-01)
+- year: 2026
+  label: 2nd LTP
+  start: 2026-09-27
+  end: 2026-09-27
+  location: Pittsburgh, PA, USA (with IROS 2026)
+  url: https://mit-spark.github.io/Longterm-Perception-WS/
+  deadlines:
+  - kind: submission
+    date: 2026-07-12
+    label: Early bird submissions
+  - kind: notification
+    date: 2026-07-26
+    label: Early bird notification
+  - kind: submission
+    date: 2026-08-30
+    label: Regular submissions
+  - kind: notification
+    date: 2026-09-13
+    label: Regular notification
+  - kind: camera_ready
+    date: 2026-09-23
+sources:
+- https://mit-spark.github.io/Longterm-Perception-WS/
+- https://mit-spark.github.io/Longterm-Perception-WS/2024_IROS/
+- https://2026.ieee-iros.org/
+- https://portal.core.edu.au/conf-ranks/?search=LTP&by=all&source=ICORE2026
+unverified:
+- The pages do not say explicitly that the papers are non-archival; they are only posted on OpenReview or the workshop website
+- No edition after 2026 is announced
+last_verified: 2027-01-01

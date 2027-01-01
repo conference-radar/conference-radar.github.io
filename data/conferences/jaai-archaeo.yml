@@ -1,0 +1,61 @@
+id: jaai-archaeo
+name: JAAI Conference (Archaeological Information)
+full_name: Conference of the Japan Association for Archaeological Informatics
+name_local: 日本情報考古学会大会
+type: conference
+tier: domestic
+areas: [data, general]
+region: japan
+language: japanese
+frequency: annual
+organizer: Japan Association for Archaeological Informatics (日本情報考古学会)
+organizer_country: [japan]
+proceedings: 日本情報考古学会講演論文集 (published by the society; online copies are password protected)
+archival: false
+fee: Free (2026, online)
+typical:
+  deadline_months: [3]
+  conference_months: [3]
+links:
+  website: https://www.archaeo-info.org/
+notes:
+- Domestic conference on computing and quantitative methods in archaeology; the society was founded in 1995 from two study groups on personal computers and quantitative analysis in archaeology
+- 51st edition in 2026, held online on a single day; the 50th in 2025 was in person at Takachiho University
+- Applications are short forms, reviewed as they arrive; at least one presenter must be a society member
+- Talks are about 20 minutes including questions; students and young researchers are welcome
+- Non-members may attend with advance registration
+editions:
+- year: 2025
+  label: 50th edition
+  start: 2025-03-29
+  end: 2025-03-30
+  location: Takachiho University, Tokyo, Japan
+  url: https://www.archaeo-info.org/
+  deadlines:
+  - kind: submission
+    date: 2025-03-02
+    label: Presentation application
+- year: 2026
+  label: 51st edition
+  start: 2026-03-29
+  end: 2026-03-29
+  location: Online
+  url: https://www.archaeo-info.org/
+  deadlines:
+  - kind: submission
+    date: 2026-03-15
+    label: Presentation application
+  - kind: other
+    date: 2026-03-28
+    time: "15:00"
+    tz: JST
+    label: Attendance registration
+sources:
+- https://www.archaeo-info.org/
+- https://www.archaeo-info.org/学会/概要/
+- https://www.archaeo-info.org/学会/活動/
+- https://www.archaeo-info.org/大会/発表申込/
+unverified:
+- 52nd edition (2027) not announced
+- Whether a proceedings volume was issued for the online 2026 edition
+last_verified: 2027-01-01

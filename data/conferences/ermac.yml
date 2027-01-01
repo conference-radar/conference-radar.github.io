@@ -1,0 +1,86 @@
+id: ermac
+name: ERMAC
+full_name: Encontro Regional de Matemática Aplicada e Computacional (Regional Meetings on Applied and Computational Mathematics)
+type: conference
+tier: domestic
+areas: [general]
+region: latin-america
+language: mixed
+frequency: multiple-per-year
+organizer: SBMAC (Sociedade Brasileira de Matemática Aplicada e Computacional) and its regional divisions
+organizer_country: [other]
+proceedings: Online proceedings of the single edition, for example Even3 Publicações with ISBN and DOI (Santa Catarina 2026); some editions only have posters
+archival: true
+typical:
+  deadline_months: [5, 6, 8, 12]
+  conference_months: [3, 6, 8, 10]
+links:
+  website: https://www.sbmac.org.br/eventos/
+notes:
+- Regional counterpart of the national congress CNMAC; each edition is run by one regional division of SBMAC at a local university or institute
+- SBMAC aims for at least one ERMAC every two years in each region, so there are several each year (four in 2026, five in 2025)
+- Mostly applied mathematics; the 2026 Santa Catarina edition also had sessions on AI and machine learning, scientific computing, optimization, and computer graphics and signal processing
+- Papers in Portuguese or English. Rules differ by edition
+- "Santa Catarina 2026: full papers of 5 to 7 pages for talks, abstracts of up to 2 pages for posters, all reviewed; 78 works in the proceedings"
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: III ERMAC-SC (Regional 12)
+  start: 2026-03-02
+  end: 2026-03-04
+  location: Florianópolis, Brazil
+  url: https://ermac.ufsc.br/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-12-05
+    label: Full papers and abstracts (extended from 2025-11-15)
+  - kind: notification
+    date: 2026-01-16
+- year: 2026
+  label: Regional 8
+  start: 2026-06-16
+  end: 2026-06-18
+  location: São José dos Campos, Brazil
+  url: https://sites.google.com/view/ermac-regional-8
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-05-11
+    label: Extended abstracts (posters)
+- year: 2026
+  label: VI ERMAC-BA (Regional 4)
+  start: 2026-08-24
+  end: 2026-08-26
+  location: Salvador, Brazil
+  url: https://www.even3.com.br/vi-ermac-703820/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-06-13
+    label: Full papers
+- year: 2026
+  label: VII ERMAC (Regional 2)
+  start: 2026-10-06
+  end: 2026-10-09
+  location: Codó, Brazil
+  url: https://www.even3.com.br/vii-encontro-de-matematica-aplicada-e-computacional-ermac-703813/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-08-31
+sources:
+- https://www.sbmac.org.br/eventos/
+- https://ermac.ufsc.br/
+- https://ermac.ufsc.br/datas-importantes/
+- https://ermac.ufsc.br/submissao-de-trabalhos/
+- https://www.even3.com.br/anais/ermac-sc-2026-632874/
+- https://sites.google.com/view/ermac-regional-8
+- https://sites.google.com/view/ermac-regional-8/submiss%C3%B5es
+- https://www.even3.com.br/vi-ermac-703820/
+- https://www.even3.com.br/vii-encontro-de-matematica-aplicada-e-computacional-ermac-703813/
+- https://portal.core.edu.au/conf-ranks/?search=ERMAC&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- No 2027 edition is on the SBMAC events page yet (checked 2027-01-01)
+- Where the proceedings of the Salvador and Codó editions of 2026 appear

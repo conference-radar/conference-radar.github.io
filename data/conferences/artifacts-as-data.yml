@@ -1,0 +1,70 @@
+id: artifacts-as-data
+name: Artifacts as Data
+full_name: Workshop on Neural Network Artifacts as a New Data Modality (formerly Workshop on Weight Space Learning)
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Researchers from MIT, University of Athens, Northeastern University, Harvard, UC Berkeley and Technion
+organizer_country: [usa, europe, other]
+proceedings: None (non-archival)
+archival: false
+typical:
+  deadline_months: [2, 9]
+  conference_months: [4, 12]
+links:
+  website: https://artifactsasdata.org/
+notes:
+- Workshop that treats trained networks (weights, gradients, activations, training traces) as data to learn from
+- First held at ICLR 2025 in Singapore as the Workshop on Weight Space Learning; renamed and widened for NeurIPS 2026
+- "Topics: model zoos, hypernetworks, model merging and editing, weight-space symmetries, model lineage and AI supply chains"
+- "Two tracks in 2026: extended abstracts (4 to 6 pages) and full papers (8 to 12 pages), submitted on OpenReview"
+- All submissions are non-archival; authors may make them public on OpenReview
+- No fixed host conference, so the time of year changes
+editions:
+- year: 2025
+  label: 1st edition (Workshop on Weight Space Learning)
+  start: 2025-04-27
+  end: 2025-04-27
+  location: Singapore (ICLR 2025)
+  url: https://weight-space-learning.github.io/
+  deadlines:
+  - kind: submission
+    date: 2025-02-10
+    time: "23:59"
+    tz: AoE
+    label: (extended from 2025-02-03)
+  - kind: notification
+    date: 2025-03-05
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2025-03-26
+    time: "23:59"
+    tz: AoE
+- year: 2026
+  label: 2nd edition
+  start: 2026-12-13
+  end: 2026-12-13
+  location: Palais des Congres, Paris, France (NeurIPS 2026)
+  url: https://artifactsasdata.org/
+  deadlines:
+  - kind: submission
+    date: 2026-09-06
+    tz: AoE
+    label: Extended abstracts and full papers (extended from 2026-09-01)
+  - kind: notification
+    date: 2026-09-29
+    tz: AoE
+sources:
+- https://artifactsasdata.org/
+- https://artifactsasdata.org/cfp/
+- https://artifactsasdata.org/organizers/
+- https://weight-space-learning.github.io/
+- https://weight-space-learning.github.io/cfp/
+last_verified: 2027-01-01
+unverified:
+- No next edition announced
+- Camera-ready date for 2026 was still "to be announced" on the site

@@ -1,0 +1,54 @@
+id: seed
+name: SEED
+full_name: IEEE International Symposium on Secure and Private Execution Environment Design
+type: conference
+tier: minor
+areas: [security, systems, crypto]
+region: north-america
+language: english
+frequency: irregular
+paused: "Official site seed-symposium.org still points to SEED 2024 and has no 2025 or 2026 page (checked 2027-01-01)"
+organizer: SEED Steering Committee (2024 general chairs from University of Central Florida and University of Connecticut)
+organizer_country: [usa]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  deadline_months: [6, 10]
+  conference_months: [5, 9]
+links:
+  website: https://seed-symposium.org/
+notes:
+- Brings together computer architecture and computer security researchers on hardware and system support for secure and private execution (enclaves, side channels, crypto hardware)
+- Held in 2021 (virtual), 2022 (virtual) and 2024 (Orlando)
+- Regular papers up to 11 pages excluding references, plus 2-page wild and emerging ideas (WEI) papers
+- Double-blind review
+- "Fee: 700 USD early, 850 USD late (2024)"
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  start: 2024-05-16
+  end: 2024-05-17
+  location: Orlando, Florida, USA
+  url: https://seed-symposium.org/2024/
+  deadlines:
+  - kind: submission
+    date: 2023-10-27
+    time: "23:59"
+    tz: AoE
+    label: Regular and WEI papers
+  - kind: notification
+    date: 2023-12-15
+  - kind: camera_ready
+    date: 2024-04-15
+sources:
+- https://seed-symposium.org/2024/home.html
+- https://seed-symposium.org/2024/cfp.html
+- https://seed-symposium.org/2024/registration.html
+- https://seed-symposium.org/2024/committee.html
+- https://seed-symposium.org/2022/home.html
+- https://seed-symposium.org/2021/
+- https://doi.org/10.1109/seed61283.2024.00023
+- https://portal.core.edu.au/conf-ranks/?search=SEED&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Whether the series continues after 2024

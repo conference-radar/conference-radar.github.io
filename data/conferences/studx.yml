@@ -1,0 +1,57 @@
+id: studx
+name: STUDX
+full_name: "Graduate Students Experience (CBIE graduate workshop)"
+name_local: "Workshop de Pós-Graduação: Graduate Students Experience"
+type: workshop
+tier: domestic
+areas: [general]
+region: latin-america
+language: mixed
+frequency: annual
+organizer: SBC (Sociedade Brasileira de Computação), co-located with CBIE
+organizer_country: [other]
+proceedings: SBC OpenLib (SOL), Anais Estendidos do CBIE
+archival: true
+typical:
+  deadline_months: [6]
+  conference_months: [10]
+links:
+  website: https://cbie.sbc.org.br/2026/index.php/studx/
+notes:
+- Satellite event of CBIE, the Brazilian Congress on Computers in Education, for master's and PhD students to discuss ongoing research
+- Students pitch their work to a panel of professors in the morning and join a collaborative workshop in the afternoon
+- Papers of 4 to 6 pages in the SBC template, not anonymous, submitted through JEMS
+- Publication in the CBIE extended proceedings requires registration, a publication fee and in-person attendance at all activities
+- 11 papers in 2026, 13 in 2025 and 6 in 2024
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-10-05
+  end: 2026-10-05
+  location: Goiânia, Brazil (Castro's Park Hotel, with CBIE 2026)
+  url: https://cbie.sbc.org.br/2026/index.php/studx/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-06-17
+    time: "23:59"
+    tz: UTC-3
+    label: Papers (extended from 2026-06-03)
+  - kind: notification
+    date: 2026-07-17
+  - kind: camera_ready
+    date: 2026-07-31
+    time: "23:59"
+    tz: UTC-3
+sources:
+- https://cbie.sbc.org.br/2026/index.php/studx/
+- https://cbie.sbc.org.br/2026/index.php/agenda-studx/
+- https://cbie.sbc.org.br/2026/
+- https://sol.sbc.org.br/index.php/cbie_estendido/issue/view/1784
+- https://sol.sbc.org.br/index.php/cbie_estendido/issue/view/1603
+- https://sol.sbc.org.br/index.php/cbie_estendido/issue/view/1398
+- https://portal.core.edu.au/conf-ranks/?search=STUDX&by=all&source=ICORE2026
+unverified:
+- STUDX 2027 (CBIE 2027) dates and location not yet announced
+- The submission page does not say which languages are accepted
+last_verified: 2027-01-01

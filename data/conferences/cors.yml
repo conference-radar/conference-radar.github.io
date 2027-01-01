@@ -1,0 +1,57 @@
+id: cors
+name: CORS
+full_name: Canadian Operational Research Society Annual Conference
+type: conference
+tier: minor
+areas: [general, ai, data]
+region: north-america
+language: english
+frequency: annual
+organizer: Canadian Operational Research Society (CORS)
+organizer_country: [canada]
+proceedings: None (abstracts only)
+archival: false
+typical:
+  deadline_months: [2]
+  conference_months: [5, 6]
+links:
+  website: https://cors.ca/content/cors-annual-conferences
+notes:
+- Annual meeting of the Canadian operational research society; 2026 was the 67th
+- Operations research venue, at the edge of the EECS scope
+- 2027 clusters include optimization and algorithms, analytics, the AI-OR interface, quantum analytics, game theory, queueing, supply chains, transportation, health care and energy
+- Submissions are text abstracts of at most 150 words
+- Runs a student paper competition alongside the conference
+- "Held in Canada: London 2024, Edmonton 2025, Kingston 2026, Kelowna 2027; some years are joint with other meetings (Optimization Days in 2023, INFORMS International in 2022)"
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 67th edition
+  start: 2026-06-08
+  end: 2026-06-10
+  location: Kingston, Ontario, Canada
+  url: https://site.pheedloop.com/event/cors2026/home
+  status: confirmed
+- year: 2027
+  start: 2027-05-17
+  end: 2027-05-19
+  location: Kelowna, British Columbia, Canada
+  url: https://site.pheedloop.com/event/cors2027/home
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2027-02-15
+  - kind: other
+    date: 2027-03-01
+    label: Early registration ends
+sources:
+- https://cors.ca/content/cors-annual-conferences
+- https://site.pheedloop.com/event/cors2027/home
+- https://site.pheedloop.com/portal/event/EVEEIUFWRERVA/submission/CALGWTGT71G7ED1/application
+- https://site.pheedloop.com/event/cors2026/home
+- https://www.cors.ca/content/student-paper-competition
+- https://portal.core.edu.au/conf-ranks/?search=CORS&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- No conference proceedings are mentioned on the pages checked
+- 2026 abstract deadline, 2027 notification date and fees not found

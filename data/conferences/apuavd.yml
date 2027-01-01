@@ -1,0 +1,56 @@
+id: apuavd
+name: IEEE APUAVD
+full_name: IEEE International Conference on Actual Problems of Unmanned Aerial Vehicles Developments
+type: conference
+tier: minor
+areas: [systems, ai, communications]
+region: europe
+language: english
+frequency: biennial
+organizer: National University "Kyiv Aviation Institute" with the IEEE Ukraine Section and its SP/AES Joint Chapter
+organizer_country: [europe]
+proceedings: IEEE Xplore
+archival: true
+fee: 300 EUR non-member, 250 EUR IEEE member, 200 EUR student, 150 EUR IEEE student member (2026, cancelled edition)
+typical:
+  deadline_months: [9]
+  conference_months: [10]
+links:
+  website: https://apuavd.ieee.org.ua/
+notes:
+- Conference on drone electronics, navigation and control, and computational intelligence for unmanned aircraft
+- Held in Kyiv in October; in odd years from 2013 to 2021, in even years since 2024; part of the IEEE Kyiv Aviation Institute Week
+- The 8th edition (October 2026, planned online) was cancelled; the site says registered participants will be told a new date and venue
+- The 9th (October 2028) and 10th (October 2030) editions are already on the site; the paper system opens 15 to 18 months ahead
+- Papers are 4 to 6 pages and peer reviewed; at most three papers per participant
+- The 2026 call had its deadline about a month before the conference and notification only five days later
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 7th edition
+  start: 2024-10-22
+  end: 2024-10-24
+  location: Kyiv, Ukraine
+  url: https://doi.org/10.1109/APUAVD64488.2024
+- year: 2028
+  label: 9th edition
+  start: 2028-10-24
+  end: 2028-10-26
+  location: Kyiv, Ukraine
+  url: https://apuavd.ieee.org.ua/future-conferences/
+sources:
+- https://apuavd.ieee.org.ua/
+- https://apuavd.ieee.org.ua/future-conferences/
+- https://apuavd.ieee.org.ua/important-dates/
+- https://apuavd.ieee.org.ua/submission/
+- https://apuavd.ieee.org.ua/conference-tracks/
+- https://apuavd.ieee.org.ua/conference-fee-and-payment/
+- https://apuavd.ieee.org.ua/organizers-and-partners/
+- https://api.crossref.org/works/10.1109/apuavd64488.2024
+- https://api.crossref.org/works/10.1109/apuavd53804.2021
+- https://api.crossref.org/works/10.1109/apuavd31782.2013
+- https://portal.core.edu.au/conf-ranks/?search=APUAVD&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- New date of the cancelled 2026 edition not announced
+- The 2024 dates come from the metadata IEEE registered for the proceedings DOI; the 2024 conference site is no longer online

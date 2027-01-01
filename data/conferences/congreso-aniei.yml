@@ -1,0 +1,52 @@
+id: congreso-aniei
+name: Congreso ANIEI
+full_name: National and International Congress on Informatics and Computing of ANIEI (Mexico)
+name_local: Congreso Nacional e Internacional de Informática y Computación ANIEI
+type: conference
+tier: domestic
+areas: [general, ai, security, software]
+region: latin-america
+language: mixed
+frequency: annual
+organizer: ANIEI (Mexican national association of information technology education institutions)
+organizer_country: [other]
+proceedings: ANIEI electronic book with ISBN (congress proceedings)
+archival: true
+rank:
+  core: Unranked
+fee: "2026: 2,780 MXN (presenter, member institution), 3,150 MXN (presenter, other) until October 9; students attending 400 to 450 MXN"
+typical:
+  deadline_months: [9]
+  conference_months: [10]
+links:
+  website: https://www.aniei.org.mx/eventos-aniei/congreso-nacional-e-internacional/
+notes:
+- Mexican computing education congress run by ANIEI; the 2026 edition was the 39th national and 25th international one
+- Call for papers covers about 40 topics, including AI, cybersecurity, IoT, big data, cloud, software engineering and IT education
+- Papers in Spanish or English, up to 6 pages plus references, with peer review and submission through OpenConf
+- Accepted papers are published in an electronic book with ISBN; the best ones may go to the journal Tecnologia Educativa Revista CONAIC
+- Student-oriented programme next to the papers, with workshops, a thesis contest, a programming contest, a hackathon and a capture-the-flag contest
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 39th national and 25th international congress
+  start: 2026-10-28
+  end: 2026-10-30
+  location: Puerto Vallarta, Mexico (CUCosta, Universidad de Guadalajara)
+  url: https://www.aniei.org.mx/eventos-aniei/congreso-nacional-e-internacional/presentacion-del-congreso-aniei-2026/
+  deadlines:
+  - kind: submission
+    date: 2026-09-11
+  - kind: notification
+    date: 2026-09-28
+  - kind: camera_ready
+    date: 2026-10-06
+sources:
+- https://www.aniei.org.mx/eventos-aniei/congreso-nacional-e-internacional/presentacion-del-congreso-aniei-2026/
+- https://www.aniei.org.mx/eventos-aniei/congreso-nacional-e-internacional/03-ponencias-simultaneas-2026/
+- https://www.aniei.org.mx/eventos-aniei/congreso-nacional-e-internacional/14-cuotas-aniei-2026/
+- https://portal.core.edu.au/conf-ranks/?search=ANIEI&by=all&source=ICORE2026
+unverified:
+- Deadline time and time zone not stated
+- 2027 edition not announced as of 2027-01-01
+last_verified: 2027-01-01

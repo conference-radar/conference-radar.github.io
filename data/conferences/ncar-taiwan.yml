@@ -1,0 +1,72 @@
+id: ncar-taiwan
+name: NCAR (Taiwan)
+full_name: National Conference on Advanced Robotics (Taiwan)
+name_local: 台灣智慧型機器人研討會
+type: conference
+tier: domestic
+areas: [ai, systems]
+region: taiwan
+language: chinese
+frequency: annual
+organizer: Robotics Society of Taiwan (RST, 臺灣機器人學會) and the host university
+organizer_country: [taiwan]
+proceedings: Conference digest (not in IEEE Xplore)
+archival: false
+fee: 6,000 TWD member, 8,000 TWD non-member, 3,000 TWD student member, 4,000 TWD student non-member (2026, early)
+typical:
+  deadline_months: [5, 7]
+  conference_months: [8]
+links:
+  website: https://www.rst.org.tw/%E5%AD%B8%E6%9C%83%E5%B9%B4%E6%9C%83
+notes:
+- Annual national robotics conference of the Robotics Society of Taiwan, held together with the English-language ARIS
+- Covers robot control, service and medical robots, human-robot interaction, sensing, multi-robot systems and AI for robots
+- Two-column papers of 4 to 6 pages on A4; the 2026 call states that NCAR papers are not included in IEEE Xplore
+- Each accepted paper needs one regular registration; a student registration does not cover a paper
+- Best conference paper, best student paper and best presentation contests
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2025
+  start: 2025-08-17
+  end: 2025-08-19
+  location: National Chung Hsing University, Taichung, Taiwan
+  url: https://ncar2025.nchu.edu.tw/
+  deadlines:
+  - kind: other
+    date: 2025-05-02
+    label: Session proposals
+  - kind: camera_ready
+    date: 2025-07-19
+- year: 2026
+  start: 2026-08-24
+  end: 2026-08-26
+  location: National Cheng Kung University, Tainan, Taiwan
+  url: https://aris2026.ncku.edu.tw/ncar2026/NCAR
+  deadlines:
+  - kind: other
+    date: 2026-05-15
+    tz: UTC+8
+    label: Special session proposals
+  - kind: submission
+    date: 2026-05-31
+    tz: UTC+8
+  - kind: notification
+    date: 2026-07-05
+    tz: UTC+8
+  - kind: camera_ready
+    date: 2026-07-22
+    tz: UTC+8
+sources:
+- https://aris2026.ncku.edu.tw/ncar2026/NCAR
+- https://aris2026.ncku.edu.tw/ncar2026/%E5%BE%B5%E7%A8%BF%E8%88%87%E9%87%8D%E8%A6%81%E6%97%A5%E6%9C%9F
+- https://aris2026.ncku.edu.tw/ncar2026/%E6%9C%83%E8%AD%B0%E8%A8%BB%E5%86%8A
+- https://aris2026.ncku.edu.tw/ncar2026/%E6%8A%95%E7%A8%BF%E8%88%87%E7%8D%8E%E9%A0%85
+- https://ncar2025.nchu.edu.tw/
+- https://ncar2025.nchu.edu.tw/%E6%8A%95%E7%A8%BF%E8%80%85%E5%B0%88%E5%8D%80/%E5%AE%8C%E7%A8%BF%E4%B8%8A%E5%82%B3
+- https://www.rst.org.tw/%E5%AD%B8%E6%9C%83%E5%B9%B4%E6%9C%83
+- https://portal.core.edu.au/conf-ranks/?search=NCAR&by=all&source=ICORE2026
+unverified:
+- The 2025 page gives July 2, 2025 for both paper submission and notification, which looks like an error, so both are left out
+- The digest is described on the 2025 site; the 2026 pages only say that papers are not in IEEE Xplore
+- NCAR 2027 host and dates not announced yet
+last_verified: 2027-01-01

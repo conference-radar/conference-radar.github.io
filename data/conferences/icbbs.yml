@@ -1,0 +1,65 @@
+id: icbbs
+name: ICBBS
+full_name: International Conference on Bioinformatics and Biomedical Science
+type: conference
+tier: minor
+areas: [ai, data, general]
+region: asia-pacific
+language: english
+frequency: annual
+organizer: Conference secretariat at CBEES, with committee chairs from universities in Hong Kong, China, Korea and Taiwan
+organizer_country: [china]
+proceedings: ACM DL (ICPS)
+archival: true
+indexing: [EI Compendex, Scopus]
+fee: 700 USD regular author, 620 USD student author (2027); 4 to 5 double-column pages
+typical:
+  deadline_months: [4]
+  conference_months: [10]
+links:
+  website: https://www.icbbs.org/
+notes:
+- Bioinformatics, biomedical data mining, medical image analysis, biomedical text mining and computational drug discovery
+- Commercially organized series run by a conference secretariat; held since 2012
+- Papers of the 2017 to 2025 editions were published by ACM
+- Recent editions in Singapore (2023), Hong Kong (2024), Xiamen (2025) and Seoul (2026)
+- Abstract only presentation without publication is also offered
+- Not listed in the CORE ICORE2026 portal
+editions:
+- year: 2026
+  label: 15th
+  start: 2026-10-16
+  end: 2026-10-18
+  location: Seoul, South Korea
+  url: https://www.icbbs.org/icbbs2026.html
+- year: 2027
+  label: 16th
+  start: 2027-10-20
+  end: 2027-10-22
+  location: Tokyo, Japan
+  url: https://www.icbbs.org/
+  deadlines:
+  - kind: submission
+    date: 2027-04-30
+    label: Full papers, or abstracts for presentation only
+  - kind: notification
+    date: 2027-05-20
+  - kind: camera_ready
+    date: 2027-06-10
+    label: Final paper and author registration
+sources:
+- https://www.icbbs.org/
+- https://www.icbbs.org/date.html
+- https://www.icbbs.org/history.html
+- https://www.icbbs.org/icbbs2025.html
+- https://www.icbbs.org/icbbs2026.html
+- https://www.icbbs.org/sub.html
+- https://www.icbbs.org/reg.html
+- https://www.icbbs.org/com.html
+- https://www.icbbs.org/contact.html
+- https://www.icbbs.org/ICBBS2026CFP.pdf
+- "https://portal.core.edu.au/conf-ranks/?search=ICBBS&by=all&source=ICORE2026"
+last_verified: 2027-01-01
+unverified:
+- The 2027 page promises "ICBBS 2027 Conference Proceedings" and does not name the publisher yet; the 2026 call named ACM
+- Organizer is inferred from the cbees.org contact address, the committee page and the Hong Kong and mainland China phone numbers

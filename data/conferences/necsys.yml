@@ -1,0 +1,65 @@
+id: necsys
+name: NecSys
+full_name: IFAC Conference on Networked Systems
+type: conference
+tier: minor
+areas: [systems, networking]
+region: worldwide
+language: english
+frequency: irregular
+organizer: IFAC and the host university
+organizer_country: [international]
+proceedings: IFAC-PapersOnLine (Elsevier ScienceDirect)
+archival: true
+fee: 725 USD regular, 525 USD student (2025; early 625 and 470 USD)
+typical:
+  deadline_months: [2]
+  conference_months: [6, 7]
+links:
+  website: https://necsys25.org/
+notes:
+- IFAC conference on the analysis and control of networked systems, covering multi-agent systems, control under communication limits, distributed optimization, network games and security of networked control systems
+- Contributed papers of 4 to 6 pages are published in IFAC-PapersOnLine; extended abstracts of up to 4 pages are presented but not published
+- Single track with plenary talks, spotlight talks and poster sessions; IFAC Young Author Award
+- Irregular interval of one to three years since 2009 (2016 Tokyo, 2018 Groningen, 2019 Chicago, 2022 Zurich, 2025 Hong Kong)
+- Not the same venue as NetSys (KuVS) or NETYS, which are also called International Conference on Networked Systems
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2022
+  label: 9th
+  start: 2022-07-05
+  end: 2022-07-07
+  location: Zurich, Switzerland
+  url: https://necsys22.control.ee.ethz.ch/home
+  deadlines:
+  - kind: submission
+    date: 2022-02-17
+  - kind: notification
+    date: 2022-04-30
+  - kind: camera_ready
+    date: 2022-05-25
+- year: 2025
+  label: 10th
+  start: 2025-06-02
+  end: 2025-06-05
+  location: Hong Kong University of Science and Technology, Clear Water Bay, Hong Kong
+  url: https://necsys25.org/
+  deadlines:
+  - kind: submission
+    date: 2025-02-14
+    label: Papers, extended abstracts and workshop proposals (extended from 2025-01-31)
+  - kind: notification
+    date: 2025-03-31
+  - kind: camera_ready
+    date: 2025-05-02
+    label: Final manuscript (extended from 2025-04-30)
+sources:
+- https://necsys25.org/
+- https://necsys25.org/InformationforAuthors.html
+- https://necsys25.org/NecsysCallforPapers.pdf
+- https://necsys25.org/REGISTRATION.html
+- https://necsys22.control.ee.ethz.ch/home
+- https://portal.core.edu.au/conf-ranks/?search=NecSys&by=all&source=ICORE2026
+unverified:
+- No edition after 2025 found on the IFAC conference pages as of 2027-01-01
+last_verified: 2027-01-01

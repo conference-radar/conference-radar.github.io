@@ -1,0 +1,61 @@
+id: iceel
+name: ICEEL
+full_name: International Conference on Education and E-Learning
+type: conference
+tier: minor
+areas: [general, ai]
+region: japan
+language: english
+frequency: annual
+organizer: Conference committee supported by Otsuma Women's University
+organizer_country: [japan]
+proceedings: ACM DL
+archival: true
+indexing: [EI, Scopus]
+fee: 570 USD early, 600 USD regular (2027, author; 550 and 580 USD for students)
+typical:
+  deadline_months: [6]
+  conference_months: [11]
+links:
+  website: https://www.iceel.org/
+notes:
+- E-learning and educational technology (AI for personalized learning and assessment, virtual and augmented learning environments, learning management systems, mobile learning)
+- Proceedings in the ACM Digital Library
+- Peer review by 2 to 3 reviewers; papers of at least 10 pages, abstracts for presentation only are not published
+- In Tokyo every November since 2023; online from 2020 to 2022 (hosted by Tsuru University)
+- Held together with the International Conference on Languages, Literature and Linguistics (ICLLL)
+- 411 submissions and about 200 participants in 2025 according to the organizer
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 10th ICEEL
+  start: 2026-11-27
+  end: 2026-11-29
+  location: Tokyo, Japan
+  url: https://www.iceel.org/history.html
+- year: 2027
+  label: 11th ICEEL
+  start: 2027-11-26
+  end: 2027-11-28
+  location: Tokyo, Japan
+  url: https://www.iceel.org/
+  deadlines:
+  - kind: submission
+    date: 2027-06-25
+  - kind: notification
+    date: 2027-07-25
+  - kind: other
+    date: 2027-08-10
+    label: Registration deadline
+sources:
+- https://www.iceel.org/
+- https://www.iceel.org/cfp.html
+- https://www.iceel.org/reg.html
+- https://www.iceel.org/history.html
+- https://www.iceel.org/news.html
+- https://portal.core.edu.au/conf-ranks/?search=ICEEL&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2027 page only says papers go into the conference proceedings; ACM is assumed from the past editions
+- CCF 2026 list not checked directly on ccf.org.cn
+- 2026 submission deadline is no longer on the site

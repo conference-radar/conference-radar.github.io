@@ -1,0 +1,73 @@
+id: scss-symbolic
+name: SCSS (Symbolic Computation)
+full_name: International Symposium on Symbolic Computation in Software Science
+type: conference
+tier: minor
+areas: [software, ai, general]
+region: worldwide
+language: english
+frequency: irregular
+organizer: SCSS organizers (University of Tsukuba, University of Waterloo and Tokyo University of Science in 2024; RISC, Johannes Kepler University Linz in 2021)
+organizer_country: [japan, canada, europe]
+proceedings: Springer LNCS (regular papers); CEUR Workshop Proceedings (work-in-progress papers)
+archival: true
+fee: 30,000 JPY regular, 25,000 JPY student, 10,000 JPY online (2024)
+typical:
+  deadline_months: [3]
+  conference_months: [8, 9]
+links:
+  website: https://www.scss-conference.org/
+notes:
+- Symposium on symbolic computation (computer algebra and computational logic) applied to software science, such as program synthesis and verification, theorem proving, and formal methods for security and for machine learning
+- Grew out of workshops of groups in Linz, Tsukuba and Kyoto; an international symposium since 2012
+- The 9th edition was virtual in 2021 (hosted by RISC in Linz) and the 10th was in Tokyo in 2024
+- Regular papers have up to 15 pages in LNCS format; work-in-progress papers have up to 6 pages and need not be original
+- SCSS 2024 is LNCS volume 14991, and its work-in-progress papers are CEUR volume 3754
+- Not to be confused with the Korean satellite communication symposium SCSS
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2024
+  label: 10th edition
+  start: 2024-08-28
+  end: 2024-08-30
+  location: Tokyo, Japan (Tokyo University of Science, Kagurazaka Campus)
+  url: https://www.scss-conference.org/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2024-03-15
+    label: Regular papers, title and abstract (extended)
+  - kind: submission
+    date: 2024-03-22
+    label: Regular papers (extended)
+  - kind: notification
+    date: 2024-05-01
+    label: Regular papers
+  - kind: camera_ready
+    date: 2024-06-20
+    label: Regular papers (extended)
+  - kind: other
+    date: 2024-06-21
+    label: Work-in-progress papers (extended)
+  - kind: notification
+    date: 2024-06-28
+    label: Work-in-progress papers (extended)
+  - kind: other
+    date: 2024-07-23
+    label: PhD session abstracts
+  - kind: notification
+    date: 2024-07-30
+    label: PhD session
+sources:
+- https://www.scss-conference.org/
+- https://www.scss-conference.org/registration/
+- https://www.scss-conference.org/bibliography/
+- https://ceur-ws.org/Vol-3754/
+- https://www3.risc.jku.at/conferences/scss2021/
+- https://www3.risc.jku.at/conferences/scss2021/history.html
+- https://portal.core.edu.au/conf-ranks/?search=Symbolic+Computation+in+Software&by=all&source=ICORE2026
+- https://github.com/ccfddl/ccf-deadlines (CCF 2026 list mirror)
+last_verified: 2027-01-01
+unverified:
+- No edition after 2024 is announced on the official site
+- Original dates before the 2024 extensions

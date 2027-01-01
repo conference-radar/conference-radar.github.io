@@ -1,0 +1,53 @@
+id: lke
+name: LKE
+full_name: International Symposium on Language & Knowledge Engineering
+type: conference
+tier: minor
+areas: [nlp, ai, data]
+region: latin-america
+language: english
+frequency: irregular
+organizer: Language & Knowledge Engineering Lab, Benemérita Universidad Autónoma de Puebla (BUAP)
+organizer_country: [other]
+proceedings: Journal issues (Computación y Sistemas, IJCOPI, POLIBITS or Research in Computing Science)
+archival: true
+fee: 200 USD per paper for CyS, IJCOPI or POLIBITS, 100 USD per paper for RCS (2026)
+typical:
+  deadline_months: [9]
+  conference_months: [10]
+links:
+  website: https://lke.buap.mx/
+notes:
+- Small Mexican symposium on natural language processing, knowledge engineering, information retrieval and pattern recognition
+- All accepted papers are published in a journal; the site names Computación y Sistemas, IJCOPI, POLIBITS and Research in Computing Science
+- Double-blind review of full papers in English, 12 pages maximum without extra fee, at most four authors
+- Oral talks in person or remote, or a poster in person; every author must also upload a video (2026)
+- The site lists editions from 2013 to 2019, then 2021 and 2026, so it skips years
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 10th LKE
+  start: 2026-10-28
+  end: 2026-10-29
+  location: Puebla, Mexico (El Colegio de Puebla)
+  url: https://lke.buap.mx/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-09-23
+    label: Full papers (extended from 2026-08-31)
+  - kind: notification
+    date: 2026-10-05
+  - kind: camera_ready
+    date: 2026-10-20
+    label: Camera-ready and registration (extended from 2026-10-09); presentation video due the same day
+sources:
+- https://lke.buap.mx/2026/
+- https://lke.buap.mx/2026/index.php/call-for-papers/
+- https://lke.buap.mx/2026/index.php/important-dates/
+- https://lke.buap.mx/2026/index.php/registration-fee/
+- https://lke.buap.mx/2026/index.php/committee/
+- https://lke.buap.mx/2026/index.php/previous-lke/
+- https://portal.core.edu.au/conf-ranks/?search=LKE&by=all&source=ICORE2026
+unverified:
+- The home page names four journals, the call for papers only two (Computación y Sistemas and IJCOPI)
+last_verified: 2027-01-01

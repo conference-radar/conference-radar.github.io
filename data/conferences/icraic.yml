@@ -1,0 +1,67 @@
+id: icraic
+name: ICRAIC
+full_name: International Conference on Robotics, Automation and Intelligent Control
+type: conference
+tier: minor
+areas: [ai, systems]
+region: china
+language: english
+frequency: annual
+organizer: Conference committee led by professors at Chinese universities (general chairs from Xi'an Jiaotong University and Central South University in 2026)
+organizer_country: [china]
+proceedings: IEEE Xplore
+archival: true
+fee: 520 USD regular, 495 USD student (2026, per paper)
+typical:
+  deadline_months: [9]
+  conference_months: [10, 11, 12]
+links:
+  website: https://www.icraic.org/
+notes:
+- Annual conference in China since 2021 on robotics, automation, control, machine learning and computer vision
+- IEEE proceedings for 2023 to 2025; the 2021 and 2022 papers appeared in Journal of Physics Conference Series
+- "Places: Zhangjiajie (2023), Changsha (2024), Chengdu (2025), Xi'an (2026)"
+- Single-blind review; extra pages are charged from page 6
+- The submission deadline was extended in 2025
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 5th edition
+  start: 2025-10-31
+  end: 2025-11-02
+  location: Chengdu, China
+  url: https://www.icraic.org/home-2025/
+  deadlines:
+  - kind: submission
+    date: 2025-09-25
+    label: Full papers (extended from 2025-08-20)
+  - kind: notification
+    date: 2025-10-03
+- year: 2026
+  label: 6th edition
+  start: 2026-11-27
+  end: 2026-11-29
+  location: Xi'an, China
+  url: https://www.icraic.org/
+  deadlines:
+  - kind: submission
+    date: 2026-09-25
+    label: Full papers
+  - kind: notification
+    date: 2026-10-30
+  - kind: camera_ready
+    date: 2026-11-07
+sources:
+- https://www.icraic.org/
+- https://www.icraic.org/home-2025/
+- https://www.icraic.org/conference-schedule-2026/
+- https://www.icraic.org/guideline/for-authors/
+- https://www.icraic.org/committee-2026-2/
+- https://www.icraic.org/venue-2024-2/
+- https://www.icraic.org/icraic-2023/
+- https://api.crossref.org/works/10.1109/icraic67376.2025.11375943
+- https://portal.core.edu.au/conf-ranks/?search=ICRAIC&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2026 page does not name the publisher; IEEE Xplore is taken from the 2023 to 2025 editions
+- No 2027 edition announced yet

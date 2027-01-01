@@ -1,0 +1,61 @@
+id: meee
+name: MEEE
+full_name: International Conference on Mechatronics and Electrical Engineering
+type: conference
+tier: minor
+areas: [general, ai]
+region: worldwide
+language: english
+frequency: irregular
+organizer: University of Electronic Science and Technology of China and Shanghai University (2027)
+organizer_country: [china]
+proceedings: "MEEE conference proceedings (IEEE Xplore for 2023; publisher for 2027 not stated)"
+archival: true
+fee: 550 USD regular, 500 USD student (2027, early registration)
+typical:
+  deadline_months: [3]
+  conference_months: [2, 8]
+links:
+  website: https://www.meee.org/
+notes:
+- Covers mechatronics and robotics, power systems and power electronics, renewable energy and storage, automation and digital twins, and intelligent sensing
+- Earlier editions were online in 2022, in Abu Dhabi in 2023 and in Athens in 2024; the 5th edition is in Chengdu in 2027
+- The website lists no edition for 2025 or 2026
+- The 2023 proceedings are in IEEE Xplore, indexed by Ei Compendex and Scopus
+- Double-blind review; papers of 4 to 6 pages, extra pages are charged
+- Abstract-only submissions can be presented but are not published
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2024
+  start: 2024-02-22
+  end: 2024-02-24
+  location: Athens, Greece (hybrid)
+  url: https://www.meee.org/2024.html
+  status: confirmed
+- year: 2027
+  start: 2027-08-06
+  end: 2027-08-08
+  location: Chengdu, China
+  url: https://www.meee.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-03-20
+    label: Papers and abstracts
+  - kind: notification
+    date: 2027-04-20
+  - kind: camera_ready
+    date: 2027-05-10
+    label: Camera-ready and registration
+sources:
+- https://www.meee.org/
+- https://www.meee.org/sub.html
+- https://www.meee.org/reg.html
+- https://www.meee.org/chi.html
+- https://www.meee.org/2024.html
+- https://www.meee.org/2023.html
+- https://www.meee.org/2022.html
+- https://portal.core.edu.au/conf-ranks/?by=all&source=ICORE2026&search=MEEE
+last_verified: 2027-01-01
+unverified:
+- Publisher and indexing of the 2024 and 2027 proceedings are not stated on the site

@@ -1,0 +1,65 @@
+id: fgbs
+name: FGBS
+full_name: Treffen der GI-Fachgruppe Betriebssysteme (spring and autumn workshops of the GI Special Interest Group on Operating Systems)
+type: workshop
+tier: domestic
+areas: [systems, security]
+region: europe
+language: mixed
+frequency: multiple-per-year
+organizer: GI (Gesellschaft für Informatik), Special Interest Group on Operating Systems (Fachgruppe Betriebssysteme)
+organizer_country: [europe]
+proceedings: GI Digital Library (papers of 2 to 6 pages)
+archival: true
+typical:
+  deadline_months: [1, 9]
+  conference_months: [2, 3, 9, 10]
+links:
+  website: https://fg-bs.gi.de/aktivitaeten/treffen
+notes:
+- German operating systems workshop held twice a year, in spring and in autumn, at a different university each time
+- Submit a one-page abstract (talk only) or an unpublished paper of 2 to 6 pages in ACM style, in German or English
+- A programme committee made up of members of the group's steering board selects the contributions
+- Only accepted papers are published in the GI Digital Library; abstracts lead to a talk without a publication
+- Each meeting has a focus topic, but other operating systems topics are welcome (security, isolation and trust in autumn 2026)
+- Talks in English are explicitly welcome; talks are 15 minutes plus 5 minutes of discussion
+- "Recent hosts: Stuttgart (2024), Potsdam and Aachen (2025), Düsseldorf and Erlangen (2026)"
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: Spring 2026
+  start: 2026-02-26
+  end: 2026-02-27
+  location: Heinrich Heine University Düsseldorf, Germany
+  url: https://fg-bs.gi.de/aktivitaeten/treffen/2026-duesseldorf
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-01-31
+    label: Spring, abstracts and papers
+  - kind: other
+    date: 2026-02-12
+    label: Registration
+- year: 2026
+  label: Autumn 2026
+  start: 2026-10-08
+  end: 2026-10-09
+  location: FAU Erlangen-Nürnberg, Erlangen, Germany
+  url: https://fg-bs.gi.de/aktivitaeten/treffen/2026-erlangen
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-09-01
+    label: Autumn, abstracts and papers
+  - kind: other
+    date: 2026-09-21
+    label: Registration
+sources:
+- https://fg-bs.gi.de/aktivitaeten/treffen
+- https://fg-bs.gi.de/aktivitaeten/treffen/2026-duesseldorf
+- https://fg-bs.gi.de/aktivitaeten/treffen/2026-erlangen
+- https://dl.gi.de/collections/e1b44e2e-51ff-4375-a3de-cfe482981ebd/search
+- https://portal.core.edu.au/conf-ranks/?search=Betriebssysteme&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Date and place of the spring 2027 meeting (not announced on the website)

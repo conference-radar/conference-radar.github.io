@@ -1,0 +1,55 @@
+id: wtd-svr
+name: WTD (SVR)
+full_name: Workshop of Theses and Dissertations of the Symposium on Virtual and Augmented Reality
+name_local: Workshop de Teses e Dissertações (SVR)
+type: workshop
+tier: domestic
+areas: [vision, general]
+region: latin-america
+language: mixed
+frequency: annual
+organizer: SBC (Sociedade Brasileira de Computação), co-located with SVR
+organizer_country: [other]
+proceedings: SBC OpenLib (SOL), Anais Estendidos do SVR
+archival: true
+acceptance_rate: 100% (11 of 11, 2026)
+typical:
+  deadline_months: [8]
+  conference_months: [9, 10]
+links:
+  website: https://sol.sbc.org.br/index.php/svr_estendido/issue/archive
+notes:
+- Thesis and dissertation workshop of SVR, the Brazilian symposium on virtual and augmented reality (SBC)
+- Separate from the SVR thesis contest (Concurso de Teses e Dissertações), which has its own section in the same proceedings
+- Papers in the 2026 volume have 4 pages and are in English or Portuguese; review is double-blind
+- Published in the SVR extended proceedings in SBC OpenLib (SOL), with 3 papers in 2025 and 11 in 2026
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-09-30
+  end: 2025-10-03
+  location: Salvador, Brazil (with SVR 2025)
+  url: https://sol.sbc.org.br/index.php/svr_estendido/issue/view/1651
+- year: 2026
+  start: 2026-09-29
+  end: 2026-10-02
+  location: Goiânia, Brazil (with SVR 2026)
+  url: https://sol.sbc.org.br/index.php/svr_estendido/issue/view/1776
+  deadlines:
+  - kind: submission
+    date: 2026-08-10
+    label: As recorded in the proceedings
+  - kind: notification
+    date: 2026-08-26
+  - kind: camera_ready
+    date: 2026-09-07
+sources:
+- https://sol.sbc.org.br/index.php/svr_estendido/issue/view/1776
+- https://sol.sbc.org.br/index.php/svr_estendido/issue/view/1651
+- https://sol.sbc.org.br/index.php/svr_estendido/issue/archive
+- https://portal.core.edu.au/conf-ranks/?search=WTD&by=all&source=ICORE2026
+unverified:
+- The dates given are those of the host symposium; the day of the workshop sessions was not checked
+- The 2026 deadlines come from the proceedings, because the 2026 website could not be read
+- WTD 2027 is not announced
+last_verified: 2027-01-01

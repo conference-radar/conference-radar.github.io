@@ -1,0 +1,57 @@
+id: latinr
+name: LatinR
+full_name: Latin American Conference on the Use of R in Research and Development
+type: conference
+tier: minor
+areas: [software, data]
+region: latin-america
+language: mixed
+frequency: annual
+organizer: LatinR team; the 2027 edition is joint with useR! of the R Foundation
+organizer_country: [other]
+proceedings: None (abstracts and slides on the LatinR GitHub account)
+archival: false
+typical:
+  deadline_months: [8]
+  conference_months: [11, 12]
+links:
+  website: https://latinr.org/
+notes:
+- Conference of the Latin American R community on R packages, data science, machine learning, reproducible research and teaching with R
+- Abstracts only (up to two pages, anonymous, in 2025; up to 350 words in 2027), reviewed by the scientific committee
+- Held online in 2024 and 2025
+- The 2027 edition (the 10th) is joint with useR!, which comes to South America for the first time, and presenters must attend in person
+- Talks in English or Spanish in 2027; the site is in Spanish, English and Portuguese
+- The organizers warn that latin-r.com is no longer their site; the official one is latinr.org
+editions:
+- year: 2025
+  start: 2025-12-01
+  end: 2025-12-05
+  location: Online
+  url: https://2025.latinr.org/
+  deadlines:
+  - kind: submission
+    date: 2025-08-26
+    label: Abstracts (extended from 2025-08-11)
+- year: 2027
+  label: 10th LatinR, joint with useR! 2027
+  start: 2027-07-20
+  end: 2027-07-23
+  location: Santiago, Chile (Pontificia Universidad Católica de Chile)
+  url: https://latinr.org/en/index.html
+  deadlines:
+  - kind: submission
+    date: 2027-01-30
+    label: Abstracts for talks, lightning talks, posters and tutorials
+sources:
+- https://latinr.org/en/index.html
+- https://latinr.org/cronograma/llamado-trabajos/index.html
+- https://2025.latinr.org/
+- https://2025.latinr.org/blog/en/2025-05-31-call-for-papers-2025.html
+- https://2024.latinr.org/
+- https://latinr.org/blog/es/2026-08-23-aviso-dominio-latin-r-com.html
+- https://portal.core.edu.au/conf-ranks/?search=LatinR&by=all&source=ICORE2026
+unverified:
+- The official site links a 2026 edition, but its page (2026.latinr.org) did not open, so the 2026 dates are missing
+- The 2027 notification is announced only as early March 2027
+last_verified: 2027-01-01

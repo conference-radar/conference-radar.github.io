@@ -1,0 +1,57 @@
+id: matsim-user-meeting
+name: MATSim User Meeting
+full_name: MATSim User Meeting (MUM)
+type: workshop
+tier: minor
+areas: [software, systems, general]
+region: europe
+language: english
+frequency: annual
+organizer: MATSim Association
+organizer_country: [international]
+proceedings: None (extended abstracts and slides on the MATSim website)
+archival: false
+fee: Free for MATSim Association members, 100 CHF for non-members (2026)
+typical:
+  deadline_months: [3, 8]
+  conference_months: [6, 9]
+links:
+  website: https://matsim.org/conferences/
+notes:
+- Yearly meeting around MATSim, the open-source multi-agent transport simulation software
+- Talks cover the simulation engine and its performance, calibration, demand generation, machine learning and city-scale scenarios
+- Usually held next to the hEART transport research symposium
+- Submission is a 2 to 3 page extended abstract; a best paper award is given
+- The 2026 edition had 43 presentations in two parallel tracks and about 75 participants
+- Smaller related meetings are FreighTSim (freight transport, Berlin) and regional user meetings in Japan (2024) and North America (2025)
+- Transport modelling venue, at the edge of the EECS scope
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2025
+  start: 2025-06-12
+  end: 2025-06-13
+  location: Munich, Germany
+  url: https://matsim.org/conferences/mum2025.html
+  status: confirmed
+- year: 2026
+  start: 2026-09-28
+  end: 2026-09-28
+  location: Paris, France
+  url: https://matsim.org/conferences/mum2026/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-08-15
+    label: Extended abstracts (extended from 2026-08-08)
+sources:
+- https://matsim.org/conferences/
+- https://matsim.org/conferences/mum2026/
+- https://matsim.org/conferences/mum2025.html
+- https://matsim.org/news/2026/mum2026-abstract-deadline-extended-and-remote-presentation-by-exception/
+- https://matsim.org/news/2024/matsim-user-meeting-2024/
+- https://matsim.org/association/
+- https://matsim.org/association/ga-2026/
+- https://portal.core.edu.au/conf-ranks/?by=all&source=ICORE2026&search=MATSim
+last_verified: 2027-01-01
+unverified:
+- The 2027 meeting is planned as a two-day event in Leuven; its dates are not announced as of 2027-01-01

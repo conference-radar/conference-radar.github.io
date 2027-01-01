@@ -1,0 +1,68 @@
+id: sail
+name: SAIL
+full_name: Symposium on Artificial Intelligence for Learning Health Systems
+type: conference
+tier: minor
+areas: [ai]
+region: north-america
+language: english
+frequency: annual
+organizer: SAIL program and organizing committees (multi-institutional, mostly US universities and hospitals)
+organizer_country: [usa]
+proceedings: None (accepted abstracts are posted on the SAIL website, not archived)
+archival: false
+fee: 900 USD academic, 600 USD student, 1200 USD industry (2027, meals included)
+typical:
+  deadline_months: [1]
+  conference_months: [5]
+links:
+  website: https://sail.health/
+notes:
+- Brings machine learning researchers together with clinicians, clinical informaticians and health system decision makers
+- Abstract only, 500 words and up to 3 figures, unblinded; work published within the last 12 months is allowed
+- Each abstract is reviewed by at least two program committee members; no feedback is given to authors
+- Capped at 150 participants, so attendance is mostly limited to people with accepted abstracts
+- The top 5 abstracts get an oral presentation and an award of 2,500 USD
+- Travel support applications are due on the same day as the abstracts
+- Started as a virtual meeting in 2020; in person in Bermuda in 2022 and in Rio Grande, Puerto Rico every year since 2023
+- Not listed in CORE ICORE2026
+editions:
+- year: 2027
+  start: 2027-05-11
+  end: 2027-05-14
+  location: Rio Grande, Puerto Rico, USA
+  url: https://sail.health/event/sail-2027/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2027-01-15
+    time: "23:59"
+    tz: EST
+    label: Abstracts and travel support applications
+  - kind: notification
+    date: 2027-02-26
+- year: 2026
+  start: 2026-05-05
+  end: 2026-05-08
+  location: Rio Grande, Puerto Rico, USA (Hyatt Regency Grand Reserve)
+  url: https://sail.health/event/sail-2026/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-01-16
+    label: Abstracts and travel award applications
+  - kind: notification
+    date: 2026-02-27
+sources:
+- https://sail.health/event/sail-2027/
+- https://sail.health/event/sail-2027/participate/
+- https://sail.health/event/sail-2027/travel/
+- https://sail.health/event/sail-2026/
+- https://sail.health/event/sail-2022/
+- https://sail.health/event/sail-2020/
+- https://sail.health/about/
+- https://sail.health/organizers/
+- https://portal.core.edu.au/conf-ranks/?search=SAIL&by=all&source=ICORE2026
+unverified:
+- Hotel for 2027 (the overview and travel pages say Wyndham Rio Mar, the site footer says Hyatt Regency Grand Reserve)
+last_verified: 2027-01-01

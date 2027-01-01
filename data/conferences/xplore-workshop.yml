@@ -1,0 +1,58 @@
+id: xplore-workshop
+name: Xplore
+full_name: Workshop on Cross-Disciplinary Aspects of Exploration in Robotics, Reinforcement Learning and Search
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Xplore workshop organizers (UAS Technikum Wien, TU Delft, IIT Madras and others); co-located with IEEE ICRA
+organizer_country: [international]
+proceedings: None (accepted papers are listed on the workshop website)
+archival: false
+typical:
+  deadline_months: [4]
+  conference_months: [5, 6]
+links:
+  website: https://xplore-workshop.github.io/2027/
+notes:
+- Brings together work on exploration from reinforcement learning, search algorithms and robotics
+- First edition listed on the website was at ICRA 2026 in Vienna
+- Papers up to 6 pages or extended abstracts up to 2 pages, without references, in IEEE conference style; single-blind review on OpenReview (2026)
+- Already published journal papers and conference papers could also be submitted for presentation in 2026
+- Accepted papers are presented as posters, with some chosen for short talks
+- Not related to the IEEE Xplore library
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-06-05
+  end: 2026-06-05
+  location: Vienna, Austria (with ICRA 2026)
+  url: https://xplore-workshop.github.io/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-04-27
+    time: "23:59"
+    tz: AoE
+    label: Papers and extended abstracts (extended from 2026-04-20)
+  - kind: camera_ready
+    date: 2026-05-20
+    time: "23:59"
+    tz: AoE
+- year: 2027
+  label: Proposed for ICRA 2027, on May 24 or 28, 2027 (exact day to be announced)
+  location: Seoul, South Korea (with ICRA 2027)
+  url: https://xplore-workshop.github.io/2027/
+  status: tentative
+sources:
+- https://xplore-workshop.github.io/2027/
+- https://xplore-workshop.github.io/2026/
+- https://xplore-workshop.github.io/2026/submissions/
+- https://xplore-workshop.github.io/2026/schedule/
+- https://xplore-workshop.github.io/2026/papers/
+- https://portal.core.edu.au/conf-ranks/?search=Xplore&by=all&source=ICORE2026
+unverified:
+- The 2027 page calls the workshop proposed and gives no call for papers yet
+- The website does not say explicitly that papers are non-archival
+last_verified: 2027-01-01

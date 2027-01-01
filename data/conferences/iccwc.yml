@@ -1,0 +1,55 @@
+id: iccwc
+name: ICCWC
+full_name: International Conference on Computational Electronics for Wireless Communications
+type: conference
+tier: minor
+areas: [communications, networking, general]
+region: south-asia
+language: english
+frequency: irregular
+organizer: ICT Department, Marwadi University (2027; the host institute changes)
+organizer_country: [india]
+proceedings: Springer LNNS
+archival: true
+indexing: [Scopus, INSPEC, zbMATH]
+fee: 250 USD international or 15,000 INR Indian academicians (2027); students 150 USD or 10,000 INR
+typical:
+  deadline_months: [4]
+  conference_months: [9, 10]
+links:
+  website: https://iccwc.in/
+notes:
+- Wireless communications, RF and microwave, signal processing, microelectronics and networks; the 2027 call also lists many mechanical engineering topics
+- Earlier editions at NIT Kurukshetra (2021), NIT Surathkal (2022) and NIT Jalandhar (2023); no edition in 2024 to 2026
+- Papers of 8 to 10 pages, submitted through Microsoft CMT
+- The home page says all accepted and registered papers go to LNNS, the author guidelines say select papers
+- Not listed in ICORE2026
+editions:
+- year: 2023
+  label: 3rd ICCWC
+  start: 2023-10-20
+  end: 2023-10-21
+  location: Jalandhar, India
+  url: https://link.springer.com/book/10.1007/978-981-97-1946-4
+- year: 2027
+  label: 4th ICCWC
+  start: 2027-09-02
+  end: 2027-09-03
+  location: Rajkot, India
+  url: https://iccwc.in/
+  deadlines:
+  - kind: submission
+    date: 2027-04-01
+  - kind: notification
+    date: 2027-05-01
+  - kind: other
+    date: 2027-07-15
+    label: Registration deadline
+sources:
+- https://iccwc.in/
+- https://iccwc.in/call-for-papers/
+- https://iccwc.in/guidelines-for-authors/
+- https://iccwc.in/registration/
+- https://link.springer.com/book/10.1007/978-981-97-1946-4
+- https://portal.core.edu.au/conf-ranks/?search=ICCWC&by=all&source=ICORE2026
+last_verified: 2027-01-01

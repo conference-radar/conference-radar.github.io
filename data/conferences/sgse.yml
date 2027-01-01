@@ -1,0 +1,58 @@
+id: sgse
+name: SGSE
+full_name: International Conference on Smart Grid and Sustainable Energy
+type: conference
+tier: minor
+areas: [general]
+region: china
+language: english
+frequency: annual
+organizer: Lanzhou Jiaotong University, with Hexi University and State Grid Gansu Electric Power Company as patrons (2026)
+organizer_country: [china]
+proceedings: IEEE Xplore (2025); SGSE Conference Proceedings, publisher not named (2026)
+archival: true
+fee: 530 USD regular, 470 USD student, full paper early bird (2026)
+typical:
+  deadline_months: [10]
+  conference_months: [7, 12]
+links:
+  website: https://sgse.net/
+notes:
+- Young conference on smart grids, microgrids, energy storage and sustainable energy, held in Gansu province, China
+- First edition in Zhangye in July 2025, co-sponsored by IEEE Power & Energy Society; second edition in Lanzhou in December 2026
+- Takes full papers and abstract-only presentations, in English
+- Double-blind review by at least two reviewers
+- Selected papers are recommended to journal special issues
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-07-25
+  end: 2025-07-27
+  location: Zhangye, China
+  url: https://sgse.net/2025.html
+- year: 2026
+  label: 2nd SGSE
+  start: 2026-12-04
+  end: 2026-12-06
+  location: Lanzhou, China
+  url: https://sgse.net/
+  deadlines:
+  - kind: submission
+    date: 2026-10-05
+  - kind: notification
+    date: 2026-11-05
+  - kind: camera_ready
+    date: 2026-11-20
+    label: Camera-ready and registration
+sources:
+- https://sgse.net/
+- https://sgse.net/2025.html
+- https://sgse.net/sub.html
+- https://sgse.net/reg.html
+- https://sgse.net/program.html
+- https://doi.org/10.1109/sgse66281.2025.11200269
+- https://portal.core.edu.au/conf-ranks/?search=SGSE&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Publisher of the 2026 proceedings; the site only says SGSE Conference Proceedings
+- No 2027 edition announced yet

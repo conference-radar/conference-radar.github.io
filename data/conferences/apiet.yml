@@ -1,0 +1,62 @@
+id: apiet
+name: APIET
+full_name: Asia-Pacific Intelligent Educational Technologies Conference
+type: conference
+tier: minor
+areas: [ai, data, general]
+region: southeast-asia
+language: english
+frequency: annual
+organizer: Atma Jaya Yogyakarta University (sponsor), with Hong Kong Polytechnic University and Universitas Indonesia as patrons
+organizer_country: [indonesia]
+proceedings: IEEE Xplore (announced for 2027); ACM DL (2026)
+archival: true
+indexing: [EI, Scopus]
+fee: "Until 2026-11-01: 500 USD regular, 470 USD IEEE member, 450 USD student, 400 USD author from Indonesia; 30 USD more after that (2027)"
+typical:
+  deadline_months: [12]
+  conference_months: [1]
+links:
+  website: https://www.apiet.net/
+notes:
+- New conference on AI in education; the first edition was in Bali in January 2026
+- "Four tracks: AI in education, learning analytics and educational data mining, collaborative learning and social networks, adaptive learning systems"
+- Papers are 5 to 10 pages; each page over 5 costs 50 USD
+- The 2026 proceedings are in the ACM Digital Library; the 2027 proceedings will be submitted to IEEE Xplore
+- 2 to 3 reviewers per paper; abstract-only presentation without publication is possible
+- The time from deadline to notification is short (15 days in 2026 to 2027)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition
+  start: 2026-01-16
+  end: 2026-01-18
+  location: Bali, Indonesia
+  url: https://www.apiet.net/2026.html
+- year: 2027
+  label: 2nd edition
+  start: 2027-01-15
+  end: 2027-01-17
+  location: Jakarta, Indonesia
+  url: https://www.apiet.net/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-12-05
+  - kind: notification
+    date: 2026-12-20
+  - kind: camera_ready
+    date: 2026-12-30
+sources:
+- https://www.apiet.net/
+- https://www.apiet.net/2026.html
+- https://www.apiet.net/APIET2026-CFP.pdf
+- https://www.apiet.net/sub.html
+- https://www.apiet.net/reg.html
+- https://www.apiet.net/committees.html
+- https://api.crossref.org/works/10.1145/3796114
+- https://portal.core.edu.au/conf-ranks/?search=APIET&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The IEEE conference list entry linked from the site could not be opened, so the IEEE publication is taken from the conference site only
+- Deadline time and time zone not stated

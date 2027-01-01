@@ -1,0 +1,68 @@
+id: awpn
+name: AWPN
+full_name: Workshop on Algorithms and Tools for Petri Nets (Algorithmen und Werkzeuge für Petrinetze)
+type: workshop
+tier: minor
+areas: [software, systems]
+region: europe
+language: mixed
+frequency: annual
+organizer: Special interest group on Petri nets of the German Informatics Society (GI)
+organizer_country: [europe]
+proceedings: GI Digital Library (extended abstracts with DOI)
+archival: false
+fee: Free (2026)
+typical:
+  deadline_months: [7, 8]
+  conference_months: [9, 10]
+links:
+  website: https://fg-petrinetze.gi.de/aktivitaeten/awpn
+notes:
+- Small, informal workshop on theory, tools and applications of Petri nets; the 2026 edition was the 33rd
+- Extended abstracts of up to 2 pages in LNCS style, in English or German
+- No detailed review; the program committee only checks relevance
+- Publication in the GI Digital Library is optional for the authors; only 2 of the 6 AWPN contributions are in the 2026 volume
+- Resumed in October 2024 in Lyngby near Copenhagen after a long break due to the pandemic, then Augsburg (2025) and Hagen (2026)
+- Held in 2026 together with the new PROSE workshop on process-centric objects for software engineering and the BYOM modelling workshop (28 participants in total)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-09-18
+  end: 2025-09-19
+  location: Augsburg, Germany
+  url: https://fg-petrinetze.gi.de/veranstaltung/awpn-2025
+  deadlines:
+  - kind: submission
+    date: 2025-08-01
+    label: Extended abstracts (extended from 2025-07-18)
+  - kind: notification
+    date: 2025-08-18
+- year: 2026
+  label: 33rd edition
+  start: 2026-09-21
+  end: 2026-09-22
+  location: Hagen, Germany
+  url: https://fg-petrinetze.gi.de/veranstaltung/awpn-2026
+  deadlines:
+  - kind: submission
+    date: 2026-08-17
+    label: Extended abstracts (extended from 2026-07-19)
+  - kind: notification
+    date: 2026-08-20
+    label: Notification (extended from 2026-08-08)
+  - kind: other
+    date: 2026-09-07
+    label: Registration
+sources:
+- https://fg-petrinetze.gi.de/aktivitaeten/awpn
+- https://fg-petrinetze.gi.de/veranstaltung/awpn-2026
+- https://fg-petrinetze.gi.de/veranstaltung/awpn-2025
+- https://fg-petrinetze.gi.de/weiteres/awpn-2024
+- https://dl.gi.de/handle/20.500.12116/49528
+- https://dl.gi.de/handle/20.500.12116/48814
+- https://dl.gi.de/handle/20.500.12116/45009
+- https://portal.core.edu.au/conf-ranks/?search=AWPN&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2026 call gives AWPN as 21 to 22 September, while the program on the same page lists talks on 22 and 23 September only; the joint proceedings say 21 to 23 September for all events
+- AWPN 2027 is not announced yet

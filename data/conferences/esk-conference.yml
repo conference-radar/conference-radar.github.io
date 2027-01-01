@@ -1,0 +1,85 @@
+id: esk-conference
+name: ESK Conference
+full_name: Ergonomics Society of Korea Spring and Autumn Conferences
+name_local: 대한인간공학회 춘계·추계학술대회
+type: conference
+tier: domestic
+areas: [general]
+region: korea
+language: korean
+frequency: multiple-per-year
+organizer: Ergonomics Society of Korea (ESK, 대한인간공학회)
+organizer_country: [korea]
+proceedings: ESK conference e-book (presented papers linked from the online program book)
+archival: false
+typical:
+  deadline_months: [3, 9]
+  conference_months: [5, 11]
+links:
+  website: https://www.esk.or.kr/conference/introduce
+notes:
+- Domestic conference of the Korean human factors and ergonomics society, twice a year (May and November)
+- Topics overlap with human-computer interaction; the 2026 themes were ergonomics in the age of LLMs (spring) and design and evaluation of human-AI experience (autumn)
+- Talks, posters, and in autumn also student paper and capstone design contests
+- The application and the final paper are due on the same day, about two months before the event
+- All presenters must register in advance; there is no on-site registration for them
+- The four-day event has its main program on the two middle days
+- The society also publishes the Journal of the Ergonomics Society of Korea (JESK)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: Spring 2026
+  start: 2026-05-20
+  end: 2026-05-23
+  location: Busan, Korea
+  url: https://www.esk.or.kr/conference_history
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-03-27
+    time: "23:59"
+    tz: KST
+    label: Application and final paper (extended)
+- year: 2026
+  label: Autumn 2026
+  start: 2026-11-18
+  end: 2026-11-21
+  location: Jeju, Korea
+  url: https://www.esk.or.kr/conference/introduce
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-09-25
+    time: "23:59"
+    tz: KST
+    label: Application and final paper (extended)
+  - kind: other
+    date: 2026-10-09
+    label: Presenter registration
+- year: 2027
+  label: Spring 2027
+  start: 2027-05-26
+  end: 2027-05-29
+  location: Yeosu, Korea
+  url: https://www.esk.or.kr/notice/345
+  status: confirmed
+- year: 2027
+  label: Autumn 2027
+  start: 2027-11-17
+  end: 2027-11-20
+  location: Jeju, Korea
+  url: https://www.esk.or.kr/notice/345
+  status: confirmed
+sources:
+- https://www.esk.or.kr/conference/introduce
+- https://www.esk.or.kr/conference_history
+- https://www.esk.or.kr/notice/345
+- https://www.esk.or.kr/notice/342
+- https://www.esk.or.kr/notice/338
+- https://www.esk.or.kr/notice/324
+- https://www.esk.or.kr/sub/purpose.php
+- https://portal.core.edu.au/conf-ranks/?search=ESK&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Submission and registration dates for 2027 are not announced yet
+- Whether submitted papers are peer reviewed

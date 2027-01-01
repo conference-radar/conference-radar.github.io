@@ -1,0 +1,64 @@
+id: scml-jp
+name: SCML (Scientific Computing)
+full_name: International Conference on Scientific Computing and Machine Learning
+type: conference
+tier: minor
+areas: [ai, general]
+region: worldwide
+language: english
+frequency: annual
+organizer: Kyushu University and RIKEN AIP with the University of Bath and the University of Cambridge (2026); supported by JST CREST, JST ASPIRE and the EPSRC programme Maths4DL
+organizer_country: [japan, europe]
+proceedings: None (non-archival; one-page abstracts shared with participants in 2026). In 2025 authors could choose to have their paper in the proceedings on the conference website
+archival: false
+fee: 50 GBP (2026)
+typical:
+  deadline_months: [1, 5]
+  conference_months: [3, 9]
+links:
+  website: https://scml.jp/
+notes:
+- Conference on machine learning for scientific computing, such as operator learning, ML for differential equations and inverse problems, geometric deep learning and generative modelling
+- Held in Kyoto and online in March 2024 and March 2025, then at the University of Bath, UK, in September 2026
+- The 2026 call asked for abstracts of at most one page, excluding references, for talks and posters; the 2025 call asked for papers of at most four pages on the same basis
+- Work that is under review or recently published elsewhere can be submitted
+- Peer reviewed by the program committee; submission through Microsoft CMT
+- Not to be confused with the RISC conference on Symbolic Computation and Machine Learning, also called SCML
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2025
+  start: 2025-03-03
+  end: 2025-03-07
+  location: Kyoto, Japan (and online)
+  url: https://scml.jp/scml2025.html
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-01-15
+    tz: AoE
+    label: Papers (extended from 2025-01-05)
+  - kind: notification
+    date: 2025-01-26
+    tz: AoE
+- year: 2026
+  start: 2026-09-14
+  end: 2026-09-17
+  location: Bath, UK (University of Bath)
+  url: https://scml.jp/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-05-22
+    label: Contributed talks and posters, one-page abstracts (extended from 2026-05-08)
+sources:
+- https://scml.jp/
+- https://scml.jp/scml2025.html
+- https://scml.jp/scml2024.html
+- https://scml.jp/papers.html
+- https://maths4dl.ac.uk/newsevents/international-conference-on-scientific-computing-and-machine-learning-14-17-september-2026-university-of-bath
+- https://portal.core.edu.au/conf-ranks/?search=SCML&by=all&source=ICORE2026
+- https://github.com/ccfddl/ccf-deadlines (CCF 2026 list mirror)
+last_verified: 2027-01-01
+unverified:
+- The next edition is not announced
+- The 2026 notification is given only as mid-June 2026

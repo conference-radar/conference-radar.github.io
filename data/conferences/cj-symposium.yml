@@ -1,0 +1,57 @@
+id: cj-symposium
+name: C+J
+full_name: Computation + Journalism Symposium
+type: conference
+tier: minor
+areas: [data, ai, nlp]
+region: north-america
+language: english
+frequency: annual
+organizer: C+J steering committee with the host university (Northwestern University in 2026)
+organizer_country: [usa]
+proceedings: Symposium website (online, non-archival)
+archival: false
+fee: 75 USD early, 150 USD regular, 30 USD students (2026)
+typical:
+  deadline_months: [7]
+  conference_months: [10, 12]
+links:
+  website: https://www.cj2026.northwestern.edu/
+notes:
+- Meeting of computing researchers and journalists on computation in the news, first held at Georgia Tech in 2008
+- Topics include AI agents, computational fact-checking, provenance of synthetic media, chatbots and news, and data journalism
+- Short papers of up to 5 pages plus references in the ACM two-column format; also talk and workshop proposals of up to 250 words
+- Submissions are not anonymous and need a short statement on the use of generative AI
+- The online proceedings are declared non-archival, so papers can be submitted elsewhere later
+- "Recent hosts: ETH Zurich 2023, Northeastern 2024, Miami 2025, Northwestern 2026"
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-12-11
+  end: 2025-12-12
+  location: University of Miami, Coral Gables, FL, USA
+  url: https://cplusj2025.com/
+- year: 2026
+  start: 2026-10-02
+  end: 2026-10-03
+  location: Northwestern University, Evanston, IL, USA
+  url: https://www.cj2026.northwestern.edu/
+  deadlines:
+  - kind: submission
+    date: 2026-07-06
+    time: "23:59"
+    tz: AoE
+    label: Short papers, talks and workshops
+  - kind: notification
+    date: 2026-08-10
+sources:
+- https://www.cj2026.northwestern.edu/
+- https://www.cj2026.northwestern.edu/cfp/
+- https://www.cj2026.northwestern.edu/organizing/
+- https://www.cj2026.northwestern.edu/registration/
+- https://www.cj2026.northwestern.edu/schedule/
+- https://cplusj2025.com/
+- https://portal.core.edu.au/conf-ranks/?search=Journalism&by=all&source=ICORE2026
+unverified:
+- No 2027 edition found on the 2026 site as of 2027-01-01
+last_verified: 2027-01-01
