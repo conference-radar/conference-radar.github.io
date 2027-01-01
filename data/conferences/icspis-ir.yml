@@ -7,18 +7,22 @@ areas: [ai, vision, communications]
 region: middle-east
 language: english
 frequency: annual
+organizer: Permanent ICSPIS secretariat at Shahrood University of Technology, also the host in 2026
 organizer_country: [other]
 proceedings: IEEE Xplore
 archival: true
+fee: 300 USD regular, 240 USD IEEE member, 150 USD international student living in Iran (2026, authors from outside Iran, half price when presenting online)
 typical:
+  deadline_months: [10, 11]
   conference_months: [12]
 links:
-  website: https://doi.org/10.1109/icspis68676.2025
+  website: https://icspis.org/
 notes:
 - Called the Iranian Conference on Signal Processing and Intelligent Systems in some earlier years
 - Held in Iran every December; the host city changes (2020 Mashhad, 2021 Tehran, 2022 Behshahr, 2024 Shahrood, 2025 Babol)
 - IEEE metadata gives Bali, Indonesia as the place of the 9th edition in 2023
-- The 2025 event was the 11th edition
+- The 2026 event was the 12th edition and was announced as fully virtual
+- Papers of up to 5 pages, up to 3 more with an extra fee (2026)
 - Not the same as the ICSPIS on Signal Processing and Information Security in Dubai
 - Not listed in ICORE2026
 editions:
@@ -34,7 +38,30 @@ editions:
   end: 2025-12-25
   location: Babol, Iran
   url: https://doi.org/10.1109/icspis68676.2025
+- year: 2026
+  label: 12th edition
+  start: 2026-12-30
+  end: 2026-12-31
+  location: Online (hosted by Shahrood University of Technology, Iran)
+  url: https://icspis.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-11-21
+    label: Extended from 2026-10-22 and 2026-11-06
+  - kind: notification
+    date: 2026-12-06
+  - kind: camera_ready
+    date: 2026-12-16
+  - kind: other
+    date: 2026-12-21
+    label: Registration
 sources:
+- https://icspis.org/
+- https://icspis.org/page/show/109
+- https://icspis.org/page/show/104
+- https://icspis.org/page/show/11
+- https://icspis.org/page/show/213
 - https://doi.org/10.1109/icspis68676.2025
 - https://api.crossref.org/works/10.1109/icspis68676.2025
 - https://api.crossref.org/works/10.1109/icspis65223.2024
@@ -44,6 +71,6 @@ sources:
 - https://api.crossref.org/works/10.1109/icspis51611.2020
 - https://portal.core.edu.au/conf-ranks/?search=ICSPIS&by=all&source=ICORE2026
 unverified:
-- The conference website could not be opened, so dates come from the metadata IEEE registered for the proceedings DOIs
-- Organizer, submission deadlines and a 2026 edition not found
-last_verified: 2027-01-01
+- Dates and places of the editions up to 2025 come from the metadata IEEE registered for the proceedings DOIs
+- 2027 edition not announced yet (checked 2027-01-02)
+last_verified: 2027-01-02
