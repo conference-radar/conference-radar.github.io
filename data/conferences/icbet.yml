@@ -1,0 +1,67 @@
+id: icbet
+name: ICBET
+full_name: International Conference on Biomedical Engineering and Technology
+type: conference
+tier: minor
+areas: [ai, vision, general]
+region: asia-pacific
+language: english
+frequency: annual
+organizer: Conference secretariat at CBEES (Hong Kong Chemical, Biological and Environmental Engineering Society)
+organizer_country: [china]
+proceedings: IEEE Xplore
+archival: true
+indexing: [EI Compendex, Scopus]
+fee: 620 USD regular author, 600 USD IEEE member, 580 USD student (2027, early rate before 2027-04-30); 4 to 5 pages
+typical:
+  deadline_months: [2]
+  conference_months: [6, 8]
+links:
+  website: https://www.icbet.org/
+notes:
+- Biomedical engineering with a large share of medical imaging, signal processing, bioinformatics and medical AI topics
+- Commercially organized series run by a conference secretariat; held since 2011
+- IEEE published the 2025 and 2026 proceedings; the 2018 to 2024 editions were published by ACM
+- Recent editions in Tokyo (2023), Seoul (2024), Jeju Island (2025) and Bali (2026)
+- Abstract only presentation without publication is also offered
+- Not listed in the CORE ICORE2026 portal
+editions:
+- year: 2026
+  label: 16th
+  start: 2026-06-12
+  end: 2026-06-15
+  location: Bali, Indonesia
+  url: https://www.icbet.org/history.htm
+- year: 2027
+  label: 17th
+  start: 2027-08-20
+  end: 2027-08-23
+  location: Tokyo, Japan
+  url: https://www.icbet.org/
+  deadlines:
+  - kind: submission
+    date: 2027-02-20
+    label: Full papers
+  - kind: submission
+    date: 2027-02-25
+    label: Abstracts for presentation only
+  - kind: notification
+    date: 2027-03-20
+  - kind: camera_ready
+    date: 2027-04-20
+    label: Final paper and author registration
+sources:
+- https://www.icbet.org/
+- https://www.icbet.org/date.htm
+- https://www.icbet.org/history.htm
+- https://www.icbet.org/reg.htm
+- https://www.icbet.org/com.htm
+- https://www.icbet.org/cfp.htm
+- https://www.icbet.org/contact.htm
+- "https://api.crossref.org/works?query.container-title=Biomedical+Engineering+and+Technology+ICBET&filter=from-pub-date:2024"
+- "https://portal.core.edu.au/conf-ranks/?search=ICBET&by=all&source=ICORE2026"
+last_verified: 2027-01-01
+unverified:
+- The 2027 page promises "ICBET 2027 Conference Proceedings" and does not name the publisher yet
+- The 2027 dates page gives August 20 to 22 for the conference and August 23 for an academic visit
+- Organizer is inferred from the cbees.org contact address, the committee page and the Hong Kong and mainland China phone numbers

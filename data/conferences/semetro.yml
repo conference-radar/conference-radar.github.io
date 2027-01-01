@@ -1,0 +1,81 @@
+id: semetro
+name: SEMETRO
+full_name: International Congress on Electrical Metrology (Congresso Internacional de Metrologia Elétrica)
+type: conference
+tier: minor
+areas: [general]
+region: latin-america
+language: mixed
+frequency: biennial
+organizer: Brazilian Society of Metrology (SBM)
+organizer_country: [other]
+proceedings: Congress proceedings of SBM (Anais, with ISBN)
+archival: true
+fee: 770 BRL non-member, 605 BRL member, 330 BRL student (2027, until 2027-09-17)
+typical:
+  deadline_months: [6, 9]
+  conference_months: [11, 12]
+links:
+  website: https://metrologia2027.org.br/
+notes:
+- Electrical metrology congress held inside the METROLOGIA event of the Brazilian Society of Metrology, next to the Brazilian Congress of Metrology (CBM), CIMMEC (mechanical), CBMRI (ionizing radiation) and the Remeq-I workshop
+- Covers electrical measurement, quantum metrology, time and frequency, smart grid, instrumentation, sensors and A/D converters
+- Papers of up to 8 pages in Portuguese, English or Spanish, reviewed in two rounds by the scientific committee
+- At least one author must pay the registration for a paper to be published
+- The 2025 edition included a special session of IMEKO TC4 (measurement of electrical quantities)
+- Held in Brazil in odd years (Maceió 2025, Salvador 2027)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 16th edition (METROLOGIA 2025)
+  start: 2025-12-01
+  end: 2025-12-04
+  location: Maceió, Brazil (Centro Cultural e de Exposições Ruth Cardoso)
+  url: https://metrologia2025.org.br/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-09-09
+    label: Date on the submission page (the home page says 2025-08-18)
+  - kind: notification
+    date: 2025-09-22
+    label: First review result
+  - kind: camera_ready
+    date: 2025-09-30
+    label: Corrected papers
+  - kind: notification
+    date: 2025-10-13
+    label: Final result
+- year: 2027
+  label: 17th edition (METROLOGIA 2027)
+  start: 2027-11-08
+  end: 2027-11-11
+  location: Salvador, Brazil (Hotel Deville Prime Salvador)
+  url: https://metrologia2027.org.br/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-06-14
+  - kind: notification
+    date: 2027-07-30
+    label: First review result
+  - kind: camera_ready
+    date: 2027-08-16
+    label: Corrected papers
+  - kind: notification
+    date: 2027-09-06
+    label: Second review result
+  - kind: other
+    date: 2027-09-17
+    label: Early registration
+sources:
+- https://metrologia2027.org.br/
+- https://metrologia2027.org.br/submissao-de-trabalhos/
+- https://metrologia2025.org.br/
+- https://metrologia2025.org.br/submissao-de-trabalhos/
+- https://metrologia2023.org.br/?page_id=5293
+- https://portal.core.edu.au/conf-ranks/?search=Metrolog&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The ISBN and the Anais section were seen on the 2023 site; where the 2025 papers are published was not found
+- Deadline time and time zone are not stated

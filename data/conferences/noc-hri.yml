@@ -1,0 +1,64 @@
+id: noc-hri
+name: NOC
+full_name: Workshop on Nonverbal Cues for Human-Robot Cooperative Intelligence
+type: workshop
+tier: minor
+areas: [ai, vision]
+region: worldwide
+language: english
+frequency: multiple-per-year
+organizer: NOC workshop organizers (with Honda Research Institute Japan); co-located with IEEE robotics conferences
+organizer_country: [japan, international]
+proceedings: Workshop website (accepted papers posted online, no formal proceedings)
+archival: false
+typical:
+  deadline_months: [4, 7, 8]
+  conference_months: [5, 8, 10]
+links:
+  website: https://nocworkshop.github.io/2026-IROS/
+notes:
+- Workshop on sensing and understanding gaze, gesture, body language and human internal states for human-robot cooperation
+- Held at IROS 2024 (Abu Dhabi), ICRA 2025 (Atlanta), RO-MAN 2026 (Kitakyushu) and IROS 2026 (Pittsburgh)
+- Unpublished papers of 2 to 4 pages without references in the IEEE format, peer reviewed on a rolling basis, submitted on EasyChair
+- Accepted papers are given as short talks, posters and videos; authors are advised to post them on arXiv
+- Advanced Robotics ran a special issue on the workshop topic after the first editions
+- A best paper award is given
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 3rd edition, with RO-MAN 2026
+  start: 2026-08-24
+  end: 2026-08-24
+  location: Kitakyushu, Japan (with RO-MAN 2026)
+  url: https://nocworkshop.github.io/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-07-31
+    label: Final batch
+- year: 2026
+  label: 4th edition, with IROS 2026
+  start: 2026-10-01
+  end: 2026-10-01
+  location: Pittsburgh, USA (with IROS 2026)
+  url: https://nocworkshop.github.io/2026-IROS/
+  deadlines:
+  - kind: submission
+    date: 2026-08-15
+    label: First batch
+- year: 2027
+  label: 5th edition, planned with ICRA 2027 (May 24 to 28, 2027; workshop day not yet announced)
+  location: Seoul, South Korea (with ICRA 2027)
+  url: https://nocworkshop.github.io/2027/
+  status: tentative
+sources:
+- https://nocworkshop.github.io/2026/
+- https://nocworkshop.github.io/2026-IROS/
+- https://nocworkshop.github.io/2027/
+- https://nocworkshop.github.io/2025/
+- https://nocworkshop.github.io/2024/
+- https://2027.ieee-icra.org/
+- https://portal.core.edu.au/conf-ranks/?search=Nonverbal&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2027 page names ICRA 2027 but still shows the date, place and deadline as TBD
+- Deadline time zone not stated

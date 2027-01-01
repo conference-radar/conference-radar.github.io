@@ -1,0 +1,68 @@
+id: maitri
+name: MAiTRI
+full_name: International Conference on Machine Intelligence for Research and Innovations
+type: conference
+tier: minor
+areas: [ai, vision]
+region: south-asia
+language: english
+frequency: annual
+organizer: STEM Research Society with a host institution each year (IIT Mandi in 2027)
+organizer_country: [india]
+proceedings: Springer LNNS
+archival: true
+indexing: [Scopus, EI]
+typical:
+  deadline_months: [2, 3]
+  conference_months: [5, 6, 8]
+links:
+  website: https://maitri.stemrs.in/
+notes:
+- Broad machine learning and robotics conference, with emphasis on autonomous robots, UAVs and underwater vehicles
+- Run by the STEM Research Society, which also runs SoCTA, HITA and RAISE
+- Held in a different Indian city each year, in hybrid format (online and in person)
+- Double-blind review, submission through Microsoft CMT
+- Past proceedings are in Springer Lecture Notes in Networks and Systems (LNNS); the site says approval for the 2027 volume is still pending
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 4th
+  start: 2026-05-08
+  end: 2026-05-09
+  location: NERIST, Nirjuli, Itanagar, Arunachal Pradesh, India (hybrid)
+  url: https://maitri.stemrs.in/MAiTRI2026/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-03-25
+  - kind: notification
+    date: 2026-04-25
+  - kind: camera_ready
+    date: 2026-04-30
+- year: 2027
+  label: 5th
+  start: 2027-05-05
+  end: 2027-05-06
+  location: IIT Mandi Catalyst, Mandi, Himachal Pradesh, India (hybrid)
+  url: https://maitri.stemrs.in/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-02-10
+  - kind: notification
+    date: 2027-03-25
+  - kind: camera_ready
+    date: 2027-03-30
+sources:
+- https://maitri.stemrs.in/
+- https://maitri.stemrs.in/cfp.php
+- https://maitri.stemrs.in/MAiTRI2026/
+- https://maitri.stemrs.in/MAiTRI2025/
+- https://maitri.stemrs.in/MAiTRI2024/
+- https://stemrs.in/
+- https://portal.core.edu.au/conf-ranks/?search=MAiTRI&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- "The 2027 page shows \"TBA\" next to the February 10 submission date, so it may still change"
+- The conference site gives May 5-6, 2027, but the STEM Research Society home page says May 6-7, 2027
+- Deadline time zone not stated

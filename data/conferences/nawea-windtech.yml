@@ -1,0 +1,65 @@
+id: nawea-windtech
+name: NAWEA/WindTech
+full_name: North American Wind Energy Academy / WindTech Conference
+type: conference
+tier: minor
+areas: [general]
+region: north-america
+language: english
+frequency: annual
+organizer: North American Wind Energy Academy (NAWEA), with a local host (Northeastern University and ARROW in 2027)
+organizer_country: [usa]
+proceedings: None (authors of oral talks are invited to submit a full paper to the journal Wind Energy Science)
+archival: false
+typical:
+  deadline_months: [4]
+  conference_months: [9, 10]
+links:
+  website: https://www.nawea.org/
+notes:
+- Main North American academic conference on wind energy; held every year since 2022, usually at a university
+- Tracks include controls, cybersecurity and resilience, digitalization and machine learning, grid integration, and instrumentation
+- Submission is an abstract of up to three pages, for a talk or a poster; at most two abstracts per first author
+- Journal papers are reviewed separately by Wind Energy Science, with a 20% lower publication charge (2026)
+- A Graduate Student Symposium is held the day before the main conference (2026)
+- In-person only
+- Past hosts are Rutgers University (2024), UT Dallas (2025) and Portland State University (2026)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-10-15
+  end: 2025-10-17
+  location: Dallas area, Texas, USA (UT Dallas)
+  url: https://www.nawea.org/conference-archive/nawea-windtech-2025
+  status: confirmed
+- year: 2026
+  start: 2026-09-21
+  end: 2026-09-23
+  location: Portland, Oregon, USA (Portland State University)
+  url: https://naweawindtech2026.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-04-24
+    label: Abstracts of up to three pages
+  - kind: other
+    date: 2026-10-30
+    label: Invited full papers to the journal Wind Energy Science
+- year: 2027
+  start: 2027-09-29
+  end: 2027-10-01
+  location: Boston, Massachusetts, USA (Northeastern University)
+  url: https://www.nawea.org/
+  status: confirmed
+sources:
+- https://www.nawea.org/
+- https://www.nawea.org/conference-archive
+- https://www.nawea.org/conference-archive/nawea-windtech-2025
+- https://www.nawea.org/conference-archive/nawea-windtech-2024
+- https://naweawindtech2026.org/
+- https://naweawindtech2026.org/about
+- https://naweawindtech2026.org/abstracts
+- https://portal.core.edu.au/conf-ranks/?search=NAWEA&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2027 abstract deadline is not announced yet

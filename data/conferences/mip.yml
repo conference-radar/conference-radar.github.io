@@ -1,0 +1,82 @@
+id: mip
+name: MIP Workshop
+full_name: Mixed Integer Programming Workshop
+type: workshop
+tier: minor
+areas: [general]
+region: north-america
+language: english
+frequency: annual
+organizer: Mixed Integer Programming Society (MIPS), a section of the Mathematical Optimization Society
+organizer_country: [international]
+proceedings: None
+archival: false
+fee: Early 100 USD, students 60 USD; later 130 USD, students 70 USD (2026)
+typical:
+  deadline_months: [2]
+  conference_months: [5, 6]
+links:
+  website: https://www.mixedinteger.org/
+notes:
+- Single-track workshop on integer programming and discrete optimization with invited speakers only
+- No paper submission and no proceedings; students can submit a poster abstract of up to 2 pages
+- The poster session is open only to students without a PhD; finalists for the best poster award can get travel support (about 500 to 750 USD)
+- Contributed flash talks are also accepted; the 2026 deadline was in April
+- Hosts the yearly Land-Doig MIP Competition; the 2027 topic is explainability and small infeasible subsystems
+- A one-day summer school is held the day before the 2027 workshop (May 24)
+- Hosted by a North American university each year (Kentucky 2024, Minnesota 2025, Connecticut 2026, Iowa 2027); in person only
+- The society also runs separate regional MIP workshops in Europe, Asia and South America
+editions:
+- year: 2026
+  label: 23rd edition
+  start: 2026-05-18
+  end: 2026-05-21
+  location: University of Connecticut, Stamford, USA
+  url: https://www.mixedinteger.org/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-02-28
+    time: "23:59"
+    tz: AoE
+    label: Poster abstracts (students)
+  - kind: notification
+    date: 2026-03-16
+    label: Poster decisions
+  - kind: other
+    date: 2026-04-15
+    label: Contributed flash talks and early registration
+- year: 2027
+  label: 24th edition
+  start: 2027-05-25
+  end: 2027-05-28
+  location: University of Iowa, USA
+  url: https://www.mixedinteger.org/2027/
+  deadlines:
+  - kind: other
+    date: 2027-01-22
+    tz: AoE
+    label: Registration for the Land-Doig MIP Competition
+  - kind: other
+    date: 2027-01-31
+    label: Poster abstracts needing an early decision for a visa
+  - kind: submission
+    date: 2027-02-20
+    time: "23:59"
+    tz: AoE
+    label: Poster abstracts (students)
+  - kind: notification
+    date: 2027-03-10
+    label: Poster decisions
+sources:
+- https://www.mixedinteger.org/
+- https://www.mixedinteger.org/2027/
+- https://www.mixedinteger.org/2027/posters.html
+- https://www.mixedinteger.org/2027/competition
+- https://www.mixedinteger.org/2026/
+- https://www.mixedinteger.org/2026/posters.html
+- https://www.mixedinteger.org/2026/registration.html
+- https://www.mixedinteger.org/2025/
+- https://portal.core.edu.au/conf-ranks/?search=MIP&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Registration details and the flash talk deadline for 2027 are not posted yet

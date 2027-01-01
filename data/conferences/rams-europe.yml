@@ -1,0 +1,73 @@
+id: rams-europe
+name: RAMS Europe
+full_name: European Conference on Reliability, Availability, Maintainability, and Safety
+type: conference
+tier: minor
+areas: [systems, general]
+region: europe
+language: english
+frequency: annual
+organizer: R.A.M.S. Europe committee, co-sponsored by the IEEE Reliability Society and the ASQ Reliability and Risk Division
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+fee: 10000 NOK IEEE/ASQ members, 12000 NOK non-members, 7000 NOK students and presenters (2026)
+typical:
+  deadline_months: [2]
+  conference_months: [6]
+links:
+  website: https://rams-europe.org/
+notes:
+- Young European series on reliability engineering, started in Amsterdam in August 2025
+- Separate from the US Annual Reliability and Maintainability Symposium (RAMS)
+- Full papers up to 8 pages are peer-reviewed and submitted to IEEE Xplore if presented in person
+- Presentation-only talks and posters need a 2-page abstract and do not go to IEEE Xplore (2026)
+- In-person only; also has tutorials and special sessions
+- AI and machine learning papers without a validated reliability application are out of scope (2027 call)
+- Reliability engineering in general, for researchers and industry; covers cybersecurity, resilience and digital twins as side topics
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 2nd edition
+  start: 2026-06-24
+  end: 2026-06-25
+  location: Scandic Nidelven, Trondheim, Norway
+  url: https://rams-europe.org/rams-europe-2025/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-02-15
+    label: Papers, abstracts and tutorials (extended from 2026-01-31)
+  - kind: notification
+    date: 2026-03-08
+    label: Moved from 2026-03-01
+- year: 2027
+  label: 3rd edition
+  start: 2027-06-28
+  end: 2027-06-30
+  location: Padova, Italy
+  url: https://rams-europe.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-02-14
+    label: Papers, abstracts and tutorials
+  - kind: notification
+    date: 2027-03-14
+  - kind: camera_ready
+    date: 2027-03-31
+    label: Final paper, slides, poster or tutorial
+  - kind: other
+    date: 2027-04-15
+    label: Author registration
+sources:
+- https://rams-europe.org/
+- https://rams-europe.org/rams-europe-2025/
+- https://rams-europe.org/call-for-papers/
+- https://rams-europe.org/rams-europe-2025_history/
+- https://rams-europe.org/registration/
+- https://rams-europe.org/conference-committee/
+- https://portal.core.edu.au/conf-ranks/?search=RAMS&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Deadline time zones not stated

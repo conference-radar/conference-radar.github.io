@@ -1,0 +1,57 @@
+id: tla-community
+name: TLA+ Community Event
+full_name: TLA+ Community Event and TLA+ Conference
+type: workshop
+tier: minor
+areas: [software, systems]
+region: worldwide
+language: english
+frequency: annual
+organizer: TLA+ user community (organizers of the 2026 event from Inria, MongoDB, Nvidia and independent research)
+organizer_country: [international]
+proceedings: None (abstracts, slides and recordings on the event website)
+archival: false
+typical:
+  deadline_months: [1]
+  conference_months: [4, 5]
+links:
+  website: https://conf.tlapl.us/home/
+notes:
+- Forum for academic and industrial users of the TLA+ specification language and its tools (TLC, Apalache, TLAPS, PlusCal)
+- No formal proceedings; proposals are 1 to 2 page abstracts for a talk, and already published work is welcome at TLA+ Conf 2027
+- The Community Event is a satellite of formal methods conferences (ETAPS 2023 Paris, FM 2024 Milan, ETAPS 2025 Hamilton, ETAPS 2026 Turin)
+- The occasional TLA+ Conf on the same site has a stronger focus on industrial use (Seattle 2024, Washington DC 2027)
+- The 2027 edition listed here is TLA+ Conf, co-located with the Antithesis BugBash 2027 industry event
+editions:
+- year: 2026
+  start: 2026-04-12
+  end: 2026-04-12
+  location: Turin, Italy (with ETAPS 2026)
+  url: https://conf.tlapl.us/2026-etaps/
+  deadlines:
+  - kind: submission
+    date: 2026-01-31
+    label: Talk proposals (1 to 2 pages)
+- year: 2027
+  start: 2027-04-06
+  end: 2027-04-06
+  location: Washington, DC, USA (TLA+ Conf, with BugBash 2027)
+  url: https://conf.tlapl.us/2027/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-15
+    label: Talk abstracts (1 to 2 pages)
+  - kind: notification
+    date: 2027-01-29
+sources:
+- https://conf.tlapl.us/home/
+- https://conf.tlapl.us/2027/
+- https://conf.tlapl.us/2026-etaps/
+- https://conf.tlapl.us/2025-etaps/
+- https://conf.tlapl.us/2024-fm/
+- https://conf.tlapl.us/2024/
+- https://conf.tlapl.us/2023/
+last_verified: 2027-01-01
+unverified:
+- No TLA+ Community Event at a formal methods conference announced for 2027 on the official site

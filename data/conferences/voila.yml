@@ -1,0 +1,62 @@
+id: voila
+name: VOILA!
+full_name: International Workshop on the Visualization and Interaction for Ontologies, Linked Data and Knowledge Graphs
+type: workshop
+tier: minor
+areas: [data]
+region: worldwide
+language: english
+frequency: irregular
+paused: Not among the ISWC 2025 or ISWC 2026 workshops, and no newer edition on the series website (checked 2027-01-01)
+organizer: Organizing committee from universities in the USA, Sweden and Portugal; co-located with ISWC (International Semantic Web Conference)
+organizer_country: [usa, europe]
+proceedings: CEUR Workshop Proceedings
+archival: true
+acceptance_rate: 86% (2024, 6/7)
+typical:
+  deadline_months: [7]
+  conference_months: [11]
+links:
+  website: https://voila-workshop.github.io/
+notes:
+- Workshop on visualization, user interfaces and user evaluation for ontologies, linked data and knowledge graphs
+- Co-located with ISWC; 9th edition in 2024, and the 2020, 2021 and 2022 editions were virtual
+- Small event, half a day in 2023 and 2024
+- Full and experience papers of 8 to 12 pages, position papers of 6 to 8, short and system papers of 4 to 6, in the CEUR one-column style
+- Not listed in ICORE2026
+editions:
+- year: 2023
+  label: 8th edition, with ISWC 2023
+  start: 2023-11-06
+  end: 2023-11-06
+  location: Athens, Greece
+  url: https://voila-workshop.github.io/2023/
+- year: 2024
+  label: 9th edition, with ISWC 2024
+  start: 2024-11-12
+  end: 2024-11-12
+  location: Baltimore, USA
+  url: https://voila-workshop.github.io/2024/
+  deadlines:
+  - kind: abstract
+    date: 2024-07-07
+    time: "23:59"
+    tz: AoE
+  - kind: submission
+    date: 2024-07-11
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2024-08-14
+  - kind: camera_ready
+    date: 2024-09-06
+    label: Extended date
+sources:
+- https://voila-workshop.github.io/
+- https://voila-workshop.github.io/2024/
+- https://voila-workshop.github.io/2023/
+- https://ceur-ws.org/Vol-3773/
+- https://iswc2025.semanticweb.org/#/program/workshops
+- https://iswc2026.semanticweb.org/#/program/workshops
+- https://portal.core.edu.au/conf-ranks/?search=VOILA&by=all&source=ICORE2026
+last_verified: 2027-01-01

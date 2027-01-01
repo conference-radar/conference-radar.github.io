@@ -1,0 +1,45 @@
+id: tada-text
+name: TADA (Text as Data)
+full_name: New Directions in Analyzing Text as Data
+type: conference
+tier: minor
+areas: [nlp, data, ai]
+region: north-america
+language: english
+frequency: irregular
+organizer: Text as Data Association
+organizer_country: [usa]
+proceedings: None (non-archival)
+archival: false
+typical:
+  deadline_months: [8]
+  conference_months: [10]
+links:
+  website: https://textasdata.github.io/events/
+notes:
+- Interdisciplinary meeting on computational analysis of documents to study politics, society and culture, founded jointly by computer scientists and social scientists
+- Running since 2009, mostly at US universities; the association lists no 2024 or 2025 edition between UMass Amherst 2023 and UC Berkeley 2026
+- Submission is a one-page anonymized PDF proposal on OpenReview; references do not count toward the page
+- No formal proceedings and papers are not distributed; any work is welcome if it was not presented at TADA before
+- Panel papers with discussants and two poster sessions; an optional second day of lightning talks in 2026
+- Different from TaDA, the tabular data workshop at VLDB
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-10-05
+  end: 2026-10-05
+  location: UC Berkeley, Berkeley, USA
+  url: https://tada2026.org/
+  deadlines:
+  - kind: submission
+    date: 2026-08-03
+    label: One-page proposal
+  - kind: notification
+    date: 2026-08-31
+sources:
+- https://tada2026.org/
+- https://textasdata.github.io/events/
+- https://portal.core.edu.au/conf-ranks/?search=Text+as+Data&by=all&source=ICORE2026
+unverified:
+- No edition after 2026 announced yet
+last_verified: 2027-01-01

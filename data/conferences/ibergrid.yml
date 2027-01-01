@@ -1,0 +1,60 @@
+id: ibergrid
+name: IBERGRID
+full_name: Iberian Grid Conference
+type: conference
+tier: minor
+areas: [systems, software, data]
+region: europe
+language: english
+frequency: irregular
+organizer: IBERGRID, the Spanish and Portuguese distributed computing infrastructure collaboration
+organizer_country: [europe]
+proceedings: Proceedings of Science (SISSA, open access)
+archival: true
+fee: 180 EUR (2026)
+typical:
+  deadline_months: [9, 10]
+  conference_months: [9, 10]
+links:
+  website: https://www.ibergrid.eu/
+notes:
+- Conference of the Spanish and Portuguese scientific computing community on cloud, grid and data infrastructures, research software quality, open science and digital twins
+- IBERGRID builds on a 2003 cooperation agreement between Spain and Portugal; the venue alternates between the two countries in most years
+- Held most years since 2007, with gaps (Faro 2022, Benasque 2023, Porto 2024, no 2025 edition on the site, Santiago de Compostela 2026)
+- Selection is by abstract; papers are written about three months after the event and peer reviewed for Proceedings of Science
+- Papers have up to nine pages for plenary talks and six pages for parallel talks
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 13th edition
+  start: 2024-10-28
+  end: 2024-10-30
+  location: Faculty of Medicine, University of Porto, Porto, Portugal
+  url: https://indico.lip.pt/event/1803/
+  deadlines:
+  - kind: abstract
+    date: 2024-10-04
+- year: 2026
+  label: 14th edition
+  start: 2026-10-27
+  end: 2026-10-29
+  location: University of Santiago de Compostela, Santiago de Compostela, Spain
+  url: https://indico.lip.pt/event/2182/
+  deadlines:
+  - kind: abstract
+    date: 2026-10-02
+    label: Abstracts (extended from 2026-09-21)
+sources:
+- https://www.ibergrid.eu/2026-ibergrid-santiago-de-compostela/
+- https://www.ibergrid.eu/2024-ibergrid-porto/
+- https://www.ibergrid.eu/2023-ibergrid-benasque/
+- https://indico.lip.pt/event/2182/
+- https://indico.lip.pt/event/2182/abstracts/
+- https://indico.lip.pt/event/2182/page/256-proceedings
+- https://indico.lip.pt/event/2182/page/257-registration
+- https://indico.lip.pt/event/2182/page/248-about-ibergrid
+- https://portal.core.edu.au/conf-ranks/?search=IBERGRID&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The paper deadline for the 2026 proceedings is given only as January 2027
+- The next edition is not announced yet

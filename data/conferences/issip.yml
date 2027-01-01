@@ -1,0 +1,55 @@
+id: issip
+name: ISSIP
+full_name: International Symposium on Signal and Image Processing
+type: conference
+tier: minor
+areas: [vision, general]
+region: worldwide
+language: english
+frequency: irregular
+organizer: RIT Kosovo (2026 host); technically sponsored by the Asia-Pacific Artificial Intelligence Association, Kolkata Branch
+organizer_country: [other, india]
+proceedings: Springer LNEE
+archival: true
+fee: 200 EUR for authors, 100 EUR for authors from low-income countries (2026)
+typical:
+  deadline_months: [8]
+  conference_months: [11]
+links:
+  website: https://issip26.icrcicn.in/
+notes:
+- Small symposium on signal, image, speech and video processing, aimed at young researchers
+- Double-blind review through Microsoft CMT; papers of 12 pages, extra pages cost 10 EUR each
+- Submissions must have less than 10 percent similarity and no AI-generated text
+- "Proceedings of 2024 and 2025 appeared in Springer Lecture Notes in Electrical Engineering under the title Recent Trends in Intelligence Enabled Research"
+- The site lists editions in 2017, 2018, 2020, 2024, 2025 and 2026, so years were skipped
+- The 2018 edition in Kolkata was collocated with ICRCICN; the 2020 edition was co-organized by Algebra University College in Croatia
+editions:
+- year: 2026
+  label: 7th ISSIP
+  start: 2026-11-24
+  end: 2026-11-25
+  location: Kosovo (RIT Kosovo)
+  url: https://issip26.icrcicn.in/
+  deadlines:
+  - kind: submission
+    date: 2026-08-15
+  - kind: notification
+    date: 2026-10-15
+  - kind: camera_ready
+    date: 2026-10-30
+  - kind: other
+    date: 2026-10-30
+    label: Registration
+sources:
+- https://issip26.icrcicn.in/
+- https://api.crossref.org/works/10.1007/978-981-97-9515-4
+- https://api.crossref.org/works/10.1007/978-3-032-25038-4
+- https://enotice.vtools.ieee.org/public/32724
+- https://www.algebra.hr/lab/en/issip-2020-third-international-symposium-on-signal-and-image-processing/
+- https://portal.core.edu.au/conf-ranks/?search=ISSIP&by=all&source=ICORE2026
+unverified:
+- The 2026 page promises proceedings but does not name the series; Springer LNEE is taken from the 2024 and 2025 volumes
+- Dates and places of the 2024 and 2025 editions
+- The next edition is not announced yet (checked 2027-01-01)
+last_verified: 2027-01-01

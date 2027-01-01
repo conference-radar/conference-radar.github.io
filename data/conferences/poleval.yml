@@ -1,0 +1,79 @@
+id: poleval
+name: PolEval
+full_name: Evaluation Campaign for Natural Language Processing Tools for Polish
+type: workshop
+tier: minor
+areas: [nlp]
+region: europe
+language: english
+frequency: annual
+organizer: Institute of Computer Science, Polish Academy of Sciences (Linguistic Engineering Group)
+organizer_country: [europe]
+proceedings: ACL Anthology
+archival: true
+fee: Free (PolEval 2026 workshop)
+typical:
+  deadline_months: [1, 11, 12]
+  conference_months: [2, 11, 12]
+links:
+  website: https://poleval.pl/
+notes:
+- Yearly shared-task campaign for Polish language processing, inspired by SemEval and run since 2017
+- Teams submit system results first, then a system description paper of 4 to 8 pages in ACL style
+- Papers are peer reviewed through OpenReview and published in the ACL Anthology; the 2026 review is double-blind
+- The 2026 tasks cover document OCR, layout detection, adversarial style modification, benchmark design for language models and Polish linguistic skills
+- The 2026 campaign ends with a hybrid workshop in Warsaw in February 2027, and the tasks are also shown at Slavic NLP 2027 in Athens
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-11-20
+  end: 2025-11-21
+  location: Online and Warsaw, Poland (at the Data Science Summit)
+  url: https://poleval.pl/2025/
+  deadlines:
+  - kind: other
+    date: 2025-11-17
+    label: System results due
+  - kind: submission
+    date: 2025-12-08
+    time: "23:59"
+    tz: CET
+    label: System description papers
+  - kind: camera_ready
+    date: 2025-12-15
+    time: "23:59"
+    tz: CET
+- year: 2027
+  label: PolEval 2026 campaign
+  start: 2027-02-25
+  end: 2027-02-25
+  location: Warsaw, Poland (hybrid)
+  url: https://poleval.pl/2026/
+  status: confirmed
+  deadlines:
+  - kind: other
+    date: 2026-12-15
+    label: System results due
+  - kind: submission
+    date: 2027-01-04
+    time: "23:59"
+    tz: CET
+    label: System description papers
+  - kind: notification
+    date: 2027-01-18
+  - kind: camera_ready
+    date: 2027-01-30
+    time: "23:59"
+    tz: CET
+sources:
+- https://poleval.pl/
+- https://poleval.pl/2026/dates/
+- https://poleval.pl/2026/publication/
+- https://poleval.pl/2026/organizers/
+- https://poleval.pl/2025/dates/
+- https://poleval.pl/2025/publication/
+- https://poleval.pl/2024/dates/
+- https://poleval.pl/editions/
+- https://aclanthology.org/venues/poleval/
+- https://portal.core.edu.au/conf-ranks/?search=PolEval&by=all&source=ICORE2026
+last_verified: 2027-01-01

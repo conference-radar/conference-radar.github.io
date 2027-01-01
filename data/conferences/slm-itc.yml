@@ -1,0 +1,51 @@
+id: slm-itc
+name: SLM Workshop
+full_name: International Workshop on Silicon Lifecycle Management
+type: workshop
+tier: minor
+areas: [systems, security]
+region: north-america
+language: english
+frequency: annual
+organizer: IEEE Test Technology Technical Council (TTTC), sponsored by the IEEE Philadelphia chapter; co-located with ITC
+organizer_country: [usa, europe]
+proceedings: None (participants only)
+archival: false
+typical:
+  deadline_months: [6, 7, 9]
+  conference_months: [9, 10, 11]
+links:
+  website: http://slm.tttc-events.org/
+notes:
+- Workshop on keeping chips reliable and secure from design to in-field use, with on-chip sensors, monitoring and data analytics
+- Held with the IEEE International Test Conference (ITC)
+- Since 2021; the 2026 edition was the 6th and included ARTS (Automotive Reliability, Test and Safety), a separate workshop until 2023
+- Submissions are extended abstracts of at most 2 pages, and the final version can be longer
+- Participants receive an electronic workshop digest with the material the authors want to share
+- Not listed in CORE ICORE2026
+editions:
+- year: 2026
+  label: 6th edition, with ITC 2026
+  start: 2026-10-15
+  end: 2026-10-16
+  location: San Antonio, TX, USA
+  url: https://people.rennes.inria.fr/Marcello.Traiola/SLM26/index.html
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-07-31
+    label: Extended abstracts (extended from 2026-06-01)
+  - kind: notification
+    date: 2026-08-14
+sources:
+- https://people.rennes.inria.fr/Marcello.Traiola/SLM26/index.html
+- https://people.rennes.inria.fr/Marcello.Traiola/SLM26/SLM_2026_CfP_v3_web.pdf
+- https://people.rennes.inria.fr/Marcello.Traiola/SLM26/event_program.html
+- https://people.rennes.inria.fr/Marcello.Traiola/SLM26/committees.html
+- https://people.rennes.inria.fr/Marcello.Traiola/SLM26/previous.html
+- https://people.rennes.inria.fr/Marcello.Traiola/SLM25/
+- https://people.rennes.inria.fr/Marcello.Traiola/SLM24/
+- https://portal.core.edu.au/conf-ranks/?search=SLM&by=all&source=ICORE2026
+unverified:
+- SLM 2027 not announced as of 2027-01-01
+last_verified: 2027-01-01

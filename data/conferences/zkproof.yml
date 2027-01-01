@@ -1,0 +1,65 @@
+id: zkproof
+name: ZKProof
+full_name: ZKProof Workshop
+type: workshop
+tier: minor
+areas: [crypto, security]
+region: worldwide
+language: english
+frequency: annual
+organizer: ZKProof Standards
+organizer_country: [international]
+proceedings: None (talks only)
+archival: false
+typical:
+  deadline_months: [1, 2]
+  conference_months: [3, 5]
+links:
+  website: https://zkproof.org/events/
+notes:
+- Workshop of the ZKProof initiative, which works on standardizing zero-knowledge proofs; first held in Boston in 2018
+- Covers security, implementation and applications of zero-knowledge proofs, including zkVMs, formal verification and benchmarking
+- No proceedings, so work in progress, papers under submission and published papers can all be submitted
+- The program committee selects the talks; no page limit, but the first 5 pages should be enough for reviewers (2026)
+- Mixed academic and industry audience; over 40 accepted papers in 2026 and 24 in 2025
+- Held next to larger cryptography events, Real World Crypto in 2025 and Eurocrypt in 2026
+- Recent places are Tel Aviv 2022, Barcelona 2023 (ZKProof 5.5), Berlin 2024, Sofia 2025 and Rome 2026
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-03-23
+  end: 2025-03-25
+  location: Sofia, Bulgaria
+  url: https://zkproof.org/events/zkproof-7-sofia/
+  deadlines:
+  - kind: submission
+    date: 2025-01-15
+    label: Talk proposals and papers
+  - kind: notification
+    date: 2025-02-03
+    label: Final responses (moved from 2025-01-25)
+- year: 2026
+  start: 2026-05-09
+  end: 2026-05-10
+  location: Rome, Italy (before Eurocrypt 2026)
+  url: https://zkproof.org/events/zkproof-8-rome/
+  deadlines:
+  - kind: submission
+    date: 2026-02-20
+    time: "17:00"
+    tz: UTC
+    label: Talk proposals and papers
+  - kind: notification
+    date: 2026-03-12
+sources:
+- https://zkproof.org/events/
+- https://zkproof.org/
+- https://zkproof.org/about/
+- https://zkproof.org/events/zkproof-8-rome/
+- https://zkproof.org/events/zkproof-8-rome/call-for-papers-8th-zkproof-workshop/
+- https://zkproof.org/events/zkproof-7-sofia/
+- https://zkproof.org/events/zkproof-7-sofia/call-for-papers-7th-zkproof-workshop/
+- https://portal.core.edu.au/conf-ranks/?search=ZKProof&by=all&source=ICORE2026
+unverified:
+- ZKProof 9 is announced for 2027, but its dates and place are still to be announced
+last_verified: 2027-01-01

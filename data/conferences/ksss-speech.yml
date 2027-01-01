@@ -1,0 +1,74 @@
+id: ksss-speech
+name: KSSS Conference (Speech Sciences)
+full_name: Korean Society of Speech Sciences Spring and Fall Conferences
+name_local: 한국음성학회 봄·가을 학술대회
+type: conference
+tier: domestic
+areas: [nlp, ai]
+region: korea
+language: korean
+frequency: multiple-per-year
+organizer: KSSS (Korean Society of Speech Sciences, 한국음성학회), often with a partner society or institute
+organizer_country: [korea]
+proceedings: Conference abstract book (revised abstracts of up to 2 pages)
+archival: false
+typical:
+  deadline_months: [5, 9]
+  conference_months: [6, 10]
+links:
+  website: https://www.speechsciences.or.kr/board/lists?b_name=bo_conference
+notes:
+- Domestic speech science conferences, two a year, each on one Saturday in 2026
+- Topics include phonetics, speech engineering, speech disorders, speech medicine, corpus linguistics and psycholinguistics
+- Short abstract first (up to 200 words in spring 2026), then a revised abstract after acceptance
+- Talks are in Korean or English (fall 2026 call); oral talks of 30 minutes with questions, and posters
+- Research highlights sessions present work already published in journals or about to appear at international conferences
+- The society also publishes the quarterly journal 말소리와 음성과학
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: Spring 2026 (joint with 한국음운론학회, a Korean phonology society)
+  start: 2026-06-13
+  end: 2026-06-13
+  location: Seoul, Korea (University of Seoul)
+  url: https://www.speechsciences.or.kr/board/view?b_name=bo_conference&bo_id=17&per_page=
+  deadlines:
+  - kind: abstract
+    date: 2026-05-19
+    label: Abstracts (extended deadline)
+  - kind: notification
+    date: 2026-05-21
+  - kind: camera_ready
+    date: 2026-05-31
+    label: Revised abstracts
+  - kind: other
+    date: 2026-06-05
+    label: Pre-registration closes
+- year: 2026
+  label: Fall 2026 (joint with a Chosun University institute)
+  start: 2026-10-17
+  end: 2026-10-17
+  location: Gwangju, Korea (Chosun University)
+  url: https://www.speechsciences.or.kr/board/view?b_name=bo_conference&bo_id=18&per_page=
+  deadlines:
+  - kind: abstract
+    date: 2026-09-21
+    label: Abstracts (extended deadline)
+  - kind: notification
+    date: 2026-09-22
+  - kind: camera_ready
+    date: 2026-09-29
+    label: Revised abstracts
+  - kind: other
+    date: 2026-10-06
+    label: Pre-registration closes
+sources:
+- https://www.speechsciences.or.kr/board/lists?b_name=bo_conference
+- https://www.speechsciences.or.kr/board/view?b_name=bo_conference&bo_id=17&per_page=
+- https://www.speechsciences.or.kr/board/view?b_name=bo_conference&bo_id=18&per_page=
+- https://www.speechsciences.or.kr/about/business
+- https://portal.core.edu.au/conf-ranks/?search=Speech+Sciences&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Registration fees
+- 2027 dates (not announced)

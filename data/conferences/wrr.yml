@@ -1,0 +1,54 @@
+id: wrr
+name: WRR
+full_name: International Workshop on Worker-Robot Relations
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+paused: Not among the HRI 2027 workshops (checked 2027-01-01)
+organizer: TU Delft and FRAIM with partner universities; co-located with ACM/IEEE HRI
+organizer_country: [europe]
+proceedings: None (position papers posted online, no formal proceedings)
+archival: false
+typical:
+  deadline_months: [2]
+  conference_months: [3]
+links:
+  website: https://sites.google.com/view/wwrworkshop3/home
+notes:
+- Workshop at the HRI conference on how workers and robots share work, and on involving workers in research
+- "Held with HRI every year from 2024 to 2026: 1st edition in 2024, 2nd in 2025 (online participation possible), 3rd in Edinburgh 2026"
+- Position papers of 1 to 4 pages in ACM format; submissions do not need to be anonymized
+- The 2026 edition was a half-day event with a keynote, posters and a hands-on worldbuilding activity
+- Participation is possible without a paper
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 3rd edition, with HRI 2026
+  start: 2026-03-16
+  end: 2026-03-16
+  location: Edinburgh, United Kingdom (with HRI 2026)
+  url: https://sites.google.com/view/wwrworkshop3/home
+  deadlines:
+  - kind: submission
+    date: 2026-02-23
+    time: "23:59"
+    tz: AoE
+    label: Position papers (extended from 2026-02-20)
+  - kind: notification
+    date: 2026-02-28
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-03-04
+    time: "23:59"
+    tz: AoE
+sources:
+- https://sites.google.com/view/wwrworkshop3/home
+- https://sites.google.com/view/wwrworkshop3/submit
+- https://sites.google.com/view/2nd-wrr-workshop/home
+- https://sites.google.com/view/wwrworkshop/home
+- https://humanrobotinteraction.org/2027/workshops-tutorials/
+- https://portal.core.edu.au/conf-ranks/?search=WRR&by=all&source=ICORE2026
+last_verified: 2027-01-01

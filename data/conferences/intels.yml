@@ -1,0 +1,62 @@
+id: intels
+name: INTELS
+full_name: International Conference on Intelligent Systems (INTELS)
+type: conference
+tier: minor
+areas: [ai, general]
+region: europe
+language: mixed
+frequency: biennial
+organizer: FRC Computer Science and Control of the Russian Academy of Sciences, Lomonosov Moscow State University and RUDN University
+organizer_country: [other]
+proceedings: Springer Advances in Computer Science Applications and Research (ACSAR)
+archival: true
+rank:
+  core: Unranked
+fee: 15000 RUB, about 150 EUR (2027, full registration)
+typical:
+  deadline_months: [12]
+  conference_months: [3, 4, 12]
+links:
+  website: https://intels-conf.ru/
+notes:
+- Russian conference on intelligent systems and AI, held in Moscow; 17th edition in 2027, hybrid
+- Topics include optimal control, robotics, machine learning, evolutionary computation, text mining, image processing and adaptive security of intelligent systems
+- The 2024 proceedings are three Springer CCIS volumes (2603 to 2605); the 2027 call names the Springer ACSAR series instead
+- The Scopus indexing of the 2027 proceedings is not certain, the call says it depends on an evaluation by Scopus
+- Ran every two years (2018, 2020, 2022, 2024); the next edition was first planned for December 2026 and is now in spring 2027
+- The workshop on software and applied solutions for AI takes 4-page papers in Russian, published in separate proceedings (RSCI)
+- Different from IEEE IS, IntelliSys and INTELSYST
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 16th edition
+  start: 2024-12-02
+  end: 2024-12-04
+  location: Moscow, Russia
+- year: 2027
+  label: 17th edition
+  start: 2027-03-30
+  end: 2027-04-01
+  location: Moscow, Russia (hybrid)
+  url: https://intels-conf.ru/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-12-31
+    label: Full papers
+  - kind: notification
+    date: 2027-02-05
+  - kind: camera_ready
+    date: 2027-02-15
+    label: Final manuscript and author registration
+sources:
+- https://intels-conf.ru/
+- https://intels-conf.ru/wp-content/uploads/2026/12/CFP_INTELS27v4.pdf
+- https://intels-conf.ru/welcome/submission-and-registration/
+- https://intels-conf.ru/2025/11/17/intels24-proceedings-published-by-springer/
+- https://portal.core.edu.au/conf-ranks/?search=INTELS&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Deadline time and time zone not stated
+- Deadlines of the 2024 edition were not found

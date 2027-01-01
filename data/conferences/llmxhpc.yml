@@ -1,0 +1,63 @@
+id: llmxhpc
+name: LLMxHPC
+full_name: International Workshop on Large Language Models (LLMs) and HPC
+type: workshop
+tier: minor
+areas: [systems, ai]
+region: worldwide
+language: english
+frequency: irregular
+paused: Not among the IEEE Cluster 2026 workshops (checked 2027-01-01)
+organizer: Argonne National Laboratory, RIKEN Center for Computational Science and University of Edinburgh; workshop of IEEE Cluster
+organizer_country: [usa, japan, europe]
+proceedings: IEEE Xplore (IEEE Cluster workshop proceedings)
+archival: true
+typical:
+  deadline_months: [6, 7]
+  conference_months: [9]
+links:
+  website: https://llmhpc.github.io/2025/
+notes:
+- Workshop of IEEE Cluster on co-design and deployment of HPC systems for LLM training, and on using LLMs to understand and tune HPC systems
+- Held with IEEE Cluster in 2024 (Kobe) and 2025 (Edinburgh)
+- Full papers of 8 pages or short papers of 4 pages in IEEE format, with extra pages for the camera-ready version
+- Small workshop with many invited talks; one accepted paper in the 2025 program
+- Not the same as LLM4HPC (llm4hpc)
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2024
+  start: 2024-09-24
+  end: 2024-09-24
+  location: Kobe, Japan (with IEEE Cluster 2024)
+  url: https://llmhpc.github.io/2024/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2024-06-29
+    label: Papers (extended from 2024-06-19)
+  - kind: notification
+    date: 2024-07-19
+  - kind: camera_ready
+    date: 2024-08-09
+- year: 2025
+  start: 2025-09-02
+  end: 2025-09-02
+  location: Edinburgh, United Kingdom (with IEEE Cluster 2025)
+  url: https://llmhpc.github.io/2025/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-07-04
+  - kind: notification
+    date: 2025-07-18
+  - kind: camera_ready
+    date: 2025-08-06
+sources:
+- https://llmhpc.github.io/2025/
+- https://llmhpc.github.io/2024/
+- https://clustercomp.org/2026/workshops/
+- https://doi.org/10.1109/CLUSTERWorkshops65972.2025.11164207
+- https://portal.core.edu.au/conf-ranks/?search=LLMxHPC&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Deadline time and time zone not stated

@@ -1,0 +1,61 @@
+id: siai
+name: SIAI
+full_name: International Conference on the Social Impact of AI
+type: conference
+tier: minor
+areas: [ai]
+region: north-america
+language: english
+frequency: annual
+organizer: Digital Equity ACM Chapter with Wentworth Institute of Technology
+organizer_country: [usa]
+proceedings: Springer CCIS (2025 edition; the 2026 page says only Springer Nature)
+archival: true
+typical:
+  deadline_months: [9]
+  conference_months: [11]
+links:
+  website: https://www.siai.co/
+notes:
+- Started in 2022 as the workshop on the Social Impact of AI for Africa (SIAIA) and was a workshop at AAAI every year from 2022 to 2025; the 2026 edition is a stand-alone conference
+- Covers fairness, accountability, inclusion, AI and work, democracy, sustainability, and governance of AI
+- The 2025 workshop proceedings are Springer CCIS volume 2599
+- Hybrid, with the same registration rate for online and on-site attendance
+- "Springer LNCS format: short papers 8 to 11 pages, full papers 12 to 18 pages, posters and student papers up to 7 pages"
+- One paid author registration covers one paper; reduced rate for economically developing countries
+- Submission through Microsoft CMT
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-11-13
+  end: 2026-11-14
+  location: Wentworth Institute of Technology, Boston, USA (hybrid)
+  url: https://www.siai.co/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-09-25
+    time: "23:59"
+    tz: AoE
+    label: Papers (extended from 2026-09-01)
+  - kind: notification
+    date: 2026-10-08
+  - kind: camera_ready
+    date: 2026-10-25
+    time: "23:59"
+    tz: AoE
+    label: Camera-ready (extended from 2026-10-20)
+sources:
+- https://www.siai.co/
+- https://www.siai.co/call
+- https://www.siai.co/registration
+- https://www.siai.co/archives/siai25
+- https://www.siai.co/archives/siaia-24
+- https://www.siai.co/archives/siaia23
+- https://www.siai.co/archives/siaia-22
+- https://link.springer.com/book/10.1007/978-3-031-98949-0
+- https://portal.core.edu.au/conf-ranks/?search=SIAI&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2027 edition is not announced on the official site (checked 2027-01-01)
+- The Springer book series of the 2026 proceedings is not named on the conference site

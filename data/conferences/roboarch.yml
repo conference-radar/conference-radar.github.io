@@ -1,0 +1,80 @@
+id: roboarch
+name: RoboARCH
+full_name: Workshop on Robotics Acceleration with Computing Hardware and Systems
+type: workshop
+tier: minor
+areas: [systems, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Dartmouth College, Boston University, Purdue University and EPFL, as the event of the IEEE RAS RoboARCH working group; co-located with IEEE ICRA
+organizer_country: [usa, europe]
+proceedings: None (extended abstracts with talks and posters, no published proceedings)
+archival: false
+typical:
+  deadline_months: [4]
+  conference_months: [5, 6]
+links:
+  website: https://sites.google.com/view/roboarch-icra27
+notes:
+- ICRA workshop where robotics meets computer architecture, on speeding up robotics with GPUs, FPGAs, custom chips, neuromorphic processors and performance engineering
+- 2027 is the third ICRA edition after five prior editions at MICRO and ICRA
+- Extended abstracts of up to 2 pages without references in the ICRA template, double-blind review
+- Early work, work in progress and completed work are all accepted
+- Accepted authors give a 3-minute lightning talk and a poster
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: with ICRA 2025
+  start: 2025-05-23
+  end: 2025-05-23
+  location: Atlanta, USA (with ICRA 2025)
+  url: https://sites.google.com/view/roboarch-icra25
+  deadlines:
+  - kind: submission
+    date: 2025-04-08
+    time: "23:59"
+    tz: AoE
+    label: Extended abstracts
+  - kind: notification
+    date: 2025-04-15
+- year: 2026
+  label: with ICRA 2026
+  start: 2026-06-05
+  end: 2026-06-05
+  location: Vienna, Austria (with ICRA 2026)
+  url: https://sites.google.com/view/roboarch-icra26
+  deadlines:
+  - kind: submission
+    date: 2026-04-18
+    time: "23:59"
+    tz: AoE
+    label: Extended abstracts
+  - kind: notification
+    date: 2026-04-24
+- year: 2027
+  label: with ICRA 2027, one day on May 24 or May 28
+  start: 2027-05-24
+  end: 2027-05-28
+  location: Seoul, South Korea (Coex, with ICRA 2027)
+  url: https://sites.google.com/view/roboarch-icra27
+  status: tentative
+  deadlines:
+  - kind: submission
+    date: 2027-04-01
+    time: "23:59"
+    tz: AoE
+    label: Extended abstracts
+  - kind: notification
+    date: 2027-04-15
+sources:
+- https://sites.google.com/view/roboarch-icra27
+- https://sites.google.com/view/roboarch-icra27/call-for-abstracts
+- https://sites.google.com/view/roboarch-icra26
+- https://sites.google.com/view/roboarch-icra26/call-for-abstracts
+- https://sites.google.com/view/roboarch-icra25
+- https://sites.google.com/view/roboarch-icra25/call-for-abstracts
+- https://portal.core.edu.au/conf-ranks/?search=RoboARCH&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2027 workshop is one day, either May 24 or May 28

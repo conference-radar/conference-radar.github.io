@@ -1,0 +1,67 @@
+id: ppam-physics
+name: HPC Physical Science (PPAM)
+full_name: Minisymposium of HPC Applications in Physical Science
+type: workshop
+tier: minor
+areas: [systems, general]
+region: europe
+language: english
+frequency: biennial
+organizer: Grzegorz Kamieniarz and Michal Antkowiak (Adam Mickiewicz University in Poznan), held with PPAM
+organizer_country: [europe]
+proceedings: Springer LNCS (PPAM proceedings)
+archival: true
+typical:
+  deadline_months: [5]
+  conference_months: [8, 9]
+links:
+  website: https://ppam.edu.pl/docs/workshops/physicalscience.pdf
+notes:
+- Minisymposium on high-performance computing for physics and materials science, held with the biennial PPAM conference
+- 7th edition at PPAM 2026 in Poznan, 6th at PPAM 2024 in Ostrava
+- Topics include scalability of simulation tools, ab initio and many-body methods, magnetic and soft matter systems, and AI in modeling and simulation
+- Takes abstracts (500 to 800 words) and full papers in LNCS format through the PPAM submission system, all peer reviewed
+- Only papers presented at PPAM appear in the proceedings
+- Not listed in ICORE2026 (PPAM itself is National Poland)
+editions:
+- year: 2024
+  label: 6th edition
+  start: 2024-09-10
+  end: 2024-09-10
+  location: Ostrava, Czech Republic (with PPAM 2024)
+  url: https://ppam.edu.pl/prev/ppam2024/workshops
+  deadlines:
+  - kind: submission
+    date: 2024-05-17
+    label: PPAM papers (extended from 2024-04-30)
+  - kind: notification
+    date: 2024-06-21
+    label: Moved from 2024-06-07
+- year: 2026
+  label: 7th edition
+  start: 2026-08-31
+  end: 2026-08-31
+  location: Poznan, Poland (with PPAM 2026)
+  url: https://ppam.edu.pl/docs/workshops/physicalscience.pdf
+  deadlines:
+  - kind: submission
+    date: 2026-05-11
+    label: Extended from 2026-04-24
+  - kind: notification
+    date: 2026-06-15
+    label: Moved from 2026-05-31
+  - kind: camera_ready
+    date: 2026-10-16
+    label: Moved by PPAM from 2026-11-02 (the minisymposium leaflet still lists 2026-11-02)
+sources:
+- https://ppam.edu.pl/docs/workshops/physicalscience.pdf
+- https://ppam.edu.pl/workshops
+- https://ppam.edu.pl/program
+- https://ppam.edu.pl/dates
+- https://ppam.edu.pl/prev/ppam2024/workshops
+- https://ppam.edu.pl/prev/ppam2024/program
+- https://ppam.edu.pl/prev/ppam2024/dates
+unverified:
+- The session days come from the PPAM programs; the leaflet only gives the PPAM 2026 dates (August 30 to September 2)
+- 2028 edition not yet announced
+last_verified: 2027-01-01

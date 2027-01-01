@@ -1,0 +1,59 @@
+id: icemt
+name: ICEMT
+full_name: International Conference on Education and Multimedia Technology
+type: conference
+tier: minor
+areas: [general, ai]
+region: asia-pacific
+language: english
+frequency: annual
+organizer: City University of Macau (2026 host)
+organizer_country: [china]
+proceedings: ACM DL
+archival: true
+indexing: [EI, Scopus]
+fee: 580 USD early, 530 USD early student (2027)
+typical:
+  deadline_months: [3]
+  conference_months: [6, 7, 8, 9]
+links:
+  website: https://www.icemt.org/
+notes:
+- Educational technology, multimedia, human-computer interaction and AI in education; the 2027 edition is the 11th
+- Proceedings of the 2017 to 2025 editions are in the ACM Digital Library, with EI Compendex and Scopus indexing
+- 'Often in Japan: Tokyo 2023 and 2024, Osaka 2025, Yamagata 2027; the 2026 edition was in Macao'
+- Full papers need at least 5 pages; abstract-only presentation is also possible
+- Not listed in the CORE ICORE2026 portal
+editions:
+- year: 2026
+  start: 2026-09-26
+  end: 2026-09-28
+  location: Sofitel Macau at Ponte 16, Macao, China
+  url: https://www.icemt.org/icemt2026.html
+  status: confirmed
+  deadlines: []
+- year: 2027
+  start: 2027-09-10
+  end: 2027-09-12
+  location: Yamagata, Japan
+  url: https://www.icemt.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-03-25
+  - kind: notification
+    date: 2027-04-25
+  - kind: other
+    date: 2027-05-10
+    label: Registration
+sources:
+- https://www.icemt.org/
+- https://www.icemt.org/pub.html
+- https://www.icemt.org/icemt2026.html
+- https://www.icemt.org/icemt2025.html
+- https://www.icemt.org/registration.html
+- https://www.icemt.org/sub.html
+unverified:
+- The 2027 pages promise conference proceedings but do not name ACM as the 2027 publisher
+- No ACM Digital Library link for the 2026 proceedings yet
+last_verified: 2027-01-01

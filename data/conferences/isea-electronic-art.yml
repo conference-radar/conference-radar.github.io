@@ -1,0 +1,81 @@
+id: isea-electronic-art
+name: ISEA (Electronic Art)
+full_name: International Symposium on Electronic/Emerging Art
+type: conference
+tier: minor
+areas: [general]
+region: worldwide
+language: english
+frequency: annual
+organizer: ISEA International with a local host each year
+organizer_country: [international]
+proceedings: ISEA symposium proceedings (free PDF published by the host, no commercial publisher)
+archival: true
+typical:
+  deadline_months: [11, 12]
+  conference_months: [5, 6]
+links:
+  website: https://www.isea-international.org/
+notes:
+- Annual symposium on art, science and technology, coordinated by the non-profit ISEA International; the first symposium took place in 1988
+- Academic tracks for full papers (5 to 8 pages), short papers (2 to 4 pages), panels, posters and demos, next to exhibitions and performances
+- Papers get double-blind review by at least two reviewers; full and short papers are published in the symposium proceedings
+- Host city changes every year (Paris 2023, Brisbane 2024, Seoul 2025, Dubai 2026)
+- ISEA2026 was moved from April to November 2026; its academic programme was fully online while the art programme was held in Dubai
+- Not the same as the ISEA International Conference on Security and Privacy (ISEA-ISAP) or the International Symposium on Equatorial Aeronomy
+editions:
+- year: 2025
+  label: 30th ISEA
+  start: 2025-05-23
+  end: 2025-05-29
+  location: Seoul, South Korea
+  url: https://isea2025.isea-international.org/
+  deadlines:
+  - kind: submission
+    date: 2024-10-15
+    label: Performances, exhibitions and screenings
+  - kind: submission
+    date: 2024-11-30
+    label: Papers, panels, posters, workshops and artist talks
+  - kind: notification
+    date: 2025-01-15
+    label: Papers, panels, posters, workshops and artist talks
+  - kind: camera_ready
+    date: 2025-02-28
+- year: 2026
+  label: 31st ISEA
+  start: 2026-11-06
+  end: 2026-11-15
+  location: Dubai, United Arab Emirates (academic programme online)
+  url: https://isea-2026.isea-international.org/
+  deadlines:
+  - kind: submission
+    date: 2025-12-20
+    time: "23:59"
+    tz: UTC+4
+    label: Papers, panels, posters, workshops and artworks
+  - kind: submission
+    date: 2026-01-05
+    time: "23:59"
+    tz: UTC+4
+    label: Summit on New Media Art Archiving (special track)
+  - kind: submission
+    date: 2026-02-02
+    time: "23:59"
+    tz: UTC+4
+    label: Ecological Futures Lab (special track)
+sources:
+- https://isea-2026.isea-international.org/
+- https://isea-2026.isea-international.org/call-for-proposals/
+- https://isea-2026.isea-international.org/symposium-format/
+- https://isea-2026.isea-international.org/faqs/
+- https://isea2025.isea-international.org/
+- https://isea2025.isea-international.org/submission/important-date/
+- https://isea2025.isea-international.org/announcement/isea2025-proceeding-book/
+- https://www.isea-international.org/
+- https://www.isea-international.org/symposia/1988-2024/
+- https://portal.core.edu.au/conf-ranks/?search=ISEA&by=all&source=ICORE2026
+unverified:
+- ISEA2027 is not announced on the ISEA International site (checked 2027-01-01)
+- Whether the ISEA2026 proceedings are already online
+last_verified: 2027-01-01

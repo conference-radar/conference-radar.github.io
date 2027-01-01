@@ -1,0 +1,79 @@
+id: rfi
+name: RFI
+full_name: Radio Frequency Interference (RFI) Conference Series
+type: conference
+tier: minor
+areas: [communications]
+region: worldwide
+language: english
+frequency: irregular
+organizer: RFI conference committee (researchers from NASA, ESA, SKAO, ASTRON, CSIRO, Caltech and others; contact address at URSI)
+organizer_country: [international]
+proceedings: Proceedings of Science (SISSA), for RFI 2024; not announced for 2027
+archival: true
+typical:
+  deadline_months: [7, 12]
+  conference_months: [5, 10]
+links:
+  website: https://rfi-conference.org/
+notes:
+- Conference on detecting and mitigating radio interference, spectrum sharing and spectrum management for radio astronomy, Earth remote sensing and meteorology
+- Started in Bonn in 2001; later editions in 2004, 2010, 2016, 2019, 2022 (online), 2024 and 2025 (online), so there is no fixed interval
+- RFI 2025 was a short online workshop with invited talks that bridged to the next in-person edition
+- Submit an abstract of 400 to 600 words on 1 to 2 pages, peer reviewed by the scientific organizing committee
+- RFI 2024 papers of up to 5 pages were peer reviewed and published in Proceedings of Science in May 2025
+- For 2027 the option to submit a full paper after the conference is still under discussion
+- Topics include machine learning for interference, GNSS jamming and spoofing, dynamic spectrum sharing and radio quiet zones
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  start: 2024-10-14
+  end: 2024-10-18
+  location: Bariloche, Argentina
+  url: https://rfi-conference.org/RFI2024/index.html
+  deadlines:
+  - kind: abstract
+    date: 2024-07-14
+    time: "23:59"
+    tz: UTC
+    label: Abstracts (extended)
+  - kind: notification
+    date: 2024-08-04
+- year: 2025
+  label: Online workshop with invited talks
+  start: 2025-10-21
+  end: 2025-10-22
+  location: Online
+  url: https://rfi-conference.org/RFI2025/rfi2025.html
+- year: 2027
+  start: 2027-05-10
+  end: 2027-05-14
+  location: Noordwijk, Netherlands (ESA/ESTEC)
+  url: https://rfi-conference.org/RFI2027/index.html
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-12-06
+    label: Abstracts (extended from 2026-11-30)
+  - kind: notification
+    date: 2027-01-22
+  - kind: other
+    date: 2027-03-30
+    label: Registration deadline
+sources:
+- https://rfi-conference.org/
+- https://rfi-conference.org/RFI2027/index.html
+- https://rfi-conference.org/RFI2027/dates.html
+- https://rfi-conference.org/RFI2027/cfp.html
+- https://rfi-conference.org/RFI2027/guidelines.html
+- https://rfi-conference.org/RFI2027/committee.html
+- https://rfi-conference.org/RFI2025/rfi2025.html
+- https://rfi-conference.org/RFI2024/index.html
+- https://rfi-conference.org/RFI2024/dates.html
+- https://rfi-conference.org/RFI2024/guidelines.html
+- https://rfi-conference.org/RFI2024/proceedings.html
+- https://pos.sissa.it/cgi-bin/reader/conf.cgi?confid=471
+- https://portal.core.edu.au/conf-ranks/?search=RFI&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Proceedings and registration pages of RFI 2027 are still empty

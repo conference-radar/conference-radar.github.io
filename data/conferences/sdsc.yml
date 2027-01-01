@@ -1,0 +1,49 @@
+id: sdsc
+name: SDSC
+full_name: Southwest Data Science Conference
+type: conference
+tier: minor
+areas: [data, ai]
+region: north-america
+language: english
+frequency: annual
+organizer: Baylor University
+organizer_country: [usa]
+proceedings: Springer CCIS, post-proceedings
+archival: true
+typical:
+  deadline_months: [3]
+  conference_months: [3]
+links:
+  website: https://sdsc.research.baylor.edu/
+notes:
+- Small regional data science conference at Baylor University in Waco, Texas; 2025 was the fourth edition
+- Tracks include applied AI, business and social, biomedical, cyber and environmental data science, and data science education
+- Full papers of 12 to 15 pages in Springer LNCS format, or abstracts and posters for ongoing work (2025)
+- Revised selected papers of the 2023, 2024 and 2025 editions are in Springer CCIS (Communications in Computer and Information Science)
+- The paper deadline is only about three weeks before the conference
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 4th edition
+  start: 2025-03-21
+  end: 2025-03-22
+  location: Baylor University, Waco, Texas, USA
+  url: https://sdsc.research.baylor.edu/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-03-01
+    label: Papers
+  - kind: submission
+    date: 2025-03-15
+    label: Abstracts and posters
+sources:
+- https://sdsc.research.baylor.edu/
+- https://api.crossref.org/works/10.1007/978-3-031-99879-9
+- https://api.crossref.org/works/10.1007/978-3-031-67871-4
+- https://api.crossref.org/works/10.1007/978-3-031-61816-1
+- https://portal.core.edu.au/conf-ranks/?search=SDSC&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- No 2026 or 2027 edition was found; the official site still shows 2025

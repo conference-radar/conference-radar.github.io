@@ -1,0 +1,46 @@
+id: sparse-pldi
+name: Sparse
+full_name: Sparse Workshop on Compiler Techniques, Programming Abstractions and Hardware for Sparse Computing (formerly CTSTA)
+type: workshop
+tier: minor
+areas: [systems, software]
+region: worldwide
+language: english
+frequency: irregular
+paused: Not among the PLDI 2026 workshops, and not listed on the PLDI 2027 site so far (checked 2027-01-01)
+organizer: Organizers from MIT, Stanford University, University of Washington and University of Edinburgh; co-located with ACM SIGPLAN PLDI
+organizer_country: [usa, europe]
+proceedings: None
+archival: false
+typical:
+  deadline_months: [4]
+  conference_months: [6]
+links:
+  website: https://conf.researchr.org/series/sparse
+notes:
+- One-day workshop on compilers, programming abstractions and hardware for sparse tensor algebra, relational algebra and graph processing
+- Called CTSTA (Compiler Techniques for Sparse Tensor Algebra) until 2023
+- Invited talks, panels and a small number of submitted talks
+- Submissions are short descriptions of 100 to 200 words; already published ideas are welcome
+- The call for talks states that there are no proceedings
+- Not listed in CORE ICORE2026
+editions:
+- year: 2025
+  label: with PLDI 2025
+  start: 2025-06-16
+  end: 2025-06-16
+  location: Seoul, South Korea
+  url: https://pldi25.sigplan.org/home/sparse-2025
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-04-17
+    tz: AoE
+    label: Talk and poster proposals
+sources:
+- https://pldi25.sigplan.org/home/sparse-2025
+- https://conf.researchr.org/series/sparse
+- https://pldi26.sigplan.org/
+- https://pldi27.sigplan.org/
+- https://portal.core.edu.au/conf-ranks/?search=Sparse&by=all&source=ICORE2026
+last_verified: 2027-01-01

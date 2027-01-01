@@ -1,0 +1,53 @@
+id: wpietf
+name: WPIETF
+full_name: Workshop Pré-IETF (Pre-IETF Workshop)
+type: workshop
+tier: minor
+areas: [networking, security]
+region: latin-america
+language: mixed
+frequency: irregular
+organizer: Created by the IETF-LAC group; proceedings published by the Brazilian Computer Society (SBC)
+organizer_country: [other]
+proceedings: SBC OpenLib (SOL)
+archival: true
+typical:
+  deadline_months: [11]
+  conference_months: [12]
+links:
+  website: https://sol.sbc.org.br/index.php/wpietf
+notes:
+- Brazilian workshop created in 2014 to increase Latin American participation in the IETF
+- Covers Internet applications, routing, security, transport, operations and measurement, with papers, talks and short courses
+- The 2025 edition was part of the 15th Brazilian Internet Infrastructure Week (Semana da Infraestrutura da Internet no Brasil) in Sao Paulo
+- Described as annual, but the proceedings site has no volume between 2021 (8th edition) and 2025 (10th edition)
+- Single-blind peer review; papers have DOIs in SBC OpenLib
+- Site in Portuguese; papers may be in English
+- Not listed in ICORE2026
+acceptance_rate: 80% (2025, 4/5)
+editions:
+- year: 2025
+  label: 10th edition
+  start: 2025-12-19
+  end: 2025-12-19
+  location: São Paulo, Brazil
+  url: https://sol.sbc.org.br/index.php/wpietf/issue/view/1637
+  deadlines:
+  - kind: submission
+    date: 2025-11-03
+    label: Submission date given in the proceedings
+  - kind: notification
+    date: 2025-11-28
+  - kind: camera_ready
+    date: 2025-12-08
+sources:
+- https://sol.sbc.org.br/index.php/wpietf
+- https://sol.sbc.org.br/index.php/wpietf/about
+- https://sol.sbc.org.br/index.php/wpietf/issue/archive
+- https://sol.sbc.org.br/index.php/wpietf/issue/view/1637
+- https://sol.sbc.org.br/index.php/wpietf/article/view/40329
+- https://portal.core.edu.au/conf-ranks/?search=IETF&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2025 call for papers was not found; the 2025 dates are those printed in the proceedings
+- No page for a 2026 edition was found

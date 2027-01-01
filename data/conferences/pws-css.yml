@@ -1,0 +1,79 @@
+id: pws-css
+name: PWS (CSS)
+full_name: Privacy Workshop
+name_local: プライバシーワークショップ
+type: workshop
+tier: domestic
+areas: [security, data]
+region: japan
+language: japanese
+frequency: annual
+organizer: PWS committee set up by IPSJ CSEC (Special Interest Group on Computer Security), co-organized by IPSJ SPT
+organizer_country: [japan]
+proceedings: IPSJ Digital Library (as part of the CSS proceedings); not peer-reviewed
+archival: false
+fee: Same as CSS, 15,400 JPY student member, 18,700 JPY student non-member, 39,600 JPY general (2026, early rate until 2026-09-11)
+typical:
+  deadline_months: [8]
+  conference_months: [10]
+links:
+  website: https://www.iwsec.org/pws/
+notes:
+- Held every year since 2015 with CSS (Computer Security Symposium), with its own program committee; 2026 was the 12th edition
+- Registration and paper submission are shared with CSS; choose the PWS track when submitting
+- Topics include anonymization, synthetic data, statistical disclosure control, differential privacy, secure computation, federated learning and privacy policy
+- PWS Cup, a team contest on privacy protection techniques (synthetic health data in 2026), runs with the workshop
+- The PWS paper awards were merged into the CSS paper awards in 2024
+- Supported by the Personal Information Protection Commission of Japan
+editions:
+- year: 2025
+  label: 11th PWS
+  start: 2025-10-27
+  end: 2025-10-31
+  location: Okayama, Japan (with CSS 2025)
+  url: https://www.iwsec.org/pws/2025/
+  deadlines:
+  - kind: abstract
+    date: 2025-08-01
+    time: "23:59"
+    tz: JST
+    label: Presentation application with abstract (via CSS)
+  - kind: submission
+    date: 2025-08-22
+    time: "17:00"
+    tz: JST
+    label: Final manuscript (camera-ready, no review)
+- year: 2026
+  label: 12th PWS
+  start: 2026-10-19
+  end: 2026-10-23
+  location: Hamamatsu, Japan (with CSS 2026)
+  url: https://www.iwsec.org/pws/2026/
+  deadlines:
+  - kind: abstract
+    date: 2026-08-03
+    time: "23:59"
+    tz: JST
+    label: Presentation application with abstract (via CSS)
+  - kind: submission
+    date: 2026-08-21
+    time: "17:00"
+    tz: JST
+    label: Final manuscript (camera-ready, no review)
+sources:
+- https://www.iwsec.org/pws/
+- https://www.iwsec.org/pws/2026/
+- https://www.iwsec.org/pws/2025/
+- https://www.iwsec.org/pws/2026/cup26.html
+- https://www.iwsec.org/css/2026/
+- https://www.iwsec.org/css/2026/cfp.html
+- https://www.iwsec.org/css/2026/fee.html
+- https://www.iwsec.org/css/2026/program.html
+- https://www.iwsec.org/css/2026/submission.html
+- https://www.iwsec.org/css/2025/cfp.html
+- https://www.iwsec.org/css/2025/
+- https://www.iwsec.org/css/2024/award.html
+last_verified: 2027-01-01
+unverified:
+- Dates are those of the whole CSS week, as on the PWS pages
+- CSS 2027 and PWS 2027 not announced when checked

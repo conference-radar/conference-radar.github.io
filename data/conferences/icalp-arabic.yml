@@ -1,0 +1,62 @@
+id: icalp-arabic
+name: ICALP (Arabic Language Processing)
+full_name: International Conference on Arabic Language Processing
+type: conference
+tier: minor
+areas: [nlp, ai]
+region: africa
+language: english
+frequency: biennial
+organizer: Arabic Language Engineering Society in Morocco (ALESM) with a host university; Faculty of Science and Technology of Errachidia, Moulay Ismail University in 2026
+organizer_country: [other]
+proceedings: Springer CCIS
+archival: true
+indexing: [Scopus, DBLP, EI Compendex]
+fee: 200 EUR student, 300 EUR faculty; 1500 and 2000 MAD for Moroccan participants (2026, until 2026-10-07)
+typical:
+  deadline_months: [8]
+  conference_months: [11]
+links:
+  website: https://alesm.ma/icalp2026/
+notes:
+- Conference on Arabic natural language processing, including speech, dialects, OCR and large language models; work on other Semitic languages is also welcome
+- Not the theory conference ICALP (International Colloquium on Automata, Languages and Programming)
+- Meant to be held every two years; called JETALA in 2006 and CITALA from 2007 to 2014
+- Usually in Morocco; the 2019 edition was in Nancy, France
+- The edition named ICALP 2023 took place in April 2024
+- Hybrid format; each paper is reviewed by at least three program committee members (2026)
+editions:
+- year: 2024
+  start: 2024-04-19
+  end: 2024-04-20
+  location: Rabat, Morocco (hybrid)
+  url: https://alesm.ma/icalp2023/
+  deadlines:
+  - kind: submission
+    date: 2024-02-18
+    label: Papers (extended from 2024-02-04)
+  - kind: notification
+    date: 2024-03-22
+  - kind: camera_ready
+    date: 2024-04-05
+- year: 2026
+  start: 2026-11-26
+  end: 2026-11-27
+  location: Errachidia, Morocco (hybrid)
+  url: https://alesm.ma/icalp2026/
+  deadlines:
+  - kind: submission
+    date: 2026-08-25
+    label: Papers (extended from 2026-08-02)
+  - kind: notification
+    date: 2026-09-17
+  - kind: camera_ready
+    date: 2026-09-30
+  - kind: other
+    date: 2026-10-07
+    label: Author registration
+sources:
+- https://alesm.ma/icalp2026/
+- https://alesm.ma/icalp2023/
+- https://alesm.ma/
+last_verified: 2027-01-01

@@ -1,0 +1,60 @@
+id: icdmir
+name: ICDMIR
+full_name: International Conference on Data Management and Information Retrieval
+type: conference
+tier: minor
+areas: [data, ai, nlp]
+region: europe
+language: english
+frequency: irregular
+organizer: Jan Wyzykowski University (UJW), Poland, with Sinop University, Turkey
+organizer_country: [europe, other]
+proceedings: Springer STEAM-H series (2025); publisher for 2027 not confirmed
+archival: true
+indexing: [Scopus]
+typical:
+  deadline_months: [12, 1]
+  conference_months: [3]
+links:
+  website: https://ujw.pl/icdmir/
+notes:
+- Small conference on data management, information retrieval, machine learning, NLP and big data
+- The first edition was a one-day event in Polkowice, Poland, on 2025-11-07
+- The 2025 papers are in the Springer volume Frontiers in Data Engineering and Retrieval Systems (STEAM-H series)
+- Accepted papers must be registered and presented to be published
+- Not listed in the CORE ICORE2026 portal
+editions:
+- year: 2025
+  label: 1st
+  start: 2025-11-07
+  end: 2025-11-07
+  location: Polkowice, Poland
+  url: https://ujw.pl/icdmir/
+- year: 2027
+  label: 2nd
+  start: 2027-03-22
+  end: 2027-03-23
+  location: Sinop University, Sinop, Turkey
+  url: https://ujw.pl/icdmir/
+  deadlines:
+  - kind: other
+    date: 2026-08-15
+    label: Application for participation
+  - kind: submission
+    date: 2026-12-15
+    label: First paper submission
+  - kind: submission
+    date: 2027-01-15
+    label: Second paper submission
+  - kind: other
+    date: 2027-03-10
+    label: Agenda published
+sources:
+- https://ujw.pl/icdmir/
+- https://ujw.pl/en/research/conferences/
+- https://api.crossref.org/works/10.1007/978-3-032-26527-2_3
+- "https://portal.core.edu.au/conf-ranks/?search=ICDMIR&by=all&source=ICORE2026"
+last_verified: 2027-01-01
+unverified:
+- The 2027 page marks the proceedings as "Under Approval" and names no publisher for that edition
+- The 2027 page gives Sinop University as the venue but still shows a Polkowice address under "Conference Location"

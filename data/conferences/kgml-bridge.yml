@@ -1,0 +1,64 @@
+id: kgml-bridge
+name: KGML-Bridge (AAAI)
+full_name: "AAAI Bridge on Knowledge-guided Machine Learning: Bridging Scientific Knowledge and AI"
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Organizers from Virginia Tech (chair), Stevens Institute of Technology, Wageningen University, Universitat de Valencia and Oak Ridge National Laboratory; part of the AAAI Bridge Program
+organizer_country: [usa, europe]
+proceedings: None (the call names no proceedings and accepts posters on work under review or accepted elsewhere)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [1, 2]
+links:
+  website: https://sites.google.com/view/kgml-bridge-aaai-27
+notes:
+- Two-day bridge program event at the AAAI conference on combining scientific knowledge with machine learning, such as physics-informed training and foundation models for science
+- Invited talks, tutorials, lightning talks, posters, panel discussions and networking
+- Short submissions up to 2 pages and full papers up to 6 pages, without references, in AAAI format
+- "Five tracks in 2027: lecture tutorials, hands-on tutorials, early career lightning talks, posters and regular papers"
+- Double-blind submission on EasyChair in 2027; the AAAI-26 page described a light review by the organizers
+- Acceptance decisions are sent on a rolling basis
+- Held with AAAI in Philadelphia (2025), Singapore (2026) and Montreal (2027, 4th edition)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-01-20
+  end: 2026-01-21
+  location: Singapore (with AAAI-26)
+  url: https://sites.google.com/stevens.edu/kgml-bridge-aaai-26
+  status: confirmed
+- year: 2027
+  label: 4th edition
+  start: 2027-02-16
+  end: 2027-02-17
+  location: Montreal, Canada (with AAAI-27)
+  url: https://sites.google.com/view/kgml-bridge-aaai-27
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-02
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-01-09
+    time: "23:59"
+    tz: AoE
+    label: Latest date (decisions on a rolling basis)
+sources:
+- https://sites.google.com/view/kgml-bridge-aaai-27
+- https://aaai.org/conference/aaai/aaai-27/bridge-program-list/
+- https://sites.google.com/stevens.edu/kgml-bridge-aaai-26
+- https://aaai.org/conference/aaai/aaai-26/bridge-program-list/
+- https://aaai.org/conference/aaai/aaai-25/bridge-program/
+- https://portal.core.edu.au/conf-ranks/?search=KGML&by=all&source=ICORE2026
+unverified:
+- The pages do not use the word non-archival; no proceedings are mentioned
+- Submission deadline of the 2026 edition not found
+last_verified: 2027-01-01

@@ -1,0 +1,66 @@
+id: lmid
+name: LMID
+full_name: International Workshop on Learning with Longitudinal Medical Images and Data
+type: workshop
+tier: minor
+areas: [ai, vision]
+region: worldwide
+language: english
+frequency: irregular
+paused: Not among the MICCAI 2026 workshops (checked 2027-01-01)
+organizer: LMID workshop organizers, mainly from the US National Institutes of Health; held with MICCAI
+organizer_country: [usa, europe, korea]
+proceedings: Springer LNCS
+archival: true
+typical:
+  deadline_months: [6, 7]
+  conference_months: [9, 10]
+links:
+  website: https://ldtm-miccai.github.io/lmid2025/
+notes:
+- MICCAI workshop on tracking and modelling disease progression with longitudinal imaging and multimodal data
+- Called LDTM (Longitudinal Disease Tracking and Modelling with Medical Images and Data) at MICCAI 2024; the 2025 site also lists a MICCAI 2023 workshop as a past edition
+- Full papers of up to 10 pages plus references in LNCS format, anonymized for review
+- Short papers of up to 3 pages on work already accepted at the MICCAI main conference can also be presented
+- Full papers are presented orally
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2025
+  start: 2025-09-27
+  end: 2025-09-27
+  location: Daejeon, Korea (with MICCAI 2025)
+  url: https://ldtm-miccai.github.io/lmid2025/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-07-02
+    time: "23:59"
+    tz: AoE
+    label: Full papers (extended from 2025-06-25)
+  - kind: notification
+    date: 2025-07-16
+    time: "23:59"
+    tz: AoE
+    label: Full papers
+  - kind: camera_ready
+    date: 2025-07-30
+    time: "23:59"
+    tz: AoE
+  - kind: submission
+    date: 2025-08-01
+    time: "23:59"
+    tz: AoE
+    label: Short papers or abstracts (extended from 2025-07-01)
+  - kind: notification
+    date: 2025-08-20
+    time: "23:59"
+    tz: AoE
+    label: Abstracts
+sources:
+- https://ldtm-miccai.github.io/lmid2025/
+- https://ldtm-miccai.github.io/
+- https://conferences.miccai.org/2025/en/workshops.asp
+- https://conferences.miccai.org/2026/en/workshops.asp
+- https://doi.org/10.1007/978-3-032-16128-4
+- https://portal.core.edu.au/conf-ranks/?search=LMID&by=all&source=ICORE2026
+last_verified: 2027-01-01

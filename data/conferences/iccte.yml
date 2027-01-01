@@ -1,0 +1,56 @@
+id: iccte
+name: ICCTE
+full_name: International Conference on Computational Technologies and Electronics
+type: conference
+tier: minor
+areas: [ai, data, communications, general]
+region: south-asia
+language: english
+frequency: biennial
+organizer: Department of Computer Science and Technology, University of North Bengal
+organizer_country: [india]
+proceedings: Springer LNEE
+archival: true
+indexing: [Scopus]
+fee: 5500 INR Indian academics, 4500 INR Indian students, 200 USD foreign authors, 150 USD SAARC authors (2025, early rate)
+typical:
+  deadline_months: [7, 9]
+  conference_months: [11]
+links:
+  website: https://iccte.in/
+notes:
+- Three tracks on pattern recognition and AI, data communication and security, and applied electronics
+- The 2025 proceedings are in Springer Lecture Notes in Electrical Engineering; the 2023 proceedings are in Springer CCIS (2 volumes)
+- Technical sponsors include the IEEE CIS and IEEE EDS Kolkata chapters and the Computer Society of India
+- Double-blind review; the fee covers a paper of up to 15 pages
+- Hybrid format in 2025; the panel discussion was held in Darjeeling
+- Editions so far in November 2023 and November 2025
+- Not listed in the CORE ICORE2026 portal
+editions:
+- year: 2025
+  label: 2nd
+  start: 2025-11-20
+  end: 2025-11-22
+  location: University of North Bengal, Darjeeling District, West Bengal, India
+  url: https://iccte.in/
+  deadlines:
+  - kind: submission
+    date: 2025-10-30
+    label: Full papers (extended from 2025-07-01)
+  - kind: notification
+    date: 2025-10-31
+  - kind: camera_ready
+    date: 2025-10-31
+sources:
+- https://iccte.in/
+- https://iccte.in/Idates.html
+- https://iccte.in/registration.html
+- https://iccte.in/schedule.html
+- https://iccte.in/CFP.html
+- https://iccte.in/ICCTE2023/public_html/index.html
+- https://api.crossref.org/works/10.1007/978-3-032-25176-3
+- https://api.crossref.org/works/10.1007/978-3-031-81935-3
+- "https://portal.core.edu.au/conf-ranks/?search=ICCTE&by=all&source=ICORE2026"
+last_verified: 2027-01-01
+unverified:
+- Biennial rhythm is inferred from the 2023 and 2025 editions; no 2027 edition is announced yet

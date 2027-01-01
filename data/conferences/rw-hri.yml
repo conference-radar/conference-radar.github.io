@@ -1,0 +1,65 @@
+id: rw-hri
+name: RW-HRI
+full_name: Workshop on Real-World Physical and Social Human-Robot Interaction
+type: workshop
+tier: minor
+areas: [ai, systems]
+region: worldwide
+language: english
+frequency: annual
+organizer: TU Delft, Italian Institute of Technology, KTH, University of Illinois Chicago, Lancaster University and Temple University Japan (2026), held with IEEE-RAS Humanoids
+organizer_country: [international]
+proceedings: None (accepted papers posted on the workshop website)
+archival: false
+typical:
+  deadline_months: [9, 11]
+  conference_months: [10, 11, 12]
+links:
+  website: https://rwhri.github.io/Humanoids2026_workshop/
+notes:
+- Workshop of the IEEE-RAS International Conference on Humanoid Robots on physical and social interaction between people and humanoid robots
+- "Third edition in 2026 with the theme Long-Term Human-Humanoid Co-Adaptation; earlier editions in Nancy (2024) and Seoul (2025)"
+- Short papers of 2 to 4 pages without references, sent by email; single-blind review by the organizers
+- Work in progress, case studies, surveys and project proposals are welcome
+- Hybrid format with online participation; accepted authors give a 10-minute spotlight talk (2026)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 2nd edition
+  start: 2025-10-02
+  end: 2025-10-02
+  location: Seoul, South Korea (with IEEE-RAS Humanoids 2025)
+  url: https://rwhri.github.io/Humanoids2025_workshop/
+  deadlines:
+  - kind: submission
+    date: 2025-09-20
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2025-09-25
+  - kind: camera_ready
+    date: 2025-09-27
+    time: "23:59"
+    tz: AoE
+- year: 2026
+  label: 3rd edition
+  start: 2026-12-07
+  end: 2026-12-07
+  location: Santa Clara, California, USA (with IEEE-RAS Humanoids 2026)
+  url: https://rwhri.github.io/Humanoids2026_workshop/
+  deadlines:
+  - kind: submission
+    date: 2026-11-30
+    time: "23:59"
+    tz: AoE
+    label: Short papers (extended from 2026-11-16)
+sources:
+- https://rwhri.github.io/Humanoids2026_workshop/
+- https://rwhri.github.io/Humanoids2025_workshop/
+- https://rwhri.github.io/Humanoids2024_workshop/
+- https://2026.ieee-humanoids.org/workshops-tutorials/
+- https://portal.core.edu.au/conf-ranks/?search=RW-HRI&by=all&source=ICORE2026
+unverified:
+- The header of the 2026 workshop page says 6 December; its program and the conference workshop list both say 7 December
+- Next edition not yet announced
+last_verified: 2027-01-01

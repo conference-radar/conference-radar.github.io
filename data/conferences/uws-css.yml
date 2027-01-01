@@ -1,0 +1,75 @@
+id: uws-css
+name: UWS (CSS)
+full_name: Usable Security Workshop
+name_local: ユーザブルセキュリティワークショップ
+type: workshop
+tier: domestic
+areas: [security]
+region: japan
+language: japanese
+frequency: annual
+organizer: UWS organizing committee, with IPSJ CSS (Computer Security Symposium)
+organizer_country: [japan]
+proceedings: IPSJ Digital Library (as part of the CSS proceedings); not peer-reviewed
+archival: false
+fee: Same as CSS, 15,400 JPY student member, 18,700 JPY student non-member, 39,600 JPY general (2026, early rate until 2026-09-11)
+typical:
+  deadline_months: [8]
+  conference_months: [10]
+links:
+  website: https://www.iwsec.org/uws/2026/
+notes:
+- Held with CSS (Computer Security Symposium); the 2017 edition already had its own site and call
+- Covers usability and human factors of security and privacy, including user studies, surveys and the design of usable security systems
+- Grew out of the SOUPS paper reading meetings run by the IPSJ SPT group (Security Psychology and Trust) since 2011
+- Registration and paper submission are shared with CSS; choose the UWS track when submitting
+- Gives authors recommendations on research ethics and transparent reporting of user studies
+- The UWS paper awards were merged into the CSS paper awards after 2023
+- The program also has tutorials and invited talks, for example on generative AI for qualitative data analysis in 2026
+editions:
+- year: 2025
+  start: 2025-10-27
+  end: 2025-10-31
+  location: Okayama, Japan (with CSS 2025)
+  url: https://www.iwsec.org/uws/2025/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2025-08-01
+    time: "23:59"
+    tz: JST
+    label: Presentation application with abstract (via CSS)
+  - kind: submission
+    date: 2025-08-22
+    time: "17:00"
+    tz: JST
+    label: Final manuscript (camera-ready, no review)
+- year: 2026
+  start: 2026-10-19
+  end: 2026-10-23
+  location: Hamamatsu, Japan (with CSS 2026)
+  url: https://www.iwsec.org/uws/2026/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-08-03
+    time: "23:59"
+    tz: JST
+    label: Presentation application with abstract (via CSS)
+  - kind: submission
+    date: 2026-08-21
+    time: "17:00"
+    tz: JST
+    label: Final manuscript (camera-ready, no review)
+sources:
+- https://www.iwsec.org/uws/2026/
+- https://www.iwsec.org/uws/2026/cfp.html
+- https://www.iwsec.org/uws/2025/
+- https://www.iwsec.org/uws/2017/
+- https://www.iwsec.org/css/2026/cfp.html
+- https://www.iwsec.org/css/2026/submission.html
+- https://www.iwsec.org/css/2026/fee.html
+unverified:
+- Dates are those of the whole CSS week
+- CSS 2027 and UWS 2027 not announced when checked
+last_verified: 2027-01-01

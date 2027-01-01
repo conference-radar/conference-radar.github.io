@@ -1,0 +1,84 @@
+id: icad-axiomatic
+name: ICAD (Axiomatic Design)
+full_name: International Conference on Axiomatic Design
+type: conference
+tier: minor
+areas: [software, general]
+region: worldwide
+language: english
+frequency: annual
+organizer: Axiomatic Design community with a host university (Free University of Bozen-Bolzano in 2027)
+organizer_country: [international]
+proceedings: Springer Lecture Notes in Networks and Systems
+archival: true
+indexing: [Scopus, Web of Science]
+fee: "500 EUR early bird, 600 EUR regular, 200 EUR reduced (2027)"
+typical:
+  deadline_months: [1, 3]
+  conference_months: [6]
+links:
+  website: https://www.icad2027.org/
+notes:
+- Meeting of the Axiomatic Design community since 2000, on engineering design theory for products, processes, software and complex systems
+- "Not the International Conference on Auditory Display, which uses the same acronym"
+- The 2026 edition at MIT had the theme Principled AI and Design
+- Recent editions were in Eindhoven (2023), Cardiff (2025) and Cambridge, USA (2026); earlier ones were at times two years apart
+- Abstract first, then a full paper of 8 to 12 pages with double-blind review
+- Papers must be presented in person; the fee covers one paper and each extra one costs 150 EUR, up to three per author (2027)
+- The reduced fee is for PhD students in the doctoral workshop and for participants from countries on the OECD development aid list
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 17th edition
+  start: 2026-06-24
+  end: 2026-06-25
+  location: Samberg Conference Center, MIT, Cambridge, Massachusetts, USA
+  url: https://johntango.github.io/icad-design-hub/
+  deadlines:
+  - kind: abstract
+    date: 2026-03-21
+    label: Abstracts (extended)
+  - kind: submission
+    date: 2026-03-21
+    label: Full papers
+  - kind: notification
+    date: 2026-03-28
+- year: 2027
+  label: 18th edition
+  start: 2027-06-15
+  end: 2027-06-17
+  location: NOI Techpark, Brunico, Italy
+  url: https://www.icad2027.org/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-11-15
+    label: Abstracts (extended)
+  - kind: notification
+    date: 2026-11-30
+    label: Abstract acceptance
+  - kind: submission
+    date: 2027-01-10
+    label: Full papers
+  - kind: notification
+    date: 2027-02-01
+    label: Reviewer feedback
+  - kind: other
+    date: 2027-02-28
+    label: Revised papers
+  - kind: camera_ready
+    date: 2027-03-31
+sources:
+- https://www.icad2027.org/
+- https://www.icad2027.org/programme/important-dates
+- https://www.icad2027.org/home/submission
+- https://www.icad2027.org/home/registration
+- https://www.axiomaticdesign.org/
+- https://www.axiomaticdesign.org/icad2025-general
+- https://johntango.github.io/icad-design-hub/#/dates
+- https://johntango.github.io/icad-design-hub/#/call-for-papers
+- https://portal.core.edu.au/conf-ranks/?search=axiomatic&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Deadline time zone of the 2027 edition not stated
+- The camera-ready date of the 2026 edition differs between pages of its own site, so it is left out

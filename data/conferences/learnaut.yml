@@ -1,0 +1,51 @@
+id: learnaut
+name: LearnAut
+full_name: Workshop on Learning and Automata
+type: workshop
+tier: minor
+areas: [ai, general]
+region: worldwide
+language: english
+frequency: irregular
+organizer: LearnAut organizing committee (King's College London, Universidad ORT Uruguay, Open Universiteit and Royal Holloway in 2024)
+organizer_country: [europe, other]
+proceedings: None (papers on the workshop website)
+archival: false
+typical:
+  deadline_months: [4]
+  conference_months: [6, 7]
+links:
+  website: https://learnaut24.github.io/
+notes:
+- Workshop on grammatical inference and automata learning, linking machine learning with formal languages, logic and verification
+- Co-located with LICS, ICALP or FLoC; held in Reykjavik (2017), Oxford (2018), Vancouver (2019), Paris (2022) and Tallinn (2024)
+- Extended abstracts of at most 8 pages, preferably anonymized; recently published work, work under review and work in progress are accepted
+- Explicitly non-archival; accepted papers are only put on the workshop website
+- The 2024 edition could be joined online for free
+- Related to ICGI, the main conference on grammatical inference
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 5th edition
+  start: 2024-07-07
+  end: 2024-07-07
+  location: Tallinn, Estonia (with ICALP, LICS and FSCD 2024)
+  url: https://learnaut24.github.io/
+  deadlines:
+  - kind: submission
+    date: 2024-04-25
+    tz: AoE
+    label: Extended abstracts (extended by one week)
+  - kind: notification
+    date: 2024-05-13
+sources:
+- https://learnaut24.github.io/
+- https://learnaut24.github.io/calls.html
+- https://learnaut24.github.io/committees.html
+- https://learnaut22.github.io/
+- https://conferences.au.dk/icalp2025/workshops
+- https://program.floc26.org/
+- https://portal.core.edu.au/conf-ranks/?search=LearnAut&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- No edition after 2024 was found; LearnAut is not in the ICALP 2025 workshop list or the FLoC 2026 program (checked 2027-01-01)

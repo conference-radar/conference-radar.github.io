@@ -1,0 +1,73 @@
+id: kiie-conference
+name: KIIE Conference
+full_name: Korean Institute of Industrial Engineers Spring Joint and Fall Conferences
+name_local: 대한산업공학회 춘계공동·추계학술대회
+type: conference
+tier: domestic
+areas: [general, ai, data]
+region: korea
+language: korean
+frequency: multiple-per-year
+organizer: KIIE (Korean Institute of Industrial Engineers, 대한산업공학회); the spring conference is joint with KORMS and the Korea Society for Simulation
+organizer_country: [korea]
+proceedings: KIIE conference proceedings (online e-proceedings on the society website, login needed)
+archival: false
+fee: 120,000 KRW member, 100,000 KRW student member, 180,000 KRW non-member, 130,000 KRW non-member student (fall 2026, pre-registration without reception)
+typical:
+  deadline_months: [4, 10]
+  conference_months: [6, 12]
+links:
+  website: https://kiie.org/conference/conference01_1.asp?AC=0
+notes:
+- Domestic industrial engineering conferences, two a year; at the edge of the EECS scope
+- Topics include machine learning and AI, business analytics, information systems, HCI, digital twins and optimization
+- The spring conference is run jointly with the Korean Operations Research and Management Science Society (KORMS) and co-hosted by the Korea Society for Simulation; each member submits through their own society
+- Abstract first, then a full paper (PDF) or presentation slides (PPT); an abstract alone is not enough to present
+- Oral talks are meant for doctoral students and above; master's students need their advisor in the session or present a poster
+- The fall conference includes master's and doctoral thesis contests and an undergraduate project contest
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: Spring 2026 (joint conference)
+  start: 2026-06-04
+  end: 2026-06-05
+  location: Gyeongju, Korea (HICO)
+  url: https://kiie.org/Conference/ConferenceView.asp?AC=0&CODE=CC20260101&CpPage=273
+  deadlines:
+  - kind: abstract
+    date: 2026-04-19
+    label: Abstracts, until midnight (extended from 2026-04-15)
+  - kind: other
+    date: 2026-04-22
+    label: Special session and tutorial proposals
+  - kind: submission
+    date: 2026-05-05
+    label: Full papers or slides, until midnight (extended from 2026-04-30)
+- year: 2026
+  label: Fall 2026
+  start: 2026-12-03
+  end: 2026-12-04
+  location: Busan, Korea (BPEX)
+  url: https://kiie.org/Conference/ConferencePaper.asp?AC=0&CODE=CC20260701&CpPage=P
+  deadlines:
+  - kind: abstract
+    date: 2026-10-20
+    label: Abstracts, until midnight
+  - kind: submission
+    date: 2026-11-10
+    label: Full papers or slides, until midnight
+  - kind: other
+    date: 2026-11-10
+    label: Pre-registration, until midnight
+sources:
+- https://kiie.org/conference/conference01_1.asp?AC=0
+- https://kiie.org/Conference/ConferenceView.asp?AC=0&CODE=CC20260101&CpPage=273
+- https://kiie.org/Conference/ConferencePaper.asp?AC=0&CODE=CC20260701&CpPage=P
+- https://kiie.org/Conference/ConferenceRegistration.asp?AC=0&CODE=CC20260701&CpPage=R
+- https://kiie.org/journal/journal07_1.asp
+- https://kiie.org/journal/journal08_1.asp
+- https://portal.core.edu.au/conf-ranks/?search=KIIE&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The fall 2026 deadlines come from the first call for papers, which says they may change
+- 2027 dates (not announced)

@@ -1,0 +1,67 @@
+id: pact-computing-technologies
+name: PaCT
+full_name: International Conference on Parallel Computing Technologies
+type: conference
+tier: minor
+areas: [systems, software]
+region: worldwide
+language: english
+frequency: biennial
+organizer: Supercomputer Software Department, ICM&MG SB RAS (Novosibirsk, Russia), with partner universities
+organizer_country: [other]
+proceedings: Springer LNCS
+archival: true
+typical:
+  deadline_months: [5]
+  conference_months: [8, 9, 10]
+links:
+  website: https://ssd.sscc.ru/en/conference
+notes:
+- Held in odd years since 1991; the 2025 edition was the 18th
+- Held in Russia or Kazakhstan (Kaliningrad 2021, Astana 2023, Almaty 2025)
+- Proceedings in Springer LNCS since 1995 (volume 16185 for 2025)
+- Topics are parallel programming languages and tools, scheduling and load balancing, distributed algorithms, cellular automata and large-scale computing
+- Submit a full paper (up to 15 pages) or an extended abstract (5 to 7 pages); all are reviewed by the program committee
+- Different from PACT, Parallel Architectures and Compilation Techniques (file pact), which has the CORE and CCF ranks
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2023
+  label: 17th PaCT
+  start: 2023-08-21
+  end: 2023-08-25
+  location: Astana, Kazakhstan
+  url: https://ssd.sscc.ru/conference/pact2023/
+  deadlines:
+  - kind: submission
+    date: 2023-05-15
+  - kind: notification
+    date: 2023-06-05
+  - kind: camera_ready
+    date: 2023-06-15
+- year: 2025
+  label: 18th PaCT
+  start: 2025-10-06
+  end: 2025-10-10
+  location: Almaty, Kazakhstan
+  url: https://ssd.sscc.ru/conference/pact2025/
+  deadlines:
+  - kind: submission
+    date: 2025-05-12
+    label: Full papers or extended abstracts
+  - kind: notification
+    date: 2025-06-18
+  - kind: camera_ready
+    date: 2025-07-14
+sources:
+- https://ssd.sscc.ru/en/conference
+- https://ssd.sscc.ru/conference/pact2025/
+- https://ssd.sscc.ru/conference/pact2025/cfp
+- https://ssd.sscc.ru/conference/pact2025/proceedings
+- https://ssd.sscc.ru/conference/pact2023/
+- https://ssd.sscc.ru/conference/pact2023/cfp
+- https://portal.core.edu.au/conf-ranks/?search=PaCT&by=all&source=ICORE2026
+- https://csse.szu.edu.cn/staff/CCF/International_Recommended_Directory.pdf (copy of the CCF 2026 list)
+unverified:
+- PaCT 2027 not announced yet
+- 2025 fee was not published on the site
+last_verified: 2027-01-01

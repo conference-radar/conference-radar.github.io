@@ -1,0 +1,73 @@
+id: ticemed
+name: TICEMED
+full_name: Mediterranean Conference on Information and Communication Technologies in Education
+name_local: Colloque international TICEMED
+type: conference
+tier: minor
+areas: [general, ai]
+region: worldwide
+language: mixed
+frequency: irregular
+organizer: Association Internationale TICEMED with French laboratories (IMSIC, CREM, LIDILEM) and a local host university
+organizer_country: [europe]
+proceedings: Online proceedings with ISBN (2027); Springer CCIS (2024 edition)
+archival: true
+fee: 160 EUR regular / 75 EUR students (2027, until 1 April)
+typical:
+  conference_months: [6, 10]
+links:
+  website: https://www.ticemed.eu/
+notes:
+- French-speaking conference series on digital technologies in education, run by an association founded in 2003 in Toulon
+- Moves around the Mediterranean (Marrakech 2018, Athens, Cairo 2024, Nicosia 2027); held every few years
+- "TICEMED 14 proceedings in English: 15 full papers from 42 submissions"
+- Abstract first (2,500 characters, double-blind review), then a full paper of 15,000 characters for the online proceedings
+- Papers and talks in French or English; selected papers go to journals afterwards
+- The 2027 theme is literacies and co-agency with digital technologies and AI in education
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 14th edition
+  start: 2024-10-15
+  end: 2024-10-17
+  location: Cairo, Egypt
+  url: https://www.ticemed.eu/publications
+  deadlines:
+  - kind: abstract
+    date: 2024-03-11
+    label: Extended deadline
+- year: 2027
+  label: 15th edition
+  start: 2027-06-02
+  end: 2027-06-04
+  location: University of Cyprus, Nicosia, Cyprus
+  url: https://www.ticemed.eu/ticemed-15-chypre
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-11-16
+  - kind: notification
+    date: 2026-12-16
+    label: Abstracts
+  - kind: submission
+    date: 2027-03-15
+    label: Full papers (accepted abstracts)
+  - kind: notification
+    date: 2027-04-15
+    label: Feedback on full papers
+  - kind: other
+    date: 2027-05-18
+    label: Revised papers for the pre-conference proceedings
+  - kind: camera_ready
+    date: 2027-07-06
+sources:
+- https://www.ticemed.eu/ticemed-15-chypre
+- https://www.ticemed.eu/wp-content/uploads/2026/10/TICEMED15_Call_for_Papers_Cyprus-2027.pdf
+- https://www.ticemed.eu/publications
+- https://www.ticemed.eu/wp-content/uploads/2024/02/AAC-CFP-Ticemed14-Fr-En-v20240219.pdf
+- https://link.springer.com/book/10.1007/978-3-032-17557-1
+- https://www.ticemed.eu/association-ticemed
+- https://portal.core.edu.au/conf-ranks/?search=TICEMED&by=all&source=ICORE2026
+unverified:
+- The 2027 call names only online proceedings with an ISBN, no Springer volume
+last_verified: 2027-01-01

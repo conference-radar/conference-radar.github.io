@@ -1,0 +1,72 @@
+id: icnr
+name: ICNR
+full_name: International Conference on NeuroRehabilitation
+type: conference
+tier: minor
+areas: [ai, general]
+region: worldwide
+language: english
+frequency: biennial
+organizer: KAIST, Korea Rehabilitation Robotics Society (KORERO) and Technaid S.L. (2026)
+organizer_country: [international]
+proceedings: Springer (proceedings book, Converging Clinical and Engineering Research on Neurorehabilitation)
+archival: true
+fee: 590 USD students, 890 USD general (2026, regular)
+typical:
+  deadline_months: [3, 7]
+  conference_months: [9, 10, 11]
+links:
+  website: https://www.icneurorehab.org/
+notes:
+- Conference on neurorehabilitation technology between clinicians and engineers, including wearable robots, brain-computer interfaces, neural signal processing, VR/AR and clinical use of AI
+- "Past editions: Toledo 2012, Aalborg 2014, La Granja 2016, Pisa 2018, virtual 2020, La Granja 2024, Seoul 2026"
+- Papers are extended abstracts of 2 pages; accepted ones appear in a proceedings book
+- Late-breaking abstracts of 1 page are considered for posters only
+- The 2026 edition announced special collections in Wearable Technologies and the Journal of NeuroEngineering and Rehabilitation for its best contributions
+- The call for bids to host ICNR2028 is closed; the host is not announced yet
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 7th edition
+  start: 2026-09-29
+  end: 2026-10-02
+  location: Swiss Grand Hotel, Seoul, South Korea
+  url: https://2026.icneurorehab.org/
+  status: confirmed
+  deadlines:
+  - kind: other
+    date: 2025-10-30
+    label: Special session and workshop proposals
+  - kind: submission
+    date: 2026-03-22
+    label: 2-page abstracts (extended from 2026-03-01)
+  - kind: notification
+    date: 2026-05-01
+    label: Abstract decision (extended from 2026-04-24)
+  - kind: camera_ready
+    date: 2026-05-29
+    time: "23:59"
+    tz: CET
+  - kind: submission
+    date: 2026-08-24
+    time: "23:59"
+    tz: CEST
+    label: Late-breaking 1-page abstracts
+sources:
+- https://2026.icneurorehab.org/
+- https://2026.icneurorehab.org/deadlines/
+- https://2026.icneurorehab.org/past-editions/
+- https://2026.icneurorehab.org/abstract-submissions/
+- https://2026.icneurorehab.org/accepted-abstract-submissions/
+- https://2026.icneurorehab.org/special-sessions/
+- https://2026.icneurorehab.org/registration/
+- https://2026.icneurorehab.org/organizers/
+- https://2026.icneurorehab.org/venue/
+- https://2026.icneurorehab.org/topics/
+- https://2026.icneurorehab.org/call_icnr2028/
+- https://link.springer.com/conference/icnr
+- https://portal.core.edu.au/conf-ranks/?search=ICNR&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2026 proceedings book is not in the Springer listing yet; the camera-ready page says it goes to SpringerLink
+- Place and dates of ICNR2028

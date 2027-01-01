@@ -1,0 +1,70 @@
+id: multisa
+name: MulTiSA
+full_name: International Workshop on Multivariate Time Series Analytics
+type: workshop
+tier: minor
+areas: [data, ai]
+region: worldwide
+language: english
+frequency: irregular
+paused: Not in the ICDE 2026 or ICDE 2027 workshop lists (checked 2027-01-01)
+organizer: Workshop chairs (Universite Paris Cite and Eindhoven University of Technology), co-located with IEEE ICDE
+organizer_country: [international]
+proceedings: IEEE Xplore (ICDE workshop proceedings)
+archival: true
+typical:
+  deadline_months: [2]
+  conference_months: [5]
+links:
+  website: https://multisa2025.github.io/
+notes:
+- Workshop on managing and analysing multivariate time series (similarity search, indexing, forecasting, anomaly detection, foundation models)
+- Two editions so far, with ICDE 2024 in Utrecht and ICDE 2025 in Hong Kong
+- Regular papers up to 8 pages and short papers up to 4 pages, both without references, in IEEE format
+- The program also has keynotes and a panel, with speakers from industry
+- Not listed in ICORE2026 (the host conference ICDE is A*)
+editions:
+- year: 2024
+  label: 1st MulTiSA
+  start: 2024-05-13
+  end: 2024-05-13
+  location: Utrecht, Netherlands (with ICDE 2024)
+  url: https://icde2024.github.io/workshops.html
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2024-02-15
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2024-03-15
+  - kind: camera_ready
+    date: 2024-03-22
+- year: 2025
+  label: 2nd MulTiSA
+  start: 2025-05-19
+  end: 2025-05-19
+  location: Hong Kong (with ICDE 2025)
+  url: https://multisa2025.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-02-15
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2025-03-10
+  - kind: camera_ready
+    date: 2025-03-24
+    time: "23:59"
+    tz: AoE
+sources:
+- https://multisa2025.github.io/
+- https://multisa2024.org/
+- https://icde2024.github.io/workshops.html
+- https://icde2026.github.io/workshops.html
+- https://icde2027.github.io/workshops.html
+- https://portal.core.edu.au/conf-ranks/?search=MulTiSA&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2024 workshop site (multisa2024.org) now also carries unrelated promotional text, so its link was replaced by the ICDE 2024 workshop page

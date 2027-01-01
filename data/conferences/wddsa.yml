@@ -1,0 +1,46 @@
+id: wddsa
+name: WDDSA
+full_name: Workshop on Democratizing Domain-Specific Accelerators
+type: workshop
+tier: minor
+areas: [systems]
+region: north-america
+language: english
+frequency: irregular
+paused: "Not in the MICRO 2025 or MICRO 2026 workshop lists; no edition found since 2024 (checked 2027-01-01)"
+organizer: Organizers from UC Riverside, UC San Diego, Stanford University, NVIDIA Research and AMD
+organizer_country: [usa]
+proceedings: None (top research papers invited to IEEE Computer Architecture Letters)
+archival: false
+typical:
+  deadline_months: [9]
+  conference_months: [10, 11]
+links:
+  website: https://www.escalab.org/wddsa2024/
+notes:
+- Half-day workshop held with IEEE/ACM MICRO in 2022 (Chicago), 2023 (Toronto) and 2024 (Austin)
+- Topic is general-purpose use of domain-specific accelerators, including systems, programming, architecture support and performance or energy analysis
+- Research papers of 4 pages go through the IEEE Computer Architecture Letters submission site, and the best are invited to appear in that journal
+- Already published work with artifacts and industry projects can be presented with a 2-page summary
+editions:
+- year: 2024
+  label: 3rd
+  start: 2024-11-03
+  end: 2024-11-03
+  location: Austin, Texas, USA (with MICRO 2024)
+  url: https://www.escalab.org/wddsa2024/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2024-09-15
+  - kind: notification
+    date: 2024-09-30
+  - kind: camera_ready
+    date: 2024-10-28
+sources:
+- https://www.escalab.org/wddsa2024/
+- https://www.escalab.org/wddsa2023/
+- https://www.escalab.org/wddsa2022/
+- https://www.microarch.org/micro58/program/workshops.php
+- https://microarch.org/micro59/program/workshops-new.php
+last_verified: 2027-01-01

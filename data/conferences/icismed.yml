@@ -1,0 +1,75 @@
+id: icismed
+name: ICISMED
+full_name: International Conference in Information Systems and Medicine
+type: conference
+tier: minor
+areas: [general, data, ai]
+region: latin-america
+language: mixed
+frequency: annual
+organizer: Chairs from the Autonomous University of Chile and the Technical University of Porto
+organizer_country: [other, europe]
+proceedings: Springer LNNS
+archival: true
+indexing: [Scopus, EI]
+typical:
+  deadline_months: [1]
+  conference_months: [3, 4]
+links:
+  website: https://www.icismed.org/
+notes:
+- General chairs come from the Autonomous University of Chile and the Technical University of Porto
+- English papers (up to 10 pages) appear in Springer LNNS; Spanish and Portuguese papers go to partner journals
+- Held in Santiago de Chile (2025) and Temuco, Chile (2026), then at the Autonomous University of Paraguay in Asuncion (2027)
+- Topics include health information systems, medical image analysis, AI and IoT in healthcare, and interoperability
+- Includes a workshop on cybersecurity in the health sector (CiHS)
+- Double-blind review by at least two reviewers; hybrid event
+- Poster and company papers are presented but not published
+- Not found in ICORE2026
+editions:
+- year: 2027
+  label: 3rd ICISMED
+  start: 2027-04-05
+  end: 2027-04-06
+  location: Asuncion, Paraguay (hybrid)
+  url: https://www.icismed.org/
+  deadlines:
+  - kind: submission
+    date: 2027-01-04
+  - kind: notification
+    date: 2027-01-14
+  - kind: camera_ready
+    date: 2027-01-31
+  - kind: other
+    date: 2027-01-31
+    label: Author registration
+- year: 2026
+  label: 2nd ICISMED
+  start: 2026-03-26
+  end: 2026-03-28
+  location: Temuco, Chile (hybrid)
+  url: https://cajvidal.wixsite.com/icismed26
+  deadlines:
+  - kind: submission
+    date: 2026-01-27
+  - kind: notification
+    date: 2026-02-14
+  - kind: camera_ready
+    date: 2026-02-27
+  - kind: other
+    date: 2026-02-27
+    label: Author registration
+sources:
+- https://www.icismed.org/
+- https://www.icismed.org/call-for-papers
+- https://www.icismed.org/publication
+- https://www.icismed.org/past-editions
+- https://www.icismed.org/committees
+- https://www.icismed.org/workshops-tracks
+- https://cajvidal.wixsite.com/icismed26
+- https://cajvidal.wixsite.com/icismed26/call-for-papers
+- https://cajvidal.wixsite.com/icismed
+- https://portal.core.edu.au/conf-ranks/?search=ICISMED&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- CCF status (the CCF 2026 list could not be opened on 2027-01-01)

@@ -1,0 +1,57 @@
+id: lvlm-icip
+name: LVLM (ICIP)
+full_name: Workshop on Integrating Image Processing with Large-Scale Language/Vision Models for Advanced Visual Understanding
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: worldwide
+language: english
+frequency: irregular
+paused: Not among the IEEE ICIP 2026 satellite workshops (checked 2027-01-01)
+organizer: KAIST, Chung-Ang University and National Taiwan University (2025); satellite workshop of IEEE ICIP
+organizer_country: [korea, taiwan]
+proceedings: IEEE Xplore (ICIP satellite workshop proceedings)
+archival: true
+typical:
+  deadline_months: [6]
+  conference_months: [9, 10]
+links:
+  website: https://2025.ieeeicip.org/workshops/
+notes:
+- Satellite workshop of IEEE ICIP on combining image processing with large language and vision models
+- Held with ICIP 2024 in Abu Dhabi and ICIP 2025 in Anchorage
+- Papers of up to 5 pages plus an optional page of references, double-blind review without a rebuttal (2025)
+- Half-day program of oral talks
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2024
+  start: 2024-10-29
+  end: 2024-10-29
+  location: Abu Dhabi, UAE (with IEEE ICIP 2024)
+  url: https://2024.ieeeicip.org/workshops/
+  status: confirmed
+- year: 2025
+  label: 2nd edition
+  start: 2025-09-18
+  end: 2025-09-18
+  location: Anchorage, AK, USA (with IEEE ICIP 2025)
+  url: https://2025.ieeeicip.org/workshops/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-06-04
+  - kind: notification
+    date: 2025-07-02
+  - kind: camera_ready
+    date: 2025-07-09
+sources:
+- https://2025.ieeeicip.org/workshops/
+- https://2025.ieeeicip.org/call-for-satellite-workshops/
+- https://2024.ieeeicip.org/workshops/
+- https://2026.ieeeicip.org/satellite-workshops/
+- https://doi.org/10.1109/ICIPCW64161.2024.10769199
+- https://portal.core.edu.au/conf-ranks/?search=LVLM&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The workshop's own site (carai.kaist.ac.kr/lvlm) no longer opens; details are from the ICIP pages
+- Deadline time zone not stated

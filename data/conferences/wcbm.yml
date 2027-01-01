@@ -1,0 +1,67 @@
+id: wcbm
+name: WCBM
+full_name: "Workshop on Whole-body Control and Bimanual Manipulation: Applications in Humanoids and Beyond"
+type: workshop
+tier: minor
+areas: [ai, systems]
+region: worldwide
+language: english
+frequency: annual
+organizer: Organizing committee from UC Berkeley, UT Austin, Yonsei University and Tsinghua University (2026); held with robotics conferences (CoRL 2024, RSS 2025 and RSS 2026)
+organizer_country: [usa, korea, china]
+proceedings: None (non-archival; papers on OpenReview)
+archival: false
+typical:
+  deadline_months: [5, 6]
+  conference_months: [6, 7]
+links:
+  website: https://wcbm-workshop.github.io/
+notes:
+- Workshop on whole-body control, humanoid robots, bimanual manipulation, teleoperation and imitation or reinforcement learning
+- First held at CoRL 2024 in Munich, then at RSS 2025 and RSS 2026
+- Accepted papers are posters, and a subset is selected for talks
+- Anonymized submissions through OpenReview; no page limit, 4 to 8 pages recommended
+- Work in progress, papers under review and recently published papers are all welcome
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: With RSS 2025
+  start: 2025-06-25
+  end: 2025-06-25
+  location: Los Angeles, CA, USA
+  url: https://wcbm-workshop.github.io/rss2025/
+  deadlines:
+  - kind: submission
+    date: 2025-05-23
+    tz: AoE
+  - kind: notification
+    date: 2025-06-12
+  - kind: camera_ready
+    date: 2025-06-19
+    tz: AoE
+- year: 2026
+  label: With RSS 2026
+  start: 2026-07-13
+  end: 2026-07-13
+  location: Sydney, Australia
+  url: https://wcbm-workshop.github.io/rss2026/
+  deadlines:
+  - kind: submission
+    date: 2026-06-15
+    tz: AoE
+    label: Papers (extended from 2026-06-08)
+  - kind: notification
+    date: 2026-06-22
+    label: Moved from 2026-06-18
+  - kind: camera_ready
+    date: 2026-06-30
+    tz: AoE
+sources:
+- https://wcbm-workshop.github.io/rss2026/
+- https://wcbm-workshop.github.io/rss2025/
+- https://wcbm-workshop.github.io/corl2024/
+- https://roboticsconference.org/2026/
+- https://portal.core.edu.au/conf-ranks/?search=WCBM&by=all&source=ICORE2026
+unverified:
+- No 2027 edition announced when checked
+last_verified: 2027-01-01

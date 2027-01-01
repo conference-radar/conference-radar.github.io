@@ -1,0 +1,69 @@
+id: tac-cifris
+name: TAC (CIFRIS)
+full_name: Workshop on Topics in Applied Cryptography
+type: workshop
+tier: minor
+areas: [crypto, security]
+region: europe
+language: english
+frequency: annual
+organizer: Applied Cryptography unit, Fondazione Bruno Kessler; co-located with CIFRIS
+organizer_country: [europe]
+proceedings: De Cifris Koine (two-page abstracts, De Cifris Press)
+archival: false
+typical:
+  deadline_months: [8]
+  conference_months: [9, 10]
+links:
+  website: https://aleph.fbk.eu/events/
+notes:
+- Permanent workshop of CIFRIS, the Italian national cryptography conference, held with it every year since 2023
+- Covers cryptography with a concrete application in mind, such as performance, libraries, hardware and IoT, attacks, privacy-enhancing and quantum-safe cryptography; purely theoretical results are out of scope
+- The 2026 edition was an afternoon session of four talks; 2025 had contributed talks plus an invited speaker
+- Each talk gets a two-page abstract in the De Cifris Koine book series, which is open access but not indexed, so the full paper can still be published elsewhere
+- Participation is through CIFRIS registration
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 2nd edition, with CIFRIS24
+  start: 2024-09-27
+  end: 2024-09-27
+  location: Banca d'Italia, Centro D. Menichella, Frascati (Rome), Italy
+  url: https://aleph.fbk.eu/events/TAC2024
+  deadlines:
+  - kind: submission
+    date: 2024-08-01
+    time: "23:59"
+    tz: AoE
+    label: (extended from 2024-07-25)
+  - kind: notification
+    date: 2024-08-20
+- year: 2025
+  label: 3rd edition, with CIFRIS25
+  start: 2025-09-12
+  end: 2025-09-12
+  location: Rome, Italy
+  url: https://aleph.fbk.eu/events/TAC2025
+- year: 2026
+  label: 4th edition, with CIFRIS26
+  start: 2026-10-05
+  end: 2026-10-05
+  location: Roma Tre University, Rome, Italy
+  url: https://aleph.fbk.eu/events/TAC2026
+  deadlines:
+  - kind: camera_ready
+    date: 2026-09-04
+    label: Two-page abstract for Koine (accepted talks)
+sources:
+- https://aleph.fbk.eu/events/
+- https://aleph.fbk.eu/events/TAC2026
+- https://aleph.fbk.eu/events/TAC2025
+- https://aleph.fbk.eu/events/TAC2024
+- https://www.decifris.it/cifris24/
+- https://www.decifris.it/cifris26/workshops/
+- https://www.decifris.it/cifris26/proceedings/
+- https://portal.core.edu.au/conf-ranks/?search=TAC&by=all&source=ICORE2026
+unverified:
+- Talk submission deadlines for 2025 and 2026 are not given on the official pages
+- TAC 2027 not announced yet
+last_verified: 2027-01-01

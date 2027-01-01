@@ -1,0 +1,86 @@
+id: kepaf
+name: KÉPAF
+full_name: Conference of the Hungarian Association for Image Analysis and Pattern Recognition
+type: conference
+tier: domestic
+areas: [vision, ai]
+region: europe
+language: mixed
+frequency: biennial
+organizer: Hungarian Association for Image Analysis and Pattern Recognition (KÉPAF), member society of the John von Neumann Computer Society (NJSZT)
+organizer_country: [europe]
+proceedings: KÉPAF online proceedings (internal publication of the association)
+archival: false
+rank:
+  core: Unranked
+fee: 70,000 HUF regular, 50,000 HUF member, 40,000 HUF student member, plus a hotel or venue fee (2027)
+typical:
+  deadline_months: [11]
+  conference_months: [1]
+links:
+  website: https://kepaf.njszt.hu/kepaf2027/
+notes:
+- Main meeting of the Hungarian image processing and computer vision community, held every two years in January
+- Papers in Hungarian or English, with Hungarian preferred; up to 16 pages in Springer LNCS format
+- Technical demonstrations up to 4 pages
+- Papers are reviewed by the program committee through Microsoft CMT
+- The 2025 guidelines also accepted papers published elsewhere in the previous two years, after a shorter check
+- The 2025 guidelines say that authors keep the copyright and that the proceedings are an internal publication
+- Kuba Attila Prize and Csetverikov Dmitrij Prize for young researchers without a PhD, and a KÉPAF PhD Award
+- Held in Gyula (2023), Hévíz (2025) and Balatonkenese (2027)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 15th
+  start: 2025-01-28
+  end: 2025-01-31
+  location: Hévíz, Hungary
+  url: https://kepaf.njszt.hu/kepaf2025/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2024-11-18
+    label: All tracks (extended)
+  - kind: notification
+    date: 2024-12-02
+  - kind: camera_ready
+    date: 2025-01-13
+    label: Extended
+- year: 2027
+  label: 16th
+  start: 2027-01-27
+  end: 2027-01-29
+  location: Balatonkenese, Hungary (Hotel Marina-Port)
+  url: https://kepaf.njszt.hu/kepaf2027/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-11-13
+    label: All tracks
+  - kind: notification
+    date: 2026-12-04
+    label: Main track
+  - kind: other
+    date: 2026-12-07
+    label: Rebuttal, Kuba Attila and Csetverikov Dmitrij prize tracks
+  - kind: other
+    date: 2026-12-11
+    label: Registration
+  - kind: notification
+    date: 2026-12-14
+    label: Kuba Attila and Csetverikov Dmitrij prize tracks
+  - kind: camera_ready
+    date: 2027-01-08
+sources:
+- https://kepaf.njszt.hu/kepaf2027/
+- https://kepaf.njszt.hu/kepaf2025/
+- https://kepaf.njszt.hu/kepaf2025/about_kepaf.php
+- https://kepaf.njszt.hu/kepaf2025/important_dates.php
+- https://kepaf.njszt.hu/kepaf2025/author_guidelines.php
+- https://kepaf.njszt.hu/kepaf2025/news.php
+- https://kepaf.njszt.hu/kepaf2025/conference_program.php
+- http://kepaf.njszt.hu/en/index.html
+- https://portal.core.edu.au/conf-ranks/?search=KEPAF&by=all&source=ICORE2026
+unverified:
+- The 2027 page does not describe the proceedings; the entry follows the 2025 pages
+last_verified: 2027-01-01

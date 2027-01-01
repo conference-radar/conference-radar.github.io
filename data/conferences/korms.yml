@@ -1,0 +1,74 @@
+id: korms
+name: KORMS Conference
+full_name: Korean Operations Research and Management Science Society Spring Joint and Fall Conferences
+name_local: 한국경영과학회 춘계공동·추계학술대회
+type: conference
+tier: domestic
+areas: [general, ai, data]
+region: korea
+language: korean
+frequency: multiple-per-year
+organizer: KORMS (Korean Operations Research and Management Science Society, 한국경영과학회); the spring conference is joint with KIIE and the Korea Society for Simulation
+organizer_country: [korea]
+proceedings: Paper collection of the spring joint conference; program books on the society website
+archival: false
+fee: 80,000 KRW member, 30,000 KRW student member up to master's level, 400,000 KRW non-member (fall 2026, pre-registration)
+typical:
+  deadline_months: [4, 9]
+  conference_months: [6, 10, 11]
+links:
+  website: https://korms.or.kr/homepage/custom/2026fallconf
+notes:
+- Domestic operations research and management science conferences; at the edge of the EECS scope
+- Topics include optimization, simulation, machine learning, deep learning, natural language processing, big data analytics, information systems and defense applications
+- The spring conference is run jointly with the Korean Institute of Industrial Engineers (KIIE) and co-hosted by the Korea Society for Simulation
+- Abstract first, then a full manuscript (PDF) or presentation slides (PPT)
+- The fall conference has a reviewed paper competition (up to 15 pages) and a doctoral thesis award; winners can publish in the society's two Korean journals with fees waived
+- "Size: 582 papers at the spring 2025 joint conference and 111 session talks at the fall 2025 conference"
+- The society also joins the August convention of the Korean management societies
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: Spring 2026 (joint conference)
+  start: 2026-06-04
+  end: 2026-06-05
+  location: Gyeongju, Korea (HICO)
+  url: https://kiie.org/Conference/ConferenceView.asp?AC=0&CODE=CC20260101&CpPage=273
+  deadlines:
+  - kind: abstract
+    date: 2026-04-19
+    label: Abstracts, until midnight (extended from 2026-04-15)
+  - kind: submission
+    date: 2026-05-05
+    label: Full papers or slides, until midnight (extended from 2026-04-30)
+- year: 2026
+  label: Fall 2026
+  start: 2026-10-24
+  end: 2026-10-24
+  location: Seoul, Korea (Seoul National University)
+  url: https://korms.or.kr/homepage/custom/2026fallconf
+  deadlines:
+  - kind: abstract
+    date: 2026-09-30
+    label: Abstracts (extended from 2026-09-22)
+  - kind: submission
+    date: 2026-09-30
+    time: "18:00"
+    tz: KST
+    label: Paper competition, full papers (extended from 2026-09-22)
+  - kind: submission
+    date: 2026-10-08
+    label: General sessions, full papers or slides (extended from 2026-10-02)
+  - kind: other
+    date: 2026-10-14
+    label: Pre-registration closes
+sources:
+- https://korms.or.kr/homepage/custom/2026fallconf
+- https://korms.or.kr/homepage/custom/p_conf
+- https://korms.or.kr/homepage/custom/intro1
+- https://kiie.org/Conference/ConferenceView.asp?AC=0&CODE=CC20260101&CpPage=273
+- https://portal.core.edu.au/conf-ranks/?search=KORMS&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Whether the full papers of the fall conference are published anywhere
+- 2027 dates (not announced)

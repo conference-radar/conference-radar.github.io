@@ -1,0 +1,73 @@
+id: icarti
+name: ICARTI
+full_name: International Conference on Artificial Intelligence and its Applications
+type: conference
+tier: minor
+areas: [ai, vision, data, nlp]
+region: africa
+language: english
+frequency: biennial
+organizer: Society of Information Technologists and Engineers (SITE), Mauritius
+organizer_country: [other]
+proceedings: "Varies: ACM DL in 2021 and 2025 (ICPS); the organizer's own proceedings with ISBN in 2023; for 2027 a proceedings series with ISBN, publisher not named"
+archival: true
+fee: 1000 USD for authors, 800 USD for SITE members, until 2027-07-31; 200 USD less for online presentation (2027)
+typical:
+  deadline_months: [2, 9]
+  conference_months: [10, 11, 12]
+links:
+  website: https://mauricon.org/icarti2027/
+notes:
+- General AI conference based in Mauritius, chaired from the University of Mauritius
+- Held in 2021 (virtual), 2023 and 2025, with the next edition in 2027; the same site hosts the ICONIC conference in even years
+- The 2025 edition was online only; 2027 is planned as a hybrid event
+- Double-blind review by at least two reviewers (2027)
+- Papers need at least 4000 words and at most 16 pages; pages above 12 cost extra (2027)
+editions:
+- year: 2025
+  start: 2025-12-09
+  end: 2025-12-10
+  location: Online (Mauritius)
+  url: https://mauricon.org/icarti2025/
+  deadlines:
+  - kind: submission
+    date: 2025-09-30
+    label: Papers (final round)
+  - kind: notification
+    date: 2025-10-15
+  - kind: camera_ready
+    date: 2025-10-31
+  - kind: other
+    date: 2025-11-15
+    label: Early bird registration
+- year: 2027
+  start: 2027-10-21
+  end: 2027-10-23
+  location: Mauritius (hybrid)
+  url: https://mauricon.org/icarti2027/
+  deadlines:
+  - kind: submission
+    date: 2027-02-28
+  - kind: notification
+    date: 2027-03-31
+  - kind: camera_ready
+    date: 2027-04-30
+  - kind: other
+    date: 2027-07-31
+    label: Early bird registration
+sources:
+- https://mauricon.org/icarti2027/
+- https://mauricon.org/icarti2027/index.php/general-chair-message/
+- https://mauricon.org/icarti2027/index.php/paper-submission/
+- https://mauricon.org/icarti2027/index.php/registration/
+- https://mauricon.org/icarti2027/index.php/important-dates/
+- https://mauricon.org/icarti2025/
+- https://mauricon.org/icarti2025/index.php/important-dates/
+- https://mauricon.org/icarti2025/index.php/paper-submission/
+- https://api.crossref.org/works/10.1145/3774791
+- https://api.crossref.org/works/10.1145/3487923
+- https://mauricon.org/icarti2023/
+- https://mauricon.org/icarti2023/index.php/publisher/
+last_verified: 2027-01-01
+unverified:
+- Publisher of the 2027 proceedings

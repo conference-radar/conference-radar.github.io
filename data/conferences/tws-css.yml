@@ -1,0 +1,71 @@
+id: tws-css
+name: TWS (CSS)
+full_name: Workshop on Information Security Technology for Trust in the Digital Society
+name_local: 情報セキュリティ技術が支えるデジタル社会のトラストのためのワークショップ
+type: workshop
+tier: domestic
+areas: [security, crypto]
+region: japan
+language: japanese
+frequency: annual
+organizer: TWS committee, linked to IPSJ SPT (Security Psychology and Trust) and IPSJ CSEC (Computer Security)
+organizer_country: [japan]
+proceedings: IPSJ Digital Library (as part of the CSS proceedings); not peer-reviewed
+archival: false
+fee: Same as CSS, 15,400 JPY student member, 18,700 JPY student non-member, 39,600 JPY general (2026, early rate until 2026-09-11)
+typical:
+  deadline_months: [8]
+  conference_months: [10]
+links:
+  website: https://www.iwsec.org/tws/
+notes:
+- Workshop on trust in the digital society, held with CSS (Computer Security Symposium) since at least 2025
+- Registration and paper submission are shared with CSS; choose the TWS track when submitting
+- The 2025 program listed invited and panel sessions only; 2026 had five paper sessions plus a tutorial
+- Paper session topics in 2026 were secure protocols and verification, verifiable credentials and crypto assets, trust concepts and models, risk assessment, and trust in AI
+- Welcomes work that links security and cryptography with policy, humanities and social science
+- Lightning talks of up to 3 minutes have a separate call in the autumn; ongoing work and ideas are welcome
+- Hybrid, but speakers must present on-site
+editions:
+- year: 2025
+  start: 2025-10-27
+  end: 2025-10-31
+  location: Okayama, Japan (with CSS 2025)
+  url: https://www.iwsec.org/tws/2025/
+- year: 2026
+  start: 2026-10-19
+  end: 2026-10-23
+  location: Hamamatsu, Japan (with CSS 2026)
+  url: https://www.iwsec.org/tws/2026/
+  deadlines:
+  - kind: abstract
+    date: 2026-08-03
+    time: "23:59"
+    tz: JST
+    label: Presentation application with abstract (via CSS)
+  - kind: submission
+    date: 2026-08-21
+    time: "17:00"
+    tz: JST
+    label: Final manuscript (camera-ready, no review)
+  - kind: other
+    date: 2026-10-09
+    time: "23:59"
+    tz: JST
+    label: Lightning talk applications
+sources:
+- https://www.iwsec.org/tws/
+- https://www.iwsec.org/tws/2026/
+- https://www.iwsec.org/tws/2025/
+- https://www.iwsec.org/css/2026/
+- https://www.iwsec.org/css/2026/cfp.html
+- https://www.iwsec.org/css/2026/english/
+- https://www.iwsec.org/css/2026/submission.html
+- https://www.iwsec.org/css/2026/fee.html
+- https://www.iwsec.org/css/2026/program.html
+- https://www.iwsec.org/css/2025/
+unverified:
+- The English name is a translation; the site gives only the Japanese name
+- Dates are those of the whole CSS week; the 2026 TWS sessions were on October 19 and 20
+- CSS 2027 and TWS 2027 not announced when checked
+last_verified: 2027-01-01

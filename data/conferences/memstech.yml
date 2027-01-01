@@ -1,0 +1,56 @@
+id: memstech
+name: MEMSTECH
+full_name: IEEE International Conference on the Perspective Technologies and Methods in MEMS Design
+type: conference
+tier: minor
+areas: [general, systems]
+region: europe
+language: english
+frequency: irregular
+organizer: Lviv Polytechnic National University and IEEE Ukraine Section
+organizer_country: [europe]
+proceedings: IEEE Xplore
+archival: true
+fee: 300 EUR, IEEE member 250 EUR, student 200 EUR, IEEE student 150 EUR (2027)
+typical:
+  deadline_months: [8]
+  conference_months: [5, 9, 10]
+links:
+  website: https://memstech.ieee.org.ua/
+notes:
+- Organized by Lviv Polytechnic National University with the IEEE Ukraine Section and two of its joint chapters
+- Topics are MEMS, sensors, microfluidics, electronic design automation, embedded systems and AI for design optimization
+- Presented papers are submitted to IEEE Xplore; no-show papers are left out
+- Papers of 4 to 6 full pages in A4 format, submitted via Microsoft CMT; at most 3 papers per author
+- Always held in Ukraine in recent years (Polyana 2021 and 2022, Zozuli 2024, Lviv 2027)
+- The 2027 edition is hybrid, with online participation possible
+- One registration covers one paper; a second paper adds 50% and a third 75% to the fee
+editions:
+- year: 2024
+  label: 19th edition
+  start: 2024-05-16
+  end: 2024-05-19
+  location: Zozuli, Ukraine
+- year: 2027
+  label: 20th edition
+  start: 2027-10-13
+  end: 2027-10-16
+  location: Lviv Polytechnic National University, Lviv, Ukraine (hybrid)
+  url: https://memstech.ieee.org.ua/
+  deadlines:
+  - kind: submission
+    date: 2027-08-02
+    label: Full papers (the site calls it the deadline for final camera-ready papers)
+  - kind: notification
+    date: 2027-09-06
+sources:
+- https://memstech.ieee.org.ua/
+- https://memstech.ieee.org.ua/submission/
+- https://memstech.ieee.org.ua/conference-fees/
+- http://memstech.ieee.org.ua/wp-content/uploads/2026/11/Call_for_paper_2026_11_05.pdf
+- https://api.crossref.org/works/10.1109/memstech63437.2024.10620008
+- https://portal.core.edu.au/conf-ranks/?search=MEMSTECH&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2027 call lists only one paper deadline (August 2) and it comes before the notification date; no separate camera-ready date is given
+- Dates and place of the 2024 edition are from the IEEE proceedings record, not from a conference page

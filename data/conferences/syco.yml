@@ -1,0 +1,53 @@
+id: syco
+name: SYCO
+full_name: Symposium on Compositional Structures
+type: workshop
+tier: minor
+areas: [software, general]
+region: europe
+language: english
+frequency: irregular
+organizer: SYCO steering committee (University of Cambridge, University of Edinburgh, University of Strathclyde and others)
+organizer_country: [europe]
+proceedings: None (talks only)
+archival: false
+typical:
+  deadline_months: [3]
+  conference_months: [4]
+links:
+  website: https://www.cl.cam.ac.uk/events/syco/13/
+notes:
+- Interdisciplinary meeting on compositionality, with category theory as the common language; covers logic, programming languages, quantum computation and NLP
+- No proceedings, no format requirements and no page limit; work in progress, theses and already published papers can be submitted
+- Two-day meeting; editions 11 to 13 took place in Palaiseau (2023), Birmingham (2024) and London (2025), each in April
+- SYCO 13 also offered online attendance
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 13th edition
+  start: 2025-04-24
+  end: 2025-04-25
+  location: London, UK (University College London)
+  url: https://www.cl.cam.ac.uk/events/syco/13/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-03-14
+    time: "23:59"
+    tz: AoE
+    label: Talk submission (extended)
+  - kind: notification
+    date: 2025-04-04
+  - kind: other
+    date: 2025-04-12
+    time: "23:59"
+    tz: AoE
+    label: In-person registration
+sources:
+- https://www.cl.cam.ac.uk/events/syco/13/
+- https://www.cl.cam.ac.uk/events/syco/12/
+- https://www.cl.cam.ac.uk/events/syco/11/
+- https://portal.core.edu.au/conf-ranks/?search=SYCO&by=all&source=ICORE2026
+unverified:
+- No page for SYCO 14 found (checked 2027-01-01)
+last_verified: 2027-01-01

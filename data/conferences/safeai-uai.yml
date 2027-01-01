@@ -1,0 +1,55 @@
+id: safeai-uai
+name: SafeAI (UAI)
+full_name: Workshop on Safe AI at UAI
+type: workshop
+tier: minor
+areas: [ai, security]
+region: worldwide
+language: english
+frequency: annual
+organizer: Eindhoven University of Technology (Center for Safe AI), Qualcomm AI Research, King's College London, Johns Hopkins University and RIKEN AIP (2026), held with UAI
+organizer_country: [international]
+proceedings: None (non-archival; accepted papers on OpenReview)
+archival: false
+typical:
+  deadline_months: [5, 6]
+  conference_months: [7, 8]
+links:
+  website: https://safe-ai-workshop.github.io/uai-2026/
+notes:
+- Workshop of the Conference on Uncertainty in Artificial Intelligence (UAI) on uncertainty, robustness, interpretability and control for safe AI systems
+- The 2026 edition focused on agentic AI safety, including red teaming, agent hijacking and prompt injection
+- Original papers up to 4 pages, or recently accepted and under-review papers in their original format (2026)
+- Single-blind review; at least one author must attend in person
+- 33 accepted papers in 2026
+- First edition at UAI 2025 in Rio de Janeiro, Brazil, on 25 July 2025
+- Different from SAFE-AI, the workshop on systems for encrypted AI
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 2nd edition
+  start: 2026-08-21
+  end: 2026-08-21
+  location: Amsterdam, Netherlands (with UAI 2026)
+  url: https://safe-ai-workshop.github.io/uai-2026/
+  deadlines:
+  - kind: submission
+    date: 2026-05-28
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-07-03
+  - kind: camera_ready
+    date: 2026-07-31
+    time: "23:59"
+    tz: AoE
+sources:
+- https://safe-ai-workshop.github.io/uai-2026/
+- https://sites.google.com/view/safeai2025/
+- https://sites.google.com/view/safeai2025/call-for-papers
+- https://www.auai.org/uai2026/workshops
+- https://www.auai.org/uai2027/
+- https://portal.core.edu.au/conf-ranks/?search=SafeAI&by=all&source=ICORE2026
+unverified:
+- No third edition announced yet; UAI 2027 workshops are on 20 August 2027 in Toronto, Canada, but no workshop list was found
+last_verified: 2027-01-01

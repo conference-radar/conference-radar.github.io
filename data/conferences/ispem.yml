@@ -1,0 +1,62 @@
+id: ispem
+name: ISPEM
+full_name: International Conference on Intelligent Systems in Production Engineering and Maintenance
+type: conference
+tier: minor
+areas: [general, systems]
+region: europe
+language: english
+frequency: irregular
+organizer: Wroclaw University of Science and Technology, with Liverpool John Moores University, University of Minho, RMUTK (Thailand) and Vellore Institute of Technology
+organizer_country: [europe]
+proceedings: Springer LNNS and Springer Lecture Notes in Mechanical Engineering
+archival: true
+indexing: [Scopus, Web of Science]
+fee: "650 EUR early, 700 EUR normal, 350 EUR online (2025)"
+typical:
+  deadline_months: [1, 3]
+  conference_months: [6]
+links:
+  website: https://ispem.pwr.edu.pl/
+notes:
+- Intelligent systems for production, maintenance, logistics and quality management, with an Industry 4.0 and 5.0 angle
+- Topics include cyber-physical systems, robotics, automation, sensors, data mining and cloud manufacturing
+- Organized by five universities from Poland, the United Kingdom, Portugal, Thailand and India
+- Full papers of up to 15 pages (the 2025 site gives both 10 and 12 pages as the minimum); selected authors are invited to extend their papers for journals
+- First edition in 2017, fifth in 2025
+- Online participation was offered in 2025
+editions:
+- year: 2025
+  label: 5th ISPEM
+  start: 2025-06-25
+  end: 2025-06-27
+  location: Wroclaw, Poland (Wroclaw University of Science and Technology)
+  url: https://ispem.pwr.edu.pl/
+  deadlines:
+  - kind: submission
+    date: 2025-01-10
+    label: Full papers
+  - kind: notification
+    date: 2025-02-20
+  - kind: other
+    date: 2025-02-28
+    label: Early registration
+  - kind: submission
+    date: 2025-03-10
+    label: Full papers, additional call
+  - kind: notification
+    date: 2025-04-02
+    label: Additional call
+  - kind: other
+    date: 2025-04-30
+    label: Normal registration
+sources:
+- https://ispem.pwr.edu.pl/
+- https://api.crossref.org/works/10.1007/978-3-032-14163-7
+- https://api.crossref.org/works/10.1007/978-3-031-99159-2
+- https://api.crossref.org/works/10.1007/978-3-319-64465-3
+- https://portal.core.edu.au/conf-ranks/?search=ISPEM&by=all&source=ICORE2026
+unverified:
+- No sixth edition is announced on the conference site (checked 2027-01-01)
+- Dates and places of the second to fourth editions, so the usual interval between editions is not confirmed
+last_verified: 2027-01-01

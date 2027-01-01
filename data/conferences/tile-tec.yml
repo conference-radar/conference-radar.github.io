@@ -1,0 +1,66 @@
+id: tile-tec
+name: TILE-TEC
+full_name: International Conference on Teaching, Learning and Educational Technology
+type: conference
+tier: minor
+areas: [general, ai]
+region: china
+language: english
+frequency: annual
+organizer: Committee from the University of Glasgow, UESTC (Chengdu) and partner colleges
+organizer_country: [europe, china]
+proceedings: IEEE Xplore
+archival: true
+fee: 550 USD regular, 500 USD IEEE member, 400 USD student with paper (2027, early bird)
+typical:
+  deadline_months: [1, 3]
+  conference_months: [4, 5]
+links:
+  website: https://tile-tec.org/
+notes:
+- Educational technology conference with a focus on UK-China transnational education, generative AI in teaching, assessment and learning analytics
+- Chaired from the University of Glasgow; the committee includes UESTC, CDUT-Oxford Brookes College and SWJTU-Leeds Joint School
+- Accepted full papers are submitted to IEEE Xplore if they meet the publication requirements; the 2026 proceedings are linked from the site
+- Full papers of 4 to 5 pages, anonymized for review; abstracts of up to 300 words are for presentation only
+- Called the UK-China Teaching, Learning, and Educational Technology Conference in 2026; both the 2026 and 2027 editions are in Chengdu
+editions:
+- year: 2026
+  label: 4th
+  start: 2026-05-22
+  end: 2026-05-24
+  location: Chengdu, China
+  url: https://tile-tec.org/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-03-29
+    label: Papers (extended from 2026-03-22)
+  - kind: notification
+    date: 2026-04-20
+  - kind: camera_ready
+    date: 2026-05-10
+    label: Final manuscript (extended from 2026-05-04)
+- year: 2027
+  label: 5th
+  start: 2027-04-23
+  end: 2027-04-25
+  location: Chengdu, China
+  url: https://tile-tec.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-15
+    label: Full papers
+  - kind: submission
+    date: 2027-01-29
+    label: Abstracts (presentation only)
+  - kind: notification
+    date: 2027-02-22
+sources:
+- https://tile-tec.org/
+- https://tile-tec.org/sub.html
+- https://tile-tec.org/committee.html
+- https://tile-tec.org/reg.html
+- https://tile-tec.org/2026/
+last_verified: 2027-01-01
+unverified:
+- The 2027 camera-ready date is 15 March on the home page but 25 March on the submission page, so it is left out

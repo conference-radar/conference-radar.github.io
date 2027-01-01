@@ -1,0 +1,60 @@
+id: medpower
+name: MedPower
+full_name: Mediterranean Conference on Power Generation, Transmission, Distribution and Energy Conversion
+type: conference
+tier: minor
+areas: [general]
+region: europe
+language: english
+frequency: biennial
+organizer: IET Hellas, IET Cyprus and the Malta Group of Professional Engineering Institutions, with the support of the IET
+organizer_country: [europe]
+proceedings: IET Digital Library, IEEE Xplore
+archival: true
+indexing: [Scopus, INSPEC]
+fee: 400 EUR, 350 EUR IET or IEEE member, 200 EUR student (2024, early)
+typical:
+  deadline_months: [4, 7]
+  conference_months: [11]
+links:
+  website: https://medpower2024.org/
+notes:
+- Power systems conference held every two years around the Mediterranean since 1998
+- Topics include smart grids, renewables and storage, power electronics, electricity markets, protection and ICT in power systems
+- "Recent places: Belgrade (2016), Dubrovnik (2018), Paphos (2020), Valletta (2022), Athens (2024)"
+- "Two-step submission: a 2-page extended abstract, then the full paper"
+- 121 papers and 276 participants in 2024
+- Not listed in ICORE2026, which covers computing venues
+editions:
+- year: 2024
+  label: 14th
+  start: 2024-11-03
+  end: 2024-11-06
+  location: Royal Olympic Hotel, Athens, Greece
+  url: https://medpower2024.org/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2024-04-30
+    label: 2-page extended abstract
+  - kind: notification
+    date: 2024-05-30
+    label: Abstract acceptance
+  - kind: submission
+    date: 2024-07-30
+    label: Full papers
+  - kind: notification
+    date: 2024-08-15
+    label: Full paper acceptance
+  - kind: camera_ready
+    date: 2024-09-15
+sources:
+- https://medpower2024.org/
+- https://medpower2024.org/call-for-papers/
+- https://medpower2024.org/about-the-medpower-series-of-conferences-2/
+- https://medpower2024.org/medpower24-highlights/
+- https://medpower2024.org/registration/
+- https://portal.core.edu.au/conf-ranks/?search=MedPower&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- No official page for a 2026 edition could be found, so it is not known whether or where it took place

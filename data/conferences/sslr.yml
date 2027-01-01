@@ -1,0 +1,63 @@
+id: sslr
+name: Journées SSLR
+full_name: Journées du GT Sécurité des Systèmes, Logiciels et Réseaux (GDR Sécurité Informatique)
+type: workshop
+tier: domestic
+areas: [security, systems, networking]
+region: europe
+language: mixed
+frequency: annual
+organizer: SSLR working group of GDR Sécurité Informatique (French CNRS research network on computer security), with a rotating local host (LAAS-CNRS in 2026)
+organizer_country: [europe]
+proceedings: None (abstracts are not published)
+archival: false
+fee: Free, registration required (2026)
+typical:
+  deadline_months: [9]
+  conference_months: [10]
+links:
+  website: https://gtsslr2026.sciencesconf.org/
+notes:
+- Two half-days of talks for the French-speaking research community on the security of systems, software and networks
+- Open call for talks of 15 to 20 minutes, submitted as an abstract of about one page in French or English
+- Recently published papers, unpublished work in progress and artifacts (software or datasets) are all accepted
+- PhD students and postdocs are especially encouraged to submit
+- Topics include operating system security, code analysis, network protocols, cloud and web security, and attack detection
+- Le Kremlin-Bicêtre near Paris in 2025, Toulouse in 2026
+editions:
+- year: 2025
+  start: 2025-10-08
+  end: 2025-10-09
+  location: EPITA, Le Kremlin-Bicêtre, France
+  url: https://gtsslr2025.sciencesconf.org/
+  deadlines:
+  - kind: submission
+    date: 2025-09-15
+    label: Abstracts
+  - kind: notification
+    date: 2025-09-21
+  - kind: other
+    date: 2025-10-03
+    label: Registration
+- year: 2026
+  start: 2026-10-05
+  end: 2026-10-06
+  location: LAAS-CNRS, Toulouse, France
+  url: https://gtsslr2026.sciencesconf.org/
+  deadlines:
+  - kind: submission
+    date: 2026-09-11
+    label: Abstracts
+  - kind: notification
+    date: 2026-09-18
+  - kind: other
+    date: 2026-09-30
+    label: Registration
+sources:
+- https://gtsslr2026.sciencesconf.org/
+- https://gtsslr2026.sciencesconf.org/page/appel_a_participation?lang=fr
+- https://gdr-securite.irisa.fr/evenement/journees-sslr-2026/
+- https://gtsslr2025.sciencesconf.org/
+last_verified: 2027-01-01
+unverified:
+- Date of the 2027 edition not announced yet

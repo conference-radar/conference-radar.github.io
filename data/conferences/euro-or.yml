@@ -1,0 +1,74 @@
+id: euro-or
+name: EURO (OR)
+full_name: European Conference on Operational Research
+type: conference
+tier: minor
+areas: [general, ai, data]
+region: europe
+language: english
+frequency: annual
+organizer: EURO (Association of European Operational Research Societies) with a national member society; Hellenic Operational Research Society (HELORS) in 2027
+organizer_country: [europe]
+proceedings: None (abstracts only; journal special issues for selected work)
+archival: false
+fee: 450 EUR early, 550 EUR late, 200 EUR student early (2027)
+typical:
+  deadline_months: [2, 3]
+  conference_months: [6, 7]
+links:
+  website: https://www.euro-online.org/web/pages/312/euro-k-conferences
+notes:
+- Main conference of the European operational research societies (EURO-k series), with more than 2,000 participants in recent editions
+- Held every year except the years of the IFORS triennial conference
+- Operations research venue, at the edge of the EECS scope; the 2027 theme is artificial intelligence and decision analytics for sustainable operations
+- Abstract submission only (up to 1,500 characters), one abstract per participant
+- Journal special issues were linked to the 2025 edition, including an invitation-only issue of the European Journal of Operational Research
+- EURO 2027 is in person only
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 34th edition
+  start: 2025-06-22
+  end: 2025-06-25
+  location: Leeds, UK
+  url: https://euro2025leeds.uk/
+  deadlines:
+  - kind: abstract
+    date: 2025-03-18
+    time: "23:59"
+    tz: GMT
+    label: Abstracts (extended from 2025-03-08)
+- year: 2027
+  label: 35th edition
+  start: 2027-07-11
+  end: 2027-07-14
+  location: Athens, Greece
+  url: https://euro2027athens.com/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2027-02-28
+    time: "23:59"
+    tz: GMT
+    label: Abstracts
+  - kind: notification
+    date: 2027-03-16
+  - kind: other
+    date: 2027-04-01
+    label: Early registration
+sources:
+- https://euro2027athens.com/
+- https://euro2027athens.com/important-days/
+- https://euro2027athens.com/abstract-submission/
+- https://euro2027athens.com/call-for-abstracts/
+- https://euro2027athens.com/registration/register/
+- https://euro2025leeds.uk/
+- https://euro2025leeds.uk/call-for-abstracts/
+- https://euro2025leeds.uk/publications/
+- https://www.euro-online.org/web/pages/312/euro-k-conferences
+- https://portal.core.edu.au/conf-ranks/?search=Operational+Research&by=all&source=ICORE2026
+unverified:
+- The 2027 call for abstracts page says 27 February 2027, while the important dates and abstract submission pages say 28 February 2027
+- Publication plans for 2027 are still to be announced
+- CCF 2026 list not checked directly
+last_verified: 2027-01-01

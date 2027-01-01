@@ -1,0 +1,64 @@
+id: fenics
+name: FEniCS
+full_name: FEniCS Conference
+type: conference
+tier: minor
+areas: [software, general]
+region: europe
+language: english
+frequency: annual
+organizer: FEniCS Project with a local host; BAM (Bundesanstalt fuer Materialforschung und -pruefung) in 2027
+organizer_country: [international]
+proceedings: None (book of abstracts on Zenodo)
+archival: false
+fee: 310 EUR early, 385 EUR standard (2027)
+typical:
+  deadline_months: [4]
+  conference_months: [6, 7]
+links:
+  website: https://fenicsproject.org/conference/
+notes:
+- Yearly conference of the FEniCS open source finite element software community, for developers, users, mathematicians and computer scientists
+- Scientific computing venue, at the edge of the EECS scope
+- Abstract submission for talks and posters; single track, with a poster session and prizes for PhD candidates and postdocs
+- The 2024 edition announced optional proceedings in the Simula SpringerBriefs on Computing series; the 2025 and 2026 pages mention only a book of abstracts
+- Held in a different place each year (San Diego 2022, Pula 2023, Oslo 2024, Groningen 2025, Paris 2026)
+- Travel support is available, with priority for junior researchers
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-06-18
+  end: 2025-06-20
+  location: Groningen, Netherlands
+  url: https://fenicsproject.org/fenics-2025/
+  deadlines:
+  - kind: abstract
+    date: 2025-04-13
+  - kind: notification
+    date: 2025-04-25
+- year: 2026
+  start: 2026-06-17
+  end: 2026-06-19
+  location: Paris, France
+  url: https://fenicsproject.org/fenics-2026/
+- year: 2027
+  start: 2027-06-30
+  end: 2027-07-02
+  location: Berlin, Germany
+  url: https://fenicsproject.org/fenics-2027/
+  status: confirmed
+  deadlines:
+  - kind: other
+    date: 2027-01-10
+    label: Travel support applications
+sources:
+- https://fenicsproject.org/fenics-2027/
+- https://fenicsproject.org/fenics-2026/
+- https://fenicsproject.org/fenics-2025/
+- https://fenicsproject.org/fenics-2024/
+- https://fenicsproject.org/conference/
+- https://portal.core.edu.au/conf-ranks/?search=FEniCS&by=all&source=ICORE2026
+unverified:
+- The 2027 abstract deadline will be announced in early 2027
+- CCF 2026 list not checked directly
+last_verified: 2027-01-01

@@ -1,0 +1,71 @@
+id: msr-fr
+name: MSR (France)
+full_name: Colloque sur la Modélisation des Systèmes Réactifs
+type: conference
+tier: domestic
+areas: [systems, software]
+region: europe
+language: mixed
+frequency: biennial
+organizer: MSR steering committee, with a local host (CReSTIC and LICIIS, University of Reims, in 2025)
+organizer_country: [europe]
+proceedings: HAL (open archive)
+archival: false
+fee: 250 EUR student, 350 EUR regular (2025, early rate until 2025-10-25); 350 and 450 EUR after
+typical:
+  deadline_months: [7]
+  conference_months: [11]
+links:
+  website: https://msr2025.sciencesconf.org/
+notes:
+- French-language conference on modelling, analysis and control of reactive and real-time systems (automata, Petri nets, verification, supervisory control, cyber-physical systems)
+- Not related to the Mining Software Repositories conference, which has the same acronym
+- Brings together French-speaking researchers in automatic control and computer science
+- Held in a different French city every two years since 1999 (Paris 2021, Toulouse 2023, Reims 2025); 2025 was the 15th edition
+- Two-step submission, an abstract of up to 500 words and then a paper of up to 14 pages; there is also a poster and demo session
+- Papers in English are accepted, but talks must be given in French
+editions:
+- year: 2023
+  label: 14th MSR
+  start: 2023-11-22
+  end: 2023-11-24
+  location: Toulouse, France (LAAS-CNRS)
+  url: https://msr2023.sciencesconf.org/
+  status: confirmed
+- year: 2025
+  label: 15th MSR
+  start: 2025-11-19
+  end: 2025-11-21
+  location: Reims, France
+  url: https://msr2025.sciencesconf.org/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2025-05-31
+    label: Abstracts of up to 500 words (extended from 2025-05-16)
+  - kind: submission
+    date: 2025-07-18
+    label: Full papers (extended from 2025-06-06 and 2025-07-06)
+  - kind: notification
+    date: 2025-09-17
+    label: Papers (moved from 2025-09-10)
+  - kind: camera_ready
+    date: 2025-10-17
+  - kind: other
+    date: 2025-10-17
+    label: Posters and demos (extended from 2025-10-10)
+  - kind: notification
+    date: 2025-10-23
+    label: Posters and demos
+sources:
+- https://msr2025.sciencesconf.org/
+- https://msr2025.sciencesconf.org/page/soumission?lang=fr
+- https://msr2025.sciencesconf.org/page/page_personnalisable?lang=fr
+- https://msr2025.sciencesconf.org/page/procedure_inscription?lang=fr
+- https://msr2025.sciencesconf.org/page/comites?lang=fr
+- https://msr2023.sciencesconf.org/
+- https://portal.core.edu.au/conf-ranks/?search=MSR&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- MSR 2027 host and dates not announced when checked
+- The 2025 site header says 18 to 21 November; the 18th had only a welcome evening

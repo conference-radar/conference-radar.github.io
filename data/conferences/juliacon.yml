@@ -1,0 +1,71 @@
+id: juliacon
+name: JuliaCon
+full_name: JuliaCon Global, Conference on the Julia Programming Language
+type: conference
+tier: minor
+areas: [software, systems, data]
+region: worldwide
+language: english
+frequency: annual
+organizer: JuliaCon committee (Julia community volunteers, NumFOCUS-sponsored project)
+organizer_country: [international]
+proceedings: Proceedings of the JuliaCon Conferences (JCON, Open Journals, open access with DOI)
+archival: true
+rank:
+  core: Unranked
+fee: 560 EUR plus VAT for a five-day pass for individuals and public research grants, 840 EUR plus VAT standard (2026, early bird)
+typical:
+  deadline_months: [3]
+  conference_months: [7, 8]
+links:
+  website: https://juliacon.org/
+notes:
+- Yearly conference of the Julia language community with talks, workshops, minisymposia, posters and a hackathon; more than 300 sessions in 2026
+- Topics include scientific computing, optimization, machine learning, compilers and tooling, and quantum software
+- Two separate steps. Talk proposals are reviewed for the program (three reviews each), and papers go to the JCON proceedings later
+- JCON takes short papers of about one page and long papers of 5 to 10 pages; the paper must relate to a JuliaCon contribution
+- JCON papers are peer reviewed in the open on GitHub, in the same way as the Journal of Open Source Software, with no publication fee
+- JCON submissions open only in announced periods
+- Talks must be given in person
+- Pittsburgh in 2025, Mainz in 2026, Tallinn in 2027; smaller JuliaCon Local events are separate
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-08-10
+  end: 2026-08-15
+  location: Mainz, Germany (Johannes Gutenberg University)
+  url: https://juliacon.org/2026/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-03-07
+    time: "23:59"
+    tz: CET
+    label: Talk, workshop and poster proposals
+- year: 2027
+  start: 2027-08-09
+  end: 2027-08-14
+  location: Tallinn, Estonia (Tallinn University of Technology)
+  url: https://juliacon.org/2027/
+  status: confirmed
+  deadlines:
+  - kind: other
+    date: 2027-01-15
+    time: "23:59"
+    tz: UTC+2
+    label: Minisymposium proposals (no extension)
+sources:
+- https://juliacon.org/2027/
+- https://juliacon.org/2027/minisymposia_cfp/
+- https://juliacon.org/2027/committee
+- https://juliacon.org/2026/
+- https://juliacon.org/2026/tickets/
+- https://pretalx.com/juliacon-2026/cfp
+- https://juliacon.org/2025/
+- https://proceedings.juliacon.org/
+- https://proceedings.juliacon.org/about
+- https://juliacon.github.io/proceedings-guide/
+- https://portal.core.edu.au/conf-ranks/?search=JuliaCon&by=all&source=ICORE2026
+unverified:
+- The 2027 call for talks and the next JCON submission period were not announced on 2027-01-01
+last_verified: 2027-01-01

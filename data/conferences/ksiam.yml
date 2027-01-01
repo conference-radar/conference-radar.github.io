@@ -1,0 +1,72 @@
+id: ksiam
+name: KSIAM Conference
+full_name: Korean Society for Industrial and Applied Mathematics Spring and Fall Conferences
+name_local: 한국산업응용수학회 춘계·추계학술대회
+type: conference
+tier: domestic
+areas: [general, ai]
+region: korea
+language: mixed
+frequency: multiple-per-year
+organizer: KSIAM (Korean Society for Industrial and Applied Mathematics, 한국산업응용수학회)
+organizer_country: [korea]
+proceedings: Abstract book (PDF on the society website)
+archival: false
+fee: 300,000 KRW member, 150,000 KRW student member (fall 2026, early registration; 400,000 and 210,000 KRW with the annual membership)
+typical:
+  deadline_months: [4, 10]
+  conference_months: [5, 11, 12]
+links:
+  website: https://ksiam.org/conference/conference01_1.asp?AC=0
+notes:
+- Domestic applied mathematics conferences, two a year (spring in May, fall in November or early December); the fall one is the annual meeting
+- Sessions include AI for scientific computing, physics-informed learning, reinforcement learning and bandit theory, optimization and quantum computing theory
+- Abstracts of 1 to 2 pages in English or Korean; general talks are screened internally
+- Presenters must be society members and must have registered
+- Posters can compete for a best poster award
+- Not the annual meeting of the Japan society (JSIAM) or a SIAM conference
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: Spring 2026
+  start: 2026-05-15
+  end: 2026-05-17
+  location: Ulsan, Korea (UNIST)
+  url: https://ksiam.org/Conference/ConferenceView.asp?AC=0&CODE=CC20260301&CpPage=272
+  deadlines:
+  - kind: abstract
+    date: 2026-04-10
+    label: Abstracts
+  - kind: other
+    date: 2026-04-24
+    label: Early registration closes
+- year: 2026
+  label: Fall 2026 (annual meeting)
+  start: 2026-11-05
+  end: 2026-11-08
+  location: Jeju, Korea (ICC Jeju)
+  url: https://ksiam.org/Conference/ConferenceView.asp?AC=0&CODE=CC20260801&CpPage=279
+  deadlines:
+  - kind: abstract
+    date: 2026-10-01
+    label: Abstracts (presentation application)
+  - kind: other
+    date: 2026-10-15
+    label: Pre-registration closes
+  - kind: other
+    date: 2026-10-22
+    label: Best poster award application
+sources:
+- https://ksiam.org/conference/conference01_1.asp?AC=0
+- https://ksiam.org/Conference/ConferencePaper.asp?AC=0&CODE=CC20260301&CpPage=P
+- https://ksiam.org/Conference/ConferenceView.asp?AC=0&CODE=CC20260301&CpPage=272
+- https://ksiam.org/Conference/ConferenceView.asp?AC=0&CODE=CC20260301&CpPage=270
+- https://ksiam.org/Conference/ConferenceView.asp?AC=0&CODE=CC20260801&CpPage=277
+- https://ksiam.org/Conference/ConferenceRegistration.asp?AC=0&CODE=CC20260801&CpPage=R
+- https://ksiam.org/Conference/ConferencePaper.asp?AC=0&CODE=CC20260801&CpPage=P
+- https://ksiam.org/Conference/ConferenceView.asp?AC=0&CODE=CC20260801&CpPage=279
+- https://ksiam.org/board/board.asp?b_code=1651&Action=content&GotoPage=1&B_CATE=BBS1
+- https://portal.core.edu.au/conf-ranks/?search=KSIAM&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- 2027 dates (not announced)

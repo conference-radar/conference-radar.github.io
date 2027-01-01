@@ -1,0 +1,65 @@
+id: ife-conference
+name: IFE Conference
+full_name: Institute for the Future of Education Conference
+type: conference
+tier: minor
+areas: [general, ai]
+region: latin-america
+language: mixed
+frequency: annual
+organizer: Institute for the Future of Education, Tecnologico de Monterrey
+organizer_country: [other]
+proceedings: Springer Lecture Notes in Educational Technology (2027); IEEE Xplore (2025)
+archival: true
+indexing: [Scopus]
+fee: 10,000 MXN (about 555 USD) regular; 8,000 MXN for students and alumni of the host university (2027, in person)
+typical:
+  deadline_months: [6]
+  conference_months: [1]
+links:
+  website: https://ifeconference.tec.mx/
+notes:
+- Large educational innovation conference in Monterrey, formerly called CIIE; held since 2014
+- Themes include educational technologies, AI in education and digital transformation
+- Research papers are peer reviewed, in English, 6 to 11 pages in Springer format; they go into the proceedings
+- Innovation papers about teaching practice are a separate category
+- The academic track sits inside an event with more than 500 activities, including talks, panels and an innovation fair
+- 1059 contributions received for 2027, 398 of them research papers
+editions:
+- year: 2025
+  start: 2025-01-28
+  end: 2025-01-30
+  location: Monterrey, Mexico
+  url: https://ifeconference.tec.mx/
+- year: 2027
+  start: 2027-01-26
+  end: 2027-01-28
+  location: Monterrey, Mexico (hybrid)
+  url: https://ifeconference.tec.mx/
+  deadlines:
+  - kind: submission
+    date: 2026-06-30
+    label: Research and innovation papers (extended from 2026-06-15)
+  - kind: notification
+    date: 2026-09-21
+    label: Preliminary for research papers, final for innovation papers
+  - kind: camera_ready
+    date: 2026-10-01
+    label: Revised research papers
+  - kind: notification
+    date: 2026-10-15
+    label: Final for research papers
+  - kind: other
+    date: 2026-11-02
+    label: Presenter registration
+sources:
+- https://ifeconference.tec.mx/en-US
+- https://ifeconference.tec.mx/en-US/objetivos
+- https://ifeconference.tec.mx/en-US/tipos-de-contribuciones
+- https://ifeconference.tec.mx/en-US/memorias-del-congreso
+- https://ifeconference.tec.mx/en-US/registro-experiencia-presencial
+- https://conecta.tec.mx/es/noticias/nacional/educacion/asi-fue-el-segundo-dia-del-ife-conference-2025
+last_verified: 2027-01-01
+unverified:
+- Exact dates of the 2026 edition, which also took place
+- The site describes the review as single-blind in one place and double-blind in another

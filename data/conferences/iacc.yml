@@ -1,0 +1,66 @@
+id: iacc
+name: IACC
+full_name: International Advanced Computing Conference
+type: conference
+tier: minor
+areas: [ai, data, general]
+region: worldwide
+language: english
+frequency: irregular
+organizer: IACC organizing committee (India), with a host institution that changes between editions
+organizer_country: [india]
+proceedings: Springer CCIS
+archival: true
+acceptance_rate: 19% on average (organizer's figure)
+fee: 300 USD academic or industry, 140 USD student (2027, full paper)
+typical:
+  deadline_months: [10, 11]
+  conference_months: [12, 2]
+links:
+  website: https://www.computingconf.com/
+notes:
+- Series started in 2009 at Thapar University; the site lists the 2009 to 2019 editions as IEEE conferences
+- Recent proceedings are in Springer CCIS as revised selected papers, titled Advanced Computing
+- Tracks on machine learning and deep learning, generative AI, reinforcement learning, data science and applied AI
+- Most editions were in India; Malta hosted 2021 and Bali, Indonesia hosted 2024
+- Blind review; papers of at least 10 pages, with a charge above 13 pages (2024 call)
+- No edition is listed between December 2024 (14th) and February 2027 (15th)
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 14th edition
+  start: 2024-12-13
+  end: 2024-12-14
+  location: Bali, Indonesia
+  url: https://computingconf.com/2024/
+  deadlines:
+  - kind: submission
+    date: 2024-10-31
+  - kind: notification
+    date: 2024-11-15
+  - kind: camera_ready
+    date: 2024-11-25
+- year: 2027
+  label: 15th edition
+  start: 2027-02-26
+  end: 2027-02-27
+  url: https://www.computingconf.com/
+  deadlines:
+  - kind: submission
+    date: 2026-11-07
+  - kind: notification
+    date: 2026-11-27
+  - kind: camera_ready
+    date: 2026-12-17
+sources:
+- https://www.computingconf.com/
+- https://www.computingconf.com/registration.php
+- https://computingconf.com/2024/
+- https://computingconf.com/2024/call-for-paper.php
+- https://computingconf.com/2023/
+- https://doi.org/10.1007/978-3-031-84602-1
+- https://portal.core.edu.au/conf-ranks/?search=IACC&by=all&source=ICORE2026
+unverified:
+- "The 2027 place is not stated on the home page (checked 2027-01-01); the venue page still describes an earlier edition in Kolhapur, India"
+- The 2027 site mentions publication by Springer but does not name the series
+last_verified: 2027-01-01

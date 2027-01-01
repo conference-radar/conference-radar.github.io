@@ -1,0 +1,80 @@
+id: kimst
+name: KIMST Conference
+full_name: Korea Institute of Military Science and Technology Annual and Fall Conferences
+name_local: 한국군사과학기술학회 종합·추계학술대회
+type: conference
+tier: domestic
+areas: [communications, systems, general]
+region: korea
+language: korean
+frequency: multiple-per-year
+organizer: KIMST (Korea Institute of Military Science and Technology, 한국군사과학기술학회), with the Agency for Defense Development for the annual conference
+organizer_country: [korea]
+proceedings: KIMST conference proceedings (society website)
+archival: false
+fee: 150,000 KRW member, 180,000 KRW non-member, 110,000 KRW student (fall 2026, pre-registration)
+typical:
+  deadline_months: [4, 9]
+  conference_months: [6, 11]
+links:
+  website: https://conference.kimst.or.kr/
+notes:
+- Domestic defense science and technology conferences; at the edge of the EECS scope
+- "The annual 2026 call has 14 divisions, including sensors and signal processing, information and communications, cyber, AI and autonomy, control, and systems engineering"
+- "The fall 2026 call has seven tracks: ground, naval, aerial and guided weapon systems, information and communication systems, surveillance and reconnaissance, and future warfare and convergence systems"
+- The annual conference (종합학술대회) is in June, usually at ICC Jeju; the fall conference (추계학술대회) is in November, usually at the Daejeon Convention Center
+- Large event, with 1,374 papers at the 2026 annual conference and 582 at the fall 2025 conference
+- Only society members can present; the title and abstract come first, then the paper
+- Authors must clear their paper with their own institution's security rules before submitting
+- Papers whose author does not show up are left out of the proceedings
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: Annual 2026
+  start: 2026-06-10
+  end: 2026-06-12
+  location: Jeju, Korea (ICC Jeju)
+  url: https://conference.kimst.or.kr/?event=15
+  deadlines:
+  - kind: abstract
+    date: 2026-04-24
+    time: "18:00"
+    tz: KST
+    label: Presentation application (title, authors, abstract)
+  - kind: submission
+    date: 2026-05-11
+    label: Papers, until midnight
+  - kind: other
+    date: 2026-05-18
+    label: Pre-registration, until midnight
+- year: 2026
+  label: Fall 2026
+  start: 2026-11-13
+  end: 2026-11-13
+  location: Daejeon, Korea (Daejeon Convention Center)
+  url: https://conference.kimst.or.kr/?event=16
+  deadlines:
+  - kind: abstract
+    date: 2026-09-28
+    label: Presentation application, until midnight (extended from 2026-09-21)
+  - kind: submission
+    date: 2026-10-06
+    label: Papers, until midnight
+  - kind: other
+    date: 2026-10-26
+    label: Pre-registration, until midnight (extended from 2026-10-19)
+sources:
+- https://www.kimst.or.kr/symposium/index.kin?gubun=1
+- https://www.kimst.or.kr/symposium/index.kin?gubun=2
+- https://www.kimst.or.kr/symposium/index.kin?gubun=6
+- https://conference.kimst.or.kr/?event=16
+- https://conference.kimst.or.kr/abstract/index.kin?gubun=1&sgubun=1&event=16
+- https://conference.kimst.or.kr/registration/index.kin?gubun=1&sgubun=1&event=16
+- https://conference.kimst.or.kr/?event=15
+- https://conference.kimst.or.kr/info/index.kin?gubun=1&sgubun=2&event=15
+- https://conference.kimst.or.kr/abstract/index.kin?gubun=1&sgubun=1&event=15
+- https://portal.core.edu.au/conf-ranks/?search=KIMST&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Whether papers are peer reviewed
+- 2027 dates (not announced)

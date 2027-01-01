@@ -1,0 +1,77 @@
+id: mws-css
+name: MWS (CSS)
+full_name: anti-Malware and anti-cyberattacks engineering WorkShop
+name_local: マルウェアとサイバー攻撃対策研究人材育成ワークショップ
+type: workshop
+tier: domestic
+areas: [security]
+region: japan
+language: japanese
+frequency: annual
+organizer: MWS organizing committee set up within IPSJ CSEC (Special Interest Group on Computer Security)
+organizer_country: [japan]
+proceedings: IPSJ Digital Library (as part of the CSS proceedings); not peer-reviewed
+archival: false
+fee: Same as CSS, 15,400 JPY student member, 18,700 JPY student non-member, 39,600 JPY general (2026, early rate until 2026-09-11)
+typical:
+  deadline_months: [8]
+  conference_months: [10]
+links:
+  website: https://www.iwsec.org/mws/about.html
+notes:
+- Started in 2008 around a shared bot observation dataset; held with CSS (Computer Security Symposium) every year
+- Took its current Japanese name in 2024, widening the focus from malware to cyberattacks and offensive security
+- Registration and paper submission are shared with CSS; choose the MWS track when submitting
+- Topics include malware detection and analysis, attack traffic detection, incident response, threat intelligence, digital forensics and vulnerability discovery
+- Provides the MWS Datasets to researchers, used in 358 papers and talks by 2023
+- MWS Cup, a yearly contest on malware analysis and forensics, runs during the event; teams of 1 to 6, students welcome
+- Papers are eligible for the CSS paper awards and for the MWS Best Practical Research Award
+- Hybrid, but speakers must present on-site; separate pre-meeting (July) and post-meeting (December) in 2026
+editions:
+- year: 2025
+  start: 2025-10-27
+  end: 2025-10-31
+  location: Okayama, Japan (with CSS 2025)
+  url: https://www.iwsec.org/mws/2025/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2025-08-01
+    time: "23:59"
+    tz: JST
+    label: Presentation application with abstract (via CSS)
+  - kind: submission
+    date: 2025-08-22
+    time: "17:00"
+    tz: JST
+    label: Final manuscript (camera-ready, no review)
+- year: 2026
+  start: 2026-10-19
+  end: 2026-10-23
+  location: Hamamatsu, Japan (with CSS 2026)
+  url: https://www.iwsec.org/mws/2026/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-08-03
+    time: "23:59"
+    tz: JST
+    label: Presentation application with abstract (via CSS)
+  - kind: submission
+    date: 2026-08-21
+    time: "17:00"
+    tz: JST
+    label: Final manuscript (camera-ready, no review)
+sources:
+- https://www.iwsec.org/mws/about.html
+- https://www.iwsec.org/mws/2026/
+- https://www.iwsec.org/mws/2025/
+- https://www.iwsec.org/mws/2026/mws20261215.html
+- https://www.iwsec.org/mws/mwscup.html
+- https://www.iwsec.org/css/2026/cfp.html
+- https://www.iwsec.org/css/2026/fee.html
+- https://www.iwsec.org/css/2026/submission.html
+last_verified: 2027-01-01
+unverified:
+- Dates are those of the whole CSS week
+- MWS 2027 was discussed at the December 2026 post-meeting, but no dates were published when checked

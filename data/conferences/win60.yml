@@ -1,0 +1,56 @@
+id: win60
+name: WIN 6.0
+full_name: International Conference on Web 6.0 and Industry 6.0
+type: conference
+tier: minor
+areas: [ai, networking, data, general]
+region: south-asia
+language: english
+frequency: annual
+organizer: Institute of Engineering & Management (IEM), Kolkata, with Cardiff Metropolitan University and Algebra Bernays University
+organizer_country: [india]
+proceedings: Springer LNNS
+archival: true
+indexing: [Scopus]
+fee: 200 USD foreign author, 6000 to 8000 INR Indian author (2026, regular)
+typical:
+  deadline_months: [5]
+  conference_months: [7]
+links:
+  website: https://win60.iem.edu.in/
+notes:
+- Run by the CSE (AIML) and CSBS departments of IEM Kolkata; hybrid, with online presentation allowed
+- Tracks on Industry 6.0 (IoT, digital twins, robotics), Web 6.0 (semantic web, edge computing, 5G, cybersecurity) and socio-technical systems
+- Accepted and registered papers are published in Springer Lecture Notes in Networks and Systems
+- Double-blind review through Microsoft CMT; regular papers only, of at least 10 pages, with up to 2 extra pages for a fee
+- The 2025 edition was held in February and the 2026 edition in July, both in Kolkata
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-02-21
+  end: 2025-02-22
+  location: Kolkata, India
+  url: https://2025win60.iem.edu.in/
+  status: confirmed
+- year: 2026
+  start: 2026-07-01
+  end: 2026-07-03
+  location: Kolkata, India (hybrid)
+  url: https://win60.iem.edu.in/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-05-31
+    label: Full papers
+  - kind: notification
+    date: 2026-06-21
+  - kind: camera_ready
+    date: 2026-08-31
+sources:
+- https://win60.iem.edu.in/
+- https://win60.iem.edu.in/call-for-papers/
+- https://win60.iem.edu.in/submission/
+- https://win60.iem.edu.in/registration/
+- https://2025win60.iem.edu.in/
+- https://portal.core.edu.au/conf-ranks/?search=Industry+6.0&by=all&source=ICORE2026
+last_verified: 2027-01-01

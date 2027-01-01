@@ -1,0 +1,58 @@
+id: siems
+name: SIEMS
+full_name: International Conference on Smart Innovations in Energy and Mechanical Systems
+type: conference
+tier: minor
+areas: [general]
+region: europe
+language: english
+frequency: annual
+organizer: National University Zaporizhzhia Polytechnic
+organizer_country: [europe]
+proceedings: Springer LNNS (Lecture Notes in Networks and Systems)
+archival: true
+indexing: [Scopus]
+typical:
+  deadline_months: [12]
+  conference_months: [5]
+links:
+  website: https://siems.zp.edu.ua/
+notes:
+- Run by Zaporizhzhia Polytechnic in Ukraine with support from universities in the UK, Germany and Poland
+- Covers electrical and energy systems, power electronics, smart manufacturing, robotics, drones, and machine learning in manufacturing and transport
+- Hybrid with online sessions on Zoom; video presentations are possible
+- The 2026 proceedings are Springer LNNS volume 2090
+- The site says the proceedings are evaluated for publication in LNNS, so inclusion is not guaranteed in advance
+- Papers of 8 to 10 pages in the Springer template, reviewed by at least two committee members; submission through Springer METEOR
+- At most five co-authors per paper and two papers per person
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-05-11
+  end: 2026-05-13
+  location: Zaporizhzhia, Ukraine
+  url: https://siems.zp.edu.ua/
+  status: confirmed
+- year: 2027
+  start: 2027-05-10
+  end: 2027-05-12
+  location: National University Zaporizhzhia Polytechnic, Zaporizhzhia, Ukraine (hybrid)
+  url: https://siems.zp.edu.ua/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-12-30
+    label: Full papers
+  - kind: notification
+    date: 2027-02-23
+  - kind: camera_ready
+    date: 2027-03-16
+  - kind: other
+    date: 2027-04-27
+    label: Registration
+sources:
+- https://siems.zp.edu.ua/
+- https://siems.zp.edu.ua/assets/docs/agenda.pdf
+- https://link.springer.com/book/9783032315564
+- https://portal.core.edu.au/conf-ranks/?search=SIEMS&by=all&source=ICORE2026
+last_verified: 2027-01-01

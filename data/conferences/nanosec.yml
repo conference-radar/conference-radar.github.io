@@ -1,0 +1,50 @@
+id: nanosec
+name: NanoSec
+full_name: "Workshop on Nano Security: From Nano-Electronics to Secure Systems"
+type: workshop
+tier: minor
+areas: [security, systems]
+region: europe
+language: english
+frequency: irregular
+paused: Not in the DATE 2027 workshop list (checked 2027-01-01)
+organizer: DFG Priority Program Nano Security (University of Stuttgart), co-located with DATE
+organizer_country: [europe]
+proceedings: None (papers optionally posted on the workshop website)
+archival: false
+typical:
+  deadline_months: [2]
+  conference_months: [4]
+links:
+  website: https://spp-nanosecurity.uni-stuttgart.de/nanosec26
+notes:
+- Half-day workshop on the security of new nano-electronic devices such as memristors, spintronics and carbon nanotubes
+- Topics include physical unclonable functions, random number generators, side channels, fault injection and obfuscation
+- Tied to a German DFG priority program funded since 2019, but open to non-members
+- Accepts full 6-page papers or extended abstracts of 1 to 2 pages in IEEE format
+- No formal proceedings, so papers can be submitted elsewhere
+- Registration goes through the DATE conference
+- Not listed in ICORE2026 (the host conference DATE is A)
+editions:
+- year: 2026
+  label: 4th NanoSec
+  start: 2026-04-21
+  end: 2026-04-21
+  location: Verona, Italy (with DATE 2026)
+  url: https://spp-nanosecurity.uni-stuttgart.de/nanosec26
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-02-02
+    label: Full papers or extended abstracts
+  - kind: notification
+    date: 2026-02-16
+  - kind: camera_ready
+    date: 2026-03-10
+    label: PDF for the workshop website (optional)
+sources:
+- https://spp-nanosecurity.uni-stuttgart.de/nanosec26
+- https://date26.date-conference.com/workshop/w02
+- https://date27.date-conference.com/workshop
+- https://portal.core.edu.au/conf-ranks/?search=NanoSec&by=all&source=ICORE2026
+last_verified: 2027-01-01

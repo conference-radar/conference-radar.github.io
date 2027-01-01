@@ -1,0 +1,65 @@
+id: it4llm
+name: IT4LLM (ISIT)
+full_name: Workshop on Information Theory for Large Language Models
+type: workshop
+tier: minor
+areas: [ai, communications]
+region: worldwide
+language: english
+frequency: annual
+organizer: Workshop organizers from Huawei Technologies and McMaster University; co-located with IEEE ISIT
+organizer_country: [china, canada]
+proceedings: IEEE Xplore (planned for 2027, subject to final confirmation by IEEE)
+typical:
+  deadline_months: [2, 4]
+  conference_months: [6, 7]
+links:
+  website: https://niuxueyan.github.io/it4llm2027/
+notes:
+- Half-day workshop at IEEE ISIT on information theory for large language models, and on LLMs as tools for coding and communication
+- One of six workshops at ISIT 2027 in Sorrento; the first edition was at ISIT 2026 in Guangzhou
+- Keynotes, selected contributed papers, posters, a panel and an open problems session
+- "Single-anonymous review in 2027: author names appear on the submission"
+- A paper cannot be under review at the workshop and at the main ISIT 2027 conference at the same time
+- The 2026 edition took papers of up to 5 pages plus one page for references
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition, with IEEE ISIT 2026
+  start: 2026-07-03
+  end: 2026-07-03
+  location: Guangzhou, China
+  url: https://niuxueyan.github.io/it4llm/
+  deadlines:
+  - kind: submission
+    date: 2026-04-07
+  - kind: notification
+    date: 2026-04-21
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-05-01
+    tz: AoE
+    label: Final manuscript (extended from 2026-04-28)
+- year: 2027
+  label: 2nd edition, with IEEE ISIT 2027
+  start: 2027-06-27
+  end: 2027-06-27
+  location: Sorrento, Italy
+  url: https://niuxueyan.github.io/it4llm2027/
+  deadlines:
+  - kind: notification
+    date: 2027-04-01
+  - kind: other
+    date: 2027-04-17
+    label: Early registration
+sources:
+- https://niuxueyan.github.io/it4llm2027/
+- https://niuxueyan.github.io/it4llm/
+- https://niuxueyan.github.io/it4llm/assets/IT4LLM_CfP.pdf
+- https://2027.ieee-isit.org/workshops
+- https://2026.ieee-isit.org/workshops
+- https://portal.core.edu.au/conf-ranks/?search=IT4LLM&by=all&source=ICORE2026
+unverified:
+- The 2027 submission deadline is only given as February 2027, and camera-ready as April 2027, without exact days
+- IEEE Xplore publication for 2027 is not final, and the pages do not say whether the 2026 papers were published there
+last_verified: 2027-01-01

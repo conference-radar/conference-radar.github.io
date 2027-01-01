@@ -1,0 +1,53 @@
+id: icnere
+name: ICNERE
+full_name: International Conference on Nano Electronics Research and Education
+type: conference
+tier: minor
+areas: [general, communications, ai]
+region: asia-pacific
+language: english
+organizer: Shizuoka University and Universitas Indonesia
+organizer_country: [japan, indonesia]
+proceedings: Springer LNEE
+archival: true
+typical:
+  deadline_months: [9]
+  conference_months: [10]
+links:
+  website: https://wwp.shizuoka.ac.jp/icnere2025/
+notes:
+- Joint conference of Shizuoka University (Japan) and Universitas Indonesia
+- Covers nanoelectronics, photonics, NEMS/MEMS, systems on a chip, quantum information technology, RF and fiber communications, power electronics, AI and robotics control
+- The 2023 edition was in Indonesia, the 2025 edition in Hamamatsu, Japan
+- The 2025 edition was held jointly with the 27th Takayanagi Kenjiro Memorial Symposium
+- Extended abstract first; peer-reviewed proceedings papers go to Springer Lecture Notes in Electrical Engineering after the event
+- The 2025 volume has 33 papers
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 6th edition
+  start: 2025-10-21
+  end: 2025-10-23
+  location: Shizuoka University, Hamamatsu, Japan
+  url: https://wwp.shizuoka.ac.jp/icnere2025/
+  status: confirmed
+  deadlines:
+  - kind: other
+    date: 2025-09-05
+    label: Registration
+  - kind: abstract
+    date: 2025-09-19
+    label: Extended abstracts
+  - kind: camera_ready
+    date: 2025-11-03
+    label: Proceedings manuscripts (extended from 2025-10-20)
+sources:
+- https://wwp.shizuoka.ac.jp/icnere2025/
+- https://wwp.shizuoka.ac.jp/icnere2025/about-icnere/
+- https://wwp.shizuoka.ac.jp/icnere2025/proceedings/
+- https://wwp.shizuoka.ac.jp/icnere2025/registration/
+- https://link.springer.com/conference/icnere
+- https://portal.core.edu.au/conf-ranks/?search=ICNERE&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- No next edition announced; the last two were in 2023 and 2025, but the official pages do not state a fixed interval

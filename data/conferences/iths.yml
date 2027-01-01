@@ -1,0 +1,38 @@
+id: iths
+name: ITHS (ISIT)
+full_name: Workshop on Information Theory for Hardware and System Security
+type: workshop
+tier: minor
+areas: [security, crypto]
+region: worldwide
+language: english
+organizer: Workshop organizers from IMT Lucca, Ca' Foscari University of Venice, University of Naples Federico II and Otto von Guericke University Magdeburg; co-located with IEEE ISIT
+organizer_country: [europe]
+proceedings: IEEE Xplore (regular papers, optional for authors)
+archival: true
+typical:
+  conference_months: [6]
+links:
+  website: https://iths2027.github.io/
+notes:
+- First edition in 2027, a half-day workshop and one of six at IEEE ISIT 2027 in Sorrento
+- Covers side-channel and fault leakage, masking, PUFs and random number generators, trusted execution, post-quantum implementations and secure on-device AI
+- Regular papers in ISIT format can go to IEEE Xplore if the authors opt in
+- Two-page extended abstracts are non-archival and presented as posters
+- At least two reviews per submission; the target is three talks and 8 to 12 posters
+- Authors of selected papers will be invited to extend them for a special issue of IEEE JSAIT
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: 1st edition, with IEEE ISIT 2027
+  start: 2027-06-27
+  end: 2027-06-27
+  location: Sorrento, Italy
+  url: https://iths2027.github.io/
+sources:
+- https://iths2027.github.io/
+- https://2027.ieee-isit.org/workshops
+- https://portal.core.edu.au/conf-ranks/?search=ITHS&by=all&source=ICORE2026
+unverified:
+- Submission, notification and camera-ready dates are to be announced; the call for papers is planned for January 2027
+last_verified: 2027-01-01

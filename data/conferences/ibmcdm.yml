@@ -1,0 +1,62 @@
+id: ibmcdm
+name: IMCDM/MCDA
+full_name: Iberian Conference on Multi-Criteria Decision Making/Analysis
+type: conference
+tier: minor
+areas: [ai, general]
+region: europe
+language: mixed
+frequency: biennial
+organizer: Spanish Network on MCDM (GEDM), the Portuguese operational research society APDIO and the host university
+organizer_country: [europe]
+proceedings: Conference proceedings of extended abstracts (with DOI, 2027)
+archival: true
+fee: "200 EUR regular, 150 EUR student (2027, early bird)"
+typical:
+  deadline_months: [2]
+  conference_months: [5]
+links:
+  website: https://multicriterio.es/IIMCDM-MCDA27.html
+notes:
+- Spanish and Portuguese conference on multi-criteria decision making, multi-objective optimization, preference learning and decision support systems
+- Started in 2025 as a joint event of the two national communities; the Spanish group has held its own meetings since 2003
+- First edition in Coimbra (2025), second in Valencia (2027)
+- The official languages are English, Spanish and Portuguese
+- Submissions are extended abstracts of 6 to 8 pages, peer reviewed by the scientific committee, for an oral or poster presentation
+- The 2025 proceedings were published as a book with ISBN by INESC Coimbra and are free to download
+- Extended versions can go to a special issue of the Journal of Multi-Criteria Decision Analysis (Wiley)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st edition
+  start: 2025-05-08
+  end: 2025-05-09
+  location: University of Coimbra, Coimbra, Portugal
+  url: https://multicriterio.es/IMCDM-MCDA25.html
+  deadlines:
+  - kind: submission
+    date: 2025-02-28
+    label: Oral presentations and posters
+  - kind: notification
+    date: 2025-03-14
+- year: 2027
+  label: 2nd edition
+  start: 2027-05-27
+  end: 2027-05-29
+  location: Universitat Politècnica de València, Valencia, Spain
+  url: https://multicriterio.es/IIMCDM-MCDA27.html
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-02-15
+    label: Extended abstracts (oral and poster)
+  - kind: notification
+    date: 2027-03-31
+sources:
+- https://multicriterio.es/IIMCDM-MCDA27.html
+- https://multicriterio.es/IMCDM-MCDA25.html
+- https://ocs.editorial.upv.es/index.php/Iberian/Iberian27
+- https://portal.core.edu.au/conf-ranks/?search=MCDM&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Deadline time zone not stated

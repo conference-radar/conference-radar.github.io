@@ -1,0 +1,81 @@
+id: ictiee
+name: ICTIEE
+full_name: International Conference on Transformations in Engineering Education
+type: conference
+tier: minor
+areas: [general]
+region: south-asia
+language: english
+frequency: annual
+organizer: IUCEE Foundation with a host college (Saintgits College of Engineering in 2027)
+organizer_country: [india]
+proceedings: Journal of Engineering Education Transformations (JEET), special issue for selected papers
+archival: false
+fee: 11,800 INR member author, 12,980 INR non-member author, 5,900 to 7,080 INR delegate (2027, early bird with GST)
+typical:
+  deadline_months: [8]
+  conference_months: [1]
+links:
+  website: https://ictiee.org/
+notes:
+- Flagship engineering education conference of the IUCEE Foundation, 14th edition in 2027; the scope is teaching and learning, not EECS research as such
+- Held in India every January (Mysuru 2023, Hubballi 2024, Hyderabad 2025, Bengaluru 2026, Kottayam 2027)
+- Selected and presented research papers go to a special issue of JEET, a Scopus-indexed journal, which takes at least 4 months after the conference
+- Separate track for practice papers of up to 4 pages, published in JETLP without a fee (2027)
+- Double-blind review; similarity above 12% or an AI detection score above 25% in Turnitin means desk rejection (2027)
+- Not found in ICORE2026
+editions:
+- year: 2026
+  start: 2026-01-07
+  end: 2026-01-10
+  location: Bengaluru, India (GITAM Deemed to be University)
+  url: https://ictiee.org/ictiee2026/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-08-31
+    label: Full papers (extended from 2025-08-15)
+  - kind: submission
+    date: 2025-09-01
+    label: Best practices
+  - kind: notification
+    date: 2025-11-15
+    label: Full papers
+  - kind: camera_ready
+    date: 2025-11-30
+    label: Full papers
+- year: 2027
+  start: 2027-01-07
+  end: 2027-01-09
+  location: Kottayam, Kerala, India (Saintgits College of Engineering)
+  url: https://ictiee.org/ictiee2027/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-08-07
+    label: Research papers (extended from 2026-07-31)
+  - kind: submission
+    date: 2026-08-31
+    label: Practice papers
+  - kind: notification
+    date: 2026-11-01
+    label: Practice papers
+  - kind: notification
+    date: 2026-11-10
+    label: Research papers (extended from 2026-10-31)
+  - kind: camera_ready
+    date: 2026-11-15
+  - kind: other
+    date: 2026-12-15
+    label: Early bird registration (extended from 2026-11-30)
+sources:
+- https://ictiee.org/ictiee2027/
+- https://ictiee.org/ictiee2026/
+- https://ictiee.org/ictiee2025/
+- https://ictiee.org/ictiee2024/
+- https://ictiee.org/ictiee2023/
+- https://portal.core.edu.au/conf-ranks/?search=ICTIEE&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Deadline time zone not stated
+- Not checked against the CCF 2026 list

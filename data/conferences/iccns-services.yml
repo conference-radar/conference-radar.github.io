@@ -1,0 +1,82 @@
+id: iccns-services
+name: ICCNS (Intelligent Computing)
+full_name: International Conference on Intelligent Computing, Communication, Networking and Services
+type: conference
+tier: minor
+areas: [networking, ai, communications, security]
+region: europe
+language: english
+frequency: annual
+organizer: ICCNS steering committee; hosted with the Romanian-American University in 2026
+organizer_country: [europe]
+proceedings: IEEE Xplore
+archival: true
+fee: 800 USD non-member, 750 USD IEEE member, 700 USD IEEE student member (2026, early rate)
+typical:
+  deadline_months: [6, 7]
+  conference_months: [9]
+links:
+  website: https://iccns-conference.org/2026/
+notes:
+- AI for networking, IoT, edge computing, 5G and 6G, blockchain and security; seven tracks plus workshops
+- First held in 2023; co-sponsored by the IEEE Bulgaria Section in 2025
+- Proceedings of the earlier editions are in IEEE Xplore
+- Full papers up to 8 pages; 2 extra pages at 75 USD each
+- At least one author must register and present, onsite or online
+- Held in Valencia (2023), Dubrovnik (2024), Varna (2025) and Bucharest (2026)
+- Different from ICCNS, the International Conference on Communication and Network Security
+- Not listed in the CORE ICORE2026 portal
+editions:
+- year: 2025
+  label: 3rd
+  start: 2025-09-01
+  end: 2025-09-04
+  location: Varna, Bulgaria
+  url: http://iccns-conference.org/2025/
+  deadlines:
+  - kind: submission
+    date: 2025-06-15
+    label: Full papers
+  - kind: notification
+    date: 2025-07-10
+  - kind: camera_ready
+    date: 2025-08-12
+- year: 2026
+  label: 4th
+  start: 2026-09-22
+  end: 2026-09-25
+  location: Bucharest, Romania
+  url: https://iccns-conference.org/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-07-05
+    label: Main track
+  - kind: notification
+    date: 2026-07-15
+    label: Main track
+  - kind: submission
+    date: 2026-07-30
+    label: Special tracks and workshops
+  - kind: camera_ready
+    date: 2026-08-20
+    label: Main track
+  - kind: notification
+    date: 2026-08-20
+    label: Special tracks and workshops
+  - kind: camera_ready
+    date: 2026-08-30
+    label: Special tracks and workshops
+sources:
+- https://iccns-conference.org/2026/
+- https://iccns-conference.org/2026/registration.php
+- https://iccns-conference.org/2026/committee.php
+- https://iccns-conference.org/2026/cameraready.php
+- https://iccns-conference.org/2026/program.php
+- http://iccns-conference.org/2025/
+- http://iccns-conference.org/2024/
+- http://iccns-conference.org/2023/
+- "https://api.crossref.org/works?query.container-title=Intelligent+Computing+Communication+Networking+and+Services&filter=from-pub-date:2024"
+- "https://portal.core.edu.au/conf-ranks/?search=ICCNS&by=all&source=ICORE2026"
+last_verified: 2027-01-01
+unverified:
+- IEEE Xplore inclusion of the 2026 papers is announced but was not confirmed

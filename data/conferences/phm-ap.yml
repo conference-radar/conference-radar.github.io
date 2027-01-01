@@ -1,0 +1,70 @@
+id: phm-ap
+name: PHM-AP
+full_name: Asia Pacific Conference of the Prognostics and Health Management Society
+type: conference
+tier: minor
+areas: [systems, ai]
+region: asia-pacific
+language: english
+frequency: biennial
+organizer: Prognostics and Health Management Society (PHM Society)
+organizer_country: [international]
+proceedings: PHM Society open-access proceedings (papers.phmsociety.org)
+archival: true
+fee: 1,400 SGD early, 1,600 SGD standard; students 1,200 and 1,400 SGD (2025)
+typical:
+  deadline_months: [8, 9]
+  conference_months: [12]
+links:
+  website: https://phmap2027.com/
+notes:
+- Asia Pacific conference of the PHM Society on fault diagnosis, prognostics and predictive maintenance, with many machine learning papers; also written PHMAP
+- Held in odd years since 2017
+- Papers are free to read on the PHM Society site and have DOIs
+- An abstract was optional in 2025; a full paper could be submitted without one
+- Each paper needs its own professional registration, and papers that are not presented are left out of the proceedings (2025)
+- The 2027 call adds topics on large language models, foundation models and agentic AI for maintenance
+- The society also runs a North American conference (PHM Society Conference) and a European one (PHME)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-12-08
+  end: 2025-12-11
+  location: Singapore Management University, Singapore
+  url: https://phmap25.org/
+  deadlines:
+  - kind: abstract
+    date: 2025-07-15
+    label: Abstracts, optional (extended from 2025-06-30)
+  - kind: submission
+    date: 2025-09-15
+    label: Full papers (extended from 2025-08-15)
+  - kind: notification
+    date: 2025-10-15
+  - kind: camera_ready
+    date: 2025-11-10
+- year: 2027
+  location: Singapore
+  url: https://phmap2027.com/
+  deadlines:
+  - kind: abstract
+    date: 2027-06-30
+    label: Abstracts (submission opens 2027-01-15)
+  - kind: submission
+    date: 2027-08-15
+    label: Full papers (submission opens 2027-05-01)
+  - kind: notification
+    date: 2027-09-15
+sources:
+- https://phmap2027.com/
+- https://phmap2027.com/important-dates.html
+- https://phmap2027.com/call-for-papers.html
+- https://phmap25.org/
+- https://phmap25.org/venue.html
+- https://phmap25.org/registration.html
+- https://papers.phmsociety.org/index.php/phmap
+- https://papers.phmsociety.org/index.php/phmap/issue/archive
+- https://portal.core.edu.au/conf-ranks/?search=Prognostics&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2027 site gives the conference date only as December 2027, without days or venue

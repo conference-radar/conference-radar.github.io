@@ -1,0 +1,54 @@
+id: pavetrust
+name: PAVeTrust
+full_name: Workshop on Program Analysis and Verification on Trusted Platforms
+type: workshop
+tier: minor
+areas: [security, software]
+region: worldwide
+language: english
+frequency: irregular
+paused: "Not in the ACSAC 2025 or 2026 workshop lists and no edition after 2024 on its site (checked 2027-01-01)"
+organizer: Researchers from TU Dresden and TBTL Oxford
+organizer_country: [europe]
+proceedings: None (participants only)
+archival: false
+typical:
+  deadline_months: [7]
+  conference_months: [9, 12]
+links:
+  website: https://pavetrust.github.io/
+notes:
+- Formal methods, program analysis and verification for trusted hardware such as TEEs and TPMs, and remote attestation
+- Held with ACSAC from 2021 to 2023 and with FM 2024 (Formal Methods) in Milan
+- No formal proceedings; papers and slides go only to registered attendees in an online repository
+- Single-blind review; research papers of up to 6 pages or extended abstracts of up to 2 pages, which may cover recently published work
+- The 2024 workshop was hybrid, with a 50 EUR virtual fee
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 4th PAVeTrust (with FM 2024)
+  start: 2024-09-09
+  end: 2024-09-09
+  location: Milan, Italy (hybrid)
+  url: https://pavetrust.github.io/
+  deadlines:
+  - kind: submission
+    date: 2024-07-28
+    label: Papers (extended)
+  - kind: notification
+    date: 2024-08-11
+  - kind: camera_ready
+    date: 2024-08-19
+sources:
+- https://pavetrust.github.io/
+- https://pavetrust.github.io/call-for-papers/
+- https://pavetrust.github.io/committees/
+- https://pavetrust.github.io/previous-editions/
+- https://www.acsac.org/2023/workshops/pavetrust/
+- https://www.fm24.polimi.it/
+- https://www.acsac.org/2025/workshops/
+- https://www.acsac.org/2026/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=PAVeTrust&by=all&source=ICORE2026
+unverified:
+- Original 2024 submission deadline before the extension is not shown
+last_verified: 2027-01-01

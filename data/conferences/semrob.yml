@@ -1,0 +1,55 @@
+id: semrob
+name: SemRob
+full_name: Workshop on Semantic Reasoning and Goal Understanding in Robotics
+type: workshop
+tier: minor
+areas: [ai, vision]
+region: worldwide
+language: english
+frequency: annual
+organizer: Workshop organizers (Carnegie Mellon University, Bosch Center for AI and others)
+organizer_country: [international]
+proceedings: None (non-archival, papers posted on the workshop website)
+archival: false
+typical:
+  deadline_months: [6]
+  conference_months: [6, 7]
+links:
+  website: https://semrob.github.io/
+notes:
+- Half-day workshop at Robotics Science and Systems (RSS), held every year since 2024 (Delft 2024, Los Angeles 2025, Sydney 2026)
+- Covers semantic representations, vision-language-action models, neuro-symbolic methods, world models and safe robot learning
+- Papers of 4 or 8 pages plus references in the RSS template, double-blind review on OpenReview (2026)
+- New, under-review or recently published work is welcome
+- All accepted papers get a poster; the best ones also get a spotlight talk, and there is a best paper award
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 3rd edition
+  start: 2026-07-17
+  end: 2026-07-17
+  location: Sydney, Australia (University of Technology Sydney, with RSS 2026)
+  url: https://semrob.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-06-18
+    time: "23:59"
+    tz: AoE
+    label: Papers (extended from 2026-06-08)
+  - kind: notification
+    date: 2026-06-29
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-07-05
+    time: "23:59"
+    tz: AoE
+sources:
+- https://semrob.github.io/
+- https://semrob.github.io/2025.html
+- https://semrob.github.io/2024.html
+- https://portal.core.edu.au/conf-ranks/?search=SemRob&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- No 2027 edition announced on the workshop site

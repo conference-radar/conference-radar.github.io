@@ -1,0 +1,70 @@
+id: lap-logic
+name: LAP
+full_name: International Conference on Logic and Applications
+type: conference
+tier: minor
+areas: [general, security]
+region: europe
+language: english
+frequency: annual
+organizer: Course directors from University of Zagreb, University of Novi Sad, Mathematical Institute SANU (Belgrade), University of Bern and University of Pennsylvania, at the Inter University Center Dubrovnik
+organizer_country: [europe]
+proceedings: None (book of abstracts on the conference website)
+archival: false
+fee: 55 EUR (2026), paid in cash on arrival
+typical:
+  deadline_months: [6, 7]
+  conference_months: [9]
+links:
+  website: https://lap.math.hr/
+notes:
+- Small conference on logic and its applications in computer science (proof theory, type theory, lambda calculus, process calculi, interactive theorem provers, security and privacy)
+- Held in Dubrovnik, Croatia, every September since 2013 (now at the Inter University Center); the first event was in June 2012, next to LICS 2012
+- The 2026 book of abstracts describes the event as a hybrid meeting
+- Submissions are abstracts of at most three pages in LaTeX, sent by email
+- Accepted abstracts appear in a book of abstracts on the website, not in a formal proceedings series
+- Student sessions are organized
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 14th edition
+  start: 2025-09-24
+  end: 2025-09-28
+  location: Inter University Center, Dubrovnik, Croatia
+  url: https://lap.math.hr/LAP2025/
+  deadlines:
+  - kind: abstract
+    date: 2025-06-30
+    label: Abstract of up to 3 pages (extended from 2025-06-15)
+  - kind: notification
+    date: 2025-07-10
+    label: (extended from 2025-07-01)
+  - kind: camera_ready
+    date: 2025-07-16
+    label: Final version (extended from 2025-07-08)
+- year: 2026
+  label: 15th edition
+  start: 2026-09-23
+  end: 2026-09-27
+  location: Inter University Center, Dubrovnik, Croatia
+  url: https://lap.math.hr/LAP2026/
+  deadlines:
+  - kind: abstract
+    date: 2026-07-10
+    label: Abstract of up to 3 pages (extended from 2026-06-30)
+  - kind: notification
+    date: 2026-07-15
+    label: (extended from 2026-07-10)
+  - kind: camera_ready
+    date: 2026-07-20
+    label: Final version (extended from 2026-07-15)
+sources:
+- https://lap.math.hr/
+- http://lap.math.hr/LAP2026
+- http://lap.math.hr/LAP2025
+- http://lap.math.hr/LAP2026/files/Book%20of%20Abstracts.pdf
+- https://portal.core.edu.au/conf-ranks/?search=Logic+and+Applications&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- LAP 2027 is not announced yet
+- Deadline time zone not stated

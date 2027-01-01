@@ -1,0 +1,53 @@
+id: lplr
+name: LPLR
+full_name: Workshop on Logic Programming and Legal Reasoning
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: irregular
+paused: Not in the ICLP 2026 workshop proceedings (checked 2027-01-01)
+organizer: Workshop chairs from University of Huddersfield and Swansea University (2025), at ICLP
+organizer_country: [europe]
+proceedings: CEUR-WS (joint proceedings of the ICLP workshops)
+archival: true
+typical:
+  deadline_months: [6]
+  conference_months: [7, 9]
+links:
+  website: https://lplr2025.legaltech.wales/
+notes:
+- Workshop of ICLP on logic programming for representing and reasoning over laws and regulations, such as compliance checking, normative systems and deontic logic
+- Papers of the 2023 and 2025 editions are in the joint ICLP workshop volumes of CEUR-WS (Vol-3437 and Vol-4117); the 2024 volume has no LPLR section
+- Small workshop; three papers in the 2025 program
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2025
+  start: 2025-09-12
+  end: 2025-09-12
+  location: Rende, Italy (with ICLP 2025)
+  url: https://lplr2025.legaltech.wales/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-06-15
+    tz: AoE
+    label: Extended
+  - kind: notification
+    date: 2025-06-30
+    tz: AoE
+    label: Extended
+  - kind: camera_ready
+    date: 2025-07-15
+    tz: AoE
+    label: Extended
+sources:
+- https://lplr2025.legaltech.wales/
+- https://iclp25.demacs.unical.it/workshops-school-and-dc/workshops
+- https://ceur-ws.org/Vol-4117/
+- https://ceur-ws.org/Vol-3437/
+- https://ceur-ws.org/Vol-3799/
+- https://ceur-ws.org/Vol-4311/
+- https://portal.core.edu.au/conf-ranks/?search=LPLR&by=all&source=ICORE2026
+last_verified: 2027-01-01

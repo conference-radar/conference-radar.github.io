@@ -1,0 +1,88 @@
+id: sdss
+name: SDSS
+full_name: Symposium on Data Science and Statistics
+type: conference
+tier: minor
+areas: [data, ai]
+region: north-america
+language: english
+frequency: annual
+organizer: American Statistical Association (ASA)
+organizer_country: [usa]
+proceedings: None (refereed abstracts; talks can be submitted to the Journal of Data Science)
+archival: false
+acceptance_rate: About 50% expected for refereed talks (2027)
+fee: 750 USD non-member, 550 USD ASA member, 435 USD speaker, 280 USD student (2027, through March 25)
+typical:
+  deadline_months: [12]
+  conference_months: [4]
+links:
+  website: https://ww2.amstat.org/meetings/sdss/2027/
+notes:
+- Annual meeting of the American Statistical Association where statistics meets computer science; moves between US cities (Salt Lake City 2025, Milwaukee 2026, Pittsburgh 2027)
+- Tracks are data science applications, education and professional development, systems and infrastructure, and AI and LLM applications
+- Refereed talks need a 2,000-character abstract and a two-page extended abstract; the review is blind
+- Lightning talks have a later deadline in February and come with an electronic poster
+- The Journal of Data Science published a special issue with papers from SDSS 2025
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 9th edition
+  start: 2026-04-28
+  end: 2026-05-01
+  location: Milwaukee, Wisconsin, USA
+  url: https://ww2.amstat.org/meetings/sdss/2026/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-12-10
+    time: "23:59"
+    tz: EST
+    label: Refereed abstracts
+  - kind: submission
+    date: 2026-02-05
+    time: "23:59"
+    tz: EST
+    label: Lightning talks
+  - kind: notification
+    date: 2026-03-03
+    label: Lightning talks
+- year: 2027
+  start: 2027-04-27
+  end: 2027-04-29
+  location: Pittsburgh, Pennsylvania, USA
+  url: https://ww2.amstat.org/meetings/sdss/2027/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-12-06
+    time: "23:59"
+    tz: EST
+    label: Refereed abstracts
+  - kind: other
+    date: 2026-12-10
+    label: Panel proposals
+  - kind: notification
+    date: 2027-01-15
+    label: Panel proposals
+  - kind: submission
+    date: 2027-02-05
+    time: "23:59"
+    tz: EST
+    label: Lightning talks
+  - kind: other
+    date: 2027-03-25
+    label: Early and speaker registration
+sources:
+- https://ww2.amstat.org/meetings/sdss/2027/
+- https://ww2.amstat.org/meetings/sdss/2027/submitanabstract.cfm
+- https://ww2.amstat.org/meetings/sdss/2027/participationguidelines.cfm
+- https://ww2.amstat.org/meetings/sdss/2027/registration.cfm
+- https://ww2.amstat.org/meetings/sdss/2026/
+- https://ww2.amstat.org/meetings/sdss/2026/submitanabstract.cfm
+- https://ww2.amstat.org/meetings/sdss/2025/
+- https://www.amstat.org/meetings/symposium-on-data-science-amp-statistics
+- https://portal.core.edu.au/conf-ranks/?search=SDSS&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- "Decisions on refereed talks for 2027 are announced only as early January 2027"

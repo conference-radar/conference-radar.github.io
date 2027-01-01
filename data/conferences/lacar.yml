@@ -1,0 +1,55 @@
+id: lacar
+name: LACAR
+full_name: Latin American Congress on Automation and Robotics
+type: conference
+tier: minor
+areas: [ai, vision, general]
+region: latin-america
+language: english
+frequency: biennial
+organizer: Pontificia Universidad Catolica del Peru and Universidad Nacional de San Antonio Abad del Cusco (2025 hosts), with a committee from universities in Latin America, Spain, Luxembourg and the USA
+organizer_country: [other]
+proceedings: Springer LNNS (Advances in Automation and Robotics Research)
+archival: true
+typical:
+  deadline_months: [9]
+  conference_months: [11]
+links:
+  website: https://lacar2025.pucp.edu.pe/
+notes:
+- Automation and robotics congress; the 2025 edition was the fifth
+- Topics include control, AI, computer vision, mapping and navigation, human-robot interaction, multi-robot systems and field, medical and educational robots
+- "Earlier editions: Panama City 2017, Cali 2019, Monterrey 2021 and San Salvador 2023, each with a Springer LNNS volume"
+- Digests of up to 8 pages (10 with references) in English through Microsoft CMT, then the final paper in Springer style
+- At most two papers per presenting author, the second at extra cost
+- Not the IEEE Latin American Robotics Symposium (LARS)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-11-10
+  end: 2025-11-12
+  location: Cusco, Peru
+  url: https://lacar2025.pucp.edu.pe/
+  deadlines:
+  - kind: submission
+    date: 2025-09-17
+    label: Digests
+  - kind: notification
+    date: 2025-10-01
+  - kind: camera_ready
+    date: 2025-10-19
+sources:
+- https://lacar2025.pucp.edu.pe/index.htm
+- https://lacar2025.pucp.edu.pe/digest-submission.html
+- https://lacar2025.pucp.edu.pe/committees.html
+- https://api.crossref.org/works/10.1007/978-3-032-18982-0
+- https://api.crossref.org/works/10.1007/978-3-032-18982-0_7
+- https://api.crossref.org/works/10.1007/978-3-031-54763-8
+- https://api.crossref.org/works/10.1007/978-3-030-90033-5
+- https://api.crossref.org/works/10.1007/978-3-030-40309-6
+- https://api.crossref.org/works/10.1007/978-3-319-54377-2
+- https://portal.core.edu.au/conf-ranks/?search=LACAR&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Next edition (expected 2027) not announced on the pages checked
+- Registration fees

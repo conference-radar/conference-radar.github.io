@@ -1,0 +1,87 @@
+id: nordes
+name: Nordes
+full_name: Nordic Design Research Conference
+type: conference
+tier: minor
+areas: [general]
+region: europe
+language: english
+frequency: biennial
+organizer: Nordes (Nordic Design Research network), hosted by the University of Lapland in 2027
+organizer_country: [europe]
+proceedings: DRS Digital Library (Design Research Society, open access)
+archival: true
+fee: 485 EUR regular, 270 EUR student (2027, early bird until 2027-02-14)
+typical:
+  deadline_months: [2, 9]
+  conference_months: [4, 6, 8]
+links:
+  website: https://www.nordes.org/
+notes:
+- Design research conference of the Nordic countries; the 2027 call also covers emerging technologies (AI and XR)
+- Held every odd year since 2005, always in a Nordic country (Kolding 2021, Norrköping 2023, Oslo 2025, Rovaniemi 2027)
+- "2027 theme: Planetary Design"
+- Full papers of up to 10 pages and exploratory papers of up to 6 pages, without references, reviewed anonymously
+- Also has workshops, demos, films, an exhibition and a doctoral consortium
+- Proceedings of all editions are open access in the DRS Digital Library
+- Presenters must register by 31 January 2027 to be in the programme and proceedings
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 11th conference, Relational Design
+  start: 2025-08-06
+  end: 2025-08-08
+  location: Oslo Metropolitan University, Oslo, Norway
+  url: https://uni.oslomet.no/nordes2025/
+  deadlines:
+  - kind: submission
+    date: 2025-02-21
+    label: Full and exploratory papers (extended from 2025-02-14)
+  - kind: submission
+    date: 2025-02-28
+    label: Workshops, exhibition and doctoral consortium
+  - kind: notification
+    date: 2025-04-07
+  - kind: camera_ready
+    date: 2025-04-30
+- year: 2027
+  label: Planetary Design
+  start: 2027-04-26
+  end: 2027-04-28
+  location: University of Lapland, Rovaniemi, Finland
+  url: https://ulapland.fi/en/event/nordes2027/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-09-14
+    tz: AoE
+    label: Full papers, exploratory papers and films (papers extended from 2026-09-01)
+  - kind: submission
+    date: 2026-09-30
+    tz: AoE
+    label: Workshops, exhibition, demos and doctoral consortium (extended from 2026-09-14)
+  - kind: notification
+    date: 2026-10-29
+    label: Papers and demos
+  - kind: notification
+    date: 2026-11-09
+    label: Workshops, exhibition and doctoral consortium
+  - kind: notification
+    date: 2026-11-16
+    label: Films
+  - kind: camera_ready
+    date: 2026-11-30
+sources:
+- https://www.nordes.org/
+- https://ulapland.fi/en/event/nordes2027/
+- https://ulapland.fi/en/event/nordes2027/contributions/
+- https://nordes.org/previous_conferences.html
+- https://uni.oslomet.no/nordes2025/
+- https://uni.oslomet.no/nordes2025/contributions/
+- https://ulapland.fi/en/event/nordes2027/registration/
+- https://dl.designresearchsociety.org/nordes/
+- https://portal.core.edu.au/conf-ranks/?search=Nordes&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- "The nordes.org home page still shows earlier 2026 dates (notification 26 October, camera-ready 26 November); the dates here are from the 2027 conference page"
+- "The registration page calls 31 January 2027 the early bird deadline for presenters, but lists early bird fees until 14 February 2027"

@@ -1,0 +1,54 @@
+id: r2-fm
+name: R2-FM
+full_name: Workshop on Reliable and Responsible Foundation Models
+type: workshop
+tier: minor
+areas: [ai, nlp]
+region: worldwide
+language: english
+frequency: irregular
+paused: Not among the ICLR 2026 and ICML 2026 workshops, and the official site still shows the 2025 edition (checked 2027-01-01)
+organizer: Academic workshop organizers (Mohit Bansal, Huaxiu Yao, Giulia Fanti, Steven Wu and others), with the host conference (ICLR or ICML)
+organizer_country: [usa]
+proceedings: None (non-archival; accepted papers are made public)
+archival: false
+typical:
+  deadline_months: [2, 5]
+  conference_months: [5, 7]
+links:
+  website: https://r2-fm.github.io/
+notes:
+- First edition at ICLR 2024 (Vienna, 2024-05-11), second edition at ICML 2025 (Vancouver)
+- Covers evaluation, causes and mitigation of unreliable or irresponsible behavior of foundation models, governance, guarantees and applications
+- Technical papers up to 9 pages and vision or position papers up to 4 pages (2025)
+- Double-blind review; work under review or recently accepted elsewhere is allowed
+- Hybrid format in both editions
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 2nd edition, with ICML 2025
+  start: 2025-07-19
+  end: 2025-07-19
+  location: Vancouver, Canada (with ICML 2025)
+  url: https://r2-fm.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-05-30
+    tz: AoE
+  - kind: notification
+    date: 2025-06-26
+    tz: AoE
+  - kind: camera_ready
+    date: 2025-07-04
+    tz: AoE
+sources:
+- https://r2-fm.github.io/
+- https://r2-fm.github.io/index_2024_iclr.html
+- https://icml.cc/virtual/2025/events/workshop
+- https://icml.cc/Conferences/2025
+- https://iclr.cc/Conferences/2024
+- https://icml.cc/virtual/2026/events/workshop
+- https://iclr.cc/virtual/2026/events/workshop
+- https://portal.core.edu.au/conf-ranks/?search=R2-FM&by=all&source=ICORE2026
+last_verified: 2027-01-01

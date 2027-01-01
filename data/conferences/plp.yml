@@ -1,0 +1,63 @@
+id: plp
+name: PLP
+full_name: Workshop on Probabilistic Logic Programming
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: annual
+paused: No 2026 edition on the series page, and no PLP section in the ICLP 2026 joint workshop proceedings (checked 2027-01-01)
+organizer: Volunteer organizers from the logic programming community (University of Ferrara and CNRS in 2025)
+organizer_country: [europe]
+proceedings: CEUR-WS (joint volume of the ICLP workshops)
+archival: true
+typical:
+  deadline_months: [5, 6, 8]
+  conference_months: [7, 9, 10]
+links:
+  website: https://stoics.org.uk/plp/
+notes:
+- Workshop on combining logic programming with probability, including neuro-symbolic reasoning and probabilistic answer set programming
+- Held every year from 2014 to 2025, with ICLP in most years and with ILP in 2016, 2017 and 2018
+- Full papers of 6 to 15 pages, work in progress of 2 to 5 pages, and recently published papers
+- CEUR-WS Vol-4117, the joint proceedings of the ICLP 2025 workshops, contains only one of the three papers presented at PLP 2025
+- Small and informal; the 2025 edition was one late afternoon with three papers and an invited talk
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 11th edition
+  start: 2024-10-13
+  end: 2024-10-13
+  location: Dallas, TX, USA (hybrid, with ICLP 2024)
+  url: https://stoics.org.uk/~plp2024/
+  deadlines:
+  - kind: submission
+    date: 2024-08-11
+    label: Papers (extended)
+  - kind: notification
+    date: 2024-09-05
+    label: Extended
+- year: 2025
+  label: 12th edition
+  start: 2025-09-13
+  end: 2025-09-13
+  location: Rende, Italy (with ICLP 2025)
+  url: https://stoics.org.uk/~plp2025/
+  deadlines:
+  - kind: submission
+    date: 2025-06-15
+    label: Papers (extended)
+  - kind: notification
+    date: 2025-07-10
+  - kind: camera_ready
+    date: 2025-09-01
+sources:
+- https://stoics.org.uk/plp/
+- https://stoics.org.uk/~plp2025/
+- https://stoics.org.uk/~plp2024/
+- https://stoics.org.uk/~plp2023/
+- https://ceur-ws.org/Vol-4117/
+- https://ceur-ws.org/Vol-4311/
+- https://portal.core.edu.au/conf-ranks/?search=PLP&by=all&source=ICORE2026
+last_verified: 2027-01-01

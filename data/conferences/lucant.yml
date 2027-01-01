@@ -1,0 +1,63 @@
+id: lucant
+name: LuCaNT
+full_name: LMFDB, Computation, and Number Theory
+type: conference
+tier: minor
+areas: [data]
+region: worldwide
+language: english
+frequency: biennial
+organizer: LuCaNT organizers (Arizona State University, University of Bristol, Mount Holyoke College and MIT)
+organizer_country: [usa, europe]
+proceedings: arXiv overlay proceedings (2027); AMS Contemporary Mathematics (2023 and 2025)
+archival: true
+typical:
+  deadline_months: [1]
+  conference_months: [6, 7]
+links:
+  website: https://lucant.org/
+notes:
+- Conference on mathematical databases and computational number theory, named after the LMFDB (L-functions and Modular Forms Database); a mathematics venue close to ANTS
+- Held at ICERM in Providence in 2023 and 2025, and planned at CIRM in Luminy, France, in 2027
+- Papers are peer reviewed, and code should be in a public repository for the reviewers
+- For 2027 an AI agent does the code review and also checks papers for major errors; the editorial board decides
+- For 2027 papers must be on arXiv before submission through EditFlow
+- Accepted papers need not be presented; speakers are invited from among the accepted papers
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2025
+  label: 2nd edition
+  start: 2025-07-07
+  end: 2025-07-11
+  location: Providence, RI, USA (ICERM)
+  url: https://icerm.brown.edu/program/topical_workshop/tw-25-lucant
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-01-24
+- year: 2027
+  label: 3rd edition
+  start: 2027-06-21
+  end: 2027-06-25
+  location: Luminy, Marseille, France (CIRM)
+  url: https://conferences.cirm-math.fr/3730.html
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-15
+    time: "14:00"
+    tz: EST
+  - kind: other
+    date: 2027-04-15
+    label: Pre-registration at CIRM
+sources:
+- https://lucant.org/
+- https://lucant.org/submissions/
+- https://lucant.org/editors/
+- https://conferences.cirm-math.fr/3730.html
+- https://icerm.brown.edu/program/topical_workshop/tw-25-lucant
+- https://icerm.brown.edu/program/topical_workshop/sc-23-lucant
+- https://portal.core.edu.au/conf-ranks/?search=LuCaNT&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Notification date for 2027 not stated

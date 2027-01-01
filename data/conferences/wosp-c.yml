@@ -1,0 +1,60 @@
+id: wosp-c
+name: WOSP-C
+full_name: Workshop on Challenges in Performance Methods for Software Development
+type: workshop
+tier: minor
+areas: [software, systems]
+region: worldwide
+language: english
+paused: Not among the ICPE 2026 or ICPE 2027 workshops (checked 2027-01-01)
+organizer: WOSP-C organizers (2025 from IMT School for Advanced Studies Lucca and Politecnico di Milano); co-located with ACM/SPEC ICPE
+organizer_country: [europe]
+proceedings: ACM DL (ICPE Companion)
+archival: true
+typical:
+  deadline_months: [1, 2]
+  conference_months: [5]
+links:
+  website: https://wosp-c.github.io/wosp-c-25/
+notes:
+- ICPE workshop on open problems in software performance engineering, including performance testing, monitoring, modeling and AIOps
+- Held since 2015; 9th edition in 2024 and 10th in 2025
+- The 2025 program was merged with the AIPerf workshop, and WOSP-C contributed a panel
+- Full papers up to 8 pages, vision or work-in-progress papers 4 pages, industrial experience papers 2 pages, references included (2025)
+- Presented papers are published in the ICPE companion proceedings in the ACM Digital Library
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 9th edition
+  start: 2024-05-07
+  end: 2024-05-07
+  location: London, United Kingdom (with ICPE 2024)
+  url: https://wosp-c.github.io/wosp-c-24/
+  deadlines:
+  - kind: submission
+    date: 2024-02-07
+    label: Papers (extended from 2024-02-02)
+  - kind: notification
+    date: 2024-03-05
+- year: 2025
+  label: 10th edition
+  start: 2025-05-06
+  end: 2025-05-06
+  location: Toronto, Canada (with ICPE 2025)
+  url: https://wosp-c.github.io/wosp-c-25/
+  deadlines:
+  - kind: submission
+    date: 2025-01-25
+  - kind: notification
+    date: 2025-02-12
+sources:
+- https://wosp-c.github.io/wosp-c-25/
+- https://wosp-c.github.io/wosp-c-24/
+- https://icpe2024.spec.org/venue/
+- https://icpe2024.spec.org/workshops/
+- https://icpe2025.spec.org/workshops/
+- https://icpe2025.spec.org/program/
+- https://icpe2026.spec.org/workshops/
+- https://icpe2027.spec.org/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=WOSP&by=all&source=ICORE2026
+last_verified: 2027-01-01

@@ -1,0 +1,57 @@
+id: mosicom
+name: MoSICom
+full_name: International Conference on Modeling, Simulation & Intelligent Computing
+type: conference
+tier: minor
+areas: [ai, communications, general]
+region: middle-east
+language: english
+frequency: annual
+organizer: BITS Pilani Dubai Campus, Department of Electrical and Electronics Engineering
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  deadline_months: [9, 10]
+  conference_months: [12]
+links:
+  website: https://mosicom2026.com/
+notes:
+- Organized by the Department of Electrical and Electronics Engineering of BITS Pilani Dubai Campus
+- Broad scope with nine tracks, including data science, computational intelligence, communications and networking, signal processing, circuits, power and robotics
+- First edition in 2020 with Springer; the 2023, 2024 and 2025 editions are in IEEE Xplore
+- Papers up to 6 pages in IEEE format, submitted via Microsoft CMT
+- Held in Dubai in December each year since 2023
+editions:
+- year: 2025
+  label: 4th edition
+  start: 2025-12-10
+  end: 2025-12-12
+  location: Dubai, United Arab Emirates
+- year: 2026
+  label: 5th edition
+  start: 2026-12-07
+  end: 2026-12-09
+  location: BITS Pilani Dubai Campus, Dubai, United Arab Emirates
+  url: https://mosicom2026.com/
+  deadlines:
+  - kind: submission
+    date: 2026-10-31
+    label: Full papers (extended from 2026-09-15)
+  - kind: camera_ready
+    date: 2026-11-10
+  - kind: other
+    date: 2026-11-25
+    label: Registration (extended from 2026-11-20)
+sources:
+- https://mosicom2026.com/
+- https://mosicom2026.com/submissions
+- https://mosicom2026.com/call-for-papers
+- https://mosicom2026.com/important-dates
+- https://api.crossref.org/works/10.1109/mosicom67153.2025.11397909
+- https://portal.core.edu.au/conf-ranks/?search=MoSICom&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2026 notification date (October 20) is crossed out on the site and no new date is given
+- Dates of the 2025 edition are from the IEEE proceedings record
+- The 2026 papers are not confirmed in IEEE Xplore yet

@@ -1,0 +1,64 @@
+id: iafpa
+name: IAFPA
+full_name: Annual Conference of the International Association for Forensic Phonetics and Acoustics
+type: conference
+tier: minor
+areas: [nlp, security]
+region: europe
+language: english
+frequency: annual
+organizer: International Association for Forensic Phonetics and Acoustics (IAFPA)
+organizer_country: [international]
+proceedings: None (abstracts only; the 2026 book of abstracts is open access with DOIs)
+archival: false
+fee: 190 EUR member, 230 EUR non-member, 120 EUR student member (2026, early bird)
+typical:
+  deadline_months: [3, 4]
+  conference_months: [7]
+links:
+  website: https://www.iafpa.net/conferences/
+notes:
+- Annual meeting of forensic practitioners and researchers working on speech, voice and audio evidence
+- Topics include speaker comparison, automatic speaker recognition, authentication of recordings, speech enhancement, transcription and dialect identification
+- Abstracts of up to two pages with single-blind review, for a talk or a poster; a later call takes work-in-progress posters
+- Prizes for the best student talk and poster
+- Mostly held in Europe (Zurich 2023, The Hague 2025, Trier 2026, York 2027); Montreal hosted 2024
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 34th edition
+  start: 2026-07-26
+  end: 2026-07-29
+  location: Trier, Germany
+  url: https://www.uni-trier.de/universitaet/fachbereiche-faecher/fachbereich-ii/faecher/phonetik/das-fach/iafpa-2026
+  deadlines:
+  - kind: submission
+    date: 2026-04-15
+    label: Abstracts
+  - kind: submission
+    date: 2026-05-24
+    label: Work-in-progress posters
+  - kind: notification
+    date: 2026-06-15
+    label: Work-in-progress posters
+  - kind: camera_ready
+    date: 2026-06-30
+    label: Revised work-in-progress abstracts
+- year: 2027
+  label: 35th edition
+  start: 2027-07-14
+  end: 2027-07-16
+  location: York, UK
+  url: https://sites.google.com/york.ac.uk/iafpa2027/home
+sources:
+- https://www.iafpa.net/conferences/
+- https://sites.google.com/york.ac.uk/iafpa2027/home
+- https://www.uni-trier.de/universitaet/fachbereiche-faecher/fachbereich-ii/faecher/phonetik/das-fach/iafpa-2026
+- https://www.uni-trier.de/universitaet/fachbereiche-faecher/fachbereich-ii/faecher/phonetik/das-fach/iafpa-2026/call-for-papers
+- https://www.uni-trier.de/universitaet/fachbereiche-faecher/fachbereich-ii/faecher/phonetik/das-fach/iafpa-2026/registration
+- https://www.uni-trier.de/universitaet/fachbereiche-faecher/fachbereich-ii/faecher/phonetik/das-fach/iafpa-2026/program/book-of-abstracts
+- https://www.universiteitleiden.nl/en/events/2025/07/iafpa
+- https://portal.core.edu.au/conf-ranks/?search=IAFPA&by=all&source=ICORE2026
+unverified:
+- 2027 call for papers and deadlines not yet announced (checked 2027-01-01)
+last_verified: 2027-01-01

@@ -1,0 +1,77 @@
+id: m-pref
+name: M-PREF
+full_name: Multidisciplinary Workshop on Advances in Preference Handling
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: irregular
+organizer: EURO Working Group on Preference Handling (workshop chairs change each year)
+organizer_country: [europe]
+proceedings: None (accepted papers may be posted on the workshop website)
+archival: false
+typical:
+  deadline_months: [6, 8]
+  conference_months: [8, 10]
+links:
+  website: https://mpref.org/
+notes:
+- Workshop on computational handling of preferences (elicitation, learning, aggregation, reasoning), across AI, databases, operations research and social choice
+- Grew out of a 2004 Dagstuhl seminar; 2025 was the 16th edition
+- Co-located with a large AI conference (IJCAI 2023 in Macao, ECAI 2024 and ECAI 2025)
+- Double-blind review of papers of up to 7 pages plus 1 page of references; work published in the last year can also be presented
+- No formal proceedings, so papers can be submitted elsewhere
+- 2025 had a second submission round after the ECAI notifications; the program had two invited talks and eleven technical presentations
+- The series events page lists no M-PREF for 2026, only the related DA2PL 2026 and ADT 2026
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 15th M-PREF
+  start: 2024-10-20
+  end: 2024-10-20
+  location: Santiago de Compostela, Spain (with ECAI 2024)
+  url: https://mpref2024.mpref.org/
+  status: confirmed
+- year: 2025
+  label: 16th M-PREF
+  start: 2025-10-25
+  end: 2025-10-25
+  location: Bologna, Italy (with ECAI 2025)
+  url: https://mpref2025.mpref.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-06-17
+    tz: AoE
+    label: Papers, first round (extended from 2025-06-01)
+  - kind: notification
+    date: 2025-07-15
+    label: First round
+  - kind: camera_ready
+    date: 2025-07-29
+    tz: AoE
+    label: First round
+  - kind: submission
+    date: 2025-08-01
+    tz: AoE
+    label: Papers, second round
+  - kind: notification
+    date: 2025-08-27
+    label: Second round
+  - kind: camera_ready
+    date: 2025-09-10
+    tz: AoE
+    label: Second round
+sources:
+- https://mpref2025.mpref.org/
+- https://mpref2025.mpref.org/m-pref-2025-submissions-to-preference-handling-workshop.html
+- https://mpref2025.mpref.org/m-pref-2025-organization-of-preference-handling-workshop.html
+- https://mpref2024.mpref.org/
+- https://mpref.org/
+- https://mpref.org/preference-handling-events.php
+- https://mpref.org/preference-handling-news.php
+- https://portal.core.edu.au/conf-ranks/?search=MPREF&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- No 2027 edition announced when checked

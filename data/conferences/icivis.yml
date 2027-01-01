@@ -1,0 +1,62 @@
+id: icivis
+name: ICIVIS
+full_name: International Conference on Image, Vision and Intelligent Systems
+type: conference
+tier: minor
+areas: [vision, ai]
+region: china
+language: english
+frequency: annual
+organizer: ICIVIS committee with host Chinese universities (chairs from Zhengzhou University of Light Industry and Qinghai Normal University in 2027)
+organizer_country: [china]
+proceedings: Springer LNEE (2021 to 2025)
+archival: true
+indexing: [EI Compendex, Scopus]
+fee: 3600 CNY full paper, 3400 CNY student (2027)
+typical:
+  deadline_months: [3]
+  conference_months: [5, 6]
+links:
+  website: https://www.icivis.net/
+notes:
+- Image processing, computer vision, pattern recognition and intelligent systems
+- Recent editions in Xining (2024), Hangzhou (2025) and Huaibei (2026)
+- Full papers of at least 8 pages; extra page charge from page 11
+- The 2027 call promises a conference proceedings submitted to EI Compendex and Scopus but does not name the publisher
+- Not listed in the CORE ICORE2026 portal
+- Different from ICIVC, the International Conference on Image, Vision and Computing
+editions:
+- year: 2025
+  label: 5th ICIVIS
+  start: 2025-05-23
+  end: 2025-05-25
+  location: Hangzhou, China
+  url: https://www.icivis.net/venue/
+- year: 2027
+  label: 7th ICIVIS
+  start: 2027-05-21
+  end: 2027-05-23
+  location: Zhengzhou, China
+  url: https://www.icivis.net/
+  deadlines:
+  - kind: submission
+    date: 2027-03-20
+    label: Full papers
+  - kind: notification
+    date: 2027-05-01
+  - kind: other
+    date: 2027-05-15
+    label: Registration
+sources:
+- https://www.icivis.net/
+- https://www.icivis.net/cfp-author-instructions/attendance/
+- https://www.icivis.net/committee-2027/
+- https://www.icivis.net/venue-2026/
+- https://www.icivis.net/venue/
+- https://link.springer.com/book/10.1007/978-981-95-6252-7
+- https://api.crossref.org/works/10.1007/978-981-95-6252-7_1
+- https://api.crossref.org/works/10.1007/978-981-96-2432-4_1
+- "https://portal.core.edu.au/conf-ranks/?search=ICIVIS&by=all&source=ICORE2026"
+last_verified: 2027-01-01
+unverified:
+- Exact dates of the 2026 edition in Huaibei were not found on the official site
