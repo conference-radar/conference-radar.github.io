@@ -1,0 +1,62 @@
+id: q-sec-qce
+name: Q-SEC (QCE)
+full_name: Workshop on Quantum Computing Security, Privacy and Resilience
+type: workshop
+tier: minor
+areas: [security, crypto]
+region: north-america
+language: english
+frequency: annual
+organizer: Fordham University, Stevens Institute of Technology, IBM and others; co-located with IEEE Quantum Week (QCE)
+organizer_country: [usa]
+proceedings: IEEE Xplore (QCE proceedings)
+archival: true
+typical:
+  deadline_months: [6, 7]
+  conference_months: [9]
+links:
+  website: https://sites.google.com/fordham.edu/q-sec-2026/home
+notes:
+- One-day workshop of IEEE Quantum Week on attacks on and protection of quantum computers, post-quantum cryptography and secure quantum networking
+- 2nd edition in 2026
+- Papers of at most 4 pages including references, in IEEE format, with peer review
+- Accepted papers that are presented at the workshop are published in the QCE proceedings
+- The 2026 program had a keynote, a panel and contributed papers in three sessions
+- Different from QSec at ACM CCS and from QC2-Sec at IEEE MILCOM
+- IEEE Quantum Week 2027 is 2027-10-10 to 2027-10-15 in Raleigh, USA, with workshop papers due 2027-07-02; its workshops are chosen in April 2027
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st edition, with IEEE QCE 2025
+  start: 2025-09-01
+  end: 2025-09-01
+  location: Albuquerque, New Mexico, USA (with IEEE QCE 2025)
+  url: https://qce.quantum.ieee.org/2025/workshops-abstracts/
+  status: confirmed
+- year: 2026
+  label: 2nd edition, with IEEE QCE 2026
+  start: 2026-09-13
+  end: 2026-09-13
+  location: Toronto, Canada (with IEEE QCE 2026)
+  url: https://sites.google.com/fordham.edu/q-sec-2026/home
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-07-09
+    label: Papers (extended from 2026-06-29)
+  - kind: notification
+    date: 2026-07-20
+  - kind: camera_ready
+    date: 2026-07-27
+sources:
+- https://sites.google.com/fordham.edu/q-sec-2026/home
+- https://qce.quantum.ieee.org/2025/workshops-abstracts/
+- https://qce.quantum.ieee.org/2026/wp-content/uploads/sites/13/2026/08/QCE26-WKS-TUT-PN-BOF-Schedule-V267.pdf
+- https://qce.quantum.ieee.org/2027/submission-deadlines/
+- https://qce.quantum.ieee.org/2027/
+- https://portal.core.edu.au/conf-ranks/?search=Quantum&by=all&source=ICORE2026
+unverified:
+- The paper deadlines of the first edition (2025) were not found
+- The workshop page names the QCE proceedings but not IEEE Xplore, where QCE proceedings appear
+- Whether the workshop is part of IEEE Quantum Week 2027 is not announced yet
+last_verified: 2027-01-01

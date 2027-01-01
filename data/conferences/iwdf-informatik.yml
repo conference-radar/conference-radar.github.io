@@ -1,0 +1,72 @@
+id: iwdf-informatik
+name: IWDF (INFORMATIK)
+full_name: International Workshop on Digital Forensics (at GI INFORMATIK)
+type: workshop
+tier: minor
+areas: [security, ai]
+region: europe
+language: mixed
+frequency: annual
+organizer: Organizers from German police universities and Hochschule Mittweida, at GI INFORMATIK
+organizer_country: [europe]
+proceedings: GI Lecture Notes in Informatics (LNI), INFORMATIK proceedings
+archival: true
+typical:
+  deadline_months: [3, 4]
+  conference_months: [9]
+links:
+  website: https://informatik2026.polizeiinformatik.de/
+notes:
+- One-day workshop of INFORMATIK, the annual conference of the German Informatics Society; 6th edition in 2026
+- Brings together law enforcement and computer science on digital evidence, forensic AI, IoT and cloud forensics, and legal aspects
+- Full papers up to 10 pages and short papers up to 4 pages, in English or German
+- Single-blind peer review
+- An abstract is due about a month before the paper (500 to 800 words in 2026)
+- Papers are open access in the GI Digital Library
+- Not the ARES workshop WSDF, which has the same full name
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 5th edition
+  start: 2025-09-16
+  end: 2025-09-16
+  location: Potsdam, Germany (INFORMATIK 2025)
+  url: https://informatik2025.polizeiinformatik.de/
+  deadlines:
+  - kind: abstract
+    date: 2025-02-20
+  - kind: submission
+    date: 2025-03-27
+    label: Full and short papers
+  - kind: notification
+    date: 2025-04-14
+  - kind: camera_ready
+    date: 2025-06-01
+- year: 2026
+  label: 6th edition
+  start: 2026-09-22
+  end: 2026-09-25
+  location: Dresden, Germany (INFORMATIK 2026)
+  url: https://informatik2026.polizeiinformatik.de/
+  deadlines:
+  - kind: abstract
+    date: 2026-03-19
+  - kind: submission
+    date: 2026-04-19
+    label: Full and short papers
+  - kind: notification
+    date: 2026-05-08
+  - kind: camera_ready
+    date: 2026-06-15
+sources:
+- https://informatik2026.polizeiinformatik.de/
+- https://informatik2025.polizeiinformatik.de/
+- https://informatik2025.gi.de/programm/workshops-a-z
+- https://informatik2024.gi.de/programm/workshops-a-z
+- https://dl.gi.de/handle/20.500.12116/49387
+- https://dl.gi.de/handle/20.500.12116/47648
+- https://portal.core.edu.au/conf-ranks/?search=IWDF&by=all&source=ICORE2026
+unverified:
+- The 2026 dates are those of the whole INFORMATIK 2026; the workshop day was not found
+- 2027 edition not announced yet
+last_verified: 2027-01-01

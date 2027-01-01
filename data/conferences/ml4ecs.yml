@@ -1,0 +1,55 @@
+id: ml4ecs
+name: ML4ECS
+full_name: Workshop on Machine Learning for Edge-Cloud Systems
+type: workshop
+tier: minor
+areas: [systems, ai, networking]
+region: europe
+language: english
+frequency: irregular
+paused: Not among the sessions of HiPEAC 2027, and the workshop site still shows 2026 (checked 2027-01-01)
+organizer: EU projects MLSysOps, CODECO and EDGELESS (contact at the University of Thessaly)
+organizer_country: [europe]
+proceedings: None
+archival: false
+typical:
+  deadline_months: [11]
+  conference_months: [1]
+links:
+  website: https://ml4ecs.e-ce.uth.gr/
+notes:
+- One-day workshop at HiPEAC on machine learning for managing systems across IoT, edge and cloud
+- No formal proceedings; the slides are posted on the workshop website
+- The 2025 edition had an open call for double-blind extended abstracts of up to 2 pages
+- The 2026 program consisted of a keynote and talks from the three organizing EU projects
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st edition, with HiPEAC 2025
+  start: 2025-01-22
+  end: 2025-01-22
+  location: Barcelona, Spain (with HiPEAC 2025)
+  url: https://ml4ecs.e-ce.uth.gr/ml4ecs_2025/
+  deadlines:
+  - kind: submission
+    date: 2024-11-06
+    time: "23:59"
+    tz: AoE
+    label: Extended abstracts (extended from 2024-10-30)
+  - kind: notification
+    date: 2024-11-15
+- year: 2026
+  label: 2nd edition, with HiPEAC 2026
+  start: 2026-01-26
+  end: 2026-01-26
+  location: Krakow, Poland (with HiPEAC 2026)
+  url: https://ml4ecs.e-ce.uth.gr/
+sources:
+- https://ml4ecs.e-ce.uth.gr/
+- https://ml4ecs.e-ce.uth.gr/ml4ecs_2025/
+- https://www.hipeac.net/2027/glasgow/
+- https://www.hipeac.net/api/v3/events/6822/activities/
+- https://portal.core.edu.au/conf-ranks/?search=ML4ECS&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- No open call or deadline for the 2026 edition was found

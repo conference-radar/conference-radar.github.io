@@ -1,0 +1,75 @@
+id: interpack
+name: InterPACK
+full_name: ASME International Technical Conference and Exhibition on Packaging and Integration of Electronic and Photonic Microsystems
+type: conference
+tier: minor
+areas: [general, systems]
+region: north-america
+language: english
+frequency: annual
+organizer: ASME Electronic and Photonic Packaging Division (EPPD)
+organizer_country: [usa]
+proceedings: ASME conference proceedings (DOI prefix 10.1115)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3, 5]
+  conference_months: [10]
+links:
+  website: https://event.asme.org/InterPACK
+notes:
+- Flagship conference of the ASME Electronic and Photonic Packaging Division
+- Covers electronics packaging, heterogeneous integration, data center and server cooling, power and RF electronics, photonics, and flexible and wearable electronics
+- Held every October in California in recent years (San Diego 2023, San Jose 2024, Anaheim 2025, San Diego 2026)
+- Abstract in March, full paper in May; a presentation-only or poster abstract is also possible
+- A paper that is not presented on site by an author is left out of the published proceedings
+- One author registration covers up to two papers
+- Related venues are ITherm, SEMI-THERM, EPTC and THERMINIC
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-10-26
+  end: 2026-10-29
+  location: San Diego, CA, USA
+  url: https://event.asme.org/InterPACK
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-03-23
+    label: Abstract (extended from 2026-03-16)
+  - kind: notification
+    date: 2026-03-30
+    label: Abstract acceptance
+  - kind: submission
+    date: 2026-05-04
+    label: Full-length paper
+  - kind: submission
+    date: 2026-05-04
+    label: Presentation-only and poster abstracts
+  - kind: notification
+    date: 2026-06-22
+    label: Paper acceptance
+  - kind: other
+    date: 2026-07-06
+    label: Revised paper for review, if required
+  - kind: notification
+    date: 2026-07-20
+    label: Revised papers, presentation-only and posters
+  - kind: camera_ready
+    date: 2026-08-03
+    label: Final paper and author registration
+sources:
+- https://event.asme.org/InterPACK
+- https://event.asme.org/InterPACK/Program/Call-for-Papers
+- https://event.asme.org/InterPACK/About/About-Overview
+- https://event.asme.org/InterPACK/Policies/Presentation-Requirements
+- https://event.asme.org/InterPACK-2025
+- https://event.asme.org/InterPACK-2024
+- https://event.asme.org/InterPACK-2023
+- https://doi.org/10.1115/ipack2025-169188
+- https://portal.core.edu.au/conf-ranks/?search=InterPACK&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- No 2027 dates were on the official site yet
+- "The site words the 2026-05-04 entry as: Submission of Full-Length Paper for Review & Electronic Copyright Process Opens; it is read here as the paper due date"

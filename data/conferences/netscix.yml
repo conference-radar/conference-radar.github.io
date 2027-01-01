@@ -1,0 +1,77 @@
+id: netscix
+name: NetSciX
+full_name: "NetSciX: International School and Conference on Network Science (winter conference)"
+type: conference
+tier: minor
+areas: [data, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Network Science Society (NSS); the local host changes each year
+organizer_country: [international]
+proceedings: None (non-archival; two-page extended abstracts for talks and posters)
+archival: false
+fee: 475 USD faculty, 275 USD student, 700 USD industry (2027, early bird); discounts by country; online 15% of the regular fee
+typical:
+  deadline_months: [10]
+  conference_months: [1, 2]
+links:
+  website: https://netscisociety.net/netsci-conferences/
+notes:
+- Winter conference of the Network Science Society, usually in January or February, with a one-day school and a three-day conference
+- Different from NetSci, the society's flagship conference in May or June, which has the same full name
+- Covers complex networks across computer science, physics, biology, neuroscience, social science and economics
+- The 2027 edition has the special focus "Network Science meets AI"
+- "Submissions are two-page extended abstracts: one page of text and one page for figures, tables and references"
+- Accepted work is given as a talk or a poster; themed workshop proposals have their own call
+- The 2026 programme page links a repository of all submitted contributions on OpenReview
+- A stated goal is to grow network science communities in new regions (Buenos Aires 2023, Venice 2024, Indore 2025, Auckland 2026, Hong Kong 2027)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-02-17
+  end: 2026-02-20
+  location: Auckland, New Zealand
+  url: https://netscix2026.github.io/
+- year: 2027
+  start: 2027-01-24
+  end: 2027-01-27
+  location: Hong Kong
+  url: https://netscix2027.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-10-31
+    time: "23:59"
+    tz: AoE
+    label: Abstracts (extended from 2026-10-10)
+  - kind: other
+    date: 2026-10-31
+    time: "23:59"
+    tz: AoE
+    label: Themed workshop proposals
+  - kind: notification
+    date: 2026-11-03
+    label: First wave, abstracts received by 2026-10-10 (postponed from 2026-10-31)
+  - kind: notification
+    date: 2026-11-15
+    label: Second wave
+  - kind: other
+    date: 2026-12-07
+    time: "23:59"
+    tz: AoE
+    label: Early registration (extended from 2026-11-30)
+sources:
+- https://netscix2027.github.io/key-dates/
+- https://netscix2027.github.io/submissions/
+- https://netscix2027.github.io/news/
+- https://netscix2027.github.io/registration/
+- https://netscisociety.net/events/netscix-2027/
+- https://netscisociety.net/netsci-conferences/
+- https://netscisociety.net/call-for-netscix-2028/
+- https://netscix2026.github.io/
+- https://portal.core.edu.au/conf-ranks/?search=NetSciX&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Host and dates of NetSciX 2028 (host selection was planned for December 2026)
+- Abstract deadline of the 2026 edition

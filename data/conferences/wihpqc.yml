@@ -1,0 +1,71 @@
+id: wihpqc
+name: WIHPQC
+full_name: International Workshop on Integrating High-Performance and Quantum Computing
+type: workshop
+tier: minor
+areas: [systems, general]
+region: north-america
+language: english
+frequency: annual
+organizer: Technical University of Munich, Argonne National Laboratory and DTU; held with IEEE Quantum Week (QCE)
+organizer_country: [europe, usa]
+proceedings: IEEE Xplore (QCE proceedings)
+archival: true
+typical:
+  deadline_months: [6, 7]
+  conference_months: [9]
+links:
+  website: https://qce26-wihpqc.netlify.app/
+notes:
+- Workshop of IEEE Quantum Week on combining supercomputers and quantum computers, from hardware and control to runtimes, scheduling and hybrid applications
+- 6th edition in 2026
+- Short papers of 4 to 6 pages in the IEEE Quantum Week format, single-blind review
+- Accepted workshop papers are included in the QCE proceedings
+- One-day program with a keynote, contributed papers and a discussion; 5 papers in 2026, 7 in 2025
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 5th edition
+  start: 2025-09-01
+  end: 2025-09-01
+  location: Albuquerque, USA (with IEEE QCE 2025)
+  url: https://www.hpcqc.org/wihpqc25
+  deadlines:
+  - kind: submission
+    date: 2025-06-30
+    label: Papers
+  - kind: notification
+    date: 2025-07-21
+  - kind: camera_ready
+    date: 2025-07-28
+- year: 2026
+  label: 6th edition
+  start: 2026-09-18
+  end: 2026-09-18
+  location: Toronto, Canada (with IEEE QCE 2026)
+  url: https://qce26-wihpqc.netlify.app/
+  deadlines:
+  - kind: abstract
+    date: 2026-06-29
+    tz: AoE
+    label: QCE workshop paper abstracts (extended from 2026-06-22)
+  - kind: submission
+    date: 2026-07-09
+    tz: AoE
+    label: QCE workshop papers (extended from 2026-06-29)
+  - kind: notification
+    date: 2026-07-20
+  - kind: camera_ready
+    date: 2026-07-27
+    tz: AoE
+sources:
+- https://qce26-wihpqc.netlify.app/
+- https://www.hpcqc.org/wihpqc25
+- https://qce.quantum.ieee.org/2026/submission-deadlines/
+- https://qce.quantum.ieee.org/2026/call-for-workshops/
+- https://qce.quantum.ieee.org/2025/workshops-abstracts/
+- https://portal.core.edu.au/conf-ranks/?search=WIHPQC&by=all&source=ICORE2026
+unverified:
+- The 2026 deadlines are the common IEEE Quantum Week workshop paper dates; the workshop page no longer shows its own
+- No 2027 edition announced as of 2027-01-01
+last_verified: 2027-01-01

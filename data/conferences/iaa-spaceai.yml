@@ -1,0 +1,54 @@
+id: iaa-spaceai
+name: IAA SpaceAI
+full_name: IAA Conference on AI for Space
+type: conference
+tier: minor
+areas: [ai, systems]
+region: worldwide
+language: english
+frequency: annual
+organizer: International Academy of Astronautics (IAA)
+organizer_country: [international]
+proceedings: Conference proceedings (papers accepted for oral presentation; publisher not named)
+typical:
+  deadline_months: [5]
+  conference_months: [7, 8, 9, 11]
+links:
+  website: https://iaaspace.org/event/4th-iaa-conference-on-ai-for-space/
+notes:
+- Brings AI and space researchers together; topics include onboard and edge AI, autonomous spacecraft, Earth observation, space debris tracking and neuromorphic hardware
+- Held in Didcot, UK (2024), Suzhou, China (2025) and Jeju, Korea (2026); Singapore is next (2027)
+- Short papers of up to 4 pages with one round of double-blind review (2026)
+- Authors of papers accepted as oral presentations are invited to submit a revised manuscript for the proceedings (2026)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 3rd edition
+  start: 2026-08-26
+  end: 2026-08-28
+  location: Jeju, Korea
+  url: https://iaaspace.org/event/3rd-iaa-conference-on-ai-for-space/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-05-25
+    label: Short papers, listed as abstract submission (extended from 2026-05-01)
+  - kind: notification
+    date: 2026-06-01
+  - kind: camera_ready
+    date: 2026-08-02
+- year: 2027
+  label: 4th edition
+  start: 2027-07-11
+  end: 2027-07-15
+  location: Singapore
+  url: https://iaaspace.org/event/4th-iaa-conference-on-ai-for-space/
+  status: confirmed
+sources:
+- https://iaaspace.org/event/4th-iaa-conference-on-ai-for-space/
+- https://iaaspace.org/event/3rd-iaa-conference-on-ai-for-space/
+- "https://portal.core.edu.au/conf-ranks/?search=SpaceAI&by=all&source=ICORE2026"
+unverified:
+- 2027 deadlines; the 2027 page still shows the 2026 call (checked 2027-01-01)
+- Publisher of the proceedings; the separate conference site (iaa-aispace.org) could not be opened
+last_verified: 2027-01-01

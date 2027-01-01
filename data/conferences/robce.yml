@@ -1,0 +1,74 @@
+id: robce
+name: RobCE
+full_name: International Conference on Robotics and Control Engineering
+type: conference
+tier: minor
+areas: [ai, systems]
+region: worldwide
+language: english
+frequency: annual
+organizer: Southern University of Science and Technology and Southeast University, supported by the Hong Kong Society of Mechanical Engineers (HKSME)
+organizer_country: [china]
+proceedings: ACM DL (ICPS, editions up to 2026)
+archival: true
+indexing: [Scopus, EI Compendex]
+fee: 450 USD regular author, 400 USD student author (2027, regular rate from January 1 to April 20)
+typical:
+  deadline_months: [1, 11]
+  conference_months: [5]
+links:
+  website: https://www.robce.org/
+notes:
+- Small conference on robotics and control, held since 2021 (7th edition in 2027)
+- Topics include robot perception and navigation, embodied AI and robot learning, control theory, human-robot interaction, medical and industrial robots
+- Held online in 2021 and 2022, then Nanjing 2023, Edinburgh 2024, Linköping 2025 and Hong Kong 2026; Shenzhen in 2027
+- The proceedings of all six past editions are in the ACM International Conference Proceedings Series, according to the conference site
+- Papers need at least 5 pages in two columns or 8 pages in a single column, with 2 or 3 reviewers each
+- The ACM open access article charge is paid on top of the registration fee
+- Abstract-only presentations are accepted but not published
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 6th edition
+  start: 2026-05-21
+  end: 2026-05-23
+  location: Hong Kong, China
+  url: https://www.robce.org/History.html
+- year: 2027
+  label: 7th edition
+  start: 2027-05-20
+  end: 2027-05-23
+  location: Southern University of Science and Technology, Shenzhen, China
+  url: https://www.robce.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-11-10
+    label: Round 1 full papers
+  - kind: notification
+    date: 2026-12-10
+    label: Round 1
+  - kind: other
+    date: 2027-01-10
+    label: Round 1 registration
+  - kind: submission
+    date: 2027-01-15
+    label: Round 2 full papers
+  - kind: notification
+    date: 2027-02-15
+    label: Round 2
+  - kind: other
+    date: 2027-03-15
+    label: Round 2 registration
+sources:
+- https://www.robce.org/
+- https://www.robce.org/CFP.html
+- https://www.robce.org/Publication.html
+- https://www.robce.org/Submission.html
+- https://www.robce.org/Registration.html
+- https://www.robce.org/History.html
+- https://portal.core.edu.au/conf-ranks/?search=RobCE&by=all&source=ICORE2026
+unverified:
+- The 2027 page only says papers go to the conference proceedings; the publisher is not named, although the fee page refers to ACM open access charges
+- Deadline time and time zone (not stated)
+last_verified: 2027-01-01

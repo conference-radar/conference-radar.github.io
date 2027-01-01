@@ -1,0 +1,66 @@
+id: icbar
+name: ICBAR
+full_name: International Conference on Big Data, Artificial Intelligence and Risk Management
+type: conference
+tier: minor
+areas: [data, ai, security]
+region: china
+language: english
+frequency: annual
+organizer: Chinese universities (Civil Aviation Flight University of China and City University of Macau chair the 2026 local committees)
+organizer_country: [china]
+proceedings: ACM DL for 2023 to 2025; publisher of the 2026 volume not named
+archival: true
+indexing: [EI Compendex, Scopus]
+fee: 550 USD per paper, 6 pages included (2026)
+typical:
+  deadline_months: [11]
+  conference_months: [11, 12]
+links:
+  website: https://www.icbar.net/
+notes:
+- Covers big data analytics, AI for risk prediction, risk management, and trustworthy AI and security
+- Proceedings in IEEE Xplore for 2021 and 2022, in the ACM Digital Library for 2023 to 2025
+- Held in China every year (Shanghai 2021, Xi'an 2022, Chengdu 2023 and 2024, Dongguan 2025, Chengdu and Macau 2026)
+- The 2026 edition ran at two venues at the same time, Chengdu and City University of Macau
+- The program also has business and economics talks
+- Presentation without a paper is possible
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 5th edition
+  start: 2025-12-12
+  end: 2025-12-14
+  location: Dongguan, China
+  url: https://www.icbar.net/History
+  status: confirmed
+- year: 2026
+  label: 6th edition
+  start: 2026-12-10
+  end: 2026-12-12
+  location: Chengdu and Macau, China
+  url: https://www.icbar.net/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-11-30
+  - kind: other
+    date: 2026-12-02
+    label: Registration
+sources:
+- https://www.icbar.net/
+- https://www.icbar.net/Publication
+- https://www.icbar.net/History
+- https://www.icbar.net/2024
+- https://www.icbar.net/registration
+- https://www.icbar.net/committeechina
+- https://www.icbar.net/committeemacau
+- https://www.icbar.net/program
+- https://api.crossref.org/works/10.1145/3800227
+- https://api.crossref.org/works/10.1145/3656766
+- https://api.crossref.org/works/10.1109/icbar55169.2021
+- https://api.crossref.org/works/10.1109/icbar58199.2022
+- "https://portal.core.edu.au/conf-ranks/?search=ICBAR&by=all&source=ICORE2026"
+unverified:
+- The site does not name the publisher of the 2026 proceedings
+last_verified: 2027-01-01

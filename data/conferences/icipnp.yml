@@ -1,0 +1,75 @@
+id: icipnp
+name: ICIPNP
+full_name: International Conference on Information Processing and Network Provisioning
+type: conference
+tier: minor
+areas: [networking, communications, ai]
+region: china
+language: english
+frequency: multiple-per-year
+organizer: Committee with many members from Beijing University of Posts and Telecommunications and a changing host university
+organizer_country: [china]
+proceedings: Springer LNEE (4th edition, 2025); an earlier volume in Springer CCIS
+archival: true
+fee: 5900 CNY including 12 pages, 1000 CNY per extra page (Fall 2026)
+typical:
+  deadline_months: [2, 9]
+  conference_months: [6, 11]
+links:
+  website: https://www.icipnp.com/
+notes:
+- Held twice a year, a Spring edition in June and a Fall edition in November
+- Spring editions in Qingdao (2025, 2026); Fall editions in Liuzhou (2025) and Mayaguez, Puerto Rico (2026)
+- Covers information and signal processing, network management, 5G and later networks, edge computing and network security
+- Papers use the Springer single-column template, with at least 12 pages recommended
+- Hybrid, with Tencent Meeting links in the 2026 program; online and onsite participants pay the same fee
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: Spring
+  start: 2026-06-26
+  end: 2026-06-28
+  location: Qingdao, China
+  url: https://www.icipnp.com/2026/spring/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-02-17
+    time: "23:59"
+    tz: UTC+8
+  - kind: notification
+    date: 2026-03-21
+  - kind: camera_ready
+    date: 2026-03-30
+- year: 2026
+  label: Fall
+  start: 2026-11-07
+  end: 2026-11-09
+  location: Mayaguez, Puerto Rico, USA
+  url: https://www.icipnp.com/2026/fall/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-09-21
+  - kind: notification
+    date: 2026-10-20
+  - kind: camera_ready
+    date: 2026-11-01
+sources:
+- https://www.icipnp.com/2026/fall/
+- https://www.icipnp.com/2026/fall/calls.html
+- https://www.icipnp.com/2026/fall/registration.html
+- https://www.icipnp.com/2026/fall/committee.html
+- https://www.icipnp.com/2026/fall/Program_ICIPNP2026-Fall.pdf
+- https://www.icipnp.com/2026/spring/
+- https://www.icipnp.com/2026/spring/calls.html
+- https://www.icipnp.com/2025/spring/
+- https://www.icipnp.com/2025/fall_en/index.html
+- https://api.crossref.org/works/10.1007/978-981-96-6468-9
+- https://api.crossref.org/works/10.1007/978-981-92-0232-4_4
+- https://portal.core.edu.au/conf-ranks/?search=ICIPNP&by=all&source=ICORE2026
+unverified:
+- The 2026 proceedings volume is not out yet; the 2026 pages only point to the Springer template
+- The 2025 Fall site gives Liuzhou as the place, the Springer record of the 2025 Fall papers gives Qingdao
+- Time zone of the Fall deadlines not stated (the Spring call uses China Standard Time)
+last_verified: 2027-01-01

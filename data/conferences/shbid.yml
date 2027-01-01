@@ -1,0 +1,72 @@
+id: shbid
+name: SHBID (formerly SHWID)
+full_name: International Conference on Smart Healthcare, Biomedical Engineering and Intelligent Devices
+type: conference
+tier: minor
+areas: [ai, data, systems]
+region: southeast-asia
+language: english
+frequency: annual
+organizer: Taylor's University (2026) and Sunway University (2025), supported by the Academic Exchange Information Center (AEIC)
+organizer_country: [malaysia, china]
+proceedings: ACM DL (2024 and 2025 editions)
+archival: true
+indexing: [Scopus, EI Compendex]
+fee: 570 USD per paper of 6 pages, 60 USD per extra page (2027)
+typical:
+  deadline_months: [6]
+  conference_months: [9, 10, 12]
+links:
+  website: https://www.shwid.org/
+notes:
+- Small conference on smart healthcare, wearable and medical devices, medical AI, biomedical signals and imaging, and medical IoT
+- Called International Conference on Smart Healthcare and Wearable Intelligent Devices (SHWID) for the first three editions; renamed with wider biomedical engineering topics for 2027
+- Held in China in 2024 and in Kuala Lumpur since 2025
+- The ACM proceedings have about 50 papers for 2024 and 36 for 2025
+- Papers are reviewed by 2 or 3 reviewers
+- Abstract-only presentations are accepted but not published
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 3rd edition (SHWID 2026)
+  start: 2026-10-29
+  end: 2026-10-31
+  location: Taylor's University, Kuala Lumpur, Malaysia
+  url: https://www.shwid.org/zpkybudn
+- year: 2027
+  label: 4th edition
+  start: 2027-09-17
+  end: 2027-09-19
+  location: Kuala Lumpur, Malaysia
+  url: https://www.shwid.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-06-15
+    label: Full papers
+  - kind: abstract
+    date: 2027-06-20
+    label: Abstracts (presentation only)
+  - kind: notification
+    date: 2027-07-15
+  - kind: other
+    date: 2027-08-10
+    label: Registration
+sources:
+- https://api.crossref.org/works/10.1145/3703847.3703871
+- https://dl.acm.org/doi/proceedings/10.1145/3703847
+- https://dl.acm.org/doi/proceedings/10.1145/3788112
+- https://www.shwid.org/
+- https://www.shwid.org/call_for_paper
+- https://www.shwid.org/publication
+- https://www.shwid.org/submission_guidelines
+- https://www.shwid.org/registration
+- https://www.shwid.org/zpkybudn
+- https://www.shwid.org/history2025
+- https://www.shwid.org/history2024
+- https://portal.core.edu.au/conf-ranks/?search=Smart+Healthcare&by=all&source=ICORE2026
+unverified:
+- The publisher of the 2026 and 2027 proceedings; the site only says a conference proceedings series indexed by EI Compendex and Scopus
+- The 2024 city is Dongguan on the history page but Guangzhou in the ACM proceedings record
+- Deadline time and time zone (not stated)
+last_verified: 2027-01-01

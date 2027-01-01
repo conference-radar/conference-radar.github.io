@@ -1,0 +1,68 @@
+id: neteco-sympo
+name: NetEco Symposium
+full_name: Network Ecology Symposium (IPSJ Network Ecology Research Group)
+name_local: ネットワーク生態学シンポジウム
+type: conference
+tier: domestic
+areas: [data, networking]
+region: japan
+language: japanese
+frequency: annual
+organizer: IPSJ Network Ecology Research Group (NEgr)
+organizer_country: [japan]
+proceedings: None (participants only)
+archival: false
+fee: 5500 JPY regular, 3300 JPY student (2026)
+typical:
+  deadline_months: [2]
+  conference_months: [2, 3]
+links:
+  website: https://www.neteco.jp/
+notes:
+- Annual Japanese symposium on complex networks and network science, run by a research group of the Information Processing Society of Japan (IPSJ)
+- Topics include small-world and scale-free networks, protection against epidemics and cascading failures, community extraction, network centrality, social media and information spreading, and ad hoc and sensor networks
+- Invited talks plus a poster session; open to beginners and students as well as experts
+- Presenters submit a two-page extended abstract in free format
+- Extended abstracts are shared online with participants only (2026)
+- A poster award is decided by participants' vote
+- Held in a different city each year (Nagasaki 2024, Kanazawa 2025, Sendai 2026)
+- The IPSJ plan lists the 22nd symposium for March 2027 in the Kanto area, without exact dates
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 20th symposium
+  start: 2025-03-07
+  end: 2025-03-08
+  location: Kanazawa, Japan
+  url: https://www.neteco.jp/sympo20
+  deadlines:
+  - kind: abstract
+    date: 2025-02-26
+    label: Presentation application (extended from 2025-02-14)
+  - kind: submission
+    date: 2025-02-28
+    label: Extended abstract
+- year: 2026
+  label: 21st symposium
+  start: 2026-03-06
+  end: 2026-03-07
+  location: Sendai, Japan (Tohoku University)
+  url: https://www.neteco.jp/sympo21
+  deadlines:
+  - kind: abstract
+    date: 2026-02-15
+    label: Presentation application (extended from 2026-02-08)
+  - kind: submission
+    date: 2026-02-28
+    label: Extended abstract
+sources:
+- https://www.neteco.jp/
+- https://www.neteco.jp/sympo21
+- https://www.neteco.jp/sympo20
+- https://www.neteco.jp/sympo19
+- https://www.ipsj.or.jp/kenkyukai/sig-plan2026.html
+- https://portal.core.edu.au/conf-ranks/?search=Network+Ecology&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Exact dates, venue and deadlines of the 22nd symposium (March 2027, Kanto area)
+- The English name is a translation

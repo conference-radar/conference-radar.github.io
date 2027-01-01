@@ -1,0 +1,75 @@
+id: jami-spring
+name: JAMI Spring Conference
+full_name: Japan Association for Medical Informatics Spring Conference (JAMI Symposium)
+name_local: 日本医療情報学会春季学術大会
+type: conference
+tier: domestic
+areas: [data, general]
+region: japan
+language: japanese
+frequency: annual
+organizer: Japan Association for Medical Informatics (JAMI, 日本医療情報学会)
+organizer_country: [japan]
+proceedings: Short abstract booklet; detailed papers on Confit for participants only, removed after a period
+archival: false
+fee: 10,000 / 12,000 JPY member, 12,000 / 14,000 JPY non-member, 2,000 JPY student member, 3,000 JPY student non-member (2026, early/late)
+typical:
+  deadline_months: [1]
+  conference_months: [6, 7]
+links:
+  website: https://convention.jtbcom.co.jp/jami2027symp/
+notes:
+- Spring meeting of the Japanese medical informatics society, in a different city each year; separate from the larger autumn conference JCMI
+- The first author must be a JAMI member; joining while submitting is allowed
+- Submission is a short abstract of up to 2 pages, in Japanese or English
+- Three formats, oral A (40 minutes, only 2 or 3 accepted), oral B (30 minutes) and poster; all are presented on site
+- Oral candidates then submit a full paper, which is also reviewed
+- Accepted oral papers can be published in the society journals, Iryo Joho Gaku (Japanese) or BioHealth Informatics (English)
+- Best oral presentation award chosen among the oral A papers
+- The organizers state that the 2027 deadline will not be extended
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 30th edition
+  start: 2026-06-11
+  end: 2026-06-13
+  location: Utsunomiya, Japan
+  url: https://jami2026symp.org/
+  deadlines:
+  - kind: submission
+    date: 2026-01-09
+    label: Short abstracts (extended from 2026-01-05)
+- year: 2027
+  label: 31st edition
+  start: 2027-06-17
+  end: 2027-06-19
+  location: Nara, Japan
+  url: https://convention.jtbcom.co.jp/jami2027symp/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-08
+    label: Short abstracts
+  - kind: other
+    date: 2027-01-08
+    label: Tutorial proposals
+- year: 2028
+  label: 32nd edition
+  start: 2028-06-01
+  end: 2028-06-03
+  location: Shizuoka, Japan
+  url: https://www.jami.jp/event-category/symposium/
+  status: confirmed
+sources:
+- https://convention.jtbcom.co.jp/jami2027symp/
+- https://convention.jtbcom.co.jp/jami2027symp/outline.html
+- https://convention.jtbcom.co.jp/jami2027symp/regist_subject.html
+- https://convention.jtbcom.co.jp/jami2027symp/regist_tutorial.html
+- https://www.jami.jp/event-category/symposium/
+- https://jami2026symp.org/
+- https://jami2026symp.org/regist_subject.html
+- https://jami2026symp.org/regist_part.html
+- https://portal.core.edu.au/conf-ranks/?search=JAMI&by=all&source=ICORE2026
+unverified:
+- The 2027 notification date, full paper deadline and fee are not announced yet
+last_verified: 2027-01-01

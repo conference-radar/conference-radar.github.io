@@ -1,0 +1,73 @@
+id: sime-cea
+name: SIME (CEA)
+full_name: Simposio CEA de Ingeniería de Control, de Modelado, Simulación y Optimización y de Educación en Automática
+type: conference
+tier: domestic
+areas: [systems, general]
+region: europe
+language: mixed
+frequency: annual
+organizer: Comité Español de Automática (CEA), with the host university
+organizer_country: [europe]
+proceedings: CEA journal Simposios del Comité Español de Automática (journal option) and a proceedings book with ISBN from the host university
+archival: true
+fee: 395 EUR CEA member, 485 EUR non-member, 295 to 307 EUR student (2027, normal rate since December 26)
+typical:
+  deadline_months: [1]
+  conference_months: [1]
+links:
+  website: https://weblab.ujaen.es/SIME2027/
+notes:
+- Spanish national symposium on control engineering, modelling, simulation and optimization, and control education, held in Spanish
+- Joint meeting of three thematic groups of the Spanish Committee of Automatic Control (CEA)
+- I SIME was in 2025, II SIME in Zaragoza in 2026, III SIME is in Jaén in 2027
+- Abstract papers have 1 or 2 pages and regular papers 4 to 6 pages; both go to the proceedings book
+- Regular papers can instead go to the CEA symposium journal (ISSN 3081-5002), with its own peer review and a DOI per paper; the book then lists only title and abstract (2027)
+- Very late deadlines, about one week before the event; papers are sent by email
+- Not the IEEE SIME on medicine and engineering
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: II SIME
+  start: 2026-01-21
+  end: 2026-01-23
+  location: Zaragoza, Spain
+  url: https://simposiocea-ic-mso-ea-2026.i3a.es/
+  deadlines:
+  - kind: submission
+    date: 2026-01-13
+    time: "12:00"
+    tz: CET
+    label: Regular papers
+  - kind: submission
+    date: 2026-01-16
+    time: "12:00"
+    tz: CET
+    label: Abstract papers
+- year: 2027
+  label: III SIME
+  start: 2027-01-27
+  end: 2027-01-29
+  location: Jaén, Spain
+  url: https://weblab.ujaen.es/SIME2027/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-19
+    time: "12:00"
+    tz: CET
+    label: Regular papers
+  - kind: submission
+    date: 2027-01-22
+    time: "12:00"
+    tz: CET
+    label: Abstract papers
+sources:
+- https://weblab.ujaen.es/SIME2027/
+- https://simposiocea-ic-mso-ea-2026.i3a.es/
+- https://zaguan.unizar.es/record/170238
+- https://portal.core.edu.au/conf-ranks/?search=SIME&by=all&source=ICORE2026
+unverified:
+- The 2026 site gives two dates for regular papers, 13 January in the key dates and 9 January in the submission section
+- How regular papers for the proceedings book are reviewed (the 2026 book says abstracts were approved by the scientific committee and journal papers were peer reviewed)
+last_verified: 2027-01-01

@@ -1,0 +1,73 @@
+id: qcrl
+name: QCRL
+full_name: International Workshop on Quantum Computing and Reinforcement Learning
+type: workshop
+tier: minor
+areas: [ai, general]
+region: north-america
+language: english
+frequency: annual
+organizer: Researchers from Wells Fargo, Brookhaven National Laboratory, Korea University and others; co-located with IEEE Quantum Week (QCE)
+organizer_country: [usa, korea]
+proceedings: IEEE Xplore (QCE proceedings)
+archival: true
+typical:
+  deadline_months: [6, 7]
+  conference_months: [9]
+links:
+  website: https://2026.qcrl.io/
+notes:
+- Workshop of IEEE Quantum Week on quantum reinforcement learning and on reinforcement learning for quantum control, compilation and error correction
+- Held with IEEE Quantum Week in 2024 (Montreal), 2025 (Albuquerque) and 2026 (Toronto)
+- Papers of at most 4 pages including references, in IEEE format, with single-blind review
+- Accepted papers are included in the IEEE Quantum Week conference proceedings
+- The 2026 program had one invited talk and contributed talks of 12 minutes in three sessions
+- IEEE Quantum Week 2027 is 2027-10-10 to 2027-10-15 in Raleigh, USA, with workshop papers due 2027-07-02; its workshops are chosen in April 2027
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-09-02
+  end: 2025-09-02
+  location: Albuquerque, New Mexico, USA (with IEEE QCE 2025)
+  url: https://2025.qcrl.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-06-30
+    label: Papers
+  - kind: notification
+    date: 2025-07-23
+- year: 2026
+  start: 2026-09-18
+  end: 2026-09-18
+  location: Toronto, Canada (with IEEE QCE 2026)
+  url: https://2026.qcrl.io/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-06-29
+    tz: AoE
+    label: Paper abstract (extended from 2026-06-22)
+  - kind: submission
+    date: 2026-07-09
+    tz: AoE
+    label: Full paper (extended from 2026-06-29)
+  - kind: notification
+    date: 2026-07-20
+  - kind: camera_ready
+    date: 2026-07-27
+sources:
+- https://2026.qcrl.io/
+- https://2025.qcrl.io/
+- https://2024.qcrl.io/
+- https://qce.quantum.ieee.org/2025/workshops-abstracts/
+- https://qce.quantum.ieee.org/2026/submission-deadlines/
+- https://qce.quantum.ieee.org/2026/wp-content/uploads/sites/13/2026/08/QCE26-WKS-TUT-PN-BOF-Schedule-V267.pdf
+- https://qce.quantum.ieee.org/2027/submission-deadlines/
+- https://qce.quantum.ieee.org/2027/
+- https://portal.core.edu.au/conf-ranks/?search=QCRL&by=all&source=ICORE2026
+unverified:
+- The workshop site still shows the original June 22 and June 29 dates; the extended dates are the common ones for QCE26 workshop papers
+- The workshop page names the QCE proceedings but not IEEE Xplore, where QCE proceedings appear
+- Whether the workshop is part of IEEE Quantum Week 2027 is not announced yet
+last_verified: 2027-01-01

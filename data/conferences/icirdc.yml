@@ -1,0 +1,63 @@
+id: icirdc
+name: ICIRDC
+full_name: International Conference on Internet of Things, Robotics and Distributed Computing
+type: conference
+tier: minor
+areas: [systems, networking, ai]
+region: latin-america
+language: english
+frequency: irregular
+organizer_country: [other]
+proceedings: IEEE Xplore (2023 and 2024 editions)
+archival: true
+fee: 500 USD author, 450 USD student author (2027)
+typical:
+  deadline_months: [4]
+  conference_months: [8, 12]
+links:
+  website: https://www.icirdc.org/
+notes:
+- Held in Rio de Janeiro; the 2023 and 2024 editions were at the end of December, the 2027 one moves to August
+- Two tracks, Internet of Things and robotics, and distributed computing
+- The 2023 and 2024 proceedings were published by IEEE; the 2027 site only says conference proceedings
+- Papers of up to 5 pages, extra pages 50 USD each; double-blind review by at least two reviewers
+- General chairs from the Federal University of Ceara and Sao Paulo State University, Brazil
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  start: 2024-12-29
+  end: 2024-12-31
+  location: Rio de Janeiro, Brazil
+  url: https://doi.org/10.1109/icirdc65564.2024.00155
+  status: confirmed
+- year: 2027
+  label: 5th ICIRDC
+  start: 2027-08-29
+  end: 2027-08-31
+  location: Rio de Janeiro, Brazil
+  url: https://www.icirdc.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-04-30
+  - kind: notification
+    date: 2027-07-09
+  - kind: other
+    date: 2027-07-23
+    label: Registration
+sources:
+- https://www.icirdc.org/
+- https://www.icirdc.org/imp.html
+- https://www.icirdc.org/callfor.html
+- https://www.icirdc.org/sub.html
+- https://www.icirdc.org/reg.html
+- https://www.icirdc.org/comm.html
+- https://api.crossref.org/works/10.1109/icirdc65564.2024.00155
+- https://api.crossref.org/works/10.1109/icirdc62824.2023.00051
+- https://portal.core.edu.au/conf-ranks/?search=ICIRDC&by=all&source=ICORE2026
+unverified:
+- Publisher of the 2027 proceedings not named on the site
+- No record found of an edition between December 2024 and the 5th edition in 2027
+- "Organizer not stated in text; the site only shows logos of three Brazilian universities under sponsors, organizers and supporters"
+- Deadline time zone not stated
+last_verified: 2027-01-01

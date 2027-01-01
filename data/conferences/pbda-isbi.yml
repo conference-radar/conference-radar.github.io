@@ -1,0 +1,56 @@
+id: pbda-isbi
+name: PBDA
+full_name: Pediatric Brain Data Analysis Workshop
+type: workshop
+tier: minor
+areas: [ai, vision]
+region: worldwide
+language: english
+frequency: annual
+organizer: Organizers from Harvard Medical School and Boston Children's Hospital, at IEEE ISBI
+organizer_country: [usa]
+proceedings: IEEE ISBI conference proceedings (2026 edition, as stated on the workshop site)
+archival: true
+typical:
+  deadline_months: [3]
+  conference_months: [4, 5]
+links:
+  website: https://pediatricbrainanalysis.github.io/
+notes:
+- Workshop at IEEE ISBI on machine learning for infant and pediatric brain images and related clinical data
+- 2027 theme is multimodal foundation models for pediatric brain health and clinical AI
+- 2026 tracks were full papers up to 4 pages in the ISBI format, 1-page abstracts, and benchmark or dataset papers of 4 pages or 1 page
+- Submission through OpenReview (2026)
+- The 2026 edition was hybrid and made up mostly of keynotes and invited talks
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition, with ISBI 2026
+  start: 2026-04-09
+  end: 2026-04-09
+  location: London, UK (with IEEE ISBI 2026, hybrid)
+  url: https://pediatricbrainanalysis.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-03-07
+  - kind: notification
+    date: 2026-03-10
+  - kind: camera_ready
+    date: 2026-03-13
+- year: 2027
+  label: 2nd edition, with ISBI 2027
+  start: 2027-05-25
+  end: 2027-05-25
+  location: Lausanne, Switzerland (with IEEE ISBI 2027)
+  url: https://biomedicalimaging.org/2027/workshops/
+  status: confirmed
+sources:
+- https://pediatricbrainanalysis.github.io/
+- https://biomedicalimaging.org/2026/workshops-2/
+- https://biomedicalimaging.org/2027/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=PBDA&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- No 2027 call for papers or workshop site found yet; the 2027 deadlines and publication are unknown
+- Whether the 2026 workshop papers actually appeared in the ISBI proceedings
+- Deadline time and time zone not stated

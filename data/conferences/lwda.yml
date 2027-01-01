@@ -1,0 +1,72 @@
+id: lwda
+name: LWDA
+full_name: Lernen, Wissen, Daten, Analysen (Learning, Knowledge, Data, Analytics)
+type: conference
+tier: minor
+areas: [data, ai]
+region: europe
+language: mixed
+frequency: irregular
+paused: "No LWDA 2025 or 2026 page found; the knowledge management group held its workshop at KI 2025 (checked 2027-01-01)"
+organizer: Special interest groups of the Gesellschaft für Informatik (GI) on databases, machine learning, business intelligence, knowledge management and information retrieval
+organizer_country: [europe]
+proceedings: CEUR Workshop Proceedings
+archival: true
+indexing: [DBLP]
+typical:
+  deadline_months: [7]
+  conference_months: [9, 10]
+links:
+  website: https://www.informatik.uni-wuerzburg.de/lwda24/
+notes:
+- Joint German meeting of GI special interest groups, made up of parallel workshops (FG DB, KDML, FG BIA, FG KM, FG IR)
+- Each group has its own call and program committee; peer-reviewed full papers of up to 12 pages and shorter papers
+- Short summaries of work already published at major venues are also welcome; they are not reviewed as new papers
+- Most tracks accept English and German; the database track asks for English
+- Aims to give young researchers feedback; student submissions are encouraged
+- Recent hosts were Hildesheim (2022), Marburg (2023) and Würzburg (2024, together with the KI 2024 conference)
+- Not listed in ICORE2026
+editions:
+- year: 2023
+  start: 2023-10-09
+  end: 2023-10-11
+  location: Marburg, Germany
+  url: https://ceur-ws.org/Vol-3630/
+- year: 2024
+  start: 2024-09-23
+  end: 2024-09-25
+  location: Würzburg, Germany (with KI 2024)
+  url: https://www.informatik.uni-wuerzburg.de/lwda24/
+  deadlines:
+  - kind: submission
+    date: 2024-07-14
+    label: KDML, database, knowledge management and information retrieval tracks (extended from 2024-07-01)
+  - kind: submission
+    date: 2024-07-29
+    label: Business intelligence track (extended from 2024-07-01)
+  - kind: notification
+    date: 2024-08-07
+  - kind: notification
+    date: 2024-08-14
+    label: Business intelligence track
+  - kind: camera_ready
+    date: 2024-08-20
+  - kind: camera_ready
+    date: 2024-08-27
+    label: Business intelligence track
+sources:
+- https://www.informatik.uni-wuerzburg.de/lwda24/
+- https://www.informatik.uni-wuerzburg.de/lwda24/kdml/
+- https://www.informatik.uni-wuerzburg.de/lwda24/db/
+- https://www.informatik.uni-wuerzburg.de/lwda24/km/
+- https://www.informatik.uni-wuerzburg.de/lwda24/fgir/
+- https://www.informatik.uni-wuerzburg.de/lwda24/wi-bia/
+- https://ceur-ws.org/Vol-3630/
+- https://ceur-ws.org/Vol-3341/
+- https://fg-db.gi.de/aktivitaeten/tagungen
+- https://ki2025.gi.de/program/workshops-and-tutorials
+- https://portal.core.edu.au/conf-ranks/?search=LWDA&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Whether the series continues after 2024; several GI group websites did not open on 2027-01-01
+- The CEUR volume number of the 2024 proceedings

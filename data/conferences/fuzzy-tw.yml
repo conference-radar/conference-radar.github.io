@@ -1,0 +1,59 @@
+id: fuzzy-tw
+name: FUZZY (Taiwan)
+full_name: National Conference on Fuzzy Theory and Its Applications
+name_local: 中華民國模糊理論及其應用研討會
+type: conference
+tier: domestic
+areas: [ai]
+region: taiwan
+language: chinese
+organizer: Taiwan Fuzzy Systems Association (TFSA), with a host university (2026, College of EECS, National Chung Hsing University)
+organizer_country: [taiwan]
+proceedings: None (participants only)
+archival: false
+typical:
+  deadline_months: [8, 9]
+  conference_months: [11]
+links:
+  website: https://fuzzy2026.nchu.edu.tw/
+notes:
+- Taiwan's domestic conference on fuzzy theory, intelligent control, machine learning and robotics; 34th edition in 2026
+- Held together with the international iFUZZY conference in 2026 (same dates, place and submission system); authors choose the Fuzzy2026 track
+- Proceedings are given to registered participants on a USB stick
+- Regular papers, plus one-page papers for presentation only
+- Best Student Paper and Best Conference Paper contests, open to full papers only
+- Each paper needs a paid registration; one registration can cover up to two additional papers
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 34th edition
+  start: 2026-11-20
+  end: 2026-11-22
+  location: National Chung Hsing University, Taichung, Taiwan
+  url: https://fuzzy2026.nchu.edu.tw/
+  status: confirmed
+  deadlines:
+  - kind: other
+    date: 2026-07-15
+    label: Special session proposals
+  - kind: submission
+    date: 2026-09-06
+    label: Papers (extended from 2026-08-15 and 2026-08-31)
+  - kind: notification
+    date: 2026-09-22
+    label: Extended from 2026-09-15
+  - kind: camera_ready
+    date: 2026-10-21
+    label: Final paper upload (extended from 2026-10-15)
+sources:
+- https://fuzzy2026.nchu.edu.tw/
+- https://fuzzy2026.nchu.edu.tw/投稿箱關/論文投稿
+- https://fuzzy2026.nchu.edu.tw/投稿箱關/大會註冊
+- https://fuzzy2026.nchu.edu.tw/大會資訊/大會組織
+- https://portal.core.edu.au/conf-ranks/?search=Fuzzy&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The English full name is a translation; the official site gives only the Chinese name and "Fuzzy 2026"
+- Language of the papers is not stated (the site is in Chinese, with the contest rules in English)
+- Dates of earlier editions and whether it is held every year
+- Registration fee (not shown in text on the site)

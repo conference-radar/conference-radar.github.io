@@ -1,0 +1,59 @@
+id: qubench
+name: QuBench
+full_name: Workshop on Quantum Benchmarking, Validation, and Resource Estimation in Quantum-HPC Systems
+type: workshop
+tier: minor
+areas: [systems, software]
+region: north-america
+language: english
+frequency: irregular
+organizer: JIJ Inc. with partners from industry, HPC centres, national laboratories and academia, at IEEE Quantum Week (QCE)
+organizer_country: [japan, international]
+proceedings: IEEE Xplore (IEEE QCE proceedings)
+archival: true
+typical:
+  deadline_months: [6, 7]
+  conference_months: [9]
+links:
+  website: https://sites.google.com/view/qce26-qubench/main
+notes:
+- One-day workshop of IEEE Quantum Week (IEEE International Conference on Quantum Computing and Engineering, QCE)
+- Covers benchmark design, simulator validation, compiler and runtime metrics, quantum-HPC evaluation and resource estimation
+- Workshop papers have at most 4 pages, not counting references, and are peer-reviewed
+- Accepted and presented papers go into the IEEE QCE proceedings and are submitted to IEEE Xplore
+- The 2026 program had two sessions of invited talks and one session of papers, with best paper awards
+- No edition before 2026 is mentioned on the workshop site
+editions:
+- year: 2026
+  start: 2026-09-16
+  end: 2026-09-16
+  location: Toronto, Ontario, Canada (with IEEE QCE 2026)
+  url: https://sites.google.com/view/qce26-qubench/main
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-06-29
+    tz: AoE
+    label: Workshop paper abstracts (extended from 2026-06-22)
+  - kind: submission
+    date: 2026-07-09
+    tz: AoE
+    label: Workshop papers (extended from 2026-06-29)
+  - kind: notification
+    date: 2026-07-20
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-07-27
+    tz: AoE
+sources:
+- https://sites.google.com/view/qce26-qubench/main
+- https://sites.google.com/view/qce26-qubench/main/call-for-papers
+- https://sites.google.com/view/qce26-qubench/main/about
+- https://sites.google.com/view/qce26-qubench/main/program-of-qubench
+- https://qce.quantum.ieee.org/2026/submission-deadlines/
+- https://qce.quantum.ieee.org/2026/wp-content/uploads/sites/13/2026/08/QCE26-WKS-TUT-PN-BOF-Schedule-V267.pdf
+- https://qce.quantum.ieee.org/2026/
+unverified:
+- The workshop call page gives June 22 for abstracts and July 13, 2026 for papers; the IEEE QCE page gives June 29 and July 9, and the workshop main page also gives July 9
+- Next edition not announced; IEEE Quantum Week 2027 is on October 10 to 15, 2027 in Raleigh, USA, and its workshops are not selected yet
+last_verified: 2027-01-01

@@ -1,0 +1,70 @@
+id: sistw
+name: SISTW
+full_name: "Student Innovations in SpaceTech Workshop: Exploring Hardware and Software Advances"
+type: workshop
+tier: minor
+areas: [systems, software]
+region: north-america
+language: english
+frequency: annual
+organizer: Chairs from NASA JPL and US universities, held with IEEE SMC-IT/SCC
+organizer_country: [usa]
+proceedings: None (lightning talks and posters)
+archival: false
+typical:
+  deadline_months: [5]
+  conference_months: [7, 8]
+links:
+  website: https://2026.smcit-scc.space/home/sistw-2026
+notes:
+- Student workshop inside IEEE SMC-IT/SCC on student-designed flight software, flight hardware and space systems
+- Students send an abstract of up to 500 words; accepted work is shown as a 5-minute lightning talk and a poster
+- Talks are spread over several days of the main conference (August 3 to 6 in 2026)
+- A student registration scholarship was offered in 2026
+- Listed as Student Innovations 2025 in its first listed edition (Los Angeles), then SISTW 2026 (Pasadena)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-07-29
+  end: 2025-07-30
+  location: Los Angeles, California, USA (with IEEE SMC-IT/SCC 2025)
+  url: https://2025.smcit-scc.space/home/sisw-2025
+  deadlines:
+  - kind: abstract
+    date: 2025-05-09
+    tz: AoE
+  - kind: notification
+    date: 2025-06-07
+    tz: AoE
+  - kind: other
+    date: 2025-07-11
+    tz: AoE
+    label: Presentation and poster upload
+- year: 2026
+  start: 2026-08-03
+  end: 2026-08-06
+  location: Pasadena, California, USA (with IEEE SMC-IT/SCC 2026)
+  url: https://2026.smcit-scc.space/home/sistw-2026
+  deadlines:
+  - kind: abstract
+    date: 2026-05-02
+    tz: PST
+    label: 500-word abstract (extended from 2026-04-20)
+  - kind: notification
+    date: 2026-05-16
+    tz: PST
+    label: Extended
+  - kind: other
+    date: 2026-06-26
+    tz: PST
+    label: Presentation and poster upload
+sources:
+- https://2026.smcit-scc.space/home/sistw-2026
+- https://2026.smcit-scc.space/series/sistw
+- https://2025.smcit-scc.space/home/sisw-2025
+- https://portal.core.edu.au/conf-ranks/?search=SISTW&by=all&source=ICORE2026
+unverified:
+- The pages mention no publication of the abstracts, so proceedings is set to None
+- The 2025 page gives two dates for the presentation upload, June 27 in the call text and July 11 in the list of important dates
+- Whether the workshop will be repeated in 2027
+last_verified: 2027-01-01

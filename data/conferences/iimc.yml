@@ -1,0 +1,51 @@
+id: iimc
+name: IIMC (IEEE VR)
+full_name: International Workshop on Intelligent Immersive Media Communications
+type: workshop
+tier: minor
+areas: [vision, communications]
+region: worldwide
+language: english
+frequency: annual
+paused: Not on the published workshop list of IEEE VR 2027 (checked 2027-01-01)
+organizer: Organizers from Sungkyunkwan University and ETRI; co-located with IEEE VR
+organizer_country: [korea]
+proceedings: IEEE Xplore (IEEE VR Abstracts and Workshops volume, seen for the 2026 edition)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [1]
+  conference_months: [3]
+links:
+  website: https://sites.google.com/view/iimc2026/home
+notes:
+- Half-day workshop on 3D immersive media, with emphasis on neural visual representations and compression, including the MPEG Gaussian Splat Coding standard
+- Topics include VR and AR services, dynamic Gaussian splatting, real-time volumetric video, immersive conferencing and social VR
+- Short research papers and position papers of up to 4 pages without references, in the TVCG format; demos and real-world results are encouraged
+- The 2026 program had three keynote talks and eight oral papers
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 5th edition, with IEEE VR 2026
+  start: 2026-03-22
+  end: 2026-03-22
+  location: Daegu, Korea (with IEEE VR 2026)
+  url: https://sites.google.com/view/iimc2026/home
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-01-10
+  - kind: notification
+    date: 2026-01-27
+  - kind: camera_ready
+    date: 2026-02-06
+sources:
+- https://sites.google.com/view/iimc2026/home
+- https://ieeevr.org/2026/program/workshop/
+- https://ieeevr.org/2027/program/workshop/
+- https://doi.org/10.1109/vrw70859.2026.00036
+- https://portal.core.edu.au/conf-ranks/?search=IIMC&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Host conferences and places of the first four editions; the region and the annual frequency follow IEEE VR

@@ -1,0 +1,72 @@
+id: videoai-isbi
+name: VideoAI (ISBI)
+full_name: "ISBI Workshop on Evaluation of Medical Video AI: From Acquisition to Performance Assessment and Synthetic Video Generation Pipelines"
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Organizers from the US Food and Drug Administration (FDA) and EURECOM, at IEEE ISBI
+organizer_country: [usa, europe]
+proceedings: ISBI conference proceedings (stated for 2026)
+archival: true
+typical:
+  deadline_months: [2, 3]
+  conference_months: [4, 5]
+links:
+  website: https://didsr.github.io/VideoAI-ISBI2027/home/
+notes:
+- Workshop at IEEE ISBI on how to test AI that reads medical video such as endoscopy, surgery and ultrasound
+- The 2027 edition adds synthetic medical video and its quality
+- The first edition (2026) was called Medical Video AI Assessment and Uncertainty Quantification
+- Papers up to 4 pages in the IEEE ISBI format plus one page for ethics, acknowledgements and references; the fifth page costs 200 USD
+- Double-blind review on OpenReview
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition, with ISBI 2026
+  start: 2026-04-09
+  end: 2026-04-09
+  location: London, UK (with IEEE ISBI 2026)
+  url: https://fengyang-fda2023.github.io/VideoAI-ISBI2026/
+  deadlines:
+  - kind: submission
+    date: 2026-03-08
+    tz: AoE
+    label: Full papers (extended from 2026-02-15)
+  - kind: notification
+    date: 2026-03-11
+  - kind: camera_ready
+    date: 2026-03-14
+    tz: AoE
+- year: 2027
+  label: 2nd edition, with ISBI 2027
+  start: 2027-05-25
+  end: 2027-05-25
+  location: Lausanne, Switzerland (with IEEE ISBI 2027)
+  url: https://didsr.github.io/VideoAI-ISBI2027/home/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-02-28
+    tz: AoE
+    label: Full papers
+  - kind: notification
+    date: 2027-03-14
+  - kind: camera_ready
+    date: 2027-03-21
+    tz: AoE
+sources:
+- https://didsr.github.io/VideoAI-ISBI2027/submission
+- https://didsr.github.io/VideoAI-ISBI2027/schedule
+- https://didsr.github.io/VideoAI-ISBI2027/about
+- https://fengyang-fda2023.github.io/VideoAI-ISBI2026/submission
+- https://fengyang-fda2023.github.io/VideoAI-ISBI2026/schedule
+- https://biomedicalimaging.org/2027/workshops/
+- https://biomedicalimaging.org/2026/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=VideoAI&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2027 pages do not say where accepted papers are published
+- Other ISBI 2027 workshops give 2027-01-26 as a common paper deadline set by ISBI, while this workshop's page says 2027-02-28

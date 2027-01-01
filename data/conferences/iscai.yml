@@ -1,0 +1,76 @@
+id: iscai
+name: ISCAI
+full_name: International Symposium on Computing and Artificial Intelligence
+type: conference
+tier: minor
+areas: [ai, systems, general]
+region: china
+language: english
+frequency: annual
+organizer: A different Chinese university each year (Zhongyuan University of Technology in 2027), with CoreShare Academic Exchange Center
+organizer_country: [china]
+proceedings: ACM DL (ICPS, 2023 and 2024 editions)
+archival: true
+indexing: [EI, Scopus]
+fee: 500 USD early, 550 USD regular per 8-page paper; students 50 USD less (2027)
+typical:
+  deadline_months: [5]
+  conference_months: [10, 11]
+links:
+  website: https://www.iscai.org/
+notes:
+- Broad symposium on artificial intelligence, robotics, vision, NLP, optimization and parallel, cloud and quantum computing
+- "Proceedings: IEEE CPS for 2022, ACM ICPS for 2023 and 2024"
+- The 2027 page promises digital conference proceedings submitted to Ei Compendex and Scopus, without naming a publisher
+- Previous places were online (2022), Shanghai (2023), Dali (2024), Xi'an (2025) and Zhengzhou (2026)
+- Regular length is 8 pages; extra pages cost 50 USD each
+- Abstract-only presentation is possible
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 5th edition
+  start: 2026-10-30
+  end: 2026-11-01
+  location: Zhengzhou, China
+  url: https://www.iscai.org/history2026
+  status: confirmed
+- year: 2027
+  label: 6th edition
+  start: 2027-11-05
+  end: 2027-11-07
+  location: Zhengzhou, China
+  url: https://www.iscai.org/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2027-04-30
+    tz: UTC+8
+    label: First round
+  - kind: submission
+    date: 2027-05-14
+    tz: UTC+8
+    label: First round, full papers
+  - kind: notification
+    date: 2027-06-25
+    tz: UTC+8
+    label: First round
+  - kind: other
+    date: 2027-08-06
+    tz: UTC+8
+    label: Registration deadline
+  - kind: camera_ready
+    date: 2027-09-17
+    tz: UTC+8
+sources:
+- https://www.iscai.org/
+- https://www.iscai.org/chistory
+- https://www.iscai.org/history2026
+- https://www.iscai.org/history2025
+- https://www.iscai.org/history2024
+- https://www.iscai.org/news
+- https://www.iscai.org/reg.html
+- https://portal.core.edu.au/conf-ranks/?search=ISCAI&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The publisher of the 2025, 2026 and 2027 proceedings is not named on the website
+- Dates of later 2027 submission rounds are not announced

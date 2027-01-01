@@ -1,0 +1,54 @@
+id: iciscn
+name: ICISCN
+full_name: International Conference on Intelligent Systems and Computational Networks
+type: conference
+tier: minor
+areas: [ai, networking, data]
+region: south-asia
+language: english
+frequency: annual
+organizer: Lingaraj Appa Engineering College, Bidar
+organizer_country: [india]
+proceedings: IEEE Xplore
+archival: true
+fee: 250 USD foreign authors, 150 USD IEEE members; 5000 to 8500 INR for Indian authors (2027)
+typical:
+  deadline_months: [12]
+  conference_months: [4]
+links:
+  website: https://iciscn.in/
+notes:
+- Held at Lingaraj Appa Engineering College in Bidar, Karnataka; hybrid in 2027
+- The 2025 and 2026 proceedings are in IEEE Xplore
+- Two tracks, intelligent systems (AI, vision, NLP, data mining) and computational networks (IoT, SDN, wireless, security)
+- Papers of 4 to 8 pages via Microsoft CMT; the fee covers 6 pages
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 2nd ICISCN
+  start: 2026-04-24
+  end: 2026-04-25
+  location: Bidar, India
+  url: https://ieeexplore.ieee.org/xpl/conhome/11564002/proceeding
+  status: confirmed
+- year: 2027
+  label: 3rd ICISCN
+  start: 2027-04-24
+  end: 2027-04-25
+  location: Bidar, India
+  url: https://iciscn.in/
+  status: tentative
+sources:
+- https://iciscn.in/
+- https://iciscn.in/call-for-paper.php
+- https://iciscn.in/paper-submission.php
+- https://iciscn.in/registration.php
+- https://iciscn.in/about.php
+- https://iciscn.in/committee.php
+- https://api.crossref.org/works/10.1109/iciscn67954.2026.11566262
+- https://api.crossref.org/works/10.1109/iciscn64258.2025.10934681
+- https://portal.core.edu.au/conf-ranks/?search=ICISCN&by=all&source=ICORE2026
+unverified:
+- "The whole 2027 calendar on the site is struck through with no new dates, the conference dates included, while the page header still says April 24-25, 2027: submission 31 December 2026, notification 5 February 2027, registration 5 March 2027 (checked 2027-01-01)"
+- IEEE Xplore publication of the 2027 papers not stated explicitly
+last_verified: 2027-01-01

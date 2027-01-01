@@ -1,0 +1,87 @@
+id: qml-qce
+name: QML@QCE
+full_name: "International Workshop on Quantum Machine Learning: From Research to Practice"
+type: workshop
+tier: minor
+areas: [ai, general]
+region: north-america
+language: english
+frequency: annual
+organizer: Siemens, Fraunhofer IIS and OTH Regensburg; co-located with IEEE Quantum Week (QCE)
+organizer_country: [europe]
+proceedings: IEEE Xplore (QCE proceedings)
+archival: true
+typical:
+  deadline_months: [6, 7]
+  conference_months: [9]
+links:
+  website: https://qml.lfdr.de/
+notes:
+- One-day workshop of IEEE Quantum Week on algorithms, systems, experiments and applications of quantum machine learning
+- 4th edition in 2026
+- Research, system, experiments and application papers of 4 pages including references, in IEEE format
+- Review changed from double-blind to single-blind in 2026
+- IEEE Quantum Week includes accepted workshop papers in the QCE proceedings
+- At least one author must register in person and attend
+- The 2026 program had contributed talks, lightning talks with a poster session and a panel
+- IEEE Quantum Week 2027 is 2027-10-10 to 2027-10-15 in Raleigh, USA, with workshop papers due 2027-07-02; its workshops are chosen in April 2027
+- Different from the QML workshops at ICOIN, ICCCN and ICASSP
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 3rd edition, with IEEE QCE 2025
+  start: 2025-09-01
+  end: 2025-09-01
+  location: Albuquerque, New Mexico, USA (with IEEE QCE 2025)
+  url: https://qml.lfdr.de/2025/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-07-14
+    time: "23:59"
+    tz: AoE
+    label: Papers (extended from 2025-06-16)
+  - kind: notification
+    date: 2025-07-21
+  - kind: camera_ready
+    date: 2025-07-28
+    time: "23:59"
+    tz: AoE
+- year: 2026
+  label: 4th edition, with IEEE QCE 2026
+  start: 2026-09-13
+  end: 2026-09-13
+  location: Toronto, Canada (with IEEE QCE 2026)
+  url: https://qml.lfdr.de/2026/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-06-29
+    time: "23:59"
+    tz: AoE
+    label: Paper abstract (extended from 2026-06-22)
+  - kind: submission
+    date: 2026-07-09
+    time: "23:59"
+    tz: AoE
+    label: Full paper (extended from 2026-06-29)
+  - kind: notification
+    date: 2026-07-20
+  - kind: camera_ready
+    date: 2026-07-27
+    time: "23:59"
+    tz: AoE
+sources:
+- https://qml.lfdr.de/2026/home.html
+- https://qml.lfdr.de/2026/cfp.html
+- https://qml.lfdr.de/2026/schedule.html
+- https://qml.lfdr.de/2025/home.html
+- https://qml.lfdr.de/2025/cfp.html
+- https://qce.quantum.ieee.org/2026/call-for-workshops/
+- https://qce.quantum.ieee.org/2027/submission-deadlines/
+- https://qce.quantum.ieee.org/2027/
+- https://portal.core.edu.au/conf-ranks/?search=Quantum&by=all&source=ICORE2026
+unverified:
+- The QCE page names the QCE proceedings but not IEEE Xplore, where QCE proceedings appear
+- Whether the workshop is part of IEEE Quantum Week 2027 is not announced yet
+last_verified: 2027-01-01

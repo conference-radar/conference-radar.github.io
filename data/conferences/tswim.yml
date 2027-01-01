@@ -1,0 +1,64 @@
+id: tswim
+name: TSWIM
+full_name: Taiwan Summer Workshop on Information Management
+name_local: 台灣資訊管理夏季研討會
+type: workshop
+tier: minor
+areas: [general, ai, data]
+region: taiwan
+language: english
+frequency: annual
+organizer: Taiwan Association for Information Systems (TWAIS, AIS chapter) with a yearly host university
+organizer_country: [taiwan]
+proceedings: None
+archival: false
+fee: NT$8,000 regular, NT$3,500 student (2027, early bird)
+typical:
+  deadline_months: [1, 4]
+  conference_months: [6, 7]
+links:
+  website: https://twais.johogo.com/conference/TSWIM.html
+notes:
+- Information systems workshop; the 2027 theme is trustworthy and accountable AI governance
+- Papers are not published in proceedings, so authors can submit them to journals later
+- Full papers up to 15 pages, short papers up to 8 pages, extended abstracts up to 2 pages; submissions are anonymous
+- The presenting coauthor must be a faculty member or a doctoral student
+- Editors of leading information systems journals give feedback on the papers
+- First held in 2013; the TWAIS list shows no editions between 2019 and 2024
+- The 2028 edition is planned as a session or forum within PACIS 2028 in Kaohsiung
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 10th edition
+  start: 2026-06-29
+  end: 2026-07-01
+  location: Hsinchu, Taiwan (National Tsing Hua University)
+  url: https://tswim2026.ctm.nthu.edu.tw/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-04-15
+  - kind: notification
+    date: 2026-05-31
+- year: 2027
+  label: 11th edition
+  start: 2027-06-29
+  end: 2027-07-01
+  location: Taoyuan, Taiwan (National Central University)
+  url: https://tswim2027.mgt.ncu.edu.tw/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-31
+  - kind: notification
+    date: 2027-03-31
+  - kind: other
+    date: 2027-04-30
+    label: Early bird registration
+sources:
+- https://tswim2027.mgt.ncu.edu.tw/
+- https://tswim2026.ctm.nthu.edu.tw/
+- https://twais.johogo.com/conference/TSWIM.html
+- https://web.mis.nsysu.edu.tw/p/404-1232-93564.php?Lang=zh-tw
+- https://portal.core.edu.au/conf-ranks/?search=TSWIM&by=all&source=ICORE2026
+last_verified: 2027-01-01

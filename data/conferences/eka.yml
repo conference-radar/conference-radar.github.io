@@ -1,0 +1,53 @@
+id: eka
+name: EKA
+full_name: Fachtagung Entwurf komplexer Automatisierungssysteme (Design of Complex Automation Systems)
+type: conference
+tier: domestic
+areas: [systems, software, general]
+region: europe
+language: mixed
+frequency: biennial
+organizer: ifak (Institut für Automation und Kommunikation), Magdeburg
+organizer_country: [europe]
+proceedings: Electronic proceedings volume by ifak with DOI, open access on the Share_it repository (opendata.uni-halle.de)
+archival: true
+typical:
+  deadline_months: [2]
+  conference_months: [5]
+links:
+  website: https://www.ifak.eu/EKA
+notes:
+- German-language conference on description methods, modelling and tools for designing industrial automation systems
+- Founded in 1992 at TU Braunschweig; held in Magdeburg since the 10th edition in 2008
+- Topics include Petri nets, IEC 61131 and 61499, AutomationML, digital twins, security and safety of automation systems, and AI methods for engineering
+- Extended abstract of 3 pages is reviewed by the program committee; final paper of up to 10 pages
+- Papers use the LNI layout of the German Informatics Society (GI), but the volume is published by ifak and not in the LNI series
+- Program committee from German universities and companies such as Siemens, ABB, Festo and BASF
+- The 18th edition was in 2024 and the 19th in 2026
+editions:
+- year: 2026
+  label: 19th edition
+  start: 2026-05-12
+  end: 2026-05-13
+  location: Magdeburg, Germany
+  url: https://www.ifak.eu/de/events/eka-2026-entwurf-komplexer-automatisierungssysteme
+  deadlines:
+  - kind: submission
+    date: 2026-02-15
+    label: Extended abstracts of 3 pages (extended from 2026-01-31)
+  - kind: notification
+    date: 2026-03-25
+    label: Results sent from this date
+  - kind: camera_ready
+    date: 2026-04-30
+    label: Full papers of accepted abstracts
+sources:
+- https://www.ifak.eu/de/events/eka-2026-entwurf-komplexer-automatisierungssysteme
+- https://nextcloud.ifak.eu/s/ns43JiZqRQsSbDn
+- https://www.conftool.net/eka/
+- https://api.datacite.org/dois/10.25673/123327
+- https://api.datacite.org/dois/10.25673/116027
+- https://portal.core.edu.au/conf-ranks/?search=EKA&by=all&source=ICORE2026
+unverified:
+- Next edition (expected 2028) not announced when checked
+last_verified: 2027-01-01

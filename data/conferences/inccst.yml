@@ -1,0 +1,80 @@
+id: inccst
+name: INCCST
+full_name: International Conference on Computational Sciences and Technologies
+type: conference
+tier: minor
+areas: [general, ai, security, software]
+region: south-asia
+language: english
+frequency: irregular
+organizer: Mehran University of Engineering and Technology (MUET), Jamshoro, with Iqra University, Karachi
+organizer_country: [other]
+proceedings: Conference proceedings (publisher not named)
+rank:
+  core: Unranked
+fee: 110 USD international authors, 12,000 PKR professional authors, 10,000 PKR student authors (2027, regular)
+typical:
+  deadline_months: [12]
+  conference_months: [2, 3]
+links:
+  website: https://inccst.muet.edu.pk/
+notes:
+- Organized by the Departments of Computer Systems Engineering and Software Engineering at MUET in Jamshoro, Pakistan
+- Earlier editions in December 2020, February 2022 and February 2025; no fixed interval
+- Broad computing scope with 17 topics, including AI, data science, high-performance computing, cybersecurity, IoT, robotics and NLP
+- Papers of at most 6 pages including references in the IEEE format, double-blind review through Microsoft CMT
+- Selected papers may be invited to submit extended versions to journals recognised by the Higher Education Commission of Pakistan
+- In person; also has a poster exhibition and workshops
+- ACM and IEEE members get 10% off the author registration fee
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 4th edition
+  start: 2025-02-20
+  end: 2025-02-22
+  location: Jamshoro, Pakistan
+  url: https://inccst.muet.edu.pk/past-editions/2025
+  status: confirmed
+- year: 2027
+  label: 5th edition
+  start: 2027-03-25
+  end: 2027-03-27
+  location: Jamshoro, Pakistan
+  url: https://inccst.muet.edu.pk/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-12-25
+    tz: UTC+5
+    label: Full paper (extended)
+  - kind: notification
+    date: 2027-01-05
+  - kind: camera_ready
+    date: 2027-01-15
+    tz: UTC+5
+  - kind: submission
+    date: 2027-01-20
+    tz: UTC+5
+    label: Posters (extended)
+  - kind: other
+    date: 2027-01-20
+    tz: UTC+5
+    label: Early-bird registration
+  - kind: other
+    date: 2027-01-25
+    tz: UTC+5
+    label: Registration
+sources:
+- https://inccst.muet.edu.pk/
+- https://inccst.muet.edu.pk/important-dates
+- https://inccst.muet.edu.pk/call-for-papers
+- https://inccst.muet.edu.pk/registration
+- https://inccst.muet.edu.pk/faq
+- https://inccst.muet.edu.pk/about
+- https://inccst.muet.edu.pk/past-editions
+- https://inccst.muet.edu.pk/past-editions/2025
+- https://portal.core.edu.au/conf-ranks/?search=INCCST&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Publisher and indexing of the proceedings; the site says indexing will be announced only after official confirmation
+- The requirements table of the call gives 2026-12-30 as the camera-ready date; the important dates page and the rest of the call give 2027-01-15

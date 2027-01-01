@@ -1,0 +1,53 @@
+id: icdsic
+name: ICDSIC
+full_name: International Conference on Digital Society and Intelligent Computing
+type: conference
+tier: minor
+areas: [ai, data, general]
+region: china
+language: english
+frequency: annual
+organizer: Chengyi College, Jimei University (2027 host), with AiScholar as a co-organizer
+organizer_country: [china]
+proceedings: ACM DL
+archival: true
+fee: 720 USD or 4800 CNY per paper up to 8 pages (2027); 60 USD per extra page
+typical:
+  deadline_months: [3]
+  conference_months: [6]
+links:
+  website: https://www.icdsic.net/
+notes:
+- "Young series: Guangzhou in 2025, Xiamen in 2026 and 2027"
+- The 2025 and 2026 proceedings are published by ACM
+- Tracks on digital technology and innovation, digital social governance, and digital security and privacy
+- Papers are reviewed by two or three committee members
+- Oral presentation without publication is possible at a lower fee
+editions:
+- year: 2027
+  label: 3rd ICDSIC
+  start: 2027-06-11
+  end: 2027-06-13
+  location: Xiamen, China
+  url: https://www.icdsic.net/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-03-01
+    label: Full papers
+  - kind: notification
+    date: 2027-04-05
+  - kind: camera_ready
+    date: 2027-04-20
+sources:
+- https://www.icdsic.net/
+- https://www.icdsic.net/Publication
+- https://www.icdsic.net/RegistrationAll
+- https://www.icdsic.net/call_for_paper
+- https://api.crossref.org/works/10.1145/3788910
+- https://api.crossref.org/works/10.1145/3838323
+- https://portal.core.edu.au/conf-ranks/?search=ICDSIC&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Dates of the 2025 and 2026 editions are not on the official site; their locations are from the publisher records
+- The site does not name the 2027 publisher; ACM is taken from the 2025 and 2026 volumes

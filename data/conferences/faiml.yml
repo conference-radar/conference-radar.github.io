@@ -1,0 +1,77 @@
+id: faiml
+name: FAIML
+full_name: International Conference on Frontiers of Artificial Intelligence and Machine Learning
+name_local: 人工智能与机器学习前沿国际会议
+type: conference
+tier: minor
+areas: [ai]
+region: china
+language: english
+frequency: annual
+organizer: Committee mostly from Hunan University and other Chinese universities (2026 committee); CoreShare is named as co-organizer
+organizer_country: [china]
+proceedings: ACM ICPS (2025 edition; publisher of the 2027 proceedings not named yet)
+archival: true
+fee: 500 USD early, 550 USD regular, 600 USD on site for a full paper; students 50 USD less (2027)
+typical:
+  deadline_months: [1]
+  conference_months: [4, 6, 7]
+links:
+  website: https://www.faiml.org/
+notes:
+- Broad AI and machine learning conference that also covers robotics, fuzzy systems, optimization and intelligent systems
+- 6th edition in 2027; earlier editions were online (2022 and 2023), then in Yichang (2024), Shenyang (2025) and Changsha (2026)
+- Full papers of at least 8 pages in English, blind peer review by 2 to 3 reviewers; extra pages cost 70 USD each
+- Abstract-only submissions of 1 page can be presented but are not published
+- The organizers say the 2022 to 2025 proceedings are in Ei Compendex and Scopus
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 5th edition
+  start: 2026-06-05
+  end: 2026-06-07
+  location: Changsha, China
+  url: https://www.faiml.org/conhistory.html
+  status: confirmed
+- year: 2027
+  label: 6th edition
+  start: 2027-07-16
+  end: 2027-07-18
+  location: China (city not announced)
+  url: https://www.faiml.org/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2027-01-16
+    tz: UTC+8
+    label: First round
+  - kind: submission
+    date: 2027-01-30
+    tz: UTC+8
+    label: Full papers, first round
+  - kind: notification
+    date: 2027-03-27
+    tz: UTC+8
+    label: First round
+  - kind: other
+    date: 2027-05-11
+    tz: UTC+8
+    label: Registration
+  - kind: camera_ready
+    date: 2027-06-11
+    tz: UTC+8
+sources:
+- https://www.faiml.org/
+- https://www.faiml.org/submission.html
+- https://www.faiml.org/cfp.html
+- https://www.faiml.org/registration.html
+- https://www.faiml.org/conhistory.html
+- https://www.faiml.org/publication.html
+- https://www.faiml.org/committees2026.html
+- https://www.faiml.org/chinese.html
+- https://portal.core.edu.au/conf-ranks/?search=FAIML&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- City and venue of the 2027 edition
+- Publisher of the 2026 and 2027 proceedings (the site only names ACM ICPS for 2025)
+- Deadlines of the 2026 edition are no longer on the site

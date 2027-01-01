@@ -1,0 +1,55 @@
+id: mmro
+name: MMRO
+full_name: All-Russian Conference with International Participation "Mathematical Methods of Pattern Recognition" (MMPR)
+name_local: Математические методы распознавания образов (ММРО)
+type: conference
+tier: minor
+areas: [ai, vision, data]
+region: europe
+language: mixed
+frequency: biennial
+organizer: Federal Research Center "Computer Science and Control" of the Russian Academy of Sciences, with a local host (Murom Institute in 2025)
+organizer_country: [other]
+proceedings: Book of abstracts (with DOI, indexed in RSCI); extended versions of selected papers in journals such as Pattern Recognition and Image Analysis
+archival: false
+fee: 6000 RUB regular, 5000 RUB PhD student, 4000 RUB student (2025)
+typical:
+  deadline_months: [8]
+  conference_months: [9]
+links:
+  website: https://mmro.ru/
+notes:
+- Russian conference on machine learning, pattern recognition, image analysis and data mining, held since 1983
+- Takes place in odd years recently (2019, 2023, 2025); the sister conference Intelligent Data Processing (IDP) was held in 2026
+- The month varies (November in 2019, December in 2023, September in 2025)
+- Working languages are Russian and English
+- Abstracts of up to 3 pages are reviewed and published before the event
+- At least one author must attend in person; online talks only in exceptional cases
+- The 2025 edition had 70 talks on site and 4 online
+- Special issue of Pattern Recognition and Image Analysis for 2023 (vol. 34, no. 4) and 2025 (vol. 36, no. 2)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 22nd edition
+  start: 2025-09-22
+  end: 2025-09-26
+  location: Murom, Russia
+  url: https://mmro.ru/topics/%d0%ba%d0%be%d0%bd%d1%84%d0%b5%d1%80%d0%b5%d0%bd%d1%86%d0%b8%d1%8f/mmro-2025/
+  deadlines:
+  - kind: submission
+    date: 2025-08-03
+    label: Abstracts
+  - kind: submission
+    date: 2025-08-17
+    label: Abstracts with extra fee for express processing
+sources:
+- https://mmro.ru/
+- https://mmro.ru/topics/%d0%ba%d0%be%d0%bd%d1%84%d0%b5%d1%80%d0%b5%d0%bd%d1%86%d0%b8%d1%8f/mmro-2025/
+- https://mmro.ru/topics/%d0%ba%d0%be%d0%bd%d1%84%d0%b5%d1%80%d0%b5%d0%bd%d1%86%d0%b8%d1%8f/mmro-2025/page/2/
+- https://mmro.ru/2023/12/
+- https://mmro.ru/2019/08/
+- https://mmro.ru/2025/04/
+- https://portal.core.edu.au/conf-ranks/?search=MMRO&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The next edition (expected in 2027) was not announced when checked

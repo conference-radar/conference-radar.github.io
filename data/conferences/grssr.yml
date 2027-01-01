@@ -1,0 +1,54 @@
+id: grssr
+name: GRSSR
+full_name: Workshop on Game Research Software System Reuse
+type: workshop
+tier: minor
+areas: [software, ai]
+region: worldwide
+language: english
+organizer: Organizers from Northeastern University and Northwestern University, at the Foundations of Digital Games conference (FDG)
+organizer_country: [usa]
+proceedings: ACM DL (in the FDG proceedings)
+archival: true
+typical:
+  deadline_months: [4]
+  conference_months: [8]
+links:
+  website: https://sites.google.com/view/grssrworkshop/home
+notes:
+- Half-day workshop at FDG on reusing software systems built for game research, such as design tools, content generators, game-playing agents and social simulation engines
+- Two paper types, artifact plus tutorial papers and case studies of reuse; short papers of 2 to 4 double-column pages without references (2026)
+- Anonymized submissions with peer review; the artifact itself is also evaluated
+- Accepted artifact papers get an interactive tutorial slot of about 1 to 1.5 hours; case studies get about 20 minutes
+- The 2026 program had two tutorials and a group discussion
+- At least one author must register for the workshop and attend
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 2nd edition, with FDG 2026
+  start: 2026-08-10
+  end: 2026-08-10
+  location: Copenhagen, Denmark (with FDG 2026)
+  url: https://sites.google.com/view/grssrworkshop/home
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-04-08
+    tz: AoE
+    label: Workshop papers (extended from 2026-04-03)
+  - kind: notification
+    date: 2026-04-24
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-05-15
+    tz: AoE
+sources:
+- https://sites.google.com/view/grssrworkshop/home
+- https://fdg2026.org/workshops/
+- https://fdg2026.org/schedule/
+- https://doi.org/10.1145/3815598.3815711
+- https://portal.core.edu.au/conf-ranks/?search=GRSSR&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Date and place of the first edition
+- The FDG 2027 workshops are not announced yet, so a third edition is not confirmed

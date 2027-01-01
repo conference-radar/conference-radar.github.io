@@ -1,0 +1,60 @@
+id: isvias
+name: ISVIAS
+full_name: International Symposium on Visual Intelligence and Algorithmic Systems
+type: conference
+tier: minor
+areas: [vision, ai]
+region: china
+language: english
+frequency: annual
+organizer: Conference committee with chairs from Guangzhou University and other universities
+organizer_country: [china]
+proceedings: IEEE Xplore (2026 edition)
+archival: true
+indexing: [EI]
+fee: 570 USD or 3800 CNY per 6-page paper, students 530 USD (2027)
+typical:
+  deadline_months: [8]
+  conference_months: [9]
+links:
+  website: https://www.isvias.com/
+notes:
+- New symposium on deep learning, computer vision and algorithm design; the first edition was in 2026
+- The website says that IEEE published the 2026 proceedings and that EI Compendex indexed them
+- The 2027 page promises publication and submission to EI Compendex and Scopus, without naming the publisher
+- Papers are reviewed by two or three experts; pages beyond 6 cost 60 USD each
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition
+  start: 2026-09-18
+  end: 2026-09-20
+  location: Guangzhou, China
+  url: https://www.isvias.com/wz.aspx?m=52
+  status: confirmed
+- year: 2027
+  label: 2nd edition
+  start: 2027-09-24
+  end: 2027-09-26
+  location: Guangzhou, China
+  url: https://www.isvias.com/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-08-14
+    label: Full papers
+  - kind: notification
+    date: 2027-09-09
+  - kind: camera_ready
+    date: 2027-09-14
+sources:
+- https://www.isvias.com/
+- https://www.isvias.com/wz.aspx?m=52
+- https://www.isvias.com/wz.aspx?m=2
+- https://www.isvias.com/wz.aspx?m=5
+- https://portal.core.edu.au/conf-ranks/?search=ISVIAS&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The publisher of the 2027 proceedings is not named
+- The history page expands the acronym once as Visual Intelligence and Autonomous Systems
+- Deadline time zone not stated

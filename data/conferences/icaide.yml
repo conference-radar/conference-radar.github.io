@@ -1,0 +1,61 @@
+id: icaide
+name: ICAIDE
+full_name: International Conference on Artificial Intelligence and Digital Ethics
+type: conference
+tier: minor
+areas: [ai, security]
+region: china
+language: english
+frequency: annual
+organizer: Conference committee with a general chair from Guangdong University of Technology (as listed for 2026)
+organizer_country: [china]
+proceedings: IEEE Xplore for 2025 and 2026; publisher of the 2027 volume not named
+archival: true
+fee: 545 USD per paper, 4 pages included (2027)
+typical:
+  deadline_months: [1]
+  conference_months: [5]
+links:
+  website: https://www.icaide.net/
+notes:
+- Two tracks, artificial intelligence in general and digital ethics (fairness, privacy, explainability, AI governance, misinformation)
+- Held in Guangzhou in 2025 and 2026; the 3rd edition in 2027 is in Xi'an
+- The 2027 site says accepted papers go to conference proceedings that are submitted to EI Compendex and Scopus, without naming the publisher
+- Presentation without a paper is possible (300 USD in 2027)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 2nd edition
+  start: 2026-05-22
+  end: 2026-05-24
+  location: Guangzhou, China
+  status: confirmed
+- year: 2027
+  label: 3rd edition
+  start: 2027-05-28
+  end: 2027-05-30
+  location: Xi'an, China
+  url: https://www.icaide.net/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-20
+    label: Full papers
+  - kind: notification
+    date: 2027-02-20
+  - kind: other
+    date: 2027-03-10
+    label: Registration
+sources:
+- https://www.icaide.net/
+- https://www.icaide.net/Publication
+- https://www.icaide.net/registration
+- https://www.icaide.net/committee
+- https://api.crossref.org/works/10.1109/icaide65466.2025.11189516
+- https://api.crossref.org/works/10.1109/icaide69370.2026.11604561
+- "https://portal.core.edu.au/conf-ranks/?search=ICAIDE&by=all&source=ICORE2026"
+unverified:
+- Dates and place of the 2026 edition come from the metadata IEEE registered for its proceedings; the site now shows only 2027
+- 2026 deadlines
+- Committee for 2027 (the committee page still lists the 2026 committee)
+last_verified: 2027-01-01

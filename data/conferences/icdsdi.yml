@@ -1,0 +1,62 @@
+id: icdsdi
+name: ICDSDI
+full_name: International Conference on Digital Systems and Design Innovation
+type: conference
+tier: minor
+areas: [general, ai, systems]
+region: china
+language: english
+frequency: annual
+organizer_country: [china]
+proceedings: ACM DL
+archival: true
+indexing: [EI, Scopus]
+fee: 720 USD or 4800 CNY per paper up to 8 pages (2027); 55 USD per extra page
+typical:
+  deadline_months: [4]
+  conference_months: [6]
+links:
+  website: https://www.icdsdi.com/
+notes:
+- Held in Zhengzhou, China; the 2027 edition is the 4th
+- The 2025 and 2026 proceedings are published by ACM
+- Call for papers covers digital and embedded systems, intelligent computing and analytics, and human-centric applications
+- Most papers in the 2025 and 2026 volumes are about interaction, product and visual design with digital or AI tools
+- Papers are reviewed by two or three committee members
+- Presenter option without publication
+editions:
+- year: 2025
+  label: 2nd ICDSDI
+  start: 2025-06-13
+  end: 2025-06-15
+  location: Zhengzhou, China
+  url: https://www.icdsdi.com/2025
+- year: 2027
+  label: 4th ICDSDI
+  start: 2027-06-25
+  end: 2027-06-27
+  location: Zhengzhou, China
+  url: https://www.icdsdi.com/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-04-20
+  - kind: notification
+    date: 2027-05-25
+  - kind: other
+    date: 2027-06-10
+    label: Registration deadline
+sources:
+- https://www.icdsdi.com/
+- https://www.icdsdi.com/2025
+- https://www.icdsdi.com/Publication
+- https://www.icdsdi.com/RegistrationAll
+- https://www.icdsdi.com/call_for_paper
+- https://api.crossref.org/works/10.1145/3759275
+- https://api.crossref.org/works/10.1145/3862382
+- https://portal.core.edu.au/conf-ranks/?search=ICDSDI&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Dates of the 2026 (3rd) edition are not on the official site; the publisher record gives Zhengzhou as its location
+- The site does not name the 2027 publisher; ACM is taken from the 2025 and 2026 volumes
+- The organizing institution is not stated on the official site

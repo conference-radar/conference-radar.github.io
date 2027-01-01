@@ -1,0 +1,52 @@
+id: qc4pde
+name: QC4PDE
+full_name: "Workshop on Quantum Computing for PDEs: Algorithms, Applications and Challenges"
+type: workshop
+tier: minor
+areas: [general]
+region: north-america
+language: english
+organizer: QC4PDE Consortium, with organizers from Oak Ridge National Laboratory, NVIDIA, GE Aerospace Research and others; held with IEEE Quantum Week (QCE)
+organizer_country: [usa]
+proceedings: IEEE Quantum Week (QCE) proceedings
+archival: true
+typical:
+  deadline_months: [6, 7]
+  conference_months: [9]
+links:
+  website: https://qc4pde.github.io/
+notes:
+- Workshop of IEEE Quantum Week on quantum algorithms for partial differential equations, from linear solvers to tensor networks and HPC integration
+- The 2026 edition was the first; the consortium says it meets every year at IEEE Quantum Week
+- Papers of at most 4 pages including references, single-blind review
+- Full day with contributed talks and a panel discussion
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: First edition
+  start: 2026-09-13
+  end: 2026-09-13
+  location: Toronto, Canada (with IEEE QCE 2026)
+  url: https://qc4pde.github.io/events/2026-qce/
+  deadlines:
+  - kind: abstract
+    date: 2026-06-29
+    tz: AoE
+    label: Abstracts (extended from 2026-06-22)
+  - kind: submission
+    date: 2026-07-09
+    tz: AoE
+    label: Papers (extended from 2026-06-29)
+  - kind: notification
+    date: 2026-07-20
+  - kind: camera_ready
+    date: 2026-07-27
+    tz: AoE
+sources:
+- https://qc4pde.github.io/events/2026-qce/
+- https://qc4pde.github.io/index.html
+- https://qce.quantum.ieee.org/2026/submission-deadlines/
+- https://portal.core.edu.au/conf-ranks/?search=QC4PDE&by=all&source=ICORE2026
+unverified:
+- No second edition announced as of 2027-01-01
+last_verified: 2027-01-01

@@ -1,0 +1,70 @@
+id: vde-blitzschutztagung
+name: VDE Blitzschutztagung
+full_name: VDE Blitzschutztagung (VDE Lightning Protection Conference)
+type: conference
+tier: domestic
+areas: [communications]
+region: europe
+frequency: biennial
+organizer: VDE Committee for Lightning Protection and Lightning Research (VDE ABB)
+organizer_country: [europe]
+proceedings: VDE Verlag (VDE-Fachbericht series)
+archival: true
+typical:
+  deadline_months: [3]
+  conference_months: [10, 11]
+links:
+  website: https://www.vde-blitzschutztagung.de/de
+notes:
+- German-language national conference on lightning and surge protection and lightning research, held since 1996
+- National counterpart to the International Conference on Lightning Protection (ICLP)
+- Conference language is German
+- Starts with a 1 to 2 page abstract; full papers of up to 6 pages go through two more review rounds
+- Practice contributions are published as a short text plus slides or poster
+- One person per accepted contribution attends free of charge
+- Many participants are practitioners, and there is a trade exhibition
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 16th edition
+  start: 2025-11-12
+  end: 2025-11-13
+  location: Esslingen, Germany
+  url: https://www.vde-verlag.de/p/fachwissen/vde-fb-82-16-vde-blitzschutztagung/456653
+  status: confirmed
+- year: 2027
+  label: 17th edition
+  start: 2027-10-27
+  end: 2027-10-28
+  location: Esslingen, Germany
+  url: https://www.vde-blitzschutztagung.de/de
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2027-03-08
+    label: Short version (1st review)
+  - kind: notification
+    date: 2027-04-06
+    label: 1st review
+  - kind: submission
+    date: 2027-05-24
+    label: Proceedings paper (2nd review)
+  - kind: notification
+    date: 2027-06-16
+    label: 2nd review
+  - kind: camera_ready
+    date: 2027-06-24
+    label: Updated paper (3rd review)
+  - kind: notification
+    date: 2027-07-05
+    label: 3rd review
+sources:
+- https://www.vde-blitzschutztagung.de/de
+- https://www.vde-blitzschutztagung.de/de/review
+- https://www.vde-blitzschutztagung.de/de/jahr
+- https://www.vde-verlag.de/p/fachwissen/vde-fb-82-16-vde-blitzschutztagung/456653
+- https://www.vde.com/de/blitzschutz
+- https://portal.core.edu.au/conf-ranks/?search=Blitzschutz&by=all&source=ICORE2026
+unverified:
+- Submission dates of the 2025 edition
+last_verified: 2027-01-01

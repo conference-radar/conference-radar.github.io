@@ -1,0 +1,59 @@
+id: ivl
+name: IVL
+full_name: Workshop on Immersive Visualization Laboratories - Past, Present and Future
+type: workshop
+tier: minor
+areas: [vision, systems]
+region: worldwide
+language: english
+frequency: annual
+organizer: Organizers from NIST (National Institute of Standards and Technology), with IEEE VR
+organizer_country: [usa]
+proceedings: IEEE Xplore (IEEE VR Abstracts and Workshops, VRW)
+archival: true
+typical:
+  deadline_months: [1]
+  conference_months: [3]
+links:
+  website: https://sites.google.com/view/ivl-workshop4/home/
+notes:
+- Half-day workshop of IEEE VR, held every year since 2023
+- On running large immersive visualization labs (CAVEs and similar), including hardware, software, workflows, sustainability and lessons learned
+- Mix of keynote talks, paper presentations and a panel discussion
+- Short research papers and position papers of up to 4 pages without references, in TVCG format
+- Very short schedule, with notification about a week after the January deadline
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 4th edition
+  start: 2026-03-22
+  end: 2026-03-22
+  location: Daegu, South Korea (with IEEE VR 2026)
+  url: https://ieeevr.org/2026/program/workshop/
+- year: 2027
+  label: 5th edition
+  location: Melbourne, Australia (with IEEE VR 2027)
+  url: https://sites.google.com/view/ivl-workshop4/home/
+  status: tentative
+  deadlines:
+  - kind: submission
+    date: 2027-01-15
+  - kind: notification
+    date: 2027-01-22
+  - kind: camera_ready
+    date: 2027-01-29
+sources:
+- https://sites.google.com/view/ivl-workshop4/home/
+- https://sites.google.com/view/ivl-workshop3
+- https://sites.google.com/view/ivl-workshop
+- https://ivl-workshop.github.io/
+- https://ieeevr.org/2026/program/workshop/
+- https://ieeevr.org/2027/
+- https://ieeevr.org/2027/program/workshop/
+- https://api.crossref.org/works/10.1109/vrw66409.2025.00049
+- https://portal.core.edu.au/conf-ranks/?search=IVL&by=all&source=ICORE2026
+unverified:
+- The workshop site announces a 5th edition at IEEE VR 2027 with the day still open, but IVL is not on the IEEE VR 2027 workshop list (checked 2027-01-01)
+- Its 2027 dates are later than the IEEE VR 2027 limits for papers in the IEEE digital library (notification 2027-01-07, camera-ready 2027-01-12)
+- The 2026 deadlines are no longer on the workshop site
+last_verified: 2027-01-01

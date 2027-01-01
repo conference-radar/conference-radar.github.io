@@ -1,0 +1,61 @@
+id: iccvit
+name: ICCVIT
+full_name: International Conference on Computer, Vision and Intelligent Technology
+type: conference
+tier: minor
+areas: [vision, ai, general]
+region: china
+language: english
+frequency: annual
+organizer_country: [china]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  deadline_months: [8, 10]
+  conference_months: [10, 11, 12]
+links:
+  website: https://www.iccvit.net/
+notes:
+- First held in 2023; later editions in Huaibei (2024), Baoding (2025) and Beijing (2026), all in China
+- "Proceedings: ACM for 2023, IEEE for 2024 and 2025; the 2025 volume is in IEEE Xplore"
+- The 2026 site names the event IEEE ICCVIT but only says that papers go to the conference proceedings and are submitted
+  for indexing
+- Single-blind review; papers of at least 4 pages
+- Broad topics in computing, computer vision, robotics and intelligent control
+editions:
+- year: 2025
+  label: 3rd ICCVIT
+  start: 2025-10-31
+  end: 2025-11-02
+  location: Baoding, China
+  url: https://www.iccvit.net/
+- year: 2026
+  label: 4th ICCVIT
+  start: 2026-12-18
+  end: 2026-12-20
+  location: Beijing, China
+  url: https://www.iccvit.net/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-10-15
+  - kind: notification
+    date: 2026-11-25
+  - kind: camera_ready
+    date: 2026-12-02
+  - kind: other
+    date: 2026-12-10
+    label: Registration deadline
+sources:
+- https://www.iccvit.net/
+- https://www.iccvit.net/author/
+- https://www.iccvit.net/cfps/
+- https://www.iccvit.net/iccvit-2024/
+- https://www.iccvit.net/venue-2026/
+- https://api.crossref.org/works/10.1145/3627341
+- https://api.crossref.org/works/10.1109/iccvit67848.2025
+- https://portal.core.edu.au/conf-ranks/?search=ICCVIT&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The site does not name the 2026 publisher; IEEE Xplore is taken from the 2024 and 2025 volumes
+- The organizing institution is not stated in text on the official site

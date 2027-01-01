@@ -1,0 +1,67 @@
+id: fdo
+name: FDO Conference
+full_name: International FAIR Digital Objects Conference
+type: conference
+tier: minor
+areas: [data]
+region: europe
+language: english
+frequency: irregular
+organizer: FDO Forum (FAIR Digital Objects Forum), with a local host (TU Wien in 2026)
+organizer_country: [international]
+proceedings: TIB Open Publishing (FAIR Digital Objects Reports; 2024 edition in Open Conference Proceedings vol. 5)
+archival: true
+fee: 490 EUR standard early, 360 EUR student early, 590 EUR standard regular (2026)
+typical:
+  deadline_months: [10, 11]
+  conference_months: [3]
+links:
+  website: https://fairdo.org/events/conferences/
+notes:
+- Conference on FAIR Digital Objects, covering persistent identifiers, machine-actionable metadata, data infrastructure and data spaces
+- Held every 1 to 2 years according to the FDO Forum; Leiden in October 2022, Berlin in March 2024, Vienna in March 2026
+- Extended abstracts of up to 2 pages for talks and up to 1 page for posters and lightning talks, peer-reviewed by the program committee
+- Abstracts and full papers of accepted presentations and lightning talks are published open access by TIB Open Publishing
+- A training day for newcomers is held the day before the conference (90 EUR in 2026)
+- Mix of invited talks, panels, paper sessions, lightning talks and posters, with people from research infrastructures, industry and public bodies
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 2nd edition (FDO Implementation Summit)
+  start: 2024-03-20
+  end: 2024-03-21
+  location: Berlin, Germany
+  url: https://fairdo.org/fdof-summit-2024/
+  status: confirmed
+- year: 2026
+  label: 3rd edition
+  start: 2026-03-25
+  end: 2026-03-27
+  location: TU Wien, Vienna, Austria
+  url: https://fairdo.org/fdo-conference-2026/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-11-02
+    tz: AoE
+    label: Extended abstracts (extended from 2025-10-26)
+  - kind: notification
+    date: 2025-12-15
+  - kind: other
+    date: 2026-01-31
+    label: Early registration
+sources:
+- https://fairdo.org/events/conferences/
+- https://fairdo.org/fdo-conference-2026/
+- https://fairdo.org/fdo-conference-2026/index_3073.html
+- https://fairdo.org/fdo-conference-2026/index_3452.html
+- https://fairdo.org/fdo-conference-2026/index_3466.html
+- https://fairdo.org/fdo-conference-2026/index_3486.html
+- https://fairdo.org/fdof-summit-2024/
+- https://www.tib-op.org/ojs/index.php/fdo/
+- https://www.tib-op.org/ojs/index.php/ocp/issue/view/24
+- https://portal.core.edu.au/conf-ranks/?search=FDO&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2026 proceedings volume was not online yet in FAIR Digital Objects Reports on 2027-01-01
+- No fourth edition announced yet

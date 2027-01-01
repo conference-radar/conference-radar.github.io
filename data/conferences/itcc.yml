@@ -1,0 +1,68 @@
+id: itcc
+name: ITCC
+full_name: International Conference on Information Technology and Computer Communications
+type: conference
+tier: minor
+areas: [networking, communications, general]
+region: asia-pacific
+language: english
+frequency: annual
+organizer: Conference committee, supported by Kyushu Institute of Technology (2027)
+proceedings: SPIE Digital Library (2025 and 2026 editions)
+archival: true
+indexing: [EI, Scopus]
+fee: 530 USD regular, 500 USD students and ACM members, up to 14 pages (2027)
+typical:
+  deadline_months: [3, 7]
+  conference_months: [8]
+links:
+  website: https://www.itcc.net/
+notes:
+- Conference on computer networks, communication systems, optical communications, information processing and intelligent computing
+- "Proceedings: ACM Digital Library for 2023, SPIE Digital Library for 2025 and 2026; the publisher for 2027 is not named"
+- Held in Singapore in 2024 and in Japan in 2025 (Keio University), 2026 (Tokyo) and 2027
+- Peer reviewed by at least two or three committee members
+- The submission deadline has been extended into July in past years
+- Presentation without a paper is possible (400 USD)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 8th edition
+  start: 2026-08-21
+  end: 2026-08-23
+  location: Tokyo, Japan
+  url: https://www.itcc.net/ITCC2026.html
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-07-10
+    label: Extended deadline
+- year: 2027
+  label: 9th edition
+  start: 2027-08-20
+  end: 2027-08-22
+  location: Kitakyushu, Japan
+  url: https://www.itcc.net/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-03-20
+  - kind: notification
+    date: 2027-04-20
+  - kind: other
+    date: 2027-05-20
+    label: Registration deadline
+sources:
+- https://www.itcc.net/
+- https://www.itcc.net/important%20date.html
+- https://www.itcc.net/ITCC2026.html
+- https://www.itcc.net/ITCC2025.html
+- https://www.itcc.net/ITCC2023.html
+- https://www.itcc.net/publication.html
+- https://www.itcc.net/registration.html
+- https://www.itcc.net/venue.html
+- https://portal.core.edu.au/conf-ranks/?search=ITCC&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The organizing body is not named on the website; the secretariat uses an acm-sg.org address
+- Deadline time zone not stated

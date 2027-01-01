@@ -1,0 +1,59 @@
+id: pcg-workshop
+name: PCG Workshop
+full_name: Workshop on Procedural Content Generation
+type: workshop
+tier: minor
+areas: [ai, general]
+region: worldwide
+language: english
+frequency: annual
+organizer: Rotating organizers chosen with the PCG workshop steering committee, at FDG
+organizer_country: [international]
+proceedings: ACM DL (with the FDG proceedings)
+archival: true
+typical:
+  deadline_months: [3]
+  conference_months: [4, 5, 8]
+links:
+  website: https://www.pcgworkshop.com/
+notes:
+- Long-running workshop on algorithms that generate game levels, rules, stories, art and sound; held every year since 2010
+- Held with the Foundations of Digital Games conference (FDG); the 2026 edition was the 17th
+- Full papers up to 10 pages, short papers up to 4 pages, 2-page position papers and demos, without references, in the two-column ACM format
+- Double-blind review, submitted through the FDG EasyChair
+- Demo papers are not in the FDG proceedings but are put online
+- Small single-track workshop (5 to 13 papers per year, 11 in 2026)
+- The website keeps a searchable database of papers from all editions
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 17th edition, with FDG 2026
+  start: 2026-08-10
+  end: 2026-08-10
+  location: Copenhagen, Denmark (with FDG 2026)
+  url: https://www.pcgworkshop.com/
+  deadlines:
+  - kind: submission
+    date: 2026-03-30
+    label: Papers
+  - kind: submission
+    date: 2026-04-13
+    label: Late-breaking short papers, games and demos
+  - kind: notification
+    date: 2026-05-01
+  - kind: camera_ready
+    date: 2026-05-15
+sources:
+- https://www.pcgworkshop.com/
+- https://www.pcgworkshop.com/cfp.php
+- https://www.pcgworkshop.com/committee.php
+- https://www.pcgworkshop.com/schedule.php
+- https://www.pcgworkshop.com/archive.php
+- https://fdg2026.org/schedule/
+- https://doi.org/10.1145/3815598.3815704
+- https://portal.core.edu.au/conf-ranks/?search=Procedural+Content&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Next edition (FDG 2027, Melbourne) not announced when checked
+- The ACM DL page did not open; publication of 2026 workshop papers in the FDG proceedings was checked in the ACM DOI records
+- Deadline time and time zone not stated

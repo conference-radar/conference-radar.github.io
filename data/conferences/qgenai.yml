@@ -1,0 +1,57 @@
+id: qgenai
+name: QGenAI
+full_name: "QGenAI: Workshop on Synergies between Quantum Computing and Generative Artificial Intelligence"
+type: workshop
+tier: minor
+areas: [ai, software, general]
+region: north-america
+language: english
+organizer: New York University Abu Dhabi; co-located with IEEE Quantum Week (QCE)
+organizer_country: [other]
+proceedings: IEEE Xplore (QCE proceedings)
+archival: true
+typical:
+  deadline_months: [6, 7]
+  conference_months: [9]
+links:
+  website: https://sites.google.com/nyu.edu/qce26-qgenai
+notes:
+- Workshop of IEEE Quantum Week on quantum generative models and on language models for quantum code, circuit design and benchmarking
+- No edition before 2026 is mentioned on the site
+- Papers of at most 4 pages including references, in IEEE two-column format, submitted through the QCE EasyChair site
+- IEEE Quantum Week includes accepted workshop papers in the QCE proceedings and requires at least three reviewers per paper
+- The 2026 edition announced three invited speakers
+- IEEE Quantum Week 2027 is 2027-10-10 to 2027-10-15 in Raleigh, USA, with workshop papers due 2027-07-02; its workshops are chosen in April 2027
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-09-13
+  end: 2026-09-13
+  location: Toronto, Canada (with IEEE QCE 2026)
+  url: https://sites.google.com/nyu.edu/qce26-qgenai
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-06-29
+    tz: AoE
+    label: Paper abstract (extended from 2026-06-22)
+  - kind: submission
+    date: 2026-07-09
+    tz: AoE
+    label: Full paper (extended from 2026-06-29)
+  - kind: notification
+    date: 2026-07-20
+  - kind: camera_ready
+    date: 2026-07-27
+    tz: AoE
+sources:
+- https://sites.google.com/nyu.edu/qce26-qgenai
+- https://qce.quantum.ieee.org/2026/call-for-workshops/
+- https://qce.quantum.ieee.org/2026/wp-content/uploads/sites/13/2026/08/QCE26-WKS-TUT-PN-BOF-Schedule-V267.pdf
+- https://qce.quantum.ieee.org/2027/submission-deadlines/
+- https://qce.quantum.ieee.org/2027/
+- https://portal.core.edu.au/conf-ranks/?search=QGenAI&by=all&source=ICORE2026
+unverified:
+- The QCE page names the QCE proceedings but not IEEE Xplore, where QCE proceedings appear
+- Whether the workshop is part of IEEE Quantum Week 2027 is not announced yet
+last_verified: 2027-01-01

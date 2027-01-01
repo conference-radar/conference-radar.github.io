@@ -1,0 +1,59 @@
+id: iciice
+name: ICIICE
+full_name: International Conference on Integrated Intelligence and Cognitive Engineering
+type: conference
+tier: minor
+areas: [ai, communications, general]
+region: middle-east
+language: english
+frequency: annual
+organizer: Abu Dhabi University, technical co-sponsor IEEE UAE Section
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+fee: 550 EUR, 440 EUR IEEE member, 425 EUR student (2027, on site, early bird); 350 EUR online
+typical:
+  deadline_months: [1]
+  conference_months: [3, 4]
+links:
+  website: https://www.iciice.com/
+notes:
+- Second edition in 2027; the first was held in Dubai in April 2026 and is in IEEE Xplore
+- Accepted 2027 papers are submitted to IEEE Xplore, subject to IEEE quality requirements
+- Tracks on integrated intelligence, cognitive engineering, and applications
+- Papers of 4 to 6 pages, blind review by three reviewers; on-site or virtual participation
+editions:
+- year: 2026
+  label: 1st ICIICE
+  start: 2026-04-18
+  end: 2026-04-19
+  location: Dubai, UAE
+- year: 2027
+  label: 2nd ICIICE
+  start: 2027-03-27
+  end: 2027-03-28
+  location: Dubai, UAE
+  url: https://ams.techfist.org/ICIICE/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-27
+  - kind: notification
+    date: 2027-02-05
+  - kind: other
+    date: 2027-02-10
+    label: Registration payment (APC)
+  - kind: camera_ready
+    date: 2027-02-27
+sources:
+- https://ams.techfist.org/ICIICE/
+- https://ams.techfist.org/ICIICE/about
+- https://ams.techfist.org/ICIICE/cfp
+- https://ams.techfist.org/ICIICE/apc
+- https://ams.techfist.org/ICIICE/guidelines
+- https://api.crossref.org/works/10.1109/iciice69672.2026.11565176
+- https://portal.core.edu.au/conf-ranks/?search=ICIICE&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The author guidelines page still gives December 27, 2026 as the paper deadline; the home page gives January 27, 2027
+- The registration page gives February 7, 2027 as the camera-ready and early bird date; the home page gives February 27, 2027 for camera-ready

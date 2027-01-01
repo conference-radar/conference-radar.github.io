@@ -1,0 +1,60 @@
+id: iccbb
+name: ICCBB
+full_name: International Conference on Computational Biology and Bioinformatics
+type: conference
+tier: minor
+areas: [data, ai]
+region: asia-pacific
+language: english
+frequency: annual
+organizer: ICCBB committee (chairs from Chulalongkorn University, University of Nebraska at Omaha, Kyoto University and University of Saskatchewan in 2026) with a CBEES secretariat
+organizer_country: [china]
+proceedings: ACM ICPS (ACM DL)
+archival: true
+indexing: [EI Compendex, Scopus]
+fee: 680 USD regular, 620 USD student per paper, 5 double-column pages included (2026)
+typical:
+  deadline_months: [9]
+  conference_months: [11, 12]
+links:
+  website: https://www.iccbb.org/
+notes:
+- Covers machine learning and data mining for biology, sequence analysis, medical informatics and bio-imaging
+- Proceedings in the ACM Digital Library for every edition from 2017 to 2025
+- Online from 2020 to 2023, then Kyoto (2024), Tokyo (2025) and Bangkok (2026)
+- Different from ICBCB (International Conference on Bioinformatics and Computational Biology), which publishes in IEEE Xplore
+- Presentation with only an abstract is possible and is not published
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 9th edition
+  start: 2025-12-21
+  end: 2025-12-23
+  location: Tokyo, Japan
+  url: https://www.iccbb.org/history.html
+  status: confirmed
+- year: 2026
+  label: 10th edition
+  start: 2026-11-13
+  end: 2026-11-15
+  location: Chulalongkorn University, Bangkok, Thailand
+  url: https://www.iccbb.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-09-30
+  - kind: notification
+    date: 2026-10-15
+  - kind: other
+    date: 2026-10-20
+    label: Registration
+sources:
+- https://www.iccbb.org/
+- https://www.iccbb.org/cfp.html
+- https://www.iccbb.org/sub.html
+- https://www.iccbb.org/reg.html
+- https://www.iccbb.org/com.html
+- https://www.iccbb.org/venue.html
+- https://www.iccbb.org/history.html
+- "https://portal.core.edu.au/conf-ranks/?search=ICCBB&by=all&source=ICORE2026"
+last_verified: 2027-01-01

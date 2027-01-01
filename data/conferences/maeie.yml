@@ -1,0 +1,65 @@
+id: maeie
+name: MAEIE
+full_name: International Conference on Mechanical Automation and Electronic Information Engineering
+type: conference
+tier: minor
+areas: [general, ai]
+region: china
+language: english
+frequency: annual
+organizer: A local host institution (Wuyi University in 2026), with AiScholar / AEIC conference services
+organizer_country: [china]
+proceedings: IET Conference Proceedings (2026); IEEE Xplore (2025)
+archival: true
+fee: 570 USD or 3800 CNY per 4-page paper (2026)
+typical:
+  deadline_months: [10]
+  conference_months: [10, 11]
+links:
+  website: https://www.maeie.org/
+notes:
+- Topics are automation, control and robotics, electronics and signal processing, machine vision and intelligent systems, alongside mechanical design and manufacturing
+- Held every year since 2021; recent hosts were in China (Hefei 2024, Ningbo 2025, Jiangmen 2026)
+- Accepted papers of the 2025 edition were published by IEEE; the 2026 call names the IET Conference Proceedings (ISSN 2732-4494)
+- The website says papers are reviewed by two or three reviewers; it lists Ei Compendex and Scopus indexing for earlier editions
+- The 2025 edition had 4 keynotes, 28 oral presentations and 22 posters
+- Extra pages from page 5 cost 60 USD each; abstract-only presentation without publication is possible for 270 USD (2026)
+- Uses a commercial conference service, and final papers were due after the conference in 2026
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 5th edition
+  start: 2025-11-27
+  end: 2025-11-29
+  location: Ningbo, China
+  url: https://www.maeie.org/jbzqoupl
+- year: 2026
+  label: 6th edition
+  start: 2026-11-13
+  end: 2026-11-15
+  location: Jiangmen, China
+  url: https://www.maeie.org/
+  deadlines:
+  - kind: submission
+    date: 2026-10-25
+    label: Full papers
+  - kind: other
+    date: 2026-11-06
+    label: Registration
+  - kind: camera_ready
+    date: 2026-11-20
+sources:
+- https://www.maeie.org/
+- https://www.maeie.org/call_for_paper
+- https://www.maeie.org/Publication
+- https://www.maeie.org/registration
+- https://www.maeie.org/isywqlab
+- https://www.maeie.org/jbzqoupl
+- https://www.maeie.org/kcvmrsep
+- https://api.crossref.org/works?query.container-title=MAEIE
+- https://portal.core.edu.au/conf-ranks/?search=MAEIE&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- No 2027 edition announced yet
+- The 2026 volume was not yet seen in the IET Conference Proceedings
+- No deadline time or time zone stated

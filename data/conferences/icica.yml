@@ -1,0 +1,66 @@
+id: icica
+name: ICICA
+full_name: International Conference on Information Communication and Applications
+type: conference
+tier: minor
+areas: [networking, communications, software, general]
+region: worldwide
+language: english
+frequency: annual
+organizer: International committee; sponsored by Paris Cité University (2027), co-sponsored by Edinburgh Napier University and University of Derby (2026)
+organizer_country: [europe]
+proceedings: ACM DL
+archival: true
+indexing: [EI, Scopus]
+fee: 620 USD early or 650 USD regular, 590 or 620 USD for students (2027, full paper up to 10 pages)
+typical:
+  deadline_months: [3, 5]
+  conference_months: [8, 9]
+links:
+  website: https://www.icica.org/
+notes:
+- "Running since 2012; earlier editions mostly in Europe and Australia, recent ones in Dalian, China (2023, 2024), Oxford (2025) and Cambridge (2026)"
+- Proceedings in the ACM International Conference Proceedings Series; the 2022 volume is in IEEE Xplore
+- Full papers need at least 8 pages; abstract-only submissions can be presented but are not published
+- Hybrid format in recent years
+- Topics span networking, software, data, multimedia, intelligent systems and security
+editions:
+- year: 2026
+  label: 15th ICICA
+  start: 2026-08-27
+  end: 2026-08-29
+  location: Cambridge, UK
+  url: https://www.icica.org/2026.html
+  deadlines:
+  - kind: submission
+    date: 2026-06-25
+    label: (extended from 2026-05-15)
+- year: 2027
+  label: 16th ICICA
+  start: 2027-08-26
+  end: 2027-08-28
+  location: Paris, France
+  url: https://www.icica.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-03-15
+  - kind: notification
+    date: 2027-04-15
+  - kind: other
+    date: 2027-04-30
+    label: Registration deadline
+sources:
+- https://www.icica.org/
+- https://www.icica.org/history.html
+- https://www.icica.org/news.html
+- https://www.icica.org/2026.html
+- https://www.icica.org/reg.html
+- https://www.icica.org/cfp.html
+- https://www.icica.org/files/ICICA2027-CFP.pdf
+- https://api.crossref.org/works/10.1145/3743158
+- https://portal.core.edu.au/conf-ranks/?search=ICICA&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2027 page does not name the publisher; ACM is taken from the history page (2026 and earlier) and the 2025 volume
+- The body that runs the series is not stated; organizer_country follows the 2026 and 2027 sponsors
