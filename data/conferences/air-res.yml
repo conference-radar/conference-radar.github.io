@@ -1,0 +1,61 @@
+id: air-res
+name: AIR-RES
+full_name: "International Conference on the AI Revolution: Research, Ethics, and Society"
+type: conference
+tier: minor
+areas: [ai, data]
+region: north-america
+language: english
+frequency: annual
+organizer: American Council on Science and Education (ACSE)
+organizer_country: [usa]
+proceedings: Springer CCIS
+archival: true
+indexing: [Scopus, DBLP, EI]
+fee: 675 USD non-student author, 575 USD student author (2026, same for online attendance)
+typical:
+  deadline_months: [3]
+  conference_months: [4]
+links:
+  website: https://www.american-cse.org/air-res2026/
+notes:
+- Run by the American Council on Science and Education, which also runs the CSCE and CSCI congresses in Las Vegas
+- New series; first two editions in April 2025 and April 2026, both at the Luxor Hotel, Las Vegas, hybrid
+- Covers AI research, AI ethics, societal impact of AI and data science
+- Proceedings by Springer Nature after the event; the 2025 volumes are in Springer CCIS
+- Rolling review with a decision about 7 to 11 days after submission; late papers were accepted without a fixed deadline in 2026
+- In 2026 accepted papers could be placed in the proceedings of AIR-RES or of the organizer's Applied Computing conference (CAC)
+- Each extra paper by the same author costs 495 USD (2026)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-04-14
+  end: 2025-04-16
+  location: Luxor Hotel, Las Vegas, USA (hybrid)
+  url: https://www.american-cse.org/air-res2025/
+  deadlines:
+  - kind: submission
+    date: 2025-03-02
+    label: Extended deadline; notification within about 10 days of submission
+- year: 2026
+  start: 2026-04-13
+  end: 2026-04-15
+  location: Luxor Hotel, Las Vegas, USA (hybrid)
+  url: https://www.american-cse.org/air-res2026/
+  status: confirmed
+sources:
+- https://www.american-cse.org/air-res2026/
+- https://www.american-cse.org/air-res2026/deadlines
+- https://www.american-cse.org/air-res2026/publisher
+- https://www.american-cse.org/air-res2026/registration
+- https://www.american-cse.org/air-res2026/topics
+- https://www.american-cse.org/air-res2025/deadlines
+- https://www.american-cse.org/air-res2025/publisher
+- https://api.crossref.org/works/10.1007/978-3-032-12313-8
+- https://portal.core.edu.au/conf-ranks/?search=AIR-RES&by=all&source=ICORE2026
+unverified:
+- No page for a 2027 edition found as of 2027-01-01
+- The original 2026 paper deadline is no longer shown; the page lists only a rolling date for late papers
+- The 2026 site names Springer Nature as publisher; the CCIS series is confirmed for 2025, not yet for 2026
+- Indexing (Scopus, DBLP, EI) as claimed by the organizer, not checked in the databases
+last_verified: 2027-01-01

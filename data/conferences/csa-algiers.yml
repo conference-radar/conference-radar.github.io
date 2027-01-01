@@ -1,0 +1,55 @@
+id: csa-algiers
+name: CSA (Algiers)
+full_name: International Conference on Computing Systems and Applications
+type: conference
+tier: minor
+areas: [general, ai, security, networking, software, vision]
+region: africa
+language: english
+frequency: biennial
+organizer: Ecole Militaire Polytechnique (EMP), Algiers
+organizer_country: [other]
+proceedings: Springer LNNS
+archival: true
+typical:
+  deadline_months: [1]
+  conference_months: [4, 5]
+links:
+  website: http://www.emp.mdn.dz/events/csa/
+notes:
+- Computer science conference of the Ecole Militaire Polytechnique in Bordj El-Bahri, Algiers, held every two years (2020, 2022, 2024, 2026)
+- Five tracks covering AI and data science, networks and distributed systems, security and privacy, information systems and software engineering, and computer vision and graphics
+- Papers up to 10 pages in LNCS format, at least two reviewers
+- The 2020, 2022 and 2024 proceedings are in Springer Lecture Notes in Networks and Systems under the title Advances in Computing Systems and Applications
+- The 2026 call says accepted papers are submitted for consideration by Springer
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 7th CSA
+  start: 2026-04-14
+  end: 2026-04-15
+  location: Algiers, Algeria
+  url: https://easychair.org/cfp/CSA2026
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-01-10
+    label: Papers (extended from 2025-12-27)
+  - kind: notification
+    date: 2026-02-21
+  - kind: camera_ready
+    date: 2026-03-04
+  - kind: other
+    date: 2026-03-16
+    label: Registration
+sources:
+- https://easychair.org/cfp/CSA2026
+- https://easychair.org/cfp/CSA2024
+- https://api.crossref.org/works/10.1007/978-3-031-71848-9
+- https://api.crossref.org/works/10.1007/978-3-031-12097-8_1
+- https://api.crossref.org/works/10.1007/978-3-030-69418-0_1
+- https://portal.core.edu.au/conf-ranks/?search=CSA&by=all&source=ICORE2026
+unverified:
+- The official site on emp.mdn.dz did not answer on 2027-01-01; 2026 dates come from the organizers' EasyChair call
+- Whether the 2026 proceedings have appeared at Springer
+last_verified: 2027-01-01

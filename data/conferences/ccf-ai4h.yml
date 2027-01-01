@@ -1,0 +1,64 @@
+id: ccf-ai4h
+name: CCF AI4H
+full_name: CCF Conference on AI for Humanities
+name_local: CCF人文智能大会
+type: conference
+tier: domestic
+areas: [ai, nlp, vision, data]
+region: china
+language: mixed
+organizer: CCF (China Computer Federation), Technical Committee on Computer Applications; 2026 with Fudan University
+organizer_country: [china]
+proceedings: None (internal exchange volume for participants only, no formal proceedings)
+archival: false
+fee: 1250 to 1400 CNY for CCF members, 550 to 720 CNY for CCF student members, 1600 to 1750 CNY for non-members, 750 to 920 CNY for non-member students (2026, main conference only)
+typical:
+  deadline_months: [7]
+  conference_months: [8]
+links:
+  website: https://conf.ccf.org.cn/ai4h2026
+notes:
+- New China Computer Federation (CCF) conference on AI and digital humanities (Beijing in December 2025, Shanghai in August 2026)
+- Research, application and survey papers in Chinese or English, up to 8 pages plus references (10 in total)
+- The call says papers stay free for later formal publication elsewhere; good papers may be recommended to journals
+- Separate calls for already published work, posters, datasets and an art and design exhibition
+- Topics include large models for the humanities, ancient text processing, cultural heritage imaging, AI for archaeology and intelligent art
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2025
+  label: 1st edition
+  start: 2025-12-26
+  end: 2025-12-28
+  location: Beijing, China
+  url: https://conf.ccf.org.cn/ai4h2025
+- year: 2026
+  label: 2nd edition
+  start: 2026-08-28
+  end: 2026-08-30
+  location: Shanghai, China
+  url: https://conf.ccf.org.cn/ai4h2026
+  deadlines:
+  - kind: submission
+    date: 2026-07-12
+    label: Posters
+  - kind: submission
+    date: 2026-07-20
+    label: Papers (extended from 2026-07-10)
+  - kind: notification
+    date: 2026-07-26
+    label: Posters
+  - kind: notification
+    date: 2026-08-15
+    label: Papers (moved from 2026-08-10)
+sources:
+- https://conf.ccf.org.cn/ai4h2026
+- https://ccf.org.cn/ai4h2026/general_3056
+- https://conf.ccf.org.cn/web/api/newsAll.action?channelId=8a9e3a9d9e38a74b019e48d8d8bf0245
+- https://conf.ccf.org.cn/web/api/newsAll.action?channelId=6fa9f48075664d2e8499c6b5410e53d5
+- https://conf.ccf.org.cn/ai4h2025
+- https://portal.core.edu.au/conf-ranks/?search=AI4H&by=all&source=ICORE2026
+- https://github.com/ccfddl/ccf-deadlines/blob/main/.readme_assets/ccf_recommended_2026.pdf
+last_verified: 2027-01-01
+unverified:
+- Yearly rhythm not stated on an official page; the 3rd edition was not found as of 2027-01-01
+- The long English name is a translation; the official pages use only the Chinese name and AI4H

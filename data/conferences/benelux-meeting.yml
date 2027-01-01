@@ -1,0 +1,67 @@
+id: benelux-meeting
+name: Benelux Meeting
+full_name: Benelux Meeting on Systems and Control
+type: conference
+tier: minor
+areas: [general, systems]
+region: europe
+language: english
+frequency: annual
+organizer: Dutch Institute of Systems and Control (DISC) and Belgian universities, alternating
+organizer_country: [europe]
+proceedings: Book of abstracts on the conference website
+archival: false
+fee: 350 EUR with meals only, 500 EUR with shared room, 650 EUR with single room (2027, early)
+typical:
+  deadline_months: [1]
+  conference_months: [3]
+links:
+  website: https://www.beneluxmeeting.nl/
+notes:
+- Annual meeting for research and cooperation in systems and control; the 2027 edition is the 46th
+- Held alternately in Belgium and the Netherlands at a hotel or holiday park for three days
+- Contributions are one-page abstracts collected in an online book of abstracts
+- Best Junior Presentation (BJP) award for PhD-level speakers, given since 1996
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-03-24
+  end: 2026-03-26
+  location: Lommel, Belgium (Center Parcs De Vossemeren)
+  url: http://www.beneluxmeeting.be/2026/
+  deadlines:
+  - kind: abstract
+    date: 2026-01-14
+    label: One-page abstracts (extended)
+  - kind: notification
+    date: 2026-01-21
+    label: (extended)
+  - kind: camera_ready
+    date: 2026-02-13
+    label: Final abstracts
+- year: 2027
+  start: 2027-03-23
+  end: 2027-03-25
+  location: Egmond aan Zee, Netherlands (Hotel Zuiderduin)
+  url: https://beneluxmeeting.nl/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2027-01-15
+    label: One-page abstracts
+  - kind: notification
+    date: 2027-01-22
+  - kind: other
+    date: 2027-01-29
+    label: Early registration
+  - kind: camera_ready
+    date: 2027-02-12
+    label: Final abstracts
+sources:
+- https://beneluxmeeting.nl/
+- https://beneluxmeeting.nl/call-for-papers
+- https://beneluxmeeting.nl/registration/payment
+- https://beneluxmeeting.nl/program/bjp-award
+- http://www.beneluxmeeting.be/2026/
+- https://portal.core.edu.au/conf-ranks/?search=Benelux&by=all&source=ICORE2026
+last_verified: 2027-01-01

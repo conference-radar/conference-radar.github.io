@@ -1,0 +1,63 @@
+id: icmt-brno
+name: ICMT (Brno)
+full_name: International Conference on Military Technologies
+type: conference
+tier: minor
+areas: [general, communications]
+region: europe
+language: english
+frequency: biennial
+organizer: Faculty of Military Technology, University of Defence, Brno
+organizer_country: [europe]
+proceedings: IEEE Xplore
+archival: true
+fee: 380 EUR regular, 300 EUR IEEE member (2027)
+typical:
+  deadline_months: [1]
+  conference_months: [5]
+links:
+  website: https://icmt2027.cz/
+notes:
+- Held in Brno, Czech Republic, alongside the IDET defence and security technology fair
+- Broad military engineering scope, so borderline for this list; relevant topics are radar, avionics, and military cybernetics, communications and information technology
+- Papers of 4 to 8 pages in IEEE format via Microsoft CMT, with double-blind review by at least two reviewers
+- Includes a student paper competition
+- Not the same event as ICMT, the International Conference on Mechatronics Technology
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 10th ICMT
+  start: 2025-05-27
+  end: 2025-05-30
+  location: Brno, Czech Republic
+  url: https://events.vtools.ieee.org/m/460513
+  status: confirmed
+- year: 2027
+  label: 11th ICMT
+  start: 2027-05-25
+  end: 2027-05-28
+  location: Brno, Czech Republic
+  url: https://icmt2027.cz/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-15
+    label: Full papers
+  - kind: notification
+    date: 2027-03-15
+  - kind: other
+    date: 2027-04-30
+    label: Payment
+sources:
+- https://icmt2027.cz/
+- https://icmt2027.cz/assets/media/CfP6.pdf
+- https://icmt2027.cz/pages/for-authors.html
+- https://icmt2027.cz/pages/policies.html
+- https://events.vtools.ieee.org/m/460513
+- https://www.proceedings.com/content/081/081119webtoc.pdf
+- https://r8.ieee.org/cz-iaie/events/2023-05-26
+- https://portal.core.edu.au/conf-ranks/?search=military+tech&by=all&source=ICORE2026
+unverified:
+- Submission deadline of the 2025 edition
+- Camera-ready date of the 2027 edition
+last_verified: 2027-01-01

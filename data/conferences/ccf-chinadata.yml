@@ -1,0 +1,54 @@
+id: ccf-chinadata
+name: CCF ChinaData
+full_name: CCF China Data Conference
+name_local: CCF中国数据大会
+type: conference
+tier: domestic
+areas: [data, ai]
+region: china
+language: chinese
+frequency: annual
+organizer: CCF (China Computer Federation), Technical Committee on Information Systems, with the database, big data and data governance committees
+organizer_country: [china]
+proceedings: None (talks and forums; student posters show papers already accepted or published at top venues)
+archival: false
+fee: 2000 to 2500 CNY for CCF members, 980 to 1600 CNY for CCF student members, 2500 to 3000 CNY for non-members, 2000 to 2500 CNY for non-member students (2026)
+typical:
+  deadline_months: [12]
+  conference_months: [12]
+links:
+  website: https://conf.ccf.org.cn/2026chinadata
+notes:
+- Large China Computer Federation (CCF) meeting on data science, data as an economic factor and AI, held at the end of each year since 2024 (Boao, Guiyang, Nanning)
+- Invited keynotes and topical forums (about 40 in 2025), with academic, government and industry speakers
+- No call for new papers; students can show posters of papers already accepted or published at top international venues
+- Separate from CCF BigData, the peer-reviewed CCF conference in the same field
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2025
+  label: 2nd edition
+  start: 2025-12-12
+  end: 2025-12-14
+  location: Guiyang, China
+  url: https://conf.ccf.org.cn/chinadata2025
+- year: 2026
+  label: 3rd edition
+  start: 2026-12-24
+  end: 2026-12-27
+  location: Nanning, China
+  url: https://conf.ccf.org.cn/2026chinadata
+  deadlines:
+  - kind: submission
+    date: 2026-12-18
+    label: Student posters (already accepted or published papers)
+sources:
+- https://conf.ccf.org.cn/2026chinadata
+- https://conf.ccf.org.cn/web/api/meetingInfo.action?meetingId=m1549460407050178560178946174862
+- https://conf.ccf.org.cn/cmsFileManager/column/cd50fd667aaa455893ef38bcc7d9ffca.pdf
+- https://conf.ccf.org.cn/chinadata2025
+- https://portal.core.edu.au/conf-ranks/?search=ChinaData&by=all&source=ICORE2026
+- https://github.com/ccfddl/ccf-deadlines/blob/main/.readme_assets/ccf_recommended_2026.pdf
+last_verified: 2027-01-01
+unverified:
+- ChinaData 2027 not found as of 2027-01-01
+- The long English name is a translation; the official pages use the Chinese name and CCF ChinaData

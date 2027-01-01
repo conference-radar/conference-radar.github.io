@@ -1,0 +1,66 @@
+id: ec-symposium-jp
+name: EC Symposium (JPNSEC)
+full_name: Evolutionary Computation Symposium, Japanese Society for Evolutionary Computation
+name_local: 進化計算シンポジウム
+type: conference
+tier: domestic
+areas: [ai]
+region: japan
+language: japanese
+frequency: annual
+organizer: Japanese Society for Evolutionary Computation (JPNSEC)
+organizer_country: [japan]
+proceedings: Symposium papers; extended papers can go to a special issue of the Transactions of the Japanese Society for Evolutionary Computation (J-STAGE)
+archival: false
+fee: 16,000 JPY regular, 10,000 JPY student (2026, without lodging)
+typical:
+  deadline_months: [11]
+  conference_months: [12]
+links:
+  website: https://www.jpnsec.org/
+notes:
+- Yearly meeting of evolutionary computation researchers in Japan, held since 2007; 2026 was the 20th edition
+- Covers theory, algorithms, software and real-world applications of evolutionary computation, and its use in machine learning
+- All papers are presented as posters after a talk of about 2 minutes; on site only in 2025 and 2026
+- Papers of 4 to 8 pages
+- Papers presented at the symposium can be extended for a journal special issue with the normal peer review of the society's transactions
+- Runs together with the Evolutionary Computation Competition on real-world optimization problems
+- The IEEE CIS Japan Chapter gives a Young Researcher Award to first authors aged 35 or younger
+- The venue moves around Japan every year, usually with shared lodging
+- Different from the IPSJ Entertainment Computing Symposium, which is also called EC
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 20th edition
+  start: 2026-12-04
+  end: 2026-12-06
+  location: Nagoya, Japan (Howa Seminar Plaza)
+  url: https://www.jpnsec.org/symposium202603.html
+  status: confirmed
+  deadlines:
+  - kind: other
+    date: 2026-11-13
+    time: "12:00"
+    tz: JST
+    label: Presentation application (extended from 2026-10-30)
+  - kind: submission
+    date: 2026-11-20
+    time: "12:00"
+    tz: JST
+    label: Papers (extended from 2026-10-30)
+  - kind: other
+    date: 2027-02-28
+    label: Journal special issue, first submission period (opens 2027-01-18)
+  - kind: other
+    date: 2027-03-31
+    label: Journal special issue, final submission
+sources:
+- https://www.jpnsec.org/symposium202603.html
+- https://www.jpnsec.org/symposium2026special_issue.html
+- https://www.jpnsec.org/symposium202503.html
+- https://www.jpnsec.org/event.html
+- https://portal.core.edu.au/conf-ranks/?search=Evolutionary+Computation&by=all&source=ICORE2026
+unverified:
+- How the symposium papers are distributed is not stated on the symposium page
+- Next edition (2027) not announced as of 2027-01-01
+last_verified: 2027-01-01

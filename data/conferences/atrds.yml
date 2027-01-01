@@ -1,0 +1,58 @@
+id: atrds
+name: ATRDS
+full_name: International Air Transportation Research and Development Symposium (merger of the USA/Europe ATM R&D Seminar and ICRAT)
+type: conference
+tier: minor
+areas: [systems, communications, general]
+region: worldwide
+language: english
+frequency: annual
+organizer: EUROCONTROL and the US Federal Aviation Administration (FAA)
+organizer_country: [europe, usa]
+proceedings: ATRD Symposium website (open access, with DOIs)
+archival: true
+indexing: [Scopus]
+typical:
+  deadline_months: [2]
+  conference_months: [6]
+links:
+  website: https://www.atrdsymposium.org/
+notes:
+- Annual since 2025, when the ATM R&D Seminar (since 1997) and ICRAT (International Conference on Research in Air Transportation, since 2004) were merged
+- Themes include air traffic flow management, trajectory planning, separation assurance, airport operations, and secure communication, navigation and surveillance
+- Full papers up to 10 pages and student research papers up to 4 pages, each reviewed by at least three committee members
+- The call says accepted papers get a DOI and are indexed in Scopus; papers are free to read on the symposium website
+- Limited funding for student presenters
+- The three symposia so far are all in Europe (Prague 2025, Delft 2026, Bucharest 2027); the 2023 ATM Seminar was in Savannah, USA
+- Not listed in ICORE2026 (also not as ICRAT or ATM Seminar)
+editions:
+- year: 2026
+  label: 2nd ATRD Symposium
+  start: 2026-06-16
+  end: 2026-06-19
+  location: Delft, Netherlands
+  url: https://www.atrdsymposium.org/past-seminars/2nd-symposium/
+- year: 2027
+  label: 3rd ATRD Symposium
+  start: 2027-06-21
+  end: 2027-06-25
+  location: Bucharest, Romania
+  url: https://www.atrdsymposium.org/upcoming-symposium/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-02-15
+    label: Full papers and student research papers
+  - kind: notification
+    date: 2027-03-24
+sources:
+- https://www.atrdsymposium.org/
+- https://www.atrdsymposium.org/upcoming-symposium/call-for-papers/
+- https://www.atrdsymposium.org/upcoming-symposium/theme-information/
+- https://www.atrdsymposium.org/past-seminars/2nd-symposium/
+- https://www.atrdsymposium.org/past-seminars/2nd-symposium/papers-and-presentations/
+- https://www.atrdsymposium.org/past-seminars/1st-symposium/
+- https://www.atrdsymposium.org/past-seminars/15th-seminar/
+- https://www.icrat.org/
+- https://portal.core.edu.au/conf-ranks/?search=ICRAT&by=all&source=ICORE2026
+last_verified: 2027-01-01

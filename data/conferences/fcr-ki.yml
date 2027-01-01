@@ -1,0 +1,51 @@
+id: fcr-ki
+name: FCR
+full_name: Workshop on Formal and Cognitive Reasoning
+type: workshop
+tier: minor
+areas: [ai]
+region: europe
+language: english
+frequency: annual
+paused: "Not on the workshop list of KI 2026 in Bremen; no later edition announced (checked 2027-01-01)"
+organizer: GI special interest groups Knowledge Representation and Reasoning, and Cognition
+organizer_country: [europe]
+proceedings: CEUR-WS
+archival: true
+typical:
+  deadline_months: [7]
+  conference_months: [9]
+links:
+  website: https://fcr.krportal.org/
+notes:
+- Workshop at KI, the German Conference on Artificial Intelligence, held every year from 2015 to 2025
+- Links formal logic models of knowledge representation with cognitive models of reasoning and learning
+- Topics include belief change, argumentation, nonmonotonic and uncertain reasoning, and description logics
+- Papers of up to 20 pages including references; position papers and summaries of recent results are also welcome (2025)
+- The 2025 edition was a joint workshop with CHAI (Humanities-Centred AI); 7 of 9 submissions to the joint workshop were accepted
+- "Proceedings in CEUR-WS (2024: Vol-3763, 2025: Vol-4058)"
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 11th FCR, joint with CHAI 2025
+  start: 2025-09-16
+  end: 2025-09-16
+  location: Potsdam, Germany (with KI 2025)
+  url: http://fcr.krportal.org/2025/index.html
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-07-13
+    label: Extended from 2025-07-04
+  - kind: notification
+    date: 2025-08-23
+    label: Delayed from 2025-08-16
+  - kind: camera_ready
+    date: 2025-09-01
+sources:
+- http://fcr.krportal.org/2025/index.html
+- https://ceur-ws.org/Vol-4058/
+- https://ceur-ws.org/Vol-3763/
+- https://ki2026.gi.de/program/workshops-and-tutorials
+- https://portal.core.edu.au/conf-ranks/?search=Cognitive+Reasoning&by=all&source=ICORE2026
+last_verified: 2027-01-01

@@ -1,0 +1,59 @@
+id: flins
+name: FLINS
+full_name: International FLINS Conference (Fuzzy Logic and Intelligent Technologies in Nuclear Science)
+type: conference
+tier: minor
+areas: [ai, data]
+region: worldwide
+language: english
+frequency: biennial
+organizer: FLINS with a local host (2026 Australian Artificial Intelligence Institute, UTS; 2024 Complutense University of Madrid), joint with ISKE
+organizer_country: [international]
+proceedings: Springer LNCS (2026); World Scientific (2024)
+archival: true
+indexing: [EI, Scopus]
+rank:
+  core: C
+fee: 1,170 AUD regular, 880 AUD student (2026, early bird)
+typical:
+  deadline_months: [12, 3]
+  conference_months: [7]
+links:
+  website: https://2026.flins.cc/
+notes:
+- International forum on computational intelligence, fuzzy systems and decision support; the acronym dates from 1994 and its nuclear science focus has since been widened
+- The 2024 (Madrid, July 16 to 21) and 2026 (Sydney) editions were held jointly with ISKE, which has its own entry
+- 2026 was the 17th FLINS conference, with the theme Machine Learning and Knowledge Engineering for Decision Making
+- About 250 participants from more than 30 countries in 2026
+- Selected papers invited to a special issue of the International Journal of Computational Intelligence Systems (Springer Nature)
+- Submission via OpenReview in 2026 and EasyChair in 2024
+- "CORE rank: C (ICORE2026), listed there as International FLINS Conference on Robotics and Artificial Intelligence"
+editions:
+- year: 2026
+  label: FLINS-ISKE 2026 (17th FLINS and 21st ISKE)
+  start: 2026-07-15
+  end: 2026-07-19
+  location: Sydney, Australia
+  url: https://2026.flins.cc/
+  deadlines:
+  - kind: submission
+    date: 2026-03-30
+    label: Full papers (extended from 2026-03-01)
+  - kind: notification
+    date: 2026-04-15
+  - kind: camera_ready
+    date: 2026-05-01
+  - kind: other
+    date: 2026-05-01
+    label: Author registration
+sources:
+- https://2026.flins.cc/
+- https://2026.flins.cc/dates.html
+- https://2026.flins.cc/registration.html
+- https://www.uts.edu.au/news/2026/07/uts-aaii-hosts-historic-flins-iske-2026-conference
+- https://openreview.net/group?id=flins.cc/FLINS-ISKE/2026/Conference
+- https://easychair.org/cfp/FLINS-ISKE2024
+- https://portal.core.edu.au/conf-ranks/?search=FLINS&by=all&source=ICORE2026
+unverified:
+- Next edition not announced as of 2027-01-01
+last_verified: 2027-01-01

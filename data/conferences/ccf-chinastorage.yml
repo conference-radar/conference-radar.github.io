@@ -1,0 +1,65 @@
+id: ccf-chinastorage
+name: CCF ChinaStorage
+full_name: CCF China Storage Conference
+name_local: CCF中国存储大会
+type: conference
+tier: domestic
+areas: [systems, data]
+region: china
+language: chinese
+frequency: annual
+organizer: CCF (China Computer Federation), Technical Committee on Information Storage Technology, with local host universities
+organizer_country: [china]
+proceedings: None (poster call only, no paper proceedings)
+archival: false
+typical:
+  deadline_months: [8]
+  conference_months: [8]
+links:
+  website: https://conf.ccf.org.cn/chinastorage2025
+notes:
+- Joint academic and industry meeting on storage and computing of the China Computer Federation (CCF), first held in Guangzhou in 2024
+- Keynotes, 28 academic and industry forums in 2025, a product exhibition and a poster session
+- Posters can show work in progress or papers from the past year, and grant projects or young researchers' work; Chinese is preferred, English is allowed
+- Best poster awards for paper posters
+- Separate from NCIS, the older CCF national conference on information storage technology (32nd edition in 2026), which the same technical committee co-organizes
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2024
+  label: 1st edition
+  start: 2024-11-29
+  end: 2024-12-01
+  location: Guangzhou, China
+  url: https://conf.ccf.org.cn/chinastorage
+  deadlines:
+  - kind: submission
+    date: 2024-11-01
+    label: Posters
+  - kind: notification
+    date: 2024-11-08
+  - kind: camera_ready
+    date: 2024-11-20
+- year: 2025
+  label: 2nd edition
+  start: 2025-08-28
+  end: 2025-08-30
+  location: Wuhan, China
+  url: https://conf.ccf.org.cn/chinastorage2025
+  deadlines:
+  - kind: submission
+    date: 2025-08-08
+    label: Posters
+  - kind: notification
+    date: 2025-08-15
+  - kind: camera_ready
+    date: 2025-08-22
+sources:
+- https://conf.ccf.org.cn/chinastorage2025
+- https://conf.ccf.org.cn/web/api/newsAll.action?channelId=8a9e3a9d9d6d3b2f019db5743b9a033b
+- https://conf.ccf.org.cn/chinastorage
+- https://conf.ccf.org.cn/ncis2026
+- https://portal.core.edu.au/conf-ranks/?search=ChinaStorage&by=all&source=ICORE2026
+- https://github.com/ccfddl/ccf-deadlines/blob/main/.readme_assets/ccf_recommended_2026.pdf
+last_verified: 2027-01-01
+unverified:
+- The 2025 call describes it as a yearly event, but no 2026 edition was found as of 2027-01-01

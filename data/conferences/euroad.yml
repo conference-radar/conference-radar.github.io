@@ -1,0 +1,62 @@
+id: euroad
+name: EuroAD
+full_name: European Workshop on Automatic Differentiation
+type: workshop
+tier: minor
+areas: [software, systems, ai]
+region: europe
+language: english
+frequency: irregular
+organizer: Automatic differentiation community (autodiff.org); hosting rotates
+organizer_country: [europe]
+proceedings: None (informal talks, programme with abstracts on autodiff.org)
+archival: false
+fee: Free (2027); 90 GBP without accommodation (2026)
+typical:
+  conference_months: [4, 9, 12]
+links:
+  website: https://www.autodiff.org/?module=Workshops
+notes:
+- Long-running informal workshop on the theory, tools and applications of automatic differentiation, including machine learning and scientific computing
+- Work in progress is welcome, and PhD students and newcomers are encouraged to present
+- Short event of one and a half to three days with contributed talks
+- No fixed month or interval; no edition in 2024, two in 2025
+- "Recent hosts: Aachen (2023), Kaiserslautern (April 2025), CERN (December 2025), Cambridge (2026), Dresden (2027)"
+- The refereed venue with published proceedings in this field is the separate International Conference on AD (8th edition in Chicago, 2024)
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: 30th edition
+  start: 2027-04-19
+  end: 2027-04-20
+  location: German Aerospace Center (DLR), Dresden, Germany
+  url: https://dlr.expert/30th-euro-ad
+  status: confirmed
+  deadlines:
+  - kind: other
+    date: 2027-03-07
+    label: Pre-registration, with a preliminary talk title if you want to give a talk
+- year: 2026
+  label: 29th edition
+  start: 2026-09-29
+  end: 2026-09-30
+  location: Centre for Mathematical Sciences, University of Cambridge, UK
+  url: https://cambridge-iccs.github.io/euroad29/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-08-31
+    label: Talk submissions
+sources:
+- https://www.autodiff.org/?module=Workshops
+- https://www.autodiff.org/?module=Workshops&submenu=EuroAD/30/main
+- https://www.autodiff.org/?module=Workshops&submenu=EuroAD/29/main
+- https://www.autodiff.org/?module=Workshops&submenu=EuroAD/29/programme
+- https://www.autodiff.org/?module=Workshops&submenu=EuroAD/28/main
+- https://www.autodiff.org/?module=Workshops&submenu=EuroAD/27/main
+- https://dlr.expert/30th-euro-ad
+- https://dlr.expert/30th-euro-ad/front/content.php?id_article=951
+- https://cambridge-iccs.github.io/euroad29/
+- https://cambridge-iccs.github.io/euroad29/registration.html
+- https://portal.core.edu.au/conf-ranks/?search=EuroAD&by=all&source=ICORE2026
+last_verified: 2027-01-01

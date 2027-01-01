@@ -1,0 +1,59 @@
+id: eai-healthwear
+name: EAI HealthWear
+full_name: EAI International Conference on Wearables in Healthcare
+type: conference
+tier: minor
+areas: [systems, networking, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: EAI (European Alliance for Innovation)
+organizer_country: [europe]
+proceedings: Springer LNICST
+archival: true
+indexing: [Web of Science, Compendex, Scopus, DBLP]
+paused: The official site still shows the 2025 edition as the latest, no later edition announced (checked 2027-01-01)
+typical:
+  deadline_months: [7, 9]
+  conference_months: [10, 12]
+links:
+  website: https://healthwear-conference.eai-conferences.org/2025/
+notes:
+- EAI conference on wearables, IoT, sensors and AI for healthcare
+- Proceedings in Springer LNICST; extended versions can go to EAI Endorsed Transactions journals
+- "Previous editions: Budapest 2017, virtual 2020 and 2021, Bratislava 2023, Isparta 2024 (online)"
+- The 2024 and 2025 editions were announced for Isparta, Turkey, but ran online
+- Main and late track; regular papers of 12 to 15 pages and short papers of 6 to 11 pages (2025)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 6th edition
+  start: 2025-10-30
+  end: 2025-10-31
+  location: Isparta, Turkey (online)
+  url: https://healthwear-conference.eai-conferences.org/2025/
+  deadlines:
+  - kind: submission
+    date: 2025-07-10
+    label: Main track
+  - kind: submission
+    date: 2025-09-15
+    label: Late track
+  - kind: notification
+    date: 2025-09-12
+    label: Main track
+  - kind: notification
+    date: 2025-10-08
+    label: Late track
+  - kind: camera_ready
+    date: 2025-10-20
+sources:
+- https://healthwear-conference.eai-conferences.org/2025/
+- https://healthwear-conference.eai-conferences.org/2025/call-for-paper/
+- https://healthwear-conference.eai-conferences.org/2024/
+- https://doi.org/10.1007/978-3-031-95571-6
+- https://portal.core.edu.au/conf-ranks/?search=HealthWear&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Publication of the 2025 proceedings volume was not confirmed
+- Not found in a mirror of the CCF list (ccfddl); ccf.org.cn itself was not checked

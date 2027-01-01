@@ -1,0 +1,85 @@
+id: ecaade
+name: eCAADe
+full_name: Annual Conference of the Association of Education and Research in Computer Aided Architectural Design in Europe
+type: conference
+tier: minor
+areas: [general, ai]
+region: europe
+language: english
+frequency: annual
+organizer: eCAADe association with a local host university
+organizer_country: [europe]
+proceedings: eCAADe proceedings (open access, CumInCAD)
+archival: true
+indexing: [CumInCAD, Scopus, Web of Science]
+fee: "445 EUR early, 515 EUR regular; no student discount (2027)"
+typical:
+  deadline_months: [1, 4]
+  conference_months: [8, 9]
+links:
+  website: https://ecaade.org/
+notes:
+- Conference on computational design, AI, digital fabrication and design education in architecture; sister event of CAADRIA
+- Annual conference of the eCAADe association, founded in 1983; the host university rotates in Europe (Nicosia 2024, Ankara 2025, Luebeck 2026, Espoo 2027)
+- Two stages, a 300-word abstract first and then a full paper for accepted abstracts; double-blind review
+- Open access proceedings archived in CumInCAD and indexed in Scopus and Web of Science
+- Applied computing venue with an architecture audience, not a core computer science one
+- Reduced fees for participants from a list of European countries; a limited number of online tickets
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 44th edition
+  start: 2026-09-07
+  end: 2026-09-11
+  location: Technische Hochschule Lübeck, Lübeck, Germany
+  url: https://ecaade2026.eu/
+  deadlines:
+  - kind: abstract
+    date: 2026-01-15
+  - kind: notification
+    date: 2026-02-15
+    label: Abstract feedback
+  - kind: submission
+    date: 2026-04-01
+    label: Full papers
+  - kind: notification
+    date: 2026-05-18
+    label: Full paper acceptance
+  - kind: camera_ready
+    date: 2026-06-15
+- year: 2027
+  label: 45th edition
+  start: 2027-08-23
+  end: 2027-08-27
+  location: Aalto University, Espoo, Finland
+  url: https://ecaade2027.aalto.fi/
+  deadlines:
+  - kind: abstract
+    date: 2027-01-15
+  - kind: notification
+    date: 2027-02-15
+    label: Abstract feedback
+  - kind: submission
+    date: 2027-04-01
+    label: Full papers
+  - kind: notification
+    date: 2027-05-15
+    label: Full paper acceptance
+  - kind: camera_ready
+    date: 2027-06-15
+sources:
+- https://ecaade.org/
+- https://ecaade.org/conference/
+- https://ecaade.org/publications/
+- https://ecaade.org/conference/past/
+- https://ecaade.org/conference/permission-to-republish/
+- https://ecaade2027.aalto.fi/
+- https://ecaade2027.aalto.fi/dates
+- https://ecaade2027.aalto.fi/registration
+- https://ecaade2026.eu/important-dates/
+- https://ecaade2026.eu/full-scientific-papers/
+- https://ecaade2026.eu/proceedings-of-the-conference/
+- https://portal.core.edu.au/conf-ranks/?search=eCAADe&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Not found in a mirror of the CCF list (ccfddl); ccf.org.cn itself was not checked

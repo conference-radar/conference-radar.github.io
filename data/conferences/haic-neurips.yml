@@ -1,0 +1,72 @@
+id: haic-neurips
+name: HAIC (NeurIPS)
+full_name: Workshop on Human-AI Coevolution
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: irregular
+organizer: HAIC organizing committee (mainly Stanford University, with MIT Lincoln Laboratory and Google DeepMind)
+organizer_country: [usa]
+proceedings: None (non-archival, accepted papers on OpenReview)
+archival: false
+typical:
+  deadline_months: [2, 9]
+  conference_months: [4, 12]
+links:
+  website: https://neurips2026haic.com/
+notes:
+  - Workshop on how people and AI systems shape each other over time; the 2026 edition focused on measuring human-agent teams
+  - First edition with ICLR 2025 in Singapore, second with NeurIPS 2026 in Atlanta
+  - "2026 format: up to 9 pages in NeurIPS style, three double-blind reviews per paper on OpenReview"
+  - Non-archival, so papers can be submitted to a conference or journal afterwards
+  - Different from the Human-AI Interaction Conference (haic.cc) and the MICCAI workshop on Human-AI Collaboration, which use the same acronym
+  - Not listed in ICORE2026 or the CCF list
+editions:
+  - year: 2025
+    label: 1st edition
+    start: 2025-04-27
+    end: 2025-04-27
+    location: Singapore (with ICLR 2025)
+    url: https://sites.google.com/stanford.edu/haic2025
+    status: confirmed
+    deadlines:
+      - kind: submission
+        date: 2025-02-10
+        time: "23:59"
+        tz: AoE
+      - kind: notification
+        date: 2025-03-05
+      - kind: camera_ready
+        date: 2025-03-27
+        tz: AoE
+  - year: 2026
+    label: 2nd edition
+    start: 2026-12-13
+    end: 2026-12-13
+    location: Atlanta, USA (with NeurIPS 2026)
+    url: https://neurips2026haic.com/
+    status: confirmed
+    deadlines:
+      - kind: submission
+        date: 2026-09-02
+        time: "23:59"
+        tz: AoE
+        label: Papers (extended from 2026-08-29)
+      - kind: notification
+        date: 2026-09-29
+        tz: AoE
+sources:
+  - https://neurips2026haic.com/
+  - https://neurips2026haic.com/cfp.html
+  - https://neurips.cc/virtual/2026/events/workshop
+  - https://sites.google.com/stanford.edu/haic2025
+  - https://sites.google.com/stanford.edu/haic2025/call-for-papers
+  - https://iclr.cc/virtual/2025/workshop/24002
+  - https://portal.core.edu.au/conf-ranks/?search=HAIC&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+  - 2025 notification date is 2025-03-05 on the workshop home page but 2025-03-03 (planned) on its call for papers
+  - No third edition announced yet
+  - 2026 camera-ready date not published on the website

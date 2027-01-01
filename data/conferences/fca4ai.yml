@@ -1,0 +1,50 @@
+id: fca4ai
+name: FCA4AI
+full_name: "International Workshop What can FCA do for Artificial Intelligence?"
+type: workshop
+tier: minor
+areas: [ai, data]
+region: worldwide
+language: english
+frequency: annual
+paused: "No edition after 2024 found; not on the ECAI 2025 or IJCAI-ECAI 2026 workshop lists, and the series site stops at 2024 (checked 2027-01-01)"
+organizer: HSE University, LORIA (Université de Lorraine, CNRS, Inria) and TU Dresden
+organizer_country: [international]
+proceedings: CEUR-WS
+archival: true
+acceptance_rate: 80% (2024, 8/10)
+typical:
+  deadline_months: [6, 9]
+  conference_months: [8, 10]
+links:
+  website: https://fca4ai.hse.ru/
+notes:
+- Workshop on Formal Concept Analysis (FCA) for AI, such as knowledge discovery, knowledge representation, machine learning and explainable AI
+- Held with a large AI conference since ECAI 2012, for example IJCAI 2023 in Macao and ECAI 2024
+- Technical papers of 8 to 12 pages, system or position papers of up to 6 pages (2024)
+- Proceedings of every edition are in CEUR-WS (2024 in Vol-3911)
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 12th edition
+  start: 2024-10-19
+  end: 2024-10-19
+  location: Santiago de Compostela, Spain (with ECAI 2024)
+  url: https://fca4ai.hse.ru/2024/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2024-09-08
+    label: Extended from 2024-08-25
+  - kind: notification
+    date: 2024-09-23
+  - kind: camera_ready
+    date: 2024-10-06
+sources:
+- https://fca4ai.hse.ru/2024/
+- https://fca4ai.hse.ru/2023/
+- https://ceur-ws.org/Vol-3911/
+- https://ecai2025.org/workshops/
+- https://2026.ijcai.org/accepted-workshops/
+- https://portal.core.edu.au/conf-ranks/?search=FCA4AI&by=all&source=ICORE2026
+last_verified: 2027-01-01

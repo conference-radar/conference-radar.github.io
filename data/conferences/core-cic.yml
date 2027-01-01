@@ -1,0 +1,51 @@
+id: core-cic
+name: CORE (CIC-IPN)
+full_name: International Congress of Computer Science CORE (Congreso Internacional en Ciencias de la Computación)
+type: conference
+tier: minor
+areas: [general, ai, security, nlp]
+region: latin-america
+language: mixed
+frequency: annual
+organizer: Centro de Investigación en Computación, Instituto Politécnico Nacional (CIC-IPN), Mexico
+organizer_country: [other]
+proceedings: Springer (Advances in Computer Science Applications and Research for 2025)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [10]
+links:
+  website: https://www.core.cic.ipn.mx/
+notes:
+- Yearly computer science congress of the computing research center of IPN in Mexico City, with a week of workshops before it
+- Topics include cybersecurity and networks, AI, natural language processing, data science, embedded systems, robotics and quantum computing
+- Papers must be in English and in Springer format, with no page limit and blind review; the congress site is mainly in Spanish
+- The 2026 call says accepted papers are published by Springer; the 2025 proceedings are a Springer book
+- Not related to the CORE conference ranking, and not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-10-27
+  end: 2025-10-30
+  location: Mexico City, Mexico
+- year: 2026
+  start: 2026-10-26
+  end: 2026-10-29
+  location: Mexico City, Mexico (CIC-IPN)
+  url: https://www.core.cic.ipn.mx/
+  deadlines:
+  - kind: submission
+    date: 2026-07-31
+  - kind: notification
+    date: 2026-09-24
+sources:
+- https://www.core.cic.ipn.mx/
+- https://www.core.cic.ipn.mx/convocatorias.html
+- https://www.core.cic.ipn.mx/assets/2026-images/RS-CFP-CORE26-english.jpeg
+- https://api.crossref.org/works/10.1007/978-3-032-08894-9
+- https://portal.core.edu.au/conf-ranks/?search=CORE&by=all&source=ICORE2026
+unverified:
+- The 2026 Springer volume was not found yet; the call only says "journals edited by Springer"
+- 2027 edition not yet announced
+last_verified: 2027-01-01

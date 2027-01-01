@@ -1,0 +1,69 @@
+id: dd
+name: DD
+full_name: International Conference on Domain Decomposition Methods
+type: conference
+tier: minor
+areas: [systems, general]
+region: worldwide
+language: english
+frequency: irregular
+organizer: International Scientific Committee for domain decomposition conferences (ddm.org) with a local host university
+organizer_country: [international]
+proceedings: Springer LNCSE (Lecture Notes in Computational Science and Engineering), post-proceedings
+archival: true
+fee: About 660 USD early, 900 USD late (2026, professionals); 330 USD early, 500 USD late for students
+typical:
+  conference_months: [6, 7, 12]
+links:
+  website: https://www.ddm.org/
+notes:
+- Long-running series (since 1987) on domain decomposition methods, numerical analysis, scientific computing and high-performance simulation
+- Held roughly every 18 months, in a different country each time
+- Talks, minisymposia and posters are selected from abstracts; speakers may then submit a peer-reviewed paper for the proceedings (8 pages for contributed talks at DD29)
+- Recent hosts were KAUST (2024), Politecnico di Milano (2025) and Universidad Nacional de Colombia (2026)
+- Not listed in CORE ICORE2026
+editions:
+- year: 2025
+  start: 2025-06-23
+  end: 2025-06-27
+  location: Milan, Italy
+  url: https://www.dd29.polimi.it/
+  deadlines:
+  - kind: other
+    date: 2025-03-31
+    label: Minisymposia proposals
+  - kind: submission
+    date: 2025-05-12
+    label: Abstracts of talks and posters (extended from 2025-04-30)
+  - kind: other
+    date: 2025-11-30
+    label: Proceedings papers, after the conference (extended from 2025-10-15)
+- year: 2026
+  start: 2026-12-07
+  end: 2026-12-11
+  location: Bogota, Colombia
+  url: https://ingenieria.bogota.unal.edu.co/DD30/
+  deadlines:
+  - kind: other
+    date: 2026-07-20
+    label: Minisymposia proposals
+  - kind: notification
+    date: 2026-08-31
+    label: Posters and presentations
+sources:
+- https://www.ddm.org/
+- https://www.ddm.org/conferences.php
+- https://www.ddm.org/DD28/Proc-28.php
+- https://www.ddm.org/DD29/Proc-29.php
+- https://www.dd29.polimi.it/
+- https://www.dd29.polimi.it/proceedings/
+- https://ingenieria.bogota.unal.edu.co/DD30/
+- https://ingenieria.bogota.unal.edu.co/DD30/dates/
+- https://ingenieria.bogota.unal.edu.co/DD30/minisymposia/
+- https://ingenieria.bogota.unal.edu.co/DD30/registration/
+- https://portal.core.edu.au/conf-ranks/?search=Domain+Decomposition&by=all&source=ICORE2026
+unverified:
+- ddm.org gives December 6 to 11 for DD30; the conference site gives sessions on December 7 to 11
+- The closing date for DD30 talk and poster abstracts was not found on the site
+- Next edition (DD31) not announced yet
+last_verified: 2027-01-01

@@ -1,0 +1,65 @@
+id: gsp-workshop
+name: GSP Workshop
+full_name: Graph Signal Processing Workshop
+type: workshop
+tier: minor
+areas: [ai, communications]
+region: worldwide
+language: english
+frequency: annual
+organizer: Host university of each edition (Universidad Rey Juan Carlos with the ELLIS Units Madrid and Delft in 2026)
+organizer_country: [international]
+proceedings: None (non-archival)
+archival: false
+fee: "Student 420 EUR early, 520 EUR regular; non-student 520 and 620 EUR (2026)"
+typical:
+  deadline_months: [3, 4]
+  conference_months: [5, 6]
+links:
+  website: https://gspworkshop.org/
+notes:
+  - Standalone workshop on graph signal processing and graph machine learning, held since 2016
+  - Extended abstracts of 2 pages (excluding references and appendices) in IEEE or ACM format, for oral or poster presentation
+  - No published proceedings; already published papers may be sent as extended abstracts
+  - The 2025 edition also had a TMLR journal track for presenting recently published TMLR papers
+  - Recent hosts are Oxford 2023, Delft 2024, Montreal 2025 and Madrid 2026
+  - In person; each accepted paper must be covered by a registration
+  - Not listed in ICORE2026
+editions:
+  - year: 2025
+    start: 2025-05-14
+    end: 2025-05-16
+    location: Montreal, Canada
+    url: https://gsp2025.github.io/
+    status: confirmed
+    deadlines:
+      - kind: submission
+        date: 2025-03-05
+        tz: AoE
+        label: (extended from 2025-02-21)
+      - kind: notification
+        date: 2025-04-03
+  - year: 2026
+    start: 2026-06-08
+    end: 2026-06-10
+    location: Madrid, Spain
+    url: https://gspworkshop.org/
+    status: confirmed
+    deadlines:
+      - kind: submission
+        date: 2026-04-06
+        label: Extended abstracts
+      - kind: notification
+        date: 2026-04-10
+sources:
+  - https://gspworkshop.org/
+  - https://gspworkshop.org/call_for_papers/
+  - https://gspworkshop.org/registration/
+  - https://gspworkshop.org/previous/
+  - https://gsp2025.github.io/
+  - https://gspworkshop.github.io/
+  - https://gspworkshop.org/2023/
+  - https://portal.core.edu.au/conf-ranks/?search=Graph+Signal&by=all&source=ICORE2026
+unverified:
+  - 2027 edition not announced as of 2027-01-01
+last_verified: 2027-01-01

@@ -1,0 +1,39 @@
+id: icbme
+name: ICBME
+full_name: Iranian Conference on Biomedical Engineering
+type: conference
+tier: minor
+areas: [ai, vision, general]
+region: middle-east
+frequency: annual
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [11]
+notes:
+- National biomedical engineering conference of Iran with an international edition number (32nd national and 10th international in 2025)
+- Medical imaging, EEG and deep learning papers appear next to biomechanics and biomaterials
+- Held in Tehran from 2021 to 2024 and in Tabriz in 2025
+- IEEE publishes the proceedings; the 2021 to 2025 volumes are registered by IEEE
+- Not listed in the CORE ICORE2026 portal
+editions:
+- year: 2024
+  label: 31st national and 9th international
+  start: 2024-11-28
+  end: 2024-11-29
+  location: Tehran, Iran
+- year: 2025
+  label: 32nd national and 10th international
+  start: 2025-11-19
+  end: 2025-11-20
+  location: Tabriz, Iran
+sources:
+- https://www.proceedings.com/content/084/084671webtoc.pdf
+- https://api.crossref.org/works/10.1109/icbme68496.2025
+- https://api.crossref.org/works/10.1109/icbme64381.2024
+- "https://api.crossref.org/works?query.container-title=Iranian+Conference+on+Biomedical+Engineering+ICBME&filter=from-pub-date:2021"
+- "https://portal.core.edu.au/conf-ranks/?search=ICBME&by=all&source=ICORE2026"
+last_verified: 2027-01-01
+unverified:
+- The official sites (icbme.iut.ac.ir, icbme.ir) could not be reached on 2027-01-01, so the current website, the 2026 edition, all deadlines and the organizer are not confirmed

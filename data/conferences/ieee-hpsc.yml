@@ -1,0 +1,70 @@
+id: ieee-hpsc
+name: IEEE HPSC
+full_name: IEEE International Conference on High Performance and Smart Computing
+type: conference
+tier: minor
+areas: [systems, security]
+region: north-america
+language: english
+frequency: annual
+organizer: cloud-conf.net group, with IEEE and the IEEE Computer Society
+organizer_country: [usa, china]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  deadline_months: [2]
+  conference_months: [5]
+links:
+  website: https://www.cloud-conf.net/datasec/2027/hpsc/index.html
+notes:
+- Held jointly with IEEE BigDataSecurity, IEEE IDS and IEEE SmartCloud; one registration covers all co-located events
+- 13th edition in 2027, in Shanghai; New York in 2021 and 2023 to 2026, Jinan (China) in 2022
+- Has its own IEEE proceedings volume, separate from BigDataSecurity and SmartCloud
+- Topics cover high performance and distributed computing, cloud systems, and cloud and IoT security
+- Regular papers 6 pages plus up to 6 extra, short papers 3 plus 2, posters 1 plus 2; 150 USD per extra page (2026)
+- The 2026 edition was hybrid and listed five HPSC sessions with 11 papers
+- Not listed in ICORE2026 (the HPSC there is the International Conference on High Performance Scientific Computing in Vietnam)
+editions:
+- year: 2026
+  label: 12th edition
+  start: 2026-05-08
+  end: 2026-05-10
+  location: Fordham University, New York, NY, USA (hybrid)
+  url: https://www.cloud-conf.net/datasec/2026/hpsc/index.html
+  deadlines:
+  - kind: camera_ready
+    date: 2026-04-01
+- year: 2027
+  label: 13th edition
+  start: 2027-05-28
+  end: 2027-05-30
+  location: Shanghai, China
+  url: https://www.cloud-conf.net/datasec/2027/hpsc/index.html
+  deadlines:
+  - kind: submission
+    date: 2027-02-01
+  - kind: notification
+    date: 2027-03-01
+  - kind: camera_ready
+    date: 2027-04-15
+    label: Camera-ready and registration
+sources:
+- https://www.cloud-conf.net/datasec/2027/hpsc/index.html
+- https://www.cloud-conf.net/datasec/2027/hpsc/cfp.html
+- https://www.cloud-conf.net/datasec/2027/hpsc/submission.html
+- https://www.cloud-conf.net/datasec/2027/hpsc/previousconference.html
+- https://www.cloud-conf.net/datasec/2027/hpsc/visa.html
+- https://www.cloud-conf.net/datasec/2026/hpsc/index.html
+- https://www.cloud-conf.net/datasec/2026/hpsc/submission.html
+- https://www.cloud-conf.net/datasec/2026/hpsc/registration.html
+- https://www.cloud-conf.net/datasec/2026/hpsc/program.html
+- https://www.cloud-conf.net/datasec/2026/hpsc/visa.html
+- https://www.cloud-conf.net/datasec/2026/hpsc/colocatedevent.html
+- https://doi.org/10.1109/hpsc69479.2026
+- https://portal.core.edu.au/conf-ranks/?search=HPSC&by=all&source=ICORE2026
+unverified:
+- The 2027 pages do not name the publisher yet; the 2024 to 2026 editions have IEEE proceedings (checked through DOI records)
+- 2027 submission link, venue and fees not announced yet
+- 2026 submission and notification dates not shown on the site
+- Deadline time zone not stated
+last_verified: 2027-01-01

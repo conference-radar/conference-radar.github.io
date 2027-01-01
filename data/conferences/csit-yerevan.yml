@@ -1,0 +1,56 @@
+id: csit-yerevan
+name: CSIT (Yerevan)
+full_name: International Conference on Computer Science and Information Technologies (Armenia)
+type: conference
+tier: minor
+areas: [general, ai, data, security, networking, systems]
+region: europe
+language: english
+frequency: biennial
+organizer: Institute for Informatics and Automation Problems, National Academy of Sciences of the Republic of Armenia
+organizer_country: [other]
+proceedings: Conference proceedings on the CSIT website (ISBN and DOI); selected full papers in journals afterwards
+archival: true
+fee: 200 EUR full, 100 EUR partial registration with paper, 50 percent student discount (2025)
+typical:
+  deadline_months: [6, 7]
+  conference_months: [9]
+links:
+  website: https://csit.am/
+notes:
+- Held in Yerevan, Armenia, every two years in odd years since 1997
+- Organized by the Institute for Informatics and Automation Problems of the National Academy of Sciences of Armenia
+- Topics include AI, big data, high performance computing, discrete mathematics, security, image processing, mathematical modelling and networking
+- Accepted extended abstracts (up to 4 pages) are published in the conference proceedings, and the 2025 papers are open on the website
+- Selected full papers are published after the conference in Scopus or Web of Science indexed editions
+- Different from IEEE CSIT, the Ukrainian conference held in Lviv
+editions:
+- year: 2025
+  label: 15th CSIT
+  start: 2025-09-22
+  end: 2025-09-26
+  location: Yerevan, Armenia
+  url: https://csit.am/2025/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-07-20
+    label: Papers and workshop proposals (extended from 2025-06-30)
+  - kind: notification
+    date: 2025-08-10
+    label: Extended from 2025-07-31
+  - kind: camera_ready
+    date: 2025-08-31
+sources:
+- https://csit.am/2027/
+- https://csit.am/2025/
+- https://csit.am/2025/dates.php
+- https://csit.am/2025/proceedings.php
+- https://csit.am/2025/expenses.php
+- https://csit.am/2025/docs/1stCall_CSIT_2025.pdf
+- https://csit.am/2025/docs/2ndCall_CSIT_2025.pdf
+- https://portal.core.edu.au/conf-ranks/?search=CSIT&by=all&source=ICORE2026
+unverified:
+- The 16th edition (CSIT 2027) is announced on the website, but without dates as of 2027-01-01
+- ICORE2026 lists a CSIT named Computer Sciences and Information Technologies (National) without saying which conference it means, so no rank is given here
+last_verified: 2027-01-01

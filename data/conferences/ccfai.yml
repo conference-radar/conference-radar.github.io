@@ -1,0 +1,56 @@
+id: ccfai
+name: CCFAI
+full_name: CCF Conference on Artificial Intelligence
+name_local: 中国计算机学会人工智能会议
+type: conference
+tier: domestic
+areas: [ai, data, vision, nlp]
+region: china
+language: chinese
+frequency: biennial
+organizer: CCF (China Computer Federation), Technical Committee on Artificial Intelligence and Pattern Recognition, with a local host university
+organizer_country: [china]
+proceedings: None (accepted papers are recommended to partner Chinese journals)
+archival: false
+typical:
+  deadline_months: [3]
+  conference_months: [7, 8]
+links:
+  website: https://conf.ccf.org.cn/ccfai2025
+notes:
+- National AI conference of the China Computer Federation (CCF), held every two years in odd years (Urumqi 2023, Kunming 2025)
+- Only Chinese papers are accepted, usually up to 6000 characters in the Journal of Computer Research and Development format
+- Accepted papers are recommended to regular issues of more than 20 Chinese journals, including Chinese Journal of Computers and Journal of Computer Research and Development
+- Also has invited talks, an industry forum, topical forums and a forum for top conference and journal papers
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2023
+  start: 2023-07-27
+  end: 2023-07-30
+  location: Urumqi, China
+  url: https://conf.ccf.org.cn/ccfai2023
+  deadlines:
+  - kind: submission
+    date: 2023-03-20
+  - kind: notification
+    date: 2023-05-15
+- year: 2025
+  start: 2025-07-31
+  end: 2025-08-03
+  location: Kunming, China
+  url: https://conf.ccf.org.cn/ccfai2025
+  deadlines:
+  - kind: submission
+    date: 2025-03-30
+    label: Papers (extended from 2025-03-20)
+  - kind: notification
+    date: 2025-05-15
+sources:
+- https://conf.ccf.org.cn/ccfai2025
+- https://conf.ccf.org.cn/web/html6/TYMB.html?globalId=m1327427917747195904173652507800&channelId=8a9e362c93d90bd101946842b89e03a0
+- https://conf.ccf.org.cn/ccfai2023
+- https://portal.core.edu.au/conf-ranks/?search=CCFAI&by=all&source=ICORE2026
+- https://github.com/ccfddl/ccf-deadlines/blob/main/.readme_assets/ccf_recommended_2026.pdf
+last_verified: 2027-01-01
+unverified:
+- CCFAI 2027 not found as of 2027-01-01

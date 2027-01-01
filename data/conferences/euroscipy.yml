@@ -1,0 +1,63 @@
+id: euroscipy
+name: EuroSciPy
+full_name: European Conference on Python in Science
+type: conference
+tier: minor
+areas: [software, data, ai]
+region: europe
+language: english
+frequency: annual
+organizer: EuroSciPy volunteers, with financial administration by Python Software Verband e.V.
+organizer_country: [europe]
+proceedings: None (talks, posters and tutorials only; the last proceedings listed are from 2014, on arXiv)
+archival: false
+typical:
+  deadline_months: [3, 4]
+  conference_months: [7, 8]
+links:
+  website: https://euroscipy.org/
+notes:
+- Annual non-profit conference on the use and development of Python in scientific research, running since 2008
+- Two days each of tutorials, talks and open source sprints
+- Selection is by talk, tutorial or poster proposal; no paper is required
+- One speaker per accepted talk attended the talk days free of charge in 2026; poster presenters needed a ticket
+- A separate maintainers track serves developers of scientific Python packages
+- "Recent hosts: Szczecin (2024), Krakow (2025 and 2026), Leipzig (2027)"
+- European counterpart of the SciPy conference in the USA
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: 19th edition
+  start: 2027-08-16
+  end: 2027-08-21
+  location: Leipzig University of Applied Sciences, Leipzig, Germany
+  url: https://euroscipy.org/
+  status: confirmed
+- year: 2026
+  label: 18th edition
+  start: 2026-07-18
+  end: 2026-07-23
+  location: AGH University of Krakow, Krakow, Poland
+  url: https://archive.euroscipy.org/2026/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-03-01
+    time: "23:59"
+    tz: CET
+    label: Talk, poster and tutorial proposals
+sources:
+- https://euroscipy.org/
+- https://euroscipy.org/about/
+- https://euroscipy.org/maintainers/
+- https://archive.euroscipy.org/
+- https://archive.euroscipy.org/2026/
+- https://archive.euroscipy.org/2026/call-for-proposals/
+- https://archive.euroscipy.org/2026/faq/
+- https://archive.euroscipy.org/2025/
+- https://archive.euroscipy.org/2024/
+- https://pretalx.com/euroscipy-2025/cfp
+- https://portal.core.edu.au/conf-ranks/?search=EuroSciPy&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2027 call for proposals is not published yet; only the maintainers track call is open, without a stated deadline

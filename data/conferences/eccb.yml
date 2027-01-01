@@ -1,0 +1,74 @@
+id: eccb
+name: ECCB
+full_name: European Conference on Computational Biology
+type: conference
+tier: minor
+areas: [data, ai]
+region: europe
+language: english
+frequency: biennial
+organizer: ECCB Association with a local host (SIB Swiss Institute of Bioinformatics in 2026)
+organizer_country: [europe]
+proceedings: Bioinformatics (OUP) supplement
+archival: true
+indexing: [MEDLINE, ISI]
+rank:
+  core: C
+fee: 660 CHF early, 550 CHF for students (2026, non-member)
+typical:
+  deadline_months: [3]
+  conference_months: [9]
+links:
+  website: https://eccb.org/
+notes:
+- Standalone in even years, each time in a different European city (Turku 2024, Geneva 2026)
+- In odd years it is held jointly with ISMB as ISMB/ECCB (see the ISMB entry)
+- Proceedings papers appear in an online-only open access (CC-BY) supplement of the journal Bioinformatics (Oxford University Press)
+- "Publication fee: 715 USD per accepted proceedings paper (2026), with a waiver on request"
+- Papers are at most 7 pages in the journal layout; a first selection is based on the abstract alone and there is no second review round
+- Highlight talks, posters, tutorials and workshops have separate calls
+- On site only, no hybrid option (2026)
+- CORE C (ICORE2026)
+editions:
+- year: 2026
+  label: 25th ECCB
+  start: 2026-08-31
+  end: 2026-09-04
+  location: CICG, Geneva, Switzerland
+  url: https://eccb2026.org/
+  status: confirmed
+  deadlines:
+  - kind: other
+    date: 2026-01-16
+    time: "13:00"
+    tz: CET
+    label: Tutorial and workshop proposals
+  - kind: submission
+    date: 2026-03-16
+    time: "13:00"
+    tz: CET
+    label: Proceedings papers
+  - kind: abstract
+    date: 2026-04-20
+    label: Highlights from ELIXIR Communities
+  - kind: abstract
+    date: 2026-04-30
+    label: Highlight talks and posters
+  - kind: other
+    date: 2026-06-30
+    label: Registration of proceedings authors
+sources:
+- https://eccb.org/
+- https://eccb2026.org/
+- https://eccb2026.org/about-eccb
+- https://eccb2026.org/programme
+- https://eccb2026.org/call-proceedings
+- https://eccb2026.org/call-tutorials-workshops
+- https://eccb2026.org/registration-information
+- https://easychair.org/cfp/ECCB2026
+- https://portal.core.edu.au/conf-ranks/?search=ECCB&by=all&source=ICORE2026
+unverified:
+- The site gives the 2026 proceedings notification only as mid May 2026
+- The EasyChair call lists 2026-01-05 for tutorials and workshops, the conference site 2026-01-16
+- ECCB 2028 host and dates not announced
+last_verified: 2027-01-01

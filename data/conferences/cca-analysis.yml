@@ -1,0 +1,59 @@
+id: cca-analysis
+name: CCA (Computable Analysis)
+full_name: International Conference on Computability and Complexity in Analysis
+type: conference
+tier: minor
+areas: [general]
+region: worldwide
+language: english
+frequency: annual
+organizer: CCA Steering Committee (CCA Net) with a local host university
+organizer_country: [international]
+proceedings: None (non-archival; extended abstracts are posted in a booklet on the conference website)
+archival: false
+rank:
+  core: C
+typical:
+  deadline_months: [5, 6]
+  conference_months: [7, 9]
+links:
+  website: https://cca-net.de/
+notes:
+- Theory of computability and complexity over real numbers and other continuous data, with computable analysis, exact real arithmetic and Weihrauch complexity
+- Yearly meeting series since 1995; 23rd conference in 2026
+- Authors submit abstracts of 1 to 2 pages (2025 call); older editions had proceedings (ENTCS, OASIcs) or journal special issues
+- Rotates worldwide, mostly in Europe (Swansea 2024, Kyoto 2025, Trier 2026, Paris 2027)
+- The 2026 edition was a satellite event of CiE 2026
+- Ranked C in ICORE2026
+- Not the same event as the CCA conference on cybersecurity in Algeria
+editions:
+- year: 2026
+  label: 23rd edition
+  start: 2026-07-29
+  end: 2026-07-31
+  location: Trier University, Trier, Germany
+  url: https://cca-net.de/cca2026/
+  deadlines:
+  - kind: submission
+    date: 2026-05-01
+    label: Abstracts
+  - kind: notification
+    date: 2026-06-05
+  - kind: camera_ready
+    date: 2026-06-26
+- year: 2027
+  label: 24th edition
+  start: 2027-07-05
+  end: 2027-07-07
+  location: Paris, France
+  url: https://cca-net.de/events.php
+sources:
+- https://cca-net.de/cca2026/
+- https://cca-net.de/cca2025/
+- https://cca-net.de/events.php
+- https://cca-net.de/publications/proc.html
+- https://portal.core.edu.au/conf-ranks/?search=CCA&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The call for papers and the deadlines of CCA 2027 are not announced yet
+- Deadline time zone not stated

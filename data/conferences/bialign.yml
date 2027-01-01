@@ -1,0 +1,97 @@
+id: bialign
+name: BiAlign
+full_name: Workshop on Bidirectional Human-AI Alignment (BiAlign)
+type: workshop
+tier: minor
+areas: [ai, nlp]
+region: worldwide
+language: english
+frequency: irregular
+organizer: BiAlign Series organizers, led by NYU Shanghai
+organizer_country: [international]
+proceedings: None (non-archival, papers on the workshop website)
+archival: false
+typical:
+  deadline_months: [2, 9]
+  conference_months: [4, 5, 12]
+links:
+  website: https://bialign.org/
+notes:
+- Workshop series on how AI systems adapt to people and people adapt to AI, co-located with major AI and HCI conferences (ICLR, CHI, NeurIPS)
+- Editions at ICLR 2025 in Singapore (with a CHI 2025 session in Japan), CHI 2026 in Barcelona and NeurIPS 2026 in Sydney; CHI 2027 in Pittsburgh is announced
+- The theme title changes, for example Dynamic Alignment in Human-AI Coupled Systems at NeurIPS 2026 and Dynamic Human-Agent Alignment at CHI 2027
+- NeurIPS 2026 took anonymized papers of 2, 4 or 9 pages and allowed dual submission; CHI 2027 takes 2 to 4 pages
+- Submissions through OpenReview
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-04-28
+  end: 2025-04-28
+  location: Singapore (with ICLR 2025, hybrid)
+  url: https://bialign.org/2025/
+  deadlines:
+  - kind: submission
+    date: 2025-02-02
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2025-03-03
+  - kind: camera_ready
+    date: 2025-04-11
+- year: 2026
+  start: 2026-04-15
+  end: 2026-04-15
+  location: Barcelona, Spain (with CHI 2026)
+  url: https://bialign.org/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-02-18
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-03-02
+  - kind: camera_ready
+    date: 2026-03-28
+    time: "23:59"
+    tz: AoE
+- year: 2026
+  start: 2026-12-11
+  end: 2026-12-11
+  location: Sydney, Australia (with NeurIPS 2026, hybrid)
+  url: https://bialign.org/neurips2026/
+  deadlines:
+  - kind: submission
+    date: 2026-09-04
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-09-29
+  - kind: camera_ready
+    date: 2026-10-29
+    time: "23:59"
+    tz: AoE
+- year: 2027
+  location: Pittsburgh, PA, USA (with CHI 2027)
+  url: https://bialign.org/chi2027/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-02-11
+  - kind: notification
+    date: 2027-02-25
+  - kind: camera_ready
+    date: 2027-03-25
+sources:
+- https://bialign.org/
+- https://bialign.org/2025/
+- https://bialign.org/2025/cfp
+- https://bialign.org/2026/
+- https://bialign.org/2026/cfp
+- https://bialign.org/neurips2026/
+- https://bialign.org/neurips2026/cfp
+- https://bialign.org/chi2027/
+- https://bialign.org/chi2027/cfp
+- https://portal.core.edu.au/conf-ranks/?search=Bidirectional&by=all&source=ICORE2026
+unverified:
+- The CHI 2027 workshop day is not fixed yet; CHI 2027 itself runs 10 to 14 May 2027
+last_verified: 2027-01-01

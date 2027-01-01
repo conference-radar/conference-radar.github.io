@@ -1,0 +1,52 @@
+id: group
+name: GROUP
+full_name: ACM International Conference on Supporting Group Work
+type: conference
+tier: major
+areas: [general]
+region: north-america
+language: english
+frequency: biennial
+organizer: ACM SIGCHI
+organizer_country: [international]
+proceedings: ACM DL (Proceedings of the ACM on Human-Computer Interaction, PACM HCI, GROUP issue)
+archival: true
+rank:
+  core: B
+  ccf: B
+acceptance_rate: 34% (37/109, PACM HCI GROUP issue of January 2025)
+typical:
+  conference_months: [1]
+links:
+  website: https://group.acm.org/
+  dblp: https://dblp.org/db/conf/group/
+notes:
+  - Research on computer-supported cooperative work, sociotechnical studies, practice-centered computing, human-computer interaction and computer-supported collaborative learning
+  - Small conference held at a resort in the southeastern USA in January (Hilton Head Island 2025, St. Simons Island 2027)
+  - Papers are journal articles in the GROUP issue of PACM HCI; full-length papers, shorter notes and design fiction are accepted
+  - "GROUP 2025 papers came from two submission rounds: 8 of 31 accepted for the January 2024 issue and 37 of 109 for the January 2025 issue"
+  - CORE B (ICORE2026, listed as ACM Special Interest Group on Supporting Group Work); CCF B
+editions:
+  - year: 2025
+    start: 2025-01-12
+    end: 2025-01-15
+    location: Hilton Head Island, South Carolina, USA (Sonesta Resort)
+    url: https://sigchi.org/events/group-2025/
+    status: confirmed
+  - year: 2027
+    start: 2027-01-10
+    end: 2027-01-13
+    location: St. Simons Island, Georgia, USA (Sea Palms Resort)
+    url: https://group.acm.org/conferences/group27/
+    status: confirmed
+sources:
+  - https://sigchi.org/events/group-2027/
+  - https://sigchi.org/events/group-2025/
+  - https://doi.org/10.1145/3859387
+  - https://doi.org/10.1145/3701180
+  - https://doi.org/10.1145/3633066
+  - https://portal.core.edu.au/conf-ranks/?search=GROUP&by=all&source=ICORE2026
+  - https://www.ccf.org.cn/Academic_Evaluation/HCIAndPC/
+unverified:
+  - Paper deadlines for GROUP 2025 and 2027 (the conference site group.acm.org could not be opened on 2027-01-01)
+last_verified: 2027-01-01

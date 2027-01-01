@@ -1,0 +1,45 @@
+id: apex-ai
+name: APEX-AI
+full_name: Workshop on Approximate, Low-Precision, Sparsity, and Efficient AI Execution from Training to Deployment
+type: workshop
+tier: minor
+areas: [ai, systems]
+region: europe
+language: english
+frequency: irregular
+organizer: Workshop organizers (TU Eindhoven, Huawei Europe, NTUA, Ruhr University Bochum, University of Vienna); co-located with HiPEAC
+organizer_country: [europe]
+proceedings: None (no formal proceedings)
+archival: false
+typical:
+  deadline_months: [12]
+  conference_months: [1]
+links:
+  website: https://apexai-workshop.github.io/
+notes:
+- Half-day workshop at HiPEAC on low-precision and approximate computing, sparsity, memory and data movement, and efficient large-model execution
+- Invited talks from academia and industry, plus a small number of presentations chosen from an open call
+- Submissions are one-page PDF abstracts; work in progress and already published work are both welcome
+- Abstracts are for presentation only and are non-archival; talks last 15 to 20 minutes
+- At least one presenter per accepted abstract must attend and register for HiPEAC
+editions:
+- year: 2027
+  start: 2027-01-19
+  end: 2027-01-19
+  location: Glasgow, UK (co-located with HiPEAC 2027)
+  url: https://apexai-workshop.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-12-03
+    tz: AoE
+    label: One-page abstracts
+  - kind: notification
+    date: 2026-12-21
+    tz: AoE
+    label: Postponed from 2026-12-08
+sources:
+- https://apexai-workshop.github.io/
+- https://apexai-workshop.github.io/website-data.js
+last_verified: 2027-01-01
+unverified:
+- No earlier edition found and no later one announced, so it is not clear whether it will be held every year

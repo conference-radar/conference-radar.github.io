@@ -1,0 +1,46 @@
+id: cpu4agents
+name: CPU4Agents
+full_name: Workshop on Architecting CPUs for Agentic AI
+type: workshop
+tier: minor
+areas: [systems, ai]
+region: worldwide
+language: english
+organizer: Researchers from Huawei Zurich Research Center and ETH Zurich, held with ASPLOS
+organizer_country: [europe]
+proceedings: None (non-archival)
+archival: false
+typical:
+  deadline_months: [2]
+  conference_months: [4]
+links:
+  website: https://cpu4agents.org/
+notes:
+- Half-day workshop at ASPLOS 2027 on which parts of the CPU need rethinking for AI agent workloads, and how to evaluate new designs
+- Topics include workload characterization, CPU frontend, memory hierarchy, context switching, runtimes and OS, isolation and security, and benchmarks
+- Papers up to 6 pages excluding references, ACM sigconf format, double-blind review, submission on HotCRP
+- Non-archival; early-stage ideas, position papers and negative results are welcome, and papers may be published elsewhere later
+- Accepted papers are presented in person
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: With ASPLOS 2027
+  start: 2027-04-11
+  end: 2027-04-12
+  location: Heraklion, Greece (with ASPLOS 2027)
+  url: https://cpu4agents.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-02-26
+    tz: AoE
+  - kind: notification
+    date: 2027-03-12
+sources:
+- https://cpu4agents.org/
+- https://www.asplos-conference.org/asplos2027/workshops-and-tutorials/
+- https://portal.core.edu.au/conf-ranks/?search=CPU4Agents&by=all&source=ICORE2026
+unverified:
+- Half-day workshop on either 11 or 12 April 2027; the exact day is not announced yet
+- No earlier edition is mentioned on the site, so the frequency is not known
+last_verified: 2027-01-01

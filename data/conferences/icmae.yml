@@ -1,0 +1,68 @@
+id: icmae
+name: ICMAE
+full_name: IEEE International Conference on Mechanical and Aerospace Engineering
+type: conference
+tier: minor
+areas: [general, communications]
+region: europe
+language: english
+frequency: annual
+organizer: Sponsored by IEEE and the Science and Engineering Institute, co-hosted by Roma Tre University, University of Zagreb (FER) and Technical University of Kosice (2027)
+proceedings: IEEE Xplore; some papers in an IOS Press volume
+archival: true
+indexing: [EI Compendex, Scopus]
+fee: 650 USD regular, 600 USD IEEE member, 580 USD student (2027, full paper)
+typical:
+  deadline_months: [2]
+  conference_months: [7]
+links:
+  website: https://www.icmae.org/
+notes:
+- Mostly mechanical and aerospace engineering, so at the edge of this list
+- EECS-related tracks cover electronics, control and robotics, sensors, and navigation and space communication (satellite networks, 6G aerospace, security of aerospace cyber-physical systems)
+- Held every July in a European city (London 2026, Rome 2025, Zagreb 2024, Porto 2023, Bratislava 2022); online in 2020 and 2021
+- Papers of 4 to 10 pages via EasyChair; abstract-only presentations are possible but not published
+- For 2024 the publication list shows only the IOS Press volume, while the history page gives an IEEE ISBN
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 17th ICMAE
+  start: 2026-07-15
+  end: 2026-07-18
+  location: London, UK
+  url: https://www.icmae.org/history.html
+  status: confirmed
+- year: 2027
+  label: 18th ICMAE
+  start: 2027-07-21
+  end: 2027-07-24
+  location: Athens, Greece
+  url: https://www.icmae.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-02-25
+  - kind: notification
+    date: 2027-03-30
+  - kind: other
+    date: 2027-04-10
+    label: Special session proposals
+  - kind: other
+    date: 2027-04-20
+    label: Tutorial proposals
+  - kind: other
+    date: 2027-04-20
+    label: Registration
+  - kind: camera_ready
+    date: 2027-06-30
+sources:
+- https://www.icmae.org/
+- https://www.icmae.org/calls.html
+- https://www.icmae.org/submission.html
+- https://www.icmae.org/fee.html
+- https://www.icmae.org/history.html
+- https://www.icmae.org/publication.html
+- https://portal.core.edu.au/conf-ranks/?search=ICMAE&by=all&source=ICORE2026
+unverified:
+- Submission deadlines of the 2026 edition
+last_verified: 2027-01-01

@@ -1,0 +1,73 @@
+id: icgea
+name: ICGEA
+full_name: International Conference on Green Energy and Applications
+type: conference
+tier: minor
+areas: [general, ai]
+region: southeast-asia
+language: english
+frequency: annual
+organizer: Singapore Institute of Electronics (sponsor)
+organizer_country: [singapore]
+proceedings: IEEE Xplore
+archival: true
+indexing: [IEEE Xplore, EI, Scopus]
+fee: 600 USD authors, 550 USD students and IEEE members (2027)
+typical:
+  deadline_months: [10, 1]
+  conference_months: [3]
+links:
+  website: https://www.icgea.org/
+notes:
+  - Power and energy conference held every March, in Singapore in most years and in Hanoi in 2026 (11th edition in 2027)
+  - 2027 tracks include AI-driven data centers as grid loads, AI and machine learning for power systems, power electronics,
+    and electric vehicles and smart charging
+  - The 2017 to 2026 proceedings are in IEEE Xplore and indexed by EI and Scopus; the 2027 papers will be submitted for inclusion
+  - Papers of 4 to 6 pages (extra pages 60 USD each), double-blind review; abstract-only presentations are possible
+  - 66 papers in the 2025 proceedings; more than 150 participants from over 20 countries in 2026
+  - Not listed in ICORE2026
+editions:
+  - year: 2026
+    label: 10th edition
+    start: 2026-03-06
+    end: 2026-03-08
+    location: Hanoi, Vietnam (Hanoi University of Science and Technology)
+    url: https://www.icgea.org/icgea_2026.html
+    status: confirmed
+  - year: 2027
+    label: 11th edition
+    start: 2027-03-18
+    end: 2027-03-20
+    location: Singapore
+    url: https://www.icgea.org/
+    status: confirmed
+    deadlines:
+      - kind: submission
+        date: 2026-10-10
+        label: First round
+      - kind: submission
+        date: 2027-01-10
+        label: New round
+      - kind: other
+        date: 2027-01-15
+        label: Workshop proposals
+      - kind: notification
+        date: 2027-02-01
+        label: New round
+      - kind: other
+        date: 2027-02-15
+        label: Registration deadline
+      - kind: other
+        date: 2027-03-13
+        label: Listener registration
+sources:
+  - https://www.icgea.org/
+  - https://www.icgea.org/call-for-paper.html
+  - https://www.icgea.org/registration.html
+  - https://www.icgea.org/icgea_2026.html
+  - https://www.icgea.org/icgea_2025.html
+  - https://www.icgea.org/icgea_2024.html
+  - https://portal.core.edu.au/conf-ranks/?search=ICGEA&by=all&source=ICORE2026
+unverified:
+  - ICGEA 2026 deadlines (not on the current site)
+last_verified: 2027-01-01

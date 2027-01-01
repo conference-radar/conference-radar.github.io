@@ -1,0 +1,63 @@
+id: bics
+name: BICS
+full_name: International Conference on Brain Inspired Cognitive Systems
+type: conference
+tier: minor
+areas: [ai, vision]
+region: china
+language: english
+frequency: annual
+proceedings: Springer LNCS/LNAI (Advances in Brain Inspired Cognitive Systems)
+archival: true
+indexing: [EI Compendex]
+typical:
+  deadline_months: [10]
+  conference_months: [11, 12]
+links:
+  website: https://bics-ai.org/
+  dblp: https://dblp.org/db/conf/bics/
+notes:
+- Brain inspired cognitive systems research and applications, with plenary lectures, regular sessions and special sessions
+- Proceedings in Springer LNCS/LNAI under the title Advances in Brain Inspired Cognitive Systems
+- Selected papers are invited to journal special issues such as Cognitive Computation and Neurocomputing (2025)
+- Recent hosts were Guangzhou 2019, Kuala Lumpur 2023, Hefei 2024 and Suzhou 2025
+- The 2023 edition accepted 36 full papers from 58 submissions
+- The 2024 edition asked for papers of 8 to 10 pages in Springer LNAI format and charged 550 USD (450 USD for students)
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 14th BICS
+  start: 2024-12-06
+  end: 2024-12-08
+  location: Anhui University, Hefei, China
+  url: http://bics2024.dobell.me/
+  deadlines:
+  - kind: submission
+    date: 2024-10-10
+  - kind: notification
+    date: 2024-10-28
+  - kind: camera_ready
+    date: 2024-10-30
+- year: 2025
+  label: 15th BICS
+  start: 2025-11-28
+  end: 2025-11-30
+  location: Suzhou, China
+  url: https://bics-ai.org/
+  status: confirmed
+sources:
+- http://bics2024.dobell.me/
+- http://bics2024.dobell.me/submission
+- http://bics2024.dobell.me/registration
+- http://bics2024.dobell.me/program
+- https://xjtlu-premilab.github.io/events.html
+- https://api.crossref.org/works/10.1007/978-981-92-3586-5_4
+- https://api.crossref.org/works/10.1007/978-981-96-2882-7_1
+- https://api.crossref.org/works/10.1007/978-981-97-1417-9_1
+- https://api.crossref.org/works/10.1007/978-3-030-39431-8_54
+- https://portal.core.edu.au/conf-ranks/?search=BICS&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Paper deadlines and organizer of the 2025 edition (the conference site could not be opened on 2027-01-01); its dates and place come from Springer chapter metadata
+- The 2024 dates follow the conference site and programme; Springer chapter metadata says 2024-12-07 to 2024-12-09
+- Dates and place of the 2026 edition, if there was one

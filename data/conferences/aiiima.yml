@@ -1,0 +1,67 @@
+id: aiiima
+name: AIIIMA
+full_name: International Conference on Artificial Intelligence over Infrared Images for Medical Applications
+type: conference
+tier: minor
+areas: [ai, vision]
+region: online
+language: english
+frequency: annual
+organizer: AIIIMA organizing committee (website run by Niramai Health Analytix, India)
+organizer_country: [india]
+proceedings: Springer LNCS
+archival: true
+fee: Free (2025, no registration or publication fee)
+typical:
+  deadline_months: [8]
+  conference_months: [11]
+links:
+  website: https://sites.google.com/niramai.com/aiiima
+notes:
+- Small one-day event on AI for thermal and infrared medical imaging, such as breast cancer screening and patient monitoring
+- Started as a MICCAI workshop in 2022 and 2023, independent online conference since 2024
+- Proceedings volume in Springer LNCS every year since 2022 (the 2022 volume was shared with the MIABID workshop)
+- Papers up to 12 pages plus 3 pages of references and acknowledgements; submission through Microsoft CMT
+- Fully online, with no registration or publication fee
+- The 2025 edition also had a dataset track for open datasets
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 3rd edition
+  start: 2024-11-09
+  end: 2024-11-09
+  location: Online
+  url: https://sites.google.com/niramai.com/aiiima/past-conferences/aiiima2024
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2024-08-15
+  - kind: notification
+    date: 2024-09-06
+  - kind: camera_ready
+    date: 2024-09-21
+- year: 2025
+  label: 4th edition
+  start: 2025-11-15
+  end: 2025-11-15
+  location: Online
+  url: https://sites.google.com/niramai.com/aiiima
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-08-24
+  - kind: notification
+    date: 2025-09-12
+  - kind: camera_ready
+    date: 2025-09-28
+sources:
+- https://sites.google.com/niramai.com/aiiima
+- https://sites.google.com/niramai.com/aiiima/past-conferences/aiiima2024
+- https://sites.google.com/niramai.com/aiiima/past-conferences/aiiima2023
+- https://sites.google.com/niramai.com/aiiima/past-conferences/aiiima2022
+- https://api.crossref.org/works/10.1007/978-3-032-10990-3
+- https://api.crossref.org/works/10.1007/978-3-031-19660-7
+- https://portal.core.edu.au/conf-ranks/?search=AIIIMA&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- No 2026 edition was found on the official site (checked 2027-01-01)

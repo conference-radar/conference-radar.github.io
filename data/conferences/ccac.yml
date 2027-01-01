@@ -1,0 +1,56 @@
+id: ccac
+name: IEEE CCAC
+full_name: IEEE Colombian Conference on Automatic Control
+type: conference
+tier: minor
+areas: [general]
+region: latin-america
+language: mixed
+frequency: biennial
+organizer: IEEE Control Systems Society Colombian chapter and IEEE Colombia Section, with Colombian universities
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  deadline_months: [6]
+  conference_months: [10]
+links:
+  website: http://www.ccac2025.com
+notes:
+- Biennial control engineering conference in Colombia, held in odd years (Cartagena 2017, online 2021, Popayan 2023, Pereira 2025)
+- Papers of 4 to 6 pages; regular papers in English, student and industrial papers in English or Spanish
+- Accepted and presented papers are submitted to IEEE Xplore; the call says only top-quality papers and only papers in English are published there
+- Topics include control theory and applications, mechatronics, mobile and multi-robot systems, power electronics and system identification
+- One full registration covers up to 2 papers
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2023
+  label: 6th edition
+  start: 2023-10-17
+  end: 2023-10-20
+  location: Popayan, Colombia
+  url: https://easychair.org/cfp/IEEECCAC2023
+  deadlines:
+  - kind: submission
+    date: 2023-06-26
+- year: 2025
+  label: 7th edition
+  start: 2025-10-14
+  end: 2025-10-17
+  location: Pereira, Colombia
+  url: https://easychair.org/cfp/IEEECCAC2025
+  deadlines:
+  - kind: submission
+    date: 2025-06-16
+sources:
+- https://easychair.org/cfp/IEEECCAC2025
+- https://easychair.org/cfp/IEEECCAC2023
+- https://easychair.org/cfp/IEEE_CCAC_2021
+- https://ieeecss.org/node/24041
+- https://portal.core.edu.au/conf-ranks/?search=CCAC&by=all&source=ICORE2026
+- https://github.com/ccfddl/ccf-deadlines/blob/main/.readme_assets/ccf_recommended_2026.pdf
+last_verified: 2027-01-01
+unverified:
+- The conference site www.ccac2025.com could not be opened on 2027-01-01; dates are from the organizers' EasyChair call, which may miss a later extension
+- Notification and camera-ready dates not stated in the call
+- CCAC 2027 not found as of 2027-01-01

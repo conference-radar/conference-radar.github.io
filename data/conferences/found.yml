@@ -1,0 +1,54 @@
+id: found
+name: FOUND
+full_name: Workshop on Foundation Data for Industrial Tech Transfer
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Workshop organizers from CADDi, AIST, SB Intuitions, the University of Tokyo and other companies; co-located with ICCV or ECCV
+organizer_country: [japan]
+proceedings: None (poster session by invitation, no publication)
+archival: false
+typical:
+  deadline_months: [8]
+  conference_months: [9, 10]
+links:
+  website: https://eccv2026-found-workshop.limitlab.xyz/
+notes:
+- Workshop on domain-specific data for bringing foundation models into industrial use, with an emphasis on physical AI and world models in 2026
+- First held at ICCV 2025 (Hawaii), then at ECCV 2026 (Malmo)
+- Half-day program of invited talks and a poster session with 12 invited posters in 2026
+- Posters are chosen from self-nominations with an abstract of about 200 words; there is no scored peer review
+- Work that is already published or still in progress can be nominated
+- Related to the LIMIT workshop, with a joint social event and sponsorship in 2026
+editions:
+- year: 2025
+  label: 1st edition, with ICCV 2025
+  start: 2025-10-19
+  end: 2025-10-19
+  location: Honolulu, HI, USA (with ICCV 2025)
+  url: https://iccv2025-found-workshop.limitlab.xyz/
+- year: 2026
+  label: 2nd edition, with ECCV 2026
+  start: 2026-09-09
+  end: 2026-09-09
+  location: Malmo, Sweden (with ECCV 2026)
+  url: https://eccv2026-found-workshop.limitlab.xyz/
+  deadlines:
+  - kind: submission
+    date: 2026-08-19
+    time: "23:59"
+    tz: AoE
+    label: Poster nomination
+  - kind: notification
+    date: 2026-08-26
+    tz: AoE
+sources:
+- https://eccv2026-found-workshop.limitlab.xyz/
+- https://iccv2025-found-workshop.limitlab.xyz/
+- https://eccv.ecva.net/Conferences/2026/Workshops
+unverified:
+- Next edition (2027) not announced yet
+last_verified: 2027-01-01

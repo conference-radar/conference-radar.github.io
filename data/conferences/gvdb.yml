@@ -1,0 +1,75 @@
+id: gvdb
+name: GvDB
+full_name: GI-Workshop Grundlagen von Datenbanken (Foundations of Databases)
+type: workshop
+tier: minor
+areas: [data]
+region: europe
+language: english
+frequency: irregular
+organizer: GI working group Foundations of Information Systems (AK GRUNDIS) in the GI database group (DBIS)
+organizer_country: [europe]
+proceedings: CEUR-WS
+archival: true
+acceptance_rate: 93% (2025, 13/14)
+fee: 190 EUR (2025)
+typical:
+  deadline_months: [3, 7]
+  conference_months: [5, 6]
+links:
+  website: https://ak-grundis.gi.de/gvdb-workshops
+  dblp: https://dblp.org/db/conf/gvd/index.html
+notes:
+  - Long-running workshop of the German-speaking database community, held since 1989
+  - Meant for young researchers and PhD students who present and discuss ongoing work; small and informal (26 participants in 2025)
+  - Usually in the week of Pentecost (May or June); the 2025 edition was in autumn
+  - Described as annual, but there was no 2020 or 2026 edition; the next one is expected in spring 2027
+  - "2025 format: up to 6 double-column pages plus references, in English, peer-reviewed"
+  - Proceedings on CEUR-WS (Vol-4118 for 2025)
+  - Not listed in ICORE2026 or the CCF list
+editions:
+  - year: 2024
+    label: 35th edition
+    start: 2024-05-22
+    end: 2024-05-24
+    location: Herdecke, Germany
+    url: https://gvdb24.fernuni-hagen.de/
+    status: confirmed
+    deadlines:
+      - kind: submission
+        date: 2024-03-12
+        tz: AoE
+      - kind: notification
+        date: 2024-04-09
+        tz: AoE
+      - kind: camera_ready
+        date: 2024-04-30
+        tz: AoE
+  - year: 2025
+    label: 36th edition
+    start: 2025-09-29
+    end: 2025-10-01
+    location: Regensburg, Germany
+    url: https://www.uni-regensburg.de/en/informatics-data-science/faculty/facilities/data-engineering/workshop-gvdb
+    status: confirmed
+    deadlines:
+      - kind: submission
+        date: 2025-07-18
+      - kind: notification
+        date: 2025-08-12
+      - kind: camera_ready
+        date: 2025-09-10
+sources:
+  - https://gvdb24.fernuni-hagen.de/
+  - https://ak-grundis.gi.de/
+  - https://ak-grundis.gi.de/gvdb-workshops
+  - https://www.uni-regensburg.de/en/informatics-data-science/faculty/facilities/data-engineering/workshop-gvdb
+  - https://www.uni-regensburg.de/en/informatics-data-science/faculty/facilities/data-engineering/workshop-gvdb/call-for-papers
+  - https://www.uni-regensburg.de/en/informatics-data-science/faculty/facilities/data-engineering/workshop-gvdb/important-dates
+  - https://www.uni-regensburg.de/en/informatics-data-science/faculty/facilities/data-engineering/workshop-gvdb/registration
+  - https://ceur-ws.org/Vol-4118/
+  - https://ceur-ws.org/Vol-4118/xpreface.pdf
+  - https://portal.core.edu.au/conf-ranks/?search=Grundlagen&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+  - Dates and place of the next edition, which the organizers expect in spring 2027, are not announced yet

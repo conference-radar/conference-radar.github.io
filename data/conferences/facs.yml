@@ -1,0 +1,50 @@
+id: facs
+name: FACS
+full_name: International Conference on Formal Aspects of Component Software
+type: conference
+tier: minor
+areas: [software]
+region: worldwide
+language: english
+frequency: annual
+paused: "No edition after 2024 found; the series site has no 2025 or 2026 page (checked 2027-01-01)"
+organizer_country: [international]
+proceedings: Springer LNCS
+archival: true
+typical:
+  deadline_months: [5]
+  conference_months: [9, 10]
+links:
+  website: https://facs-conference.github.io/2024/
+notes:
+- Conference on formal methods for component-based and service-oriented software, held since 2003; 2024 was the 20th edition
+- The 2024 edition was co-located with Formal Methods (FM) in Milan; 2021, 2022 and 2023 were online
+- Regular papers of 16 pages and short or tool papers of 6 pages, without references (2024)
+- Selected papers are invited to a special issue of Science of Computer Programming (2024)
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 20th edition
+  start: 2024-09-09
+  end: 2024-09-10
+  location: Milan, Italy (with FM 2024)
+  url: https://facs-conference.github.io/2024/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2024-05-23
+    label: Extended from 2024-05-08
+  - kind: submission
+    date: 2024-05-30
+    label: Full papers (extended from 2024-05-15)
+  - kind: notification
+    date: 2024-07-03
+    label: Delayed from 2024-06-26
+  - kind: camera_ready
+    date: 2024-07-17
+sources:
+- https://facs-conference.github.io/2024/
+- https://facs-conference.github.io/2024/call-for-papers/
+- https://facs-conference.github.io/2024/past-editions/
+- https://portal.core.edu.au/conf-ranks/?search=Component+Software&by=all&source=ICORE2026
+last_verified: 2027-01-01

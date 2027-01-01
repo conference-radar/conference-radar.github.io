@@ -1,0 +1,65 @@
+id: icced
+name: ICCED
+full_name: International Conference on Computing, Engineering, and Design
+type: conference
+tier: minor
+areas: [general, ai, software, security]
+region: worldwide
+language: english
+frequency: annual
+organizer: Nusa Putra University
+organizer_country: [indonesia]
+proceedings: IEEE Xplore
+archival: true
+fee: 380 USD regular, 340 USD IEEE member or student, 300 USD IEEE student member (2026 and 2027, normal rate)
+typical:
+  deadline_months: [8]
+  conference_months: [11, 12]
+links:
+  website: https://icced.idnns.org/
+notes:
+- Run by Nusa Putra University, Indonesia; held since 2015 in Asia, the Middle East and Egypt, often with a local host university
+- Recent editions in Sukabumi (2021 and 2022, virtual), Kuala Lumpur (2023), Jeddah (2024), Cairo (2025) and Al Buraimi (2026)
+- IEEE publishes the proceedings; the 2025 and 2026 volumes are registered by IEEE
+- Covers AI, IoT, security and software next to general engineering and design
+- Full papers of 4 to 6 pages in IEEE format; extra pages are charged
+- The 2026 submission deadline was extended three times, from before April to August
+- Not listed in the CORE ICORE2026 portal
+editions:
+- year: 2025
+  label: 11th ICCED
+  start: 2025-11-13
+  end: 2025-11-15
+  location: Cairo, Egypt
+  url: https://icced.nusaputra.ac.id/icced2025/
+- year: 2026
+  label: 12th ICCED, University of Buraimi
+  start: 2026-11-04
+  end: 2026-11-05
+  location: Al Buraimi, Oman
+  url: https://icced.idnns.org/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-08-25
+    label: Full papers (extended from 2026-04-25)
+  - kind: notification
+    date: 2026-09-03
+  - kind: camera_ready
+    date: 2026-09-18
+  - kind: other
+    date: 2026-09-22
+    label: Early bird registration
+  - kind: other
+    date: 2026-10-12
+    label: Final registration
+sources:
+- https://icced.idnns.org/
+- https://icced.idnns.org/2026/
+- https://icced.nusaputra.ac.id/icced2025/
+- https://api.crossref.org/works/10.1109/icced68324.2025
+- https://api.crossref.org/works/10.1109/icced70802.2026
+- "https://api.crossref.org/works?query.bibliographic=International+Conference+on+Computing,+Engineering,+and+Design+ICCED&filter=from-pub-date:2021"
+- "https://portal.core.edu.au/conf-ranks/?search=ICCED&by=all&source=ICORE2026"
+last_verified: 2027-01-01
+unverified:
+- The site announces the 13th edition for 2027 but its dates, venue and deadlines are still TBA

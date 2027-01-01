@@ -1,0 +1,50 @@
+id: cie-electronic-warfare
+name: CIE Electronic Warfare Conference
+full_name: Electronic Warfare Conference of the Chinese Institute of Electronics
+name_local: 电子战大会
+type: conference
+tier: domestic
+areas: [communications, security, systems]
+region: china
+language: chinese
+frequency: irregular
+organizer: Chinese Institute of Electronics (CIE), with universities and electronics companies
+organizer_country: [china]
+proceedings: Conference proceedings for on-site use only; selected papers in a special issue of the journal New Generation of Information Technology (新一代信息技术)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [10]
+links:
+  website: http://ccew.cie.org.cn/
+notes:
+- National meeting on electromagnetic spectrum conflict, first held in Beijing in June 2016; the 7th edition was in 2026
+- Topics include spectrum monitoring, jamming and anti-jamming, radar, communication and navigation countermeasures, and distributed signal processing
+- Papers sent to the journal special issue are also reviewed for the conference
+- Papers must be unclassified, and authors must supply proof of this
+- The English name is a translation of the Chinese name
+editions:
+- year: 2026
+  label: 7th edition
+  start: 2026-10-16
+  end: 2026-10-18
+  location: Nanjing, China
+  url: https://www.cie.org.cn/list_93/15747.html
+  deadlines:
+  - kind: submission
+    date: 2026-07-30
+    label: Journal special issue, also considered for the conference
+  - kind: notification
+    date: 2026-09-15
+    label: Journal special issue
+sources:
+- https://www.cie.org.cn/list_93/15747.html
+- https://www.cie.org.cn/list_42/16298.html
+- https://portal.core.edu.au/conf-ranks/?search=Electronic+Warfare&by=all&source=ICORE2026
+unverified:
+- Official English name of the conference and of the journal
+- Deadline for papers sent only to the conference (the conference site did not load on 2027-01-01)
+- Date and place of the next edition
+last_verified: 2027-01-01

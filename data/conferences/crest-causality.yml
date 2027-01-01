@@ -1,0 +1,54 @@
+id: crest-causality
+name: CREST
+full_name: Workshop on Formal Reasoning about Causation, Responsibility, and Explanations in Science and Technology
+type: workshop
+tier: minor
+areas: [software, ai]
+region: europe
+language: english
+frequency: irregular
+organizer: CREST steering committee (King's College London, INRIA, University of Konstanz, University of Pennsylvania)
+organizer_country: [europe, usa]
+proceedings: None (2026, presentations only); EPTCS for the 2016 to 2019 editions
+archival: false
+typical:
+  deadline_months: [1, 5]
+  conference_months: [4, 7]
+links:
+  website: https://sites.google.com/view/crest26/
+notes:
+- Workshop on formal methods for causal reasoning, fault localization, accountability, blame and explanation in software, hardware and AI systems
+- Seventh edition in 2026 at FLoC in Lisbon; earlier editions in 2016, 2017, 2018, 2019, 2020 and 2023
+- The 2019 and 2023 editions were satellite events of ETAPS
+- "2026 was a call for presentations: extended abstracts up to 3 pages in LNCS format, overlap with published work allowed, single-blind review"
+- The 2016, 2017, 2018 and 2019 proceedings are EPTCS volumes 224, 259, 286 and 308
+- The 2023 call promised EPTCS post-workshop proceedings for full papers up to 15 pages, with short papers not included
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 7th CREST (with FLoC 2026)
+  start: 2026-07-24
+  end: 2026-07-24
+  location: Lisbon, Portugal (with FLoC 2026)
+  url: https://sites.google.com/view/crest26/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-05-05
+    tz: AoE
+    label: Extended abstracts (extended from 2026-05-01)
+  - kind: notification
+    date: 2026-05-10
+sources:
+- https://sites.google.com/view/crest26/
+- https://program.floc26.org/CREST-2026-07-24
+- https://crest-etaps.github.io/
+- https://crest-etaps.github.io/cfp
+- https://published.eptcs.org/
+- https://conf.researchr.org/track/etaps-2019/crest-2019-papers
+- https://portal.core.edu.au/conf-ranks/?search=CREST&by=all&source=ICORE2026
+unverified:
+- The 2026 page asks only for presentation proposals and mentions no proceedings
+- No 2023 CREST volume was found in the EPTCS list on 2027-01-01
+- Next edition not announced
+last_verified: 2027-01-01

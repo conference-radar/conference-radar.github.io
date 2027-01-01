@@ -1,0 +1,78 @@
+id: cmmr
+name: CMMR
+full_name: International Symposium on Computer Music Multidisciplinary Research
+type: conference
+tier: minor
+areas: [ai, general]
+region: worldwide
+language: english
+frequency: biennial
+organizer: PRISM laboratory (AMU-CNRS, Marseille) with a rotating local host
+organizer_country: [europe]
+proceedings: Springer LNCS (post-proceedings with extended selected papers); all accepted papers in an open access repository with DOI
+archival: true
+fee: 450 GBP regular, 300 GBP student (2025); late fee 525 / 375 GBP
+typical:
+  deadline_months: [6, 7]
+  conference_months: [10, 11]
+links:
+  website: https://cmmr2025.prism.cnrs.fr/
+notes:
+- Symposium on sound, music and computing held since 2003; the acronym first stood for Computer Music Modelling and Retrieval
+- Topics include AI for sound and music, music information retrieval, audio signal processing, human-computer interaction and perception
+- Selected papers are extended for a Springer LNCS volume, which appears well after the event (LNCS 13770 for 2021, LNCS 12631 for 2019)
+- Recent editions in Marseille (2019), online (2021), Tokyo (2023) and London (2025); the 2020 edition was postponed
+- Single-blind review by at least two reviewers; short papers up to 8 pages and long papers up to 12 pages in LNCS format, excluding references
+- In person only in 2025
+- Different from SMC (Sound and Music Computing), ICMC and ISMIR
+- Not listed in ICORE2026
+editions:
+- year: 2023
+  start: 2023-11-13
+  end: 2023-11-17
+  location: Tokyo, Japan
+  url: https://cmmr2025.prism.cnrs.fr/cmmr-history/
+- year: 2025
+  start: 2025-11-03
+  end: 2025-11-07
+  location: London, United Kingdom (UCL East)
+  url: https://cmmr2025.prism.cnrs.fr/
+  deadlines:
+  - kind: submission
+    date: 2025-07-01
+    tz: PDT
+    label: Regular papers (extended from 2025-06-29)
+  - kind: submission
+    date: 2025-07-25
+    tz: PDT
+    label: Demonstrations (extended from 2025-07-14)
+  - kind: submission
+    date: 2025-07-25
+    tz: PDT
+    label: Music works and workshops
+  - kind: submission
+    date: 2025-07-25
+    tz: PDT
+    label: Tutorials (extended from 2025-07-15)
+  - kind: notification
+    date: 2025-08-25
+    label: Papers (moved from 2025-08-15)
+  - kind: camera_ready
+    date: 2025-10-01
+    label: Papers (extended from 2025-09-12)
+  - kind: other
+    date: 2025-10-01
+    label: Author registration (extended from 2025-09-21)
+sources:
+- https://cmmr2025.prism.cnrs.fr/
+- https://cmmr2025.prism.cnrs.fr/track-deadlines/
+- https://cmmr2025.prism.cnrs.fr/conference-dates/
+- https://cmmr2025.prism.cnrs.fr/cmmr-history/
+- https://cmmr2025.prism.cnrs.fr/call-for-regular-papers-oral-poster-presentation/
+- https://cmmr2025.prism.cnrs.fr/camera-ready-papers/
+- https://cmmr2025.prism.cnrs.fr/registration/
+- https://portal.core.edu.au/conf-ranks/?search=CMMR&by=all&source=ICORE2026
+unverified:
+- No next edition announced as of 2027-01-01
+- Publication of the LNCS volume for 2025 (stated as planned in the call)
+last_verified: 2027-01-01

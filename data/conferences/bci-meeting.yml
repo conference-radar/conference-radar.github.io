@@ -1,0 +1,65 @@
+id: bci-meeting
+name: BCI Meeting
+full_name: International Brain-Computer Interface Meeting
+type: conference
+tier: minor
+areas: [ai, general]
+region: worldwide
+language: english
+frequency: biennial
+organizer: BCI Society
+organizer_country: [international]
+proceedings: Abstract book on the BCI Society website
+archival: false
+fee: 1,002 USD non-member, 722 USD student non-member (2027, early bird, plus Croatian VAT)
+typical:
+  deadline_months: [1]
+  conference_months: [6]
+links:
+  website: https://bcisociety.org/bci-meeting/
+notes:
+- Main meeting of the BCI Society, held since 1999; covers brain-computer interface science, engineering, clinical use and users
+- Contributions are one-page abstracts reviewed for poster presentation, with some selected for talks; workshops and symposia are proposed separately
+- Abstracts are published as submitted in a public abstract book
+- Retreat-style meeting of several days; 493 delegates in 2025
+- Held in Brussels in 2023, Banff in 2025 and Šibenik in 2027
+- Not the same event as the Korean International Winter Conference on Brain-Computer Interface (BCI)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-06-02
+  end: 2025-06-05
+  location: Banff, Canada
+  url: https://bcisociety.org/bci-meeting/past-meetings/
+- year: 2027
+  start: 2027-06-07
+  end: 2027-06-10
+  location: Šibenik, Croatia (Convention Centre Šibenik)
+  url: https://bcisociety.org/bci-meeting/
+  status: confirmed
+  deadlines:
+  - kind: other
+    date: 2026-11-13
+    label: Workshop and symposium proposals (extended)
+  - kind: other
+    date: 2026-11-24
+    label: Global BCI Session proposals (extended)
+  - kind: abstract
+    date: 2027-01-15
+    label: Poster and oral abstracts
+  - kind: notification
+    date: 2027-03-03
+    label: Poster and oral abstracts
+  - kind: other
+    date: 2027-04-07
+    label: Early bird registration
+sources:
+- https://bcisociety.org/bci-meeting/
+- https://bcisociety.org/bci-meeting/abstract-submission/
+- https://bcisociety.org/concurrent-proposal/
+- https://bcisociety.org/bci-meeting/registration/
+- https://bcisociety.org/bci-meeting/past-meetings/
+- https://portal.core.edu.au/conf-ranks/?search=Brain-Computer&by=all&source=ICORE2026
+unverified:
+- The site says exact dates are subject to change
+last_verified: 2027-01-01

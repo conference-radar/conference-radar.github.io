@@ -1,0 +1,68 @@
+id: icbsp
+name: ICBSP
+full_name: International Conference on Biomedical Imaging, Signal Processing
+type: conference
+tier: minor
+areas: [vision, ai]
+region: asia-pacific
+language: english
+frequency: annual
+organizer: Conference secretariat; sponsored by Sungkyunkwan University, CBEES and the Biology and Bioinformatics Society (2026)
+organizer_country: [china]
+proceedings: SPIE Digital Library
+archival: true
+indexing: [EI Compendex, Scopus]
+fee: 620 USD regular author, 580 USD student (2026, regular rate after 2026-07-05); 8 to 10 pages
+typical:
+  deadline_months: [8]
+  conference_months: [10]
+links:
+  website: https://www.icbsp.org/
+notes:
+- Medical image analysis and biomedical signal processing; held every October
+- SPIE published the 2025 and 2026 proceedings; the 2021 to 2024 editions were published by ACM
+- Recent editions in Nanning (2022, online), Singapore (2023), Hong Kong (2024), Xiamen (2025) and Seoul (2026)
+- Submission runs through a conference secretariat system (iconf.org)
+- Abstract only presentation without publication is also offered
+- Selected papers may be recommended to the Journal of Image and Graphics (JOIG)
+- Different from ICBIP, the conference on biomedical signal and image processing
+- Not listed in the CORE ICORE2026 portal
+editions:
+- year: 2025
+  label: 10th ICBSP
+  start: 2025-10-17
+  end: 2025-10-19
+  location: Xiamen, China
+  url: https://www.icbsp.org/icbsp2025.html
+- year: 2026
+  label: 11th ICBSP
+  start: 2026-10-16
+  end: 2026-10-18
+  location: Seoul, South Korea
+  url: https://www.icbsp.org/
+  deadlines:
+  - kind: submission
+    date: 2026-08-25
+    label: Full papers
+  - kind: notification
+    date: 2026-09-10
+  - kind: other
+    date: 2026-09-15
+    label: Registration
+sources:
+- https://www.icbsp.org/
+- https://www.icbsp.org/date.html
+- https://www.icbsp.org/sub.html
+- https://www.icbsp.org/reg.html
+- https://www.icbsp.org/contact.html
+- https://www.icbsp.org/icbsp2025.html
+- https://www.icbsp.org/icbsp2024.html
+- https://www.icbsp.org/icbsp2023.html
+- https://www.icbsp.org/icbsp2022.html
+- https://api.crossref.org/works/10.1117/12.3107155
+- https://api.crossref.org/works/10.1117/12.3146869
+- "https://api.crossref.org/works?query.container-title=Biomedical+Imaging,+Signal+Processing+ICBSP&filter=from-pub-date:2021"
+- "https://portal.core.edu.au/conf-ranks/?search=ICBSP&by=all&source=ICORE2026"
+last_verified: 2027-01-01
+unverified:
+- Organizer country is inferred from the secretariat's Hong Kong and mainland China phone numbers; the site names sponsors but no organizer

@@ -1,0 +1,58 @@
+id: iciei
+name: ICIEI
+full_name: International Conference on Information and Education Innovations
+type: conference
+tier: minor
+areas: [ai, general]
+region: worldwide
+language: english
+frequency: annual
+proceedings: ICIEI Conference Proceedings (ACM DL up to the 2024 edition)
+archival: true
+fee: 600 USD early, 650 USD normal (2027, regular author)
+typical:
+  deadline_months: [2]
+  conference_months: [7]
+links:
+  website: https://www.iciei.org/
+notes:
+- Information technology and AI for education, including learning systems, human-computer interaction and networks for digital learning
+- Double-blind review; regular papers have at least 5 pages, and pages beyond 5 cost extra
+- The proceedings of the 2018 to 2024 editions are in the ACM Digital Library
+- The 2027 page says "ICIEI Conference Proceedings" and does not name a publisher
+- Online from 2020 to 2022, then in Manchester, UK (2023), Verbania, Italy (2024) and Phuket, Thailand (2025)
+- The 10th edition was in January 2025 and the 11th is in July 2027, so there was no 2026 edition
+- Abstract-only presentation is possible (not published)
+editions:
+- year: 2025
+  start: 2025-01-10
+  end: 2025-01-12
+  location: Phuket, Thailand
+  url: https://www.iciei.org/10th.html
+- year: 2027
+  start: 2027-07-11
+  end: 2027-07-13
+  location: Paris, France
+  url: https://www.iciei.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-02-05
+  - kind: notification
+    date: 2027-03-05
+  - kind: other
+    date: 2027-03-20
+    label: Registration
+sources:
+- https://www.iciei.org/
+- https://www.iciei.org/ICIEI2027-CFP.pdf
+- https://www.iciei.org/reg.html
+- https://www.iciei.org/10th.html
+- https://www.iciei.org/9th.html
+- https://www.iciei.org/8th.html
+- https://www.iciei.org/7th.html
+- https://api.crossref.org/works/10.1145/3664934
+last_verified: 2027-01-01
+unverified:
+- Publisher of the 2025 and 2027 proceedings
+- The organizing body; the site only names co-sponsors (University of Haute-Alsace, France, for 2027)

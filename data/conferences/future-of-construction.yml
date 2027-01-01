@@ -1,0 +1,62 @@
+id: future-of-construction
+name: Future of Construction
+full_name: Workshop on Future of Construction
+type: workshop
+tier: minor
+areas: [ai, vision, general]
+region: worldwide
+language: english
+frequency: annual
+organizer: Researchers from Mississippi State University, Seoul National University, Georgia Tech, Cambridge, Oxford and others; held as an ICRA or IROS workshop
+organizer_country: [international]
+proceedings: None (non-archival; accepted papers are posted on the workshop website)
+archival: false
+typical:
+  conference_months: [5]
+links:
+  website: https://construction-robots.github.io/
+notes:
+- Robotics workshop on construction robots, covering perception, planning, manipulation and human-robot collaboration on building sites
+- Held at ICRA 2022 (Philadelphia), 2023 (London), 2024 (Yokohama) and 2025 (Atlanta), then at IROS 2026 (Pittsburgh); back at ICRA in 2027 (Seoul)
+- Two tracks, a paper track (extended abstracts of about 3 to 4 pages in IEEE format, new work only) and a poster-only track that also takes published work
+- Accepted papers are only posted on the workshop website; selected authors are invited to extend them for a special collection in the ASCE Journal of Computing in Civil Engineering
+- Submission through OpenReview
+- The 2027 edition is a full day on the theme "From Smart Construction to Physical AI", with a challenge on construction worker data
+- Not the ISARC symposium on automation and robotics in construction
+editions:
+- year: 2026
+  label: 5th edition, at IROS 2026
+  start: 2026-09-27
+  end: 2026-09-27
+  location: Pittsburgh, USA
+  url: https://construction-robots.github.io/index2026.html
+  deadlines:
+  - kind: submission
+    date: 2026-08-31
+    time: "23:59"
+    tz: AoE
+    label: Papers and posters (extended from 2026-08-24)
+  - kind: notification
+    date: 2026-09-14
+    label: Extended from 2026-09-07
+  - kind: camera_ready
+    date: 2026-09-21
+    time: "23:59"
+    tz: AoE
+    label: Extended from 2026-09-14
+- year: 2027
+  label: 6th edition, at ICRA 2027
+  location: Seoul, South Korea
+  url: https://construction-robots.github.io/
+  status: tentative
+sources:
+- https://construction-robots.github.io/
+- https://construction-robots.github.io/papers.html
+- https://construction-robots.github.io/previous.html
+- https://construction-robots.github.io/organizers.html
+- https://construction-robots.github.io/index2026.html
+- https://construction-robots.github.io/index2025.html
+unverified:
+- The 2027 workshop is one day, either May 24 or May 28 (date to be confirmed by the organizers)
+- The 2027 deadlines are still to be announced (checked 2027-01-01)
+last_verified: 2027-01-01

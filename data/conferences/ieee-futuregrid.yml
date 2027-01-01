@@ -1,0 +1,63 @@
+id: ieee-futuregrid
+name: IEEE FutureGrid
+full_name: IEEE FutureGrid Conference and Expo (formerly IEEE Green Technologies Conference, GreenTech)
+type: conference
+tier: minor
+areas: [communications, general]
+region: north-america
+language: english
+frequency: annual
+organizer: IEEE (the site shows the PES, PELS, IES and IAS societies as sponsors)
+organizer_country: [usa]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [10]
+links:
+  website: https://futuregrid.ieee.org/
+notes:
+- Power grid conference covering renewables, inverter-based resources, power electronics, storage, microgrids, HVDC, grid cybersecurity and AI for power systems
+- Continues the IEEE Green Technologies Conference (GreenTech); the old site ieeegreentech.org now redirects here
+- Held every year since 2009, always in the United States (2021 online); Boulder in 2026, Denver in 2027
+- Moves from spring (March 2026) to October in 2027
+- GreenTech papers presented by an author were submitted to IEEE Xplore (stated in the 2024 call)
+- FutureGrid papers will be invited for extension in IEEE Transactions on Industry Applications
+- Also has an exhibition, industry panels and GridSchool tutorials
+- Not IEEE ETFG (Energy Technologies for Future Grids)
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2026
+  label: 18th IEEE GreenTech
+  start: 2026-03-25
+  end: 2026-03-27
+  location: Boulder, CO, USA
+  url: https://iten.ieee-ies.org/events/2025/2026-greentech-18th-annual-ieee-green-technologies-conference/
+  deadlines:
+  - kind: submission
+    date: 2025-11-16
+    label: Papers
+  - kind: other
+    date: 2025-12-14
+    label: Tutorial, workshop, panel and industry session proposals
+  - kind: notification
+    date: 2026-01-16
+- year: 2027
+  label: IEEE FutureGrid 2027
+  start: 2027-10-03
+  end: 2027-10-06
+  location: Denver, CO, USA
+  url: https://futuregrid.ieee.org/
+  status: confirmed
+sources:
+- https://futuregrid.ieee.org/
+- https://futuregrid.ieee.org/conference/
+- https://futuregrid.ieee.org/conference/tracks/
+- https://futuregrid.ieee.org/authors/cfp/
+- https://iten.ieee-ies.org/events/2025/2026-greentech-18th-annual-ieee-green-technologies-conference/
+- https://r5.ieee.org/2024/01/24/green-technologies-conference-call-for-papers/
+- https://portal.core.edu.au/conf-ranks/?search=GreenTech&by=all&source=ICORE2026
+unverified:
+- The 2027 call for papers and all deadlines are still "coming soon" (checked 2027-01-01)
+- The 2026 deadlines are from the IEEE Industrial Electronics Society announcement of September 2025; any later extension could not be checked because the old site is gone
+- The 2027 site does not yet state the proceedings; IEEE Xplore is from the GreenTech 2024 call
+last_verified: 2027-01-01

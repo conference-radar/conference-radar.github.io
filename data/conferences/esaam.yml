@@ -1,0 +1,50 @@
+id: esaam
+name: eSAAM
+full_name: Eclipse Security, AI, Architecture and Modelling Conference
+type: conference
+tier: minor
+areas: [software, security, ai]
+region: europe
+language: english
+frequency: irregular
+organizer: Eclipse Foundation with academic co-chairs (ITI, University of Macedonia and CERTH in 2024)
+organizer_country: [europe]
+proceedings: ACM DL (ICPS)
+archival: true
+typical:
+  deadline_months: [5, 6]
+  conference_months: [10]
+links:
+  website: https://www.eclipse.org/events/2024/esaam2024/
+notes:
+- One-day research conference of the Eclipse Foundation with a new theme each time; IoT (2020), mobility (2021), cloud-to-edge continuum (2023), data spaces (2024)
+- Co-located with the Eclipse community conference (Open Community Experience in 2024)
+- Short papers up to 4 pages and full papers up to 10 pages in the ACM template, single-blind review
+- Proceedings in the ACM Digital Library; authors outside ACM Open institutions may have to pay an article processing charge
+- Held in Ludwigsburg, Germany (2023) and Mainz, Germany (2024)
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 4th eSAAM, on Data Spaces
+  start: 2024-10-22
+  end: 2024-10-22
+  location: Mainz, Germany (with Open Community Experience 2024)
+  url: https://www.eclipse.org/events/2024/esaam2024/
+  deadlines:
+  - kind: submission
+    date: 2024-06-07
+    label: Short and full papers (extended from 2024-05-12)
+  - kind: notification
+    date: 2024-07-15
+  - kind: camera_ready
+    date: 2024-09-08
+sources:
+- https://www.eclipse.org/events/2024/esaam2024/
+- https://www.eclipse.org/events/2024/esaam2024/cfp.pdf
+- https://www.eclipse.org/events/2024/esaam2024/speakers/
+- https://www.eclipse.org/events/2023/esaam2023/
+- https://portal.core.edu.au/conf-ranks/?search=eSAAM&by=all&source=ICORE2026
+unverified:
+- No 2025, 2026 or 2027 edition found (checked 2027-01-01); the series may have stopped
+- The 2024 call shows 2024-05-26 in its date graphic but 2024-06-07 as the final submission date in the text
+last_verified: 2027-01-01

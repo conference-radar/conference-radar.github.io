@@ -1,0 +1,79 @@
+id: ebision
+name: EBISION
+full_name: IFIP WG 8.4 International Symposium on E-Business Information Systems Evolution
+type: conference
+tier: minor
+areas: [security, ai, systems, networking]
+region: asia-pacific
+language: english
+frequency: annual
+organizer: IFIP WG 8.4 (E-Business Information Systems) with Kookmin University
+organizer_country: [international, korea]
+proceedings: Springer IFIP AICT
+archival: true
+typical:
+  deadline_months: [4, 9]
+  conference_months: [7, 12]
+links:
+  website: https://ebision.ifip-wg84.org/
+notes:
+- Symposium of IFIP Working Group 8.4 on e-business information systems, with topics such as AI, blockchain, 6G, cloud and cybersecurity
+- Started in 2025 in Sapporo in conjunction with MobiSec 2025; the 2nd edition in 2026 was at Kookmin University in Seoul
+- Official post-proceedings in Springer IFIP AICT; authors are invited to extend and submit their papers, while the online symposium proceedings are non-official
+- Anonymous submission via EasyChair, 5 to 20 pages in EasyChair style; posters are not formally published
+- Authors may also be invited to journal special issues (CMC and MDPI Sensors in 2026)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st edition
+  start: 2025-12-16
+  end: 2025-12-18
+  location: Hotel Emisia Sapporo, Sapporo, Japan
+  url: https://ebision.ifip-wg84.org/2025
+  deadlines:
+  - kind: submission
+    date: 2025-09-30
+    tz: KST
+    label: Regular papers
+  - kind: notification
+    date: 2025-10-31
+    tz: KST
+  - kind: camera_ready
+    date: 2025-11-14
+    tz: KST
+- year: 2026
+  label: 2nd edition
+  start: 2026-07-08
+  end: 2026-07-10
+  location: Kookmin University, Seoul, South Korea
+  url: https://ebision.ifip-wg84.org/2026
+  deadlines:
+  - kind: submission
+    date: 2026-04-25
+    tz: KST
+    label: Regular papers
+  - kind: submission
+    date: 2026-05-11
+    label: Posters
+  - kind: notification
+    date: 2026-05-20
+    label: Posters
+  - kind: notification
+    date: 2026-05-23
+    tz: KST
+    label: Regular papers
+  - kind: camera_ready
+    date: 2026-05-31
+    tz: KST
+sources:
+- https://ebision.ifip-wg84.org/
+- https://ebision.ifip-wg84.org/2026
+- https://ebision.ifip-wg84.org/2026/author-instruction
+- https://ebision.ifip-wg84.org/2026/organization
+- https://ebision.ifip-wg84.org/2025
+- https://doi.org/10.1007/978-3-032-26616-3
+- https://portal.core.edu.au/conf-ranks/?search=EBISION&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2027 edition is not announced yet
+- Not found in a mirror of the CCF list (ccfddl); ccf.org.cn itself was not checked

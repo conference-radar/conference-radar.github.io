@@ -1,0 +1,51 @@
+id: healthrecsys
+name: HealthRecSys
+full_name: International Workshop on Health Recommender Systems
+type: workshop
+tier: minor
+areas: [ai, data]
+region: worldwide
+language: english
+frequency: irregular
+paused: Not among the RecSys 2025 and RecSys 2026 workshops (checked 2027-01-01)
+organizer: Workshop organizing committee (2024 organizers from Utrecht University, University of Bergen and TU Delft), held with ACM RecSys
+organizer_country: [europe]
+proceedings: CEUR-WS
+archival: true
+typical:
+  deadline_months: [8]
+  conference_months: [9, 10]
+links:
+  website: https://healthrecsys.github.io/2024/
+notes:
+- Workshop at ACM RecSys on recommender systems for health promotion, prevention and care, including food, exercise and mental health
+- Editions at RecSys 2017 (Como), 2018 (Vancouver), 2019 (Copenhagen), 2020 (online) and 2024 (Bari); no edition between 2020 and 2024
+- Short research papers (4 to 6 pages) and position papers (2 pages plus references), peer reviewed, not anonymized
+- Papers from the 2017 to 2024 editions are in CEUR-WS (Vol-1953, Vol-2216, Vol-2439, Vol-2684, Vol-3823)
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 6th edition, with RecSys 2024
+  start: 2024-10-18
+  end: 2024-10-18
+  location: Bari, Italy (with RecSys 2024)
+  url: https://healthrecsys.github.io/2024/
+  deadlines:
+  - kind: submission
+    date: 2024-08-30
+    tz: AoE
+  - kind: notification
+    date: 2024-09-16
+  - kind: camera_ready
+    date: 2024-09-22
+sources:
+- https://healthrecsys.github.io/2024/
+- https://ceur-ws.org/Vol-3823/
+- https://ceur-ws.org/Vol-2684/
+- https://ceur-ws.org/Vol-2439/
+- https://ceur-ws.org/Vol-2216/
+- https://ceur-ws.org/Vol-1953/
+- https://recsys.acm.org/recsys25/workshops/
+- https://recsys.acm.org/recsys26/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=HealthRecSys&by=all&source=ICORE2026
+last_verified: 2027-01-01

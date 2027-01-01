@@ -1,0 +1,67 @@
+id: erts
+name: ERTS
+full_name: Embedded Real Time Systems Congress
+type: conference
+tier: minor
+areas: [systems, software]
+region: europe
+language: english
+frequency: biennial
+organizer: 3AF Midi-Pyrénées (French aeronautics and space society) and SEE (French society for electricity, electronics and ICT)
+organizer_country: [europe]
+proceedings: ERTS proceedings (electronic, each paper with a DOI; HAL collection)
+archival: true
+rank:
+  core: Unranked
+fee: 495 EUR author (early) and 616 EUR (late), student 242 and 302 EUR, including VAT (2026)
+typical:
+  deadline_months: [6]
+  conference_months: [2, 6]
+links:
+  website: https://conference-erts.org/
+notes:
+- Biennial European congress on critical embedded and real-time systems that brings together academia and industry, held in Toulouse; 13th edition in 2026
+- Topics include safety and certification, embedded AI, cybersecurity, model-based engineering, and automotive, aeronautics and space systems
+- Regular papers pass two steps, a 4-page extended abstract and then a 10-page full paper; short papers of 4 pages are presented as poster and short talk
+- At least three program committee members review each abstract
+- Usually more than 70 talks, up to 400 participants and 30 exhibitors, according to the organizers
+- Gives a PhD dissertation award on embedded critical computing systems
+- The HAL open archive holds 47 papers of the 2026 edition; the copy on the conference site needs a password
+- The 2022 and 2024 editions were in June, 2026 was in February
+- Different from ECRTS, RTSS and RTAS
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 13th edition
+  start: 2026-02-05
+  end: 2026-02-06
+  location: Toulouse, France
+  url: https://conference-erts.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-06-29
+    label: Abstracts of regular papers, and short papers (4 pages)
+  - kind: notification
+    date: 2025-09-26
+  - kind: submission
+    date: 2025-11-30
+    label: Full regular papers of accepted abstracts (10 pages)
+  - kind: camera_ready
+    date: 2026-01-11
+    label: Final short and regular papers
+sources:
+- https://conference-erts.org/
+- https://conference-erts.org/index.php/erts-2026/about/about-erts-2026/
+- https://conference-erts.org/index.php/erts-2026/about/organizers/
+- https://conference-erts.org/index.php/erts-2026/about/welcome-adress/
+- https://conference-erts.org/index.php/erts-2026/authors/call-for-papers/
+- https://conference-erts.org/index.php/erts-2026/authors/important-dates/
+- https://conference-erts.org/index.php/erts-2026/authors/authors-instructions/
+- https://conference-erts.org/index.php/erts-2026/registration/registration-fees/
+- https://portal.core.edu.au/conf-ranks/?search=ERTS&by=all&source=ICORE2026
+- https://api.archives-ouvertes.fr/search/ERTS2026/
+- "https://api.archives-ouvertes.fr/search/?q=conferenceTitle_t:%22Embedded%20Real%20Time%22&rows=0&wt=json&facet=true&facet.field=conferenceStartDate_s"
+unverified:
+- No next edition announced when checked
+last_verified: 2027-01-01

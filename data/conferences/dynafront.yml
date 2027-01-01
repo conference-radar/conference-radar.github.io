@@ -1,0 +1,72 @@
+id: dynafront
+name: DynaFront
+full_name: Workshop on Dynamics at the Frontiers of Optimization, Sampling, and Games
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Workshop organizers (Max Planck Institute for Intelligent Systems, UC Berkeley, Yale, Georgia Tech and others) with NeurIPS
+organizer_country: [international]
+proceedings: None (non-archival; accepted papers on OpenReview)
+archival: false
+typical:
+  deadline_months: [8, 9]
+  conference_months: [12]
+links:
+  website: https://sites.google.com/view/dynafrontneurips26
+notes:
+- NeurIPS workshop on dynamical systems views of optimization, sampling and equilibrium computation in games
+- First held at NeurIPS 2025 in San Diego; the 2nd edition was at the Atlanta site of NeurIPS 2026
+- Non-archival; papers already accepted at archival venues are not considered
+- Double-blind review on OpenReview in a single round; 4 to 5 pages recommended, 6 pages for the camera-ready version
+- Papers are presented as posters, some as contributed talks
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st edition, with NeurIPS 2025
+  start: 2025-12-06
+  end: 2025-12-06
+  location: San Diego, CA, USA
+  url: https://sites.google.com/view/dynafrontneurips25/home
+  deadlines:
+  - kind: submission
+    date: 2025-08-29
+    tz: AoE
+    label: Papers (extended from 2025-08-22)
+  - kind: notification
+    date: 2025-09-22
+    tz: AoE
+  - kind: camera_ready
+    date: 2025-11-25
+    tz: AoE
+- year: 2026
+  label: 2nd edition, with NeurIPS 2026
+  start: 2026-12-12
+  end: 2026-12-12
+  location: Atlanta, GA, USA
+  url: https://sites.google.com/view/dynafrontneurips26/home
+  deadlines:
+  - kind: submission
+    date: 2026-09-04
+    tz: AoE
+    label: Papers (extended from 2026-08-29)
+  - kind: notification
+    date: 2026-09-29
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-11-30
+    tz: AoE
+sources:
+- https://sites.google.com/view/dynafrontneurips26/home
+- https://sites.google.com/view/dynafrontneurips26/call-for-papers
+- https://sites.google.com/view/dynafrontneurips26/faq
+- https://sites.google.com/view/dynafrontneurips26/organizers
+- https://sites.google.com/view/dynafrontneurips25/home
+- https://neurips.cc/virtual/2026/loc/atlanta/events/workshop
+- https://portal.core.edu.au/conf-ranks/?search=DynaFront&by=all&source=ICORE2026
+unverified:
+- CCF 2026 list not checked directly (ccf.org.cn could not be opened)
+- Next edition not announced
+last_verified: 2027-01-01

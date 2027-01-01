@@ -1,0 +1,58 @@
+id: icevt
+name: ICEVT
+full_name: International Conference on Electric Vehicular Technology
+type: conference
+tier: minor
+areas: [general, systems]
+region: southeast-asia
+language: english
+frequency: irregular
+organizer: National Center for Sustainable Transportation Technology (NCSTT), Institut Teknologi Bandung
+organizer_country: [indonesia]
+proceedings: IEEE Xplore
+archival: true
+indexing: [IEEE Xplore, Scopus]
+typical:
+  deadline_months: [7]
+  conference_months: [8]
+links:
+  website: https://icevt.org/
+notes:
+  - Indonesian conference on electric vehicles run by the NCSTT at Institut Teknologi Bandung (8th edition in 2025, with
+    Sampoerna University as co-organizer)
+  - Topics include autonomous vehicles, batteries, motors and drives, power electronics, control, charging systems and
+    transportation
+  - Small, with 40 peer-reviewed papers presented in 2025 and participants from seven countries
+  - Accepted and presented papers are considered for IEEE Xplore, where earlier proceedings are available
+  - The full paper deadline was less than three weeks before the 2025 conference
+  - Not listed in ICORE2026
+editions:
+  - year: 2025
+    label: 8th edition
+    start: 2025-08-19
+    end: 2025-08-22
+    location: Jakarta, Indonesia
+    url: https://icevt.org/
+    status: confirmed
+    deadlines:
+      - kind: abstract
+        date: 2025-07-04
+        label: Abstracts (extended from 2025-06-14)
+      - kind: submission
+        date: 2025-07-31
+        label: Full papers
+      - kind: notification
+        date: 2025-07-31
+      - kind: other
+        date: 2025-08-15
+        label: Author registration
+sources:
+  - https://icevt.org/
+  - https://icevt.org/call-for-papers/
+  - https://icevt.org/registration/
+  - https://ncstt.itb.ac.id/news/detail/87/43a9a68468591f66ec7407776660074e/news.ncstt
+  - https://portal.core.edu.au/conf-ranks/?search=ICEVT&by=all&source=ICORE2026
+unverified:
+  - The organizer's report after the event gives 2025-08-20 to 22, the conference site 2025-08-19 to 22
+  - No page for a 2026 or 2027 edition was found, and the interval between editions is not stated
+last_verified: 2027-01-01

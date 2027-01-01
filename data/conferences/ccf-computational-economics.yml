@@ -1,0 +1,61 @@
+id: ccf-computational-economics
+name: CCF Computational Economics Conference
+full_name: CCF Annual Conference on Computational Economics
+name_local: CCF计算经济学学术年会
+type: conference
+tier: domestic
+areas: [general, ai]
+region: china
+language: mixed
+frequency: annual
+organizer: CCF (China Computer Federation) Technical Group on Computational Economics, with a local host university
+organizer_country: [china]
+proceedings: No own proceedings; accepted papers were recommended to partner journals in 2024, and 2025 took talk and poster abstracts only
+archival: false
+typical:
+  deadline_months: [6, 8]
+  conference_months: [7, 8]
+links:
+  website: https://conf.ccf.org.cn/ce2025
+notes:
+- Annual meeting of the computational economics group of the China Computer Federation (CCF)
+- Topics include algorithmic game theory, mechanism and auction design, online and approximation algorithms, blockchain, data markets and learning algorithms
+- In 2025 talks and posters were submitted as a title and abstract; posters could cover work already published elsewhere
+- In 2024 full papers in Chinese or English were reviewed anonymously and recommended to journals such as Theoretical Computer Science, Journal of Combinatorial Optimization, Blockchain and Theory of Computing Systems
+- The English name is a translation of the Chinese name
+editions:
+- year: 2024
+  start: 2024-07-22
+  end: 2024-07-24
+  location: Wuxi, China
+  url: https://smart.sist.shanghaitech.edu.cn/CCFCE2024/
+  deadlines:
+  - kind: submission
+    date: 2024-06-07
+    label: Full papers (extended from 2024-05-31)
+  - kind: notification
+    date: 2024-06-25
+  - kind: camera_ready
+    date: 2024-07-15
+- year: 2025
+  start: 2025-08-22
+  end: 2025-08-24
+  location: Nanjing, China
+  url: https://conf.ccf.org.cn/ce2025
+  deadlines:
+  - kind: submission
+    date: 2025-08-09
+    label: Talk abstracts (extended from 2025-07-21)
+  - kind: submission
+    date: 2025-08-09
+    label: Poster abstracts (extended from 2025-07-31)
+sources:
+- https://conf.ccf.org.cn/ce2025
+- https://conf.ccf.org.cn/web/api/meetingInfo.action?meetingId=m1386478732142841856175060388927
+- https://conf.ccf.org.cn/web/api/newsAll.action?channelId=8a9e362c9734868c0197b04153f0081f
+- https://conf.ccf.org.cn/web/api/newsAll.action?channelId=8a9e362c9734868c0197b02e76fb0819
+- https://smart.sist.shanghaitech.edu.cn/CCFCE2024/
+unverified:
+- No 2026 edition was found in the CCF conference system (checked 2027-01-01)
+- Official English name
+last_verified: 2027-01-01

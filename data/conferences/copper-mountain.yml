@@ -1,0 +1,75 @@
+id: copper-mountain
+name: Copper Mountain
+full_name: Colorado Conference on Iterative and Multigrid Methods (formerly Copper Mountain Conference)
+type: conference
+tier: minor
+areas: [general]
+region: north-america
+language: english
+frequency: annual
+organizer: University of Colorado, Lawrence Livermore National Laboratory, Memorial University of Newfoundland and University of Illinois Urbana-Champaign, in cooperation with SIAM
+organizer_country: [usa, canada]
+proceedings: None (selected papers in a special section of the SIAM Journal on Scientific Computing)
+archival: false
+rank:
+  core: Unranked
+fee: 350 USD early, 300 USD for SIAM members, 150 USD for students (2026)
+typical:
+  deadline_months: [2, 4]
+  conference_months: [4, 6]
+links:
+  website: https://coloradoconference.github.io/
+notes:
+- Long-running meeting on iterative solvers, multigrid and preconditioning for large scientific computing problems; 41st conference in 2026
+- Until 2025 it was held at Copper Mountain, alternating between multigrid methods (odd years) and iterative methods (even years); in 2026 it covered both and moved to Boulder
+- Topics include mixed precision, randomized and parallel-in-time solvers, machine learning and quantum computing
+- Talks of 25 minutes are selected from abstracts; no conference proceedings
+- Journal special section after the event is open to everyone (SISC in 2026, ETNA in 2025)
+- Student paper competition with papers of up to 10 pages and an earlier deadline
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 22nd Copper Mountain Conference on Multigrid Methods
+  start: 2025-04-13
+  end: 2025-04-17
+  location: Copper Mountain, Colorado, USA
+  url: https://coloradoconference.github.io/2025/
+  deadlines:
+  - kind: submission
+    date: 2025-01-09
+    label: Student competition papers (abstract by 2025-01-03)
+  - kind: submission
+    date: 2025-02-10
+    label: Presentation abstracts (extended from 2025-02-03)
+- year: 2026
+  label: 41st Colorado Conference
+  start: 2026-06-21
+  end: 2026-06-26
+  location: Boulder, Colorado, USA
+  url: https://coloradoconference.github.io/2026/
+  deadlines:
+  - kind: abstract
+    date: 2026-02-18
+    label: Student competition abstracts
+  - kind: submission
+    date: 2026-02-25
+    label: Student competition papers
+  - kind: submission
+    date: 2026-04-10
+    label: Presentation abstracts (extended from 2026-04-03)
+  - kind: other
+    date: 2026-10-31
+    label: SISC special section papers (extended from 2026-09-30)
+sources:
+- https://coloradoconference.github.io/
+- https://coloradoconference.github.io/2026/
+- https://coloradoconference.github.io/2026/about.html
+- https://coloradoconference.github.io/2026/submit.html
+- https://coloradoconference.github.io/2026/student.html
+- https://coloradoconference.github.io/2026/registration.html
+- https://coloradoconference.github.io/2025/
+- https://coloradoconference.github.io/2025/about.html
+- https://portal.core.edu.au/conf-ranks/?search=Multigrid&by=all&source=ICORE2026
+unverified:
+- 2027 edition not yet announced (checked 2027-01-01)
+last_verified: 2027-01-01

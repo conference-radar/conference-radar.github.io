@@ -1,0 +1,49 @@
+id: bemosys
+name: BeMoSys
+full_name: "Beyond the Model: Workshop on Machine Learning Systems, Federated Learning, and MLOps"
+type: workshop
+tier: minor
+areas: [ai, systems, security]
+region: latin-america
+language: english
+frequency: irregular
+organizer: Tecnológico de Monterrey researchers, within MICAI (SMIA)
+organizer_country: [other]
+proceedings: Springer LNAI (MICAI proceedings)
+archival: true
+acceptance_rate: 4 papers accepted (2026)
+typical:
+  deadline_months: [8]
+  conference_months: [11]
+links:
+  website: https://bemosysworkshop.com/
+notes:
+- Half-day workshop at MICAI, the conference of the Mexican Society for Artificial Intelligence (SMIA)
+- Covers federated learning, MLOps and machine learning systems, including privacy, security and governance
+- Papers up to 12 pages in Springer LNAI format, double-blind review with 2 to 3 reviews each
+- Accepted papers appear in the MICAI Springer LNAI proceedings
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-11-02
+  end: 2026-11-02
+  location: Chihuahua, Mexico (Tecnológico de Monterrey, Campus Chihuahua, with MICAI 2026)
+  url: https://bemosysworkshop.com/
+  deadlines:
+  - kind: submission
+    date: 2026-08-15
+    time: "23:59"
+    tz: AoE
+    label: Papers
+  - kind: notification
+    date: 2026-08-23
+  - kind: camera_ready
+    date: 2026-08-30
+    time: "23:59"
+    tz: AoE
+sources:
+- https://bemosysworkshop.com/
+- https://portal.core.edu.au/conf-ranks/?search=BeMoSys&by=all&source=ICORE2026
+unverified:
+- Only the 2026 edition is documented and no later one is announced, so the frequency is unknown
+last_verified: 2027-01-01

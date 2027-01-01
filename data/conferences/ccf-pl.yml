@@ -1,0 +1,46 @@
+id: ccf-pl
+name: CCF PL
+full_name: CCF Programming Languages Conference
+name_local: CCF程序设计语言会议
+type: conference
+tier: domestic
+areas: [software, systems]
+region: china
+language: chinese
+organizer: CCF (China Computer Federation) Technical Committees on Software Engineering, Formal Methods and System Software, with Nanjing University
+organizer_country: [china]
+proceedings: None (talks only)
+archival: false
+typical:
+  deadline_months: [7]
+  conference_months: [8]
+links:
+  website: https://pl.cs.pku.edu.cn/pl-china-2026/
+notes:
+- New national conference on programming languages; the first edition was in Nanjing in 2026
+- Submit an extended abstract of at least one page or a full paper, in any format, through EasyChair; submissions are used only to select talks
+- Papers already published, under review or about to be submitted elsewhere are welcome, and the authors keep the copyright
+- Accepted work gets an oral talk of about 20 minutes
+- Topics include language theory and design, compilers, program analysis, verification and synthesis, type systems, domain-specific languages, and AI for programming languages
+editions:
+- year: 2026
+  label: 1st edition
+  start: 2026-08-04
+  end: 2026-08-05
+  location: Nanjing University Xianlin Campus, Nanjing, China
+  url: https://pl.cs.pku.edu.cn/pl-china-2026/
+  deadlines:
+  - kind: submission
+    date: 2026-07-12
+    tz: UTC+8
+    label: Talk proposals
+  - kind: notification
+    date: 2026-07-19
+    tz: UTC+8
+sources:
+- https://pl.cs.pku.edu.cn/pl-china-2026/
+- https://pl.cs.pku.edu.cn/pl-china-2026/call-for-talk-proposals/
+unverified:
+- The full English name is a translation of the Chinese name
+- Whether the conference is annual; no second edition announced yet
+last_verified: 2027-01-01

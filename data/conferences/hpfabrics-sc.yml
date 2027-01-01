@@ -1,0 +1,54 @@
+id: hpfabrics-sc
+name: HPFabrics
+full_name: Workshop on High Performance Fabrics for AI and HPC
+type: workshop
+tier: minor
+areas: [networking, systems, ai]
+region: north-america
+language: english
+frequency: irregular
+organizer: Broadcom (Hemal Shah, Mohan Kalkunte), Meta (Manoj Wadekar) and The Ohio State University (Dhabaleswar K. Panda), held with SC
+organizer_country: [usa]
+proceedings: SC Workshops Proceedings
+archival: true
+typical:
+  deadline_months: [8]
+  conference_months: [11]
+links:
+  website: https://www.broadcom.com/company/news/resources/media-kits/sc26
+notes:
+- Half-day workshop on network fabrics for AI and HPC, held with SC26
+- Topics include fabric architecture, congestion control, load balancing, telemetry, and scale-up, scale-out and scale-across Ethernet
+- SC26 lists it among the workshops with papers in the SC Workshop Proceedings
+- Papers up to 10 two-column pages without references in the IEEE template; work in progress and position papers are welcome
+- The 2026 program had a keynote by Dan Stanzione and 9 papers
+- Program committee from Sandia, Argonne, ETH Zurich, Stanford, Microsoft, Google, AMD, Arista and OpenAI
+- Sessions were livestreamed and recorded
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: With SC26
+  start: 2026-11-16
+  end: 2026-11-16
+  location: Chicago, IL, USA (with SC26)
+  url: https://sc26.conference-program.com/session/?sess=sess136
+  deadlines:
+  - kind: abstract
+    date: 2026-08-08
+  - kind: submission
+    date: 2026-08-15
+  - kind: notification
+    date: 2026-09-04
+  - kind: camera_ready
+    date: 2026-09-25
+sources:
+- https://www.broadcom.com/company/news/resources/media-kits/sc26
+- https://www.broadcom.com/company/news/articles/ai-infrastructure/broadcom-brings-open-high-performance-ai-networking-to-sc26
+- https://sc26.conference-program.com/session/?sess=sess136
+- https://sc26.supercomputing.org/2026/04/a-gold-standard-sc26-welcomes-50-workshops-to-chicago/
+- https://portal.core.edu.au/conf-ranks/?search=Fabrics&by=all&source=ICORE2026
+unverified:
+- The short name HPFabrics is not used on the official pages
+- The pages do not say whether this was the first edition, and no earlier or later edition was found
+- Deadline time zone not stated
+last_verified: 2027-01-01

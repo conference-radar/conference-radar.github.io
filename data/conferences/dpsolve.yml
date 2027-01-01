@@ -1,0 +1,53 @@
+id: dpsolve
+name: DPSOLVE
+full_name: Workshop on Models and Solvers for Dynamic Programming
+type: workshop
+tier: minor
+areas: [ai, general]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Workshop organizing committee (University of Toronto, Carnegie Mellon University, National Institute of Informatics, University of Connecticut, UCLouvain, INSA Lyon)
+organizer_country: [canada, usa, japan, europe]
+proceedings: None (extended abstracts on the workshop website)
+archival: false
+links:
+  website: https://dpsolve26.github.io/
+notes:
+- Workshop of the International Conference on Principles and Practice of Constraint Programming (CP)
+- Two editions so far, at CP 2023 in Toronto and at CP 2026 (part of FLoC 2026) in Lisbon
+- Covers decision diagram-based optimization, domain-independent dynamic programming and their links to constraint programming, planning and operations research
+- Extended abstracts of 2 to 3 pages in LIPIcs style, single-blind
+- Work in progress, tool presentations and work already published outside CP are all accepted
+- PDFs of several 2026 abstracts are linked from the program page
+- Not listed in ICORE2026 and not on the CCF 2026 list
+editions:
+- year: 2023
+  start: 2023-08-27
+  end: 2023-08-27
+  location: Toronto, Canada (co-located with CP 2023)
+  url: https://sites.google.com/view/dpsolve2023
+- year: 2026
+  start: 2026-07-18
+  end: 2026-07-18
+  location: Lisbon, Portugal (co-located with CP 2026 and FLoC 2026)
+  url: https://dpsolve26.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-05-15
+    tz: AoE
+    label: Extended abstracts
+  - kind: notification
+    date: 2026-06-01
+sources:
+- https://dpsolve26.github.io/
+- https://dpsolve26.github.io/cfp
+- https://dpsolve26.github.io/submission
+- https://dpsolve26.github.io/program
+- https://dpsolve26.github.io/organization
+- https://sites.google.com/view/dpsolve2023
+- https://portal.core.edu.au/conf-ranks/?search=DPSOLVE&by=all&source=ICORE2026
+- https://github.com/ccfddl/ccf-deadlines (CCF 2026 list mirror)
+last_verified: 2027-01-01
+unverified:
+- No formal proceedings are mentioned on the workshop site

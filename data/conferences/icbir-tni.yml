@@ -1,0 +1,55 @@
+id: icbir-tni
+name: ICBIR (Thailand)
+full_name: International Conference on Business and Industrial Research
+type: conference
+tier: minor
+areas: [general, ai, software]
+region: southeast-asia
+language: english
+frequency: annual
+organizer: Thai-Nichi Institute of Technology (TNI), Technology Promotion Association (Thailand-Japan), Artificial Intelligence Association of Thailand and IEEE Thailand Section
+organizer_country: [thailand]
+proceedings: IEEE Xplore
+archival: true
+fee: 350 USD regular presenter, 250 USD student presenter (2025, regular rate); 10% less for IEEE members
+typical:
+  deadline_months: [12]
+  conference_months: [5]
+links:
+  website: https://icbir.tni.ac.th/
+notes:
+- Multidisciplinary conference in Bangkok every May; the program mixes applied AI, IT systems and e-learning with business and industrial engineering
+- IEEE publishes the proceedings; the 2021 to 2026 volumes are registered by IEEE
+- Different from the ICBIR on biomimetic intelligence and robotics, which shares the acronym
+- Not listed in the CORE ICORE2026 portal
+editions:
+- year: 2025
+  label: 10th ICBIR, Thai-Nichi Institute of Technology
+  start: 2025-05-22
+  end: 2025-05-23
+  location: Bangkok, Thailand
+  deadlines:
+  - kind: submission
+    date: 2024-12-27
+    label: Full papers
+  - kind: notification
+    date: 2025-01-31
+  - kind: camera_ready
+    date: 2025-02-28
+- year: 2026
+  label: 11th ICBIR
+  start: 2026-05-21
+  end: 2026-05-22
+  location: Bangkok, Thailand
+sources:
+- https://www.proceedings.com/content/086/086514webtoc.pdf
+- https://grad.ssru.ac.th/en/news/view/22112024
+- https://grad.ssru.ac.th/useruploads/files/20241121/b2b38db46ecf529e8db5ce0165209bfdd6208a40.pdf
+- https://api.crossref.org/works/10.1109/icbir65229.2025
+- https://api.crossref.org/works/10.1109/icbir69932.2026
+- "https://api.crossref.org/works?query.container-title=Business+and+Industrial+Research+ICBIR&filter=from-pub-date:2021"
+- "https://portal.core.edu.au/conf-ranks/?search=ICBIR&by=all&source=ICORE2026"
+last_verified: 2027-01-01
+unverified:
+- The conference site blocked automated access (bot check, 2027-01-01), so the 2026 deadlines and any 2027 announcement are missing; the 2026 dates come from the IEEE proceedings front matter
+- Organizers, fee and deadlines are taken from the 2025 call, as first published

@@ -1,0 +1,73 @@
+id: erad-radar
+name: ERAD
+full_name: European Conference on Radar in Meteorology and Hydrology
+type: conference
+tier: minor
+areas: [communications, general]
+region: europe
+language: english
+frequency: biennial
+organizer: Local organizing committee that changes with each edition (2026 chairs from CIWRO at the University of Oklahoma and the University of Belgrade)
+organizer_country: [europe]
+proceedings: Book of Abstracts and Book of Extended Abstracts (open download; 2024 volumes on Zenodo)
+archival: false
+rank:
+  core: Unranked
+fee: 600 EUR early and 700 EUR late, students 400 and 500 EUR, online 320 and 360 EUR (2026)
+typical:
+  deadline_months: [4, 5]
+  conference_months: [8, 9]
+links:
+  website: https://www.erad2026.rs/
+notes:
+- European weather radar conference; 13th edition in 2026
+- Most topics are meteorology; the ones closest to EECS are radar signal processing, phased array and solid-state radar, radar networks and AI for radar data
+- Submission is by abstract, with an extended abstract for the books; there are no full-paper proceedings
+- The 2026 first round drew 304 abstracts from 33 countries
+- The 2024 edition had 423 participants from 39 countries, 165 talks and 221 posters
+- Short courses are held on the weekend before the conference
+- The 2026 organizers announced Helsinki for ERAD 2028
+- Not related to the Brazilian ERAD schools on high performance computing
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 12th edition
+  start: 2024-09-09
+  end: 2024-09-13
+  location: Rome, Italy (and online)
+  url: https://www.erad2024.it/
+  deadlines:
+  - kind: abstract
+    date: 2024-04-12
+    label: Short abstracts (extended)
+  - kind: notification
+    date: 2024-05-20
+  - kind: other
+    date: 2024-08-30
+    label: Extended abstracts (optional)
+- year: 2026
+  label: 13th edition
+  start: 2026-08-24
+  end: 2026-08-28
+  location: Belgrade, Serbia (and online)
+  url: https://www.erad2026.rs/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-05-24
+    label: Late abstracts (extended)
+sources:
+- https://www.erad2026.rs/
+- https://www.erad2026.rs/abstracts
+- https://www.erad2026.rs/program
+- https://www.erad2026.rs/committee
+- https://www.erad2026.rs/courses
+- https://event.fourwaves.com/erad2026/pages
+- https://www.erad2024.it/
+- https://www.erad2024.it/abstract-submission/
+- https://portal.core.edu.au/conf-ranks/?search=ERAD&by=all&source=ICORE2026
+unverified:
+- The submission system lists its closing time as 2026-05-25 23:59 CEST, one day after the date on the conference site
+- First-round abstract deadline for 2026 not found
+- ERAD 2028 dates not announced
+last_verified: 2027-01-01

@@ -1,0 +1,67 @@
+id: ccf-industrial-computer
+name: CCF ICCC (Industrial Computer)
+full_name: China Industrial Computer Conference
+name_local: 中国工业计算机大会
+type: conference
+tier: domestic
+areas: [systems, general]
+region: china
+language: chinese
+frequency: annual
+organizer: CCF (China Computer Federation) Technical Committee on Industrial Control Computers, with a local host university
+organizer_country: [china]
+proceedings: None (participants only); accepted papers can be recommended to journals
+archival: false
+typical:
+  deadline_months: [8, 9]
+  conference_months: [9, 10, 11]
+links:
+  website: https://ccf.org.cn/ICCC2026
+notes:
+- National conference of the China Computer Federation (CCF) on industrial computers and industrial control, held since 2004; 2026 was the 23rd academic conference
+- Topics include smart factories, energy, industrial safety, transport and defense applications of industrial control
+- The 2025 organizers say the proceedings volume is for exchange at the meeting and is not published openly; a paper enters it only after an author registers and attends
+- Papers are recommended to Chinese journals, which review them again; those not taken may still appear in a special issue of Application of Electronic Technique
+- The 2026 call took papers in Chinese only; the 2025 call also took papers in English
+- Papers must be unclassified; in 2025 revised papers came with a plagiarism check report
+- Also has industry forums, product awards and sponsors
+- Not the IEEE/CIC conference with the same acronym (International Conference on Communications in China)
+- The English name is a translation of the Chinese name
+editions:
+- year: 2025
+  label: 22nd academic conference
+  start: 2025-10-31
+  end: 2025-11-02
+  location: Kunming, China
+  url: https://ccf.org.cn/ICCC2025
+  deadlines:
+  - kind: submission
+    date: 2025-09-30
+  - kind: notification
+    date: 2025-10-15
+  - kind: camera_ready
+    date: 2025-10-30
+    label: Revised papers
+- year: 2026
+  label: 23rd academic conference
+  start: 2026-09-11
+  end: 2026-09-13
+  location: Hefei, China
+  url: https://ccf.org.cn/ICCC2026
+  deadlines:
+  - kind: submission
+    date: 2026-08-20
+    label: Full papers (extended)
+  - kind: notification
+    date: 2026-08-31
+sources:
+- https://ccf.org.cn/ICCC2026
+- https://conf.ccf.org.cn/web/api/meetingInfo.action?meetingId=m1504420950802829312177872350546
+- https://ccf.org.cn/ICCC2025
+- https://conf.ccf.org.cn/web/api/meetingInfo.action?meetingId=m1369638099319132160174658876952
+- https://conf.ccf.org.cn/web/api/newsAll.action?channelId=8a9e362c98111607019811ffd9a9004d
+unverified:
+- The proceedings policy comes from the 2025 author questions page
+- 2027 dates and location
+- Official English name
+last_verified: 2027-01-01

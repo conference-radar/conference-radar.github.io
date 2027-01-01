@@ -1,0 +1,63 @@
+id: icces-iq
+name: ICCES (Iraq)
+full_name: International Conference on Computing and Emerging Sciences
+type: conference
+tier: minor
+areas: [general, ai, data, security]
+region: middle-east
+language: english
+frequency: irregular
+organizer: Enjaz Society for Scientific Studies and Research
+organizer_country: [other]
+proceedings: ACM DL
+archival: true
+fee: 350 USD standard author, 300 USD student (2026, late rate)
+typical:
+  deadline_months: [1]
+  conference_months: [2, 7]
+links:
+  website: https://acm-icces.net/
+notes:
+- Small computing conference in Iraq with editions in 2020, 2026 and 2027 (announced)
+- Run by the Enjaz Society; "acm" in the web address refers to the publisher and does not show ACM sponsorship
+- The 2026 proceedings are published by ACM; the organizer states ACM ICPS and the ACM Digital Library for its papers
+- Full papers of 8 to 10 pages, blind review by at least two committee members
+- Different from the ICCES on communication and electronics systems in Coimbatore
+- Not listed in the CORE ICORE2026 portal
+editions:
+- year: 2026
+  label: 2nd ICCES
+  start: 2026-02-04
+  end: 2026-02-05
+  location: Erbil, Iraq
+  url: https://acm-icces.net/About-Conference
+  deadlines:
+  - kind: submission
+    date: 2026-01-15
+    label: Full papers (extended)
+  - kind: notification
+    date: 2026-01-25
+  - kind: camera_ready
+    date: 2026-01-28
+- year: 2027
+  label: 3rd ICCES
+  start: 2027-07-07
+  end: 2027-07-08
+  location: Anbar, Iraq
+  url: https://acm-icces.net/
+sources:
+- https://acm-icces.net/
+- https://acm-icces.net/Key-Dates
+- https://acm-icces.net/About-Conference
+- https://acm-icces.net/Publications
+- https://acm-icces.net/Submission
+- https://acm-icces.net/Fees
+- https://acm-icces.net/History
+- https://acm-icces.net/Conference-Organizer
+- https://api.crossref.org/works/10.1145/3797491
+- "https://portal.core.edu.au/conf-ranks/?search=ICCES&by=all&source=ICORE2026"
+last_verified: 2027-01-01
+unverified:
+- Country of the organizer; the site gives an Anbar, Iraq address, but its organizer page says the Enjaz Society is in the USA
+- 2027 deadlines (the key dates page still shows the 2026 dates on 2027-01-01)
+- Original 2026 submission deadline before the extension

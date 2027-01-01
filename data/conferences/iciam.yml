@@ -1,0 +1,76 @@
+id: iciam
+name: ICIAM
+full_name: International Congress on Industrial and Applied Mathematics
+type: conference
+tier: major
+areas: [general]
+region: worldwide
+language: english
+frequency: irregular
+organizer: International Council for Industrial and Applied Mathematics (ICIAM) with a local organizing committee
+organizer_country: [international]
+proceedings: Springer (topical volumes for selected ICIAM 2023 contributions; none announced for 2027)
+archival: false
+fee: 695 EUR early, 375 EUR for students (2027, incl. VAT)
+typical:
+  deadline_months: [12]
+  conference_months: [7, 8]
+links:
+  website: https://iciam2027.org/
+notes:
+  - Main world congress of applied and industrial mathematics, held every four years since 1987 under the International
+    Council for Industrial and Applied Mathematics
+  - Mathematics event; its theme and topics include optimization, simulation, data analysis and AI
+  - Talks are chosen from short abstracts, not full papers
+  - The 2027 edition takes only mini-symposium proposals (4 or 8 speakers) and poster abstracts, with no contributed talks
+  - One proposal or abstract per participant
+  - The organizers expect more than 4,000 participants from over 70 countries in 2027
+  - Springer published several volumes from ICIAM 2023, one of them on deep learning in applied mathematics
+  - Previous congresses were in Tokyo (2023), Valencia (2019), Beijing (2015) and Vancouver (2011)
+  - Not listed in ICORE2026
+editions:
+  - year: 2023
+    label: 10th congress
+    start: 2023-08-20
+    end: 2023-08-25
+    location: Waseda University, Tokyo, Japan
+    url: https://iciam2023.org/
+    status: confirmed
+  - year: 2027
+    label: 11th congress
+    start: 2027-07-12
+    end: 2027-07-16
+    location: World Forum, The Hague, Netherlands
+    url: https://iciam2027.org/
+    status: confirmed
+    deadlines:
+      - kind: abstract
+        date: 2026-12-14
+        time: "23:59"
+        tz: CET
+        label: Mini-symposium proposals and poster abstracts (extended)
+      - kind: other
+        date: 2026-12-14
+        label: Grant applications
+      - kind: other
+        date: 2027-02-16
+        time: "23:59"
+        tz: CET
+        label: Early bird registration
+      - kind: other
+        date: 2027-06-14
+        label: Regular registration
+sources:
+  - https://iciam2027.org/
+  - https://iciam2027.org/call-for-abstracts/
+  - https://iciam2027.org/faq/
+  - https://iciam2027.org/registration/
+  - https://iciam.org/congresses
+  - https://iciam.org/events/2023/aug/19/iciam-2023-tokyo-japan
+  - https://iciam2023.org/
+  - https://link.springer.com/conference/iciam
+  - https://portal.core.edu.au/conf-ranks/?search=ICIAM&by=all&source=ICORE2026
+unverified:
+  - Exact notification date for 2027 (the site says end of January 2027)
+  - Whether ICIAM 2027 will have proceedings
+last_verified: 2027-01-01

@@ -1,0 +1,61 @@
+id: icwl
+name: ICWL
+full_name: International Conference on Web-Based Learning
+type: conference
+tier: minor
+areas: [data, ai, general]
+region: worldwide
+language: english
+frequency: annual
+organizer: Founded by the Hong Kong Web Society; the 2025 edition was hosted by The Hong Kong Polytechnic University
+organizer_country: [china]
+proceedings: Springer LNCS
+archival: true
+typical:
+  deadline_months: [9]
+  conference_months: [11, 12]
+links:
+  website: https://icwl-sete.comp.polyu.edu.hk/
+notes:
+  - Conference on technology-enhanced learning (e-learning platforms, learning analytics, AI in education); first held in Hong Kong in 2002
+  - Held jointly with SETE, the International Symposium on Emerging Technologies for Education (10th SETE in 2025), which has its own call, deadlines and Springer LNCS volume
+  - "Recent hosts: Macao (2021), Spain (2022), Australia (2023), China (2024), Hong Kong (2025)"
+  - Full papers 12 to 15 pages, short papers 6 to 11 pages, position, poster and demo papers up to 4 pages; double-blind review
+  - Selected papers are invited to special issues of IEEE Transactions on Learning Technologies and Computers and Education Artificial Intelligence
+editions:
+  - year: 2025
+    label: 24th ICWL and 10th SETE
+    start: 2025-11-30
+    end: 2025-12-03
+    location: The Hong Kong Polytechnic University, Hong Kong
+    url: https://icwl-sete.comp.polyu.edu.hk/
+    deadlines:
+      - kind: submission
+        date: 2025-09-30
+        time: "23:59"
+        tz: AoE
+        label: ICWL papers (extended from 2025-09-03)
+      - kind: notification
+        date: 2025-10-20
+        label: ICWL (extended from 2025-09-25)
+      - kind: submission
+        date: 2025-09-24
+        time: "23:59"
+        tz: AoE
+        label: SETE papers (extended from 2025-09-10)
+      - kind: notification
+        date: 2025-10-21
+        label: SETE
+      - kind: camera_ready
+        date: 2025-11-05
+        time: "23:59"
+        tz: AoE
+        label: ICWL and SETE (extended from 2025-10-01 for ICWL and 2025-10-31 for SETE)
+sources:
+  - https://icwl-sete.comp.polyu.edu.hk/
+  - https://icwl-sete.comp.polyu.edu.hk/icwl.html
+  - https://icwl-sete.comp.polyu.edu.hk/sete.html
+  - https://icwl-sete.comp.polyu.edu.hk/committee.html
+last_verified: 2027-01-01
+unverified:
+  - No official page for a 2026 edition was found as of 2027-01-01

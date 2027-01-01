@@ -1,0 +1,84 @@
+id: aucc
+name: AUCC
+full_name: Asia Undergraduate Conference on Computing (formerly ASEAN Undergraduate Conference on Computing)
+type: conference
+tier: minor
+areas: [general, ai, software]
+region: southeast-asia
+language: mixed
+frequency: annual
+organizer: Electrical Engineering Academic Association (Thailand) (EEAAT) with the AUCC network of universities
+organizer_country: [thailand]
+proceedings: AUCC website (oral, poster and innovation proceedings)
+archival: true
+fee: Student presenter 800 THB (MOU university) or 1500 THB (other), standard registration (2027)
+typical:
+  deadline_months: [11, 12]
+  conference_months: [2]
+links:
+  website: https://aucc-conf.org/
+notes:
+- Conference for undergraduate students to present computing research, hosted by a different Thai university every year
+- Tracks include computational intelligence, software engineering, data science, networks, IoT, multimedia and computer education
+- Oral papers of 8 to 10 pages, poster papers of 4 to 8 pages and innovation papers of 2 to 3 pages, in Thai or English
+- Submissions are anonymous and need a certificate from the main advisor
+- Proceedings since 2013 are online on the AUCC website
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 14th edition
+  start: 2026-02-04
+  end: 2026-02-06
+  location: Chanthaburi, Thailand
+  url: https://aucc2026.rbru.ac.th/
+  deadlines:
+  - kind: submission
+    date: 2025-10-17
+    label: Round 1
+  - kind: submission
+    date: 2025-11-21
+    label: Round 2
+  - kind: notification
+    date: 2025-12-19
+    label: Rounds 1 and 2
+  - kind: submission
+    date: 2025-12-04
+    label: Round 3
+  - kind: notification
+    date: 2025-12-26
+    label: Round 3
+  - kind: camera_ready
+    date: 2026-01-09
+- year: 2027
+  label: 15th edition
+  start: 2027-02-03
+  end: 2027-02-05
+  location: Nakhon Phanom, Thailand
+  url: https://aucc2027.npu.ac.th/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-12-25
+  - kind: notification
+    date: 2027-01-08
+  - kind: camera_ready
+    date: 2027-01-15
+sources:
+- https://aucc-conf.org/
+- https://aucc-conf.org/about.php
+- https://aucc-conf.org/proceeding.php
+- https://aucc-conf.org/past_conferences.php
+- https://aucc-conf.org/submission/
+- https://aucc2027.npu.ac.th/
+- https://aucc2027.npu.ac.th/important-dates/
+- https://aucc2027.npu.ac.th/submission-guideline/
+- https://aucc2027.npu.ac.th/registration-fees/
+- https://aucc2026.rbru.ac.th/
+- https://so13.tci-thaijo.org/index.php/jcct/partners
+- https://portal.core.edu.au/conf-ranks/?search=Undergraduate&by=all&source=ICORE2026
+unverified:
+- The AUCC home page still shows older 2027 dates (submission 2026-11-16, notification 2026-12-11, camera-ready 2027-01-12); the dates here are from the 2027 conference site
+- The submission system closes at 23:59 on 2026-12-25 without naming a time zone
+- The 2027 submission guideline gives 2027-01-19 for camera-ready files, the important dates page 2027-01-15
+- The 2026 site gives the conference dates as February 4 to 6 in the text but February 4 to 5 in the date table
+last_verified: 2027-01-01

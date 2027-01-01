@@ -1,0 +1,68 @@
+id: colorai
+name: CoLoRAI
+full_name: Workshop on Connecting Low-rank Representations in AI
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Researchers from University of Wisconsin-Madison, University of Edinburgh, RIKEN AIP and Simula (2026); co-located with a major AI conference
+organizer_country: [international]
+proceedings: None (non-archival)
+archival: false
+typical:
+  deadline_months: [5, 11]
+  conference_months: [3, 7]
+links:
+  website: https://grigoris.ece.wisc.edu/workshops/colorai-icml-2026/
+notes:
+- Workshop on low-rank and tensor methods in AI (LoRA and other adapters, tensor networks, probabilistic circuits, polynomial networks)
+- First edition at AAAI 2025 in Philadelphia, second at ICML 2026 in Seoul
+- Non-archival in 2026; concurrent work is welcome
+- Papers of 4 or 8 pages in the ICML template via OpenReview in 2026 (up to 4 pages in AAAI format in 2025)
+- Reciprocal reviewing in 2026, with at most 3 papers to review per author; double-blind review for new papers in 2025
+- 21 papers accepted in 2025
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st edition, with AAAI 2025
+  start: 2025-03-04
+  end: 2025-03-04
+  location: Philadelphia, USA (co-located with AAAI 2025)
+  url: https://april-tools.github.io/colorai/
+  deadlines:
+  - kind: submission
+    date: 2024-11-22
+    tz: AoE
+  - kind: notification
+    date: 2024-12-09
+    tz: AoE
+  - kind: camera_ready
+    date: 2025-01-10
+    tz: AoE
+- year: 2026
+  label: 2nd edition, with ICML 2026
+  start: 2026-07-11
+  end: 2026-07-11
+  location: COEX, Seoul, South Korea (co-located with ICML 2026)
+  url: https://grigoris.ece.wisc.edu/workshops/colorai-icml-2026/
+  deadlines:
+  - kind: submission
+    date: 2026-05-07
+    tz: AoE
+  - kind: notification
+    date: 2026-05-27
+    tz: AoE
+sources:
+- https://grigoris.ece.wisc.edu/workshops/colorai-icml-2026/
+- https://icml.cc/virtual/2026/workshop/54076
+- https://april-tools.github.io/colorai/
+- https://april-tools.github.io/colorai/cfp.html
+- https://openreview.net/group?id=ICML.cc/2026/Workshop/CoLoRAI
+- https://portal.core.edu.au/conf-ranks/?search=CoLoRAI&by=all&source=ICORE2026
+unverified:
+- The OpenReview page lists the 2026 submission deadline as 2026-05-11 23:59 UTC, later than the date on the workshop site
+- 2026 camera-ready date was not announced on the workshop site
+- No 2027 edition found as of 2027-01-01
+last_verified: 2027-01-01

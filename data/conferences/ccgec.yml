@@ -1,0 +1,49 @@
+id: ccgec
+name: CCGEC
+full_name: China Computer Graduate Education Conference
+name_local: 中国高校计算机研究生教育大会
+type: conference
+tier: domestic
+areas: [general]
+region: china
+language: chinese
+frequency: biennial
+organizer: CCF (China Computer Federation) Technical Committee on Education and the National Research Association for Computer Education in Universities, with a local host university
+organizer_country: [china]
+proceedings: No own proceedings; accepted papers are recommended to partner journals (Computer Education, Software Guide, Journal of Computer Technology and Education, Computer Application Digest)
+archival: false
+acceptance_rate: 62.6% (2025, 82/131)
+typical:
+  deadline_months: [4, 5]
+  conference_months: [5, 7]
+links:
+  website: https://conf.ccf.org.cn/ccgec2025
+notes:
+- National conference on graduate education in computing; earlier editions were CCGEC2021 (planned for August 2021, event date on the CCF site 2022-01-11) and CCGEC2023 (Xi'an, July 2023)
+- Papers are about teaching and training, for example graduate courses, supervision, degree programs, evaluation and AI in graduate teaching
+- Submissions are reviewed by experts, the program committee and the journal editors; accepted papers go to one of four partner journals
+- One author of each accepted paper must pay the full registration
+- CCEC is the sister conference on university computer education, held in even years
+editions:
+- year: 2025
+  start: 2025-05-23
+  end: 2025-05-25
+  location: Kaifeng, China
+  url: https://conf.ccf.org.cn/ccgec2025
+  deadlines:
+  - kind: submission
+    date: 2025-04-13
+    label: Papers (extended from 2025-03-31)
+  - kind: notification
+    date: 2025-04-30
+sources:
+- https://conf.ccf.org.cn/ccgec2025
+- https://conf.ccf.org.cn/web/api/meetingInfo.action?meetingId=m1315611286259765248173370777352
+- https://conf.ccf.org.cn/web/api/newsAll.action?channelId=257aa28ca5504e5abb4af9e633f0fc8e
+- https://conf.ccf.org.cn/CCGEC2023
+- https://conf.ccf.org.cn/CCGEC2021
+unverified:
+- The English name is a translation; no official English name found
+- The CCF submission system stayed open until 2025-04-17, later than the deadline in the call for papers
+- 2027 dates and location
+last_verified: 2027-01-01

@@ -1,0 +1,102 @@
+id: asee-mas
+name: ASEE Middle Atlantic
+full_name: ASEE Middle Atlantic Section Conference
+type: conference
+tier: minor
+areas: [general]
+region: north-america
+language: english
+frequency: multiple-per-year
+organizer: ASEE (American Society for Engineering Education) Middle Atlantic Section, hosted by a member university
+organizer_country: [usa]
+proceedings: ASEE Middle Atlantic Section conference proceedings (archived by ASEE)
+archival: true
+rank:
+  core: Unranked
+fee: 160 USD ASEE member, 180 USD non-member, 30 USD student (spring 2024, early)
+typical:
+  deadline_months: [2, 9]
+  conference_months: [3, 4, 10, 11]
+links:
+  website: https://middleatlantic.asee.org/conferences
+notes:
+- Regional conference of the American Society for Engineering Education for the Middle Atlantic states of the USA
+- Held twice a year, in spring and in fall, each time at a different university
+- The topic is teaching and learning in engineering, not technical EECS results
+- An abstract is reviewed first, then a draft paper with three reviews, then the final paper (fall 2024)
+- Only papers that pass the whole review process are presented and put in the proceedings (fall 2024)
+- "The spring 2026 edition had 130 attendees, 35 paper presentations, 13 short teaching ideas (GIFTS) and 15 posters"
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: Spring 2024
+  start: 2024-04-19
+  end: 2024-04-20
+  location: George Washington University, Washington, DC, USA
+  url: https://aseeconference.engineering.gwu.edu/
+  deadlines:
+  - kind: abstract
+    date: 2024-02-17
+    label: Abstracts (extended from 2024-02-12)
+  - kind: notification
+    date: 2024-02-19
+    label: Abstract decision
+  - kind: submission
+    date: 2024-03-14
+    label: Draft papers
+  - kind: notification
+    date: 2024-03-30
+    label: Final decision on revised drafts
+  - kind: camera_ready
+    date: 2024-04-12
+- year: 2024
+  label: Fall 2024
+  start: 2024-10-25
+  end: 2024-10-26
+  location: Farmingdale State College, Farmingdale, New York, USA
+  url: https://www.farmingdale.edu/engineering/asee-conference/
+  deadlines:
+  - kind: abstract
+    date: 2024-09-06
+    time: "23:59"
+    tz: EST
+    label: Abstracts (extended from 2024-08-26)
+  - kind: notification
+    date: 2024-09-13
+    label: Abstract decision
+  - kind: submission
+    date: 2024-10-04
+    time: "23:59"
+    tz: EST
+    label: Draft papers (extended from 2024-09-20)
+  - kind: notification
+    date: 2024-10-11
+    label: Final decision on revised drafts
+  - kind: camera_ready
+    date: 2024-10-17
+    time: "23:59"
+    tz: EST
+- year: 2026
+  label: Spring 2026
+  start: 2026-03-27
+  end: 2026-03-28
+  location: University of Delaware, Newark, Delaware, USA
+  url: https://engr.udel.edu/news/2026/04/engineering-education-from-classroom-to-community/
+sources:
+- https://www.farmingdale.edu/engineering/asee-conference/
+- https://engr.udel.edu/news/2026/04/engineering-education-from-classroom-to-community/
+- https://bme.udel.edu/2025/09/18/engineering-education-excellence/
+- https://ai.stonybrook.edu/about-us/News/american-society-engineering-education-conference-tackles-role-ai-education
+- https://www.farmingdale.edu/engineering/arc-con/asee/asee_conference.shtml
+- https://www.farmingdale.edu/engineering/asee-conference/pdf/asee_mas_fa_conf_authors_kit.pdf
+- https://aseeconference.engineering.gwu.edu/
+- https://aseeconference.engineering.gwu.edu/authors
+- https://aseeconference.engineering.gwu.edu/registration
+- https://sites.google.com/view/asee-ma-f18/
+- https://portal.core.edu.au/conf-ranks/?search=ASEE&by=all&source=ICORE2026
+unverified:
+- No fall 2026 or 2027 edition found as of 2027-01-01
+- The section site https://middleatlantic.asee.org/ could not be opened (HTTP 403, bot check) on 2027-01-01, so the spring 2026 deadlines are missing
+- The fall 2025 edition was at Stony Brook University; the page that was opened gives no exact dates
+- Deadline time not stated for spring 2024; the fall 2024 time comes from the authors kit
+last_verified: 2027-01-01

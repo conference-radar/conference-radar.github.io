@@ -1,0 +1,80 @@
+id: dtpi
+name: IEEE DTPI
+full_name: IEEE International Conference on Digital Twins and Parallel Intelligence
+type: conference
+tier: minor
+areas: [ai, systems, general]
+region: worldwide
+language: english
+frequency: annual
+organizer: IEEE Council on RFID (CRFID)
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+fee: 650 USD IEEE member, 550 USD IEEE student (2026, early bird)
+typical:
+  deadline_months: [1, 5]
+  conference_months: [4, 8]
+links:
+  website: https://www.ieee-rfid.org/conferences/
+notes:
+- Annual IEEE conference on digital twins, parallel intelligence and cyber-physical-social systems; 2026 was the 6th edition
+- One of the conferences of the IEEE Council on RFID
+- Moves around and has no fixed month (Orlando in November 2023, Atlanta in April 2025, Cambridge UK in August 2026)
+- The 2025 edition was part of Cyber-Physical Radio Week in Atlanta, together with IEEE RFID
+- Accepted papers are submitted to IEEE Xplore; in 2025 authors could also choose the special issue of the IEEE Journal of RFID
+- Papers of 6 pages, up to 8 with extra page charges of 90 USD per page (2026)
+- Not the DT-PI IoV workshop at IEEE VTC, and not the IEEE International Conference on Digital Twin
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 5th edition
+  start: 2025-04-22
+  end: 2025-04-24
+  location: Atlanta, GA, USA
+  url: https://2025.ieee-dtpi.org/
+  deadlines:
+  - kind: submission
+    date: 2025-01-27
+    label: Full papers (extended from 2025-01-13)
+  - kind: notification
+    date: 2025-03-10
+  - kind: submission
+    date: 2025-03-21
+    label: Extended abstracts and posters (extended from 2025-03-15)
+  - kind: camera_ready
+    date: 2025-03-31
+- year: 2026
+  label: 6th edition
+  start: 2026-08-12
+  end: 2026-08-14
+  location: Cambridge, UK
+  url: https://ieee-dtpi-2026.org/
+  deadlines:
+  - kind: submission
+    date: 2026-05-15
+    label: Full papers (extended from 2026-04-15)
+  - kind: other
+    date: 2026-05-15
+    label: Special session proposals (extended)
+  - kind: notification
+    date: 2026-06-15
+    label: Moved from 2026-05-15
+  - kind: camera_ready
+    date: 2026-07-01
+    label: Moved from 2026-06-01
+sources:
+- https://ieee-dtpi-2026.org/
+- https://ieee-dtpi-2026.org/wp-content/uploads/2026/04/DTPI_2026_CFP.pdf
+- https://ieee-dtpi-2026.org/submission/
+- https://ieee-dtpi-2026.org/registration/
+- https://ieee-dtpi-2026.org/call-for-special-session-proposal/
+- https://2025.ieee-dtpi.org/
+- https://2025.ieee-dtpi.org/call-for-papers/
+- https://2023.ieee-dtpi.org/
+- https://www.ieee-rfid.org/conferences/
+- https://portal.core.edu.au/conf-ranks/?search=DTPI&by=all&source=ICORE2026
+unverified:
+- CCF 2026 list not checked directly (ccf.org.cn could not be opened)
+- Next edition not announced
+last_verified: 2027-01-01

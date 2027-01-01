@@ -1,0 +1,75 @@
+id: e2e3d
+name: E2E3D
+full_name: Workshop on End-to-End 3D Learning
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: worldwide
+language: english
+organizer: Workshop organizers (Texas A&M University, Rutgers University, NVIDIA Research and others) with CVPR or ICCV
+organizer_country: [usa]
+proceedings: None (non-archival in 2026; the 2025 edition also had an archival option)
+archival: false
+typical:
+  deadline_months: [5, 6, 7]
+  conference_months: [6, 10]
+links:
+  website: https://e2e3d.github.io/cvpr2027/
+notes:
+- Half-day workshop on single trainable systems that go from images or video to 3D representations
+- Held at ICCV 2025 (Honolulu) and CVPR 2026 (Denver)
+- Proposed for CVPR 2027 in Seattle; the site says the call for papers will follow once the proposal is accepted
+- All 2026 submissions were non-archival, and accepted papers are on OpenReview or the workshop site
+- At ICCV 2025 authors could choose between archival and non-archival submission
+- Short papers up to 4 pages and long papers up to 8 pages; all accepted papers are posters
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: With ICCV 2025
+  start: 2025-10-19
+  end: 2025-10-19
+  location: Honolulu, HI, USA
+  url: https://e2e3d.github.io/iccv2025/
+  deadlines:
+  - kind: submission
+    date: 2025-07-01
+    time: "23:59"
+    tz: UTC
+    label: Papers (extended from 2025-06-29)
+  - kind: notification
+    date: 2025-07-13
+  - kind: camera_ready
+    date: 2025-08-18
+- year: 2026
+  label: With CVPR 2026
+  start: 2026-06-03
+  end: 2026-06-03
+  location: Denver, CO, USA
+  url: https://e2e3d.github.io/archive/cvpr2026/
+  deadlines:
+  - kind: submission
+    date: 2026-05-10
+    time: "23:59"
+    tz: AoE
+    label: Papers (extended from 2026-05-03)
+  - kind: notification
+    date: 2026-05-29
+    time: "23:59"
+    tz: AoE
+    label: Moved from 2026-05-20
+  - kind: camera_ready
+    date: 2026-06-03
+    time: "23:59"
+    tz: AoE
+    label: Moved from 2026-05-27
+sources:
+- https://e2e3d.github.io/cvpr2027/
+- https://e2e3d.github.io/archive/cvpr2026/
+- https://e2e3d.github.io/iccv2025/
+- https://cvpr.thecvf.com/Conferences/2026/Workshops
+- https://openaccess.thecvf.com/ICCV2025_workshops/menu
+- https://portal.core.edu.au/conf-ranks/?search=E2E3D&by=all&source=ICORE2026
+unverified:
+- CCF 2026 list not checked directly (ccf.org.cn could not be opened)
+- CVPR 2027 edition is only proposed (as of 2027-01-01); no date or deadline yet
+last_verified: 2027-01-01

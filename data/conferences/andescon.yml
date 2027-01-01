@@ -1,0 +1,68 @@
+id: andescon
+name: IEEE ANDESCON
+full_name: IEEE ANDESCON (Conference of the IEEE Andean Council)
+type: conference
+tier: minor
+areas: [general, communications, ai]
+region: latin-america
+language: english
+frequency: biennial
+organizer: IEEE Andean Council
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+indexing: [Scopus]
+typical:
+  deadline_months: [2, 4]
+  conference_months: [6, 9]
+links:
+  website: https://attend.ieee.org/andescon/
+notes:
+- Conference of the IEEE Andean Council for Venezuela, Ecuador, Peru, Bolivia and Colombia; the 2027 edition is the 13th
+- Covers electrical, electronics, communications, computing, power, robotics, biomedical engineering and engineering education
+- Held in the even years up to 2024; the next edition is in 2027 at Universidad Icesi in Cali
+- The 2024 call asked for papers in English of up to 6 pages in IEEE format with double-blind review
+- Proceedings of the 2016 to 2024 editions are in IEEE Xplore
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 12th edition
+  start: 2024-09-11
+  end: 2024-09-13
+  location: Cusco, Peru
+  url: https://attend.ieee.org/andescon/important-dates/
+  deadlines:
+  - kind: submission
+    date: 2024-04-30
+    label: Papers (extended from 2024-04-01)
+  - kind: notification
+    date: 2024-06-17
+  - kind: camera_ready
+    date: 2024-07-31
+- year: 2027
+  label: 13th edition
+  start: 2027-06-09
+  end: 2027-06-11
+  location: Cali, Colombia
+  url: https://attend.ieee.org/andescon/
+  status: tentative
+  deadlines:
+  - kind: submission
+    date: 2027-02-16
+    label: Full papers
+  - kind: notification
+    date: 2027-03-30
+  - kind: camera_ready
+    date: 2027-04-30
+sources:
+- https://attend.ieee.org/andescon/
+- https://attend.ieee.org/andescon/important-dates/
+- https://attend.ieee.org/andescon/proceeedings/
+- https://attend.ieee.org/andescon/about-andescon/
+- https://enotice.vtools.ieee.org/public/133517
+- https://portal.core.edu.au/conf-ranks/?search=ANDESCON&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2027 site calls itself a design preview and says in one place that the submission deadline is still to be confirmed, so its dates are marked tentative; the submission platform, fees, page limit and publication details are not announced
+- The 2024 call gave 11 to 14 September, the later dates page closes on 13 September
+- Deadline time zone not stated

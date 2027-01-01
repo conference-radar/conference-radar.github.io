@@ -1,0 +1,76 @@
+id: ercemapi
+name: ERCEMAPI
+full_name: Escola Regional de Computação do Ceará, Maranhão e Piauí (Regional School of Computing of Ceará, Maranhão and Piauí, Brazil)
+type: conference
+tier: domestic
+areas: [general]
+region: latin-america
+language: mixed
+frequency: annual
+organizer: SBC (Sociedade Brasileira de Computação), regional secretariats of Ceará, Maranhão and Piauí
+organizer_country: [other]
+proceedings: SBC OpenLib (SOL)
+archival: true
+rank:
+  core: Unranked
+acceptance_rate: "26.8% for full papers (2025, 15/56); 35.2% (2024, 27/76, as stated)"
+typical:
+  deadline_months: [7, 11]
+  conference_months: [9, 12]
+links:
+  website: https://petcompufma.org/ercemapi/index.php
+notes:
+- Regional computing school of the Brazilian Computer Society (SBC) for three states in northeastern Brazil, held since 2007; 13th edition in 2025
+- Moves between the three states; Parnaíba in 2024 and São Luís in 2025
+- Broad computing topics, including AI, networks, information security, software engineering and education
+- Papers of 6 to 10 pages in Portuguese or English, submitted without author names through the SBC JEMS system
+- At least one author must register and present in person (2025)
+- Proceedings in SBC OpenLib (SOL) every year since 2019; short courses are collected in a separate SBC e-book
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 12th edition
+  start: 2024-09-11
+  end: 2024-09-13
+  location: Parnaíba, Brazil (hybrid)
+  url: https://sol.sbc.org.br/index.php/ercemapi/issue/view/1352
+  deadlines:
+  - kind: submission
+    date: 2024-07-15
+    label: As given in the proceedings
+  - kind: notification
+    date: 2024-08-05
+  - kind: camera_ready
+    date: 2024-08-12
+- year: 2025
+  label: 13th edition
+  start: 2025-12-04
+  end: 2025-12-05
+  location: São Luís, Brazil
+  url: https://petcompufma.org/ercemapi/index.php
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-11-09
+    label: Papers, hard deadline (extended from 2025-11-03)
+  - kind: notification
+    date: 2025-11-25
+  - kind: camera_ready
+    date: 2025-11-28
+  - kind: other
+    date: 2025-12-01
+    label: Author registration
+sources:
+- https://petcompufma.org/ercemapi/index.php
+- https://petcompufma.org/ercemapi/artigos.php
+- https://sol.sbc.org.br/index.php/ercemapi/index
+- https://sol.sbc.org.br/index.php/ercemapi/about
+- https://sol.sbc.org.br/index.php/ercemapi/about/editorialTeam
+- https://sol.sbc.org.br/index.php/ercemapi/issue/archive
+- https://sol.sbc.org.br/index.php/ercemapi/issue/view/1352
+- https://sol.sbc.org.br/index.php/ercemapi/issue/view/1659
+- https://portal.core.edu.au/conf-ranks/?search=ERCEMAPI&by=all&source=ICORE2026
+unverified:
+- No 2026 edition found on the event site or in the SOL archive when checked
+- The 2025 call describes double-blind review, while the 2025 proceedings page says single-blind
+last_verified: 2027-01-01

@@ -1,0 +1,69 @@
+id: ai4cni
+name: AI4CNI
+full_name: Workshop on AI for Critical National Infrastructure
+type: workshop
+tier: minor
+areas: [ai, security, systems]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Organizers from Microsoft, University of Michigan-Dearborn, Lawrence Livermore National Laboratory and University of Oxford; held with AAMAS in 2026
+organizer_country: [usa, europe]
+proceedings: None (no formal proceedings announced)
+archival: false
+typical:
+  deadline_months: [2, 5]
+  conference_months: [5, 8]
+links:
+  website: https://sites.google.com/view/ai4cni-26/
+notes:
+- First held as AI4CI (AI for Critical Infrastructure) at IJCAI 2024 in Jeju, second edition as AI4CNI at AAMAS 2026
+- Topics include smart grids, transport, water and health systems, cyber defense of critical systems, AI safety and multi-agent simulation
+- Full papers up to 8 pages, work in progress up to 4 pages, and 1-page highlight papers, demos and mini-tutorials (2026)
+- Double-blind review through OpenReview
+- Accepted papers of the 2024 edition are on OpenReview, and authors were invited to extend them for a Springer journal special issue
+- Accepted papers are presented as posters, and most also as talks
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 1st edition (as AI4CI)
+  start: 2024-08-04
+  end: 2024-08-04
+  location: Jeju, Korea (IJCAI 2024)
+  url: https://sites.google.com/view/aiforci-ijcai24/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2024-05-10
+    label: Papers (extended from 2024-04-26)
+  - kind: notification
+    date: 2024-06-06
+    label: Extended from 2024-05-21
+- year: 2026
+  label: 2nd edition
+  start: 2026-05-26
+  end: 2026-05-26
+  location: Paphos, Cyprus (AAMAS 2026)
+  url: https://sites.google.com/view/ai4cni-26/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-02-28
+    tz: AoE
+  - kind: notification
+    date: 2026-03-20
+  - kind: camera_ready
+    date: 2026-04-24
+    tz: AoE
+sources:
+- https://sites.google.com/view/ai4cni-26/
+- https://cyprusconferences.org/aamas2026/workshops/
+- https://sites.google.com/view/aiforci-ijcai24/
+- https://sites.google.com/view/aiforci-ijcai24/home/call-for-papers
+- https://sites.google.com/view/aiforci-ijcai24/home/special-issue
+- https://sites.google.com/view/aiforci-ijcai24/home/accepted-papers
+- https://portal.core.edu.au/conf-ranks/?search=AI4CNI&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2024 call refers to the workshop as non-archival only indirectly, and the 2026 site names no proceedings
+- No edition after 2026 announced yet (checked 2027-01-01)

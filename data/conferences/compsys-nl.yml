@@ -1,0 +1,52 @@
+id: compsys-nl
+name: CompSys
+full_name: CompSys, Dutch Computer Systems and Networks Conference
+type: conference
+tier: minor
+areas: [systems, networking]
+region: europe
+language: english
+frequency: annual
+organizer: CompSys community of the Netherlands with the ASCI research school
+organizer_country: [europe]
+proceedings: None (presentations only)
+archival: false
+typical:
+  deadline_months: [4, 5]
+  conference_months: [5, 6]
+links:
+  website: https://www.compsys.science/
+notes:
+- National event of the Dutch computer systems and networks research community, organized with the ASCI research school
+- Non-archival; the conference claims no copyright, so already published or submitted work can be presented
+- Accepted contributions appear in the program as a short talk or a full presentation, reviewed by the program committee
+- Long papers up to 12 pages double-column or 15 pages LNCS; short papers (early ideas, negative results) up to 2 pages IEEE or 4 pages LNCS (short paper limits exclude references)
+- Explicitly welcomes master, undergraduate and early PhD students
+- The 2026 edition (9th) was held together with NCCV, the Netherlands Conference on Computer Vision
+- Not listed in CORE ICORE2026
+editions:
+- year: 2026
+  start: 2026-06-16
+  end: 2026-06-18
+  location: Fletcher Hotel-Restaurant Doorwerth, Doorwerth (Arnhem), Netherlands
+  url: https://www.compsys.science/conference/current/
+  deadlines:
+  - kind: submission
+    date: 2026-05-10
+    label: Papers (extended from 2026-04-24, final)
+  - kind: notification
+    date: 2026-05-25
+  - kind: other
+    date: 2026-06-05
+    label: Registration deadline
+sources:
+- https://www.compsys.science/
+- https://www.compsys.science/conference/current/
+- https://www.compsys.science/conference/current/pages/dates/
+- https://www.compsys.science/conference/current/pages/submissions/
+- https://www.compsys.science/conference/current/pages/organization/
+- https://www.compsys.science/conference/previous/2025/pages/dates/
+- https://portal.core.edu.au/conf-ranks/?search=CompSys&by=all&source=ICORE2026
+unverified:
+- CompSys 2027 dates not yet announced
+last_verified: 2027-01-01

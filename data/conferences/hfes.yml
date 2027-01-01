@@ -1,0 +1,74 @@
+id: hfes
+name: HFES (ASPIRE)
+full_name: Human Factors and Ergonomics Society International Annual Meeting
+type: conference
+tier: minor
+areas: [general, ai]
+region: north-america
+language: english
+frequency: annual
+organizer: Human Factors and Ergonomics Society (HFES)
+organizer_country: [usa]
+proceedings: SAGE (Proceedings of the Human Factors and Ergonomics Society Annual Meeting)
+archival: true
+typical:
+  deadline_months: [2]
+  conference_months: [9, 10]
+links:
+  website: https://www.hfes.org/Events/ASPIRE-International-Annual-Meeting/ASPIRE-Home
+notes:
+- Annual meeting of the US-based Human Factors and Ergonomics Society, now branded ASPIRE; the 70th meeting was in 2026
+- Covers human factors and ergonomics, including human interaction with AI and automation, user experience and surface transportation
+- Two-step process; a 2-page extended abstract is reviewed for presentation, then authors may submit a 5-page paper or extended abstract for the proceedings
+- Publication in the proceedings is optional and needs a separate pre-publication review
+- HFES states that each proceedings volume has more than 400 papers
+- Submission types are lecture, poster, panel, case study, invited symposium, demonstration, workshop and alternative format
+- Held in a different US city each year (Washington 2023, Phoenix 2024, Chicago 2025, Reno 2026, Grand Rapids 2027)
+- Different from AHFE (Applied Human Factors and Ergonomics), which is run by another organization
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2026
+  label: 70th meeting
+  start: 2026-10-19
+  end: 2026-10-23
+  location: Reno, Nevada, USA (Grand Sierra Resort)
+  url: https://www.hfes.org/Events/ASPIRE-International-Annual-Meeting/Program
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-02-24
+    label: Extended abstract for presentation (extended from 2026-02-16)
+  - kind: other
+    date: 2026-05-19
+    time: "23:59"
+    tz: EDT
+    label: Proceedings paper for pre-publication review
+  - kind: camera_ready
+    date: 2026-07-31
+    time: "23:59"
+    tz: EDT
+    label: Final proceedings paper (2026-07-15 for publication before the meeting)
+- year: 2027
+  start: 2027-09-27
+  end: 2027-10-01
+  location: Grand Rapids, Michigan, USA (DeVos Place Convention Center)
+  url: https://www.hfes.org/Events/ASPIRE-International-Annual-Meeting/ASPIRE-Home
+  status: confirmed
+sources:
+- https://www.hfes.org/Events/ASPIRE-International-Annual-Meeting/ASPIRE-Home
+- https://www.hfes.org/Events/ASPIRE-International-Annual-Meeting/Call-for-Submissions
+- https://www.hfes.org/Events/ASPIRE-International-Annual-Meeting/Presenter-Resources
+- https://www.hfes.org/Events/ASPIRE-International-Annual-Meeting/Program
+- https://www.hfes.org/Portals/0/Documents/2025ASPIRE/PresentationTypes.pdf
+- https://www.hfes.org/AMP_EDN/429/Apply-Now-for-the-ASPIRE-2026-Early-Career-Faculty-Academy-793.amp.html
+- https://www.hfes.org/Events/Future-Events
+- https://www.hfes.org/Events/Past-Events
+- https://www.hfes.org/Publications/Journal-and-Proceedings
+- https://api.crossref.org/journals/2169-5067
+- https://portal.core.edu.au/conf-ranks/?search=HFES&by=all&source=ICORE2026
+- https://github.com/ccfddl/ccf-deadlines/blob/main/.readme_assets/ccf_recommended_2026.pdf
+unverified:
+- ASPIRE 2027 call for submissions and deadlines are not announced yet
+- Decision letters for 2026 were announced only as the week of 13 April
+- Registration fee and acceptance rate
+last_verified: 2027-01-01

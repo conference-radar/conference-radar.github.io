@@ -1,0 +1,62 @@
+id: digra-japan
+name: DiGRA JAPAN
+full_name: Annual Conference of the Digital Games Research Association Japan
+name_local: 日本デジタルゲーム学会 年次大会
+type: conference
+tier: domestic
+areas: [general]
+region: japan
+language: japanese
+frequency: annual
+organizer: DiGRA JAPAN (Digital Games Research Association Japan)
+organizer_country: [japan]
+proceedings: J-STAGE
+archival: false
+typical:
+  deadline_months: [12, 1]
+  conference_months: [2]
+links:
+  website: https://digrajapan.org/
+notes:
+- Annual conference of the Japanese game studies society, held in February; separate from the international DiGRA conference
+- Covers game development, games and AI, game design, serious games, esports, psychology, history and industry
+- Most talks are in general sessions; a special session (特選セッション) takes papers that go through review
+- Also has interactive (demo), lightning talk and organized sessions
+- Papers of 2 to 6 pages, published open access on J-STAGE after the conference
+- At least one author must be a society member, except for lightning talks (2024 rules)
+- The society also runs a separate summer meeting
+editions:
+- year: 2024
+  start: 2024-02-23
+  end: 2024-02-25
+  location: Osaka Shoin Women's University, Higashiosaka, Japan
+  url: https://easychair.org/cfp/DIGRAJAPAN-14TH
+  deadlines:
+  - kind: submission
+    date: 2023-12-14
+    time: "23:59"
+    tz: JST
+    label: Reviewed special session papers
+  - kind: submission
+    date: 2024-01-14
+    label: General session applications
+  - kind: notification
+    date: 2024-01-23
+    label: General sessions
+  - kind: camera_ready
+    date: 2024-02-11
+    time: "23:59"
+    tz: JST
+- year: 2026
+  start: 2026-02-21
+  end: 2026-02-22
+  location: Kindai University, Higashiosaka, Japan
+  url: https://www.jstage.jst.go.jp/browse/digrajproc/-char/ja
+sources:
+- https://www.jstage.jst.go.jp/browse/digrajproc/-char/ja
+- https://www.jstage.jst.go.jp/article/digrajproc/16/0/16_221/_article/-char/ja/
+- https://easychair.org/cfp/DIGRAJAPAN-14TH
+- https://easychair.org/cfp/DIGRAJAPAN-13TH
+last_verified: 2027-01-01
+unverified:
+- The society site (digrajapan.org) could not be opened on 2027-01-01, so the 2026 deadlines and the dates of the 17th conference (2027) are missing; check the site for the 2027 call

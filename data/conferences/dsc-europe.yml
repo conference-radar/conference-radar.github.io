@@ -1,0 +1,82 @@
+id: dsc-europe
+name: DSC Europe
+full_name: Driving Simulation Conference Europe
+type: conference
+tier: minor
+areas: [systems, vision, general]
+region: europe
+language: english
+frequency: annual
+organizer: Driving Simulation Association, with Arts et Métiers Institute of Technology and Gustave Eiffel University
+organizer_country: [europe]
+proceedings: Driving Simulation Proceedings (Driving Simulation Association)
+archival: true
+indexing: [Scopus]
+fee: 690 EUR early, 990 EUR late; first authors 150 / 200 EUR; students 150 / 200 EUR, all plus VAT (2027)
+typical:
+  deadline_months: [12]
+  conference_months: [9]
+links:
+  website: https://dsc2027.org/
+notes:
+- Annual conference and exhibition on driving simulation and extended reality, for academia and the automotive industry
+- Covers motion cueing, motion sickness, human factors, virtual and augmented reality, and simulation for driver assistance and autonomous vehicles
+- Two-phase review, with an abstract by the end of December, then a full paper (up to 8 pages), short paper (up to 4 pages) or poster abstract (up to 2 pages) in April
+- Separate industrial track of product solution papers, published in a Product Solutions Book for attendees and not in the scientific proceedings
+- Proceedings are open on the association's website, indexed by Scopus since April 2021, with DOIs since 2025
+- 'Recent places: Strasbourg 2024, Stuttgart 2025, Antibes 2026, Versailles 2027'
+- Not listed in ICORE2026 and not on the CCF 2026 list
+editions:
+- year: 2026
+  start: 2026-09-16
+  end: 2026-09-18
+  location: Antibes, France
+  url: https://dsc2026.org/
+  deadlines:
+  - kind: abstract
+    date: 2025-12-31
+    label: Scientific papers and posters
+  - kind: submission
+    date: 2026-04-15
+    label: Full papers, poster abstracts and product solution papers
+  - kind: notification
+    date: 2026-06-01
+    label: Final acceptance
+  - kind: camera_ready
+    date: 2026-07-15
+- year: 2027
+  start: 2027-09-15
+  end: 2027-09-17
+  location: Versailles, France
+  url: https://dsc2027.org/
+  deadlines:
+  - kind: abstract
+    date: 2026-12-31
+    label: Scientific papers and posters
+  - kind: notification
+    date: 2027-02-15
+    label: Abstract acceptance
+  - kind: submission
+    date: 2027-04-15
+    label: Full papers, poster abstracts and product solution papers
+  - kind: notification
+    date: 2027-06-01
+    label: Final acceptance
+  - kind: camera_ready
+    date: 2027-07-15
+sources:
+- https://dsc2027.org/
+- https://dsc2027.org/call-for-papers/
+- https://dsc2027.org/registration/
+- https://dsc2027.org/review-process/
+- https://dsc2026.org/
+- https://dsc2026.org/call-for-papers/
+- https://dsc2026.org/review-process/
+- https://dsc2026.org/scopus-indexing/
+- https://proceedings.driving-simulation.org/
+- https://proceedings.driving-simulation.org/proceedings/
+- https://portal.core.edu.au/conf-ranks/?search=DSC&by=all&source=ICORE2026
+- https://github.com/ccfddl/ccf-deadlines (CCF 2026 list mirror)
+last_verified: 2027-01-01
+unverified:
+- The important dates give June 1 for the final acceptance, while the review process page says by June 15 (2026 and 2027)

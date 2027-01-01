@@ -1,0 +1,52 @@
+id: eai-ioecon
+name: EAI IoECon
+full_name: EAI International Conference on the Internet of Everything
+type: conference
+tier: minor
+areas: [networking, systems, security]
+region: europe
+language: english
+frequency: annual
+organizer: EAI (European Alliance for Innovation)
+organizer_country: [europe]
+proceedings: Springer LNICST
+archival: true
+indexing: [Web of Science, Compendex, Scopus, DBLP]
+acceptance_rate: "36% (2024, 10/28)"
+paused: The official site still shows the 2024 edition as the latest, no later edition announced (checked 2027-01-01)
+typical:
+  deadline_months: [6]
+  conference_months: [9]
+links:
+  website: https://ioecon.eai-conferences.org/2024/
+notes:
+- EAI conference on Internet of Everything systems, including networking, embedded devices, data and security
+- Proceedings in Springer LNICST; extended versions can go to EAI Endorsed Transactions on Internet of Things
+- "Editions so far: virtual 2022, Guimaraes 2023 and Guimaraes 2024 (online)"
+- Regular papers of 12 to 15 pages and short papers of 6 to 11 pages (2024)
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 3rd edition
+  start: 2024-09-26
+  end: 2024-09-27
+  location: Guimarães, Portugal (online)
+  url: https://ioecon.eai-conferences.org/2024/
+  deadlines:
+  - kind: submission
+    date: 2024-06-16
+    label: Main track, round two
+  - kind: notification
+    date: 2024-07-15
+  - kind: camera_ready
+    date: 2024-08-30
+sources:
+- https://ioecon.eai-conferences.org/2024/
+- https://ioecon.eai-conferences.org/2024/call-for-papers/index.html
+- https://eudl.eu/proceedings/IoECon/2024
+- https://doi.org/10.1007/978-3-031-84426-3
+- https://portal.core.edu.au/conf-ranks/?search=IoECon&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2024 page does not show the dates of the first submission round
+- Not found in a mirror of the CCF list (ccfddl); ccf.org.cn itself was not checked

@@ -1,0 +1,70 @@
+id: agri-food-robotics
+name: Agri-Food Robotics
+full_name: Workshop on Agricultural Robotics (Agri-Food Robotics Workshops)
+type: workshop
+tier: minor
+areas: [ai, vision, systems]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Wageningen University and Research, University of Lincoln and partners; held with IEEE ICRA or IROS
+organizer_country: [europe]
+proceedings: None (non-archival)
+archival: false
+typical:
+  deadline_months: [4, 9]
+  conference_months: [6, 10]
+links:
+  website: https://agrifoodroboticsworkshop.wordpress.com/
+notes:
+- Workshop series held with large robotics conferences (IROS 2015, ERF 2017, IROS 2017, IROS 2025, ICRA 2026)
+- Full-day workshop with keynotes, oral talks, posters and break-out discussions on robots for farming and food production
+- The 2026 call took 4-page papers with new results and 1-page summaries of papers accepted at ICRA 2026
+- The 2025 call stated that accepted abstracts are non-archival, posted on the workshop website or archived in the Wageningen library
+- Authors of selected 2025 papers were invited to extend them for a special issue of Computers and Electronics in Agriculture
+- Submission through OpenReview in 2026
+- Different from Agri-Robotics, the separate IFAC-sponsored conference that starts in Wageningen in 2027
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-10-20
+  end: 2025-10-20
+  location: Hangzhou, China (IROS 2025)
+  url: https://hahaheihei09.github.io/IROS_AgriRobotics/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-09-08
+    time: "23:59"
+    tz: PDT
+    label: Extended abstracts and paper summaries (extended from 2025-09-01)
+  - kind: notification
+    date: 2025-09-20
+  - kind: camera_ready
+    date: 2025-10-10
+- year: 2026
+  start: 2026-06-01
+  end: 2026-06-01
+  location: Vienna, Austria (ICRA 2026)
+  url: https://agrifoodroboticsworkshop.wordpress.com/icra2026/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-04-13
+    label: 4-page papers and 1-page summaries
+  - kind: notification
+    date: 2026-05-01
+  - kind: camera_ready
+    date: 2026-05-22
+sources:
+- https://agrifoodroboticsworkshop.wordpress.com/icra2026/
+- https://agrifoodroboticsworkshop.wordpress.com/call-for-contributions/
+- https://agrifoodroboticsworkshop.wordpress.com/organisers_icra2027/
+- https://hahaheihei09.github.io/IROS_AgriRobotics/
+- https://hahaheihei09.github.io/IROS_AgriRobotics/call-for-contributions
+- https://2026.ieee-icra.org/workshops-and-tutorials/
+- https://portal.core.edu.au/conf-ranks/?search=Agricultural&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The non-archival status is stated for 2025; the 2026 pages do not say how papers are published
+- No edition after ICRA 2026 announced yet (checked 2027-01-01)

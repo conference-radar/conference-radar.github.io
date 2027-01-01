@@ -1,0 +1,51 @@
+id: dca-mi
+name: DCA-MI
+full_name: Workshop on Data Curation and Augmentation in Medical Imaging
+type: workshop
+tier: minor
+areas: [vision, ai, data]
+region: worldwide
+language: english
+frequency: irregular
+organizer: University College London, Universidad de Zaragoza and Intuitive Surgical researchers; co-located with ECCV 2026
+organizer_country: [international]
+proceedings: CVF Open Access and IEEE Xplore (CVPR 2024 Workshops proceedings); not stated for the ECCV 2026 edition
+typical:
+  deadline_months: [7]
+  conference_months: [9]
+links:
+  website: https://dca-in-mi.github.io/
+notes:
+- Workshop on data collection, curation, synthetic data and augmentation for medical imaging AI
+- First edition with CVPR 2024 and second with ECCV 2026
+- Original work track with full papers up to 14 pages plus references in the ECCV LNCS format, extended abstracts, and dataset or benchmark papers
+- Double-blind review on OpenReview, one round without rebuttal
+- A second track accepts already published papers for poster presentation
+- The 2026 edition had a strong focus on surgical and endoscopic vision
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 2nd DCA-MI, with ECCV 2026
+  start: 2026-09-09
+  end: 2026-09-09
+  location: Malmö Arena, Malmö, Sweden (with ECCV 2026)
+  url: https://dca-in-mi.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-07-07
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-08-01
+  - kind: camera_ready
+    date: 2026-08-15
+sources:
+- https://dca-in-mi.github.io/
+- https://dca-in-mi.github.io/2024/
+- https://eccv.ecva.net/Conferences/2026/Workshops
+- https://openaccess.thecvf.com/CVPR2024_workshops/DCAMI
+- https://portal.core.edu.au/conf-ranks/?search=DCA-MI&by=all&source=ICORE2026
+unverified:
+- The 2026 site does not say whether accepted papers appear in the ECCV 2026 workshop proceedings
+- No third edition announced (checked 2027-01-01)
+last_verified: 2027-01-01

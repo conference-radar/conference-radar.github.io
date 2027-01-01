@@ -1,0 +1,55 @@
+id: chai-ki
+name: CHAI
+full_name: Workshop on Humanities-Centred Artificial Intelligence
+type: workshop
+tier: minor
+areas: [ai, data]
+region: europe
+language: english
+frequency: annual
+paused: "The 2026 edition (CHAI+AISSER) at KI 2026 in Bremen was cancelled according to the KI 2026 workshop list; no later edition announced (checked 2027-01-01)"
+organizer: University of Hamburg (Centre for the Study of Manuscript Cultures)
+organizer_country: [europe]
+proceedings: CEUR-WS
+archival: true
+typical:
+  deadline_months: [7]
+  conference_months: [9]
+links:
+  website: https://www.csmc.uni-hamburg.de/ki2025-chai
+notes:
+- Co-located with KI, the German Conference on Artificial Intelligence
+- About AI methods for humanities research, for example linking of data, analysis of written artefacts and OCR
+- "Proceedings in CEUR-WS every year from 2021 to 2025 (2025: Vol-4058)"
+- The 2025 edition was a joint workshop with FCR (Formal and Cognitive Reasoning); 7 of 9 submissions to the joint workshop were accepted
+- Accepts abstracts (1 to 3 pages), short papers (5 to 9 pages) and regular papers (10 to 15 pages)
+- Different from the workshop on Communication in Human-AI Interaction, which is also called CHAI
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 5th CHAI, joint with FCR 2025
+  start: 2025-09-16
+  end: 2025-09-16
+  location: Potsdam, Germany (with KI 2025)
+  url: https://www.csmc.uni-hamburg.de/ki2025-chai
+  deadlines:
+  - kind: submission
+    date: 2025-06-20
+    label: Early bird submission
+  - kind: notification
+    date: 2025-06-27
+    label: Early bird submission
+  - kind: submission
+    date: 2025-07-04
+  - kind: notification
+    date: 2025-07-25
+  - kind: camera_ready
+    date: 2025-09-12
+sources:
+- https://www.csmc.uni-hamburg.de/ki2025-chai
+- https://ceur-ws.org/Vol-4058/
+- https://ceur-ws.org/Vol-3814/
+- https://ceur-ws.org/
+- https://ki2026.gi.de/program/workshops-and-tutorials
+- https://portal.core.edu.au/conf-ranks/?search=CHAI&by=all&source=ICORE2026
+last_verified: 2027-01-01

@@ -1,0 +1,51 @@
+id: ifac-adchem
+name: ADCHEM
+full_name: IFAC Symposium on Advanced Control of Chemical Processes
+type: conference
+tier: minor
+areas: [systems]
+region: worldwide
+language: english
+frequency: irregular
+organizer: IFAC TC 6.1 Chemical Process Control
+organizer_country: [international]
+proceedings: IFAC-PapersOnLine (Elsevier ScienceDirect)
+archival: true
+fee: 1,060 CAD full, 610 CAD student (2024, early bird)
+typical:
+  deadline_months: [11, 12]
+  conference_months: [7]
+links:
+  website: https://www.adchem2024.org/
+notes:
+- IFAC symposium on control of chemical and biochemical processes, covering model-based control, process monitoring with data analytics, identification, scheduling and optimization
+- "Held every three years with about 250 attendees: Whistler 2015, Shenyang 2018, Venice 2021, Toronto 2024"
+- The 13th edition, ADCHEM 2027, is listed by IFAC TC 6.1 for Hong Kong, China, without dates
+- Regular papers are 6 pages; industrial extended abstracts are not published in the proceedings
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 12th edition
+  start: 2024-07-14
+  end: 2024-07-17
+  location: Toronto, Canada
+  url: https://www.adchem2024.org/
+  deadlines:
+  - kind: other
+    date: 2023-11-24
+    label: Invited session proposals
+  - kind: submission
+    date: 2023-12-02
+    label: Papers (extended from 2023-11-30)
+  - kind: camera_ready
+    date: 2024-03-31
+sources:
+- https://www.adchem2024.org/
+- https://www.adchem2024.org/papers
+- https://www.adchem2024.org/announcements
+- https://www.adchem2024.org/registration
+- https://tc.ifac-control.org/6/1/copy_of_past-events
+- https://portal.core.edu.au/conf-ranks/?search=ADCHEM&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- ADCHEM 2027 dates and deadlines could not be read (adchem2027.org asks for a password as of 2027-01-01)

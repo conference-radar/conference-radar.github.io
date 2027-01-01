@@ -1,0 +1,62 @@
+id: dtesi
+name: DTESI
+full_name: International Conference on Digital Technologies in Education, Science and Industry
+type: conference
+tier: minor
+areas: [general, ai, security, software]
+region: asia-pacific
+language: english
+frequency: annual
+organizer: International Information Technology University (IITU), Almaty
+organizer_country: [other]
+proceedings: CEUR-WS
+archival: true
+typical:
+  deadline_months: [9]
+  conference_months: [10, 11, 12]
+links:
+  website: https://dtesi.iitu.edu.kz/
+fee: 50 USD regular, 35 USD PhD students (2025)
+acceptance_rate: 45 of 60 papers (2024 volume)
+notes:
+- Organized and hosted by IITU in Almaty, Kazakhstan; the 2025 edition was the 10th
+- Made up of workshops on software and knowledge engineering, smart technologies and IoT, data science, AI, and cybersecurity and networks
+- Proceedings on CEUR-WS (Vol-3966 for 2024, Vol-4224 for the 2025 AI workshop)
+- Full papers of at least 10 pages in CEUR format, at most 5 co-authors
+- The call requires one author with "a DBLP index of 5 or more"
+- Hybrid format in 2025; the talk must be given in English by a co-author
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 9th edition
+  start: 2024-10-16
+  end: 2024-10-17
+  location: Almaty, Kazakhstan
+  url: https://ceur-ws.org/Vol-3966/
+- year: 2025
+  label: 10th edition
+  start: 2025-11-19
+  end: 2025-11-20
+  location: Almaty, Kazakhstan (hybrid)
+  url: https://dtesi.iitu.edu.kz/
+  deadlines:
+  - kind: submission
+    date: 2025-09-14
+  - kind: notification
+    date: 2025-11-03
+  - kind: other
+    date: 2025-11-14
+    label: Registration and payment
+sources:
+- https://dtesi.iitu.edu.kz/
+- https://dtesi.iitu.edu.kz/papers.php
+- https://dtesi.iitu.edu.kz/dtesi-program/the-workshop-on-artificial-intelligence.php
+- https://ceur-ws.org/Vol-4224/
+- https://ceur-ws.org/Vol-3966/
+- https://ceur-ws.org/Vol-3680/
+- https://portal.core.edu.au/conf-ranks/?search=DTESI&by=all&source=ICORE2026
+unverified:
+- CCF 2026 list not checked directly (ccf.org.cn could not be opened)
+- No 2026 edition found on the conference site as of 2027-01-01
+- CEUR-WS volumes of the other 2025 workshops not located
+last_verified: 2027-01-01

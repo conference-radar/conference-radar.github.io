@@ -1,0 +1,49 @@
+id: eswml
+name: ESwML
+full_name: International Workshop on Empowering Software Development through Machine Learning
+type: workshop
+tier: minor
+areas: [software, ai, systems]
+region: europe
+language: english
+frequency: irregular
+paused: Not in the EuroSys 2026, ASPLOS 2026, EuroSys 2027 or ASPLOS 2027 workshop lists (checked 2027-01-01)
+organizer: Workshop co-chairs (University of Basel, Lawrence Livermore National Laboratory) with EuroSys
+organizer_country: [usa, europe]
+proceedings: None (slides and short papers only on the workshop site, if the authors agree)
+archival: false
+typical:
+  deadline_months: [2]
+  conference_months: [3, 4]
+links:
+  website: https://eswml.github.io/
+notes:
+- Half-day workshop on machine learning for software development, program optimization and HPC
+- Co-located with EuroSys 2024 (1st) and with EuroSys/ASPLOS 2025 in Rotterdam (2nd)
+- Short papers of 1 to 4 double-column pages on recent or ongoing work (2025)
+- Non-archival, so the work can still be published later elsewhere
+- In-person only
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 2nd ESwML (with EuroSys/ASPLOS 2025)
+  start: 2025-03-31
+  end: 2025-03-31
+  location: Rotterdam, Netherlands
+  url: https://eswml.github.io/2025/2025.html
+  deadlines:
+  - kind: submission
+    date: 2025-02-07
+    tz: AoE
+  - kind: notification
+    date: 2025-02-21
+sources:
+- https://eswml.github.io/
+- https://eswml.github.io/2025/2025.html
+- https://eswml.github.io/2024/2024.html
+- https://2026.eurosys.org/workshops.html
+- https://2027.eurosys.org/workshops.html
+- https://www.asplos-conference.org/asplos2026/workshops-and-tutorials/
+- https://www.asplos-conference.org/asplos2027/workshops-and-tutorials/
+- https://portal.core.edu.au/conf-ranks/?search=ESwML&by=all&source=ICORE2026
+last_verified: 2027-01-01

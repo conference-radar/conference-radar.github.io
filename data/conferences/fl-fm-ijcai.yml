@@ -1,0 +1,66 @@
+id: fl-fm-ijcai
+name: FL@FM-IJCAI
+full_name: International Workshop on Federated Learning in the Age of Foundation Models (IJCAI)
+type: workshop
+tier: minor
+areas: [ai, security]
+region: worldwide
+language: english
+frequency: annual
+organizer: Workshop organizers (NTU, UTS, Guangdong University of Foreign Studies and Westlake University in 2026), co-located with IJCAI
+organizer_country: [singapore, australia, china]
+proceedings: Workshop website (list of accepted papers); selected papers extended as Springer LNAI chapters in 2024
+archival: false
+typical:
+  deadline_months: [5]
+  conference_months: [8]
+links:
+  website: https://federated-learning.org/fl@fm-ijcai-2026/
+notes:
+- IJCAI workshop on federated learning for training and adapting foundation models, including privacy, security and efficiency
+- Part of the federated-learning.org series that has met at IJCAI since 2019; the 2025 edition was named FedGenAI-IJCAI
+- The sister workshop at The Web Conference is listed separately as FL@FM-TheWebConf
+- Papers up to 7 pages plus 2 pages of references in the IJCAI template; single-blind review in 2026 (double-blind in 2025), submission via EasyChair
+- One author of each accepted paper must attend in person
+- In 2024 selected papers were invited for extension and a second review as Springer LNAI book chapters; the 2025 and 2026 pages do not mention this
+- 9 papers presented in 2026
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-08-18
+  end: 2025-08-18
+  location: Montreal, Canada (with IJCAI 2025; second session in Guangzhou, China on August 29)
+  url: https://federated-learning.org/FedGenAI-ijcai-2025/
+  deadlines:
+  - kind: submission
+    date: 2025-05-31
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2025-06-20
+    time: "23:59"
+    tz: AoE
+- year: 2026
+  start: 2026-08-16
+  end: 2026-08-16
+  location: Bremen, Germany (with IJCAI 2026)
+  url: https://federated-learning.org/fl@fm-ijcai-2026/
+  deadlines:
+  - kind: submission
+    date: 2026-05-07
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-06-01
+    time: "23:59"
+    tz: AoE
+sources:
+- https://federated-learning.org/fl@fm-ijcai-2026/
+- https://federated-learning.org/FedGenAI-ijcai-2025/
+- https://federated-learning.org/fl@fm-ijcai-2024/
+- https://federated-learning.org/
+- https://portal.core.edu.au/conf-ranks/?search=Federated+Learning&by=all&source=ICORE2026
+unverified:
+- No 2027 edition announced as of 2027-01-01
+- The 2026 page does not say whether papers are published in formal proceedings
+last_verified: 2027-01-01

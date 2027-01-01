@@ -1,0 +1,50 @@
+id: eai-tie
+name: EAI TIE
+full_name: "EAI International Conference on Technology, Innovation, Entrepreneurship and Education"
+type: conference
+tier: minor
+areas: [general]
+region: europe
+language: english
+frequency: irregular
+organizer: EAI (European Alliance for Innovation)
+organizer_country: [europe]
+proceedings: Springer LNICST
+archival: true
+paused: The official site still shows the 2025 edition as the latest, no later edition announced (checked 2027-01-01)
+typical:
+  deadline_months: [12]
+  conference_months: [3]
+links:
+  website: https://educateinnovate.eai-conferences.org/2025/
+notes:
+- EAI conference on technology for events, broadcast, games and education, with an innovation and start-up angle
+- Proceedings in Springer LNICST
+- The 2025 edition was co-located with EAI GameNets, with one registration for both
+- "Previous editions: Canterbury 2017, London 2018, Braga 2019, Cambridge 2023"
+- Regular papers of 12 to 15 pages and short papers of 6 to 11 pages (2025)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 5th edition
+  start: 2025-03-17
+  end: 2025-03-18
+  location: Cambridge, UK
+  url: https://educateinnovate.eai-conferences.org/2025/
+  deadlines:
+  - kind: submission
+    date: 2024-12-15
+    label: Late submission
+  - kind: camera_ready
+    date: 2025-02-28
+sources:
+- https://educateinnovate.eai-conferences.org/2025/
+- https://educateinnovate.eai-conferences.org/2025/submission/index.html
+- https://educateinnovate.eai-conferences.org/2023/
+- https://doi.org/10.1007/978-3-032-06982-5
+- https://portal.core.edu.au/conf-ranks/?search=Entrepreneurship&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2025 notification date is printed as 31 Jan 2024 on the official page, an apparent typo, so it is left out
+- The call page prints the camera-ready date as 31 Feb 2025; the home page says 28 Feb 2025
+- Not found in a mirror of the CCF list (ccfddl); ccf.org.cn itself was not checked

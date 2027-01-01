@@ -1,0 +1,58 @@
+id: eai-eleot
+name: EAI eLEOT
+full_name: "EAI International Conference on e-Learning, e-Education and Online Training"
+type: conference
+tier: minor
+areas: [general, ai]
+region: china
+language: english
+frequency: annual
+organizer: EAI (European Alliance for Innovation)
+organizer_country: [europe]
+proceedings: Springer LNICST
+archival: true
+paused: The official site still shows the 2025 edition as the latest, no later edition announced (checked 2027-01-01)
+typical:
+  deadline_months: [4]
+  conference_months: [6, 8]
+links:
+  website: https://eleot.eai-conferences.org/2025/
+notes:
+- EAI conference on e-learning, learning analytics and AI models for education
+- The 2025 site says proceedings are published by Springer, using the LNICST format; the 2023 volumes are in LNICST
+- Held in China every year since 2018 (Changsha 2024, Nantong 2025); the 2025 edition ran online
+- Main and late track; regular papers of 12 to 20 pages and short papers of 6 to 11 pages (2025)
+- Selected papers may be invited to the MONET and WINET journals
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 11th edition
+  start: 2025-06-27
+  end: 2025-06-29
+  location: Nantong, Jiangsu, China (online)
+  url: https://eleot.eai-conferences.org/2025/
+  deadlines:
+  - kind: submission
+    date: 2025-04-10
+    label: Main track
+  - kind: submission
+    date: 2025-04-30
+    label: Late track
+  - kind: notification
+    date: 2025-05-10
+    label: Main track
+  - kind: notification
+    date: 2025-05-15
+    label: Late track
+  - kind: camera_ready
+    date: 2025-06-15
+sources:
+- https://eleot.eai-conferences.org/2025/
+- https://eleot.eai-conferences.org/2025/call-for-papers/
+- https://eleot.eai-conferences.org/2025/registration/
+- https://doi.org/10.1007/978-3-031-51465-4
+- https://portal.core.edu.au/conf-ranks/?search=eLEOT&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- No Springer volume was found for the 2024 or 2025 edition (checked 2027-01-01); the latest confirmed volumes are for 2023
+- Not found in a mirror of the CCF list (ccfddl); ccf.org.cn itself was not checked

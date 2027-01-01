@@ -1,0 +1,56 @@
+id: discc
+name: DISCC
+full_name: Workshop on Data Integrity and Secure Cloud Computing
+type: workshop
+tier: minor
+areas: [systems, security]
+region: worldwide
+language: english
+frequency: irregular
+paused: Not in the HPCA 2027 accepted workshop list; no 2027 edition on the DISCC site (checked 2027-01-01)
+organizer: IBM Research with Southern Methodist University, Stanford University, University of Athens and Intel
+organizer_country: [usa]
+proceedings: None (2-page extended abstracts; the site mentions no proceedings)
+archival: false
+typical:
+  deadline_months: [1]
+  conference_months: [2, 3]
+links:
+  website: https://discc-workshop.org/
+notes:
+- Workshop on silent data errors in cloud hardware and on privacy-preserving computing such as homomorphic encryption
+- Held with HPCA in 2025 (3rd) and 2026 (4th), and with MICRO in 2023 (2nd); no 2024 edition
+- Submissions are manuscripts of up to 2 pages in the main conference format, via EasyChair
+- One day with invited talks, a tutorial, contributed talks and a panel (2026)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-03-02
+  end: 2025-03-02
+  location: Las Vegas, NV, USA (with HPCA 2025)
+  url: https://augustojv.github.io/discc-workshop-2025/
+  deadlines:
+  - kind: submission
+    date: 2025-01-31
+    label: Extended abstracts (extended from 2025-01-10)
+  - kind: notification
+    date: 2025-02-07
+- year: 2026
+  start: 2026-02-01
+  end: 2026-02-01
+  location: Sydney, Australia (with HPCA 2026)
+  url: https://discc-workshop.org/
+  deadlines:
+  - kind: submission
+    date: 2026-01-04
+    label: Extended abstracts
+  - kind: notification
+    date: 2026-01-16
+sources:
+- https://discc-workshop.org/
+- https://augustojv.github.io/discc-workshop-2025/
+- https://dtrilla.github.io/discc-workshop-2023/
+- https://conf.researchr.org/track/hpca-2026/hpca-2026-workshops-and-tutorials
+- https://conf.researchr.org/track/hpca-2027/hpca-2027-workshops-and-tutorials
+- https://portal.core.edu.au/conf-ranks/?search=DISCC&by=all&source=ICORE2026
+last_verified: 2027-01-01

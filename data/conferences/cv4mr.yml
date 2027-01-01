@@ -1,0 +1,48 @@
+id: cv4mr
+name: CV4MR
+full_name: Workshop on Computer Vision for Mixed Reality
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: north-america
+language: english
+frequency: irregular
+paused: "Not in the CVPR 2026 workshops list; official site still shows the 2025 edition (checked 2027-01-01)"
+organizer: Workshop organizers from Meta, NVIDIA and Google; held with CVPR
+organizer_country: [usa]
+proceedings: Workshop website only in 2025; CVF Open Access (CVPR Workshops) in 2024
+archival: false
+typical:
+  deadline_months: [3]
+  conference_months: [6]
+links:
+  website: https://cv4mr.github.io/
+notes:
+- Workshop on computer vision for mixed reality, such as real-time passthrough, view synthesis, depth estimation, scene understanding and on-device AI
+- Also held with CVPR 2023 and CVPR 2024, whose 2024 papers are in CVF Open Access
+- Held with CVPR 2025 in Nashville as a half-day event with invited talks and posters
+- Full papers up to 8 pages or extended abstracts up to 4 pages, excluding references; double-blind review through OpenReview without rebuttal
+- The 2025 organizers chose not to put papers in the CVPR workshop proceedings because of a short proceedings deadline
+- Best Workshop Paper Award
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-06-11
+  end: 2025-06-11
+  location: Nashville, TN, USA (with CVPR 2025)
+  url: https://cv4mr.github.io/
+  deadlines:
+  - kind: submission
+    date: 2025-03-28
+  - kind: notification
+    date: 2025-04-14
+  - kind: camera_ready
+    date: 2025-04-24
+sources:
+- https://cv4mr.github.io/
+- https://cvpr.thecvf.com/Conferences/2026/Workshops
+- https://cvpr.thecvf.com/Conferences/2024/workshop-list
+- https://cvpr.thecvf.com/virtual/2023/workshop/18473
+- https://openaccess.thecvf.com/CVPR2024_workshops/CV4MR
+- https://portal.core.edu.au/conf-ranks/?search=CV4MR&by=all&source=ICORE2026
+last_verified: 2027-01-01

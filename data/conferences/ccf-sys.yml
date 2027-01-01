@@ -1,0 +1,56 @@
+id: ccf-sys
+name: CCF SYS
+full_name: CCF System Conference
+name_local: CCF中国计算机系统大会
+type: conference
+tier: domestic
+areas: [systems, ai, software]
+region: china
+language: chinese
+frequency: biennial
+organizer: CCF (China Computer Federation) Technical Committee on Computer Architecture, with a local host university
+organizer_country: [china]
+proceedings: None (participants only); 1-page poster papers in an informal volume that is not formally published
+archival: false
+fee: 2500 CNY CCF member, 3300 CNY regular, 1500 CNY CCF student member, 2500 CNY student (2025, early bird)
+typical:
+  deadline_months: [8]
+  conference_months: [8, 9]
+links:
+  website: https://conf.ccf.org.cn/sys2025
+notes:
+- National conference on computer systems, architecture and chips; held in odd years, in 2021 (online), 2023 (Nanchang) and 2025 (Beijing)
+- The 2025 edition included ACA, the national annual conference on computer architecture
+- "2025 call: paper posters (a 1-page idea in ACM sigplan format plus the poster) and project posters on open-source projects or prototypes"
+- A separate forum presents papers already published at top venues such as ISCA, MICRO, ASPLOS, HPCA and ISSCC
+- The 2023 edition also hosted APPT, whose full papers appear in Springer LNCS
+- About 1,300 people registered in 2025; most of the program is invited talks, topical forums and student contests
+editions:
+- year: 2025
+  label: 3rd edition
+  start: 2025-09-19
+  end: 2025-09-21
+  location: Beijing, China
+  url: https://conf.ccf.org.cn/sys2025
+  deadlines:
+  - kind: submission
+    date: 2025-08-08
+    label: Paper and project posters (extended from 2025-08-04)
+  - kind: submission
+    date: 2025-08-31
+    label: Talks on published top-venue papers
+  - kind: notification
+    date: 2025-08-14
+    label: Posters (extended from 2025-08-13)
+  - kind: camera_ready
+    date: 2025-09-10
+    label: Posters
+sources:
+- https://conf.ccf.org.cn/sys2025
+- https://conf.ccf.org.cn/web/api/meetingInfo.action?meetingId=m1366718453964214272174589267182
+- https://conf.ccf.org.cn/web/api/newsAll.action?channelId=d25dc419579c40c1bd523797148317f2
+- https://conf.ccf.org.cn/CCFSys2023
+- https://conf.ccf.org.cn/CCFSys2021
+unverified:
+- 2027 dates and location
+last_verified: 2027-01-01

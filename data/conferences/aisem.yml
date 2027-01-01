@@ -1,0 +1,76 @@
+id: aisem
+name: AISEM
+full_name: AISEM Annual Conference on Sensors and Microsystems
+name_local: Conferenza Nazionale Sensori e Microsistemi
+type: conference
+tier: minor
+areas: [general, systems]
+region: europe
+language: english
+frequency: annual
+organizer: AISEM (Associazione Italiana Sensori e Microsistemi, Italian Association of Sensors and Microsystems)
+organizer_country: [europe]
+proceedings: Springer LNEE (extended papers, published after the conference)
+archival: true
+indexing: [Scopus, Web of Science]
+fee: 400 EUR regular, 250 EUR student (2027, early, by January 15)
+typical:
+  deadline_months: [11, 12]
+  conference_months: [2]
+links:
+  website: http://www.aisem.eu/
+notes:
+- National conference of the Italian sensors and microsystems community, run by AISEM since 1996; held in various Italian cities
+- Topics include MEMS and microfabrication, physical, chemical and biological sensors, wearable and flexible devices, sensor electronics and systems, and AI and machine learning for sensors
+- Two-page abstracts in English decide acceptance; they appear in an online book of abstracts
+- Authors of accepted abstracts are invited to write an extended paper (at least 7 pages in 2026) for a dedicated volume of Springer Lecture Notes in Electrical Engineering
+- A short AISEM school for PhD students and young researchers is held the day before the sessions
+- Annual again since 2024; 2022 was online and 2023 was cancelled in favor of Eurosensors in Lecce
+- Steering committee from Italian universities and research centers; broad sensor science (physics, chemistry, materials) rather than computer science
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-02-10
+  end: 2026-02-13
+  location: Catania, Italy
+  url: https://www.aisem2026.org/
+  deadlines:
+  - kind: submission
+    date: 2025-12-10
+    label: Two-page abstracts (extended from 2025-11-14)
+  - kind: notification
+    date: 2025-12-15
+  - kind: camera_ready
+    date: 2026-04-30
+    label: Extended papers for the Springer volume, after the conference
+- year: 2027
+  start: 2027-02-09
+  end: 2027-02-11
+  location: Milan, Italy (University of Milano-Bicocca)
+  url: https://www.mbtechnoservices.com/aisem27/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-12-20
+    label: Two-page abstracts (extended from 2026-12-13)
+  - kind: notification
+    date: 2027-01-07
+    label: Notification (moved from 2026-12-22)
+  - kind: other
+    date: 2027-01-15
+    label: Early registration (extended from 2027-01-07)
+sources:
+- http://www.aisem.eu/
+- http://www.aisem.eu/aisem-2027/
+- http://www.aisem.eu/history/
+- http://www.aisem.eu/conference-proceedings/
+- https://www.mbtechnoservices.com/aisem27/index.php?page=DatesDeadlines.html
+- https://www.mbtechnoservices.com/aisem27/index.php?page=Submissions.html
+- https://www.mbtechnoservices.com/aisem27/index.php?page=Registration.html
+- https://www.aisem2026.org/important-dates
+- https://www.aisem2026.org/extended-papers
+- https://portal.core.edu.au/conf-ranks/?search=AISEM&by=all&source=ICORE2026
+unverified:
+- Deadline for the 2027 extended papers not announced yet
+- Indexing as stated by the organizers, not checked in the databases
+last_verified: 2027-01-01

@@ -1,0 +1,69 @@
+id: dso
+name: DSO
+full_name: Data Science Meets Optimisation Workshop
+type: workshop
+tier: minor
+areas: [ai, data]
+region: worldwide
+language: english
+frequency: annual
+organizer: EURO Working Group on Data Science Meets Optimisation (DSO), with IJCAI or ECML-PKDD
+organizer_country: [europe]
+proceedings: None (selected papers of past editions invited to a journal special issue)
+archival: false
+typical:
+  deadline_months: [5, 6]
+  conference_months: [8, 9]
+links:
+  website: https://www.euro-online.org/websites/dso/
+notes:
+- Workshop on combining machine learning and data science with combinatorial optimization; 2026 was the 8th edition
+- Runs under the DSO working group of EURO (Association of European Operational Research Societies)
+- Usually co-located with IJCAI (2018 to 2022, 2024, 2026); the 2025 edition was with ECML-PKDD and there was no 2023 edition
+- No workshop proceedings are mentioned; the 2024 edition had a collection in Annals of Mathematics and Artificial Intelligence
+- Long papers up to 7 pages, short papers up to 4 pages and 2-page abstracts of published work (2026, IJCAI format), single-blind review
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 7th edition, with ECML-PKDD 2025
+  start: 2025-09-19
+  end: 2025-09-19
+  location: Porto, Portugal
+  url: https://sites.google.com/view/dso-workshopecml-pkdd-2025
+  deadlines:
+  - kind: submission
+    date: 2025-06-28
+    time: "23:59"
+    tz: AoE
+    label: Papers (extended from 2025-06-14)
+  - kind: notification
+    date: 2025-07-14
+- year: 2026
+  label: 8th edition, with IJCAI-ECAI 2026
+  start: 2026-08-16
+  end: 2026-08-16
+  location: Bremen, Germany
+  url: https://sites.google.com/view/dso-workshopijcai-2026/home
+  deadlines:
+  - kind: submission
+    date: 2026-05-30
+    time: "23:59"
+    tz: AoE
+    label: Papers (extended from 2026-05-24)
+  - kind: notification
+    date: 2026-06-06
+    label: Moved from 2026-06-01
+sources:
+- https://sites.google.com/view/dso-workshopijcai-2026/home
+- https://sites.google.com/view/dso-workshopijcai-2026/program
+- https://sites.google.com/view/dso-workshopecml-pkdd-2025
+- https://sites.google.com/view/ijcai-2024-dso-workshop
+- https://sites.google.com/view/ijcai-2024-dso-workshop/special-issue
+- https://2026.ijcai.org/
+- https://ecmlpkdd.org/2025/
+- https://portal.core.edu.au/conf-ranks/?search=DSO&by=all&source=ICORE2026
+unverified:
+- CCF 2026 list not checked directly (ccf.org.cn could not be opened)
+- The 2026 page does not say whether papers are published or invited to a special issue
+- Next edition not announced
+last_verified: 2027-01-01

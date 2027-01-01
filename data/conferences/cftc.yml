@@ -1,0 +1,66 @@
+id: cftc
+name: CCF CFTC
+full_name: China Fault Tolerant Computing Conference
+name_local: 全国容错计算学术会议
+type: conference
+tier: domestic
+areas: [systems, security, software]
+region: china
+language: mixed
+frequency: biennial
+organizer: CCF (China Computer Federation), Technical Committee on Fault-Tolerant Computing, with local host universities
+organizer_country: [china]
+proceedings: Electronic conference proceedings for exchange at the meeting (no copyright transfer); accepted papers can be recommended to partner journals
+archival: false
+typical:
+  deadline_months: [6]
+  conference_months: [7]
+links:
+  website: https://conf.ccf.org.cn/cftc2025
+notes:
+- National conference on testing, fault tolerance, dependability and hardware security, held by the China Computer Federation (CCF) in 2023 (20th, Changzhou) and 2025 (21st, Hangzhou)
+- Papers in Chinese or English with no page limit (2023 call); all submissions are peer reviewed and accepted papers need an oral talk
+- In 2023, good papers could be recommended to IEEE TCAS-II, Microelectronics Journal and Chinese journals
+- The 2025 edition marked 40 years of the technical committee and expected more than 800 participants
+- The same committee also co-organizes the CCF Chip Conference (3rd edition in July 2026)
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2023
+  label: 20th edition
+  start: 2023-07-28
+  end: 2023-07-30
+  location: Changzhou, China
+  url: https://conf.ccf.org.cn/cftc2023
+  deadlines:
+  - kind: submission
+    date: 2023-06-01
+    label: Papers (second call)
+  - kind: notification
+    date: 2023-07-01
+  - kind: camera_ready
+    date: 2023-07-05
+- year: 2025
+  label: 21st edition
+  start: 2025-07-18
+  end: 2025-07-20
+  location: Hangzhou, China
+  url: https://conf.ccf.org.cn/cftc2025
+  deadlines:
+  - kind: submission
+    date: 2025-07-12
+    label: One-page undergraduate papers (Spark Innovation Program)
+  - kind: notification
+    date: 2025-07-13
+    label: Undergraduate papers
+sources:
+- https://conf.ccf.org.cn/cftc2025
+- https://conf.ccf.org.cn/web/api/newsAll.action?channelId=8a9e362c97c445f6019802f757b50561
+- https://conf.ccf.org.cn/cftc2023
+- https://conf.ccf.org.cn/ccfchip2026
+- https://portal.core.edu.au/conf-ranks/?search=CFTC&by=all&source=ICORE2026
+- https://github.com/ccfddl/ccf-deadlines/blob/main/.readme_assets/ccf_recommended_2026.pdf
+last_verified: 2027-01-01
+unverified:
+- The regular 2025 call for papers was not found, only the undergraduate call; the regular paper publication terms are from the 2023 call (the 2025 site links its own paper collection)
+- Biennial rhythm inferred from the 2023 and 2025 editions
+- CFTC 2027 not found as of 2027-01-01

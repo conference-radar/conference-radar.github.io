@@ -1,0 +1,69 @@
+id: ieee-ids
+name: IEEE IDS
+full_name: IEEE International Conference on Intelligent Data and Security
+type: conference
+tier: minor
+areas: [security, data, ai]
+region: north-america
+language: english
+frequency: annual
+organizer: cloud-conf.net group; the site carries IEEE and IEEE Computer Society logos
+organizer_country: [usa, china]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  deadline_months: [2]
+  conference_months: [5]
+links:
+  website: https://www.cloud-conf.net/datasec/2027/ids/index.html
+notes:
+  - Held jointly with IEEE BigDataSecurity, IEEE HPSC and IEEE SmartCloud; one registration covers all co-located events
+  - Mostly held in New York (2021 and 2023 to 2026); Jinan, China in 2022 and Shanghai in 2027
+  - Regular papers 6 pages plus up to 6 extra pages at 150 USD each, short papers 3 (+2), posters 1 (+2)
+  - Has its own IEEE proceedings volume (2024 to 2026); camera-ready papers go through the IEEE CPS Author's Kit
+  - Mainly on-site in 2027, with arrangements for virtual presentations
+editions:
+  - year: 2026
+    label: 12th IEEE IDS
+    start: 2026-05-08
+    end: 2026-05-10
+    location: Fordham University, New York, NY, USA (hybrid)
+    url: https://www.cloud-conf.net/datasec/2026/ids/index.html
+    deadlines:
+      - kind: camera_ready
+        date: 2026-04-15
+  - year: 2027
+    label: 13th IEEE IDS
+    start: 2027-05-28
+    end: 2027-05-30
+    location: Shanghai, China
+    url: https://www.cloud-conf.net/datasec/2027/ids/index.html
+    status: confirmed
+    deadlines:
+      - kind: submission
+        date: 2027-02-01
+      - kind: notification
+        date: 2027-03-01
+      - kind: camera_ready
+        date: 2027-04-15
+      - kind: other
+        date: 2027-04-15
+        label: Registration
+sources:
+  - https://www.cloud-conf.net/datasec/2027/ids/index.html
+  - https://www.cloud-conf.net/datasec/2027/ids/cfp.html
+  - https://www.cloud-conf.net/datasec/2027/ids/submission.html
+  - https://www.cloud-conf.net/datasec/2027/ids/visa.html
+  - https://www.cloud-conf.net/datasec/2027/ids/colocatedevent.html
+  - https://www.cloud-conf.net/datasec/2027/ids/previousconference.html
+  - https://www.cloud-conf.net/datasec/2027/ids/committee.html
+  - https://www.cloud-conf.net/datasec/2026/ids/index.html
+  - https://www.cloud-conf.net/datasec/2026/ids/program.html
+  - https://www.cloud-conf.net/datasec/2026/ids/visa.html
+  - https://www.cloud-conf.net/datasec/2026/ids/registration.html
+  - https://doi.org/10.1109/ids69480.2026.00004
+last_verified: 2027-01-01
+unverified:
+  - Submission and notification deadlines of the 2026 edition (not shown on its site)
+  - The 2027 pages do not name the publisher yet; the 2024 to 2026 editions have IEEE proceedings (checked through DOI records)
+  - The 2027 submission link and venue were still to be announced as of 2027-01-01

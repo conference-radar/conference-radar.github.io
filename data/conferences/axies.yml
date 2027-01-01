@@ -1,0 +1,72 @@
+id: axies
+name: AXIES Annual Conference
+full_name: AXIES Annual Conference (Academic eXchange for Information Environment and Strategy)
+name_local: 大学ICT推進協議会 年次大会
+type: conference
+tier: domestic
+areas: [general, systems, networking, security]
+region: japan
+language: japanese
+frequency: annual
+organizer: AXIES (Academic eXchange for Information Environment and Strategy)
+organizer_country: [japan]
+proceedings: J-STAGE (AXIES annual conference proceedings, ISSN 2434-9305)
+archival: false
+fee: 4,000 JPY members, 7,000 JPY non-members (2026, early period)
+typical:
+  deadline_months: [9]
+  conference_months: [12]
+links:
+  website: https://axies.jp/conf/axies2026/
+notes:
+- Annual conference of the association of Japanese universities for campus ICT; oral and poster papers plus organized sessions and a large exhibition
+- Topics include campus networks, authentication, information security, cloud, research data management, learning analytics and e-learning
+- Papers appear on J-STAGE about half a year after the conference (2025 proceedings released on 2026-06-01)
+- The 2026 edition had 180 presentations (134 oral, 46 poster) and 2,413 registrants
+- Papers of 2 to 8 pages in Japanese or English; papers that fit the association's purpose are basically accepted
+- Supported by MEXT, IPSJ and the National Institute of Informatics (2026)
+- Held in a different Japanese city each year (Nagoya 2023, Nara 2024, Sapporo 2025, Hiroshima 2026)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-12-01
+  end: 2025-12-03
+  location: Sapporo, Japan (Sapporo Convention Center)
+  url: https://axies.jp/conf/axies2025/
+  deadlines:
+  - kind: abstract
+    date: 2025-09-19
+    label: Presentation application (extended)
+  - kind: submission
+    date: 2025-09-26
+    label: Papers
+- year: 2026
+  start: 2026-12-09
+  end: 2026-12-11
+  location: Hiroshima, Japan (International Conference Center Hiroshima)
+  url: https://axies.secretari.jp/conf2026/
+  deadlines:
+  - kind: other
+    date: 2026-08-07
+    time: "12:00"
+    tz: JST
+    label: Organized session proposals
+  - kind: abstract
+    date: 2026-09-18
+    label: Presentation application
+  - kind: submission
+    date: 2026-09-30
+    label: Papers
+sources:
+- https://axies.jp/conf/axies2026/
+- https://axies.secretari.jp/conf2026/
+- https://axies.secretari.jp/conf2026/about
+- https://axies.secretari.jp/conf2026/registration
+- https://axies.secretari.jp/conf2026/registration/presentation
+- https://axies.secretari.jp/conf2026/registration/presentation/guideline
+- https://axies.jp/conf/axies2025/
+- https://axies.jp/report/publications/papers/
+- https://portal.core.edu.au/conf-ranks/?search=AXIES&by=all&source=ICORE2026
+unverified:
+- The 2027 edition is not announced yet
+last_verified: 2027-01-01

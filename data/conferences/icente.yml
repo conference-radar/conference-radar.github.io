@@ -1,0 +1,60 @@
+id: icente
+name: ICENTE
+full_name: International Conference on Engineering Technologies
+type: conference
+tier: minor
+areas: [general, ai, security, communications]
+region: online
+language: english
+frequency: annual
+organizer: Selcuk University, Faculty of Technology (Konya)
+organizer_country: [other]
+proceedings: Selcuk University Press (proceedings book with ISBN and DOI)
+archival: true
+acceptance_rate: 91% (2026, 139/153)
+fee: Free for foreign attendees; 2,000 TRY early, 3,000 TRY late for domestic authors (2026, virtual)
+typical:
+  deadline_months: [11]
+  conference_months: [11]
+links:
+  website: https://icente.selcuk.edu.tr/
+notes:
+  - Broad engineering conference of Selcuk University in Konya, Turkey (10th edition in 2026); the 2026 edition was fully online
+  - Computer engineering topics include AI, data processing and security, distributed systems and network security;
+    electrical engineering topics include communication systems and control
+  - Abstract or full-text submission through Microsoft CMT, double-blind review
+  - Open access proceedings book (CC BY-NC) from Selcuk University Press; selected papers can go to partner journals after
+    further review
+  - Very late deadlines, with the abstract deadline less than two weeks before the event in 2026
+  - 139 papers by authors from 16 countries were accepted in 2026
+  - Not listed in ICORE2026
+editions:
+  - year: 2026
+    label: 10th edition
+    start: 2026-11-27
+    end: 2026-11-29
+    location: Online (Konya, Turkey)
+    url: https://icente.selcuk.edu.tr/
+    status: confirmed
+    deadlines:
+      - kind: other
+        date: 2026-11-09
+        label: Early registration (extended from 2026-11-01)
+      - kind: abstract
+        date: 2026-11-16
+      - kind: other
+        date: 2026-11-19
+        label: Late registration
+      - kind: camera_ready
+        date: 2026-11-30
+        label: Final full text (after the conference)
+sources:
+  - https://icente.selcuk.edu.tr/
+  - https://icente.selcuk.edu.tr/cfp.html
+  - https://icente.selcuk.edu.tr/registration.html
+  - https://icente.selcuk.edu.tr/docs/ICENTE26_Proceedings_Book_v24.pdf
+  - https://portal.core.edu.au/conf-ranks/?search=ICENTE&by=all&source=ICORE2026
+unverified:
+  - Format and place of the editions before 2026
+  - Next edition not announced yet
+last_verified: 2027-01-01

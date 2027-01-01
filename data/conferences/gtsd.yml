@@ -1,0 +1,61 @@
+id: gtsd
+name: GTSD
+full_name: International Conference on Green Technology and Sustainable Development
+type: conference
+tier: minor
+areas: [general, ai]
+region: southeast-asia
+language: english
+frequency: biennial
+organizer: Ho Chi Minh City University of Technology and Engineering (HCM-UTE) with partner universities
+organizer_country: [vietnam]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  deadline_months: [4]
+  conference_months: [7]
+links:
+  website: https://qcu.edu.ph/qcu-co-organizes-the-8th-international-conference-on-green-technology-and-sustainable-development-gtsd-2026/
+notes:
+  - Broad engineering conference; tracks include AI and machine learning, renewable energy and smart grid, robotics and IoT, and smart manufacturing
+  - Partly outside computing, with tracks on agriculture, water, circular economy and green building
+  - The 2024 and 2026 editions were both held in Ho Chi Minh City in late July and published by IEEE
+  - The 2026 call also offered a Springer proceedings volume and a VNU-HCM Press volume, depending on scope and review
+  - 2026 edition announced in hybrid format
+  - Quezon City University (Philippines) was among the 2026 co-organizers
+  - Not listed in ICORE2026 or the CCF list
+editions:
+  - year: 2024
+    label: 7th edition
+    start: 2024-07-25
+    end: 2024-07-26
+    location: Ho Chi Minh City, Vietnam
+    status: confirmed
+  - year: 2026
+    label: 8th edition
+    start: 2026-07-30
+    end: 2026-07-31
+    location: Ho Chi Minh City, Vietnam (hybrid)
+    url: https://qcu.edu.ph/qcu-co-organizes-the-8th-international-conference-on-green-technology-and-sustainable-development-gtsd-2026/
+    status: confirmed
+    deadlines:
+      - kind: abstract
+        date: 2026-03-07
+      - kind: submission
+        date: 2026-04-30
+        label: Full papers
+      - kind: notification
+        date: 2026-06-10
+      - kind: camera_ready
+        date: 2026-06-15
+sources:
+  - https://qcu.edu.ph/qcu-co-organizes-the-8th-international-conference-on-green-technology-and-sustainable-development-gtsd-2026/
+  - https://api.crossref.org/works/10.1109/gtsd70918.2026.11722429
+  - https://api.crossref.org/works/10.1109/gtsd62346.2024.10674880
+  - https://cmt3.research.microsoft.com/GTSD2026
+  - https://portal.core.edu.au/conf-ranks/?search=GTSD&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+  - The 2026 conference website (gtsd2026.hcmute.edu.vn) was offline on 2027-01-01; the 2026 deadlines come from a co-organizer's announcement of 2026-03-16 and may have been extended later
+  - The main organizer is inferred from the conference website address at HCM-UTE, because no open page names it
+  - Next edition (expected 2028) not announced

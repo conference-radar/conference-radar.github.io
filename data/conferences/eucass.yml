@@ -1,0 +1,73 @@
+id: eucass
+name: EUCASS
+full_name: European Conference for AeroSpace Sciences
+type: conference
+tier: minor
+areas: [general]
+region: europe
+language: english
+frequency: biennial
+organizer: EUCASS association (international non-profit association under Belgian law)
+organizer_country: [europe]
+proceedings: EUCASS website (open access, DOI per paper, not peer reviewed)
+archival: false
+typical:
+  deadline_months: [1, 2]
+  conference_months: [6, 7]
+links:
+  website: https://www.eucass.eu/
+notes:
+- European conference on aeronautics and space, launched in 2004 and modelled on the AIAA SciTech Forum
+- Topics include aerospace modelling and simulation, aerodynamics and flight physics, and lighter-than-air craft, with AI and high-performance computing among the methods
+- Selection is by a one-page abstract; at most 2 papers per author; oral or poster
+- The organizers state that the proceedings papers are not peer reviewed and not a formal publication, so the same paper can be sent to a journal
+- All papers since 2005 are open access on the EUCASS site, and papers since 2017 have a DOI
+- "Recent hosts: Madrid (2019), Lille (2022), Lausanne (2023), Rome (2025), Glasgow (2027)"
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: 12th edition
+  start: 2027-06-28
+  end: 2027-07-02
+  location: Glasgow, Scotland, UK
+  url: https://eucass2027.eu/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-15
+    label: One-page abstracts
+  - kind: notification
+    date: 2027-03-18
+  - kind: camera_ready
+    date: 2027-06-20
+    label: Proceedings papers
+- year: 2025
+  label: 11th edition
+  start: 2025-06-30
+  end: 2025-07-04
+  location: Rome, Italy
+  url: https://www.eucass.eu/2025/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-02-15
+    label: Abstracts (extended from 2025-01-15)
+  - kind: notification
+    date: 2025-03-18
+  - kind: camera_ready
+    date: 2025-06-25
+    label: Proceedings papers
+sources:
+- https://www.eucass.eu/
+- https://www.eucass.eu/about-eucass/overview
+- https://www.eucass.eu/conferences-and-publications/conference-papers
+- https://eucass2027.eu/
+- https://eucass2027.eu/eucass-keydates/
+- https://eucass2027.eu/submission-guidelines/
+- https://eucass2027.eu/eucass-topics/
+- https://www.eucass.eu/2025/
+- https://www.eucass.eu/2025/keydates/
+- https://portal.core.edu.au/conf-ranks/?search=EUCASS&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Time zone of the abstract deadline not stated

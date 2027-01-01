@@ -1,0 +1,64 @@
+id: ccf-cbc
+name: CCF CBC
+full_name: CCF Bioinformatics Conference
+name_local: 中国计算机学会生物信息学会议
+type: conference
+tier: domestic
+areas: [data, ai]
+region: china
+language: mixed
+frequency: annual
+organizer: CCF (China Computer Federation), Technical Committee on Bioinformatics, with local hosts
+organizer_country: [china]
+proceedings: None (abstracts and already published highlight papers in 2026; in 2025 good full papers were recommended to journals)
+archival: false
+fee: 2100 to 2400 CNY for CCF members, 1360 to 1560 CNY for CCF student members, 2625 to 2875 CNY for non-members, 1700 to 1825 CNY for non-member students (2026)
+typical:
+  deadline_months: [7]
+  conference_months: [8]
+links:
+  website: https://conf.ccf.org.cn/CBC2026
+notes:
+- National bioinformatics conference of the China Computer Federation (CCF); 2026 was the 11th edition
+- The 2026 call asked for highlight papers (published in a journal within the past year) and abstracts of recent unreported work, in Chinese or English
+- The 2025 call asked for highlight papers and full papers with blind review; good papers were recommended to journals such as JCST, Frontiers of Computer Science and Chinese Journal of Computers
+- Topics include omics data analysis, protein structure, drug design, precision medicine and large models for biology
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2025
+  label: 10th edition
+  start: 2025-08-08
+  end: 2025-08-10
+  location: Haikou, China
+  url: https://conf.ccf.org.cn/CBC2025
+  deadlines:
+  - kind: submission
+    date: 2025-07-01
+    label: Full papers and highlight papers
+  - kind: notification
+    date: 2025-07-14
+    label: Papers (moved from 2025-07-10)
+- year: 2026
+  label: 11th edition
+  start: 2026-08-10
+  end: 2026-08-12
+  location: Liyang, China
+  url: https://conf.ccf.org.cn/CBC2026
+  deadlines:
+  - kind: submission
+    date: 2026-07-01
+    label: Highlight papers and abstracts
+  - kind: notification
+    date: 2026-07-10
+sources:
+- https://conf.ccf.org.cn/CBC2026
+- https://www.ccf.org.cn/Chapters/TC/TC_Listing/TCBI/hyxw/2026-06-15/903668.shtml
+- https://conf.ccf.org.cn/cmsFileManager/column/6f7839d6ca154970ac3b5d349dcec750.pdf
+- https://conf.ccf.org.cn/CBC2025
+- https://conf.ccf.org.cn/web/api/newsAll.action?channelId=7e30cbbeb3654fc0b8a14b28ab02a909
+- https://portal.core.edu.au/conf-ranks/?search=CBC&by=all&source=ICORE2026
+- https://github.com/ccfddl/ccf-deadlines/blob/main/.readme_assets/ccf_recommended_2026.pdf
+last_verified: 2027-01-01
+unverified:
+- The 2026 call does not mention proceedings or journal recommendation
+- CBC 2027 not found as of 2027-01-01

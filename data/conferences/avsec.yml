@@ -1,0 +1,55 @@
+id: avsec
+name: AVSEC
+full_name: COG-MHEAR Audio-Visual Speech Enhancement Challenge Workshop
+type: workshop
+tier: minor
+areas: [nlp, ai, vision]
+region: worldwide
+language: english
+frequency: irregular
+organizer: COG-MHEAR project (general chair Amir Hussain)
+organizer_country: [europe]
+proceedings: ISCA Archive
+archival: true
+fee: 40 EUR regular, 25 EUR student (2025)
+typical:
+  deadline_months: [7]
+  conference_months: [8, 9]
+links:
+  website: https://challenge.cogmhear.org/
+notes:
+- Workshop of a challenge on audio-visual speech enhancement and separation, aimed at hearing aids; systems are ranked by listening tests with human participants
+- Papers from outside the challenge are also welcome
+- Peer-reviewed 2-page extended abstracts or 4 to 6 page full papers in the Interspeech template (2025)
+- Earlier rounds were held with SLT 2022, ASRU 2023 and Interspeech 2024 (Kos, Greece)
+- Proceedings in the ISCA Archive with DOIs (2024 and 2025 volumes)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 4th edition (AVSEC-4), satellite of Interspeech 2025
+  start: 2025-08-16
+  end: 2025-08-16
+  location: Rotterdam, Netherlands
+  url: https://www.isca-archive.org/avsec_2025/index.html
+  deadlines:
+  - kind: other
+    date: 2025-07-07
+    label: Challenge submissions and system description (extended)
+  - kind: submission
+    date: 2025-07-11
+    label: Workshop papers (extended)
+  - kind: notification
+    date: 2025-07-14
+    label: Early acceptance notification
+  - kind: camera_ready
+    date: 2025-08-01
+sources:
+- https://www.isca-archive.org/avsec_2025/index.html
+- https://www.isca-archive.org/avsec_2024/index.html
+- https://auditory.org/postings/2025/395.html
+- https://interspeech2027.org/general-info/related-events/
+- https://portal.core.edu.au/conf-ranks/?search=AVSEC&by=all&source=ICORE2026
+unverified:
+- The 2025 deadlines are from the organizers' call on the AUDITORY mailing list; the challenge website could not be opened on 2027-01-01
+- No 5th edition found in the ISCA Archive or among the Interspeech 2027 related events (checked 2027-01-01)
+last_verified: 2027-01-01

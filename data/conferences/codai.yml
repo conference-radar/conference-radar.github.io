@@ -1,0 +1,75 @@
+id: codai
+name: CODAI
+full_name: Workshop on Compilers, Deployment, and Tooling for AI
+type: workshop
+tier: minor
+areas: [ai, systems, software]
+region: europe
+language: english
+frequency: annual
+organizer: CODAI organizers from industry (EnCharge AI, NXP, Axelera AI, Aptiv); co-located with HiPEAC
+organizer_country: [international]
+proceedings: ACM DL (2022 and 2023 papers; ACM proceedings also announced for 2025, none announced for 2026 or 2027)
+typical:
+  deadline_months: [11]
+  conference_months: [1]
+links:
+  website: https://www.aicompilers.org/
+notes:
+- Workshop on AI compilers (MLIR, TVM, XLA, Triton), deployment tooling and AI accelerators, from edge devices to datacenters
+- First held in 2022; with ESWEEK in Hamburg in 2023, then with HiPEAC in Barcelona (2025), Krakow (2026) and Glasgow (2027)
+- Early editions were named Workshop on Compilers, Deployment, and Tooling for Edge AI
+- The 2025 edition took papers of up to 4 pages plus references in ACM format with double-blind review
+- The 2026 program was made of talks; the 2027 program has a keynote, invited and contributed talks, and posters
+- No separate ticket; a HiPEAC registration is required
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-01-20
+  end: 2025-01-20
+  location: Barcelona, Spain (co-located with HiPEAC 2025)
+  url: https://sites.google.com/view/codai/home
+  deadlines:
+  - kind: abstract
+    date: 2024-11-01
+    time: "23:59"
+    tz: AoE
+    label: Abstracts (extended from 2024-10-25)
+  - kind: submission
+    date: 2024-11-08
+    time: "23:59"
+    tz: AoE
+    label: Papers (extended from 2024-11-01)
+  - kind: notification
+    date: 2024-12-11
+    label: Moved from 2024-12-07
+  - kind: camera_ready
+    date: 2025-01-04
+- year: 2026
+  start: 2026-01-28
+  end: 2026-01-28
+  location: Krakow, Poland (co-located with HiPEAC 2026)
+  url: https://sites.google.com/view/codai-2026
+- year: 2027
+  start: 2027-01-18
+  end: 2027-01-18
+  location: SEC Glasgow, Glasgow, UK (co-located with HiPEAC 2027)
+  url: https://www.aicompilers.org/
+sources:
+- https://www.aicompilers.org/
+- https://www.aicompilers.org/program
+- https://www.aicompilers.org/registration
+- https://www.aicompilers.org/team
+- https://www.aicompilers.org/previous-editions
+- https://sites.google.com/view/codai-2026
+- https://sites.google.com/view/codai-2026/workshop/program
+- https://sites.google.com/view/codai/workshop/call-for-papers
+- https://sites.google.com/view/codai/workshop/authors-information
+- https://lamchob.github.io/CODAI/archive/2023/
+- https://api.crossref.org/works/10.1145/3615338.3618118
+- https://portal.core.edu.au/conf-ranks/?search=CODAI&by=all&source=ICORE2026
+unverified:
+- Submission deadlines of the 2026 and 2027 editions are not on the workshop sites
+- Whether contributions to the 2026 and 2027 editions are published in proceedings
+- The published ACM volume of the 2025 edition was not found
+last_verified: 2027-01-01

@@ -1,0 +1,73 @@
+id: for-robotics
+name: Frontiers of Optimization for Robotics
+full_name: Workshop on Frontiers of Optimization for Robotics
+type: workshop
+tier: minor
+areas: [ai, systems]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Workshop organizers from universities in North America and Europe; co-located with ICRA (2026) and RSS (2024)
+organizer_country: [usa, canada, europe]
+proceedings: Workshop website (accepted papers online)
+archival: false
+typical:
+  deadline_months: [4, 6]
+  conference_months: [6, 7]
+links:
+  website: https://sites.google.com/robotics.utias.utoronto.ca/icra26-frontiers-optimization/home
+notes:
+- Workshop on numerical, learning-based and global optimization methods for robotics
+- First held at RSS 2024 (Delft), then at ICRA 2026 (Vienna); no edition in 2025
+- Short papers up to 4 pages including figures, excluding references
+- Single-blind review through OpenReview
+- Accepted papers are shown as posters, some also as lightning talks, and are featured on the workshop website
+- Ran a mentorship program during the coffee breaks in 2026
+- The first edition had 22 contributed papers and at least 100 participants
+editions:
+- year: 2024
+  label: 1st edition, with RSS 2024
+  start: 2024-07-15
+  end: 2024-07-15
+  location: Delft, Netherlands (with RSS 2024)
+  url: https://sites.google.com/robotics.utias.utoronto.ca/frontiers-optimization-rss24/home
+  deadlines:
+  - kind: submission
+    date: 2024-06-24
+    label: Short paper (extended from 2024-06-17)
+  - kind: notification
+    date: 2024-07-01
+  - kind: camera_ready
+    date: 2024-07-08
+- year: 2026
+  label: 2nd edition, with ICRA 2026
+  start: 2026-06-01
+  end: 2026-06-01
+  location: Vienna, Austria (with ICRA 2026)
+  url: https://sites.google.com/robotics.utias.utoronto.ca/icra26-frontiers-optimization/home
+  deadlines:
+  - kind: submission
+    date: 2026-03-15
+    label: Early bird
+  - kind: notification
+    date: 2026-03-29
+    label: Early bird
+  - kind: submission
+    date: 2026-04-12
+    label: Regular (extended from 2026-04-05)
+  - kind: notification
+    date: 2026-04-30
+    label: Regular (moved from 2026-04-20)
+  - kind: camera_ready
+    date: 2026-05-25
+sources:
+- https://sites.google.com/robotics.utias.utoronto.ca/icra26-frontiers-optimization/home
+- https://sites.google.com/robotics.utias.utoronto.ca/icra26-frontiers-optimization/contribute
+- https://sites.google.com/robotics.utias.utoronto.ca/icra26-frontiers-optimization/accepted-contributions
+- https://sites.google.com/robotics.utias.utoronto.ca/frontiers-optimization-rss24/home
+- https://sites.google.com/robotics.utias.utoronto.ca/frontiers-optimization-rss24/contribute
+- https://2026.ieee-icra.org/workshops-and-tutorials/
+unverified:
+- The workshop pages mention no proceedings beyond the papers online, but do not use the word non-archival
+- Next edition not announced yet
+last_verified: 2027-01-01

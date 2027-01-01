@@ -1,0 +1,60 @@
+id: iccvg
+name: ICCVG
+full_name: International Conference on Computer Vision and Graphics
+type: conference
+tier: minor
+areas: [vision, ai]
+region: europe
+language: english
+frequency: biennial
+paused: No 2026 edition on the official site, which still shows ICCVG 2024 as the current one (checked 2027-01-01)
+organizer: Association for Image Processing (TPO, the Polish chapter of the IAPR) with Warsaw University of Life Sciences (SGGW) and the University of Porto
+organizer_country: [europe]
+proceedings: Springer LNNS
+archival: true
+indexing: [Scopus, Web of Science]
+rank:
+  core: "National: Poland"
+fee: 100 EUR or 400 PLN flat (2024, online only)
+typical:
+  deadline_months: [7]
+  conference_months: [9]
+links:
+  website: https://iccvg.sggw.edu.pl/
+notes:
+- Biennial conference held in Poland since 2002, usually three days in September; continues the GKPO series that started in 1990
+- The 2024 edition became an online-only event with a reduced fee
+- The Springer LNNS volume of the 2024 edition has only nine papers and was not out yet when checked (listed as February 2027, due 2027-03-07)
+- Extended versions of selected papers appear in the journal Machine Graphics and Vision
+- Each paper gets two to three reviews
+- Ranked National (Poland) in ICORE2026
+editions:
+- year: 2024
+  start: 2024-09-16
+  end: 2024-09-18
+  location: Online (planned for Warsaw, Poland)
+  url: https://iccvg.sggw.edu.pl/event/1/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2024-07-01
+    label: Extended
+  - kind: notification
+    date: 2024-08-17
+    label: Extended
+  - kind: camera_ready
+    date: 2024-08-29
+    label: Extended
+sources:
+- https://iccvg.sggw.edu.pl/event/1/
+- https://iccvg.sggw.edu.pl/event/1/page/4-organizers
+- https://iccvg.sggw.edu.pl/event/1/page/5-fees
+- https://iccvg.sggw.edu.pl/event/1/page/6-how-to-submit
+- https://iccvg.sggw.edu.pl/event/1/page/11-important-additional-information
+- https://tpo.org.pl/iccvg/
+- https://link.springer.com/book/9783032233882
+- https://portal.core.edu.au/conf-ranks/?search=ICCVG&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- No page for an ICCVG 2026 was found, so it is unclear whether the series continues
+- The site gives September 16-18, 2024 as the conference dates, but the online discussion slots were only on September 17

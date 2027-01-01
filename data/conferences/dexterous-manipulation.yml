@@ -1,0 +1,71 @@
+id: dexterous-manipulation
+name: Dexterous Manipulation Workshop
+full_name: Workshop on Dexterous Manipulation
+type: workshop
+tier: minor
+areas: [ai, vision]
+region: worldwide
+language: english
+frequency: multiple-per-year
+organizer: Workshop organizers from US universities and companies (2026 CoRL organizers from UIUC, University of Chicago, CMU, UC Berkeley,
+  Amazon FAR, Skild AI, Sharpa); co-located with RSS, CoRL and ICRA
+organizer_country: [usa]
+proceedings: None (accepted papers posted on the workshop website and OpenReview)
+archival: false
+typical:
+  deadline_months: [4, 6, 10]
+  conference_months: [6, 7, 11]
+links:
+  website: https://dex-manipulation.github.io/
+notes:
+- Robotics workshop on dexterous hands, covering robot learning, tactile sensing, hand hardware, teleoperation and sim-to-real
+- Started at RSS 2023; held with RSS every year, with CoRL since 2024 and with ICRA in 2026
+- Short papers of up to 4 pages plus live robot demos and videos
+- Double-blind review at all three 2026 editions (ICRA, RSS and CoRL)
+- Work under review elsewhere and already published work can be submitted
+editions:
+- year: 2026
+  start: 2026-06-01
+  end: 2026-06-01
+  location: Vienna, Austria (with ICRA 2026)
+  url: https://dex-manipulation.github.io/icra2026/
+  deadlines:
+  - kind: submission
+    date: 2026-04-10
+    time: "23:59"
+    tz: AoE
+    label: Papers and demos
+  - kind: notification
+    date: 2026-05-10
+- year: 2026
+  start: 2026-07-13
+  end: 2026-07-13
+  location: Sydney, Australia (with RSS 2026)
+  url: https://dex-manipulation.github.io/rss2026/
+  deadlines:
+  - kind: submission
+    date: 2026-06-22
+    time: "23:59"
+    tz: AoE
+    label: Papers and demos
+  - kind: notification
+    date: 2026-06-29
+- year: 2026
+  start: 2026-11-12
+  end: 2026-11-12
+  location: Austin, TX, USA (with CoRL 2026)
+  url: https://dex-manipulation.github.io/corl2026/
+  deadlines:
+  - kind: submission
+    date: 2026-10-05
+    label: Papers and demos (extended from 2026-09-30)
+sources:
+- https://dex-manipulation.github.io/
+- https://dex-manipulation.github.io/corl2026/
+- https://dex-manipulation.github.io/rss2026/
+- https://dex-manipulation.github.io/icra2026/
+- https://dex-manipulation.github.io/corl2025/
+- https://roboticsconference.org/2026/
+unverified:
+- No 2027 edition announced yet
+last_verified: 2027-01-01

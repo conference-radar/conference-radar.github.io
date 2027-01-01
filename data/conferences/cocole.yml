@@ -1,0 +1,51 @@
+id: cocole
+name: CoCoLe
+full_name: International Conference on Computing, Communication and Learning
+type: conference
+tier: minor
+areas: [ai, networking, communications, general]
+region: south-asia
+language: english
+frequency: annual
+organizer: National Institutes of Technology in India (NIT Rourkela hosted in 2025; steering committee from NIT Warangal)
+organizer_country: [india]
+proceedings: Springer CCIS
+archival: true
+indexing: [Scopus, EI Compendex, DBLP]
+fee: 200 USD foreign authors, 11800 INR Indian authors (2025)
+typical:
+  deadline_months: [5]
+  conference_months: [9]
+links:
+  website: https://ic-cocole.in/
+notes:
+- Conference on machine learning, communication networks, IoT and security, run by computer science departments of Indian NITs
+- Proceedings in Springer CCIS; the 2025 call lists Springer volumes for 2022, 2023 and 2024
+- Extended versions of some papers are considered for Inderscience journals
+- The fourth edition was held at NIT Rourkela in September 2025
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-09-22
+  end: 2025-09-24
+  location: Rourkela, India (NIT Rourkela)
+  url: https://www.nitrkl.ac.in/docs/Conference/CS/03092025133423788B.pdf
+  deadlines:
+  - kind: submission
+    date: 2025-05-15
+  - kind: notification
+    date: 2025-07-15
+  - kind: camera_ready
+    date: 2025-08-10
+  - kind: other
+    date: 2025-08-10
+    label: Registration
+sources:
+- https://www.nitrkl.ac.in/docs/Conference/CS/03092025133423788B.pdf
+- https://www.nitrkl.ac.in/CS/ClosedConferences
+- https://techsammelan.in/
+- https://portal.core.edu.au/conf-ranks/?search=CoCoLe&by=all&source=ICORE2026
+unverified:
+- The submission site lists a fifth edition (CoCoLe 2026), but its dates and place could not be confirmed on an official page
+- The conference site ic-cocole.in could not be read (bot check, certificate error) when checked on 2027-01-01
+last_verified: 2027-01-01

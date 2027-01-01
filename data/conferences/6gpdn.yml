@@ -1,0 +1,51 @@
+id: 6gpdn
+name: 6GPDN
+full_name: Workshop on 6G Programmable Deterministic Networking with AI
+type: workshop
+tier: minor
+areas: [networking, communications, ai]
+region: worldwide
+language: english
+frequency: irregular
+paused: "Not in the ACM MobiCom 2025 or 2026 workshop lists; no later edition announced (checked 2027-01-01)"
+organizer: EU Horizon Europe projects PREDICT-6G, DETERMINISTIC6G and DESIRE6G (UC3M, University of Amsterdam, Ericsson Hungary); co-located with ACM MobiHoc or MobiCom
+organizer_country: [europe]
+proceedings: ACM DL (in the host conference proceedings)
+archival: true
+typical:
+  deadline_months: [7, 8]
+  conference_months: [10, 11]
+links:
+  website: https://euprojects.netcom.it.uc3m.es/predict-6g/dissemination-exploitation/6g-pdn-2/
+notes:
+- Half-day workshop on deterministic networking (TSN, DetNet), programmable data planes and AI for 6G
+- First edition with ACM MobiHoc 2023, second with ACM MobiCom 2024, both in Washington DC
+- Technical papers of 5 pages in ACM two-column format (2024)
+- Two keynotes and six papers on the 2024 program
+- Run by EU research projects that started in January 2023
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 2nd edition
+  start: 2024-11-18
+  end: 2024-11-18
+  location: Washington, DC, USA (with ACM MobiCom 2024)
+  url: https://euprojects.netcom.it.uc3m.es/predict-6g/dissemination-exploitation/6g-pdn-2/
+  deadlines:
+  - kind: submission
+    date: 2024-08-15
+  - kind: notification
+    date: 2024-09-01
+  - kind: camera_ready
+    date: 2024-09-13
+sources:
+- https://euprojects.netcom.it.uc3m.es/predict-6g/dissemination-exploitation/6g-pdn-2/
+- https://euprojects.netcom.it.uc3m.es/predict-6g/dissemination-exploitation/6g-pdn/
+- https://www.sigmobile.org/mobicom/2024/workshop_program.html
+- https://www.sigmobile.org/mobicom/2025/workshop_program.html
+- https://www.sigmobile.org/mobicom/2026/workshop_program.html
+- https://www.sigplan.org/announce/2024-05-28-6gpdn/
+- https://portal.core.edu.au/conf-ranks/?search=6GPDN&by=all&source=ICORE2026
+unverified:
+- The May 2024 call gave 2024-07-19 for submission and 2024-08-23 for notification; the later dates here are from the organizers' project page
+last_verified: 2027-01-01

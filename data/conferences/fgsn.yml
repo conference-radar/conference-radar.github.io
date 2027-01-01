@@ -1,0 +1,54 @@
+id: fgsn
+name: FGSN
+full_name: GI/ITG KuVS Fachgespräch Verteilte Eingebettete Systeme und Netze (Fachgespräch Sensornetze)
+type: workshop
+tier: domestic
+areas: [networking, systems]
+region: europe
+language: mixed
+frequency: annual
+paused: "The 2026 edition (Ilmenau) was cancelled by the organizers; no 2027 edition announced (checked 2027-01-01)"
+organizer: GI/ITG special interest group Communication and Distributed Systems (KuVS)
+organizer_country: [europe]
+proceedings: Technical report of the host institution (most editions)
+archival: false
+typical:
+  deadline_months: [7]
+  conference_months: [9]
+links:
+  website: https://kuvs.de/fg/fgsn
+notes:
+- German expert workshop on sensor networks, IoT and cyber-physical systems, run since 2003; the KuVS site now lists it as Verteilte Eingebettete Systeme und Netze
+- Organized by an informal steering group within the GI/ITG special interest group KuVS
+- Informal format with short talks and discussion; aimed at PhD students who want feedback on their projects
+- Contributions in German and English; full and concise talks in 2025
+- Papers usually appear as a technical report of the host university, linked from the KuVS page
+- Hosted by a different university each year, usually in September (Osnabrueck 2024, Clausthal 2025); the 2023 edition was part of NetSys in Potsdam
+- The 23rd edition, planned for Ilmenau on September 28 and 29, 2026, was cancelled
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-09-11
+  end: 2025-09-12
+  location: Clausthal-Zellerfeld, Germany
+  url: https://www.ifi-ei.tu-clausthal.de/fgsn2025
+  deadlines:
+  - kind: submission
+    date: 2025-07-04
+    label: Papers (extended from 2025-06-20)
+  - kind: notification
+    date: 2025-07-31
+  - kind: camera_ready
+    date: 2025-08-22
+  - kind: other
+    date: 2025-08-28
+    label: Registration
+sources:
+- https://kuvs.de/fg/fgsn
+- https://www.ifi-ei.tu-clausthal.de/fgsn2025
+- https://www.tu-ilmenau.de/fileadmin/Bereiche/EI/kn/FGSN_2026_Call_for_Papers.pdf
+- https://conferences.tu-ilmenau.de/frontend/index.php?sub=480
+- https://portal.core.edu.au/conf-ranks/?search=FGSN&by=all&source=ICORE2026
+unverified:
+- Proceedings of the 2024 and 2025 editions are not linked on the KuVS page
+last_verified: 2027-01-01

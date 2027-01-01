@@ -1,0 +1,69 @@
+id: ciss-lviv
+name: CISS (Lviv)
+full_name: International Scientific and Practical Conference Computational Intelligence and Smart Systems
+type: conference
+tier: minor
+areas: [ai, systems, general]
+region: europe
+language: mixed
+frequency: annual
+organizer: Lviv Polytechnic National University, Department of Automated Control Systems
+organizer_country: [europe]
+proceedings: Conference website (book of short papers with ISBN)
+archival: false
+typical:
+  deadline_months: [9, 11]
+  conference_months: [9, 10, 11]
+links:
+  website: https://science.lpnu.ua/ciss-2026
+notes:
+- Held every year since 2024 in Lviv, Ukraine, in hybrid form; co-organized with Comenius University Bratislava and the Silesian University of Technology (2026)
+- Topics are computational intelligence, smart systems, neuro-fuzzy robot control, AR and VR, smart network security and medical applications
+- Conference papers are 2 to 3 pages in English; talks can be in Ukrainian or English
+- The papers are published as a PDF book with an ISBN on the conference website
+- Extended versions can go to the Ukrainian Journal of Information Technology or a collective monograph after review
+- "The 2024 and 2025 editions had a co-located Computational Intelligence Application Workshop (CIAW) with full papers; CIAW 2025 is in CEUR-WS Vol-4110 (24 of 51 papers accepted)"
+- Not related to the Conference on Information Sciences and Systems (Johns Hopkins and Princeton), which is also called CISS
+- Not listed in ICORE2026 (the CISS entry there is the US conference)
+editions:
+- year: 2025
+  label: 2nd edition
+  start: 2025-09-25
+  end: 2025-09-27
+  location: Lviv, Ukraine (hybrid)
+  url: https://science.lpnu.ua/ciss-2025
+  deadlines:
+  - kind: submission
+    date: 2025-09-10
+    time: "23:00"
+  - kind: notification
+    date: 2025-09-15
+    time: "23:00"
+- year: 2026
+  label: 3rd edition
+  start: 2026-11-26
+  end: 2026-11-27
+  location: Lviv, Ukraine (hybrid)
+  url: https://science.lpnu.ua/ciss-2026
+  deadlines:
+  - kind: submission
+    date: 2026-11-20
+    time: "18:00"
+  - kind: notification
+    date: 2026-11-22
+    time: "18:00"
+sources:
+- https://science.lpnu.ua/ciss-2026
+- https://science.lpnu.ua/ciss-2026/submission-materials
+- https://science.lpnu.ua/sites/default/files/attachments/2026/nov/44866/ciss2026.pdf
+- https://science.lpnu.ua/ciss-2026/proceedings
+- https://science.lpnu.ua/sites/default/files/attachments/2026/dec/45960/proceedings.pdf
+- https://science.lpnu.ua/ciss-2025
+- https://science.lpnu.ua/ciss-2025/workshop-ciaw-2025
+- https://science.lpnu.ua/ciss-2024
+- https://ceur-ws.org/Vol-4110/
+- https://portal.core.edu.au/conf-ranks/?search=CISS&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The CISS 2026 pages do not mention a CIAW workshop
+- The deadline times are given without a time zone

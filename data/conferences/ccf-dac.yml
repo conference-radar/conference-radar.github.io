@@ -1,0 +1,71 @@
+id: ccf-dac
+name: CCF DAC
+full_name: CCF Integrated Circuit Design and Automation Conference
+name_local: CCF集成电路设计与自动化学术会议
+type: conference
+tier: domestic
+areas: [systems, security, ai]
+region: china
+language: mixed
+frequency: annual
+organizer: CCF (China Computer Federation) Technical Committee on Integrated Circuit Design
+organizer_country: [china]
+proceedings: None (participants only)
+archival: false
+typical:
+  deadline_months: [6, 9]
+  conference_months: [7, 11]
+links:
+  website: https://conf.ccf.org.cn/ccfdac2025
+notes:
+- Annual conference of the integrated circuit design committee of the China Computer Federation (CCF); not the ACM/IEEE Design Automation Conference (DAC)
+- "Topics: electronic design automation, in-memory computing, AI accelerators, test and verification, hardware and embedded security"
+- Electronic proceedings are for attendees only, without copyright transfer
+- Good papers are recommended to journals, for example IEEE TCAS-II, Integration and ACM TODAES for English papers
+- Papers in Chinese or English, up to 12 pages (long) or 6 pages (short), reviewed by the program committee and presented orally
+- In even years it is held within the CCF Chip Conference (the 2022 page lists CCF DAC as part of it); in 2026 the same committee co-organized CCF Chip, which has one joint call for papers
+editions:
+- year: 2025
+  label: 6th edition
+  start: 2025-11-01
+  end: 2025-11-03
+  location: Ningbo, China
+  url: https://conf.ccf.org.cn/ccfdac2025
+  deadlines:
+  - kind: submission
+    date: 2025-09-10
+    label: Full and short papers (extended from 2025-07-30)
+  - kind: notification
+    date: 2025-10-10
+    label: Moved from 2025-08-30
+  - kind: camera_ready
+    date: 2025-10-10
+    label: Revised papers
+- year: 2026
+  label: Part of CCF Chip 2026
+  start: 2026-07-17
+  end: 2026-07-20
+  location: Wuxi, China
+  url: https://ccf.org.cn/ccfchip2026
+  deadlines:
+  - kind: submission
+    date: 2026-06-05
+    label: Joint CCF Chip call (extended from 2026-05-15)
+  - kind: notification
+    date: 2026-06-20
+    label: Moved from 2026-06-10
+  - kind: camera_ready
+    date: 2026-06-27
+    label: Revised papers (moved from 2026-06-20)
+sources:
+- https://conf.ccf.org.cn/ccfdac2025
+- https://conf.ccf.org.cn/web/api/meetingInfo.action?meetingId=m1365431898024841216174558593298
+- https://conf.ccf.org.cn/web/api/newsAll.action?channelId=769bd69a4be24d198a052a0a4de992d1
+- https://conf.ccf.org.cn/web/api/meetingInfo.action?meetingId=m1478733396288081920177259911521
+- https://conf.ccf.org.cn/web/api/newsAll.action?channelId=8a9e3a9d9b062e32019ce10fa12e0c13
+- https://conf.ccf.org.cn/chip2022
+- https://conf.ccf.org.cn/ccfdac2023
+unverified:
+- The 2026 CCF Chip pages name the organizing committee but not CCF DAC itself
+- 2027 dates and location
+last_verified: 2027-01-01

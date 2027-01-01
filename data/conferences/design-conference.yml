@@ -1,0 +1,60 @@
+id: design-conference
+name: DESIGN
+full_name: International DESIGN Conference
+type: conference
+tier: minor
+areas: [general, ai]
+region: europe
+language: english
+frequency: biennial
+organizer: Faculty of Mechanical Engineering and Naval Architecture, University of Zagreb, with the Design Society
+organizer_country: [europe]
+proceedings: "Cambridge University Press (Proceedings of the Design Society: DESIGN Conference)"
+archival: true
+indexing: [Scopus]
+fee: 1050 EUR early, 1150 EUR late (2026, regular); 850 EUR early, 910 EUR late for PhD students
+typical:
+  deadline_months: [11]
+  conference_months: [5]
+links:
+  website: https://www.designconference.org/
+notes:
+- Engineering design research conference; topics include AI and data-driven design, design methods and tools, systems engineering and human behaviour in design
+- Series started in 1981; 2026 was the 19th edition
+- Held in Cavtat near Dubrovnik, Croatia, in May 2026 and again in May 2028; 2024 was the first edition back in Cavtat since the pandemic
+- Double-blind review of full papers by two to three reviewers
+- The 2024 edition had 305 papers and more than 400 participants from over 30 countries
+- Not listed in CORE ICORE2026
+editions:
+- year: 2026
+  start: 2026-05-18
+  end: 2026-05-21
+  location: Cavtat, Dubrovnik, Croatia
+  url: https://www.designconference.org/
+  deadlines:
+  - kind: submission
+    date: 2025-11-15
+    time: "23:59"
+    tz: CET
+    label: Full papers
+  - kind: notification
+    date: 2026-02-02
+  - kind: camera_ready
+    date: 2026-02-16
+- year: 2028
+  start: 2028-05-22
+  end: 2028-05-25
+  location: Cavtat, Dubrovnik, Croatia
+  url: https://www.designconference.org/
+  status: confirmed
+sources:
+- https://www.designconference.org/
+- https://www.designconference.org/submission
+- https://www.designconference.org/reviewing-policy
+- https://www.designconference.org/topics
+- https://www.designconference.org/about
+- https://www.designconference.org/past-events
+- https://www.designconference.org/organisation
+- https://www.designconference.org/registration
+- https://portal.core.edu.au/conf-ranks/?search=DESIGN&by=all&source=ICORE2026
+last_verified: 2027-01-01

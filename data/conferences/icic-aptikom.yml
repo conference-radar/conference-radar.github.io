@@ -1,0 +1,73 @@
+id: icic-aptikom
+name: ICIC (APTIKOM)
+full_name: International Conference on Informatics and Computing
+type: conference
+tier: minor
+areas: [ai, software, networking, security, systems, general]
+region: southeast-asia
+language: english
+frequency: annual
+organizer: APTIKOM (Indonesian association of higher education in informatics and computing)
+organizer_country: [indonesia]
+proceedings: IEEE Xplore
+archival: true
+indexing: [IEEE Xplore]
+fee: International presenters 300 USD online, 400 USD on-site (2026, early bird, non-IEEE member)
+typical:
+  deadline_months: [8]
+  conference_months: [10]
+links:
+  website: https://icic-aptikom.org/
+notes:
+  - Annual conference of APTIKOM since 2016, moving between Indonesian cities (Medan 2024, Lampung 2025, Yogyakarta 2026)
+  - Broad computing scope including AI, software engineering, networks, security, computer vision and IoT
+  - Proceedings of the 2016 to 2025 editions are in IEEE Xplore; the 2026 papers are submitted for possible inclusion
+  - Hybrid, with cheaper online presentation; discounts for IEEE and APTIKOM members and students
+  - Submission through EasyChair
+  - Not the same as ICIC, the International Conference on Intelligent Computing
+  - Not listed in ICORE2026
+editions:
+  - year: 2025
+    label: 10th edition
+    start: 2025-10-09
+    end: 2025-10-10
+    location: Lampung, Indonesia
+    url: https://icic-aptikom.org/2025/
+    status: confirmed
+    deadlines:
+      - kind: submission
+        date: 2025-08-10
+        label: Full papers (extended from 2025-06-30)
+      - kind: notification
+        date: 2025-09-15
+      - kind: camera_ready
+        date: 2025-10-02
+  - year: 2026
+    label: 11th edition
+    start: 2026-10-08
+    end: 2026-10-09
+    location: Yogyakarta, Indonesia (hybrid)
+    url: https://icic-aptikom.org/2026/
+    status: confirmed
+    deadlines:
+      - kind: submission
+        date: 2026-08-15
+        label: Full papers
+      - kind: notification
+        date: 2026-09-05
+      - kind: other
+        date: 2026-09-12
+        label: Early bird registration
+      - kind: camera_ready
+        date: 2026-09-25
+        label: Camera-ready and registration
+sources:
+  - https://icic-aptikom.org/2026/
+  - https://icic-aptikom.org/2026/call-for-paper/
+  - https://icic-aptikom.org/2026/registration/
+  - https://icic-aptikom.org/2026/hybrid-conference/
+  - https://icic-aptikom.org/2025/
+  - https://portal.core.edu.au/conf-ranks/?search=ICIC&by=all&source=ICORE2026
+unverified:
+  - Next edition not announced yet
+last_verified: 2027-01-01

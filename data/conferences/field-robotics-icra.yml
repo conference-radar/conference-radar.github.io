@@ -1,0 +1,69 @@
+id: field-robotics-icra
+name: Field Robotics (ICRA)
+full_name: Workshop on Field Robotics (ICRA)
+type: workshop
+tier: minor
+areas: [ai, systems]
+region: worldwide
+language: english
+frequency: annual
+organizer: Université Laval (Norlab) with INRAE, Brigham Young University, ETH Zurich, Georgia Tech Europe and the Republic of Korea Army Research Center; co-located with IEEE ICRA
+organizer_country: [canada]
+proceedings: None (poster workshop; best submissions invited to an IEEE Transactions on Field Robotics special issue)
+archival: false
+typical:
+  deadline_months: [4]
+  conference_months: [5, 6]
+links:
+  website: https://norlab-ulaval.github.io/icra_workshop_field_robotics/
+notes:
+- Full-day ICRA workshop on autonomous mobile systems in unstructured environments (agriculture, forestry, mining, marine, space, search and rescue)
+- Held at ICRA 2024 (Yokohama), 2025 (Atlanta) and 2026 (Vienna); next at ICRA 2027 (Seoul)
+- Submissions are posters and are not anonymized; selection favors results from real field experiments
+- Some early-career first authors also get a short spotlight talk
+- Best submissions are invited to send a full paper to a special issue of the IEEE Transactions on Field Robotics
+- 71 contributions and about 200 attendees in 2026
+- The 2026 edition also ran a semantic segmentation competition on the GOOSE dataset
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-06-05
+  end: 2026-06-05
+  location: Vienna, Austria (with ICRA 2026)
+  url: https://norlab-ulaval.github.io/workshop_field_robotics_icra2026/
+  deadlines:
+  - kind: submission
+    date: 2026-04-26
+    time: "23:59"
+    tz: AoE
+    label: Posters
+  - kind: notification
+    date: 2026-05-11
+    label: Posters
+  - kind: notification
+    date: 2026-05-12
+    label: Spotlight talks
+- year: 2027
+  start: 2027-05-24
+  end: 2027-05-24
+  location: Seoul, South Korea (with ICRA 2027)
+  url: https://norlab-ulaval.github.io/icra_workshop_field_robotics/
+  deadlines:
+  - kind: submission
+    date: 2027-04-26
+    time: "23:59"
+    tz: AoE
+    label: Posters
+  - kind: notification
+    date: 2027-05-01
+    label: Posters
+  - kind: notification
+    date: 2027-05-07
+    label: Spotlight talks
+sources:
+- https://norlab-ulaval.github.io/icra_workshop_field_robotics/
+- https://norlab-ulaval.github.io/workshop_field_robotics_icra2026/
+- https://norlab-ulaval.github.io/workshop_field_robotics_icra2025/
+- https://norlab-ulaval.github.io/workshop_field_robotics_icra2024/
+- https://portal.core.edu.au/conf-ranks/?search=Field+Robotics&by=all&source=ICORE2026
+last_verified: 2027-01-01

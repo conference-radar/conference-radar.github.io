@@ -1,0 +1,52 @@
+id: fm-wild
+name: FM-Wild
+full_name: Workshop on Foundation Models in the Wild
+type: workshop
+tier: minor
+areas: [ai, nlp]
+region: worldwide
+language: english
+frequency: irregular
+paused: "No edition since ICLR 2025; absent from the ICLR, ICML and NeurIPS 2026 workshop lists (checked 2027-01-01)"
+organizer: Organizers mainly from US universities (Carnegie Mellon, UNC Chapel Hill, Stanford and others); co-located with ICLR (2025) and ICML (2024)
+organizer_country: [usa]
+proceedings: OpenReview (non-archival)
+archival: false
+typical:
+  deadline_months: [2, 6]
+  conference_months: [4, 7]
+links:
+  website: https://fm-wild-community.github.io/
+notes:
+- Workshop on making foundation models useful in real deployments (adaptation, reasoning, reliability, efficiency)
+- First edition at ICML 2024 (July 26), second at ICLR 2025; both hybrid
+- Non-archival without official proceedings; accepted papers are public on OpenReview and work under review elsewhere is welcome
+- Long papers of 6 to 9 pages and tiny papers of 2 to 4 pages (2025), double-blind review
+- 95 papers accepted in 2024 (92 posters and 3 orals)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-04-27
+  end: 2025-04-27
+  location: Singapore (with ICLR 2025)
+  url: https://fm-wild-community.github.io/
+  deadlines:
+  - kind: submission
+    date: 2025-02-10
+    tz: AoE
+    label: Papers (extended)
+  - kind: notification
+    date: 2025-03-05
+    tz: AoE
+  - kind: camera_ready
+    date: 2025-03-20
+    tz: AoE
+sources:
+- https://fm-wild-community.github.io/
+- https://fm-wild-community.github.io/index_2024.html
+- https://openreview.net/group?id=ICLR.cc/2025/Workshop/FM-Wild
+- https://iclr.cc/virtual/2026/events/workshop
+- https://icml.cc/virtual/2026/events/workshop
+- https://neurips.cc/virtual/2026/events/workshop
+- https://portal.core.edu.au/conf-ranks/?search=Foundation+Models&by=all&source=ICORE2026
+last_verified: 2027-01-01

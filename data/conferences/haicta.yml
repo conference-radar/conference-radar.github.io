@@ -1,0 +1,63 @@
+id: haicta
+name: HAICTA
+full_name: International Conference on Information and Communication Technologies in Agriculture, Food and Environment
+type: conference
+tier: minor
+areas: [general, data]
+region: europe
+language: english
+frequency: biennial
+organizer: Hellenic Association for Information and Communication Technologies in Agriculture, Food and Environment (HAICTA)
+organizer_country: [europe]
+proceedings: MDPI Proceedings
+archival: true
+acceptance_rate: 85% (2026, 110/129, abstracts and short papers)
+fee: 300 EUR early or 350 EUR late per paper, 200 or 250 EUR for PhD candidates (2026)
+typical:
+  deadline_months: [6]
+  conference_months: [9, 10]
+links:
+  website: https://haicta.gr/
+notes:
+  - Organized by the Greek branch of EFITA, the European Federation for Information Technology in Agriculture
+  - Covers digital farming, IoT and sensor networks, databases and data mining, and decision support, along with many agriculture, food and environment topics outside computing
+  - Held in Greece (Samos 2024, Kos 2026) with remote presentation possible
+  - Short papers (2000 words or 7 pages) go to the open access proceedings published by MDPI; abstracts appear only in the Book of Abstracts
+  - Blind review by two referees
+  - "2026 edition: 129 submissions, 82 participants on site and 29 online"
+  - Not listed in ICORE2026 or the CCF list
+editions:
+  - year: 2024
+    label: 11th edition
+    start: 2024-10-17
+    end: 2024-10-20
+    location: Karlovasi, Samos, Greece
+    status: confirmed
+  - year: 2026
+    label: 12th edition
+    start: 2026-09-30
+    end: 2026-10-03
+    location: Kos, Greece (hybrid)
+    url: https://haicta.gr/conferences/haicta2026/
+    status: confirmed
+    deadlines:
+      - kind: submission
+        date: 2026-06-15
+        label: Abstracts and short papers (final extension)
+      - kind: notification
+        date: 2026-07-14
+        label: Last batch (earlier batches 2026-05-31 and 2026-06-30)
+      - kind: camera_ready
+        date: 2026-09-15
+sources:
+  - https://haicta.gr/conferences/haicta2026/
+  - https://haicta.gr/conferences/haicta2026/call-for-papers/
+  - https://haicta.gr/conferences/haicta2026/paper-submission/
+  - https://haicta.gr/conferences/haicta2026/proceedings/
+  - https://haicta.gr/2026/10/haicta-2026-successfully-concludes-in-kos-greece/
+  - https://api.crossref.org/works/10.3390/proceedings2025117037
+  - https://portal.core.edu.au/conf-ranks/?search=HAICTA&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+  - The MDPI volume for 2026 was not out yet on 2027-01-01
+  - Next edition (expected 2028) not announced

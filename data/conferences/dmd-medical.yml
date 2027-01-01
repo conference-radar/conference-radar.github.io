@@ -1,0 +1,68 @@
+id: dmd-medical
+name: DMD (Medical Devices)
+full_name: Design of Medical Devices Conference
+type: conference
+tier: minor
+areas: [general]
+region: north-america
+language: english
+frequency: annual
+organizer: Earl E. Bakken Medical Devices Center, University of Minnesota
+organizer_country: [usa]
+proceedings: ASME Digital Collection
+archival: true
+indexing: [Web of Science, Google Scholar]
+fee: 600 USD for two days, 500 USD for paper or poster presenters, 50 USD for students (2027)
+typical:
+  deadline_months: [11]
+  conference_months: [3, 4]
+links:
+  website: https://dmd.umn.edu/
+notes:
+- Annual conference on medical device design, held at the University of Minnesota in Minneapolis
+- Not the Discrete Mathematics Days, which also use the acronym DMD
+- Papers of 2 to 6 pages including references, published in the ASME Digital Collection
+- Tracks include computational modeling and simulation, digital health, human factors and wearable devices, and medical robotics
+- At least one author must register and present in person for the paper to be published
+- AI-generated text, tables and figures are not allowed in papers
+- Also has a student design showcase for course projects and a medtech pitch competition, next to keynotes and industry sessions
+- An innovation workshop on the Monday (2027-03-29) has a separate fee
+- Not listed in ICORE2026 and not on the CCF 2026 list
+editions:
+- year: 2026
+  start: 2026-04-20
+  end: 2026-04-22
+  location: Minneapolis, Minnesota, USA
+  url: https://dmd.umn.edu/past_conferences
+- year: 2027
+  start: 2027-03-30
+  end: 2027-03-31
+  location: Minneapolis, Minnesota, USA
+  url: https://dmd.umn.edu/
+  deadlines:
+  - kind: submission
+    date: 2026-11-23
+    label: Papers
+  - kind: notification
+    date: 2027-01-04
+    label: Papers
+  - kind: camera_ready
+    date: 2027-03-01
+    label: Final paper and copyright form
+  - kind: other
+    date: 2027-01-15
+    time: "17:00"
+    tz: UTC-6
+    label: Student Design Showcase
+sources:
+- https://dmd.umn.edu/
+- https://dmd.umn.edu/papers
+- https://dmd.umn.edu/agenda
+- https://dmd.umn.edu/registration
+- https://dmd.umn.edu/student-showcase
+- https://dmd.umn.edu/past_conferences
+- https://portal.core.edu.au/conf-ranks/?search=DMD&by=all&source=ICORE2026
+- https://github.com/ccfddl/ccf-deadlines (CCF 2026 list mirror)
+last_verified: 2027-01-01
+unverified:
+- The paper deadline is the day the 2027 submission tool closed; the site no longer shows an earlier deadline

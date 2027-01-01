@@ -1,0 +1,71 @@
+id: cpachecker
+name: CPAchecker Workshop
+full_name: International Workshop on CPAchecker
+type: workshop
+tier: minor
+areas: [software]
+region: europe
+language: english
+frequency: annual
+organizer: Software and Computational Systems Lab, LMU Munich
+organizer_country: [europe]
+proceedings: None (presentation only)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4, 7]
+  conference_months: [6, 9, 10]
+links:
+  website: https://cpa.sosy-lab.org/2026/index.html
+notes:
+- Workshop on automatic software verification of C programs around the open source framework CPAchecker; talks on verification and testing in general are also welcome
+- Presentation only, without proceedings; speakers can put their slides on the program page
+- Full talks of 20 minutes and lightning talks of 5 minutes, selected from a title and abstract
+- Held every year since 2016, always in Europe or online; with ISSTA in 2025 and ASE in 2026
+- Attendance needs a workshop registration at the host conference
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 10th edition
+  start: 2025-06-28
+  end: 2025-06-28
+  location: Trondheim, Norway (co-located with ISSTA 2025)
+  url: https://cpa.sosy-lab.org/2025/index.html
+  deadlines:
+  - kind: submission
+    date: 2025-04-11
+    tz: AoE
+    label: Title and abstract
+  - kind: notification
+    date: 2025-04-14
+    tz: AoE
+- year: 2026
+  label: 11th edition
+  start: 2026-10-16
+  end: 2026-10-16
+  location: Munich, Germany (co-located with ASE 2026)
+  url: https://cpa.sosy-lab.org/2026/index.html
+  deadlines:
+  - kind: submission
+    date: 2026-07-15
+    tz: AoE
+    label: Title and abstract
+  - kind: notification
+    date: 2026-07-22
+    tz: AoE
+  - kind: submission
+    date: 2026-07-31
+    tz: AoE
+    label: Late submissions
+sources:
+- https://cpa.sosy-lab.org/2026/index.html
+- https://cpa.sosy-lab.org/2026/past.html
+- https://cpa.sosy-lab.org/2026/program.html
+- https://cpa.sosy-lab.org/2026/organization.html
+- https://cpa.sosy-lab.org/2025/index.html
+- https://conf.researchr.org/home/ase-2026/cpachecker-2026
+- https://portal.core.edu.au/conf-ranks/?search=CPAchecker&by=all&source=ICORE2026
+unverified:
+- 2027 edition and host conference not yet announced
+last_verified: 2027-01-01

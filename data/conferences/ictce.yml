@@ -1,0 +1,61 @@
+id: ictce
+name: ICTCE
+full_name: International Conference on Telecommunications and Communication Engineering
+type: conference
+tier: minor
+areas: [communications, networking, ai]
+region: asia-pacific
+language: english
+frequency: irregular
+organizer: University of Electronic Science and Technology of China (UESTC), School of Information and Communication Engineering
+organizer_country: [china]
+proceedings: ACM DL (2022 and 2024 editions)
+archival: true
+fee: "550 USD regular author, 500 USD student author (2027, early)"
+typical:
+  deadline_months: [3]
+  conference_months: [7, 11]
+links:
+  website: https://www.ictce.org/
+notes:
+- Wireless and optical communications, integrated sensing and communication, AI for networks, 6G, IoT and network security
+- Proceedings of the 2019, 2022 and 2024 editions are in the ACM Digital Library; the 2020 edition is in Springer LNEE
+- "Earlier editions: Tokyo 2019, then virtual in 2020, 2022 and 2024"
+- Full papers are double-blind reviewed; an abstract can be submitted for presentation only, without publication
+- One registration covers 6 pages; extra pages cost 50 USD each
+editions:
+- year: 2024
+  start: 2024-11-22
+  end: 2024-11-24
+  location: Virtual
+  url: https://www.ictce.org/2024.html
+  status: confirmed
+- year: 2027
+  label: 8th edition
+  start: 2027-07-30
+  end: 2027-08-01
+  location: Chengdu, China
+  url: https://www.ictce.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-03-05
+    label: Full papers
+  - kind: notification
+    date: 2027-04-05
+  - kind: camera_ready
+    date: 2027-04-25
+sources:
+- https://www.ictce.org/
+- https://www.ictce.org/sub.html
+- https://www.ictce.org/reg.html
+- https://www.ictce.org/2024.html
+- https://www.ictce.org/2020.html
+- https://www.ictce.org/2019.html
+- https://doi.org/10.1145/3705391
+- https://doi.org/10.1145/3577065
+last_verified: 2027-01-01
+unverified:
+- The 2027 call promises conference proceedings but does not name the publisher
+- The important dates box on the 2027 home page gives the conference as 31 July to 2 August; its header, text and flyer all give 30 July to 1 August
+- The 2027 flyer gives 2027-04-20 for the camera-ready version; the website gives 2027-04-25

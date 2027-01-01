@@ -1,0 +1,40 @@
+id: csicc
+name: CSICC
+full_name: International Computer Conference, Computer Society of Iran
+type: conference
+tier: minor
+areas: [general, ai, software, systems]
+region: middle-east
+frequency: irregular
+organizer: Computer Society of Iran (CSI)
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: 'National: Iran'
+typical:
+  conference_months: [1, 2, 3]
+notes:
+- Main conference of the Computer Society of Iran, numbered as the 29th edition in 2025
+- Topics in the 2022 call were intelligent systems, software engineering and information technology, algorithms and theory, and computer architecture and digital systems
+- IEEE has published the proceedings of the 2020, 2021, 2022, 2023 and 2025 editions
+- Held between January and March; no proceedings record was found for 2024 or 2026
+- "CORE rank: National: Iran (ICORE2026, listed as International CSI Computer Conference)"
+editions:
+- year: 2025
+  label: 29th CSICC
+  start: 2025-02-05
+  end: 2025-02-06
+  location: Iran
+  url: https://doi.org/10.1109/csicc65765.2025
+  deadlines: []
+sources:
+- https://doi.org/10.1109/csicc65765.2025
+- https://api.crossref.org/works/10.1109/csicc65765.2025
+- https://api.crossref.org/works/10.1109/csicc58665.2023
+- https://easychair.org/cfp/CSICC2022
+- https://portal.core.edu.au/conf-ranks/?search=CSICC&by=all&source=ICORE2026
+unverified:
+- 2025 dates come from the IEEE proceedings record, which gives only the country as location
+- Current conference website (csi.org.ir did not answer on 2027-01-01), paper deadlines, and whether a 30th edition is planned
+last_verified: 2027-01-01

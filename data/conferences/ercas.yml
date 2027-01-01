@@ -1,0 +1,65 @@
+id: ercas
+name: ERCAS
+full_name: Escola Regional de Computação Aplicada à Saúde (Regional School of Computing Applied to Health, Brazil)
+type: conference
+tier: domestic
+areas: [ai, data]
+region: latin-america
+language: mixed
+frequency: irregular
+organizer: SBC (Sociedade Brasileira de Computação), special committee on computing applied to health (CE-CAS)
+organizer_country: [other]
+proceedings: SBC OpenLib (SOL)
+archival: true
+rank:
+  core: Unranked
+acceptance_rate: "82.6% for short papers (2024, as stated in the proceedings)"
+typical:
+  deadline_months: [2]
+  conference_months: [4, 11]
+links:
+  website: https://ercas2026.ufba.br/
+notes:
+- Regional school of the Brazilian Computer Society on computing applied to health, held since 2013; 10th edition in 2026
+- Topics include AI in health, medical image processing, decision support, telemedicine, IoT and security of health information systems
+- Aimed at undergraduate and graduate students in computing and health fields, with short courses and talks
+- Short papers with single-blind review in 2024 (17 accepted of 23); all published titles are in Portuguese
+- Proceedings in SBC OpenLib (SOL) exist for 2018, 2019, 2021 and 2024, so editions do not follow a fixed rhythm
+- Smaller companion of SBCAS, the national symposium of the same SBC committee
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 9th edition
+  start: 2024-04-03
+  end: 2024-04-05
+  location: Ouro Preto, Brazil
+  url: https://sol.sbc.org.br/index.php/ercas/issue/view/1333
+  deadlines:
+  - kind: submission
+    date: 2024-02-15
+    label: As given in the proceedings
+  - kind: notification
+    date: 2024-03-12
+  - kind: camera_ready
+    date: 2024-03-21
+- year: 2026
+  label: 10th edition
+  start: 2026-11-03
+  end: 2026-11-04
+  location: Salvador, Brazil (UFBA)
+  url: https://ercas2026.ufba.br/
+  status: confirmed
+sources:
+- https://ercas2026.ufba.br/
+- https://ercas2026.ufba.br/sobre/
+- https://ercas2026.ufba.br/programacao/
+- https://centraldesistemas.sbc.org.br/ecos/ercas2026/
+- https://sol.sbc.org.br/index.php/ercas/index
+- https://sol.sbc.org.br/index.php/ercas/about
+- https://sol.sbc.org.br/index.php/ercas/issue/archive
+- https://sol.sbc.org.br/index.php/ercas/issue/view/1333
+- https://portal.core.edu.au/conf-ranks/?search=ERCAS&by=all&source=ICORE2026
+unverified:
+- No 2026 paper deadlines found; the event site promises digital proceedings, but the published programme shows only talks and short courses
+- 2026 proceedings not yet in the SOL archive when checked
+last_verified: 2027-01-01

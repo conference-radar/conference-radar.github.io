@@ -1,0 +1,53 @@
+id: eai-iotcare
+name: EAI IoTCare
+full_name: EAI International Conference on IoT and Big Data Technologies for HealthCare
+type: conference
+tier: minor
+areas: [systems, data, ai]
+region: europe
+language: english
+frequency: irregular
+organizer: EAI (European Alliance for Innovation)
+organizer_country: [europe]
+proceedings: EAI/Springer Innovations in Communication and Computing
+archival: true
+paused: The official site still shows the 2024 edition as the latest, no later edition announced (checked 2027-01-01)
+typical:
+  deadline_months: [9]
+  conference_months: [11, 12]
+links:
+  website: https://iotcare.eai-conferences.org/2024/
+notes:
+- EAI conference on IoT, big data and machine learning for healthcare
+- The 2024 proceedings appeared as a volume of the EAI/Springer Innovations in Communication and Computing book series
+- "Previous editions: Budapest 2016, virtual 2021 and 2022, Leicester 2023; the 2024 edition ran online"
+- Regular papers of 12 to 15 pages and short papers of 6 to 11 pages (2024)
+- Selected papers invited to the MONET journal
+- Related to but separate from EAI HealthyIoT
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 5th edition
+  start: 2024-12-07
+  end: 2024-12-08
+  location: Leicester, UK (online)
+  url: https://iotcare.eai-conferences.org/2024/
+  deadlines:
+  - kind: submission
+    date: 2024-09-01
+    label: Late track
+  - kind: notification
+    date: 2024-10-01
+    label: Late track
+  - kind: camera_ready
+    date: 2024-11-01
+sources:
+- https://iotcare.eai-conferences.org/2024/
+- https://iotcare.eai-conferences.org/2024/call-for-papers/index.html
+- https://iotcare.eai-conferences.org/2023/
+- https://doi.org/10.1007/978-3-031-90903-0
+- https://portal.core.edu.au/conf-ranks/?search=IoTCare&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2024 page does not show the main track dates
+- Not found in a mirror of the CCF list (ccfddl); ccf.org.cn itself was not checked

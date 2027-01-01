@@ -1,0 +1,60 @@
+id: cafcw
+name: CAFCW
+full_name: Computational Approaches for Cancer Workshop
+type: workshop
+tier: minor
+areas: [systems, ai]
+region: north-america
+language: english
+frequency: annual
+organizer: CAFCW organizing committee (UT MD Anderson Cancer Center, Icahn School of Medicine at Mount Sinai, National Cancer Institute, Oak Ridge National Laboratory and others), held with SC
+organizer_country: [usa]
+proceedings: None (non-archival; abstracts only, virtual posters stay online)
+archival: false
+typical:
+  deadline_months: [7, 9]
+  conference_months: [11]
+links:
+  website: https://www.cafcw.org/
+notes:
+- Half-day workshop on high performance computing, AI and data science for cancer research and care, held with the SC supercomputing conference
+- Held every year with SC since 2015; the 2026 edition was the 12th
+- Abstracts only (400 to 500 words, one page in 2025), reviewed by the program committee; talks are about 15 minutes
+- Separate student track; abstracts not selected for a talk may be invited to a virtual poster session
+- No proceedings in the recent calls; the 2017 edition had papers in a BMC Bioinformatics supplement
+- An SC registration that covers workshops is required, and one person must present on site
+editions:
+- year: 2025
+  label: 11th CAFCW
+  start: 2025-11-17
+  end: 2025-11-17
+  location: St. Louis, MO, USA (with SC25)
+  url: https://ncifrederick.cancer.gov/events/conferences/cafcw25
+  deadlines:
+  - kind: submission
+    date: 2025-07-23
+    label: Abstracts (extended from 2025-07-18)
+- year: 2026
+  label: 12th CAFCW
+  start: 2026-11-16
+  end: 2026-11-16
+  location: Chicago, IL, USA (with SC26)
+  url: https://www.cafcw.org/
+  deadlines:
+  - kind: submission
+    date: 2026-09-08
+    label: Abstracts
+  - kind: notification
+    date: 2026-09-22
+sources:
+- https://www.cafcw.org/
+- https://www.cafcw.org/services/
+- https://www.cafcw.org/about/
+- https://www.cafcw.org/past-computational-approaches-for-cancer-workshops/
+- https://ncifrederick.cancer.gov/events/conferences/cafcw25
+- https://ncifrederick.cancer.gov/events/conferences/cafcw25/abstracts
+- https://portal.core.edu.au/conf-ranks/?search=CAFCW&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- CAFCW 2027 not announced yet
+- Deadline time zone not stated

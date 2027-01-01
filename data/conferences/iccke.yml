@@ -1,0 +1,45 @@
+id: iccke
+name: ICCKE
+full_name: International Conference on Computer and Knowledge Engineering
+type: conference
+tier: minor
+areas: [general, ai, vision, data, software, security, networking]
+region: middle-east
+language: english
+frequency: annual
+organizer: Ferdowsi University of Mashhad
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [10, 11]
+links:
+  website: https://iccke.um.ac.ir/
+notes:
+- Annual computer engineering conference of Ferdowsi University of Mashhad, Iran; the 2022 edition was held online
+- Topics in the 2022 call include machine vision, machine learning, software and knowledge engineering, networks and security, and computer architecture
+- Papers of at most 6 A4 pages in English, presented in English (2022 call)
+- IEEE publishes the proceedings; the 2022 to 2025 volumes are registered by IEEE
+- Not listed in the CORE ICORE2026 portal
+editions:
+- year: 2024
+  label: 14th ICCKE
+  start: 2024-11-19
+  end: 2024-11-20
+  location: Mashhad, Iran
+- year: 2025
+  label: 15th ICCKE
+  start: 2025-10-28
+  end: 2025-10-29
+  location: Mashhad, Iran
+sources:
+- https://www.proceedings.com/content/083/083456webtoc.pdf
+- https://api.crossref.org/works/10.1109/iccke68588.2025
+- https://api.crossref.org/works/10.1109/iccke65377.2024
+- "https://api.crossref.org/works?query.container-title=Computer+and+Knowledge+Engineering+ICCKE&filter=from-pub-date:2021"
+- https://easychair.org/cfp/ICCKE2022
+- "https://portal.core.edu.au/conf-ranks/?search=ICCKE&by=all&source=ICORE2026"
+last_verified: 2027-01-01
+unverified:
+- The official site (iccke.um.ac.ir) could not be reached on 2027-01-01, so the 2026 edition and the 2024 and 2025 deadlines are not confirmed
+- Organizer and website are taken from the 2022 call

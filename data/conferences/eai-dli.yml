@@ -1,0 +1,69 @@
+id: eai-dli
+name: EAI DLI
+full_name: "EAI International Conference on Design, Learning and Innovation"
+type: conference
+tier: minor
+areas: [general]
+region: europe
+language: english
+frequency: biennial
+organizer: EAI (European Alliance for Innovation)
+organizer_country: [europe]
+proceedings: Springer LNICST
+archival: true
+indexing: [Web of Science, Compendex, Scopus, DBLP]
+typical:
+  deadline_months: [2, 12]
+  conference_months: [5]
+links:
+  website: https://designlearninginnovation.eai-conferences.org/2028/
+notes:
+- EAI conference on digital and emerging technology for design, education, interaction design, games and human-computer interaction
+- Proceedings in Springer LNICST; extended versions can go to EAI Endorsed Transactions journals
+- Recent editions were Aalborg 2023, Halmstad 2024 (fully online) and Copenhagen 2026; Bratislava follows in 2028, so it now runs every two years
+- Main and late track, double-blind review, full papers of 12 to 20 pages and short papers of 6 to 11 pages (2026)
+- Hybrid, in-person participation encouraged
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 10th edition
+  start: 2026-05-20
+  end: 2026-05-21
+  location: Aalborg University Copenhagen, Copenhagen, Denmark (hybrid)
+  url: https://designlearninginnovation.eai-conferences.org/2026/
+  deadlines:
+  - kind: submission
+    date: 2025-12-01
+    label: Main track
+  - kind: submission
+    date: 2026-02-03
+    label: Late track
+  - kind: notification
+    date: 2026-02-25
+    label: Main track
+  - kind: notification
+    date: 2026-03-30
+    label: Late track
+  - kind: camera_ready
+    date: 2026-04-15
+    label: Main track
+  - kind: camera_ready
+    date: 2026-04-30
+    label: Late track
+- year: 2028
+  label: 11th edition
+  start: 2028-05-18
+  end: 2028-05-19
+  location: Bratislava, Slovakia
+  url: https://designlearninginnovation.eai-conferences.org/2028/
+sources:
+- https://designlearninginnovation.eai-conferences.org/2026/
+- https://designlearninginnovation.eai-conferences.org/2026/call-for-paper/
+- https://designlearninginnovation.eai-conferences.org/2028/
+- https://designlearninginnovation.eai-conferences.org/2024/
+- https://doi.org/10.1007/978-3-032-39734-8
+- https://portal.core.edu.au/conf-ranks/?search=Design%2C+Learning&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- 2028 deadlines are still shown as TBA
+- Not found in a mirror of the CCF list (ccfddl); ccf.org.cn itself was not checked

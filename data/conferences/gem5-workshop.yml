@@ -1,0 +1,52 @@
+id: gem5-workshop
+name: gem5 Workshop
+full_name: gem5 Workshop (held with ISCA)
+type: workshop
+tier: minor
+areas: [systems]
+region: worldwide
+language: english
+frequency: annual
+organizer: gem5 community
+organizer_country: [international]
+proceedings: None (non-archival; talks only)
+archival: false
+typical:
+  deadline_months: [4]
+  conference_months: [6]
+links:
+  website: https://www.gem5.org/events
+notes:
+- Community workshop on the gem5 computer architecture simulator and research that uses it
+- Held with ISCA in Orlando (2023), Buenos Aires (2024), Tokyo (2025) and Raleigh (2026)
+- Submission is a one-page proposal for a 20-minute talk, double-blind, through HotCRP; there are no papers
+- A small program committee from maintainers, industry and students picks the talks
+- At least one presenter per talk must attend in person (2026)
+- Topics include new features and models, tools, industrial use, software engineering and case studies
+editions:
+- year: 2026
+  label: At ISCA 2026
+  start: 2026-06-27
+  end: 2026-06-27
+  location: Raleigh, NC, USA
+  url: https://www.gem5.org/events/isca-2026
+  deadlines:
+  - kind: submission
+    date: 2026-04-24
+    time: "23:59"
+    tz: AoE
+    label: One-page talk proposals
+  - kind: notification
+    date: 2026-05-01
+sources:
+- https://www.gem5.org/events/isca-2026
+- https://www.gem5.org/events
+- https://www.gem5.org/events/isca-2025
+- https://www.gem5.org/events/isca-2024
+- https://www.gem5.org/events/isca-2023
+- https://ieeetcca.org/2026/03/22/call-for-presentations-gem5-workshop-at-isca-2026/
+- https://go.mail-archive.com/gem5-dev@gem5.org/msg45052.html
+- https://iscaconf.org/isca2027/
+unverified:
+- No workshop at ISCA 2027 (Atlanta, June 2027) was announced on the gem5 events page as of 2027-01-01
+last_verified: 2027-01-01

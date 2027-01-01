@@ -1,0 +1,60 @@
+id: cips
+name: CIPS
+full_name: International Conference on Integrated Power Electronics Systems
+type: conference
+tier: minor
+areas: [communications]
+region: europe
+language: english
+frequency: biennial
+organizer: VDE (Power Engineering Society ETG) and ECPE European Center for Power Electronics
+organizer_country: [europe]
+proceedings: IEEE Xplore (also VDE Verlag, ETG-Fachbericht series)
+archival: true
+typical:
+  deadline_months: [9]
+  conference_months: [3]
+links:
+  website: https://www.cips.eu/en
+notes:
+- Power electronics conference on packaging and interconnects, wide bandgap devices, hybrid and mechatronic integration, reliability and EMC
+- Held every two years in March; 2024 Dusseldorf, 2026 Dresden, 2028 Wroclaw
+- Two-stage review; a two-page abstract first, then a peer-reviewed full paper of four to eight pages
+- Accepted full papers go into the CIPS proceedings and IEEE Xplore; enhanced versions can be submitted to IEEE TPEL or OJPEL
+- More than 250 participants and an exhibition with 18 companies and organizations in 2026
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 14th edition
+  start: 2026-03-10
+  end: 2026-03-12
+  location: Dresden, Germany
+  url: https://www.cips.eu/en/cips-2026-power-electronics-as-a-key-enabler
+  deadlines:
+  - kind: abstract
+    date: 2025-09-23
+  - kind: notification
+    date: 2025-11-21
+    label: Preliminary acceptance
+  - kind: submission
+    date: 2025-12-19
+    label: Full paper
+- year: 2028
+  label: 15th edition
+  start: 2028-03-14
+  end: 2028-03-16
+  location: Wroclaw, Poland (Congress Center Wroclaw)
+  url: https://www.cips.eu/en
+sources:
+- https://www.cips.eu/en
+- https://www.cips.eu/en/contact
+- https://www.cips.eu/en/cips-2026-power-electronics-as-a-key-enabler
+- https://www.cips.eu/en/2024
+- https://www.ecpe.org/index.php?eID=dumpFile&f=45953&t=f&token=72306355d067d42a40962d175c0e748b825c2f40
+- https://www.vde.com/en/events/event-detailpage?id=23543&type=vde%7Cvdb
+- https://portal.core.edu.au/conf-ranks/?search=CIPS&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- No deadlines published yet for CIPS 2028
+- The final acceptance date in the 2026 call is printed as 16.02.2025, an apparent typo, so it is left out
+- CCF 2026 list not checked for this venue

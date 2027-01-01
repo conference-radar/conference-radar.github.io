@@ -1,0 +1,53 @@
+id: disrpt
+name: DISRPT
+full_name: Shared Task on Discourse Relation Parsing and Treebanking
+type: workshop
+tier: minor
+areas: [nlp, ai]
+region: worldwide
+language: english
+frequency: biennial
+organizer: DISRPT organizing committee (Georgetown University, University of Pittsburgh, IRIT Toulouse, University of British Columbia in 2025)
+organizer_country: [usa, europe, canada]
+proceedings: ACL Anthology
+archival: true
+links:
+  website: https://sites.google.com/view/disrpt2025/
+notes:
+- Shared task on discourse processing across formalisms and languages, with its own proceedings volume in the ACL Anthology
+- Three tasks in 2025, namely discourse segmentation, connective identification and relation classification
+- Held every two years (2019, 2021, 2023, 2025); the 2023 edition ran with the CODI workshop at ACL 2023 and the 2025 edition with CODI-CRAC at EMNLP 2025
+- Systems must be accompanied by a paper in the ACL template, up to 8 pages; submissions are not anonymized
+- The 2025 closed track limited systems to 4 billion parameters; larger or closed models were not ranked
+- Small venue, with 6 papers in the 2025 proceedings
+- Not listed in ICORE2026 and not on the CCF 2026 list
+editions:
+- year: 2025
+  start: 2025-11-09
+  end: 2025-11-09
+  location: Suzhou, China (co-located with EMNLP 2025)
+  url: https://sites.google.com/view/disrpt2025/
+  deadlines:
+  - kind: submission
+    date: 2025-08-04
+    label: Systems and papers
+  - kind: notification
+    date: 2025-09-12
+  - kind: camera_ready
+    date: 2025-09-19
+sources:
+- https://sites.google.com/view/disrpt2025/
+- https://sites.google.com/view/disrpt2025/call-for-participation
+- https://sites.google.com/view/disrpt2025/submission
+- https://sites.google.com/view/disrpt2025/organization
+- https://sites.google.com/view/disrpt2025/registration
+- https://sites.google.com/view/disrpt2023/
+- https://aclanthology.org/volumes/2025.disrpt-1/
+- https://aclanthology.org/venues/disrpt/
+- https://portal.core.edu.au/conf-ranks/?search=DISRPT&by=all&source=ICORE2026
+- https://github.com/ccfddl/ccf-deadlines (CCF 2026 list mirror)
+last_verified: 2027-01-01
+unverified:
+- The 2025 schedule gives August 4 for papers, while the submission page says August 1
+- No 2027 edition announced as of 2027-01-01
+- Typical months not given because the host conference changes (May deadline and July workshop in 2023, August deadline and November workshop in 2025)

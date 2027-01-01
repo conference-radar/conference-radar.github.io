@@ -1,0 +1,59 @@
+id: enumath
+name: ENUMATH
+full_name: European Conference on Numerical Mathematics and Advanced Applications
+type: conference
+tier: minor
+areas: [general, systems]
+region: europe
+language: english
+frequency: biennial
+organizer: ENUMATH program committee with a host university (Heidelberg University in 2025)
+organizer_country: [europe]
+proceedings: Springer Lecture Notes in Computational Science and Engineering (after the conference)
+archival: true
+rank:
+  core: Unranked
+fee: 480 EUR regular, 280 EUR student (2025, early bird)
+typical:
+  deadline_months: [5]
+  conference_months: [9]
+links:
+  website: https://enumath2025.eu/
+notes:
+- Numerical mathematics, scientific computing, uncertainty quantification, reduced order models, optimization and scientific machine learning
+- Every two years since Paris 1995, except that no edition took place between 2019 and 2023
+- Talks are selected from abstracts; contributed talks, posters and minisymposia
+- Papers are optional, due after the conference and peer-reviewed for the Springer volume (up to 10 pages for the 2023 edition)
+- The 2023 proceedings fill two volumes of Lecture Notes in Computational Science and Engineering (LNCSE)
+- Not listed in ICORE2026
+editions:
+- year: 2023
+  start: 2023-09-04
+  end: 2023-09-08
+  location: Lisbon, Portugal
+  url: https://enumath2023.com/
+- year: 2025
+  start: 2025-09-01
+  end: 2025-09-05
+  location: Heidelberg, Germany
+  url: https://enumath2025.eu/
+  deadlines:
+  - kind: abstract
+    date: 2025-05-15
+  - kind: other
+    date: 2026-02-28
+    label: Papers for the proceedings (after the conference)
+sources:
+- https://enumath2025.eu/
+- https://enumath2025.eu/dates_and_fees/
+- https://enumath2025.eu/registration/
+- https://enumath2025.eu/proceedings/
+- https://enumath2023.com/
+- https://enumath2023.com/proceedings/
+- https://api.crossref.org/works/10.1007/978-3-031-86173-4
+- https://portal.core.edu.au/conf-ranks/?search=ENUMATH&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2025 proceedings page names Springer but not the book series; the series given is that of the 2023 volumes
+- No official page for a 2027 edition found
+- Deadline time zone not stated

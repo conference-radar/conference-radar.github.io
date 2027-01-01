@@ -1,0 +1,74 @@
+id: hot-chips
+name: Hot Chips
+full_name: "IEEE Hot Chips: A Symposium on High Performance Chips (HCS)"
+type: conference
+tier: major
+areas: [systems, ai]
+region: north-america
+language: english
+frequency: annual
+organizer: Hot Chips organizing and steering committees, with the IEEE Computer Society
+organizer_country: [usa]
+proceedings: IEEE Xplore (presentation slides and posters)
+archival: true
+indexing: [IEEE Xplore, DBLP]
+rank:
+  core: C
+  ccf: B
+typical:
+  deadline_months: [3, 4]
+  conference_months: [8]
+links:
+  website: https://hotchips.org/
+  dblp: https://dblp.org/db/conf/hotchips/index.html
+notes:
+- Symposium on high-performance processors and other chips, held every August in Silicon Valley since 1989
+- Industry-leaning; most talks present real products from chip companies, selected by a program committee from industry and academia
+- Submissions are extended abstracts of up to 2 pages; no full paper is needed
+- Talks are 30 minutes, and the slides and posters are published in the proceedings
+- Student posters on applied university research are encouraged
+- Authors of selected presentations are invited to submit a full paper to a special issue of IEEE Micro
+- Slides and videos of past editions are free on the website
+- The organizers say it typically attracts more than 500 attendees
+- COOL Chips in Japan is a separate IEEE symposium on a similar topic
+editions:
+- year: 2026
+  start: 2026-08-23
+  end: 2026-08-25
+  location: Palo Alto, California, USA
+  url: https://hc2026.hotchips.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-04-08
+    label: Extended abstract (extended from 2026-03-29)
+  - kind: camera_ready
+    date: 2026-07-17
+- year: 2027
+  start: 2027-08-22
+  end: 2027-08-24
+  location: Stanford, California, USA (Memorial Auditorium) and online
+  url: https://hotchips.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-03-23
+    label: Extended abstract for presentation or poster
+  - kind: camera_ready
+    date: 2027-07-30
+sources:
+- https://hotchips.org/
+- https://hotchips.org/call_for_contrib/
+- https://hotchips.org/about/
+- https://hotchips.org/about/committees/
+- https://hc2026.hotchips.org/
+- https://hc2026.hotchips.org/call_for_contrib/
+- https://www.computer.org/conferences/cfp-ieee-hot-chips
+- https://api.crossref.org/works/10.1109/hcs66204.2025.11154409
+- https://portal.core.edu.au/conf-ranks/?search=Hot+Chips&by=all&source=ICORE2026
+- https://github.com/ccfddl/ccf-deadlines/blob/main/.readme_assets/ccf_recommended_2026.pdf
+unverified:
+- Notification is announced only as early May for both 2026 and 2027
+- The 2026 proceedings were not checked in IEEE Xplore; 2024 and 2025 have IEEE DOIs
+- Registration fee and acceptance rate
+last_verified: 2027-01-01

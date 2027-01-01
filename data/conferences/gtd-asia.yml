@@ -1,0 +1,60 @@
+id: gtd-asia
+name: IEEE PES GTD Asia
+full_name: IEEE PES Generation, Transmission and Distribution Grand International Conference and Exposition Asia
+type: conference
+tier: minor
+areas: [communications, general]
+region: asia-pacific
+language: english
+organizer: IEEE Power & Energy Society (PES)
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  deadline_months: [2]
+  conference_months: [9, 11]
+links:
+  website: https://www.ieeegtd2027.org/
+notes:
+  - Asian power and energy conference of IEEE PES, held together with a large industry exposition
+  - Topics include generation and storage, networks, new loads such as data centres, and digital solutions (grid automation, digital twins, cybersecurity, AI for forecasting)
+  - Held in Bangkok in 2019 and 2025; the 2027 edition in Melbourne is the first in Australia
+  - Papers are in English and checked with IEEE PDF eXpress; the 2019 and 2025 papers were published by IEEE
+  - Accepted presenting authors must register by May 2027 to stay in the 2027 program
+  - Different from IEEE PES GT&D Latin America
+  - Not listed in ICORE2026 or the CCF list
+editions:
+  - year: 2025
+    start: 2025-11-26
+    end: 2025-11-29
+    location: Bangkok, Thailand
+    url: https://ieee-pes.org/calendar/2025-ieee-pes-gtd-conference-and-exposition-asia/
+    status: confirmed
+  - year: 2027
+    start: 2027-09-29
+    end: 2027-10-02
+    location: Melbourne, Australia
+    url: https://www.ieeegtd2027.org/
+    status: confirmed
+    deadlines:
+      - kind: submission
+        date: 2027-02-22
+        time: "23:59"
+        tz: AEST
+        label: Papers
+sources:
+  - https://www.ieeegtd2027.org/
+  - https://www.ieeegtd2027.org/pages/program/call-for-papers
+  - https://www.ieeegtd2027.org/pages/registration/registration
+  - https://www.ieeegtd2027.org/pages/about/organising-committee
+  - https://ieee-pes.org/events/upcoming-events/
+  - https://ieee-pes.org/calendar/2025-ieee-pes-gtd-conference-and-exposition-asia/
+  - https://api.crossref.org/works/10.1109/gtdasia60461.2025.11313265
+  - https://ewh.ieee.org/conf/pes/gtd/2019/a_call1.html
+  - https://portal.core.edu.au/conf-ranks/?search=GTD&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+  - 2027 notification is announced only as April 2027, without a day
+  - The 2027 call does not name the proceedings; IEEE publication is based on the 2019 and 2025 editions
+  - 2025 paper deadlines not found on an official page that is still online
+  - Regular interval between editions not stated

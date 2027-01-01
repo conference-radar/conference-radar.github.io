@@ -1,0 +1,55 @@
+id: gpr
+name: GPR
+full_name: International Conference on Ground Penetrating Radar
+type: conference
+tier: minor
+areas: [communications]
+region: worldwide
+language: english
+frequency: biennial
+organizer: Host university of each edition (Northumbria University in 2026), with technical sponsorship from IEEE UK and Ireland chapters in 2026
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+fee: "450 GBP early-bird, 550 GBP normal; students 350 and 450 GBP (2026)"
+typical:
+  deadline_months: [1, 2]
+  conference_months: [6]
+links:
+  website: https://gpr2026.org/
+notes:
+  - Main conference series on ground penetrating radar, held every two years since 1986; the 2020 and 2022 editions were both hosted by Golden, Colorado
+  - Topics include antennas and radar systems, signal and image processing, machine learning, modelling and inversion, security (landmine detection), engineering and space applications
+  - Two options, a one-page abstract (not published) or a full paper of 4 to 6 pages (IEEE Xplore)
+  - Rotates between continents (Rapperswil 2018, Golden 2022, Changchun 2024, Newcastle 2026)
+  - 2026 had 221 delegates from 30 countries and 137 papers; 47 full papers are in IEEE Xplore
+  - Best Student Paper Award
+  - Alternates with the IWAGPR workshop, which is held in odd years
+  - Memorial University, Newfoundland and Labrador, Canada, won the bid to host GPR 2028
+  - Not listed in ICORE2026
+editions:
+  - year: 2026
+    start: 2026-06-23
+    end: 2026-06-26
+    location: Northumbria University, Newcastle upon Tyne, United Kingdom
+    url: https://gpr2026.org/
+    status: confirmed
+    deadlines:
+      - kind: submission
+        date: 2026-02-23
+        label: Abstracts and full papers (extended from 2026-01-23)
+      - kind: notification
+        date: 2026-04-20
+        label: (extended from 2026-04-13)
+      - kind: camera_ready
+        date: 2026-05-11
+sources:
+  - https://gpr2026.org/
+  - https://gpr2026.org/authors.shtml
+  - https://gpr2026.org/history.shtml
+  - https://gpr2026.org/news.shtml
+  - https://gpr2026.org/registration.shtml
+  - https://portal.core.edu.au/conf-ranks/?search=Ground+Penetrating&by=all&source=ICORE2026
+unverified:
+  - GPR 2028 dates and website not announced as of 2027-01-01 (only the host is known)
+last_verified: 2027-01-01

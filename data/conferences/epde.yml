@@ -1,0 +1,93 @@
+id: epde
+name: E&PDE
+full_name: International Conference on Engineering and Product Design Education
+type: conference
+tier: minor
+areas: [general]
+region: europe
+language: english
+frequency: annual
+organizer: Design Society (Design Education Special Interest Group) and Institution of Engineering Designers (IED), with a host university
+organizer_country: [europe]
+proceedings: Design Society library (DS series, open download, with DOI, ISSN and ISBN)
+archival: true
+rank:
+  core: Unranked
+fee: 420 GBP early, 470 GBP late (2026); 2027 fees not yet published
+typical:
+  deadline_months: [3]
+  conference_months: [9]
+links:
+  website: https://epde.info/
+notes:
+- Conference series on teaching engineering and product design, held since 1999; 29th edition in 2027
+- The topic is design education, not technical EECS results
+- Two-step submission with an abstract of up to 250 words in November, then the full paper in March
+- Double-blind peer review
+- A separate visual papers track takes papers told mainly through sketches; these appear in online visual proceedings, not in the main volume
+- Each published paper needs its own paying author
+- Recent hosts are London 2022, Barcelona 2023, Birmingham 2024, Malta 2025 and Bristol 2026
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 28th edition
+  start: 2026-09-02
+  end: 2026-09-04
+  location: Bristol, UK
+  url: https://epde.info/2026/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2025-11-17
+  - kind: notification
+    date: 2025-12-15
+    label: Abstracts
+  - kind: submission
+    date: 2026-03-02
+    label: Full papers and visual papers
+  - kind: notification
+    date: 2026-04-13
+    label: Full papers
+  - kind: other
+    date: 2026-04-13
+    label: Workshop proposals
+  - kind: camera_ready
+    date: 2026-05-18
+- year: 2027
+  label: 29th edition
+  start: 2027-08-25
+  end: 2027-08-27
+  location: Delft, Netherlands
+  url: https://epde.info/2027/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-11-09
+  - kind: notification
+    date: 2026-12-14
+    label: Abstracts
+  - kind: submission
+    date: 2027-03-01
+    label: Full papers and visual papers
+  - kind: notification
+    date: 2027-04-19
+    label: Full papers
+  - kind: other
+    date: 2027-04-19
+    label: Workshop proposals
+  - kind: camera_ready
+    date: 2027-05-10
+sources:
+- https://epde.info/
+- https://epde.info/2027/
+- https://epde.info/2027/deadlines/
+- https://epde.info/2027/organising-committee/
+- https://epde.info/2027/visual-papers-track/
+- https://epde.info/2026/
+- https://epde.info/2026/deadlines/
+- https://epde.info/2026/registration/
+- https://portal.core.edu.au/conf-ranks/?search=EPDE&by=all&source=ICORE2026
+unverified:
+- The 2027 home page gives the full paper deadline as "Monday 1st May 2027", but 1 May 2027 is a Saturday; the date here is Monday 1 March 2027 from the deadlines page
+- Deadlines are stated as midnight GMT, without saying which end of the day
+last_verified: 2027-01-01

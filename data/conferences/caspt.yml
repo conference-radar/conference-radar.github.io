@@ -1,0 +1,67 @@
+id: caspt
+name: CASPT
+full_name: International Conference on Advanced Systems in Public Transport
+type: conference
+tier: minor
+areas: [data, ai, general]
+region: worldwide
+language: english
+frequency: irregular
+organizer: CASPT Scientific Committee with a local host university (Kyoto University in 2025, KTH Royal Institute of Technology in 2027)
+organizer_country: [international]
+proceedings: None (participants only)
+archival: false
+typical:
+  deadline_months: [11]
+  conference_months: [6, 7]
+links:
+  website: https://caspt.org/
+notes:
+- Conference on planning, scheduling, operation and control of public transport, with operations research, AI and data driven methods
+- Started in 1975 as Computer-Aided Scheduling of Public Transport; about every three years, but the 2027 edition follows two years after 2025
+- Held jointly with the Transit Data workshop on passive data such as smart cards and vehicle location; Transit Data also meets in years without CASPT
+- Research papers of up to 8 pages and practitioner papers of up to 4 pages, peer reviewed through EasyChair
+- Papers of the 2025 edition were shared with participants only; selected papers are invited to journal special issues
+- Recent hosts were Brisbane 2018, Tel Aviv 2022 and Kyoto 2025; Stockholm is next in 2027
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 16th CASPT
+  start: 2025-06-30
+  end: 2025-07-04
+  location: Kyoto, Japan
+  url: https://caspt.org/program/
+  deadlines:
+  - kind: submission
+    date: 2024-11-30
+    label: Regular papers (extended from 2024-10-31)
+  - kind: submission
+    date: 2025-01-31
+    label: Short communication papers
+  - kind: notification
+    date: 2025-02-28
+- year: 2027
+  label: 17th CASPT
+  start: 2027-06-21
+  end: 2027-06-24
+  location: KTH Royal Institute of Technology, Stockholm, Sweden
+  url: https://www.caspt-transitdata2027.conf.kth.se/
+  deadlines:
+  - kind: submission
+    date: 2026-11-15
+    label: Research and practitioner papers (extended from 2026-10-16)
+  - kind: notification
+    date: 2027-02-01
+sources:
+- https://caspt.org/
+- https://caspt.org/about-the-conference/
+- https://www.caspt-transitdata2027.conf.kth.se/
+- https://www.caspt-transitdata2027.conf.kth.se/call-for-papers
+- https://www.caspt-transitdata2027.conf.kth.se/conference
+- https://easychair.org/cfp/CASPT2025
+- https://easychair.org/smart-program/CASPT2025/
+- https://portal.core.edu.au/conf-ranks/?search=CASPT&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- 2027 registration fees and the special issue journals are not announced yet
+- Deadline time zone not stated

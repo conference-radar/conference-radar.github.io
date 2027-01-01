@@ -1,0 +1,75 @@
+id: expat
+name: exp.at
+full_name: Experiment@ International Conference
+type: conference
+tier: minor
+areas: [general, ai]
+region: europe
+language: english
+frequency: biennial
+organizer: University of Porto and University of Coimbra, with the Atlantic Technical University (2027)
+organizer_country: [europe]
+proceedings: IEEE Xplore
+archival: true
+fee: Authors 520 EUR, IEEE members 500 EUR, students 340 EUR (2025, early)
+typical:
+  deadline_months: [3, 4]
+  conference_months: [6, 9, 11]
+links:
+  website: https://expat.org.pt/
+notes:
+- Conference on online, remote and virtual experimentation, held since 2011; 2027 is the 8th edition
+- Topics now also include AI, extended reality, digital twins, cyber-physical systems, robotics and digital health
+- Technical support of the IEEE Industrial Electronics Society and the IEEE Education Society (2025; planned for 2027)
+- Double-blind review (2025 and 2027); full papers of 4 to 6 pages and demos of 2 to 3 pages
+- All editions up to 2025 were in Portugal; 2027 is the first one in Cabo Verde
+- Also written expat (for example expat'27)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 7th edition
+  start: 2025-09-03
+  end: 2025-09-05
+  location: Horta, Faial, Azores, Portugal
+  url: https://expat.org.pt/expat25/
+  deadlines:
+  - kind: submission
+    date: 2025-03-23
+    label: Full papers and demos (extended from 2025-03-02)
+  - kind: notification
+    date: 2025-05-09
+    label: Delayed from 2025-04-27
+  - kind: camera_ready
+    date: 2025-05-25
+- year: 2027
+  label: 8th edition
+  start: 2027-11-10
+  end: 2027-11-12
+  location: Mindelo, São Vicente, Cabo Verde
+  url: https://expat.org.pt/expat27/
+  status: confirmed
+  deadlines:
+  - kind: other
+    date: 2027-02-16
+    label: Proposals for special sessions and round-table discussions
+  - kind: submission
+    date: 2027-04-09
+    label: Full papers and demos
+  - kind: notification
+    date: 2027-05-30
+  - kind: camera_ready
+    date: 2027-06-25
+sources:
+- https://expat.org.pt/
+- https://expat.org.pt/about/
+- https://expat.org.pt/expat27/
+- https://expat.org.pt/expat27/dates/
+- https://expat.org.pt/expat27/calls/
+- https://expat.org.pt/expat25/
+- https://expat.org.pt/expat25/dates/
+- https://expat.org.pt/expat25/submission/
+- https://expat.org.pt/expat25/publications/
+- https://expat.org.pt/expat25/registration/
+- https://expat.org.pt/archive/proceedings/
+- https://portal.core.edu.au/conf-ranks/?search=Experiment%40&by=all&source=ICORE2026
+last_verified: 2027-01-01

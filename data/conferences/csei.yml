@@ -1,0 +1,52 @@
+id: csei
+name: CSEI
+full_name: International Conference on Computer Science and Educational Informatization
+type: conference
+tier: minor
+areas: [general, ai]
+region: china
+language: english
+frequency: annual
+organizer: China Computer Federation (CCF) and its Computer Applications Technical Committee, with a host university (Inner Mongolia Normal University in 2025)
+organizer_country: [china]
+proceedings: Springer CCIS
+archival: true
+indexing: [EI]
+typical:
+  deadline_months: [8, 10]
+  conference_months: [11, 12]
+links:
+  website: https://conf.ccf.org.cn/csei2025
+notes:
+- CCF conference on computer science education, educational data mining, AI in education and engineering education
+- Accepted papers are published in Springer Communications in Computer and Information Science (CCIS); some are recommended to journals for a second review round
+- Papers in English in Springer CCIS format, double-blind review, submission through the CCF conference system
+- The sixth edition was in Haikou in November 2024 and the seventh in Hohhot in December 2025
+- Different from CSTE (International Conference on Computer Science and Technologies in Education)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 7th CSEI
+  start: 2025-12-12
+  end: 2025-12-14
+  location: Hohhot, China
+  url: https://conf.ccf.org.cn/csei2025
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-10-31
+    label: Papers (extended from 2025-08-30)
+  - kind: notification
+    date: 2025-11-20
+    label: Extended from 2025-10-20
+  - kind: camera_ready
+    date: 2025-11-30
+sources:
+- https://conf.ccf.org.cn/csei2025
+- https://www.ccf.org.cn/Media_list/TC/2025-06-18/845618.shtml
+- https://api.crossref.org/works/10.1007/978-981-96-3738-6
+- https://portal.core.edu.au/conf-ranks/?search=CSEI&by=all&source=ICORE2026
+unverified:
+- No page for a 2026 edition was found as of 2027-01-01
+- Whether the 2025 CCIS volume has appeared; the 2025 site also links to a Wiley Online Library collection named CSEI-2025, which could not be opened
+last_verified: 2027-01-01

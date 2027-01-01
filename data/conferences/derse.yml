@@ -1,0 +1,69 @@
+id: derse
+name: deRSE
+full_name: Conference for Research Software Engineering in Germany
+type: conference
+tier: minor
+areas: [software, general]
+region: europe
+language: english
+frequency: annual
+organizer: de-RSE e.V. with a local host university
+organizer_country: [europe]
+proceedings: ECEASST (Electronic Communications of the EASST), post-conference proceedings
+archival: true
+indexing: [Scopus, DBLP]
+typical:
+  deadline_months: [10, 11]
+  conference_months: [2, 3]
+links:
+  website: https://de-rse.org/en/events.html
+notes:
+- Community conference of the German research software engineering association, open to participants from any country and discipline
+- Calls for talks, posters, demos, tutorials, workshops and meet-ups; submissions are peer reviewed
+- Contributors to deRSE26 were invited to submit a full paper after the conference to a peer-reviewed volume of the open-access journal ECEASST, free of charge
+- 2027 is the seventh edition, co-located with the German software engineering conference SE 2027
+- "2027 focus areas: generative and agentic AI, research on research software, and research software security"
+- Not listed in CORE ICORE2026
+editions:
+- year: 2026
+  start: 2026-03-03
+  end: 2026-03-05
+  location: Stuttgart, Germany
+  url: https://events.hifis.net/event/2945/
+  deadlines:
+  - kind: submission
+    date: 2025-10-31
+    time: "23:59"
+    tz: CET
+    label: Abstracts (talks, posters, demos, interactive sessions)
+  - kind: notification
+    date: 2025-12-14
+  - kind: other
+    date: 2026-05-20
+    label: Post-conference proceedings papers
+- year: 2027
+  start: 2027-02-23
+  end: 2027-02-25
+  location: Dortmund, Germany
+  url: https://events.hifis.net/event/4318/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-11-07
+    time: "23:59"
+    tz: CET
+    label: Talks, posters, demos, interactive sessions (extended from 2026-10-31)
+  - kind: notification
+    date: 2026-12-07
+sources:
+- https://de-rse.org/en/events.html
+- https://de-rse.org/en/deRSE27/
+- https://events.hifis.net/event/4318/
+- https://events.hifis.net/event/4318/abstracts/
+- https://events.hifis.net/event/2945/
+- https://events.hifis.net/event/2945/abstracts/
+- https://events.hifis.net/event/2945/page/848-conference-proceedings
+- https://portal.core.edu.au/conf-ranks/?search=deRSE&by=all&source=ICORE2026
+unverified:
+- Post-conference proceedings for deRSE27 are not announced yet
+last_verified: 2027-01-01

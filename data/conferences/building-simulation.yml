@@ -1,0 +1,93 @@
+id: building-simulation
+name: Building Simulation (BS)
+full_name: IBPSA International Building Simulation Conference
+type: conference
+tier: minor
+areas: [general]
+region: worldwide
+language: english
+frequency: biennial
+organizer: International Building Performance Simulation Association (IBPSA) with a local host (IBPSA Australasia and AIRAH in 2025, TU Wien in 2027)
+organizer_country: [international]
+proceedings: IBPSA Building Simulation Conference Proceedings (ISSN 2522-2708, open online at publications.ibpsa.org)
+archival: true
+fee: 950 EUR regular, 550 EUR student (2027, early until March 31); 1250 EUR and 750 EUR later
+typical:
+  deadline_months: [1, 3]
+  conference_months: [8, 9]
+links:
+  website: https://ibpsa.org/conferences/
+notes:
+- Main international conference on building performance simulation; held in odd years, series since 1989
+- "Topics: energy and climate simulation of buildings and districts, smart buildings and controls, simulation methods and new tools"
+- Two stages, a 400-word abstract first and then a full paper (research up to 8 pages, practice up to 4 pages); double-blind review
+- All papers since 1989 are available as PDF on the IBPSA publications site
+- Recent hosts were Rome 2019, Bruges 2021, Shanghai 2023 and Brisbane 2025; Vienna is next in 2027
+- Application venue for building engineering, not a core computer science one
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 19th IBPSA Conference
+  start: 2025-08-24
+  end: 2025-08-27
+  location: Brisbane, Australia
+  url: https://bs2025.org/
+  deadlines:
+  - kind: abstract
+    date: 2024-07-31
+    label: Abstracts
+  - kind: notification
+    date: 2024-11-30
+    label: Abstract acceptance
+  - kind: submission
+    date: 2025-03-17
+    label: Full papers (final deadline after an extension)
+  - kind: notification
+    date: 2025-04-30
+    label: Paper review
+  - kind: other
+    date: 2025-06-16
+    label: Revised papers
+  - kind: notification
+    date: 2025-07-06
+    label: Paper acceptance
+  - kind: camera_ready
+    date: 2025-07-21
+- year: 2027
+  start: 2027-08-29
+  end: 2027-09-01
+  location: Vienna, Austria
+  url: https://bs2027.org/
+  deadlines:
+  - kind: abstract
+    date: 2026-09-16
+    label: Abstracts (extended from 2026-09-01)
+  - kind: notification
+    date: 2026-11-10
+    label: Abstract acceptance (changed from 2026-10-25)
+  - kind: submission
+    date: 2027-01-15
+    label: Full papers, accepted abstracts only
+  - kind: other
+    date: 2027-01-17
+    label: Workshop proposals
+  - kind: notification
+    date: 2027-03-22
+    label: Paper review
+  - kind: camera_ready
+    date: 2027-05-31
+    label: Revised full papers
+sources:
+- https://bs2027.org/
+- https://bs2027.org/submissions/
+- https://bs2027.org/registration/
+- https://bs2027.org/wp-content/uploads/2026/08/bs2027-guidelines-for-authors-final.pdf
+- https://bs2025.org/
+- https://bs2025.org/papers/
+- https://bs2025.org/updates/conftool-submission-date-error-update/
+- https://ibpsa.org/conferences/
+- https://publications.ibpsa.org/building-simulation-conference-proceedings/
+- https://portal.core.edu.au/conf-ranks/?search=Building+Simulation&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Deadline time zone for 2027 not stated

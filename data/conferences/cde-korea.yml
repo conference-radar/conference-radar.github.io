@@ -1,0 +1,91 @@
+id: cde-korea
+name: CDE Conference (Korea)
+full_name: Society for Computational Design and Engineering Conference (winter and summer)
+name_local: 한국CDE학회 학술대회 (동계/하계)
+type: conference
+tier: domestic
+areas: [general, ai]
+region: korea
+language: korean
+frequency: multiple-per-year
+organizer: Society for Computational Design and Engineering (한국CDE학회, formerly the Society of CAD/CAM Engineers)
+organizer_country: [korea]
+proceedings: Society proceedings (학술발표회논문집; the public archive on the society site ends in 2017)
+archival: false
+rank:
+  core: Unranked
+fee: 230,000 KRW student member, 280,000 KRW member, 360,000 KRW non-member, 160,000 KRW undergraduate (winter 2027, pre-registration)
+typical:
+  deadline_months: [7, 12]
+  conference_months: [1, 2, 8]
+links:
+  website: https://www.cde.or.kr/html/?pmode=event
+notes:
+- Domestic conference of the Korean CDE society, held twice a year (winter in January or February, summer in August)
+- Topics include CAD/CAM/CAE, digital twins, physical AI, smart manufacturing, LLM and agentic AI, autonomous vehicles, VR/AR and HCI
+- Oral presenters choose between a text abstract, an extended abstract of about 3 pages and a full paper of about 7 pages; posters need only an abstract
+- Poster presenters also submit a video of about 2 minutes, which goes on the society's YouTube channel
+- Conference papers are separate from the society's journals (Korean journal and the English JCDE)
+- The winter edition is usually at a ski resort in Pyeongchang
+- Different from the Spanish Conference on Electron Devices, which is also called CDE
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: Winter
+  start: 2026-02-09
+  end: 2026-02-12
+  location: Mona Yongpyong, Pyeongchang, Korea
+  url: https://www.cde.or.kr/html/?pmode=inputOldList&smode=view&part=&intAcSeq=259
+  deadlines:
+  - kind: abstract
+    date: 2025-12-26
+    label: Presentation application
+  - kind: submission
+    date: 2026-01-02
+    label: Final paper
+- year: 2026
+  label: Summer
+  start: 2026-08-19
+  end: 2026-08-22
+  location: Booyoung Hotel and Resort, Jeju, Korea
+  url: https://www.cde.or.kr/html/?pmode=inputOldList&smode=view&part=&intAcSeq=260
+  deadlines:
+  - kind: abstract
+    date: 2026-07-03
+    label: Presentation application (extended from 2026-06-26)
+  - kind: submission
+    date: 2026-07-10
+    label: Final paper (extended from 2026-07-03)
+- year: 2027
+  label: Winter
+  start: 2027-01-27
+  end: 2027-01-30
+  location: Mona Yongpyong, Pyeongchang, Korea
+  url: https://www.cde.or.kr/html/?pmode=inputList&smode=view&part=&intAcSeq=265
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-12-11
+    time: "23:59"
+    tz: KST
+    label: Presentation application (extended from 2026-12-04)
+  - kind: submission
+    date: 2026-12-24
+    label: Final paper (extended from 2026-12-18)
+  - kind: other
+    date: 2027-01-08
+    time: "23:59"
+    tz: KST
+    label: Pre-registration
+sources:
+- https://www.cde.or.kr/html/?pmode=event
+- https://www.cde.or.kr/html/?pmode=inputList&smode=view&part=&intAcSeq=265
+- https://www.cde.or.kr/html/?pmode=inputOldList
+- https://www.cde.or.kr/html/?pmode=inputOldList&smode=view&part=&intAcSeq=259
+- https://www.cde.or.kr/html/?pmode=inputOldList&smode=view&part=&intAcSeq=260
+- https://www.cde.or.kr/html/?pmode=p_journal03
+- https://www.cde.or.kr/html/?pmode=greeting
+- https://portal.core.edu.au/conf-ranks/?search=CDE&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Where the proceedings of recent editions are available is not stated

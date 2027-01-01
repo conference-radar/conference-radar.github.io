@@ -1,0 +1,63 @@
+id: ieee-enc
+name: IEEE ENC
+full_name: IEEE Mexican International Conference on Computer Science (Encuentro Nacional de Computación)
+type: conference
+tier: minor
+areas: [general, ai, software]
+region: latin-america
+language: english
+frequency: annual
+organizer: Mexican Society of Computer Science (SMCC) with a host university (Universidad Veracruzana in 2026)
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+fee: 8500 MXN per paper, 5500 MXN for IEEE members (2026, author)
+typical:
+  deadline_months: [8]
+  conference_months: [11]
+links:
+  website: https://enc2026.ieeeicev.org/
+notes:
+- National computer science conference of Mexico, now with an IEEE technical sponsorship and English papers
+- The 2026 edition was merged with the IEEE International Conference on Engineering Veracruz (ICEV) and has a computer science and an engineering track
+- Papers of 4 to 6 pages, peer-reviewed, submitted through Microsoft CMT
+- Accepted papers are submitted for inclusion in IEEE Xplore
+- Co-located workshops on computational intelligence (CIAPP) and intelligent learning environments (WILE), plus a student colloquium
+- Not the European Navigation Conference, which is also called ENC
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-11-10
+  end: 2025-11-14
+  location: Orizaba, Veracruz, Mexico
+  url: https://doi.org/10.1109/ENC68268.2025
+- year: 2026
+  start: 2026-11-11
+  end: 2026-11-13
+  location: Apizaco, Tlaxcala, Mexico
+  url: https://enc2026.ieeeicev.org/
+  deadlines:
+  - kind: submission
+    date: 2026-08-31
+    label: Full papers (extended from 2026-08-15)
+  - kind: notification
+    date: 2026-10-02
+    label: Moved from 2026-09-15
+  - kind: camera_ready
+    date: 2026-10-13
+    label: Moved from 2026-10-06
+sources:
+- https://enc2026.ieeeicev.org/
+- https://enc2026.ieeeicev.org/call-for-papers/
+- https://enc2026.ieeeicev.org/general-program/
+- https://enc2026.ieeeicev.org/payment-instructions/
+- https://api.crossref.org/works/10.1109%2FENC68268.2025
+- https://computo.fismat.umich.mx/smcc/index.php/enc/enc-anteriores
+- https://computo.fismat.umich.mx/smcc/index.php/enc/cfp-coloquio-2025
+- https://portal.core.edu.au/conf-ranks/?search=Mexican&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2025 dates are from the IEEE record of the proceedings; the SMCC colloquium call gives 10 to 13 November 2025
+- Deadline time zone not stated

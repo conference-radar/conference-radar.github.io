@@ -1,0 +1,63 @@
+id: asian-modelica
+name: Asian Modelica
+full_name: Asian Modelica & FMI Conference
+type: conference
+tier: minor
+areas: [software, general]
+region: asia-pacific
+language: english
+frequency: biennial
+organizer: Modelica Association (non-profit seated in Linköping, Sweden) with a local organizer
+organizer_country: [europe]
+proceedings: Linköping Electronic Conference Proceedings (open access)
+archival: true
+rank:
+  core: Unranked
+fee: 2500 CNY regular, 1875 CNY early, 750 CNY student early (2026)
+typical:
+  deadline_months: [5]
+  conference_months: [9]
+links:
+  website: https://modelica.org/events/
+notes:
+- Asian sister of the International Modelica & FMI Conference, held in the even years, when the international conference does not take place
+- Covers the Modelica language, the FMI standard and modeling and simulation of cyber-physical systems, including machine learning in simulation
+- Full papers of 4 to 10 pages with at least three reviews
+- Industrial user presentations are accepted from an abstract and are not part of the proceedings
+- Preceded by the Japanese Modelica Conference (2016 and 2018); held in Tokyo (2020 virtual, 2022), Jeju Island (2024) and Hangzhou (2026)
+- Selected 2026 papers were recommended for a special issue of the journal IJMSSC
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  start: 2024-12-12
+  end: 2024-12-13
+  location: Jeju Island, South Korea
+  url: https://modelica.org/events/asian2024/
+- year: 2026
+  start: 2026-09-21
+  end: 2026-09-22
+  location: Hangzhou, China
+  url: https://modelica.org/events/asian2026/
+  deadlines:
+  - kind: submission
+    date: 2026-05-31
+    label: Papers (extended from 2026-04-30)
+  - kind: other
+    date: 2026-06-30
+    label: Industrial user presentations
+  - kind: notification
+    date: 2026-07-15
+  - kind: camera_ready
+    date: 2026-08-16
+sources:
+- https://modelica.org/events/asian2026/
+- https://modelica.org/events/asian2024/
+- https://modelica.org/events/
+- https://modelica.org/publications/proceedings/
+- https://ecp.ep.liu.se/index.php/modelica/issue/view/116
+- https://modelica.org/imprint/
+- https://portal.core.edu.au/conf-ranks/?search=Modelica&by=all&source=ICORE2026
+unverified:
+- Deadline time zone not stated
+- The proceedings give the 2026 dates as September 20 to 22, which includes the tutorial day
+last_verified: 2027-01-01

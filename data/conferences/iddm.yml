@@ -1,0 +1,73 @@
+id: iddm
+name: IDDM
+full_name: International Conference on Informatics & Data-Driven Medicine
+type: conference
+tier: minor
+areas: [ai, data]
+region: europe
+language: english
+frequency: annual
+organizer: Lviv Polytechnic National University with partner universities (Comenius University Bratislava and Linnaeus University in 2025)
+organizer_country: [europe]
+proceedings: CEUR-WS
+archival: true
+indexing: [Scopus, Web of Science, DBLP]
+rank:
+  core: C
+fee: Free (no registration or publication fee, 2025)
+typical:
+  deadline_months: [10]
+  conference_months: [11]
+links:
+  website: https://science.lpnu.ua/iddm-2025
+notes:
+  - Medical data processing, machine learning in healthcare and medical informatics
+  - Started in 2018 as a workshop in Lviv, Ukraine; a conference since 2020
+  - "Recent hosts: Lyon (2022), Bratislava (2023), Birmingham (2024), Bratislava (2025)"
+  - Regular papers 10 to 15 pages in the CEUR-ART one-column style, double-blind review
+  - The 2025 programme ran on Kyiv time with a Zoom link
+editions:
+  - year: 2024
+    label: 7th IDDM
+    start: 2024-11-14
+    end: 2024-11-16
+    location: University of Birmingham, Birmingham, United Kingdom
+    url: https://science.lpnu.ua/iddm-2024
+    deadlines:
+      - kind: submission
+        date: 2024-10-01
+      - kind: notification
+        date: 2024-11-02
+      - kind: camera_ready
+        date: 2024-11-06
+  - year: 2025
+    label: 8th IDDM
+    start: 2025-11-19
+    end: 2025-11-20
+    location: Comenius University Bratislava, Slovakia
+    url: https://science.lpnu.ua/iddm-2025
+    deadlines:
+      - kind: submission
+        date: 2025-10-10
+        time: "23:59"
+      - kind: notification
+        date: 2025-11-10
+      - kind: camera_ready
+        date: 2025-11-17
+sources:
+  - https://science.lpnu.ua/iddm-2025
+  - https://science.lpnu.ua/iddm-2025/about-sonference
+  - https://science.lpnu.ua/iddm-2025/submission
+  - https://science.lpnu.ua/iddm-2025/registration
+  - https://science.lpnu.ua/iddm-2025/iddm-proceedings
+  - https://lpnu.ua/sites/default/files/2025/11/18/events/33998/conference-programme-iddm2025.pdf
+  - https://science.lpnu.ua/iddm-2024
+  - https://science.lpnu.ua/iddm-2023
+  - https://science.lpnu.ua/iddm-2022
+  - https://ceur-ws.org/Vol-3892/
+  - https://portal.core.edu.au/conf-ranks/?search=IDDM&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+  - The 2025 page names Comenius University Bratislava in its header and the programme says Bratislava, but one sentence on the page says Lviv
+  - The CEUR-WS volume of IDDM 2025 was not in the CEUR-WS index as of 2027-01-01 (the latest volume listed is IDDM 2024, Vol-3892)
+  - No official page for a 2026 edition was found as of 2027-01-01

@@ -1,0 +1,73 @@
+id: hpc-iodc
+name: HPC-IODC
+full_name: HPC I/O in the Data Center Workshop
+type: workshop
+tier: minor
+areas: [systems, data]
+region: europe
+language: english
+frequency: annual
+organizer: Julian Kunkel (University of Goettingen and GWDG), Jay Lofstead (Sandia National Laboratories) and Jean-Thomas Acquaviva (DDN), held with ISC High Performance
+organizer_country: [europe, usa]
+proceedings: Journal of High-Performance Storage (JHPS); Springer LNCS with the ISC workshops in 2024
+archival: false
+typical:
+  deadline_months: [3, 4]
+  conference_months: [5, 6]
+links:
+  website: https://hps.vi4io.org/events/2026/iodc
+notes:
+- Half-day workshop on storage and I/O in data centers, held on the ISC High Performance workshop day in Hamburg
+- Tracks for research papers, expert talks (half-page abstract) and student mentoring sessions
+- Papers up to 12 pages without references; first accepted as a talk, then reviewed again after the workshop for the open-access journal JHPS
+- The 2024 call also published papers in the ISC workshop proceedings in Springer LNCS; the 2025 and 2026 calls name only JHPS
+- The 2026 program consisted mostly of talks
+- A workshop pass for ISC High Performance is required
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-06-13
+  end: 2025-06-13
+  location: Hamburg, Germany (with ISC High Performance 2025)
+  url: https://hps.vi4io.org/events/2025/iodc
+  deadlines:
+  - kind: submission
+    date: 2025-04-03
+    tz: AoE
+    label: Research papers
+  - kind: submission
+    date: 2025-04-12
+    tz: AoE
+    label: Expert talk abstracts
+  - kind: camera_ready
+    date: 2025-08-24
+    label: Extended JHPS papers
+- year: 2026
+  start: 2026-06-26
+  end: 2026-06-26
+  location: Hamburg, Germany (with ISC High Performance 2026)
+  url: https://hps.vi4io.org/events/2026/iodc
+  deadlines:
+  - kind: submission
+    date: 2026-04-15
+    tz: AoE
+    label: Research papers
+  - kind: submission
+    date: 2026-04-18
+    tz: AoE
+    label: Expert talk abstracts
+  - kind: camera_ready
+    date: 2026-08-24
+    label: Extended JHPS papers
+sources:
+- https://hps.vi4io.org/events/2026/iodc
+- https://hps.vi4io.org/events/2025/iodc
+- https://hps.vi4io.org/events/2024/iodc
+- https://jhps.vi4io.org/
+- https://jhps.vi4io.org/issues/
+- https://portal.core.edu.au/conf-ranks/?search=IODC&by=all&source=ICORE2026
+unverified:
+- "Notification date left out: the 2025 and 2026 pages print April 31, which does not exist"
+- The JHPS issues page lists only two issues (both 2021), so publication of recent workshop papers could not be confirmed and the venue is treated as non-archival
+- 2027 edition not announced (checked 2027-01-01)
+last_verified: 2027-01-01

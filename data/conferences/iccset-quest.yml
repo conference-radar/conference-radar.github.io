@@ -1,0 +1,70 @@
+id: iccset-quest
+name: ICCSET (QUEST)
+full_name: International Conference on Computing Sciences and Emerging Trends
+type: conference
+tier: minor
+areas: [general, ai, software, security]
+region: south-asia
+language: english
+frequency: annual
+organizer: Department of Computer Science, Quaid-e-Awam University of Engineering, Science and Technology (QUEST), Nawabshah
+organizer_country: [other]
+proceedings: Conference website (abstracts only); selected papers in journal special issues
+archival: false
+fee: 5000 PKR early, 6000 PKR regular; international authors 150 to 200 USD (2027)
+typical:
+  deadline_months: [11]
+  conference_months: [2]
+links:
+  website: https://iccset.quest.edu.pk/
+notes:
+- Small university conference in Nawabshah, Pakistan; the first international edition (CSET'26) was in February 2026, after a national one in April 2025
+- The proceedings contain only the abstracts of accepted papers
+- Extended versions of selected papers are invited to IJIST and the QUEST Research Journal, both HEC Y-category journals with their own charges
+- Double-blind review, up to 6 pages in IEEE format, submission through Microsoft CMT
+- Online presentation is possible
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition (CSET'26)
+  start: 2026-02-11
+  end: 2026-02-12
+  location: Nawabshah, Pakistan
+  url: https://sites.google.com/quest.edu.pk/cset26/home
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2025-11-14
+    label: Abstract (extended from 2025-10-31)
+  - kind: submission
+    date: 2025-11-30
+    label: Full paper (extended from 2025-11-14)
+  - kind: notification
+    date: 2025-12-15
+  - kind: camera_ready
+    date: 2025-12-21
+- year: 2027
+  label: 2nd ICCSET
+  start: 2027-02-04
+  end: 2027-02-05
+  location: Nawabshah, Pakistan (Central Library Auditorium, QUEST)
+  url: https://iccset.quest.edu.pk/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-11-15
+    label: Full paper (extended)
+  - kind: notification
+    date: 2026-11-30
+  - kind: camera_ready
+    date: 2026-12-11
+  - kind: other
+    date: 2026-12-20
+    label: Regular registration
+sources:
+- https://iccset.quest.edu.pk/
+- https://sites.google.com/quest.edu.pk/cset26/home
+- https://sites.google.com/quest.edu.pk/cset26/dates
+- https://sites.google.com/quest.edu.pk/cset26/archives
+- https://portal.core.edu.au/conf-ranks/?search=ICCSET&by=all&source=ICORE2026
+last_verified: 2027-01-01

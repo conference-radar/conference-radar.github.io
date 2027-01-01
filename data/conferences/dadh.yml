@@ -1,0 +1,63 @@
+id: dadh
+name: DADH
+full_name: International Conference of Digital Archives and Digital Humanities
+name_local: 數位典藏與數位人文國際研討會
+type: conference
+tier: minor
+areas: [data, nlp, general]
+region: taiwan
+language: mixed
+frequency: annual
+organizer: Taiwanese Association for Digital Humanities (TADH) with a host university each year (National Sun Yat-sen University in 2026)
+organizer_country: [taiwan]
+proceedings: Conference proceedings volume by the organizers (PDF for 2024); selected papers in partner journals
+archival: false
+fee: Free for presenters and session chairs; 1,000 TWD for general participants and students, 600 TWD for TADH and ADHO members (2026)
+typical:
+  deadline_months: [8]
+  conference_months: [10, 11]
+links:
+  website: https://sites.google.com/view/2026dadh-en/home
+notes:
+- Main digital humanities conference in Taiwan, founded in 2009 by the Research Center for Digital Humanities at National Taiwan University
+- The host institution has rotated within Taiwan since 2017
+- Covers digital humanities research with generative AI, text mining, digital archives, digital narrative and information visualization
+- Selection is by abstract (up to 500 words, with keywords); a full paper or an extended abstract is due about a month before the event
+- Good full papers are recommended to partner journals such as the journal Digital Archives and Digital Humanities
+- Chinese and English are both used
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 17th DADH
+  start: 2026-10-31
+  end: 2026-11-01
+  location: National Sun Yat-sen University, Kaohsiung, Taiwan
+  url: https://sites.google.com/view/2026dadh-en/home
+  deadlines:
+  - kind: abstract
+    date: 2026-08-10
+    time: "17:00"
+    tz: UTC+8
+    label: Individual and panel abstracts (extended)
+  - kind: notification
+    date: 2026-08-30
+  - kind: camera_ready
+    date: 2026-10-02
+    label: Full paper or extended abstract
+  - kind: other
+    date: 2026-10-20
+    label: Online registration due
+sources:
+- https://sites.google.com/view/2026dadh-en/home
+- https://sites.google.com/view/2026dadh-en/dadh-2026/purpose
+- https://sites.google.com/view/2026dadh-en/call-for-papers/instruction
+- https://sites.google.com/view/2026dadh-en/call-for-papers/theme
+- https://sites.google.com/view/2026dadh-en/reg
+- https://dadh2026.nsysu.edu.tw/home
+- https://gis.rchss.sinica.edu.tw/documents/DADH2024__Proceedings_1.pdf
+- https://portal.core.edu.au/conf-ranks/?search=Digital+Archives&by=all&source=ICORE2026
+unverified:
+- 2027 edition not announced (checked 2027-01-01)
+- Whether a proceedings volume was also made for 2026 is not stated; the 2026 site names only partner journals
+- The original abstract deadline before the extension is no longer shown
+last_verified: 2027-01-01

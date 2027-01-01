@@ -1,0 +1,51 @@
+id: ccf-nss
+name: CCF NSS
+full_name: CCF Network and System Security Conference
+name_local: CCF网络与系统安全大会
+type: conference
+tier: domestic
+areas: [security, crypto]
+region: china
+language: chinese
+organizer: CCF (China Computer Federation) Technical Committee on Network and System Security, with a local host university
+organizer_country: [china]
+proceedings: None (talks on already published papers, and posters)
+archival: false
+typical:
+  deadline_months: [6]
+  conference_months: [8]
+links:
+  website: https://conf.ccf.org.cn/ccfnss2026
+notes:
+- New flagship conference of the CCF Technical Committee on Network and System Security; the first edition was in Hangzhou in 2026, hosted by Zhejiang University
+- "Two submission types: talks on papers by researchers in China accepted or published in the last two years at top venues (IEEE S&P, USENIX Security, CCS, NDSS, Crypto, Eurocrypt, Asiacrypt, TIFS, TDSC, Journal of Cryptology), and posters on work in progress or under review"
+- Poster submissions are 2-page extended abstracts in Chinese or English
+- Topics include network, system, data, hardware, application and AI security, applied cryptography, privacy and blockchain
+- The 2026 program had two main forums and more than 20 topical forums
+- Not the same as NSS, the International Conference on Network and System Security (Springer LNCS)
+editions:
+- year: 2026
+  label: 1st edition
+  start: 2026-08-22
+  end: 2026-08-23
+  location: Hangzhou, China
+  url: https://conf.ccf.org.cn/ccfnss2026
+  deadlines:
+  - kind: submission
+    date: 2026-06-10
+    tz: UTC+8
+    label: Published-paper talks and posters
+  - kind: notification
+    date: 2026-07-18
+    tz: UTC+8
+sources:
+- https://conf.ccf.org.cn/ccfnss2026
+- https://conf.ccf.org.cn/web/api/meetingInfo.action?meetingId=m1507029317895458816177934538863
+- https://conf.ccf.org.cn/web/api/newsAll.action?channelId=abc4583e87854f8b9349534e33270e68
+- https://conf.ccf.org.cn/web/api/newsAll.action?channelId=8a9e3a9d9fec3200019ff9bd8cb50016
+unverified:
+- The call for papers names no proceedings or journal; it says reviewed submissions are selected for presentation
+- The introduction text gives August 21 to 23; the event date field and the published session schedule give August 22 to 23
+- The English name is a translation of the Chinese name
+- Whether the conference is annual; no second edition announced yet
+last_verified: 2027-01-01
