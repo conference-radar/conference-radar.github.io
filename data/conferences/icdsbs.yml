@@ -1,0 +1,85 @@
+id: icdsbs
+name: ICDSBS
+full_name: International Conference on Data Science and Business Systems
+type: conference
+tier: minor
+areas: [data, ai, vision, nlp, security]
+region: south-asia
+language: english
+frequency: annual
+organizer: SRM Institute of Science and Technology (SRMIST), Chennai
+organizer_country: [india]
+proceedings: IEEE Xplore
+archival: true
+indexing: [Scopus]
+rank:
+  core: Unranked
+fee: '200 USD foreign author, 150 USD IEEE member; 8000 INR student and 10000 INR faculty in India (2027)'
+typical:
+  deadline_months: [1, 3, 4]
+  conference_months: [4, 5]
+links:
+  website: https://www.srmist.edu.in/events/icdsbs-2027/
+notes:
+- University conference run by SRMIST near Chennai, India; 4th edition in 2027
+- Tracks cover data science, machine learning, computer vision, NLP, databases, blockchain, business analytics, cyber security and digital forensics
+- Accepted and presented papers are submitted to IEEE Xplore for possible inclusion; IEEE published the 2025 and 2026 proceedings
+- The 2026 edition had IEEE Madras Section technical sponsorship and could be attended at SRMIST or at NUS in Singapore
+- Papers of 4 to 5 pages in IEEE format, double-blind review, submitted through Microsoft CMT
+- Not listed in ICORE2026 or the CCF list
+editions:
+- year: 2025
+  label: 2nd edition
+  start: 2025-04-17
+  end: 2025-04-18
+  location: Chennai, India
+  url: https://www.srmist.edu.in/events/icdsbs-2025/
+  deadlines:
+  - kind: submission
+    date: 2025-03-08
+    label: Full papers (extended from 2025-02-15)
+  - kind: notification
+    date: 2025-03-25
+  - kind: camera_ready
+    date: 2025-03-30
+- year: 2026
+  label: 3rd edition
+  start: 2026-05-05
+  end: 2026-05-06
+  location: SRMIST, Chennai, India and NUS, Singapore
+  url: https://www.srmist.edu.in/events/icdsbs-2026/
+  deadlines:
+  - kind: submission
+    date: 2026-04-17
+    label: Full papers
+  - kind: notification
+    date: 2026-04-24
+  - kind: camera_ready
+    date: 2026-04-26
+- year: 2027
+  label: 4th edition
+  start: 2027-04-22
+  end: 2027-04-23
+  location: SRMIST, Chennai, India
+  url: https://www.srmist.edu.in/events/icdsbs-2027/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-05
+    label: Full papers
+  - kind: notification
+    date: 2027-02-20
+  - kind: camera_ready
+    date: 2027-03-22
+sources:
+- https://www.srmist.edu.in/events/icdsbs-2027/
+- https://www.srmist.edu.in/events/icdsbs-2026/
+- https://www.srmist.edu.in/events/icdsbs-2025/
+- https://api.crossref.org/works/10.1109/icdsbs63635.2025
+- https://api.crossref.org/works/10.1109/icdsbs69077.2026
+- https://portal.core.edu.au/conf-ranks/?search=ICDSBS&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The IEEE proceedings record gives Singapore as the only location of the 2026 edition
+- The 2027 page repeats the IEEE conference record number of 2026 (69077), so the IEEE record for 2027 is not confirmed
+- No deadline time or time zone stated

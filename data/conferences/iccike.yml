@@ -1,0 +1,42 @@
+id: iccike
+name: ICCIKE
+full_name: International Conference on Computational Intelligence and Knowledge Economy
+type: conference
+tier: minor
+areas: [ai, data, security, general]
+region: middle-east
+language: english
+frequency: irregular
+organizer: Amity University Dubai
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [3, 11]
+links:
+  website: https://doi.org/10.1109/iccike67021.2025
+notes:
+- Run by Amity University Dubai; the 2025 event was the 4th edition
+- The organizer reports that all 144 papers presented in 2025 are published in IEEE Xplore
+- Papers on machine learning, cybersecurity and networks, with some on business and the digital economy
+- Not listed in ICORE2026
+editions:
+- year: 2023
+  start: 2023-03-09
+  end: 2023-03-10
+  location: "Dubai, United Arab Emirates"
+  url: https://doi.org/10.1109/iccike58312.2023
+- year: 2025
+  start: 2025-11-27
+  end: 2025-11-28
+  location: "Dubai, United Arab Emirates"
+  url: https://doi.org/10.1109/iccike67021.2025
+sources:
+- https://amityuniversity.ae/media/news/amity-university-dubai-s-iccike-2025-achieves-historic-ieee-publication-milestone
+- https://api.crossref.org/works/10.1109/iccike67021.2025
+- https://api.crossref.org/works/10.1109/iccike58312.2023
+- https://portal.core.edu.au/conf-ranks/?search=ICCIKE&by=all&source=ICORE2026
+unverified:
+- The conference website could not be opened, so dates come from the metadata IEEE registered for the proceedings DOIs
+- Submission deadlines and the next edition not found
+last_verified: 2027-01-01

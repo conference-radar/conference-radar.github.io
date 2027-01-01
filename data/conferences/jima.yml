@@ -1,0 +1,98 @@
+id: jima
+name: JIMA Conference
+full_name: Japan Industrial Management Association Spring and Autumn National Conferences
+name_local: 日本経営工学会 春季大会・秋季大会
+type: conference
+tier: domestic
+areas: [general]
+region: japan
+language: japanese
+frequency: multiple-per-year
+organizer: Japan Industrial Management Association (JIMA)
+organizer_country: [japan]
+proceedings: Conference abstracts volume (予稿集) of the society
+archival: false
+fee: 8,000 JPY member, 4,000 JPY student member, 11,000 JPY non-member, 7,000 JPY non-member student (autumn 2026, early)
+typical:
+  deadline_months: [4, 8]
+  conference_months: [5, 6, 10]
+links:
+  website: https://www.jimanet.jp/activities/meeting-next
+notes:
+- National conference of the Japanese society of industrial engineering and management, held twice a year in a different city
+- Sessions include operations research, supply chain and production management, logistics, probability and statistics, decision support systems and databases (autumn 2026)
+- Non-members can also present; there is no separate presentation fee, but speakers and co-authors pay the registration fee
+- Talks are 15 minutes plus 4 minutes of questions (autumn 2026)
+- Student members can enter the Best Presentation Award
+- Both 2026 editions were in person only
+- The Korean (KIIE) and Taiwanese (CIIE) industrial engineering societies are among the cooperating societies
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: Spring 2026
+  start: 2026-06-06
+  end: 2026-06-07
+  location: Hakodate, Japan (Hakodate Citizen Hall)
+  url: https://conferenceservice.jp/www/jima2026spring/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-04-13
+    label: Presentation applications
+  - kind: camera_ready
+    date: 2026-05-11
+    label: Manuscripts for the abstracts volume
+- year: 2026
+  label: Autumn 2026
+  start: 2026-10-24
+  end: 2026-10-25
+  location: Himeji, Japan (Arcrea Himeji)
+  url: https://conferenceservice.jp/www/jima2026fall/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-08-31
+    label: Presentation applications
+  - kind: camera_ready
+    date: 2026-09-28
+    label: Manuscripts for the abstracts volume
+- year: 2027
+  label: Spring 2027
+  start: 2027-05-29
+  end: 2027-05-30
+  location: Matsuyama, Japan (Ehime Prefectural Convention Hall)
+  url: https://www.jimanet.jp/activities/meeting-next
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-04-09
+    label: Presentation and organized session applications
+  - kind: camera_ready
+    date: 2027-05-03
+    label: Manuscripts for the abstracts volume
+  - kind: other
+    date: 2027-05-14
+    label: Early registration
+- year: 2027
+  label: Autumn 2027
+  start: 2027-10-30
+  end: 2027-10-31
+  location: Kyoto, Japan (Ryukoku University, Fukakusa Campus)
+  url: https://www.jimanet.jp/activities/meeting-next
+  status: confirmed
+sources:
+- https://www.jimanet.jp/activities/meeting-next
+- https://www.jimanet.jp/activities/meeting
+- https://www.jimanet.jp/activities/faq
+- https://conferenceservice.jp/www/jima2026fall/
+- https://conferenceservice.jp/www/jima2026fall/schedule
+- https://conferenceservice.jp/www/jima2026fall/cfp
+- https://conferenceservice.jp/www/jima2026fall/registration
+- https://conferenceservice.jp/www/jima2026fall/program
+- https://conferenceservice.jp/www/jima2026spring/
+- https://conferenceservice.jp/www/jima2026spring/schedule
+- https://portal.core.edu.au/conf-ranks/?search=JIMA&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The society page prints the spring 2027 application deadline as Monday 9 April, but 9 April 2027 is a Friday, so the date may still be corrected
+- Official English name of the conference (the name here is a translation)

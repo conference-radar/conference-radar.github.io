@@ -1,0 +1,65 @@
+id: fes
+name: FES
+full_name: International Conference on Future Energy Solutions
+type: conference
+tier: minor
+areas: [general, ai]
+region: europe
+language: english
+frequency: biennial
+organizer: Nowocert (Ireland), organizer and main sponsor of the 2027 edition
+organizer_country: [europe]
+proceedings: Procedia Computer Science (2027); IEEE Xplore (2023 and 2025)
+archival: true
+fee: 750 EUR early, 900 EUR late; students 550 EUR early, 750 EUR late (2027, with paper)
+typical:
+  deadline_months: [1]
+  conference_months: [6, 7, 9]
+links:
+  website: https://fesconference.com/
+notes:
+- Computing and AI for energy systems, including smart grids, digital twins, optimization and control, energy cybersecurity, electric vehicles and energy markets
+- Held every two years so far (Vaasa 2023, Cluj-Napoca 2025, Malaga 2027)
+- The 2023 and 2025 proceedings are in IEEE Xplore; the 2027 edition moves to Elsevier Procedia Computer Science (open access)
+- Full papers of 3 to 10 pages, at least two reviewers per paper, rolling notification within about 10 days
+- At least one author must present in person (2027)
+- Authors of accepted papers are invited to extend them in the journal Smart Energy Systems without a publication charge
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 2nd edition
+  start: 2025-09-24
+  end: 2025-09-26
+  location: Cluj-Napoca, Romania
+  url: https://doi.org/10.1109/FES65767.2025.11341830
+- year: 2027
+  label: 3rd edition
+  start: 2027-07-12
+  end: 2027-07-14
+  location: Casa Diocesana, Malaga, Spain
+  url: https://fesconference.com/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-15
+    label: Full papers (rolling notification)
+  - kind: other
+    date: 2027-02-28
+    label: Early bird registration
+  - kind: camera_ready
+    date: 2027-04-30
+sources:
+- https://fesconference.com/
+- https://fesconference.com/important-dates/
+- https://fesconference.com/publication/
+- https://fesconference.com/information-for-authors/
+- https://fesconference.com/conference-scope/
+- https://fesconference.com/registration/
+- https://fesconference.com/sponsors/
+- https://api.crossref.org/works/10.1109/fes65767.2025.11341830
+- https://api.crossref.org/works/10.1109/fes57669.2023.10183044
+- https://portal.core.edu.au/conf-ranks/?search=FES&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2025 dates come from the IEEE metadata of the proceedings; the conference site only names the year and city
+- Deadline time and time zone not stated

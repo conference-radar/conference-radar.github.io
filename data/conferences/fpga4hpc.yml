@@ -1,0 +1,58 @@
+id: fpga4hpc
+name: FPGA4HPC
+full_name: Workshop on FPGAs for High Performance Computing
+type: workshop
+tier: domestic
+areas: [systems]
+region: europe
+language: mixed
+frequency: annual
+organizer: GI/ITG special interest group PARS (organizers from Zuse Institute Berlin, University of Potsdam and Fraunhofer HHI)
+organizer_country: [europe]
+proceedings: None
+archival: false
+fee: About 50 EUR (2027, expected)
+typical:
+  deadline_months: [2]
+  conference_months: [3]
+links:
+  website: https://fg-pars.gi.de/veranstaltung/2nd-workshop-on-fpgas-for-high-performance-computing
+notes:
+- One-day German community workshop on FPGA architectures, programming models and accelerators for high performance computing and AI
+- Contributions are abstracts of up to 500 words for talks or demos; already published work can be presented
+- No proceedings are planned; the aim is open discussion, networking and new joint projects
+- The 2027 edition takes place at the same venue as ARCS 2027 and can be booked without the conference
+- "The 1st edition in 2026 was called FPGAs in (High Performance) Computing... Quo Vadis? and was held in German, with slides in English allowed"
+- A report on the 2026 workshop is to appear in the PARS-Mitteilungen
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition
+  start: 2026-03-13
+  end: 2026-03-13
+  location: Zuse Institute Berlin, Berlin, Germany
+  url: https://www.zib.de/de/event/workshop-fpgas-high-performance-computing-quo-vadis
+- year: 2027
+  label: 2nd edition, before ARCS 2027
+  start: 2027-03-08
+  end: 2027-03-08
+  location: Otto von Guericke University, Magdeburg, Germany
+  url: https://fg-pars.gi.de/veranstaltung/2nd-workshop-on-fpgas-for-high-performance-computing
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-02-05
+    label: Abstracts (max. 500 words)
+  - kind: notification
+    date: 2027-02-12
+  - kind: other
+    date: 2027-02-22
+    label: Registration
+sources:
+- https://fg-pars.gi.de/veranstaltung/2nd-workshop-on-fpgas-for-high-performance-computing
+- https://www.zib.de/de/event/workshop-fpgas-high-performance-computing-quo-vadis
+- https://portal.core.edu.au/conf-ranks/?search=FPGA4HPC&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Language of the 2027 workshop is not stated (the call is in German)
+- Deadline time and time zone not stated

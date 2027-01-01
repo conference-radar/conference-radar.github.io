@@ -1,0 +1,50 @@
+id: prolala
+name: ProLaLa
+full_name: Workshop on Programming Languages and the Law
+type: workshop
+tier: minor
+areas: [software, general]
+region: north-america
+language: english
+frequency: irregular
+paused: No edition listed after 2024 in the official series page, and not among the POPL 2026, POPL 2027 or SPLASH 2026 workshops (checked 2027-01-01)
+organizer: Workshop chairs from Middlebury College, Cornell University and Northeastern University (2024); co-located with SPLASH or POPL
+organizer_country: [usa]
+proceedings: None (non-archival; final versions posted on the conference website)
+archival: false
+typical:
+  deadline_months: [7]
+  conference_months: [1, 10]
+links:
+  website: https://2024.splashcon.org/home/prolala-2024
+notes:
+- Informal workshop on programming languages, formal methods and software engineering applied to law and policy
+- Topics include domain-specific languages for legal concepts, formal verification of the law and software support for drafting legal documents
+- Three editions so far -> 2022 and 2023 with POPL, 2024 with SPLASH
+- Accepts full papers of 6 to 20 pages, extended abstracts of up to 3 pages and structured activities
+- Submissions get a lightweight review
+- Remote participation was supported in 2024
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 3rd edition
+  start: 2024-10-22
+  end: 2024-10-22
+  location: Pasadena, California, USA (with SPLASH 2024)
+  url: https://2024.splashcon.org/home/prolala-2024
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2024-07-15
+    tz: AoE
+  - kind: notification
+    date: 2024-08-05
+    tz: AoE
+sources:
+- https://2024.splashcon.org/home/prolala-2024
+- https://conf.researchr.org/series/prolala
+- https://popl26.sigplan.org/
+- https://popl27.sigplan.org/
+- https://2026.splashcon.org/
+- https://portal.core.edu.au/conf-ranks/?search=ProLaLa&by=all&source=ICORE2026
+last_verified: 2027-01-01

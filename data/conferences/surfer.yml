@@ -1,0 +1,53 @@
+id: surfer
+name: SURFER
+full_name: Workshop on Security and Resiliency for Future-Proofing Critical Infrastructure
+type: workshop
+tier: minor
+areas: [security, crypto]
+region: europe
+language: english
+organizer: Chairs from Queen's University Belfast and pQCee (ACNS workshop)
+organizer_country: [europe, singapore]
+proceedings: Springer LNCS
+archival: true
+typical:
+  deadline_months: [2]
+  conference_months: [6, 7]
+links:
+  website: https://surfer-workshop.github.io/
+notes:
+- ACNS satellite workshop, full day, at Royal Holloway, Egham, UK in 2027
+- Chaired by Vishal Sharma (Queen's University Belfast) and Teik Guan Tan (pQCee, Singapore)
+- Topics include critical infrastructure security, threat modelling, post-quantum migration and crypto agility, supply-chain security and AI for incident response
+- Full papers up to 20 pages excluding references in LNCS format, published individually in the proceedings
+- Demo and work-in-progress papers up to 5 pages including references, published only as a summarised editorial
+- Double-blind review
+- ACNS 2027 states that post-proceedings of all its workshops are published in Springer LNCS
+- At least one author per accepted paper must register
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  start: 2027-06-28
+  end: 2027-07-01
+  location: Royal Holloway, University of London, Egham, UK
+  url: https://surfer-workshop.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-02-19
+    tz: AoE
+  - kind: notification
+    date: 2027-03-21
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-06-14
+    tz: AoE
+sources:
+- https://surfer-workshop.github.io/
+- https://acns2027.isg.rhul.ac.uk/workshops/
+- https://acns2027.isg.rhul.ac.uk/calls/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=SURFER&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Exact workshop day within ACNS 2027 (28 June to 1 July) not yet announced; start and end are the ACNS dates
+- No earlier edition is mentioned on the workshop site; whether it will be held again after 2027 is not known

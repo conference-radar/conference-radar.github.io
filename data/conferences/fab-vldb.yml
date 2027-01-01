@@ -1,0 +1,50 @@
+id: fab-vldb
+name: FAB
+full_name: International Workshop on Foundations and Applications of Blockchain
+type: workshop
+tier: minor
+areas: [data, security, systems]
+region: worldwide
+language: english
+frequency: irregular
+paused: "Not in the VLDB 2025 workshop proceedings or the VLDB 2026 workshop list, and the workshop site stops at 2024 (checked 2027-01-01)"
+organizer: Steering committee from University of Southern California, UC Irvine and UC Davis
+organizer_country: [usa]
+proceedings: VLDB workshop proceedings (vldb.org, open access)
+archival: true
+typical:
+  deadline_months: [6]
+  conference_months: [8]
+links:
+  website: https://scfab.github.io/2024/
+notes:
+  - One-day event on blockchain data management, consensus, smart contracts and blockchain security
+  - 5th edition (2022) was a standalone symposium at UC Berkeley, 6th (2024) a workshop at VLDB 2024
+  - Regular papers up to 8 pages and short papers up to 4 pages in ACM format, excluding references and appendices
+  - Accepted papers are published open access under CC BY; short papers may opt out of the proceedings
+  - Not listed in ICORE2026
+editions:
+  - year: 2024
+    label: 6th edition, with VLDB 2024
+    start: 2024-08-30
+    end: 2024-08-30
+    location: Guangzhou, China (with VLDB 2024)
+    url: https://scfab.github.io/2024/
+    deadlines:
+      - kind: submission
+        date: 2024-06-28
+      - kind: notification
+        date: 2024-07-19
+      - kind: camera_ready
+        date: 2024-08-02
+sources:
+  - https://scfab.github.io/2024/
+  - https://scfab.github.io/2024/papers.html
+  - https://scfab.github.io/2024/officers.html
+  - https://scfab.github.io/2024/location.html
+  - https://scfab.github.io/2022/
+  - https://vldb.org/workshops/2024/
+  - https://www.vldb.org/2025/Workshops/VLDB-Workshops-2025/
+  - https://vldb.org/2026/workshops.html
+  - https://portal.core.edu.au/conf-ranks/?search=FAB&by=all&source=ICORE2026
+last_verified: 2027-01-01

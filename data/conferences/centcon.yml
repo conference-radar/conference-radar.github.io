@@ -1,0 +1,55 @@
+id: centcon
+name: CENTCON
+full_name: International Conference on Computing, Electronics and Next-Generation Technologies
+type: conference
+tier: minor
+areas: [general, ai, communications]
+region: south-asia
+language: english
+organizer: Department of Electronics and Communication Engineering, Dayananda Sagar University
+organizer_country: [india]
+proceedings: IEEE Xplore (planned, subject to IEEE approval)
+archival: true
+fee: 9,500 INR academic non-member, 7,800 INR academic IEEE member; foreign delegates $280, $170 for IEEE members (2027)
+typical:
+  deadline_months: [3]
+  conference_months: [8]
+links:
+  website: https://centcon.dsu.edu.in/
+notes:
+- Technically co-sponsored by the IEEE Bangalore Section and the IEEE Signal Processing Society Bangalore Chapter
+- Tracks on signal processing and edge AI, microwave and antennas, cyber-physical systems and IoT, advanced computing,
+  and multidisciplinary engineering
+- Accepted and presented papers will be submitted for inclusion in IEEE Xplore, subject to IEEE quality requirements
+- "IEEE published 2021 and 2022 proceedings of a Bengaluru conference with the same acronym but another full name:
+  Disruptive Technologies for Multi-Disciplinary Research and Applications"
+- Not listed in CORE ICORE2026
+editions:
+- year: 2027
+  start: 2027-08-05
+  end: 2027-08-06
+  location: Dayananda Sagar University, Bengaluru, India
+  url: https://dsu.edu.in/announcements/centcon-news-events
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-03-31
+    label: Full papers
+  - kind: notification
+    date: 2027-05-15
+  - kind: other
+    date: 2027-06-10
+    label: Author registration
+  - kind: camera_ready
+    date: 2027-06-15
+sources:
+- https://dsu.edu.in/announcements/centcon-news-events
+- https://dsu.edu.in/uploads/CENTCON_V2_2027.pdf
+- https://api.crossref.org/works?query.container-title=CENTCON&query=centcon
+- https://portal.core.edu.au/conf-ranks/?search=CENTCON&by=all&source=ICORE2026
+unverified:
+- The announcement page gives only 5 August 2027; the call for papers poster gives 5 and 6 August 2027
+- The conference website was behind a bot check and could not be read
+- Whether the 2021 and 2022 CENTCON conferences belong to the same series
+- How often the conference is held
+last_verified: 2027-01-01

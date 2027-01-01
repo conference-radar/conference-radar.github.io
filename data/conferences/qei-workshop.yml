@@ -1,0 +1,64 @@
+id: qei-workshop
+name: QEI Workshop
+full_name: Quantum Energy Initiative Workshop
+type: workshop
+tier: minor
+areas: [systems, general]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Quantum Energy Initiative (QEI), with a local host each time (ICFO in 2026)
+organizer_country: [international]
+proceedings: None (abstracts posted on the workshop website)
+archival: false
+typical:
+  conference_months: [1, 5, 9, 11]
+links:
+  website: https://quantum-energy-initiative.org/
+notes:
+- Workshop on the energy and other physical resource costs of quantum technologies
+- Topics run from quantum devices and hardware to quantum algorithms and software, hybrid HPC-quantum computing and the thermodynamics of classical computing
+- Editions so far -> Singapore (November 2023), Grenoble (January 2025), Castelldefels near Barcelona (May 2026)
+- Contributions are selected from one-page abstracts (2025 rules); there are talks and posters
+- "The 2026 edition had no fee, but registration was required"
+- Videos of most 2025 talks are on the QEI YouTube channel
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 2nd edition
+  start: 2025-01-06
+  end: 2025-01-10
+  location: Grenoble, France
+  url: https://qei2025.sciencesconf.org/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2024-10-25
+    label: Oral presentations
+  - kind: abstract
+    date: 2024-12-06
+    label: Poster presentations
+- year: 2026
+  label: 3rd edition
+  start: 2026-05-18
+  end: 2026-05-22
+  location: Castelldefels (Barcelona), Spain
+  url: https://qei.netlify.app/
+  status: confirmed
+- year: 2027
+  start: 2027-09-07
+  end: 2027-09-10
+  location: Lisbon, Portugal
+  url: https://qei2025.sciencesconf.org/
+  status: tentative
+sources:
+- https://qei2025.sciencesconf.org/
+- https://qei2025.sciencesconf.org/page/abstract_submission?lang=en
+- https://qei.netlify.app/
+- https://qei2023.sciencesconf.org/
+- https://portal.core.edu.au/conf-ranks/?search=QEI&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2027 dates are announced as planned (save the date) on the 2025 workshop page; no 2027 site or call yet
+- Abstract deadline of the 2026 edition
+- The main QEI site was in maintenance when checked

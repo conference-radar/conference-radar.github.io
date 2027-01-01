@@ -1,0 +1,62 @@
+id: eci
+name: ECI
+full_name: Energy Consequences of Information Workshop
+type: workshop
+tier: minor
+areas: [systems, ai]
+region: north-america
+language: english
+frequency: annual
+organizer: Committee from Sandia National Laboratories, AFOSR, AFRL and other US agencies
+organizer_country: [usa]
+proceedings: None (one-page abstracts for talks and posters)
+archival: false
+fee: 810 USD early bird, 850 USD from 2027-01-01 (2027)
+typical:
+  deadline_months: [11]
+  conference_months: [1, 2]
+links:
+  website: https://sites.google.com/energyconsequences.com/eci2027/
+notes:
+- Workshop on energy-efficient computing and co-design, covering neuromorphic and analog computing, spiking networks, photonics, emerging devices, HPC and quantum computing
+- Supported by US agencies, including AFOSR, AFRL, DOE, NSF, NIH and ARO (2027)
+- Abstracts of one page, plus an optional page for references and figures; reviewed by the program committee for lightning talks and posters
+- Published work may be submitted as well as unpublished work
+- Both the 2026 and 2027 editions are at La Fonda in Santa Fe, New Mexico
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-02-02
+  end: 2026-02-05
+  location: Santa Fe, New Mexico, USA
+  url: https://sites.google.com/energyconsequences.com/eci-2026
+- year: 2027
+  start: 2027-01-24
+  end: 2027-01-28
+  location: Santa Fe, New Mexico, USA (La Fonda on the Plaza)
+  url: https://sites.google.com/energyconsequences.com/eci2027/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-11-06
+    label: Abstracts
+  - kind: notification
+    date: 2026-12-02
+  - kind: submission
+    date: 2027-01-06
+    label: Late breaking news abstracts
+  - kind: notification
+    date: 2027-01-08
+    label: Late breaking news (no later than)
+sources:
+- https://sites.google.com/energyconsequences.com/eci2027/home
+- https://sites.google.com/energyconsequences.com/eci2027/submit
+- https://sites.google.com/energyconsequences.com/eci2027/submit/abstract-submission
+- https://sites.google.com/energyconsequences.com/eci2027/submit/late-breaking-news
+- https://sites.google.com/energyconsequences.com/eci2027/registration
+- https://sites.google.com/energyconsequences.com/eci-2026
+- https://portal.core.edu.au/conf-ranks/?search=ECI&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The site does not mention any proceedings, so the workshop is treated as non-archival
+- Whether editions were held before 2026

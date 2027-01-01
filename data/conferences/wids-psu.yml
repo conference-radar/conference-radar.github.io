@@ -1,0 +1,53 @@
+id: wids-psu
+name: WiDS PSU
+full_name: International Women in Data Science Conference at Prince Sultan University
+type: conference
+tier: minor
+areas: [data, ai, security]
+region: middle-east
+language: english
+frequency: annual
+organizer: Prince Sultan University, Artificial Intelligence and Data Analytics (AIDA) Lab
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  conference_months: [3, 4, 9]
+links:
+  website: https://info.psu.edu.sa/wids/
+notes:
+- Held every year in Riyadh, Saudi Arabia; 9th edition in 2026
+- Research conference linked to the Women in Data Science (WiDS) Worldwide initiative, for which the university is an ambassador
+- Covers AI, IoT and big data analytics; recent papers include language models, federated learning, medical imaging and cybersecurity
+- Programme has keynotes, oral sessions, posters, workshops and panels; the 2024 edition was hybrid
+- Aims to foster the participation of women in data science, engineering and computer science
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 8th WiDS PSU
+  start: 2025-04-13
+  end: 2025-04-14
+  location: Riyadh, Saudi Arabia
+  url: https://doi.org/10.1109/widspsu64963.2025
+  status: confirmed
+- year: 2026
+  label: 9th WiDS PSU
+  start: 2026-09-02
+  end: 2026-09-03
+  location: Riyadh, Saudi Arabia
+  url: https://doi.org/10.1109/widspsu69342.2026
+  status: confirmed
+sources:
+- https://doi.org/10.1109/widspsu69342.2026
+- https://api.crossref.org/works/10.1109/widspsu69342.2026
+- https://api.crossref.org/works/10.1109/widspsu64963.2025
+- https://www.widsworldwide.org/events/event/wids-riyadh-prince-sultan-university-2/
+- https://portal.core.edu.au/conf-ranks/?search=Women&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- 2025 and 2026 dates are from the IEEE proceedings records in Crossref; the conference website did not open when checked
+- September 2026 is unusual, as the 2022 to 2025 editions were in March or April
+- Paper deadlines and fees
+- No dates for a 2027 edition were found when checked on 2027-01-01

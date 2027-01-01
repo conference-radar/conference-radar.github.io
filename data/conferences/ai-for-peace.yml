@@ -1,0 +1,56 @@
+id: ai-for-peace
+name: AI for Peace
+full_name: AI for Peace Workshop
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: irregular
+organizer: AI for Peace organizing committee (The University of Osaka, University of Cambridge and others); co-located with ICLR and NeurIPS
+organizer_country: [japan, europe]
+proceedings: None (non-archival)
+archival: false
+typical:
+  deadline_months: [9]
+  conference_months: [4, 12]
+links:
+  website: https://aiforpeaceworkshop.github.io/
+notes:
+- Workshop on the dual use of AI, how AI research enters military use, and the responsibilities of researchers
+- Two editions in 2026, with ICLR in Rio de Janeiro and with NeurIPS in Paris
+- "First edition: 28 submissions, 13 posters and 3 talks, about 300 attendees; non-archival, accepted papers on OpenReview"
+- The second edition asked for one-page abstracts of published, new or ongoing work, with single-blind review
+- Work that promotes or optimizes military AI systems is out of scope
+editions:
+- year: 2026
+  label: 1st edition, with ICLR 2026
+  start: 2026-04-26
+  end: 2026-04-26
+  location: Rio de Janeiro, Brazil
+  url: https://aiforpeaceworkshop.github.io/iclr-2026
+  status: confirmed
+- year: 2026
+  label: 2nd edition, with NeurIPS 2026
+  start: 2026-12-12
+  end: 2026-12-12
+  location: Paris, France
+  url: https://aiforpeaceworkshop.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-09-21
+    tz: AoE
+    label: One-page abstract
+  - kind: notification
+    date: 2026-09-29
+    tz: AoE
+sources:
+- https://aiforpeaceworkshop.github.io/
+- https://aiforpeaceworkshop.github.io/iclr-2026
+- https://iclr.cc/virtual/2026/workshop/10000804
+- https://neurips.cc/virtual/2026/workshop/137628
+last_verified: 2027-01-01
+unverified:
+- Submission deadline of the ICLR 2026 edition not found
+- No 2027 edition announced yet

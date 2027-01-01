@@ -1,0 +1,78 @@
+id: gdr-teq
+name: GdR TeQ Colloquium
+full_name: Annual Colloquium of the CNRS Research Network Quantum Technologies (GdR TeQ)
+type: conference
+tier: domestic
+areas: [communications, general]
+region: europe
+language: english
+frequency: annual
+organizer: GdR TeQ (CNRS research network on quantum technologies), with a local host institution
+organizer_country: [europe]
+proceedings: None (book of abstracts on the colloquium website)
+archival: false
+fee: 50 EUR students and postdocs, 100 EUR others, before VAT (2027)
+typical:
+  deadline_months: [9, 10]
+  conference_months: [11]
+links:
+  website: https://gdr-teq.cnrs.fr/
+notes:
+- Yearly three-day meeting of the French quantum information and quantum technologies community
+- Themes are quantum communication, quantum computing and algorithms, simulation, sensing and metrology, fundamental aspects and engineering methods
+- Program of tutorials, invited talks, contributed talks and two poster sessions
+- Contributions are one-page abstracts; talks are chosen by the scientific committee, with at least four ratings per abstract (4th edition)
+- The 4th edition was moved from 4-6 November 2026 to 27-29 January 2027 because of social protests on French campuses
+- Attendance was limited to 300 people in 2024 and 2025
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 3rd colloquium
+  start: 2025-11-12
+  end: 2025-11-14
+  location: MINATEC, Grenoble, France
+  url: https://gdrteq2025.sciencesconf.org/?lang=en
+  deadlines:
+  - kind: submission
+    date: 2025-10-05
+    time: "23:59"
+    tz: CEST
+    label: Abstracts
+  - kind: submission
+    date: 2025-10-22
+    label: Late abstracts, posters only
+  - kind: other
+    date: 2025-10-27
+    time: "23:59"
+    tz: CET
+    label: Registration
+- year: 2027
+  label: 4th colloquium (rescheduled from November 2026)
+  start: 2027-01-27
+  end: 2027-01-29
+  location: ENS Paris-Saclay, Gif-sur-Yvette, France
+  url: https://gdrteq2026.sciencesconf.org/?lang=en
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-11-27
+    time: "23:59"
+    tz: CET
+    label: Abstracts after the rescheduling, posters only
+  - kind: other
+    date: 2026-11-27
+    time: "23:59"
+    tz: CET
+    label: Registration
+sources:
+- https://gdrteq2026.sciencesconf.org/?lang=en
+- https://gdrteq2026.sciencesconf.org/page/registration?lang=en
+- https://gdrteq2026.sciencesconf.org/page/organization?lang=en
+- https://gdrteq2025.sciencesconf.org/?lang=en
+- https://gdrteq2024.sciencesconf.org/?lang=en
+- https://gdr-teq.cnrs.fr/
+- https://portal.core.edu.au/conf-ranks/?search=Quantum+Technologies&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The original deadline for contributed talks of the 4th edition is no longer shown on the page
+- Whether the 5th edition returns to November is not announced

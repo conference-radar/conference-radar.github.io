@@ -1,0 +1,66 @@
+id: airc
+name: AIRC
+full_name: International Conference on Artificial Intelligence, Robotics, and Control
+type: conference
+tier: minor
+areas: [ai, general]
+region: worldwide
+language: english
+frequency: annual
+organizer: AIRC organizing committee, hosted by Arizona State University (2027) and Georgia Southern University (2025 and 2026)
+organizer_country: [usa]
+proceedings: IEEE Xplore
+archival: true
+indexing: [Scopus, EI]
+fee: 660 USD early-bird regular author, 600 USD student or IEEE member (2027)
+typical:
+  deadline_months: [2]
+  conference_months: [4, 5]
+links:
+  website: https://www.airc.org/
+notes:
+- Held since 2019; 8th edition in 2027
+- Proceedings in IEEE Xplore since 2022; the 2019 and 2020 editions were in the ACM International Conference Proceedings Series
+- Cairo, Egypt (The British University in Egypt) in 2019, 2023 and 2024, online in 2020 and 2022, Savannah, USA in 2025 and 2026
+- Papers of 4 to 10 pages; one registration covers 6 pages and each extra page costs 70 USD
+- At most 3 submissions per author, counting co-authored papers
+- Also accepts abstract-only presentations, which are not published as papers
+- The 2026 edition had both onsite and online sessions
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2026
+  label: 7th AIRC
+  start: 2026-04-08
+  end: 2026-04-10
+  location: Savannah, GA, USA (Georgia Southern University)
+  url: https://www.airc.org/airc2026.html
+  status: confirmed
+- year: 2027
+  label: 8th AIRC
+  start: 2027-04-06
+  end: 2027-04-08
+  location: Tempe, AZ, USA (Arizona State University)
+  url: https://www.airc.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-02-01
+    label: Full paper and abstract
+  - kind: notification
+    date: 2027-03-01
+  - kind: other
+    date: 2027-03-15
+    label: Registration
+sources:
+- https://www.airc.org/
+- https://www.airc.org/sub.html
+- https://www.airc.org/reg.html
+- https://www.airc.org/history.html
+- https://www.airc.org/news.html
+- https://www.airc.org/committee.html
+- https://www.airc.org/airc2026.html
+- https://portal.core.edu.au/conf-ranks/?search=AIRC&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Deadline time and time zone not stated
+- Submission deadline of the 2026 edition not found

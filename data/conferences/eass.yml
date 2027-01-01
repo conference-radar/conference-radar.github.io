@@ -1,0 +1,62 @@
+id: eass
+name: EASS
+full_name: GMM-Fachtagung Energieautonome Sensorsysteme (Energy-Autonomous Sensor Systems)
+type: conference
+tier: domestic
+areas: [systems, communications]
+region: europe
+language: mixed
+frequency: irregular
+organizer: VDE/VDI Society Microelectronics, Microsystems and Precision Engineering (GMM)
+organizer_country: [europe]
+proceedings: VDE Verlag (GMM-Fachberichte, with DOI), also visible in IEEE Xplore
+archival: true
+fee: 450 EUR regular, 380 EUR speaker, 80 EUR student (2027, until 2027-01-19)
+typical:
+  deadline_months: [11]
+  conference_months: [2, 3]
+links:
+  website: https://www.eass-konferenz.de/de
+notes:
+- German conference on energy-autonomous sensor systems, covering ultra-low-power electronics, energy harvesting, low-power radio, edge AI and power management
+- Organized by the GMM in VDE and VDI; 13th edition in 2027
+- Recent editions in 2022 (11th), 2024 (12th, Freiburg) and 2027 (13th, Darmstadt)
+- Abstracts of about 300 words in German or English; accepted authors write a 3-page paper
+- Talks are in German and English
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 12th edition
+  start: 2024-03-19
+  end: 2024-03-20
+  location: Freiburg, Germany
+  url: https://www.vde-verlag.de/p/fachwissen/gmm-fb-109-eass-2024/456299
+  status: confirmed
+- year: 2027
+  label: 13th edition
+  start: 2027-02-16
+  end: 2027-02-17
+  location: darmstadtium, Darmstadt, Germany
+  url: https://www.eass-konferenz.de/de
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-11-16
+    label: Abstracts (extended from 2026-11-05)
+  - kind: notification
+    date: 2026-11-23
+  - kind: camera_ready
+    date: 2027-01-15
+    label: Papers for the proceedings
+sources:
+- https://www.eass-konferenz.de/de
+- https://www.eass-konferenz.de/de/call-for-papers
+- https://www.eass-konferenz.de/resource/blob/2497330/0d4d904d3cc8161d06c649f7e1b6bb1b/eass-2027-call-for-papers-download-data.pdf
+- https://www.eass-konferenz.de/de/programm
+- https://www.eass-konferenz.de/de/anmeldung
+- https://www.eass-konferenz.de/de/eass-historie-
+- https://www.vde-verlag.de/p/fachwissen/gmm-fb-109-eass-2024/456299
+- https://portal.core.edu.au/conf-ranks/?search=EASS&by=all&source=ICORE2026
+unverified:
+- Acceptance is based on abstracts; a peer review of the full papers is not stated
+last_verified: 2027-01-01

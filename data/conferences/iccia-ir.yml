@@ -1,0 +1,45 @@
+id: iccia-ir
+name: ICCIA (Iran)
+full_name: International Conference on Control, Instrumentation and Automation
+type: conference
+tier: minor
+areas: [general, ai, systems]
+region: middle-east
+language: english
+frequency: annual
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [11, 12]
+links:
+  website: https://doi.org/10.1109/iccia69223.2025
+notes:
+- "Held in Iran; the host city changes (2019 Sanandaj, 2021 Tabriz, 2022 and 2023 Tehran, 2024 Kashan, 2025 Tehran)"
+- The 2025 event was the 11th edition
+- Papers on control theory, automation, robotics, power and learning-based control
+- Not the same as the ICCIA on Computational Intelligence and Applications
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  start: 2024-11-05
+  end: 2024-11-07
+  location: Kashan, Iran
+  url: https://doi.org/10.1109/iccia65044.2024
+- year: 2025
+  start: 2025-11-11
+  end: 2025-11-13
+  location: Tehran, Iran
+  url: https://doi.org/10.1109/iccia69223.2025
+sources:
+- https://api.crossref.org/works/10.1109/iccia49288.2019
+- https://api.crossref.org/works/10.1109/iccia52082.2021
+- https://api.crossref.org/works/10.1109/iccia54998.2022
+- https://api.crossref.org/works/10.1109/iccia61416.2023
+- https://api.crossref.org/works/10.1109/iccia69223.2025
+- https://api.crossref.org/works/10.1109/iccia65044.2024
+- https://portal.core.edu.au/conf-ranks/?search=ICCIA&by=all&source=ICORE2026
+unverified:
+- The conference website could not be opened, so dates come from the metadata IEEE registered for the proceedings DOIs
+- Organizer, submission deadlines and editions after 2025 not found
+last_verified: 2027-01-01

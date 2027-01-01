@@ -1,0 +1,76 @@
+id: own
+name: OWN
+full_name: Workshop on Open World Navigation
+type: workshop
+tier: minor
+areas: [ai, vision]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Researchers from NUS, University of Queensland, MIT, Stanford, ETH Zurich and FrodoBots
+organizer_country: [international]
+proceedings: None (papers on the workshop website)
+archival: false
+links:
+  website: https://adacompnus.github.io/open-world-navigation-26/
+notes:
+- Half-day robotics workshop on robot navigation with foundation models, robustness and failure recovery
+- First edition at IROS 2025 and second at RSS 2026, so the host conference changes
+- Papers of 2 to 4 pages without references, reviewed on OpenReview; abstracts of published work are allowed
+- Short videos on failure modes are also collected, and are needed for the best paper award (2026)
+- The 2026 edition also had the NaviTrace Challenge for vision-language models in navigation
+editions:
+- year: 2025
+  label: OWN 2025 (at IROS 2025)
+  start: 2025-10-20
+  end: 2025-10-20
+  location: Hangzhou, China
+  url: https://adacompnus.github.io/open-world-navigation-25/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-08-15
+    tz: AoE
+    label: First call
+  - kind: notification
+    date: 2025-08-29
+    tz: AoE
+    label: First call
+  - kind: submission
+    date: 2025-09-26
+    tz: AoE
+    label: Second call (extended from 2025-09-19)
+  - kind: notification
+    date: 2025-10-07
+    tz: AoE
+    label: Second call (extended from 2025-10-03)
+  - kind: camera_ready
+    date: 2025-10-14
+    tz: AoE
+    label: Camera-ready (extended from 2025-10-10)
+- year: 2026
+  label: OWN 2026 (at RSS 2026)
+  start: 2026-07-17
+  end: 2026-07-17
+  location: Sydney, Australia
+  url: https://adacompnus.github.io/open-world-navigation-26/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-06-26
+    tz: AoE
+    label: Papers and videos (extended from 2026-06-14)
+  - kind: camera_ready
+    date: 2026-07-03
+    tz: AoE
+  - kind: other
+    date: 2026-07-03
+    label: NaviTrace Challenge
+sources:
+- https://adacompnus.github.io/open-world-navigation-26/
+- https://adacompnus.github.io/open-world-navigation-26/callforpapers/
+- https://adacompnus.github.io/open-world-navigation-25/
+- https://adacompnus.github.io/open-world-navigation-25/callforpapers/
+last_verified: 2027-01-01
+unverified:
+- No third edition announced on the workshop sites (checked 2027-01-01)

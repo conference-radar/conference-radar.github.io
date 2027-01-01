@@ -1,0 +1,57 @@
+id: icicsa
+name: ICICSA
+full_name: International Conference on Intelligent Computing Systems and Applications
+type: conference
+tier: minor
+areas: [ai, vision, networking, security]
+region: south-asia
+language: english
+frequency: irregular
+organizer: Department of Computer Science and Engineering, National Institute of Technology (NIT) Silchar
+organizer_country: [india]
+proceedings: Springer LNNS (2022 and 2023 editions)
+archival: true
+fee: Indian authors 5000 to 7000 INR, international authors 200 to 300 USD (2025)
+typical:
+  deadline_months: [7]
+  conference_months: [9]
+links:
+  website: https://icicsa.nits.ac.in/
+notes:
+- Run by the computer science department of NIT Silchar in Assam, India; third edition in 2025
+- Papers of the 2022 and 2023 editions are in Springer Lecture Notes in Networks and Systems
+- "Tracks: AI and robotics, computer vision, IoT and embedded systems, networking, security and cryptography"
+- Double-blind review with at least three reviewers; full papers of 12 to 24 pages in Springer format
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 3rd ICICSA
+  start: 2025-09-05
+  end: 2025-09-06
+  location: NIT Silchar, Silchar, India
+  url: https://icicsa.nits.ac.in/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-07-25
+    label: Full papers (extended from 2025-05-31 and 2025-06-30)
+  - kind: notification
+    date: 2025-07-30
+  - kind: camera_ready
+    date: 2025-08-05
+  - kind: other
+    date: 2025-08-20
+    label: Registration
+sources:
+- https://icicsa.nits.ac.in/
+- https://icicsa.nits.ac.in/CallForPapers.html
+- https://icicsa.nits.ac.in/papersubmission.html
+- https://icicsa.nits.ac.in/registration.html
+- https://api.crossref.org/works/10.1007/978-981-97-5412-0
+- https://api.crossref.org/works/10.1007/978-981-96-3860-4
+- https://portal.core.edu.au/conf-ranks/?search=ICICSA&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2025 proceedings volume was not found; the site only says papers follow the Springer format
+- The site names NIT Silchar as organizer but does not state the 2025 venue address separately
+- No edition after 2025 announced on the site

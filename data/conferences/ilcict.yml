@@ -1,0 +1,58 @@
+id: ilcict
+name: ILCICT
+full_name: International Libyan Conference for Information and Communications Technologies
+type: conference
+tier: minor
+areas: [general, communications, networking, ai, security]
+region: africa
+language: english
+frequency: irregular
+organizer: Libyan Telecommunication and Information Technology Authority, with the Faculty of Engineering, University of Tripoli
+organizer_country: [other]
+proceedings: Springer CCIS
+archival: true
+typical:
+  deadline_months: [6]
+  conference_months: [9]
+links:
+  website: https://ilcict.ly/en/
+notes:
+- Libyan conference on communications and information technology; the 2025 theme was artificial intelligence and its impact on the field
+- Accepted papers of 2025 cover network security, IoT and wireless networks, machine learning for health, signal processing and circuits
+- Papers of 8 to 13 pages in English, double-blind review, submission through Microsoft CMT
+- The 2023 proceedings are in Springer CCIS; the 2025 site says the accepted papers will also be published there
+- Authors can take part in person or online
+- "Editions: 2022, Tripoli 2023 (2nd), Tripoli 2025 (3rd)"
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 3rd edition
+  start: 2025-09-09
+  end: 2025-09-11
+  location: Tripoli, Libya
+  url: https://ilcict.ly/en/
+  deadlines:
+  - kind: submission
+    date: 2025-06-15
+    time: "23:59"
+    tz: UTC+2
+    label: Papers (extended from 2025-06-01)
+  - kind: notification
+    date: 2025-07-15
+  - kind: camera_ready
+    date: 2025-08-08
+  - kind: other
+    date: 2025-08-16
+    label: Registration
+sources:
+- https://ilcict.ly/en/
+- https://ilcict.ly/en/authors/important-dates
+- https://ilcict.ly/en/authors/submission-instructions
+- https://ilcict.ly/en/authors/call-for-papers
+- https://ilcict.ly/en/accepted-papers
+- https://2023.ilcict.ly
+- https://portal.core.edu.au/conf-ranks/?search=ILCICT&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The Springer volume of the 2025 edition was not found
+- No next edition announced on the official site

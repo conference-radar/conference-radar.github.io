@@ -1,0 +1,67 @@
+id: autsys
+name: AUTSYS
+full_name: International Conference on Autonomous Systems
+type: conference
+tier: minor
+areas: [systems, ai, communications]
+region: europe
+language: english
+frequency: annual
+organizer: German Informatics Society (GI), with FernUniversität in Hagen
+organizer_country: [europe]
+proceedings: Springer LNNS
+archival: true
+fee: 575 EUR for GI or DMV members, 625 EUR for others (2026)
+typical:
+  deadline_months: [9]
+  conference_months: [10]
+links:
+  website: https://autsys.nicepage.io/
+notes:
+- Small German-run conference on autonomous and real-time systems, held in late October at one hotel in Cala Millor, Majorca (2025 and 2026)
+- Topics are computing systems and communication networks that adapt themselves, learn from different sources and react dependably and in time
+- An abstract is sent with the registration form in September; the final paper (up to 8 pages) is due after the conference
+- The 2026 announcement says papers are peer reviewed; the 2025 site said submissions were not reviewed, only copy edited
+- Extra pages cost 50 EUR each (2026)
+- Proceedings in Springer Lecture Notes in Networks and Systems under the title Advances in Real-Time and Autonomous Systems
+- The volume is shared with SCIN, the International Workshop on Systems and Computing Inspired by Nature
+- Listed in the calendar of the real-time systems committee of GI, GMA and ITG
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 17th edition
+  start: 2025-10-26
+  end: 2025-10-31
+  location: Sabina Playa Hotel, Cala Millor, Majorca, Spain
+  url: https://www.fernuni-hagen.de/kn/autsys/
+- year: 2026
+  label: 18th edition
+  start: 2026-10-25
+  end: 2026-10-30
+  location: Sabina Playa Hotel, Cala Millor, Majorca, Spain
+  url: https://autsys.nicepage.io/
+  deadlines:
+  - kind: abstract
+    date: 2026-09-01
+    label: Abstract and registration
+  - kind: camera_ready
+    date: 2026-11-15
+    time: "23:00"
+    tz: CEST
+    label: Final papers (after the conference)
+sources:
+- https://autsys.nicepage.io/
+- https://autsys.nicepage.io/Registration.html
+- https://autsys.nicepage.io/Announcement.html
+- https://autsys.nicepage.io/Program.html
+- https://autsys.nicepage.io/Conference-Fee.html
+- https://www.fernuni-hagen.de/kn/autsys/
+- https://www.fernuni-hagen.de/kn/autsys/Program.html
+- https://www.real-time.de
+- https://api.crossref.org/works/10.1007/978-3-032-26319-3_6
+- https://portal.core.edu.au/conf-ranks/?search=AUTSYS&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2027 edition is not announced yet
+- The 2025 abstract deadline was not found
+- The 2026 announcement page names the Autonomous Systems Almanac by Springer, the program page names Lecture Notes in Networks and Systems

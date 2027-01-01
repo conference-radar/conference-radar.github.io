@@ -1,0 +1,41 @@
+id: iccsc-ma
+name: ICCSC (Fez)
+full_name: International Conference on Circuit, Systems and Communication
+type: conference
+tier: minor
+areas: [communications, ai, systems, general]
+region: africa
+language: english
+frequency: annual
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [6, 7]
+links:
+  website: https://doi.org/10.1109/iccsc71566.2026
+notes:
+- Held in Fez, Morocco, in June or early July (2024, 2025 and 2026)
+- Papers on electronics, power and energy systems, IoT and machine learning; many authors come from Moroccan universities
+- Not the same as the Indian ICCSC (Computational Systems and Communication)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-06-19
+  end: 2025-06-20
+  location: "Fez, Morocco"
+  url: https://doi.org/10.1109/iccsc66714.2025
+- year: 2026
+  start: 2026-07-02
+  end: 2026-07-03
+  location: "Fez, Morocco"
+  url: https://doi.org/10.1109/iccsc71566.2026
+sources:
+- https://api.crossref.org/works/10.1109/iccsc62074.2024
+- https://api.crossref.org/works/10.1109/iccsc71566.2026
+- https://api.crossref.org/works/10.1109/iccsc66714.2025
+- https://portal.core.edu.au/conf-ranks/?search=ICCSC&by=all&source=ICORE2026
+unverified:
+- The conference website could not be opened, so dates come from the metadata IEEE registered for the proceedings DOIs
+- Organizer, submission deadlines and the 2027 edition not found
+last_verified: 2027-01-01

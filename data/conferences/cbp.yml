@@ -1,0 +1,74 @@
+id: cbp
+name: CBP
+full_name: Championship in Branch Prediction
+type: workshop
+tier: minor
+areas: [systems]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Volunteer committee from industry and academia (2026 hosted by Ampere Computing, 2025 sponsored by ARM); ISCA workshop
+organizer_country: [international]
+proceedings: Workshop website (papers, slides and code; no formal publisher)
+archival: false
+typical:
+  deadline_months: [5]
+  conference_months: [6]
+links:
+  website: https://cbp-ng.bpchamp.com/
+notes:
+- Competition workshop at ISCA; contestants submit the code of a branch predictor and a 4-page paper
+- Entries are selected mainly by their score on the traces, and also by practicality and paper quality
+- The 2026 edition (CBP-NG) was the first to score energy and latency as well as prediction accuracy, and used
+  double-blind review
+- "Does not run every year: the 5th edition was in 2016, the 6th in 2025 and CBP-NG in 2026"
+- Papers, slides and code of accepted entries are posted on the workshop website
+- Not listed in CORE ICORE2026
+editions:
+- year: 2025
+  label: 6th edition
+  start: 2025-06-21
+  end: 2025-06-21
+  location: Tokyo, Japan (ISCA 2025)
+  url: https://ericrotenberg.wordpress.ncsu.edu/cbp2025/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-05-02
+    time: "23:59"
+    tz: EDT
+    label: Predictor code and paper (extended from 2025-04-18)
+  - kind: notification
+    date: 2025-05-16
+    label: Extended from 2025-05-02
+  - kind: camera_ready
+    date: 2025-06-06
+    label: Extended from 2025-05-23
+- year: 2026
+  label: CBP-NG
+  start: 2026-06-28
+  end: 2026-06-28
+  location: Raleigh, USA (ISCA 2026)
+  url: https://cbp-ng.bpchamp.com/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-05-08
+    label: Predictor code and paper
+  - kind: notification
+    date: 2026-05-15
+  - kind: camera_ready
+    date: 2026-06-15
+sources:
+- https://cbp-ng.bpchamp.com/home
+- https://cbp-ng.bpchamp.com/program
+- https://cbp-ng.bpchamp.com/rules
+- https://cbp-ng.bpchamp.com/how-to-submit
+- https://www.iscaconf.org/isca2026/program/workshops.php
+- https://ericrotenberg.wordpress.ncsu.edu/cbp2025/
+- https://ericrotenberg.wordpress.ncsu.edu/cbp2025-workshop-program/
+- https://jilp.org/cbp2016/
+- https://portal.core.edu.au/conf-ranks/?search=Branch+Prediction&by=all&source=ICORE2026
+unverified:
+- Whether a 2027 edition is planned; the 2026 site announces none
+last_verified: 2027-01-01

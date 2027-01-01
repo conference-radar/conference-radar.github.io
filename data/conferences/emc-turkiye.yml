@@ -1,0 +1,36 @@
+id: emc-turkiye
+name: EMC Turkiye
+full_name: International Electromagnetic Compatibility Conference (EMC Turkiye)
+type: conference
+tier: minor
+areas: [communications]
+region: middle-east
+frequency: biennial
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [9]
+notes:
+- Conference on electromagnetic compatibility
+- Held in Turkiye in September of odd years
+- "Recent editions: Ankara 2017, Kocaeli 2019, Istanbul 2023, Antalya 2025"
+- Proceedings published by IEEE
+- Not the same as EMC Europe
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 8th EMC Turkiye
+  start: 2025-09-14
+  end: 2025-09-17
+  location: Antalya, Turkiye
+sources:
+- https://api.crossref.org/works/10.1109/emcturkiye67151.2025
+- https://api.crossref.org/works/10.1109/emcturkiye59424.2023
+- https://api.crossref.org/works/10.1109/emcturkiye45372.2019
+- https://api.crossref.org/works/10.1109/emcturkiye39906.2017
+- https://doi.org/10.1109/emcturkiye67151.2025
+- https://portal.core.edu.au/conf-ranks/?search=EMC&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The conference site could not be opened on 2027-01-01, so the organizer, language and paper deadlines are missing
+- Dates and place of the next edition, expected in 2027

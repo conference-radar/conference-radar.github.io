@@ -1,0 +1,64 @@
+id: rtis
+name: RTIS
+full_name: International Conference on Real-time Intelligent Systems
+type: conference
+tier: minor
+areas: [ai, data, systems, general]
+region: asia-pacific
+language: english
+frequency: annual
+organizer: Digital Information Research Labs with a local host university (UIN Sunan Kalijaga Yogyakarta in 2026)
+organizer_country: [india, indonesia]
+proceedings: Springer LNNS
+archival: true
+indexing: [Scopus, DBLP, EI]
+fee: 150 USD without accommodation, Springer proceedings paper (2026)
+typical:
+  deadline_months: [8, 9]
+  conference_months: [10]
+links:
+  website: https://www.socio.org.uk/rtis/
+notes:
+- Small conference on real-time AI, stream and big data processing, edge computing, IoT and communication
+- "Past hosts: Beijing 2016, Casablanca 2017, Taipei 2018, Zhuhai 2019, Luton (UK) 2023, Vietnam 2024, Macau (October) and Ho Chi Minh City (November) 2025, Bali 2026"
+- The site says the 9th edition will be at Chuzhou University, Anhui, China, with no dates yet
+- Long papers up to 14 pages and short papers up to 8 pages in the Springer template, submitted through OpenConf
+- The 2024 and 2025 proceedings appeared in Springer Lecture Notes in Networks and Systems
+- Some accepted papers go to a journal instead of the Springer volume, with a lower registration fee
+- In person or online presentation
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 8th edition
+  start: 2026-10-02
+  end: 2026-10-04
+  location: Bali, Indonesia
+  url: https://www.socio.org.uk/rtis2026/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-08-20
+  - kind: notification
+    date: 2026-09-10
+  - kind: camera_ready
+    date: 2026-09-30
+  - kind: other
+    date: 2026-09-30
+    label: Registration
+sources:
+- https://www.socio.org.uk/rtis/
+- https://www.socio.org.uk/rtis2026/
+- https://www.socio.org.uk/rtis2026/importantdates.php
+- https://www.socio.org.uk/rtis2026/venue.php
+- https://www.socio.org.uk/rtis2026/programme-committee.php
+- https://www.socio.org.uk/rtis2026/registration.php
+- https://www.socio.org.uk/rtis2025/
+- https://www.socio.org.uk/rtis2025/venue.php
+- https://api.crossref.org/works?query.bibliographic=Real-Time+Intelligent+Systems+RTIS+2025&filter=from-pub-date:2025,type:book-chapter&rows=8&select=DOI,container-title,published
+- https://portal.core.edu.au/conf-ranks/?search=RTIS&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The past-editions menu on the current site labels the 2026 edition "Vietnam", while the 2026 site gives Bali, Indonesia
+- Dates of the 9th edition in Chuzhou are not announced
+- Publication of the 2026 proceedings (planned for January 2027) was not confirmed
+- Deadline time zone not stated

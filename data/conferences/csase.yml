@@ -1,0 +1,57 @@
+id: csase
+name: CSASE
+full_name: International Conference on Computer Science and Software Engineering
+type: conference
+tier: minor
+areas: [general, software, ai, networking]
+region: middle-east
+language: english
+frequency: irregular
+organizer: University of Duhok
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [3, 4]
+links:
+  website: https://csase.uod.ac/
+notes:
+- Held in Duhok, Kurdistan Region of Iraq, in 2020, 2022 and 2025
+- Proceedings in IEEE Xplore; the 2022 edition was technically sponsored by the IEEE Computer Society
+- Tracks on intelligent and information systems, graphics and vision, networks and communication, and computational methods (2022)
+- Papers of up to 6 pages, double-blind review through EDAS (2022)
+- Not listed in ICORE2026
+fee: 150 USD, students 125 USD (2022, with publication)
+editions:
+- year: 2022
+  label: 2nd edition
+  start: 2022-03-15
+  end: 2022-03-17
+  location: University of Duhok, Duhok, Iraq
+  url: https://csase.uod.ac/submission/
+  deadlines:
+  - kind: submission
+    date: 2022-01-15
+    label: Full papers (extended from 2021-12-20)
+  - kind: notification
+    date: 2022-02-05
+    label: Final acceptance
+  - kind: camera_ready
+    date: 2022-02-15
+- year: 2025
+  start: 2025-04-15
+  end: 2025-04-17
+  location: Duhok, Iraq
+  url: https://doi.org/10.1109/csase63707.2025
+sources:
+- https://csase.uod.ac/
+- https://csase.uod.ac/submission/
+- https://doi.org/10.1109/csase63707.2025
+- https://api.crossref.org/works/10.1109/csase63707.2025
+- https://api.crossref.org/works/10.1109/csase51777.2022
+- https://api.crossref.org/works/10.1109/csase48920.2020
+- https://portal.core.edu.au/conf-ranks/?search=CSASE&by=all&source=ICORE2026
+unverified:
+- The 2025 dates and place come from the proceedings record that IEEE registered with Crossref; the official site still shows the 2022 edition (2027-01-01)
+- The 2025 deadlines and the next edition are not known
+last_verified: 2027-01-01

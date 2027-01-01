@@ -1,0 +1,39 @@
+id: src-applied-computing
+name: SRC (Applied Computing)
+full_name: Student Research Conference on Applied Computing
+type: conference
+tier: minor
+areas: [general, ai]
+region: middle-east
+language: english
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [4, 9]
+links:
+  website: https://doi.org/10.1109/src70627.2026
+notes:
+- Conference for student research in applied computing, held in the United Arab Emirates
+- Appears to continue the Annual Undergraduate Research Conference on Applied Computing (URC), whose 15th edition was in Dubai in April 2024
+- The 16th edition, the first found under the SRC name, was in Dubai on 24 and 25 September 2025
+- Proceedings in IEEE Xplore
+- 2025 and 2026 papers include work on health applications, IoT and computer vision, mostly from universities in the Gulf region and Egypt
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 17th SRC
+  start: 2026-04-22
+  end: 2026-04-23
+  location: Abu Dhabi, United Arab Emirates
+  url: https://doi.org/10.1109/src70627.2026
+  status: confirmed
+sources:
+- https://api.crossref.org/works/10.1109/src70627.2026
+- https://api.crossref.org/works/10.1109/src65875.2025
+- https://api.crossref.org/works/10.1109/urc62276.2024
+- https://portal.core.edu.au/conf-ranks/?search=Applied+Computing&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- No conference website was found; dates, places and edition numbers are from the IEEE proceedings records (Crossref)
+- The link to the earlier URC series is inferred from the continuous edition numbers and the same topic and place
+- Organizer, submission deadlines and the next edition could not be confirmed

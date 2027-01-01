@@ -1,0 +1,59 @@
+id: esr-neurips
+name: ESR (NeurIPS)
+full_name: Embodied Spatial Reasoning Workshop
+type: workshop
+tier: minor
+areas: [ai, vision]
+region: worldwide
+language: english
+frequency: annual
+organizer: Workshop organizers from Johns Hopkins University, Harvard University, University of Oxford, TU Eindhoven and CISPA; co-located with NeurIPS 2026
+organizer_country: [usa, europe]
+proceedings: None (non-archival)
+archival: false
+typical:
+  deadline_months: [9]
+  conference_months: [12]
+links:
+  website: https://embodiedsr.github.io/
+notes:
+  - Workshop on spatial understanding, reasoning and generation for embodied agents and world models
+  - 1st edition at ICCV 2025 in Honolulu (half day, invited talks), 2nd at NeurIPS 2026 in Sydney (full day)
+  - Paper track with a single format of 4 to 8 pages, double-blind review on OpenReview
+  - Separate demo track with the same reviewing process and deadlines
+  - Accepted papers are non-archival and do not appear in the NeurIPS proceedings; concurrent submission elsewhere is allowed
+  - Not listed in ICORE2026
+editions:
+  - year: 2025
+    label: 1st edition, with ICCV 2025
+    start: 2025-10-20
+    end: 2025-10-20
+    location: Honolulu, USA (with ICCV 2025)
+    url: https://sites.google.com/view/esr-iccv2025/home
+  - year: 2026
+    label: 2nd edition, with NeurIPS 2026
+    start: 2026-12-12
+    end: 2026-12-12
+    location: Sydney, Australia (with NeurIPS 2026)
+    url: https://embodiedsr.github.io/
+    deadlines:
+      - kind: submission
+        date: 2026-09-05
+        time: "23:59"
+        tz: AoE
+        label: Papers and demos
+      - kind: notification
+        date: 2026-09-25
+      - kind: camera_ready
+        date: 2026-10-25
+        time: "23:59"
+        tz: AoE
+sources:
+  - https://embodiedsr.github.io/
+  - https://embodiedsr.github.io/call-for-papers.html
+  - https://sites.google.com/view/esr-iccv2025/home
+  - https://neurips.cc/virtual/2026/workshop/137484
+  - https://portal.core.edu.au/conf-ranks/?search=ESR&by=all&source=ICORE2026
+unverified:
+  - Host conference of a 3rd edition not yet announced (it moved from ICCV to NeurIPS)
+last_verified: 2027-01-01

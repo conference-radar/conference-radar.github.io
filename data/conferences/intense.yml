@@ -1,0 +1,52 @@
+id: intense
+name: InteNSE
+full_name: International Workshop on Interpretability, Robustness, and Benchmarking in Neural Software Engineering
+type: workshop
+tier: minor
+areas: [software, ai]
+region: worldwide
+language: english
+paused: "Not in the ICSE 2025, ICSE 2026 or ICSE 2027 workshop lists; no edition after 2024 found (checked 2027-01-01)"
+organizer: Workshop organizers from the University of Illinois at Urbana-Champaign, University of Texas at El Paso, University College London and Google; co-located with ICSE
+organizer_country: [international]
+proceedings: ACM DL (2024); IEEE (2023)
+archival: true
+typical:
+  deadline_months: [12, 2]
+  conference_months: [4, 5]
+links:
+  website: https://intense24.github.io/
+notes:
+- Workshop on interpreting neural models of code and testing their robustness; the 2024 edition focused on large language models
+- Full workshop papers of 6 pages and posters of 2 pages, double-blind review
+- Journal-first papers can be presented but are not in the proceedings
+- "Editions: Melbourne 2023 (ICSE 2023), Lisbon 2024 (ICSE 2024)"
+- The 2023 edition was named Interpretability and Robustness in Neural Software Engineering
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 2nd edition, with ICSE 2024
+  start: 2024-04-15
+  end: 2024-04-15
+  location: Lisbon, Portugal
+  url: https://intense24.github.io/
+  deadlines:
+  - kind: submission
+    date: 2023-12-15
+  - kind: notification
+    date: 2024-01-11
+  - kind: camera_ready
+    date: 2024-01-25
+sources:
+- https://intense24.github.io/
+- https://intense23.github.io/
+- https://conf.researchr.org/track/icse-2024/icse-2024-workshops
+- https://conf.researchr.org/home/icse-2025
+- https://conf.researchr.org/home/icse-2026
+- https://conf.researchr.org/home/icse-2027
+- https://api.crossref.org/works/10.1145/3643661
+- https://api.crossref.org/works/10.1109/intense59150.2023
+- https://portal.core.edu.au/conf-ranks/?search=Neural+Software&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Deadline time zone not stated

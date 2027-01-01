@@ -1,0 +1,43 @@
+id: iccit-sa
+name: ICCIT (Tabuk)
+full_name: International Conference on Computing and Information Technology
+type: conference
+tier: minor
+areas: [general, ai, security, data]
+region: middle-east
+language: english
+frequency: irregular
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [4, 9]
+links:
+  website: https://doi.org/10.1109/iccit63348.2025
+notes:
+- "Held in Tabuk, Saudi Arabia, every one to two years (2020, 2022, 2023, 2025); the 2025 event was the 4th edition"
+- The first edition (2020) was named ICCIT-1441
+- Papers on machine learning, computer vision, security, Arabic language processing and electrical engineering
+- Not the same as the Bangladeshi ICCIT (Computer and Information Technology)
+- Not listed in ICORE2026
+editions:
+- year: 2023
+  start: 2023-09-13
+  end: 2023-09-14
+  location: Tabuk, Saudi Arabia
+  url: https://doi.org/10.1109/iccit58132.2023
+- year: 2025
+  start: 2025-04-13
+  end: 2025-04-14
+  location: Tabuk, Saudi Arabia
+  url: https://doi.org/10.1109/iccit63348.2025
+sources:
+- https://api.crossref.org/works/10.1109/iccit-144147971.2020
+- https://api.crossref.org/works/10.1109/iccit52419.2022
+- https://api.crossref.org/works/10.1109/iccit63348.2025
+- https://api.crossref.org/works/10.1109/iccit58132.2023
+- https://portal.core.edu.au/conf-ranks/?search=ICCIT&by=all&source=ICORE2026
+unverified:
+- The conference website could not be opened, so dates come from the metadata IEEE registered for the proceedings DOIs
+- Organizer, submission deadlines and the next edition not found
+last_verified: 2027-01-01

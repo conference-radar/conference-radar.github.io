@@ -1,0 +1,50 @@
+id: iaai-korea
+name: IAAI (Korea)
+full_name: IAAI Domestic Conference (General Conference of the International Association for Artificial Intelligence, Korea)
+name_local: (사)국제인공지능학회 종합학술대회 (국내학술대회)
+type: conference
+tier: domestic
+areas: [ai, communications, general]
+region: korea
+language: korean
+frequency: annual
+organizer: IAAI (International Association for Artificial Intelligence, formerly IIBC, the Institute of Internet, Broadcasting and Communication) with IPACT
+organizer_country: [korea]
+proceedings: PDF proceedings posted on the IAAI website
+archival: false
+fee: 120,000 KRW regular, 100,000 KRW undergraduate (2026, per paper)
+typical:
+  deadline_months: [10]
+  conference_months: [11]
+links:
+  website: https://www.iaai.or.kr/conference/conference.php?class=domestic
+notes:
+- Domestic track of the yearly general conference of the Korean society IAAI, which was called IIBC until its recent renaming
+- Not the AAAI conference IAAI (Innovative Applications of Artificial Intelligence), which is a separate venue
+- Held together with the society's international symposium ISAAC, a startup invention contest and a capstone design contest; ISAAC has its own submission page
+- Onsite only, oral or poster, while ISAAC also accepts online presentations
+- One registration is required for each accepted paper, also when one author has several papers
+- Held every November, recently in Seongnam (2022), Seoul and Jeju (2023), Seoul COEX (2024), Incheon Songdo (2025) and Seoul (2026)
+editions:
+- year: 2026
+  label: 24th IAAI Domestic Conference
+  start: 2026-11-19
+  end: 2026-11-20
+  location: Seoul National University of Science and Technology, Seoul, Korea
+  url: https://www.iaai.or.kr/forum/index.php?id=159
+  deadlines:
+  - kind: submission
+    date: 2026-10-30
+    label: Papers (extended from 2026-10-23)
+  - kind: other
+    date: 2026-11-06
+    label: Paper registration
+sources:
+- https://www.iaai.or.kr/conference/conference_view.php?idx=159&class=domestic
+- https://www.iaai.or.kr/conference/conference.php?class=domestic
+- https://portal.core.edu.au/conf-ranks/?search=IAAI&by=all&source=ICORE2026
+unverified:
+- Review process and page limit were not found on the pages checked
+- The general conference runs to 2026-11-21 because of ISAAC; the domestic conference itself is announced for November 19 and 20
+- The 2027 edition is not announced yet
+last_verified: 2027-01-01

@@ -1,0 +1,49 @@
+id: icspis-ir
+name: ICSPIS (Iran)
+full_name: International Conference on Signal Processing and Intelligent Systems
+type: conference
+tier: minor
+areas: [ai, vision, communications]
+region: middle-east
+language: english
+frequency: annual
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [12]
+links:
+  website: https://doi.org/10.1109/icspis68676.2025
+notes:
+- Called the Iranian Conference on Signal Processing and Intelligent Systems in some earlier years
+- Held in Iran every December; the host city changes (2020 Mashhad, 2021 Tehran, 2022 Behshahr, 2024 Shahrood, 2025 Babol)
+- IEEE metadata gives Bali, Indonesia as the place of the 9th edition in 2023
+- The 2025 event was the 11th edition
+- Not the same as the ICSPIS on Signal Processing and Information Security in Dubai
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 10th edition
+  start: 2024-12-25
+  end: 2024-12-26
+  location: Shahrood, Iran
+  url: https://doi.org/10.1109/icspis65223.2024
+- year: 2025
+  label: 11th edition
+  start: 2025-12-24
+  end: 2025-12-25
+  location: Babol, Iran
+  url: https://doi.org/10.1109/icspis68676.2025
+sources:
+- https://doi.org/10.1109/icspis68676.2025
+- https://api.crossref.org/works/10.1109/icspis68676.2025
+- https://api.crossref.org/works/10.1109/icspis65223.2024
+- https://api.crossref.org/works/10.1109/icspis59665.2023
+- https://api.crossref.org/works/10.1109/icspis56952.2022
+- https://api.crossref.org/works/10.1109/icspis54653.2021
+- https://api.crossref.org/works/10.1109/icspis51611.2020
+- https://portal.core.edu.au/conf-ranks/?search=ICSPIS&by=all&source=ICORE2026
+unverified:
+- The conference website could not be opened, so dates come from the metadata IEEE registered for the proceedings DOIs
+- Organizer, submission deadlines and a 2026 edition not found
+last_verified: 2027-01-01

@@ -1,0 +1,47 @@
+id: norcal-db-day
+name: NorCal DB Day
+full_name: Northern California Database Day
+type: conference
+tier: minor
+areas: [data, systems]
+region: north-america
+language: english
+frequency: irregular
+organizer: Rotating host university or company in Northern California (UC Santa Cruz in 2026)
+organizer_country: [usa]
+proceedings: None
+archival: false
+fee: Free, registration required (2026)
+typical:
+  deadline_months: [9]
+  conference_months: [10]
+links:
+  website: https://norcaldb.github.io/
+notes:
+- One-day, workshop-style database meeting for academia and industry in Northern California
+- Invited talks, a gong show of short talks from area universities, and posters
+- Students and postdocs submit a poster title and a short abstract; capacity is limited
+- Held since 2011, with gaps in recent years (2019, 2023, 2025, 2026)
+- Recent hosts were LinkedIn 2019, Microsoft 2023, Oracle 2025 and UC Santa Cruz 2026
+editions:
+- year: 2026
+  start: 2026-10-16
+  end: 2026-10-16
+  location: Santa Cruz, CA, USA (UC Santa Cruz)
+  url: https://norcaldb.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-09-15
+    label: Posters (title and short abstract)
+  - kind: notification
+    date: 2026-09-20
+  - kind: other
+    date: 2026-10-02
+    label: Registration closes
+sources:
+- https://norcaldb.github.io/
+last_verified: 2027-01-01
+unverified:
+- The site does not say explicitly that no proceedings are published; treated as non-archival because only talks and poster abstracts are collected
+- No next edition announced yet (checked 2027-01-01)

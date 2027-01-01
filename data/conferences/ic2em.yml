@@ -1,0 +1,53 @@
+id: ic2em
+name: IC2EM
+full_name: International Conference on Electronics, Energy and Measurement
+type: conference
+tier: minor
+areas: [general, communications]
+region: africa
+language: english
+frequency: irregular
+organizer: University Yahia Fares of Medea with laboratories of USTHB and Djelfa University (2023)
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+fee: 150 EUR student, 250 EUR academic for participants from outside Algeria (2023)
+links:
+  website: https://www.univ-medea.dz/ic2em2023/
+notes:
+- Algerian conference on electronics, energy systems, instrumentation and measurement, telecommunications and power electronics
+- Held at irregular intervals (2018, Medea 2023, Algiers 2025)
+- Proceedings of the 2023 and 2025 editions published by IEEE
+- Not listed in ICORE2026
+editions:
+- year: 2023
+  label: 2nd edition
+  start: 2023-11-28
+  end: 2023-11-30
+  location: Medea, Algeria
+  url: https://www.univ-medea.dz/ic2em2023/
+  deadlines:
+  - kind: submission
+    date: 2023-07-15
+    label: Full papers (extended from 2023-06-30)
+  - kind: notification
+    date: 2023-08-15
+    label: Notification (extended from 2023-07-30)
+  - kind: camera_ready
+    date: 2023-09-15
+    label: Final papers (extended from 2023-08-30)
+- year: 2025
+  label: 3rd edition
+  start: 2025-05-06
+  end: 2025-05-08
+  location: Algiers, Algeria
+  url: https://doi.org/10.1109/ic2em63689.2025
+sources:
+- https://www.univ-medea.dz/ic2em2023/
+- https://api.crossref.org/works/10.1109/ic2em63689.2025
+- https://api.crossref.org/works/10.1109/ic2em59347.2023
+- https://portal.core.edu.au/conf-ranks/?search=IC2EM&by=all&source=ICORE2026
+unverified:
+- The 2025 conference website was not found, so its dates come from the metadata IEEE registered for the proceedings DOI, and its deadlines are missing
+- No 4th edition was found
+last_verified: 2027-01-01

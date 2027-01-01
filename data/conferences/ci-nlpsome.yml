@@ -1,0 +1,75 @@
+id: ci-nlpsome
+name: IEEE CI-NLPSoMe
+full_name: IEEE Symposium on Computational Intelligence in Natural Language Processing and Social Media
+type: conference
+tier: minor
+areas: [nlp, ai]
+region: worldwide
+language: english
+frequency: biennial
+organizer: IEEE Computational Intelligence Society
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+fee: 1,300 AUD regular, 650 AUD student (2027, non-member, early rate); 1,050 AUD and 550 AUD for IEEE members
+typical:
+  deadline_months: [8, 9]
+  conference_months: [2, 3]
+links:
+  website: https://attend.ieee.org/ssci-2027/symposia/nlp-social-media/
+notes:
+- IEEE symposium on language processing and social media analysis, including large language models, text generation and summarization
+- One of the ten symposia of IEEE SSCI, which was restructured in 2025 and is now held every two years (Trondheim 2025,
+  Gold Coast 2027); the symposia share one call, one registration and the same dates
+- Each symposium has its own proceedings volume in IEEE Xplore
+- Full papers have up to 6 pages plus 1 page of references, and up to 2 extra pages for a fee (180 AUD each in 2027)
+- In 2027 short papers (up to 4 pages plus 1 page of references) are presented as posters and are not in the proceedings;
+  the 2025 edition put them in a separate companion volume
+- Late-breaking papers, poster-only abstracts and journal paper presentations are not in the proceedings
+- The 2027 edition is mainly in person, with remote presentation possible
+editions:
+- year: 2025
+  start: 2025-03-17
+  end: 2025-03-20
+  location: Trondheim, Norway
+  url: https://ieee-ssci.org/?ui=ci-in-natural-language-processing-and-social-media
+  status: confirmed
+  deadlines:
+  - kind: other
+    date: 2024-12-10
+    label: Late-breaking papers, poster-only abstracts, journal paper presentations
+  - kind: camera_ready
+    date: 2024-12-18
+- year: 2027
+  start: 2027-02-14
+  end: 2027-02-17
+  location: Gold Coast, Australia
+  url: https://attend.ieee.org/ssci-2027/symposia/nlp-social-media/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-09-10
+    label: Papers via IEEE SSCI 2027 (extended from 2026-08-10)
+  - kind: other
+    date: 2026-11-01
+    label: Late-breaking papers, poster-only abstracts and journal-to-conference (not in the proceedings)
+  - kind: notification
+    date: 2026-11-10
+    label: Main track (extended from 2026-10-26)
+  - kind: camera_ready
+    date: 2026-11-24
+    label: Main track (extended from 2026-11-10)
+sources:
+- https://attend.ieee.org/ssci-2027/
+- https://attend.ieee.org/ssci-2027/symposia/nlp-social-media/
+- https://attend.ieee.org/ssci-2027/submissions/call-for-papers/
+- https://attend.ieee.org/ssci-2027/attend/registration/
+- https://ieee-ssci.org/
+- https://ieee-ssci.org/?ui=ci-in-natural-language-processing-and-social-media
+- https://ieee-ssci.org/?ui=call-for-papers
+- https://ieee-ssci.org/assets/files/SSCI-2025-call-4-papers.pdf
+- https://api.crossref.org/works/10.1109/ci-nlpsome64976.2025
+- https://api.crossref.org/works/10.1109/ci-nlpsomecompanion65206.2025
+unverified:
+- The main paper deadline of the 2025 edition is not on the official pages that are still online
+last_verified: 2027-01-01

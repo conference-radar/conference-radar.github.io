@@ -1,0 +1,55 @@
+id: lean-together
+name: Lean Together
+full_name: Lean Together (annual meeting on the Lean programming language and theorem prover)
+type: workshop
+tier: minor
+areas: [software, ai]
+region: online
+language: english
+frequency: annual
+organizer: Lean prover community
+organizer_country: [international]
+proceedings: None (talks selected from abstracts, recordings on YouTube)
+archival: false
+fee: Free (2026 and 2027)
+typical:
+  deadline_months: [12, 1]
+  conference_months: [1, 2]
+links:
+  website: https://leanprover-community.github.io/lt2027/
+notes:
+- Annual online meeting for users and developers of the Lean theorem prover and its community libraries, such as Mathlib
+- Covers formalized mathematics, software verification, and infrastructure and outreach for Lean
+- People from other proof assistant communities and beginners are welcome
+- Talks are proposed by abstract and chosen for a balanced and diverse program, not by ranking (2026)
+- About four hours of talks a day on Zoom, with start times varied for different time zones (2026)
+- Separate from the Lean Workshop held with the ITP conference
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-01-19
+  end: 2026-01-23
+  location: Online (Zoom)
+  url: https://leanprover-community.github.io/lt2026/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-12-01
+    label: Talk abstracts (before this date)
+- year: 2027
+  start: 2027-02-15
+  end: 2027-02-19
+  location: Online (Zoom)
+  url: https://leanprover-community.github.io/lt2027/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-04
+    label: Talk abstracts
+sources:
+- https://leanprover-community.github.io/lt2027/
+- https://leanprover-community.github.io/lt2026/
+- https://leanprover-community.github.io/lt2026/schedule.html
+- https://leanprover-community.github.io/lt2025/
+- https://portal.core.edu.au/conf-ranks/?search=Lean+Together&by=all&source=ICORE2026
+last_verified: 2027-01-01

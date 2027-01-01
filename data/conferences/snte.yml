@@ -1,0 +1,53 @@
+id: snte
+name: SNTE
+full_name: Seminar Nasional Teknik Elektro FORTEI (FORTEI National Electrical Engineering Seminar)
+name_local: Seminar Nasional Teknik Elektro
+type: conference
+tier: domestic
+areas: [general, communications, systems, software]
+region: southeast-asia
+language: mixed
+frequency: biennial
+organizer: FORTEI (Forum Pendidikan Tinggi Teknik Elektro Indonesia) with a host university
+organizer_country: [indonesia]
+proceedings: Seminar Nasional Teknik Elektro (SNTE) proceedings (online, e-ISSN 3031-5321)
+archival: true
+fee: 800000 IDR for members, 1000000 IDR for non-members, 500000 IDR for student authors (2025, with the FORTEI national meeting)
+typical:
+  deadline_months: [8]
+  conference_months: [9]
+links:
+  website: https://snte.fortei.org/
+notes:
+- National seminar of the forum of Indonesian electrical engineering departments, held together with its national meeting (Temu Nasional)
+- Topics are power systems, control, mechatronics, electronics, telecommunications, computer engineering, informatics and software, and biomedical engineering
+- Proceedings are listed for 2019, 2021, 2023 and 2025; the 2025 papers have DOIs
+- Papers in the 2025 volume are in Indonesian and English
+- Different from SENTER (UIN Bandung) and SNESTIK (ITATS), which use the same Indonesian title
+- FORTEI Regional IV ran a separate Seminar Nasional Teknik Elektro (SEMNASTEK) in Makassar in September 2026
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-09-24
+  end: 2025-09-24
+  location: Universitas Negeri Surabaya, Surabaya, Indonesia
+  url: https://snte.fortei.org/
+  deadlines:
+  - kind: submission
+    date: 2025-08-27
+    label: (extended from 2025-08-17)
+  - kind: notification
+    date: 2025-09-12
+  - kind: camera_ready
+    date: 2025-09-19
+sources:
+- https://snte.fortei.org/
+- https://snte.fortei.org/jadwal-2/
+- https://snte.fortei.org/list/index.php/snte/issue/view/2
+- https://snte.fortei.org/list/index.php/snte/issue/view/1
+- https://snte.fortei.org/list/index.php/snte/about/submissions
+- https://fortei.org/semnastek-2026/
+- https://portal.core.edu.au/conf-ranks/?search=SNTE&by=all&source=ICORE2026
+unverified:
+- The next edition is not announced; 2027 would fit the two-year rhythm
+last_verified: 2027-01-01

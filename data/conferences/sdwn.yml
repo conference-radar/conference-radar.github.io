@@ -1,0 +1,59 @@
+id: sdwn
+name: SDWN
+full_name: International Workshop on Software Defined Wireless Networks
+type: workshop
+tier: minor
+areas: [networking, communications]
+region: worldwide
+language: english
+frequency: irregular
+paused: Not among the workshops of IEEE NetSoft 2025 or 2026 or IEEE CCNC 2025 or 2027; no edition after 2024 found (checked 2027-01-01)
+organizer: Workshop co-chairs (UNSW Canberra, University of Canberra, Polytechnic University of Marche)
+organizer_country: [australia, europe]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  deadline_months: [4]
+  conference_months: [6]
+links:
+  website: https://sites.google.com/view/sdwn2024/
+notes:
+- Small workshop on software defined networking for wireless networks, including Wi-Fi, sensor networks, IoT, O-RAN and 6G
+- First edition at IEEE CCNC 2023 in Las Vegas; second edition at IEEE NetSoft 2024 in St. Louis, a half day held together with the PVE-SDN workshop
+- Papers up to 6 pages in IEEE format, submitted through EDAS; accepted papers must be presented
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 2nd edition, with IEEE NetSoft 2024
+  start: 2024-06-24
+  end: 2024-06-24
+  location: St. Louis, USA
+  url: https://sites.google.com/view/sdwn2024/
+  deadlines:
+  - kind: submission
+    date: 2024-04-12
+    label: (extended from 2024-03-08)
+  - kind: notification
+    date: 2024-05-02
+  - kind: camera_ready
+    date: 2024-05-09
+- year: 2023
+  label: 1st edition, with IEEE CCNC 2023
+  start: 2023-01-11
+  end: 2023-01-11
+  location: Las Vegas, USA
+  url: https://ccnc2023.ieee-ccnc.org/workshop/sdwn23
+sources:
+- https://sites.google.com/view/sdwn2024/
+- https://netsoft2024.ieee-netsoft.org/authors/call-workshop-papers.html
+- https://ccnc2023.ieee-ccnc.org/workshop/sdwn23
+- https://ccnc2023.ieee-ccnc.org/program/workshops
+- https://netsoft2025.ieee-netsoft.org/program/workshops
+- https://netsoft2026.ieee-netsoft.org/workshops
+- https://ccnc2025.ieee-ccnc.org/authors/call-workshop-papers
+- https://ccnc2027.ieee-ccnc.org/authors/call-workshop-papers
+- https://portal.core.edu.au/conf-ranks/?search=SDWN&by=all&source=ICORE2026
+unverified:
+- The NetSoft 2024 page gives 2024-04-24 for notification and 2024-05-20 for the camera-ready version; the dates of the workshop's own page are used
+- The workshop page writes the notification year as "20214", read here as 2024
+last_verified: 2027-01-01

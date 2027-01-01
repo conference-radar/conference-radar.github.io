@@ -1,0 +1,58 @@
+id: osj-optical-symposium
+name: Optical Symposium (OSJ)
+full_name: Optical Symposium of the Optical Society of Japan
+name_local: 光学シンポジウム
+type: conference
+tier: domestic
+areas: [vision, general]
+region: japan
+language: japanese
+frequency: annual
+organizer: Optical Society of Japan (OSJ)
+organizer_country: [japan]
+proceedings: Symposium proceedings (download for participants)
+archival: false
+fee: 8,000 JPY member, 12,000 JPY non-member, free for student members, 3,000 JPY student non-member (2026, symposium only)
+typical:
+  deadline_months: [3]
+  conference_months: [6]
+links:
+  website: https://myosj.or.jp/event2/opt_symp/
+notes:
+- Practical, state-of-the-art optical design, measurement, elements and systems; the oldest of the OSJ meetings, with over 200 participants
+- Oral talks in Japanese of 20 minutes, plus invited talks and demo exhibits
+- Talks are applied for with a summary of up to 200 characters; the manuscript follows about a month later
+- Speakers must be members of OSJ (or joining) or of a supporting society such as IEICE, IPSJ, ITE or IEEJ
+- Talks on AI can be entered for the AI Optics presentation award
+- An online tutorial day, with a separate fee, comes before the two in-person days
+editions:
+- year: 2026
+  label: 51st Optical Symposium
+  start: 2026-06-17
+  end: 2026-06-19
+  location: Tokyo, Japan (Institute of Industrial Science, University of Tokyo; tutorial online on June 17)
+  url: https://myosj.or.jp/event2/opt_symp/index.shtml
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-03-20
+    time: "17:00"
+    tz: JST
+    label: Talk applications (extended from 2026-03-02)
+  - kind: camera_ready
+    date: 2026-04-17
+    time: "17:00"
+    tz: JST
+    label: Manuscripts (extended from 2026-04-13)
+  - kind: other
+    date: 2026-06-09
+    label: Registration (extended from 2026-06-03)
+sources:
+- https://myosj.or.jp/event2/opt_symp/index.shtml
+- https://myosj.or.jp/event2/opt_symp/51th_overview.shtml
+- https://myosj.or.jp/event2/opt_symp/51th_call.shtml
+- https://myosj.or.jp/event2/opt_symp/51th_guide.shtml
+- https://myosj.or.jp/event2/opt_symp/51th_regist.shtml
+last_verified: 2027-01-01
+unverified:
+- No 2027 edition announced yet (checked 2027-01-01)

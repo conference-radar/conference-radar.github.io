@@ -1,0 +1,46 @@
+id: isct-consumer
+name: IEEE ISCT
+full_name: IEEE International Symposium on Consumer Technology
+type: conference
+tier: minor
+areas: [general, ai, communications]
+region: worldwide
+frequency: irregular
+organizer: IEEE Consumer Technology Society (CTSoc)
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [8, 9]
+links:
+  website: https://ctsoc.ieee.org/conferences
+notes:
+- Consumer technology symposium of the IEEE Consumer Technology Society, the society behind ICCE and GCCE
+- Proceedings in IEEE Xplore
+- Recent editions in St. Petersburg (2018), Ancona (23rd, 2019), Kuta, Bali (2024) and Denpasar, Bali (2025)
+- Named International Symposium on Consumer Technologies until 2019
+- The society lists a 2027 edition with date and place to be announced
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  start: 2024-08-13
+  end: 2024-08-16
+  location: Kuta, Bali, Indonesia
+  url: https://ieeexplore.ieee.org/xpl/conhome/10791071/proceeding
+- year: 2025
+  start: 2025-09-16
+  end: 2025-09-18
+  location: Denpasar, Bali, Indonesia
+  url: https://ieeexplore.ieee.org/xpl/conhome/11297180/proceeding
+sources:
+- https://ctsoc.ieee.org/conferences
+- https://api.crossref.org/works/10.1109/isct66099.2025
+- https://api.crossref.org/works/10.1109/isct62336.2024
+- https://api.crossref.org/works/10.1109/isct46584.2019
+- https://api.crossref.org/works/10.1109/isct43477.2018
+- https://portal.core.edu.au/conf-ranks/?search=ISCT&by=all&source=ICORE2026
+unverified:
+- No website of a single edition was found; the 2024 and 2025 dates and places come from the records that IEEE registered for the proceedings
+- Dates and place of the 2027 edition (listed as TBA by the IEEE Consumer Technology Society, checked 2027-01-01)
+- Submission deadlines of past editions
+last_verified: 2027-01-01

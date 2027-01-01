@@ -1,0 +1,36 @@
+id: icaeccs
+name: ICAECCS
+full_name: International Conference on Advances in Electronics, Control and Communication Systems
+type: conference
+tier: minor
+areas: [general, communications, ai]
+region: africa
+language: english
+frequency: irregular
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [3, 12]
+notes:
+- Held in Blida, Algeria; first edition in March 2023, second in December 2025
+- Papers cover electronics, antennas and communications, control, power and renewable energy systems, signal and image processing, AI and IoT security
+- Proceedings of both editions are published by IEEE
+- Most 2025 papers come from Algerian universities and research centres
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-12-09
+  end: 2025-12-10
+  location: Blida, Algeria
+  url: https://doi.org/10.1109/icaeccs68240.2025
+  status: confirmed
+sources:
+- https://api.crossref.org/works/10.1109/icaeccs68240.2025
+- https://api.crossref.org/works/10.1109/icaeccs56710.2023
+- https://portal.core.edu.au/conf-ranks/?search=ICAECCS&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Dates and location are taken from the IEEE proceedings record (Crossref); no official conference site was found
+- Organizer and submission deadlines are not confirmed
+- No next edition found

@@ -1,0 +1,77 @@
+id: parcfd
+name: ParCFD
+full_name: International Conference on Parallel Computational Fluid Dynamics
+type: conference
+tier: minor
+areas: [systems, software, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: ParCFD International Scientific Advisory Committee with a local host (Ecole Centrale de Nantes in 2026)
+organizer_country: [international]
+proceedings: Varies by edition (2024 volume open access from Forschungszentrum Jülich)
+archival: false
+fee: 450 USD student, 562.50 USD full (2025, early)
+typical:
+  deadline_months: [7]
+  conference_months: [9, 11]
+links:
+  website: https://parcfd.github.io/
+notes:
+- Parallel and high-performance computing for computational fluid dynamics and related fields, held since 1989
+- Topics include parallel algorithms and solvers, extreme-scale and GPU computing, software frameworks, AI for CFD and quantum computing for CFD
+- Authors submit abstracts, to a mini-symposium or to a regular session
+- The 2024 proceedings hold peer-reviewed extended abstracts of 2 to 4 pages, with DOIs
+- No proceedings for 2021 to 2023; the 2017 to 2019 editions had selected articles in Computers & Fluids (Elsevier)
+- Recent hosts were Alba (Italy) 2022, Cuenca (Ecuador) 2023, Bonn 2024, Merida (Mexico) 2025 and Nantes 2026
+editions:
+- year: 2025
+  label: 36th ParCFD
+  start: 2025-11-24
+  end: 2025-11-26
+  location: Merida, Mexico
+  url: https://www.parcfd2025.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-07-28
+    label: Abstracts (extended from 2025-07-07)
+  - kind: notification
+    date: 2025-08-25
+    label: Abstracts
+- year: 2026
+  label: 37th ParCFD
+  start: 2026-11-04
+  end: 2026-11-06
+  location: Nantes, France (La Cité Nantes Congress Centre)
+  url: https://parcfd2026.sciencesconf.org/
+  status: confirmed
+  deadlines:
+  - kind: other
+    date: 2026-04-30
+    label: Mini-symposium proposals
+  - kind: submission
+    date: 2026-07-15
+    label: Abstracts (extended from 2026-07-07)
+  - kind: camera_ready
+    date: 2026-08-31
+    label: Revised abstracts
+sources:
+- https://parcfd.github.io/
+- https://parcfd.github.io/previous_conferences/
+- https://parcfd.github.io/proceedings/
+- https://www.parcfd2025.org/
+- https://www.parcfd2025.org/key-dates-registration/
+- https://www.parcfd2024.org/en
+- https://www.parcfd2024.org/en/programme/conference-proceedings
+- https://www.parcfd2024.org/en/call-for-contributions/call-for-papers
+- https://parcfd.github.io/committees/
+- https://parcfd2026.sciencesconf.org/
+- https://parcfd2026.sciencesconf.org/page/news?lang=en
+- https://parcfd2026.sciencesconf.org/page/venue?lang=en
+last_verified: 2027-01-01
+unverified:
+- Proceedings plans for 2026 are not stated; the 2025 proceedings are listed as to appear soon
+- An early post on the series site gave November 25-27, 2025; the 2025 conference site says November 24-26
+- The series site gives November 3-6, 2026, which includes an optional training day on November 3
+- No 2027 edition announced yet (checked 2027-01-01)

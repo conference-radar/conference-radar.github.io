@@ -1,0 +1,44 @@
+id: sita-morocco
+name: SITA (Morocco)
+full_name: "International Conference on Intelligent Systems: Theories and Applications"
+type: conference
+tier: minor
+areas: [ai, general]
+region: africa
+frequency: irregular
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [10, 11]
+links:
+  website: https://doi.org/10.1109/sita67914.2025
+notes:
+- Moroccan conference on intelligent systems, held in Rabat, Mohammedia and Casablanca
+- IEEE registered proceedings for 2013 to 2016, 2023 (14th edition) and 2025; the 12th (SITA'18) and 13th (SITA'20) were published by ACM
+- Different from the Japanese Symposium on Information Theory and its Applications, which uses the same acronym
+- Not listed in ICORE2026
+editions:
+- year: 2023
+  label: 14th edition
+  start: 2023-11-22
+  end: 2023-11-23
+  location: Casablanca, Morocco
+- year: 2025
+  start: 2025-10-20
+  end: 2025-10-21
+  location: Rabat, Morocco
+  url: https://doi.org/10.1109/sita67914.2025
+sources:
+- https://api.crossref.org/works/10.1109/sita67914.2025
+- https://api.crossref.org/works/10.1109/sita60746.2023
+- https://api.crossref.org/works/10.1145/3419604
+- https://api.crossref.org/works/10.1145/3289402
+- https://api.crossref.org/works/10.1109/sita39302.2016
+- https://api.crossref.org/works/10.1109/sita37184.2015
+- https://api.crossref.org/works/10.1109/sita33488.2014
+- https://api.crossref.org/works/10.1109/sita31218.2013
+- https://portal.core.edu.au/conf-ranks/?search=SITA&by=all&source=ICORE2026
+unverified:
+- No conference website was found; dates and places come from the records that IEEE and ACM registered
+- Organizer, accepted languages, submission deadlines and the date of the next edition are not confirmed
+last_verified: 2027-01-01

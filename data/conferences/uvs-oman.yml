@@ -1,0 +1,41 @@
+id: uvs-oman
+name: UVS (Oman)
+full_name: International Conference on Unmanned Vehicle Systems-Oman
+type: conference
+tier: minor
+areas: [ai, general]
+region: middle-east
+language: english
+frequency: irregular
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [2]
+links:
+  website: https://doi.org/10.1109/uvs66989.2026
+notes:
+- Conference on unmanned aerial, surface and underwater vehicles, with papers on control, navigation, vision and applications
+- All three editions so far (2019, 2024 and 2026) were held in Muscat, Oman, in February
+- Proceedings of all three editions are published by IEEE in IEEE Xplore
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 2nd
+  start: 2024-02-12
+  end: 2024-02-14
+  location: Muscat, Oman
+- year: 2026
+  label: 3rd
+  start: 2026-02-09
+  end: 2026-02-11
+  location: Muscat, Oman
+  url: https://doi.org/10.1109/uvs66989.2026
+sources:
+- https://api.crossref.org/works/10.1109/UVS66989.2026
+- https://api.crossref.org/works/10.1109/uvs59630.2024.10467163
+- https://api.crossref.org/works/10.1109/uvs.2019.8658321
+- https://portal.core.edu.au/conf-ranks/?search=UVS&by=all&source=ICORE2026
+unverified:
+- No conference website could be opened, so the organizer, its country and the paper deadlines are missing; dates come from the records IEEE deposited with Crossref
+- The next edition is not announced
+last_verified: 2027-01-01

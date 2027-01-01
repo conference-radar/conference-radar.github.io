@@ -1,0 +1,63 @@
+id: etima
+name: ETIMA
+full_name: "International Conference ETIMA: Electrical Engineering, Technology, Informatics, Machinery and Automation"
+type: conference
+tier: minor
+areas: [general, communications, software]
+region: online
+language: mixed
+frequency: biennial
+organizer: Faculty of Electrical Engineering, Goce Delcev University, Stip
+organizer_country: [europe]
+proceedings: ETIMA Conference Proceedings (Goce Delcev University, open access with ISBN and DOI)
+archival: true
+typical:
+  deadline_months: [7]
+  conference_months: [9, 10]
+links:
+  website: https://js.ugd.edu.mk/index.php/etima/en
+notes:
+  - Organized by Goce Delcev University in Stip, North Macedonia, every two years (2021, 2023, 2025)
+  - The 2023 and 2025 editions were held online
+  - All published papers are peer reviewed
+  - Covers electrical and power engineering, electronics, automation, telecommunications, computer science, networks, software engineering and cybercrime detection, plus applications in other fields
+  - Papers are in English or Macedonian
+  - Abstract submission comes first (March in 2025), then full papers (July in 2025)
+  - Not listed in ICORE2026
+editions:
+  - year: 2023
+    label: 2nd edition
+    start: 2023-09-27
+    end: 2023-09-29
+    location: Online (Goce Delcev University, Stip, North Macedonia)
+    url: https://js.ugd.edu.mk/index.php/etima/en/issue/archive
+  - year: 2025
+    label: 3rd edition
+    start: 2025-09-24
+    end: 2025-09-25
+    location: Online (Goce Delcev University, Stip, North Macedonia)
+    url: https://js.ugd.edu.mk/index.php/etima/en/announcement
+    deadlines:
+      - kind: abstract
+        date: 2025-03-18
+      - kind: notification
+        date: 2025-04-15
+        label: Abstracts
+      - kind: submission
+        date: 2025-07-15
+        label: Full papers
+      - kind: notification
+        date: 2025-09-10
+        label: Full papers
+sources:
+  - https://js.ugd.edu.mk/index.php/etima/en/announcement
+  - https://js.ugd.edu.mk/index.php/etima/en/issue/archive
+  - https://js.ugd.edu.mk/index.php/etima/en/article/download/7669/5836
+  - https://js.ugd.edu.mk/index.php/etima/en/about
+  - https://js.ugd.edu.mk/index.php/etima/en/article/view/7669
+  - https://js.ugd.edu.mk/index.php/etima/en/article/view/6477
+  - https://etf.ugd.edu.mk/etima/
+  - https://portal.core.edu.au/conf-ranks/?search=ETIMA&by=all&source=ICORE2026
+unverified:
+  - 2027 edition not yet announced, nor whether it will be online
+last_verified: 2027-01-01

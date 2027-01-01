@@ -1,0 +1,65 @@
+id: iceemt
+name: ICEEMT
+full_name: International Conference on Electrical Engineering and Mechatronics Technology
+type: conference
+tier: minor
+areas: [general, ai]
+region: china
+language: english
+frequency: annual
+organizer: A different host university each year (Tianjin University of Science and Technology in 2026), with the ais.cn submission service
+organizer_country: [china]
+proceedings: IEEE Xplore
+archival: true
+indexing: [EI, Scopus]
+rank:
+  core: Unranked
+fee: 550 USD or 3800 CNY per 4-page paper (2027)
+typical:
+  deadline_months: [6]
+  conference_months: [7, 10]
+links:
+  website: https://www.iceemt.org/
+notes:
+- Topics are electrical engineering (smart grids, power electronics, motion control) and mechatronics (robotics, embedded systems, intelligent control)
+- IEEE published the proceedings of every edition from 2021 to 2026
+- Hosted by Southern University of Science and Technology in 2025 and Tianjin University of Science and Technology in 2026
+- Uses a commercial submission and registration service (ais.cn)
+- Extra pages from page 5 cost 60 USD each (2027)
+- Not listed in ICORE2026 or the CCF list
+editions:
+- year: 2026
+  label: 6th edition
+  start: 2026-07-24
+  end: 2026-07-26
+  location: Tianjin, China
+  url: https://www.iceemt.org/ICEEMT-2026
+- year: 2027
+  label: 7th edition
+  start: 2027-07-23
+  end: 2027-07-25
+  location: Shenzhen, China
+  url: https://www.iceemt.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-06-15
+    label: Full papers
+  - kind: other
+    date: 2027-06-30
+    label: Registration
+  - kind: camera_ready
+    date: 2027-07-10
+sources:
+- https://www.iceemt.org/
+- https://www.iceemt.org/publication
+- https://www.iceemt.org/registration
+- https://www.iceemt.org/ICEEMT-2026
+- https://www.iceemt.org/ICEEMT-2025
+- https://api.crossref.org/works/10.1109/iceemt71099.2026
+- https://api.crossref.org/works/10.1109/iceemt66565.2025
+- https://portal.core.edu.au/conf-ranks/?search=ICEEMT&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2027 page promises conference proceedings submitted to EI and Scopus but does not name IEEE for 2027
+- No deadline time or time zone stated

@@ -1,0 +1,39 @@
+id: icds-morocco
+name: ICDS (Morocco)
+full_name: International Conference on Intelligent Computing in Data Sciences
+type: conference
+tier: minor
+areas: [ai, data]
+region: africa
+language: english
+frequency: irregular
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  conference_months: [10]
+notes:
+- Moroccan conference on machine learning and data science, held in Fez or Marrakech in late October
+- IEEE published the proceedings of the 2019, 2020, 2021 and 2024 editions
+- The 2024 papers are mostly applied machine learning and deep learning, for example medical images, forecasting and traffic
+- Not related to the IARIA International Conference on Digital Society (ICDS), which holds the ICORE2026 entry for this acronym
+- Not listed in ICORE2026 or the CCF list
+editions:
+- year: 2024
+  label: 6th ICDS
+  start: 2024-10-23
+  end: 2024-10-24
+  location: Marrakech, Morocco
+  url: https://doi.org/10.1109/icds62089.2024
+sources:
+- https://doi.org/10.1109/icds62089.2024
+- https://api.crossref.org/works/10.1109/icds62089.2024
+- https://api.crossref.org/works/10.1109/icds53782.2021
+- https://api.crossref.org/works/10.1109/icds50568.2020
+- https://api.crossref.org/works/10.1109/icds47004.2019
+- https://portal.core.edu.au/conf-ranks/?search=ICDS&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2024 dates come from the IEEE proceedings record (Crossref)
+- No conference website was found, so the organizer, the paper deadlines and plans for a 7th edition are not confirmed

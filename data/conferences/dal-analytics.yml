@@ -1,0 +1,70 @@
+id: dal-analytics
+name: DAL (ICDAL)
+full_name: International Conference on Data Analytics and Learning
+type: conference
+tier: minor
+areas: [ai, data]
+region: south-asia
+language: english
+frequency: irregular
+organizer: IIIT Sri City with the Department of Studies in Computer Science, University of Mysore
+organizer_country: [india]
+proceedings: Springer LNNS
+archival: true
+fee: 440 USD regular, 280 USD student author; 11800 INR and 7080 INR for Indian authors (2026)
+typical:
+  deadline_months: [9, 11]
+  conference_months: [12]
+links:
+  website: https://iiits.ac.in/icdal2026/
+notes:
+- Machine learning, data and text mining, information retrieval, image and signal processing
+- 4th edition in 2026; earlier proceedings are from the 2018, 2022 and 2024 editions
+- Proceedings in Springer Lecture Notes in Networks and Systems (LNNS)
+- Double-blind review; papers of up to 10 pages, submitted through Microsoft CMT
+- Two submission phases in 2026, in spring and autumn
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 4th edition
+  start: 2026-12-15
+  end: 2026-12-19
+  location: IIIT Sri City, Andhra Pradesh, India
+  url: https://iiits.ac.in/icdal2026/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-03-31
+    time: "23:59"
+    tz: AoE
+    label: Full papers, phase 1
+  - kind: other
+    date: 2026-07-31
+    label: Workshop proposals
+  - kind: submission
+    date: 2026-11-07
+    time: "23:59"
+    tz: AoE
+    label: Full papers, phase 2 (extended from 2026-09-24)
+  - kind: notification
+    date: 2026-10-31
+    label: Papers sent before the extension
+  - kind: notification
+    date: 2026-11-20
+    label: Extended phase
+  - kind: camera_ready
+    date: 2026-11-10
+    label: Camera-ready and registration, papers sent before the extension
+  - kind: camera_ready
+    date: 2026-11-25
+    label: Camera-ready and registration, extended phase
+sources:
+- https://iiits.ac.in/icdal2026/html/overview.html
+- https://iiits.ac.in/icdal2026/html/dates.html
+- https://iiits.ac.in/icdal2026/html/calls.html
+- https://iiits.ac.in/icdal2026/html/register.html
+- https://iiits.ac.in/icdal2026/html/location.html
+- https://portal.core.edu.au/conf-ranks/?search=ICDAL&by=all&source=ICORE2026
+unverified:
+- The website calls the conference annual, but the listed proceedings are from 2018, 2022 and 2024
+last_verified: 2027-01-01

@@ -1,0 +1,66 @@
+id: esco
+name: ESCO
+full_name: European Seminar on Computing
+type: conference
+tier: minor
+areas: [general, systems]
+region: europe
+language: english
+frequency: biennial
+organizer: Faculty of Electrical Engineering, University of West Bohemia (Pilsen), with FEMhub (Reno, USA)
+organizer_country: [europe, usa]
+proceedings: Journal special issues after the conference (ESCO 2024 in JCAM, Mathematics in Computer Science, CiSE, and Computers and Structures)
+archival: false
+fee: 800 EUR (2026, regular early bird), 650 EUR (student), 500 EUR (online)
+typical:
+  deadline_months: [2]
+  conference_months: [6]
+links:
+  website: https://esco2026.fel.zcu.cz/
+notes:
+  - Interdisciplinary conference on scientific computing and visualization, 10th edition in 2026
+  - Themes include computational electromagnetics and coupled problems, exascale, GPU and cloud computing, machine learning and AI, uncertainty quantification and open source software
+  - Held in Pilsen, Czech Republic, every two years in June; the 2026 edition also allowed online participation
+  - Talks are selected from abstracts; full papers are submitted after the conference to journal special issues
+  - Organized in minisymposia, with a student paper competition
+  - Not listed in ICORE2026
+editions:
+  - year: 2024
+    label: 9th edition
+    start: 2024-06-10
+    end: 2024-06-14
+    location: Pilsen, Czech Republic
+    url: https://www.esco2024.femhub.com/
+    deadlines:
+      - kind: other
+        date: 2024-09-30
+        label: Post-conference full papers
+  - year: 2026
+    label: 10th edition
+    start: 2026-06-01
+    end: 2026-06-04
+    location: Hotel Central, Pilsen, Czech Republic
+    url: https://esco2026.fel.zcu.cz/
+    deadlines:
+      - kind: other
+        date: 2026-02-01
+        label: Minisymposia proposals
+      - kind: abstract
+        date: 2026-02-28
+      - kind: notification
+        date: 2026-03-14
+        label: Abstract acceptance
+      - kind: other
+        date: 2026-12-15
+        label: Post-conference full papers (extended from 2026-09-30)
+sources:
+  - https://esco2026.fel.zcu.cz/
+  - https://esco2026.fel.zcu.cz/for-authors/
+  - https://esco2026.fel.zcu.cz/committees/
+  - https://www.esco2024.femhub.com/
+  - https://www.esco2022.femhub.com/
+  - https://www.femhub.com/
+  - https://portal.core.edu.au/conf-ranks/?search=ESCO&by=all&source=ICORE2026
+unverified:
+  - The journals for the ESCO 2026 special issues are not named on the public pages
+last_verified: 2027-01-01

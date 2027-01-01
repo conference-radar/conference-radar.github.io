@@ -1,0 +1,49 @@
+id: dcts
+name: IEEE DCTS
+full_name: IEEE International Conference on DC Technologies and Systems
+type: conference
+tier: minor
+areas: [general]
+region: china
+language: english
+frequency: annual
+organizer: IEEE, with conference chairs from Southern Power Grid Ultra High Voltage Company and Chongqing University (2026)
+organizer_country: [china]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  deadline_months: [11]
+  conference_months: [10, 11]
+links:
+  website: https://www.ieee-dcts.org/
+notes:
+- DC power transmission and distribution, low-voltage DC, protection and control, simulation and planning of DC systems
+- Zhuhai in 2024 (1st), Beijing in 2025 (2nd), Chongqing in 2026 (3rd)
+- The 2024 and 2025 proceedings were published by IEEE
+- Papers in English, up to 6 pages in IEEE format
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 3rd edition
+  start: 2026-11-20
+  end: 2026-11-22
+  location: Chongqing Daijiang Garden Hotel, Chongqing, China
+  url: https://www.ieee-dcts.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-11-15
+    label: Full papers
+  - kind: notification
+    date: 2026-11-15
+sources:
+- https://www.ieee-dcts.org/
+- https://www.ieee-dcts.org/committee2026/
+- https://www.ieee-dcts.org/main-topics/
+- https://www.ieee-dcts.org/registration-2/
+- https://api.crossref.org/works?query.container-title=International+Conference+on+DC+Technologies+and+Systems+DCTS&rows=40
+- https://portal.core.edu.au/conf-ranks/?search=DCTS&by=all&source=ICORE2026
+unverified:
+- The website gives the same day for the paper deadline and the notification in 2026
+- The 2026 proceedings were not yet found in the IEEE records (checked 2027-01-01)
+last_verified: 2027-01-01

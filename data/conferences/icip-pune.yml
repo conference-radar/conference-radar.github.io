@@ -1,0 +1,54 @@
+id: icip-pune
+name: ICIP (VIT Pune)
+full_name: International Conference on Information Processing
+type: conference
+tier: minor
+areas: [general, ai, communications]
+region: south-asia
+language: english
+frequency: irregular
+organizer: Vishwakarma Institute of Technology (VIT), Pune
+organizer_country: [india]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  deadline_months: [11]
+  conference_months: [2]
+links:
+  website: https://www.vit.edu/ICIP2027/
+notes:
+- Run by Vishwakarma Institute of Technology, Pune; the site lists IEEE conference record 71500
+- Not the IEEE International Conference on Image Processing, which uses the same acronym
+- Information processing with AI, data science, IoT and next-generation communication systems
+- Accepted, registered and presented papers are submitted to IEEE for possible inclusion in IEEE Xplore
+- Papers of 4 to 6 pages in IEEE format, at least two reviews, submitted via Microsoft CMT
+- A 2015 conference with the same name was held in Pune and published by IEEE
+- Hybrid event, online through Google Meet
+- Not listed in ICORE2026 (the ICIP entry there is the image processing conference)
+editions:
+- year: 2027
+  start: 2027-02-25
+  end: 2027-02-27
+  location: Pune, India (hybrid)
+  url: https://www.vit.edu/ICIP2027/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-11-30
+    label: Papers (extended from 2026-10-30)
+  - kind: notification
+    date: 2026-12-15
+  - kind: other
+    date: 2026-12-20
+    label: Registration deadline
+sources:
+- https://www.vit.edu/ICIP2027/
+- https://www.vit.edu/ICIP2027/venue.php
+- https://www.vit.edu/ICIP2027/committee.php
+- https://www.vit.edu/ICIP2027/Docs/Author-submission-guidelines.pdf
+- https://api.crossref.org/works/10.1109/infop.2015.7489400
+- https://portal.core.edu.au/conf-ranks/?search=ICIP&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The site mentions no earlier edition, so the link with the 2015 conference and how often it is held are not confirmed
+- Registration fees are not published on the site yet

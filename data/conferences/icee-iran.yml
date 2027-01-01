@@ -1,0 +1,48 @@
+id: icee-iran
+name: ICEE (Iran)
+full_name: International Conference on Electrical Engineering (formerly Iranian Conference on Electrical Engineering)
+type: conference
+tier: minor
+areas: [general, communications, ai]
+region: middle-east
+frequency: annual
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  conference_months: [5]
+notes:
+- Long-running Iranian electrical engineering conference, 34th edition in 2026
+- Called Iranian Conference on Electrical Engineering until the 29th edition in 2021; renamed in 2022
+- IEEE published the proceedings of every edition from 2017 to 2026
+- Usually in May; Tehran hosted the 2021 to 2024 and 2026 editions and Isfahan the 2025 edition
+- Papers cover electronics and photonics, power systems, control, communications, biomedical engineering and machine learning
+- Not related to the other ICEE conferences (International Council on Electrical Engineering, IEEE ICEE in India, FORTEI-ICEE)
+- Not listed in ICORE2026 or the CCF list
+editions:
+- year: 2025
+  label: 33rd ICEE
+  start: 2025-05-13
+  end: 2025-05-15
+  location: Isfahan, Iran
+  url: https://doi.org/10.1109/icee67339.2025
+- year: 2026
+  label: 34th ICEE
+  start: 2026-05-19
+  end: 2026-05-21
+  location: Tehran, Iran
+  url: https://doi.org/10.1109/icee70628.2026
+sources:
+- https://doi.org/10.1109/icee70628.2026
+- https://api.crossref.org/works/10.1109/icee70628.2026
+- https://api.crossref.org/works/10.1109/icee67339.2025
+- https://api.crossref.org/works/10.1109/icee63041.2024
+- https://api.crossref.org/works/10.1109/icee59167.2023
+- https://api.crossref.org/works/10.1109/icee55646.2022
+- https://api.crossref.org/works/10.1109/icee52715.2021
+- https://portal.core.edu.au/conf-ranks/?search=ICEE&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The dates come from the IEEE proceedings records (Crossref)
+- No conference website could be opened, so the organizer, the paper deadlines and the 2027 edition are not confirmed

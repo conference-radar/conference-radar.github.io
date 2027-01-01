@@ -1,0 +1,56 @@
+id: cts-leti
+name: CTS (LETI)
+full_name: International Conference on Control in Technical Systems
+name_local: Международная научная конференция по проблемам управления в технических системах (ПУТС)
+type: conference
+tier: minor
+areas: [general]
+region: europe
+language: mixed
+frequency: biennial
+organizer: Saint Petersburg Electrotechnical University LETI, with the IEEE Russia North West Section
+organizer_country: [other]
+proceedings: LETI conference proceedings (eLIBRARY.RU, RINC); selected English papers in IEEE Xplore
+archival: true
+fee: 7000 RUB for a paper in RINC, 14000 RUB for RINC and IEEE Xplore (2025)
+typical:
+  deadline_months: [8]
+  conference_months: [9]
+links:
+  website: https://cts.etu.ru/
+notes:
+- Control methods, modelling of control systems, information processing, robotics, distributed control and information security in control systems
+- Run by LETI in Saint Petersburg, Russia, in odd years since 2015; 6th international edition in 2025
+- Working languages are Russian and English; the website is in Russian
+- All papers go to eLIBRARY.RU and the RINC index; the best English papers may be passed to IEEE Xplore, which is not guaranteed
+- Papers of up to 4 pages; at most two papers per author
+- Attendance in person; remote talks only by agreement with the program committee
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 6th edition
+  start: 2025-09-17
+  end: 2025-09-19
+  location: LETI, Saint Petersburg, Russia
+  url: https://cts.etu.ru/
+  status: confirmed
+  deadlines:
+  - kind: other
+    date: 2025-08-01
+    label: Registration of participants (extended from 2025-07-10)
+  - kind: submission
+    date: 2025-08-25
+    label: Full papers (extended from 2025-07-14)
+sources:
+- https://cts.etu.ru/
+- https://cts.etu.ru/2025/ru/uchastnikam
+- https://cts.etu.ru/2025/ru/oplata
+- https://cts.etu.ru/2025/ru/organizatory
+- https://ieee.spb.etu.ru/en/home/konferencii/2025/vi-international-conference-on-control-in-technical-systems-cts2025
+- https://api.crossref.org/works?query.container-title=International+Conference+on+Control+in+Technical+Systems+CTS&rows=60
+- https://portal.core.edu.au/conf-ranks/?search=CTS&by=all&source=ICORE2026
+unverified:
+- No 2027 edition announced on the website as of 2027-01-01
+- Notification date after the deadline extension is not stated; the page still gives 2025-08-11 for the reviews
+- The IEEE section page gives an earlier date (2025-06-30) for the full papers
+last_verified: 2027-01-01

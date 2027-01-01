@@ -1,0 +1,61 @@
+id: icauc
+name: ICAUC
+full_name: International Conference on AI-Driven Smart Systems and Ubiquitous Computing
+type: conference
+tier: minor
+areas: [ai, systems, networking, general]
+region: southeast-asia
+language: english
+frequency: annual
+organizer: Shinawatra University (Thailand) with S.E.A. College of Engineering and Technology (Bengaluru, India)
+organizer_country: [thailand, india]
+proceedings: IEEE Xplore
+archival: true
+fee: 200 USD (2027, author, non-IEEE member), 180 USD (IEEE member)
+typical:
+  deadline_months: [11]
+  conference_months: [1]
+links:
+  website: https://guauc.com/2027/
+notes:
+- Held in Pathum Thani, Thailand, in January; the 2027 venue is Shinawatra University
+- Technically co-sponsored by the IEEE Systems Council (2027)
+- Registered and presented papers are submitted for inclusion in IEEE Xplore; the 2026 proceedings have IEEE DOIs
+- "Tracks: AI for smart environments and IoT, ubiquitous computing and human-centric AI, autonomous and intelligent systems"
+- Papers up to 8 pages, submitted via Microsoft CMT
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-01-19
+  end: 2026-01-21
+  location: Pathum Thani, Thailand
+  url: https://doi.org/10.1109/icauc68182.2026
+- year: 2027
+  start: 2027-01-18
+  end: 2027-01-20
+  location: Shinawatra University, Samkhok, Pathum Thani, Thailand
+  url: https://guauc.com/2027/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-11-30
+  - kind: notification
+    date: 2026-12-28
+  - kind: other
+    date: 2027-01-05
+    label: Registration
+sources:
+- https://guauc.com/2027/
+- https://guauc.com/2027/cfp.html
+- https://guauc.com/2027/submission.html
+- https://guauc.com/2027/publication.html
+- https://guauc.com/2027/registration.html
+- https://guauc.com/2027/venue.html
+- https://guauc.com/2027/committee.html
+- https://ieeesystemscouncil.org/event/conference/2027-international-conference-ai-driven-smart-systems-and-ubiquitous-computing
+- https://api.crossref.org/works/10.1109/icauc68182.2026
+- https://portal.core.edu.au/conf-ranks/?search=ICAUC&by=all&source=ICORE2026
+unverified:
+- 2026 dates come from the metadata IEEE registered for the proceedings DOI
+- The IEEE Systems Council calendar shows a 2027 submission deadline of 2026-10-08; the conference website shows 2026-11-30
+last_verified: 2027-01-01

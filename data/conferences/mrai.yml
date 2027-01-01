@@ -1,0 +1,65 @@
+id: mrai
+name: MRAI
+full_name: International Conference on Mechatronics, Robotics, and Artificial Intelligence
+type: conference
+tier: minor
+areas: [ai, systems]
+region: china
+language: english
+frequency: annual
+organizer: School of Automation, Central South University (2026); technically supported by the IEEE Industrial Electronics Society
+organizer_country: [china]
+proceedings: IEEE Xplore
+archival: true
+fee: 570 USD per paper of up to 4 pages (2027)
+typical:
+  deadline_months: [3]
+  conference_months: [5, 6]
+links:
+  website: https://www.icmrai.org/
+notes:
+- Young conference on mechatronics, robot control, mobile robots and AI applications; first held in 2025
+- Held in Jinan (2025, hosted by the University of Jinan) and Changsha (2026 and 2027, Central South University)
+- The 2026 edition was supported by Nankai University, Taylor's University and the IEEE Industrial Electronics Society,
+  and is listed in the IEEE IES conference calendar
+- The 2025 and 2026 proceedings were published by IEEE; the 2027 site only says that papers go into the conference
+  proceedings and are submitted to EI Compendex and Scopus
+- Small event; nearly one hundred attendees and 14 talks in the oral session in 2026
+- Two or three reviewers per paper; extra pages from page 5 cost 60 USD each
+- Not listed in ICORE2026 or the CCF list
+editions:
+- year: 2026
+  label: 2nd edition
+  start: 2026-05-22
+  end: 2026-05-24
+  location: Changsha, China
+  url: https://www.icmrai.org/history2026
+- year: 2027
+  label: 3rd edition
+  start: 2027-05-21
+  end: 2027-05-23
+  location: Changsha, China
+  url: https://www.icmrai.org/
+  deadlines:
+  - kind: submission
+    date: 2027-03-06
+    label: Full papers
+  - kind: notification
+    date: 2027-04-06
+  - kind: camera_ready
+    date: 2027-04-21
+sources:
+- https://www.icmrai.org/
+- https://www.icmrai.org/registration
+- https://www.icmrai.org/publication
+- https://www.icmrai.org/committee2027
+- https://www.icmrai.org/history2026
+- https://www.icmrai.org/history2025
+- https://www.ieee-ies.org/conferences
+- https://api.crossref.org/works/10.1109/mrai65197.2025.11135730
+- https://api.crossref.org/works/10.1109/mrai70020.2026.11621461
+- https://portal.core.edu.au/conf-ranks/?search=MRAI&by=all&source=ICORE2026
+unverified:
+- Publisher of the 2027 proceedings is not named on the site
+- Deadlines of the 2026 edition not found
+last_verified: 2027-01-01

@@ -1,0 +1,73 @@
+id: tok
+name: TOK
+full_name: Turkish National Conference on Automatic Control
+name_local: Otomatik Kontrol Ulusal Kongresi
+type: conference
+tier: domestic
+areas: [general, ai]
+region: middle-east
+language: mixed
+frequency: annual
+organizer: Turkish National Committee of Automatic Control (TOK, the IFAC national member) with a host university that changes every year
+organizer_country: [other]
+proceedings: TOK proceedings book (Bildiri Kitabı)
+archival: false
+typical:
+  deadline_months: [8, 9]
+  conference_months: [9, 10]
+links:
+  website: https://www.tok.itu.edu.tr/ulusal-konferanslar/
+notes:
+- Turkey's national conference on automatic control, robotics, automation and related AI
+- The 2022 call gives Turkish as the congress language
+- "Recent hosts: Istanbul Technical University (2023), Konya Technical University (2024), Ondokuz Mayıs University, Samsun (2025), Ankara University (2026)"
+- Every paper is reviewed by at least three referees; final papers were limited to 8 pages in 2026
+- Accepted papers go into a proceedings book; the 2025 book has a Zenodo DOI
+- Selected papers can be extended for journals, in 2025 for example the Turkish Journal of Electrical Engineering and Computer Sciences
+- The 2026 edition was the first one recognized by IFAC as an IFACx conference
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 26th
+  start: 2025-09-18
+  end: 2025-09-21
+  location: Ondokuz Mayıs University, Samsun, Turkey
+  url: https://tok2025.omu.edu.tr/
+  deadlines:
+  - kind: submission
+    date: 2025-08-17
+    label: Papers (extended from 2025-07-20)
+  - kind: notification
+    date: 2025-09-01
+  - kind: camera_ready
+    date: 2025-09-08
+- year: 2026
+  label: 27th
+  start: 2026-10-08
+  end: 2026-10-10
+  location: Ankara University, Ankara, Turkey
+  url: https://tok2026.ankara.edu.tr/
+  deadlines:
+  - kind: submission
+    date: 2026-09-01
+    label: Papers (extended from 2026-08-15)
+  - kind: camera_ready
+    date: 2026-09-20
+sources:
+- https://www.tok.itu.edu.tr/ulusal-konferanslar/
+- https://www.tok.itu.edu.tr/tok-hakkinda/
+- https://www.tok.itu.edu.tr/tok-2026-otomatik-kontrol-ulusal-toplantisi/
+- https://www.tok.itu.edu.tr/tok-2024-2/
+- https://www.tok.itu.edu.tr/tok-2023-otomatik-kontrol-ulusal-toplantisi-2/
+- https://www.tok.itu.edu.tr/otomatik-kontrol-ulusal-kongresi-tok-2022/
+- https://tok2026.ankara.edu.tr/
+- https://tok2026.ankara.edu.tr/2026/09/16/tok-2026-nihai-camera-ready-surum-bildiri-gonderimi/
+- https://tok2026.ankara.edu.tr/2026/04/27/tok-2026-ifac-tarafindan-ifacx-konferansi-olarak-tanindi-2/
+- https://tok2026.ankara.edu.tr/2026/09/26/tok-2026-8-10-ekimde-ankarada-bulusuyoruz/
+- https://tok2025.omu.edu.tr/
+- https://portal.core.edu.au/conf-ranks/?search=TOK&by=all&source=ICORE2026
+unverified:
+- The 2027 edition is not announced
+- The 2026 site gives no fixed notification date, only a decision about 20 days after submission
+- Whether the 2026 proceedings book is already published
+last_verified: 2027-01-01

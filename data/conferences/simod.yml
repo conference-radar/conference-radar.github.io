@@ -1,0 +1,54 @@
+id: simod
+name: SiMoD
+full_name: Workshop on Simplicity in Management of Data
+type: workshop
+tier: minor
+areas: [data, systems]
+region: worldwide
+language: english
+frequency: irregular
+paused: Not among the workshops of SIGMOD 2025 or SIGMOD 2026, and no newer edition on the series page (checked 2027-01-01)
+organizer: Workshop co-chairs (Oracle and Simon Fraser University in 2024), with ACM SIGMOD
+organizer_country: [international]
+proceedings: ACM DL
+archival: true
+typical:
+  deadline_months: [3]
+  conference_months: [6]
+links:
+  website: https://sfu-dis.github.io/simod/
+notes:
+- Workshop on simple but effective ideas for data systems, co-located with ACM SIGMOD in 2023 (Seattle area) and 2024 (Santiago)
+- Topics include query processing and optimization, transactions, storage, distributed and cloud databases
+- Two tracks in 2024, novel ideas (up to 4 pages) and experience (1-page extended abstract or up to 10 pages)
+- Single-anonymous review; papers in the ACM double-column format
+- Each edition has its own proceedings volume published by ACM
+- Small in 2024, with two papers plus a keynote and invited talks
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 2nd edition, with SIGMOD 2024
+  start: 2024-06-14
+  end: 2024-06-14
+  location: Santiago, Chile
+  url: https://sfu-dis.github.io/simod/
+  deadlines:
+  - kind: submission
+    date: 2024-03-20
+    time: "23:59"
+    tz: PDT
+    label: (extended from 2024-03-15)
+  - kind: notification
+    date: 2024-04-18
+  - kind: camera_ready
+    date: 2024-05-18
+sources:
+- https://sfu-dis.github.io/simod/
+- https://sfu-dis.github.io/simod/past.html
+- https://sfu-dis.github.io/simod/program.html
+- https://api.crossref.org/works/10.1145/3663351
+- https://api.crossref.org/works/10.1145/3596225
+- https://2025.sigmod.org/sigmod_workshops.shtml
+- https://2026.sigmod.org/sigmod_workshops.shtml
+- https://portal.core.edu.au/conf-ranks/?search=Simplicity&by=all&source=ICORE2026
+last_verified: 2027-01-01

@@ -1,0 +1,38 @@
+id: iceem-menouf
+name: ICEEM (Menouf)
+full_name: International Conference on Electronic Engineering
+type: conference
+tier: minor
+areas: [general, ai, communications, security]
+region: africa
+language: english
+frequency: biennial
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  conference_months: [10]
+notes:
+- Egyptian electronic engineering conference, held in Menouf
+- IEEE published the proceedings of the 2021, 2023 and 2025 editions; the last two were in early October
+- Papers in 2025 covered machine learning, security of IoT and industrial systems, image and biomedical signal processing, control and energy
+- Not listed in ICORE2026 or the CCF list
+editions:
+- year: 2025
+  label: 4th ICEEM
+  start: 2025-10-04
+  end: 2025-10-05
+  location: Menouf, Egypt
+  url: https://doi.org/10.1109/iceem66692.2025
+sources:
+- https://doi.org/10.1109/iceem66692.2025
+- https://api.crossref.org/works/10.1109/iceem66692.2025
+- https://api.crossref.org/works/10.1109/iceem58740.2023
+- https://api.crossref.org/works/10.1109/iceem52022.2021
+- https://portal.core.edu.au/conf-ranks/?search=ICEEM&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2025 dates come from the IEEE proceedings record (Crossref)
+- No conference website was found, so the organizer, the paper deadlines and plans for a 5th edition are not confirmed
+- The two-year rhythm is read from the 2021, 2023 and 2025 proceedings, not from an organizer statement

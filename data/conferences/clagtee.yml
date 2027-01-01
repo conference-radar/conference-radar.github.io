@@ -1,0 +1,49 @@
+id: clagtee
+name: CLAGTEE
+full_name: Latin American Congress on Electricity Generation and Transmission
+name_local: Congreso Latinoamericano de Generación y Transporte de Energía Eléctrica
+type: conference
+tier: minor
+areas: [general]
+region: latin-america
+language: mixed
+frequency: biennial
+organizer: Pontificia Universidad Católica de Valparaíso (Chile), UNESP (Brazil) and Universidad Nacional de Mar del Plata (Argentina)
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  deadline_months: [8]
+  conference_months: [10, 11]
+links:
+  website: https://clagtee2026.org/
+notes:
+- Power engineering conference on generation, transmission and distribution, with tracks on planning and operation,
+  renewables and storage, power electronics, measurement, telecommunications and cybersecurity, and AI
+- Held since 1993 and now every two years, rotating between Chile, Brazil and Argentina (Rio de Janeiro 2022,
+  Mar del Plata 2024, Santiago 2026)
+- The 2026 edition has technical co-sponsorship from the IEEE Chile Section and its CAS Chapter
+- Accepted 2026 papers go to IEEE Xplore only if they follow the IEEE format and an author presents them on site; papers
+  not presented stay in the local proceedings of the congress
+- Papers are in Spanish, Portuguese or English; the site asks for a title and abstract in English
+editions:
+- year: 2026
+  start: 2026-10-28
+  end: 2026-10-30
+  location: Santiago, Chile
+  url: https://clagtee2026.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-08-22
+    label: Full papers (extended deadline)
+  - kind: notification
+    date: 2026-09-21
+  - kind: camera_ready
+    date: 2026-11-01
+sources:
+- https://clagtee2026.org/
+unverified:
+- The 2026 papers are announced for IEEE Xplore, but the published volume was not checked
+- The place and dates of the next edition (expected in 2028) are not announced yet
+last_verified: 2027-01-01

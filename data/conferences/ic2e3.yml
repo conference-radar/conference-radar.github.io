@@ -1,0 +1,57 @@
+id: ic2e3
+name: IC2E3
+full_name: International Conference on Computer, Electronics, Electrical Engineering and Their Applications
+type: conference
+tier: minor
+areas: [general, communications, ai]
+region: south-asia
+language: english
+frequency: annual
+organizer: Chandigarh University (2027), with technical co-sponsorship by the IEEE Industry Applications Society
+organizer_country: [india]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  deadline_months: [1]
+  conference_months: [5, 6, 7]
+links:
+  website: https://cuchd-ieee-confrence.netlify.app/
+notes:
+- Broad electrical engineering and computing conference in India, covering signal processing, power systems, VLSI and IoT, AI, control and robotics, networks and cybersecurity
+- IEEE published the proceedings of the 2023 to 2026 editions, all held in Srinagar Garhwal (Uttarakhand)
+- The 2027 edition moves to Chandigarh University in Mohali and is listed by the IEEE Industry Applications Society as technically co-sponsored and in person
+- Submission through Microsoft CMT
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-05-14
+  end: 2026-05-15
+  location: Srinagar Garhwal, India
+  url: https://doi.org/10.1109/ic2e370163.2026
+- year: 2027
+  start: 2027-07-11
+  end: 2027-07-13
+  location: Mohali, India (Chandigarh University)
+  url: https://cuchd-ieee-confrence.netlify.app/
+  deadlines:
+  - kind: submission
+    date: 2027-01-20
+    label: Full papers
+  - kind: notification
+    date: 2027-03-05
+  - kind: camera_ready
+    date: 2027-04-05
+    label: Camera-ready and author registration
+sources:
+- https://cuchd-ieee-confrence.netlify.app/
+- https://ias.ieee.org/conferences/conference-schedule/
+- https://api.crossref.org/works/10.1109/ic2e370163.2026
+- https://api.crossref.org/works/10.1109/ic2e365635.2025
+- https://api.crossref.org/works/10.1109/ic2e362166.2024
+- https://api.crossref.org/works/10.1109/ic2e357697.2023
+- https://portal.core.edu.au/conf-ranks/?search=IC2E3&by=all&source=ICORE2026
+unverified:
+- The top of the 2027 site says the submission deadline is 20 January 2026, while its table of important dates says 20 January 2027; the table is used here
+- The 2027 site still calls the event proposed and has no fee or publication details; IEEE Xplore is taken from the 2023 to 2026 editions
+- Dates and places up to 2026 come from the metadata IEEE registered for the proceedings DOIs
+last_verified: 2027-01-01

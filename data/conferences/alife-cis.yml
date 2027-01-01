@@ -1,0 +1,65 @@
+id: alife-cis
+name: IEEE ALIFE-CIS
+full_name: IEEE Symposium on Computational Intelligence in Artificial Life and Cooperative Intelligent Systems
+type: conference
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: biennial
+organizer: IEEE Computational Intelligence Society
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+fee: 1,300 AUD non-member, 1,050 AUD IEEE member, 650 AUD student non-member (2027, early rate until 2027-01-15)
+typical:
+  deadline_months: [8, 9]
+  conference_months: [2, 3]
+links:
+  website: https://attend.ieee.org/ssci-2027/symposia/artificial-life-cooperative-systems/
+notes:
+- One of the ten symposia of IEEE SSCI, with its own IEEE proceedings volume
+- Covers artificial life, complex adaptive systems, multi-agent systems, swarm intelligence, intelligent agents and distributed control
+- Uses the common IEEE SSCI call and submission system
+- In 2027 only full papers (up to 6 pages plus 1 page of references) go into the proceedings; short papers (4 pages plus 1) are posters
+- In 2025 short papers went into a separate companion volume
+- Primarily in person, with remote presentation possible in 2027
+- Not listed in ICORE2026 under this name; the list has IEEE International Symposium on Artificial Life (IEEE Alife) with rank C
+editions:
+- year: 2025
+  start: 2025-03-17
+  end: 2025-03-20
+  location: Trondheim, Norway
+  url: https://ieee-ssci.org/
+  status: confirmed
+- year: 2027
+  start: 2027-02-14
+  end: 2027-02-17
+  location: Gold Coast, Australia
+  url: https://attend.ieee.org/ssci-2027/symposia/artificial-life-cooperative-systems/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-09-10
+    label: Papers via IEEE SSCI 2027 (extended from 2026-08-10)
+  - kind: other
+    date: 2026-11-01
+    label: Late-breaking papers, poster-only abstracts and journal papers (not in the proceedings)
+  - kind: notification
+    date: 2026-11-10
+    label: Main track (extended from 2026-10-26)
+  - kind: camera_ready
+    date: 2026-11-24
+    label: Main track (extended from 2026-11-10)
+sources:
+- https://attend.ieee.org/ssci-2027/
+- https://attend.ieee.org/ssci-2027/symposia/artificial-life-cooperative-systems/
+- https://attend.ieee.org/ssci-2027/submissions/call-for-papers/
+- https://attend.ieee.org/ssci-2027/attend/registration/
+- https://ieee-ssci.org/?ui=call-for-papers
+- https://doi.org/10.1109/alife-cis64968.2025
+- https://doi.org/10.1109/alife-ciscompanion65078.2025
+- https://portal.core.edu.au/conf-ranks/?search=Artificial+Life&by=all&source=ICORE2026
+unverified:
+- The 2027 call for papers page still shows the original dates; the later dates are from the SSCI 2027 home page, where the old ones are struck through
+last_verified: 2027-01-01

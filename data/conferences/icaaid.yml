@@ -1,0 +1,42 @@
+id: icaaid
+name: ICAAID
+full_name: International Conference on Applied Automation and Industrial Diagnostics
+type: conference
+tier: minor
+areas: [general]
+region: worldwide
+language: english
+frequency: irregular
+proceedings: IEEE Xplore
+archival: true
+links:
+  website: https://doi.org/10.1109/icaaid68975.2025
+notes:
+- Conference on applied automation and the diagnostics of industrial systems
+- Held at irregular intervals in different countries (Elazig, Turkey 2019; Hail, Saudi Arabia 2022; Ghardaia, Algeria 2025)
+- IEEE published the proceedings of the 2019, 2022 and 2025 editions
+- Not listed in ICORE2026
+editions:
+- year: 2022
+  label: 4th edition
+  start: 2022-03-29
+  end: 2022-03-31
+  location: Hail, Saudi Arabia
+  url: https://doi.org/10.1109/icaaid51067.2022
+- year: 2025
+  label: 5th edition
+  start: 2025-11-18
+  end: 2025-11-20
+  location: Ghardaia, Algeria
+  url: https://doi.org/10.1109/icaaid68975.2025
+sources:
+- https://api.crossref.org/works/10.1109/icaaid68975.2025
+- https://api.crossref.org/works/10.1109/icaaid51067.2022
+- https://api.crossref.org/works/10.1109/icaaid47983.2019
+- https://www.univ-medea.dz/ic2em2023/
+- https://portal.core.edu.au/conf-ranks/?search=ICAAID&by=all&source=ICORE2026
+unverified:
+- The conference website was not found, so dates and places come from the metadata IEEE registered for the proceedings DOIs
+- The organizer could not be confirmed; a laboratory with the same name exists at Djelfa University in Algeria
+- Submission deadlines and the next edition were not found
+last_verified: 2027-01-01

@@ -1,0 +1,59 @@
+id: ad-autodiff
+name: AD
+full_name: International Conference on Algorithmic Differentiation
+type: conference
+tier: minor
+areas: [software, systems, ai]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Automatic differentiation community (autodiff.org); AD 2024 organized with Argonne National Laboratory
+organizer_country: [international]
+proceedings: SIAM
+archival: true
+fee: 265 USD standard, 135 USD student (2024)
+typical:
+  deadline_months: [5]
+  conference_months: [9]
+links:
+  website: https://www.autodiff.org/?module=Workshops
+notes:
+- Main refereed conference on algorithmic (automatic) differentiation, covering theory, tools, differentiable programming, machine learning and scientific computing
+- Runs on a cycle of about four years, alternating between North America and Europe
+- "Editions: Breckenridge 1991, Santa Fe 1996, Nice 2000, Chicago 2004, Bonn 2008, Fort Collins 2012, Oxford 2016, Chicago 2024"
+- Full papers up to 10 pages in the SIAM two-column format, plus up to 4 pages of references and appendices; the 2024 review had a rebuttal period
+- Proceedings appear after the event (the SIAM volume of AD 2024 is dated 2026)
+- The informal EuroAD workshop of the same community is listed separately
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 8th edition
+  start: 2024-09-16
+  end: 2024-09-19
+  location: University of Illinois Chicago, Chicago, USA
+  url: https://www.autodiff.org/ad24/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2024-05-14
+    label: Full papers (extended from 2024-04-30)
+  - kind: other
+    date: 2024-07-14
+    label: Rebuttal period starts (until 2024-07-21)
+  - kind: notification
+    date: 2024-07-30
+  - kind: camera_ready
+    date: 2024-12-02
+sources:
+- https://www.autodiff.org/ad24/
+- https://www.autodiff.org/ad24/dates.html
+- https://www.autodiff.org/ad24/submissions.html
+- https://www.autodiff.org/ad24/attendance.html
+- https://www.autodiff.org/ad24/committees.html
+- https://www.autodiff.org/ad24/cfp.html
+- "https://www.autodiff.org/?module=Workshops&allconf=1#intlconf"
+- https://www.autodiff.org/?module=Publications&submenu=list%20publications&id=Bucker2026Pot
+- https://portal.core.edu.au/conf-ranks/?search=Algorithmic+Differentiation&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 9th edition is not announced on autodiff.org

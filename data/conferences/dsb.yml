@@ -1,0 +1,65 @@
+id: dsb
+name: DSB
+full_name: Workshop on Data Structures in Bioinformatics
+type: workshop
+tier: minor
+areas: [data, general]
+region: europe
+language: english
+frequency: annual
+organizer: DSB steering committee; the 2027 edition by the Bonsai team at CRIStAL, University of Lille
+organizer_country: [europe]
+proceedings: None
+archival: false
+typical:
+  deadline_months: [1]
+  conference_months: [2, 3]
+links:
+  website: https://dsb-meeting.github.io/
+notes:
+- Data structures and algorithms for sequence data, indexing, pangenomes and large-scale bioinformatics
+- Held in Europe since 2014, every year since 2016; 12th edition in 2026
+- Abstracts only, no formal review and no proceedings; recent, ongoing and already published work is welcome
+- Organizers may select talks when there are too many submissions
+- No registration fee in 2026
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 12th edition
+  start: 2026-02-18
+  end: 2026-02-19
+  location: Ca' Foscari University of Venice, Venice, Italy
+  url: https://dsb-meeting.github.io/DSB2026/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-01-09
+    tz: AoE
+    label: Abstracts for talks (extended from 2026-01-02)
+  - kind: other
+    date: 2026-01-31
+    tz: AoE
+    label: Registration
+- year: 2027
+  start: 2027-03-03
+  end: 2027-03-04
+  location: Nouveau Siècle, Lille, France
+  url: https://dsb-meeting.github.io/DSB2027/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2027-01-08
+    label: Abstracts for talks (extended from 2026-12-22)
+  - kind: other
+    date: 2027-01-31
+    label: Registration
+sources:
+- https://dsb-meeting.github.io/DSB2027/
+- https://dsb-meeting.github.io/DSB2026/
+- https://dsb-meeting.github.io/story/
+- https://dsb-meeting.github.io/spirit/
+- https://dsb-meeting.github.io/steering/
+- https://portal.core.edu.au/conf-ranks/?search=DSB&by=all&source=ICORE2026
+unverified:
+- No proceedings are mentioned on the website; whether the 2027 edition has a fee is not stated on its page
+last_verified: 2027-01-01

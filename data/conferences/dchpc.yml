@@ -1,0 +1,36 @@
+id: dchpc
+name: DCHPC
+full_name: International Conference on Distributed Computing and High Performance Computing
+type: conference
+tier: minor
+areas: [systems]
+region: middle-east
+frequency: biennial
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [5]
+links:
+  website: https://doi.org/10.1109/dchpc69296.2026
+notes:
+- Distributed and high performance computing conference held in Iran; 4th edition in 2026
+- Qom in 2022 (2nd), Tehran in 2024 (3rd) and 2026 (4th)
+- No conference website could be opened, so the link goes to the 2026 proceedings in IEEE Xplore
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 4th edition
+  start: 2026-05-10
+  end: 2026-05-11
+  location: Tehran, Iran
+  url: https://doi.org/10.1109/dchpc69296.2026
+sources:
+- https://api.crossref.org/works/10.1109/dchpc69296.2026.11517236
+- https://api.crossref.org/works/10.1109/dchpc60845.2024.10454070
+- https://api.crossref.org/works/10.1109/dchpc55044.2022.9732093
+- https://portal.core.edu.au/conf-ranks/?search=DCHPC&by=all&source=ICORE2026
+unverified:
+- Organizer and submission deadlines (dates and places come from the records that IEEE registered for the proceedings)
+- Two-year interval inferred from the 2022, 2024 and 2026 editions
+last_verified: 2027-01-01

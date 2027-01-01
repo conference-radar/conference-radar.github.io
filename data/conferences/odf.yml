@@ -1,0 +1,65 @@
+id: odf
+name: ODF
+full_name: International Conference on Optics-photonics Design and Fabrication
+type: conference
+tier: minor
+areas: [communications, vision, general]
+region: worldwide
+language: english
+frequency: biennial
+organizer: Optics Design Group of the Optical Society of Japan (OSJ)
+organizer_country: [japan]
+proceedings: ODF Technical Digest (online, for participants)
+archival: false
+fee: 50,000 JPY member, 55,000 JPY non-member, 10,000 JPY student (2026, early)
+typical:
+  deadline_months: [1]
+  conference_months: [6, 7, 8]
+links:
+  website: http://www.odf.jp/
+notes:
+- Topics include optical design and simulation, image sensors, waveguides and fiber, integrated optoelectronic devices, displays, LiDAR, computational imaging and machine learning for optics
+- A 35-word abstract and a 2-page manuscript are submitted; accepted papers appear in the Technical Digest
+- Presented papers can be extended for a peer-reviewed special issue of Optical Review (Springer)
+- Held about every two years since 1998, often in Japan and otherwise abroad (Hiroshima 2018, Taoyuan 2021, Sapporo 2022, Tucson 2024, Toyama 2026)
+- In cooperation with SPIE, EOS, Optica and the Chinese, Korean and Taiwanese optics societies, among others
+editions:
+- year: 2024
+  label: 14th ODF
+  start: 2024-07-10
+  end: 2024-07-12
+  location: Tucson, AZ, USA (University of Arizona)
+  status: confirmed
+- year: 2026
+  label: 15th ODF
+  start: 2026-06-03
+  end: 2026-06-05
+  location: Toyama, Japan (Toyama International Conference Center)
+  url: http://www.odf.jp/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-01-10
+    label: Papers (extended)
+  - kind: submission
+    date: 2026-03-27
+    time: "23:59"
+    tz: JST
+    label: Post-deadline papers
+  - kind: notification
+    date: 2026-04-24
+    label: Post-deadline papers
+  - kind: other
+    date: 2026-08-31
+    label: Optical Review special issue
+sources:
+- http://www.odf.jp/
+- http://www.odf.jp/scope.html
+- http://www.odf.jp/submission.html
+- http://www.odf.jp/registration.html
+- http://www.odf.jp/common/data/pdf/OR_CFP.pdf
+- http://www.opticsdesign.gr.jp/e/ic.html
+last_verified: 2027-01-01
+unverified:
+- The original 2026 paper deadline before the extension is no longer shown
+- No next edition announced yet (checked 2027-01-01)

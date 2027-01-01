@@ -1,0 +1,55 @@
+id: stcr
+name: STCR
+full_name: International Conference on Smart Technologies, Communication and Robotics
+type: conference
+tier: minor
+areas: [communications, ai, general]
+region: south-asia
+language: english
+frequency: irregular
+organizer: Bannari Amman Institute of Technology (departments of ECE, E&I, EEE and BME)
+organizer_country: [india]
+proceedings: IEEE Xplore
+archival: true
+fee: "Indian authors 7,500 to 9,000 INR, foreign authors 200 USD (IEEE member) or 250 USD (2026)"
+typical:
+  deadline_months: [9]
+  conference_months: [12]
+links:
+  website: https://stcr.bitsathy.ac.in/
+notes:
+- Organized by Bannari Amman Institute of Technology in Sathyamangalam, Tamil Nadu, India, where every edition has been held
+- Earlier editions in October 2021, December 2022, December 2023 and May 2025, all in IEEE Xplore; no 2024 edition
+- Accepted and presented papers are submitted to IEEE Xplore (IEEE conference record 70542 for 2026)
+- Topics cover signal processing, antennas and circuits, wireless communication, power systems, control and robotics, IoT security and AI
+- Hybrid event; authors from India must present on site, foreign authors may present online on request
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 5th STCR
+  start: 2026-12-11
+  end: 2026-12-12
+  location: Bannari Amman Institute of Technology, Sathyamangalam, India (hybrid)
+  url: https://stcr.bitsathy.ac.in/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-09-18
+  - kind: notification
+    date: 2026-10-05
+  - kind: camera_ready
+    date: 2026-11-05
+  - kind: other
+    date: 2026-10-31
+    label: Registration
+sources:
+- https://stcr.bitsathy.ac.in/
+- https://api.crossref.org/works/10.1109/stcr62650.2025
+- https://api.crossref.org/works/10.1109/stcr59085.2023
+- https://api.crossref.org/works/10.1109/stcr55312.2022
+- https://api.crossref.org/works/10.1109/stcr51658.2021
+- https://portal.core.edu.au/conf-ranks/?search=STCR&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Dates and places of the 2021 to 2025 editions are from the IEEE proceedings records (Crossref), not the conference site
+- The next edition is not announced as of 2027-01-01

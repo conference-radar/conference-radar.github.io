@@ -1,0 +1,42 @@
+id: esai
+name: ESAI
+full_name: International Conference on Embedded Systems and Artificial Intelligence
+type: conference
+tier: minor
+areas: [ai, systems]
+region: africa
+language: english
+frequency: annual
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [12]
+links:
+  website: https://ieeexplore.ieee.org/xpl/conhome/11436005/proceeding
+notes:
+  - Held in Fez, Morocco, in December (3rd edition 2024, 4th edition 2025)
+  - Papers cover embedded systems and TinyML, applied machine learning, computer vision, speech and language, IoT and security
+  - Proceedings published by IEEE
+  - Not listed in ICORE2026
+editions:
+  - year: 2024
+    label: 3rd edition
+    start: 2024-12-19
+    end: 2024-12-20
+    location: Fez, Morocco
+    url: https://doi.org/10.1109/esai62891.2024
+  - year: 2025
+    label: 4th edition
+    start: 2025-12-18
+    end: 2025-12-19
+    location: Fez, Morocco
+    url: https://doi.org/10.1109/esai67033.2025
+sources:
+  - https://api.crossref.org/works/10.1109/esai67033.2025
+  - https://api.crossref.org/works/10.1109/esai62891.2024
+  - https://ieeexplore.ieee.org/xpl/conhome/11436005/proceeding
+  - https://portal.core.edu.au/conf-ranks/?search=ESAI&by=all&source=ICORE2026
+unverified:
+  - No conference website could be opened; dates are from the IEEE proceedings metadata, and deadlines and organizer are unknown
+  - Whether a 2026 edition took place (checked 2027-01-01)
+last_verified: 2027-01-01

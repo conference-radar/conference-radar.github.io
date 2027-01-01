@@ -1,0 +1,75 @@
+id: crl
+name: CRL
+full_name: Workshop on Causal Representation Learning
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Causal Representation Learning community (Carnegie Mellon University, MBZUAI, Peking University and others)
+organizer_country: [international]
+proceedings: None at NeurIPS (papers on the workshop website); IEEE ICDM Workshops proceedings at ICDM 2024
+archival: false
+typical:
+  deadline_months: [10]
+  conference_months: [12]
+links:
+  website: https://crl-community.github.io/
+notes:
+- Workshop on learning causal variables and their relations from raw data such as images, text and time series
+- Held at UAI 2022 (Eindhoven), NeurIPS 2023 (New Orleans), and at both ICDM 2024 and NeurIPS 2024
+- "NeurIPS 2024 format: up to 6 pages in NeurIPS style, double-blind review through OpenReview"
+- The NeurIPS 2024 call says the workshop is non-archival, so papers can be submitted elsewhere later
+- "The ICDM 2024 edition was archival: accepted papers (4 pages, up to 5 in the final version) were published in the IEEE ICDMW proceedings"
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: At ICDM 2024
+  start: 2024-12-09
+  end: 2024-12-09
+  location: Abu Dhabi, UAE
+  url: https://crl-community.github.io/icdm24
+  deadlines:
+  - kind: submission
+    date: 2024-10-20
+    tz: AoE
+    label: Workshop papers (extended from 2024-09-10)
+  - kind: notification
+    date: 2024-11-07
+    tz: AoE
+  - kind: camera_ready
+    date: 2024-11-11
+    tz: AoE
+- year: 2024
+  label: At NeurIPS 2024
+  start: 2024-12-15
+  end: 2024-12-15
+  location: Vancouver, Canada
+  url: https://crl-community.github.io/neurips24
+  deadlines:
+  - kind: submission
+    date: 2024-10-02
+    tz: AoE
+    label: Workshop papers (extended from 2024-09-10)
+  - kind: notification
+    date: 2024-10-09
+    tz: AoE
+  - kind: camera_ready
+    date: 2024-10-23
+    tz: AoE
+sources:
+- https://crl-community.github.io/
+- https://crl-community.github.io/neurips24
+- https://crl-community.github.io/neurips24/call.html
+- https://crl-community.github.io/icdm24
+- https://crl-community.github.io/icdm24/call.html
+- https://api.crossref.org/works/10.1109/icdmw65004.2024.00114
+- https://neurips.cc/virtual/2024/events/workshop
+- https://icdm2024.org/
+- https://crl-workshop.github.io/
+- https://crl-uai-2022.github.io/
+- https://portal.core.edu.au/conf-ranks/?search=CRL&by=all&source=ICORE2026
+unverified:
+- No edition after December 2024 is listed on the community site (checked 2027-01-01)
+last_verified: 2027-01-01

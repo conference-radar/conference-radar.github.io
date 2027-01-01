@@ -1,0 +1,61 @@
+id: re-volution
+name: Re:Volution
+full_name: International Workshop on Reverse Variability Engineering and Evolution of Software-Intensive Systems
+type: workshop
+tier: minor
+areas: [software]
+region: europe
+language: english
+frequency: annual
+paused: "Not among the VARIABILITY 2026 workshops (SPLC merged into that conference); no later edition found (checked 2027-01-01)"
+organizer: Workshop organizers from TU Braunschweig, University of Southern Denmark and North Carolina State University (2025)
+organizer_country: [europe, usa]
+proceedings: ACM DL (SPLC proceedings, Volume B)
+archival: true
+typical:
+  deadline_months: [6]
+  conference_months: [9]
+links:
+  website: https://sites.google.com/view/revolution2025/home
+notes:
+- Workshop on reverse engineering of variability and on the evolution of configurable systems and product lines
+- Continues the earlier REVE and VariVolution workshops; 1st edition at SPLC 2024 in Luxembourg, 2nd at SPLC 2025 in A Coruña
+- The 2025 edition was held together with the MODEVAR workshop
+- Extended abstracts of up to 2 pages in ACM format with single-blind review by at least three reviewers
+- Industrial experience reports are checked by the organizers only, not peer-reviewed
+- VARIABILITY 2026, the successor of SPLC, listed only the MODEVAR and GAIV workshops
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 2nd edition, with SPLC 2025
+  start: 2025-09-01
+  end: 2025-09-01
+  location: A Coruña, Spain
+  url: https://sites.google.com/view/revolution2025/home
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-06-26
+    time: "23:59"
+    tz: AoE
+    label: Extended abstracts (extended from 2025-06-12)
+  - kind: notification
+    date: 2025-07-10
+    tz: AoE
+  - kind: camera_ready
+    date: 2025-07-17
+    tz: AoE
+  - kind: submission
+    date: 2025-07-31
+    time: "23:59"
+    tz: AoE
+    label: Industrial experience reports
+sources:
+- https://sites.google.com/view/revolution2025/home
+- https://sites.google.com/view/re-volution2024/home
+- https://api.crossref.org/works/10.1145/3748269.3749383
+- https://conf.researchr.org/track/variability-2026/variability-2026-workshops
+- https://portal.core.edu.au/conf-ranks/?search=ReVolution&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The ACM proceedings volume was confirmed for one 2025 workshop paper through its Crossref record
