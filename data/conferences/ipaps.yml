@@ -6,6 +6,7 @@ tier: minor
 areas: [general]
 region: middle-east
 frequency: annual
+organizer: Host university in Iran (Department of Electrical Engineering, Amirkabir University of Technology in 2027)
 organizer_country: [other]
 proceedings: IEEE Xplore
 archival: true
@@ -28,7 +29,26 @@ editions:
   start: 2026-01-06
   end: 2026-01-07
   location: Shiraz, Iran
+- year: 2027
+  label: 21st edition
+  location: Tehran, Iran (Amirkabir University of Technology)
+  url: https://ipaps2027.aut.ac.ir/en
+  deadlines:
+  - kind: submission
+    date: 2026-12-05
+    label: Extended from 2026-10-27
+  - kind: notification
+    date: 2026-12-12
+    label: Initial review results
+  - kind: camera_ready
+    date: 2026-12-21
 sources:
+- https://ipaps2027.aut.ac.ir/en
+- https://ipaps2027.aut.ac.ir/fa
+- https://ipaps2027.aut.ac.ir/fa/Home/NewsContent/7?type=2
+- https://ipaps2027.aut.ac.ir/fa/home/Content/1
+- https://ipaps2027.aut.ac.ir/en/Home/Content?id=9
+- https://ipaps2027.aut.ac.ir/en/home/Content/8
 - https://api.crossref.org/works/10.1109/ipaps69408.2026
 - https://www.proceedings.com/content/086/086072webtoc.pdf
 - https://api.crossref.org/works/10.1109/ipaps65933.2025
@@ -37,6 +57,7 @@ sources:
 - https://api.crossref.org/works/10.1109/ipaps49326.2019
 - https://portal.core.edu.au/conf-ranks/?search=IPAPS&by=all&source=ICORE2026
 unverified:
-- The website of the 2027 edition could not be opened (checked 2027-01-01), so its dates, place and deadlines are not confirmed
+- "The 2027 conference dates are not confirmed: the English About page says January 6 and 7, 2027 at Shiraz University, which does not match the venue page (Amirkabir University of Technology, Tehran) or the countdown on the home page, which ends around 2027-01-12 (checked 2027-01-02)"
+- The 2027 deadlines are those of the Persian home page, converted from the Iranian calendar; the English home page still shows 2026-10-27, 2026-11-26 and 2026-12-11
 - Dates and places of past editions come from the records that IEEE registered and the front matter of the IEEE proceedings
-last_verified: 2027-01-01
+last_verified: 2027-01-02

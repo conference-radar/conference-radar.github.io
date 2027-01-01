@@ -7,10 +7,11 @@ areas: [general]
 region: africa
 language: english
 frequency: annual
-organizer: Host university in Egypt (Aswan University in 2025)
+organizer: Host university in Egypt (Aswan University in 2025, E-JUST in 2026)
 organizer_country: [other]
 proceedings: IEEE Xplore
 archival: true
+fee: 500 USD (2026, overseas author, early), 400 USD for overseas students
 typical:
   conference_months: [12]
 links:
@@ -18,6 +19,8 @@ links:
 notes:
 - Power and energy systems conference held in Egypt in December
 - The 25th edition was in Cairo on 17 to 19 December 2024
+- Running since 1989; the organizing Egyptian university changes from edition to edition
+- English papers of up to 6 pages (8 with extra page charges), peer reviewed
 - Proceedings published by IEEE (ISSN 2994-5747) and included in the IEEE digital library
 - Not listed in ICORE2026
 editions:
@@ -26,13 +29,31 @@ editions:
   start: 2025-12-20
   end: 2025-12-22
   location: Aswan, Egypt
+  url: https://energy.aswu.edu.eg/en/news/mepcon-2025/
+- year: 2026
+  label: MEPCON 2026
+  start: 2026-12-21
+  end: 2026-12-23
   url: https://mepcon.conferences.ekb.eg/
+  deadlines:
+  - kind: submission
+    date: 2026-05-01
+  - kind: notification
+    date: 2026-09-20
+  - kind: camera_ready
+    date: 2026-12-01
 sources:
+- https://mepcon.conferences.ekb.eg/
+- https://mepcon.conferences.ekb.eg/cnf/date_time
+- https://mepcon.conferences.ekb.eg/cnf/about
+- https://mepcon.conferences.ekb.eg/cnf/authors.note
+- https://mepcon.conferences.ekb.eg/p_committees
 - https://energy.aswu.edu.eg/en/news/mepcon-2025/
 - https://www.proceedings.com/content/084/084167webtoc.pdf
 - https://www.proceedings.com/content/078/078661webtoc.pdf
 - https://portal.core.edu.au/conf-ranks/?search=MEPCON&by=all&source=ICORE2026
 unverified:
-- The official site did not respond (checked 2027-01-01), so the submission deadlines are missing; the 2025 dates and place come from the host university and the IEEE proceedings front matter
-- A 27th edition in December 2026 at E-JUST (New Borg El Arab) is reported only by the press; no official page was found
-last_verified: 2027-01-01
+- The official site does not state the place of the 2026 edition; only the organizing university (E-JUST) is named, and the press reports New Borg El Arab (checked 2027-01-02)
+- The 2026 site lists Paper Submission as 2026-05-01 without saying whether submission opened or closed on that day
+- The submission deadlines of the 2025 edition are missing; its dates and place come from the host university and the IEEE proceedings front matter
+last_verified: 2027-01-02

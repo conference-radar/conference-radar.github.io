@@ -5,18 +5,21 @@ type: conference
 tier: minor
 areas: [networking, systems, communications]
 region: middle-east
+language: mixed
 frequency: biennial
 organizer: Faculty of Computer Engineering, University of Isfahan (2025)
 organizer_country: [other]
 proceedings: IEEE Xplore
 archival: true
 typical:
+  deadline_months: [9]
   conference_months: [10]
 links:
   website: https://iot2025.ui.ac.ir/en
 notes:
 - Iranian conference on the Internet of Things, held in Isfahan in 2019, 2021, 2023 and 2025 (3rd, 5th, 7th and 9th editions)
 - IEEE also registered the 4th (2020), 6th (2022) and 8th (2024) International Conference on Smart Cities, Internet of Things and Applications (SCIoT) in Mashhad, which fill the edition numbers in between
+- Takes papers in Persian or English; in 2025 accepted English papers went to IEEE Xplore and accepted Persian papers were indexed in ISC only
 - Different from the ACM International Conference on the Internet of Things, which uses the same acronym
 - Not listed in ICORE2026
 editions:
@@ -31,7 +34,16 @@ editions:
   end: 2025-10-30
   location: Isfahan, Iran
   url: https://iot2025.ui.ac.ir/en
+  deadlines:
+  - kind: submission
+    date: 2025-09-16
+    label: Extended from 2025-09-06
+  - kind: notification
+    date: 2025-10-12
 sources:
+- https://iot2025.ui.ac.ir/en/
+- https://iot2025.ui.ac.ir/en/news.php?rid=37
+- https://iot2025.ui.ac.ir/en/news.php?rid=49
 - https://api.crossref.org/works/10.1109/iot69654.2025
 - https://www.proceedings.com/content/083/083582webtoc.pdf
 - https://api.crossref.org/works/10.1109/iot60973.2023
@@ -42,6 +54,5 @@ sources:
 - https://api.crossref.org/works/10.1109/sciot50840.2020
 - https://portal.core.edu.au/conf-ranks/?search=Internet+of+Things+and+Applications&by=all&source=ICORE2026
 unverified:
-- The conference website could not be opened (checked 2027-01-01); dates and place come from the records that IEEE registered and the front matter of the IEEE proceedings
-- Submission deadlines of the 2025 edition, accepted languages and the date of the next edition are not confirmed
-last_verified: 2027-01-01
+- The date of the next edition is not confirmed (the 2025 site, checked 2027-01-02, is an archive and names no later edition)
+last_verified: 2027-01-02

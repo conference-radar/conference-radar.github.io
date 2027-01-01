@@ -6,6 +6,7 @@ tier: minor
 areas: [vision, ai]
 region: middle-east
 frequency: biennial
+organizer: Host university in Iran with the Iranian Society of Machine Vision and Image Processing (ISMVIP)
 organizer_country: [other]
 proceedings: IEEE Xplore
 archival: true
@@ -29,7 +30,13 @@ editions:
   end: 2025-09-25
   location: Lahijan, Iran
   url: https://ipria2025.lahijan.iau.ir
+  deadlines:
+  - kind: submission
+    date: 2025-08-31
+  - kind: notification
+    date: 2025-09-15
 sources:
+- https://ipria2025.lahijan.iau.ir/viewpage.php?LANG=en&page_id=4
 - https://api.crossref.org/works/10.1109/ipria68579.2025
 - https://www.proceedings.com/content/083/083209webtoc.pdf
 - https://api.crossref.org/works/10.1109/ipria59240.2023
@@ -37,6 +44,5 @@ sources:
 - https://api.crossref.org/works/10.1109/ipria46979.2019
 - https://portal.core.edu.au/conf-ranks/?search=IPRIA&by=all&source=ICORE2026
 unverified:
-- The conference website could not be opened (checked 2027-01-01); dates and places come from the records that IEEE registered and the front matter of the IEEE proceedings
-- Submission deadlines of the 2025 edition and the date of the next edition are not confirmed
-last_verified: 2027-01-01
+- The date of the next edition is not confirmed (nothing on the 2025 conference site or the ISMVIP home page, checked 2027-01-02)
+last_verified: 2027-01-02
