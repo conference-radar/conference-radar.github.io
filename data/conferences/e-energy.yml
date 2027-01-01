@@ -24,7 +24,9 @@ notes:
 - Not listed in ICORE2026 or the CCF list
 editions:
 - year: 2026
-  location: Banff, Canada
+  start: 2026-06-23
+  end: 2026-06-25
+  location: Banff Centre, Banff, Canada (workshops and tutorials on June 22, part of ACM Sustainability Week)
   url: https://energy.acm.org/conferences/eenergy/2026/
   deadlines:
   - kind: abstract
@@ -37,6 +39,9 @@ editions:
     time: "07:59"
     tz: EDT
     label: Fall cycle
+  - kind: notification
+    date: 2025-11-04
+    label: Fall cycle
   - kind: abstract
     date: 2026-01-23
     time: "06:59"
@@ -47,6 +52,13 @@ editions:
     time: "06:59"
     tz: EST
     label: Winter cycle
+  - kind: notification
+    date: 2026-03-17
+    label: Winter cycle
+  - kind: camera_ready
+    date: 2026-05-12
+    time: "23:59"
+    tz: AoE
 - year: 2027
   location: Hyatt Regency Atlanta, Atlanta, USA (part of ACM Sustainability Week, June 5 to 11, 2027)
   url: https://energy.acm.org/conferences/eenergy/2027/
@@ -69,6 +81,9 @@ editions:
     time: "23:59"
     tz: AoE
     label: Fall cycle revision
+  - kind: notification
+    date: 2026-12-10
+    label: Fall cycle revision
   - kind: abstract
     date: 2027-01-08
     time: "23:59"
@@ -87,6 +102,9 @@ editions:
     time: "23:59"
     tz: AoE
     label: Winter cycle revision
+  - kind: notification
+    date: 2027-04-16
+    label: Winter cycle revision
   - kind: camera_ready
     date: 2027-04-30
     time: "23:59"
@@ -102,9 +120,8 @@ sources:
 - https://energysp.github.io/past25.html
 - https://portal.core.edu.au/conf-ranks/?search=e-Energy&by=all&source=ICORE2026
 - https://energy.acm.org/conferences/eenergy/2027/
+- https://energy.acm.org/conferences/eenergy/2026/
 last_verified: 2027-01-01
 unverified:
-- https://energy.acm.org/conferences/eenergy/2027/ refused access (403) on 2027-01-01; winter deadlines were re-checked on the HotCRP site, but not the notification, revision and camera-ready dates
 - Acceptance rate not checked
 - e-Energy 2027 days within the Sustainability Week (June 5 to 11, 2027) not stated
-- 2026 conference and notification dates not checked on the official site
