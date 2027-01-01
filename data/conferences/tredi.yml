@@ -1,0 +1,67 @@
+id: tredi
+name: TREDI
+full_name: Trento Workshop on Advanced Silicon Radiation Detectors
+type: workshop
+tier: minor
+areas: [general, systems]
+region: europe
+language: english
+frequency: annual
+organizer: University of Trento and Fondazione Bruno Kessler (FBK), with an international scientific committee
+organizer_country: [europe]
+proceedings: Journal of Instrumentation (JINST), proceedings section
+archival: true
+fee: 330 EUR regular, 430 EUR late, 500 EUR on site (2027)
+typical:
+  deadline_months: [12]
+  conference_months: [2]
+links:
+  website: https://tredi2027.fbk.eu/
+notes:
+- Standalone workshop on silicon sensors and their readout, 22nd edition in 2027
+- Topics are planar, 3D and LGAD sensors, CMOS MAPS, wide bandgap detectors, front-end electronics, simulation, interconnects, system issues and applications
+- Invited talks, contributed talks and posters, selected by abstract; up to two abstracts per registration
+- A full paper is optional, up to 8 pages (12 for invited talks), peer-reviewed by JINST and due about three months after the event; JINST proceedings started with the 2025 edition
+- Usually in Trento, Italy; the 2026 edition was in Perugia
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 21st edition
+  start: 2026-02-17
+  end: 2026-02-19
+  location: Perugia, Italy
+  url: https://indico.cern.ch/event/1586892/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2025-12-17
+  - kind: other
+    date: 2026-05-15
+    label: Full papers for JINST (optional, after the workshop)
+- year: 2027
+  label: 22nd edition
+  start: 2027-02-09
+  end: 2027-02-11
+  location: Trento, Italy
+  url: https://indico.cern.ch/event/1731883/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-12-01
+    time: "23:59"
+    tz: CET
+  - kind: other
+    date: 2027-05-15
+    label: Full papers for JINST (optional, after the workshop)
+sources:
+- https://indico.cern.ch/event/1731883/
+- https://indico.cern.ch/event/1731883/abstracts/
+- https://indico.cern.ch/event/1731883/page/44375-proceedings
+- https://indico.cern.ch/event/1731883/page/44373-organising-committees
+- https://tredi2027.fbk.eu/registration
+- https://indico.cern.ch/event/1586892/
+- https://indico.cern.ch/event/1586892/abstracts/
+- https://indico.cern.ch/event/1586892/page/39941-proceedings
+- https://tredi2025.fbk.eu/
+- https://portal.core.edu.au/conf-ranks/?search=TREDI&by=all&source=ICORE2026
+last_verified: 2027-01-01

@@ -1,0 +1,60 @@
+id: i2itcon
+name: I2ITCON
+full_name: International Conference on Information, Implementation, and Innovation in Technology
+type: conference
+tier: minor
+areas: [general, ai, communications, networking]
+region: south-asia
+language: english
+frequency: annual
+organizer: Hope Foundation's International Institute of Information Technology (I2IT), Pune, with the IEEE Pune Section
+organizer_country: [india]
+proceedings: IEEE Xplore
+archival: true
+fee: Non-Indian authors 200 to 250 USD early, 300 USD late; Indian authors 8,500 to 9,000 INR early, 9,500 INR late (2025)
+typical:
+  deadline_months: [5]
+  conference_months: [7]
+links:
+  website: https://commcon.in/
+notes:
+- Hosted by the International Institute of Information Technology (I2IT) in Hinjawadi, Pune, India; technically co-sponsored by the IEEE Pune Section in 2025
+- First edition in July 2025, second in July 2026, both in Pune with IEEE proceedings
+- The website is now titled International Conference on Communication, and Computing in AI Technology 2027 (ICCAI2027), so the next edition may use that name
+- Not to be confused with the other ICCAI conferences on this site
+- Tracks on AI and machine learning, computing, communication and networking, power and energy, control and robotics
+- IEEE double-column format, double-blind review through Microsoft CMT; survey papers are not accepted
+- Not listed in the CORE portal (ICORE2026)
+editions:
+- year: 2025
+  start: 2025-07-04
+  end: 2025-07-05
+  location: Pune, India
+  url: https://commcon.in/conference-overview/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-05-25
+    label: Full papers (extended)
+  - kind: notification
+    date: 2025-06-20
+  - kind: camera_ready
+    date: 2025-06-25
+- year: 2026
+  label: 2nd I2ITCON
+  start: 2026-07-30
+  end: 2026-07-31
+  location: Pune, India
+  status: confirmed
+sources:
+- https://commcon.in/
+- https://commcon.in/important-dates/
+- https://commcon.in/conference-overview/
+- https://commcon.in/call-for-paper/
+- https://commcon.in/paper-submission-guidelines/
+- https://commcon.in/registration-fees/
+- https://api.crossref.org/works/10.1109/i2itcon69735.2026.11747285
+last_verified: 2027-01-01
+unverified:
+- The 2026 dates come from the IEEE proceedings record (Crossref); the 2026 deadlines were not found
+- The website names a 2027 edition (ICCAI2027) but still shows the 2025 dates

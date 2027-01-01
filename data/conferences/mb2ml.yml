@@ -1,0 +1,67 @@
+id: mb2ml
+name: MB2ML
+full_name: "Workshop on Bridging the Gap between Map-based and Map-less Driving (2027: Beyond the Map)"
+type: workshop
+tier: minor
+areas: [ai, vision]
+region: worldwide
+language: english
+frequency: annual
+organizer: Karlsruhe Institute of Technology (KIT) and FZI Research Center for Information Technology; co-located with IEEE IV
+organizer_country: [europe]
+proceedings: IEEE Xplore (IEEE IV Workshops Proceedings)
+archival: true
+typical:
+  deadline_months: [1, 2]
+  conference_months: [6]
+links:
+  website: https://www.mrt.kit.edu/mb2ml/
+notes:
+- Half-day workshop on automated driving with HD maps, without them, and with hybrid approaches, held with the IEEE Intelligent Vehicles Symposium (IEEE IV)
+- "Topics: online map estimation, map change detection and updates, planning with uncertain maps, datasets for scene understanding"
+- Held in 2022 (Aachen), 2023 (Anchorage), 2025 (Cluj-Napoca, as part of a joint workshop) and 2026 (Detroit); no 2024 edition is listed
+- "The 2027 edition is named Beyond the Map: Enabling Spatial Intelligence for Autonomous Driving"
+- Papers of up to 6 pages, plus two extra pages for a fee, submitted through PaperCept (2026)
+- IEEE IV publishes workshop papers in a separate IEEE IV Workshops Proceedings in IEEE Xplore
+- MB2ML is the short name in the web address, not an official acronym
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 4th edition
+  start: 2026-06-22
+  end: 2026-06-22
+  location: Detroit, MI, USA (with IEEE IV 2026)
+  url: https://www.mrt.kit.edu/mb2ml/
+  deadlines:
+  - kind: submission
+    date: 2026-01-30
+  - kind: camera_ready
+    date: 2026-03-15
+- year: 2027
+  label: Beyond the Map, with IEEE IV 2027 (June 15 to 18)
+  location: Perth, Australia
+  url: https://ieee-iv.org/2027/contributions/accepted-workshops-tutorials/
+  deadlines:
+  - kind: submission
+    date: 2027-02-15
+    time: "23:59"
+    tz: PST
+  - kind: notification
+    date: 2027-03-01
+  - kind: camera_ready
+    date: 2027-03-15
+    time: "23:59"
+    tz: PST
+sources:
+- https://www.mrt.kit.edu/mb2ml/
+- https://www.mrt.kit.edu/mb2ml/old/index_2025.html
+- https://www.mrt.kit.edu/mb2ml/old/index_2023.html
+- https://www.mrt.kit.edu/mb2ml/old/index_2022.html
+- https://ieee-iv.org/2026/contributions/call-for-workshop-papers/
+- https://ieee-iv.org/2027/contributions/accepted-workshops-tutorials/
+- https://ieee-iv.org/2027/
+- https://portal.core.edu.au/conf-ranks/?search=map-less&by=all&source=ICORE2026
+unverified:
+- The day of the 2027 workshop within IEEE IV 2027 (June 15 to 18) is not announced yet
+- The workshop page still shows the 2026 edition
+last_verified: 2027-01-01

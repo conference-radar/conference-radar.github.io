@@ -1,0 +1,65 @@
+id: penge
+name: PeNGE
+full_name: Workshop on Petri Net Games, Examples and Quizzes for Education, Contest and Fun
+type: workshop
+tier: minor
+areas: [software, systems]
+region: europe
+language: english
+paused: "Not among the Petri Nets 2026 workshops, and no later edition is listed on the workshop site (checked 2027-01-01)"
+organizer: FernUniversität in Hagen and Université Sorbonne Paris Nord, with the Petri Nets conference
+organizer_country: [europe]
+proceedings: CEUR-WS
+archival: true
+rank:
+  core: Unranked
+acceptance_rate: 100% (2025, 4/4)
+typical:
+  deadline_months: [5]
+  conference_months: [6]
+links:
+  website: https://www.fernuni-hagen.de/penge/
+notes:
+- Satellite workshop of the Petri Nets conference for short papers with instructive examples of Petri net modelling and analysis, puzzles and teaching material
+- Papers of 4 to 8 pages in CEUR style, each with at least one Petri net
+- Proceedings at CEUR-WS (Vol-3721 in 2024, joint workshop volume Vol-3998 in 2025)
+- Very good contributions can be nominated for the Springer journal subline ToPNoC
+- Very small, with four papers submitted and all accepted in 2025
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  start: 2024-06-25
+  end: 2024-06-25
+  location: Geneva, Switzerland (with Petri Nets 2024)
+  url: https://www.fernuni-hagen.de/penge/penge2024/
+  deadlines:
+  - kind: submission
+    date: 2024-05-17
+    label: Papers (extended from 2024-05-08)
+  - kind: notification
+    date: 2024-05-22
+  - kind: camera_ready
+    date: 2024-06-06
+- year: 2025
+  start: 2025-06-24
+  end: 2025-06-24
+  location: Paris, France (with Petri Nets 2025)
+  url: https://www.fernuni-hagen.de/penge/penge2025/
+  deadlines:
+  - kind: submission
+    date: 2025-05-13
+    label: Papers (extended from 2025-04-29)
+  - kind: notification
+    date: 2025-05-19
+  - kind: camera_ready
+    date: 2025-06-02
+sources:
+- https://www.fernuni-hagen.de/penge/
+- https://www.fernuni-hagen.de/penge/penge2025/
+- https://www.fernuni-hagen.de/penge/penge2024/
+- https://ceur-ws.org/Vol-3998/
+- https://petrinets2026.informatik.uni-hamburg.de/pages/conference/workshops.html
+- https://portal.core.edu.au/conf-ranks/?search=PeNGE&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Whether PeNGE returns with Petri Nets 2027

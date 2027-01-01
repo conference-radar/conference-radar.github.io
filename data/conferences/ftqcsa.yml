@@ -1,0 +1,53 @@
+id: ftqcsa
+name: FTQCSA
+full_name: Workshop on Fault-Tolerant Quantum Computer System Architecture
+type: workshop
+tier: minor
+areas: [systems, general]
+region: asia-pacific
+language: english
+frequency: annual
+organizer: FTQCSA Organizing Committee (researchers from NII, Kyushu University, RIKEN, Keio University, The University of Tokyo, KRISS and KAIST)
+organizer_country: [japan, korea]
+proceedings: None (participants only)
+archival: false
+typical:
+  deadline_months: [4]
+  conference_months: [6, 8]
+links:
+  website: https://ftqcsa.github.io/
+notes:
+- Workshop on the system architecture of fault-tolerant quantum computers, from error correction codes and decoders to compilers and quantum-classical electronics
+- No formal proceedings; the 2025 call says accepted abstracts are shared only with the attendees and do not block later publication elsewhere
+- The 2025 call took a two-page abstract, a preprint or an already published paper, for a talk or a poster
+- First edition held with ISCA 2025 in Tokyo; second edition held at KRISS in Daejeon as a one-day event with invited talks and a poster session
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st edition, with ISCA 2025
+  start: 2025-06-22
+  end: 2025-06-22
+  location: Tokyo, Japan (with ISCA 2025)
+  url: https://ftqcsa.github.io/2025/
+  deadlines:
+  - kind: submission
+    date: 2025-04-18
+    tz: AoE
+    label: Abstracts
+  - kind: notification
+    date: 2025-05-12
+- year: 2026
+  label: 2nd edition
+  start: 2026-08-29
+  end: 2026-08-29
+  location: Daejeon, Korea (KRISS)
+  url: https://ftqcsa.github.io/2026/
+sources:
+- https://ftqcsa.github.io/2026/
+- https://ftqcsa.github.io/2025/
+- https://ftqcsa.github.io/2025/cfa/
+- https://portal.core.edu.au/conf-ranks/?search=Fault-Tolerant&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2026 page does not show the poster submission deadline or say anything about proceedings; the proceedings entry follows the 2025 call
+- No third edition announced yet

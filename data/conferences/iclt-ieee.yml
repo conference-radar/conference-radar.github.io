@@ -1,0 +1,60 @@
+id: iclt-ieee
+name: IEEE ICLT
+full_name: IEEE Consumer Life Tech Conference
+type: conference
+tier: minor
+areas: [systems, ai, networking]
+region: oceania
+language: english
+frequency: irregular
+organizer: IEEE Consumer Technology Society, with Western Sydney University
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  deadline_months: [10]
+  conference_months: [12]
+links:
+  website: https://www.ieeeiclt2026.com/
+notes:
+- Consumer electronics for health and wellbeing, including wearables, biosignals, health IoT, telehealth and AI
+- Listed by the IEEE Consumer Technology Society among its conferences
+- First held in Sydney in December 2024, second in December 2026
+- 2026 edition was hybrid, with satellite venues and online sessions besides Sydney
+- Regular papers up to 6 pages; poster papers are also accepted
+- Not listed in the CORE ICORE2026 portal
+editions:
+- year: 2024
+  start: 2024-12-11
+  end: 2024-12-13
+  location: Sydney, Australia
+  url: https://ieeexplore.ieee.org/xpl/conhome/11038458/proceeding
+  deadlines: []
+- year: 2026
+  label: 2nd ICLT
+  start: 2026-12-14
+  end: 2026-12-16
+  location: Western Sydney University, Parramatta South Campus, Sydney, Australia (hybrid)
+  url: https://www.ieeeiclt2026.com/
+  deadlines:
+  - kind: submission
+    date: 2026-10-30
+    label: Regular papers (extended from 2026-10-15)
+  - kind: submission
+    date: 2026-11-01
+    label: Poster papers
+  - kind: notification
+    date: 2026-11-15
+sources:
+- https://www.ieeeiclt2026.com/
+- https://www.ieeeiclt2026.com/important-dates
+- https://www.ieeeiclt2026.com/submission-guidline-1
+- https://www.ieeeiclt2026.com/venue
+- https://www.ieeeiclt2026.com/s/ICLT-2026-CFP-NEW.pdf
+- https://ctsoc.ieee.org/conferences
+- https://doi.org/10.1109/iclt63507.2024.11038671
+- https://portal.core.edu.au/conf-ranks/?search=ICLT&by=all&source=ICORE2026
+unverified:
+- The 2026 site does not state where papers are published; IEEE Xplore is taken from the 2024 edition
+- No edition after 2026 was announced as of 2027-01-01
+last_verified: 2027-01-01

@@ -1,0 +1,66 @@
+id: isom
+name: ISOM
+full_name: International Symposium on Imaging, Sensing, and Optical Memory
+type: conference
+tier: minor
+areas: [general, vision]
+region: japan
+language: english
+frequency: annual
+organizer: Optical Society of Japan (OSJ), cosponsored by OITDA
+organizer_country: [japan]
+proceedings: Online Technical Digest (participants only), with a special issue of the journal Optical Review for presented papers
+archival: false
+fee: 65,000 JPY early, 75,000 JPY standard, students 20,000 and 25,000 JPY (2026)
+typical:
+  deadline_months: [5]
+  conference_months: [10]
+links:
+  website: https://www.isom.jp/
+notes:
+- International symposium on optical memory, computational imaging, holography, displays, LiDAR and 3D sensing, and related devices
+- Sponsored by the Optical Society of Japan, in cooperation with SPIE, JSAP, IEICE, IPSJ, IEEJ, ITE and other Japanese societies
+- First held in 1987, every year since 1995; renamed from International Symposium on Optical Memory in 2017 when the scope was widened
+- Selection is by a short abstract (50 words in 2026, 35 words in 2027) and a two-page summary
+- Presenting authors may submit a full paper to a special issue of Optical Review, reviewed to the journal standard
+- Small event, with 126 participants in 2026 and 87 papers in 2025
+- Held in a different Japanese city each time, for example Takamatsu 2023, Himeji 2024, Utsunomiya 2025, Hamamatsu 2026
+- Some travel support for full-time students who present as first author
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 36th edition (ISOM'26)
+  start: 2026-10-25
+  end: 2026-10-28
+  location: ACT CITY HAMAMATSU, Hamamatsu, Shizuoka, Japan
+  url: https://www.isom.jp/scope.html
+  deadlines:
+  - kind: submission
+    date: 2026-05-27
+    label: Abstract and two-page summary (announced as tentative)
+  - kind: other
+    date: 2027-02-28
+    label: Manuscripts for the Optical Review special issue
+- year: 2027
+  label: 37th edition (ISOM'27)
+  start: 2027-10-24
+  end: 2027-10-27
+  location: Kitakyushu International Conference Center, Kitakyushu, Fukuoka, Japan
+  url: https://www.isom.jp/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-05-26
+    label: Abstract and two-page summary (announced as tentative)
+sources:
+- https://www.isom.jp/
+- https://www.isom.jp/PDF/ISOM27FCP.pdf
+- https://www.isom.jp/PDF/ISOM26FCP.pdf
+- https://www.isom.jp/scope.html
+- https://www.isom.jp/submission.html
+- https://www.isom.jp/registration.html
+- https://www.isom.jp/past.html
+- https://portal.core.edu.au/conf-ranks/?search=ISOM&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2026 submission deadline comes from the first call for papers, where it was marked tentative; the final call is no longer online

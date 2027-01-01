@@ -1,0 +1,62 @@
+id: small-scale-testbeds
+name: Small-Scale Testbeds (IV/ITSC)
+full_name: Workshop on Practical Deployment and Experimentation with Small-Scale Testbeds for Autonomous Vehicle Research
+type: workshop
+tier: minor
+areas: [ai, systems, general]
+region: worldwide
+language: english
+frequency: irregular
+organizer: KTH Royal Institute of Technology and The Pennsylvania State University, at IEEE IV
+organizer_country: [europe, usa]
+proceedings: IEEE Xplore (IEEE IV Workshops Proceedings)
+archival: true
+typical:
+  deadline_months: [2]
+  conference_months: [6, 9]
+links:
+  website: https://small-scale-workshop-iv27.lovable.app/
+notes:
+- Half-day workshop on using small-scale vehicles to test autonomous driving research on real hardware
+- Paper talks, a hands-on session with the open-source SVEA platform from KTH, and a panel
+- Topics include experiments on small hardware, testbed setups, lessons from moving simulation to hardware, and education
+- Papers go through the IEEE IV submission system
+- IEEE IV publishes workshop papers in its own Workshops Proceedings, separate from the main proceedings
+- The earlier workshop at IEEE ITSC 2024, Small-Scale Testbeds for Connected and Automated Vehicles in Research and Education, had invited talks and a panel
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: With IEEE ITSC 2024
+  start: 2024-09-24
+  end: 2024-09-24
+  location: Edmonton, Canada (with IEEE ITSC 2024)
+  url: https://kth-sml.github.io/itsc24-workshops/
+- year: 2027
+  label: With IEEE IV 2027
+  start: 2027-06-15
+  end: 2027-06-18
+  location: Perth, Australia (with IEEE IV 2027)
+  url: https://small-scale-workshop-iv27.lovable.app/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-02-15
+    time: "23:59"
+    tz: PST
+    label: IEEE IV 2027 workshop papers
+  - kind: notification
+    date: 2027-03-01
+  - kind: camera_ready
+    date: 2027-03-15
+sources:
+- https://small-scale-workshop-iv27.lovable.app/
+- https://kth-sml.github.io/itsc24-workshops/
+- https://ieee-itsc.org/2024/
+- https://ieee-iv.org/2027/
+- https://ieee-iv.org/2027/contributions/accepted-workshops-tutorials/
+- https://ieee-iv.org/2027/contributions/information-for-authors/
+- https://portal.core.edu.au/conf-ranks/?search=Small-Scale+Testbeds&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The dates are those of IEEE IV 2027 (15 to 18 June); the day of this half-day workshop is not announced
+- The deadlines are the general IEEE IV 2027 workshop dates; the workshop site says its own dates will follow

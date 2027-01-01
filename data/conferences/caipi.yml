@@ -1,0 +1,76 @@
+id: caipi
+name: CAIPI
+full_name: Workshop on AI-based Planning for Complex Real-World Applications
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Helmut Schmidt University Hamburg with Vanderbilt University and Fondazione Bruno Kessler
+organizer_country: [europe, usa]
+proceedings: CEUR-WS (2025, Vol-4103; inclusion optional)
+archival: true
+acceptance_rate: 56% (2025, 9 of 16 papers in the CEUR-WS volume)
+typical:
+  deadline_months: [5, 7]
+  conference_months: [8, 10]
+links:
+  website: https://www.hsu-hh.de/imb/en/organized-events/ecai25-caipi
+notes:
+- Workshop on AI planning for real-world problems such as robotics, manufacturing and smart infrastructure
+- Held at a large AI conference each time, with AAAI 2024, ECAI 2025 and IJCAI-ECAI 2026
+- The 2024 edition was named AI Planning for Cyber-Physical Systems
+- The 2026 edition was a joint workshop with PRL (Bridging the Gap Between AI Planning and Reinforcement Learning)
+- "2025 papers: full papers of 10 to 15 pages or work-in-progress papers of 6 to 9 pages, single-blind review"
+- Already published work can be presented but is not included in the proceedings
+- Not listed in CORE ICORE2026
+editions:
+- year: 2025
+  label: CAIPI @ ECAI 2025
+  start: 2025-10-25
+  end: 2025-10-25
+  location: Bologna, Italy (ECAI 2025)
+  url: https://www.hsu-hh.de/imb/en/organized-events/ecai25-caipi
+  deadlines:
+  - kind: submission
+    date: 2025-07-15
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2025-08-08
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2025-10-06
+    time: "23:59"
+    tz: AoE
+- year: 2026
+  label: CAIPI&PRL @ IJCAI-ECAI 2026
+  start: 2026-08-17
+  end: 2026-08-17
+  location: Bremen, Germany (IJCAI-ECAI 2026)
+  url: https://www.hsu-hh.de/imb/en/organized-events/ijcai-ecai-2026-caipi-prl
+  deadlines:
+  - kind: submission
+    date: 2026-05-25
+    label: Submission (extended from 2026-05-15)
+  - kind: notification
+    date: 2026-06-15
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-08-01
+    tz: AoE
+sources:
+- https://www.hsu-hh.de/imb/en/organized-events/ecai25-caipi
+- https://www.hsu-hh.de/imb/en/organized-events/ecai25-caipi/call-for-papers
+- https://www.hsu-hh.de/imb/en/organized-events/ijcai-ecai-2026-caipi-prl
+- https://www.hsu-hh.de/imb/en/organized-events/aaai24-caipi
+- https://prl-theworkshop.github.io/caipi_prl2026-ijcai/
+- https://ceur-ws.org/Vol-4103/
+- https://portal.core.edu.au/conf-ranks/?search=CAIPI&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The two official 2026 pages give different time zones for the submission deadline (CET and AoE)
+- The 2026 call planned an optional CEUR-WS volume; its publication was not confirmed
+- No 2027 edition found as of 2027-01-01

@@ -1,0 +1,58 @@
+id: diversityone
+name: DiversityOne
+full_name: "DiversityOne Open Challenge: Exploring People's Everyday Life Behavior with Mobile Data"
+type: workshop
+tier: minor
+areas: [ai, data]
+region: worldwide
+language: english
+frequency: annual
+organizer: University of Trento with partner universities, at ACM UbiComp/ISWC
+organizer_country: [europe]
+proceedings: ACM DL (UbiComp proceedings)
+archival: true
+typical:
+  deadline_months: [7]
+  conference_months: [10]
+links:
+  website: https://datascientiafoundation.github.io/diversityone-2026/
+notes:
+- Workshop and open challenge at UbiComp/ISWC; every paper has to use the DiversityOne dataset
+- The dataset has smartphone sensor data and self-reports from 782 students at universities in eight countries; authors request a copy with a short research proposal
+- Topics include mobile sensing, activity and mood recognition, data-centric AI, computational social science and design with data
+- Short papers of up to 4 pages excluding references, anonymized, reviewed by two reviewers
+- Accepted papers are published in the ACM Digital Library as part of the UbiComp proceedings
+- The most promising papers are invited to submit an extended version to IEEE Pervasive Computing
+- Small workshop, six papers in the 2026 program; first edition at UbiComp/ISWC 2025 in Espoo, Finland
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 2nd edition, with UbiComp/ISWC 2026
+  start: 2026-10-11
+  end: 2026-10-11
+  location: Shanghai, China (with UbiComp/ISWC 2026)
+  url: https://datascientiafoundation.github.io/diversityone-2026/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-07-13
+  - kind: submission
+    date: 2026-07-15
+    time: "23:59"
+    tz: AoE
+    label: Short papers
+  - kind: notification
+    date: 2026-07-30
+    label: Extended from 2026-07-27
+sources:
+- https://datascientiafoundation.github.io/diversityone-2026/
+- https://datascientiafoundation.github.io/diversityone-2026/cfp.html
+- https://datascientiafoundation.github.io/diversityone-2026/program.html
+- https://datascientiafoundation.github.io/diversityone-2026/organizers.html
+- https://datascientiafoundation.github.io/diversityone-2025/
+- https://www.ubicomp.org/ubicomp-iswc-2026/workshops-and-tutorials-2026/
+- https://portal.core.edu.au/conf-ranks/?search=DiversityOne&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The home page gives October 11-12, 2026 for the workshop; the final program date, October 11, is used here
+- A 2027 edition is not announced yet

@@ -1,0 +1,67 @@
+id: ettc
+name: ETTC
+full_name: European Test and Telemetry Conference
+type: conference
+tier: minor
+areas: [communications, systems]
+region: europe
+language: english
+frequency: biennial
+organizer: SEE and 3AF (French societies for electrical engineering and for aerospace)
+organizer_country: [europe]
+proceedings: None (participants only)
+archival: false
+fee: 400 EUR speakers, 450 EUR SEE or 3AF members, 100 EUR students (2025, early, incl. VAT)
+typical:
+  deadline_months: [1, 2]
+  conference_months: [6]
+links:
+  website: https://conference-ettc.org/
+notes:
+- Topics include telemetry systems (5G, 6G, LEO), spectrum management, modulation and coding, data acquisition networks, sensors, cyber security and machine learning for test data
+- Strong aerospace industry participation with an exhibition; the 2025 edition had 36 technical presentations, 30 stands and around 220 attendees
+- Papers of up to 6 pages in two columns; all papers are reviewed before acceptance
+- The 2025 proceedings page is protected by a password
+- The 2023, 2025 and 2027 editions are all in Toulouse, France
+- The related US event is the International Telemetering Conference (ITC)
+editions:
+- year: 2025
+  start: 2025-06-10
+  end: 2025-06-11
+  location: Toulouse, France
+  url: https://conference-ettc.org/ettc-2025/
+  deadlines:
+  - kind: submission
+    date: 2025-02-28
+  - kind: notification
+    date: 2025-03-15
+  - kind: camera_ready
+    date: 2025-04-30
+- year: 2027
+  start: 2027-06-08
+  end: 2027-06-09
+  location: Toulouse, France
+  url: https://conference-ettc.org/
+  deadlines:
+  - kind: abstract
+    date: 2027-01-17
+  - kind: submission
+    date: 2027-02-28
+    label: Final abstract paper
+  - kind: notification
+    date: 2027-03-15
+  - kind: camera_ready
+    date: 2027-04-30
+sources:
+- https://conference-ettc.org/
+- https://conference-ettc.org/ettc-2027/authors/call-for-papers/
+- https://conference-ettc.org/ettc-2027/authors/authors-instructions/
+- https://conference-ettc.org/wp-content/uploads/2026/09/ETTC2027_CALL-FOR-PAPERS_V1.2.pdf
+- https://conference-ettc.org/ettc-2025/
+- https://conference-ettc.org/ettc-2025/about/ettc-2025-highlights/
+- https://conference-ettc.org/ettc-2025/program/proceedings/
+- https://conference-ettc.org/ettc-2025/registration/registration-fees/
+- https://conference-ettc.org/ettc-2023/
+last_verified: 2027-01-01
+unverified:
+- The 2027 home page gives other dates after the abstract deadline (final paper May 23, notification June 7, full paper July 23); the dates here are from the author instructions page

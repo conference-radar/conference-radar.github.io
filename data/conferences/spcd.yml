@@ -1,0 +1,67 @@
+id: spcd
+name: SPCD
+full_name: Space Passive Component Days International Symposium
+type: conference
+tier: minor
+areas: [general, communications]
+region: europe
+language: english
+frequency: biennial
+organizer: European Space Agency (ESA/ESTEC), jointly with CNES, DLR and ESCC
+organizer_country: [europe]
+proceedings: SPCD proceedings (free PDFs of papers and slides on the symposium website)
+archival: false
+typical:
+  deadline_months: [3]
+  conference_months: [10]
+links:
+  website: https://www.spcd.space/
+notes:
+- ESA symposium on passive electronic components for space, such as capacitors, resistors, connectors, relays, RF switches, isolators and supercapacitors
+- Topics include new developments, commercial off-the-shelf parts, reliability testing, qualification, standards and artificial intelligence
+- Held at ESA/ESTEC in Noordwijk; earlier editions in 2013, 2016, 2018, 2020, 2022 and 2024
+- Strong industry presence, with short commercial talks, private roadmap sessions and an exhibition next to the technical papers
+- Selection is by abstract; final papers are posted on the site, but some talks have slides only
+- One day of courses and seminars comes before the three days of talks
+- ESA Academy sponsored up to 2 students with an accepted contribution in 2026
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 6th edition
+  start: 2026-10-13
+  end: 2026-10-16
+  location: Noordwijk, Netherlands
+  url: https://www.spcd.space/past-events.php?pastEvent=2026
+- year: 2028
+  label: 7th edition
+  start: 2028-10-10
+  end: 2028-10-13
+  location: Noordwijk, Netherlands
+  url: https://www.spcd.space/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2028-03-17
+  - kind: notification
+    date: 2028-05-22
+  - kind: other
+    date: 2028-06-16
+    label: Author registration
+  - kind: camera_ready
+    date: 2028-07-31
+    label: Papers due
+sources:
+- https://www.spcd.space/
+- https://www.spcd.space/page.php?pid=2
+- https://www.spcd.space/page.php?pid=6
+- https://www.spcd.space/page.php?pid=21
+- https://www.spcd.space/page.php?pid=48
+- https://www.spcd.space/past-events.php
+- https://www.spcd.space/past-events.php?pastEvent=2026
+- https://portal.core.edu.au/conf-ranks/?search=SPCD&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- 2026 deadlines (the calendar page now shows only 2028)
+- Review process for full papers not described on the pages checked
+- Registration fees for attendees not found
+- Deadline time and time zone not stated

@@ -1,0 +1,77 @@
+id: h2ptm
+name: H2PTM
+full_name: "Conférence internationale H2PTM: Hypertextes et Hypermédias, Produits, Outils et Méthodes"
+type: conference
+tier: domestic
+areas: [data, general]
+region: europe
+language: mixed
+frequency: biennial
+organizer: Laboratoire Paragraphe, Université Paris 8, with a host university
+organizer_country: [europe]
+proceedings: ISTE Editions (book in the series "Systèmes d'information, web et société")
+archival: true
+rank:
+  core: Unranked
+fee: 350 EUR, including lunches and the printed proceedings (2027)
+typical:
+  deadline_months: [3, 4]
+  conference_months: [10]
+links:
+  website: https://h2ptm.org/
+notes:
+- French conference on hypertext, hypermedia and the web, held every two years since 1989
+- "Interdisciplinary: computer science together with information and communication science, semiotics, art and cognitive science"
+- Official languages are French and English
+- Long papers up to 12 pages, short papers up to 6 pages, posters 2 pages, in the ISTE style
+- Double-blind review by at least two reviewers; an author can be on at most two papers
+- Accepted papers appear in a collective book from ISTE Editions
+- Held in France (Valenciennes 2023, Metz 2025, Paris 8 University 2027)
+- The 2027 edition focuses on agency and the co-construction of meaning with generative AI
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 18th edition
+  start: 2025-10-15
+  end: 2025-10-17
+  location: Metz, France (Université de Lorraine)
+  url: https://h2ptm.org/OLD/h2ptm2025/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-04-23
+    label: Full papers (extended from 2025-04-13)
+  - kind: notification
+    date: 2025-06-20
+    label: Notifications from this date
+  - kind: camera_ready
+    date: 2025-07-13
+- year: 2027
+  label: 19th edition
+  start: 2027-10-20
+  end: 2027-10-22
+  location: Université Paris 8, France
+  url: https://h2ptm.org/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2027-01-25
+    label: Declaration of intent, 2 pages (optional, encouraged)
+  - kind: submission
+    date: 2027-03-31
+    label: Full papers
+  - kind: notification
+    date: 2027-04-20
+  - kind: camera_ready
+    date: 2027-05-15
+  - kind: other
+    date: 2027-06-15
+    label: Author registration; proposals for exhibitions and workshops
+sources:
+- https://h2ptm.org/
+- https://h2ptm.org/OLD/h2ptm2025/
+- https://h2ptm.org/OLD/h2ptm2023/
+- https://portal.core.edu.au/conf-ranks/?search=H2PTM&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Deadline times and time zone not stated

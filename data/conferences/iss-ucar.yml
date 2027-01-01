@@ -1,0 +1,54 @@
+id: iss-ucar
+name: ISS (UCAR SEA)
+full_name: Improving Scientific Software Conference
+type: conference
+tier: minor
+areas: [software, systems]
+region: north-america
+language: english
+frequency: annual
+organizer: UCAR Software Engineering Assembly (SEA), NSF NCAR
+organizer_country: [usa]
+proceedings: ISS community on Zenodo (2026), NCAR Technical Note (2025)
+archival: false
+fee: 300 USD in person, 50 USD virtual (2026)
+typical:
+  deadline_months: [1]
+  conference_months: [4]
+links:
+  website: https://sea.ucar.edu/iss/
+notes:
+- Yearly conference on the design, maintenance and use of scientific software, run by the UCAR Software Engineering Assembly since 2012
+- Named Improving Scientific Software Conference since 2019
+- Held in Boulder, Colorado, in person and virtual; 75 to 125 attendees expected in 2026
+- Selection is by abstract for talks (20 minutes), tutorials (1 to 4 hours) and panels (1 hour)
+- Optional papers of about 3000 to 6000 words get a light single-blind review; slides and notebooks can also go into the Zenodo collection
+- Most relevant to people working in the geosciences, but open to any scientific software work
+- Registration support for some accepted students of any country; travel and lodging support for U.S. students only (2026)
+- Not listed in ICORE2026 (the ISS there is ACM Interactive Surfaces and Spaces)
+editions:
+- year: 2026
+  start: 2026-04-06
+  end: 2026-04-09
+  location: UCAR Center Green Campus, Boulder, CO, USA (hybrid)
+  url: https://sea.ucar.edu/iss/2026/
+  deadlines:
+  - kind: abstract
+    date: 2026-01-30
+    time: "17:00"
+    tz: MST
+    label: Talks, tutorials and panels (extended from 2026-01-23)
+  - kind: other
+    date: 2026-05-01
+    label: Papers, slides and notebooks for the proceedings (after the conference)
+sources:
+- https://sea.ucar.edu/iss/
+- https://sea.ucar.edu/iss/2026/
+- https://sea.ucar.edu/iss/2026/proceedings/
+- https://sea.ucar.edu/iss/2025/
+- https://sea.ucar.edu/iss/2025/proceedings/
+- https://sea.ucar.edu/category/iss-conference/
+- https://portal.core.edu.au/conf-ranks/?search=ISS&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- No page for a 2027 edition yet (checked 2027-01-01)

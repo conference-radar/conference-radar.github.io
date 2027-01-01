@@ -1,0 +1,51 @@
+id: rorv
+name: RORV
+full_name: Workshop on Remote Operation of Road Vehicles
+type: workshop
+tier: minor
+areas: [systems, communications, ai]
+region: worldwide
+language: english
+frequency: annual
+paused: "Not among the 11 accepted IEEE IV 2027 workshops (checked 2027-01-01)"
+organizer: VTI (Sweden) with DLR, TU Munich, TH Ingolstadt, AIST, NTU Singapore, Vay and Autinno; co-located with IEEE IV
+organizer_country: [international]
+proceedings: IEEE Xplore (IEEE IV Workshops Proceedings)
+archival: true
+typical:
+  deadline_months: [1, 2]
+  conference_months: [6]
+links:
+  website: https://www.vti.se/rorv-ws-2026
+notes:
+- Workshop on remote driving and remote assistance (teleoperation) of automated and ordinary road vehicles
+- Topics include connectivity, human factors, operator interfaces, system architecture, fleet management, standards and law
+- Held with the IEEE Intelligent Vehicles Symposium in a series that started at IV 2021; sixth edition in 2026
+- Papers are 6 pages in IEEE format, up to 8 with extra page charges
+- Workshop papers are peer reviewed and go to the IEEE IV Workshops Proceedings, separate from the main IEEE IV proceedings
+- The 2026 edition was a half day with paper talks, project overviews and a panel
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 6th edition
+  start: 2026-06-22
+  end: 2026-06-22
+  location: Detroit, USA (with IEEE IV 2026)
+  url: https://www.vti.se/rorv-ws-2026
+  deadlines:
+  - kind: submission
+    date: 2026-01-30
+  - kind: notification
+    date: 2026-02-28
+  - kind: camera_ready
+    date: 2026-03-15
+sources:
+- https://www.vti.se/rorv-ws-2026
+- https://ieee-iv.org/2026/contributions/workshop-and-tutorial-sites/
+- https://ieee-iv.org/2026/contributions/call-for-workshop-papers/
+- https://ieee-iv.org/2027/contributions/accepted-workshops-tutorials/
+- https://portal.core.edu.au/conf-ranks/?search=RORV&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2026 pages print the notification date as February 28, 2025, which is read here as 2026
+- Deadline times and time zone not stated

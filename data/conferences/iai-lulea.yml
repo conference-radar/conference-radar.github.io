@@ -1,0 +1,77 @@
+id: iai-lulea
+name: IAI (Lulea)
+full_name: International Conference on Industrial AI
+type: conference
+tier: minor
+areas: [ai, general]
+region: europe
+language: english
+frequency: biennial
+organizer: Luleå University of Technology (Operation and Maintenance Engineering)
+organizer_country: [europe]
+proceedings: Springer Lecture Notes in Mechanical Engineering
+archival: true
+fee: 5,000 SEK early bird, 7,500 SEK standard, including VAT (2027)
+typical:
+  deadline_months: [11]
+  conference_months: [5, 6]
+links:
+  website: https://www.ltu.se/en/research/research-subjects/operation-and-maintenance-engineering/conferences/iai2027
+notes:
+- Organized by Luleå University of Technology and held in Luleå, Sweden, every two years (2021, 2023, 2025, 2027)
+- Earlier editions were called International Congress and Workshop on Industrial AI and eMaintenance
+- Industrial AI, predictive maintenance, condition monitoring, digital twins, industrial IoT and cybersecurity for industrial assets
+- Two steps with an abstract first, then a full paper (academic) or an extended abstract (industry)
+- Proceedings of 2021, 2023 and 2025 published by Springer
+- Not the IAI conference organized in China, which has its own entry
+- Not listed in the CORE portal (ICORE2026)
+editions:
+- year: 2025
+  label: 8th IAI
+  start: 2025-05-13
+  end: 2025-05-15
+  location: Luleå, Sweden
+  url: https://www.ltu.se/en/research/research-subjects/operation-and-maintenance-engineering/international-congress-and-workshop-on-industrial-ai-and-emaintenance-2025
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2024-11-17
+  - kind: notification
+    date: 2024-11-20
+    label: Abstracts
+  - kind: submission
+    date: 2025-02-05
+    label: Full papers and extended abstracts
+  - kind: notification
+    date: 2025-03-31
+    label: Full papers and extended abstracts
+- year: 2027
+  label: 9th IAI
+  start: 2027-06-01
+  end: 2027-06-03
+  location: Luleå, Sweden
+  url: https://www.ltu.se/en/research/research-subjects/operation-and-maintenance-engineering/conferences/iai2027
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-11-01
+    label: Abstracts (extended)
+  - kind: notification
+    date: 2026-11-15
+    label: Abstracts
+  - kind: submission
+    date: 2026-12-31
+    label: Full papers and extended abstracts
+  - kind: notification
+    date: 2027-02-15
+    label: Full papers and extended abstracts
+sources:
+- https://www.ltu.se/en/research/research-subjects/operation-and-maintenance-engineering/conferences/iai2027
+- https://easychair.org/cfp/iai2027
+- https://www.ltu.se/en/research/research-subjects/operation-and-maintenance-engineering/international-congress-and-workshop-on-industrial-ai-and-emaintenance-2025
+- https://easychair.org/cfp/IAI2025
+- https://link.springer.com/conference/iai
+last_verified: 2027-01-01
+unverified:
+- The 2027 page says accepted papers will be published in Springer but does not name the series (the one given here is from 2025)
+- The organizer says the 2027 dates are subject to change

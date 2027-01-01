@@ -1,0 +1,55 @@
+id: ifc-faust
+name: IFC (Faust)
+full_name: International Faust Conference
+type: conference
+tier: minor
+areas: [software, general]
+region: europe
+language: english
+frequency: biennial
+organizer: Faust community (GRAME-CNCM) with a local organizer for each edition (Soundmit 2024, Université Côte d'Azur 2026)
+organizer_country: [europe]
+proceedings: HAL (open archive, 2024 edition)
+archival: true
+fee: Free (2024)
+typical:
+  deadline_months: [7]
+  conference_months: [6, 11]
+links:
+  website: https://faust.grame.fr/community/ifc/
+notes:
+- Conference on Faust, a functional programming language for real-time audio signal processing developed at GRAME-CNCM in France
+- Every two years since 2018 (Mainz 2018, Saint-Denis 2020, Saint-Etienne 2022, Turin 2024, Cannes 2026)
+- Paper presentations, round tables, demos, tutorials and workshops; the 2026 edition also had a concert
+- "2024 rules: papers in English of up to 14 pages, not anonymous, all peer reviewed, accepted papers published online"
+- Small community of researchers, developers, musicians and artists
+- Not listed in CORE ICORE2026
+editions:
+- year: 2024
+  label: IFC-24 (4th edition)
+  start: 2024-11-21
+  end: 2024-11-22
+  location: Toolbox Coworking, Turin, Italy
+  url: https://ifc24.soundmit.com/en
+  deadlines:
+  - kind: submission
+    date: 2024-07-26
+    label: Papers
+  - kind: notification
+    date: 2024-09-15
+- year: 2026
+  label: IFC-26 (5th edition)
+  start: 2026-06-04
+  end: 2026-06-05
+  location: Campus Georges Méliès, Université Côte d'Azur, Cannes, France
+  url: https://faust.grame.fr/community/ifc/
+sources:
+- https://faust.grame.fr/community/ifc/
+- https://faust.grame.fr/
+- https://ifc24.soundmit.com/en
+- https://ifc24.soundmit.com/en/call-papers
+- https://portal.core.edu.au/conf-ranks/?search=Faust&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Deadlines, fee and proceedings of the 2026 edition (its own site could not be opened)
+- 2028 edition not announced yet

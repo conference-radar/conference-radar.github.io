@@ -1,0 +1,53 @@
+id: soft-wearables
+name: Soft Wearables (UbiComp)
+full_name: Intelligent Soft Wearables Workshop
+type: workshop
+tier: minor
+areas: [general, ai, systems]
+region: worldwide
+language: english
+frequency: annual
+organizer: Researchers from MIT Media Lab, Cornell University, The University of Tokyo, University of Washington, University of Notre Dame and NUS
+organizer_country: [usa, japan, singapore]
+proceedings: ACM DL (UbiComp Companion)
+archival: false
+typical:
+  deadline_months: [6]
+  conference_months: [10]
+links:
+  website: https://softwearables.github.io/
+notes:
+- Workshop on smart textiles and soft sensors, covering design, fabrication, signal processing and machine learning
+- Held with ACM UIST 2024 (Pittsburgh), then with UbiComp/ISWC 2025 (Espoo) and 2026 (Shanghai)
+- The 2026 call asked for demos, posters or reflections of 1 to 2 pages and called them non-archival, though published on the ACM website
+- Accepted 2025 contributions are in the ACM DL companion volume of UbiComp 2025
+- Keynotes plus a two-hour demo and poster session that is open to walk-in participants
+- A half-day edition on soft wearables for robotics was proposed for ICRA 2027 in Seoul, with 2-page non-archival abstracts
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: With UbiComp/ISWC 2025
+  start: 2025-10-13
+  end: 2025-10-13
+  location: Espoo, Finland (with UbiComp/ISWC 2025)
+  url: https://softwearables.github.io/ubicomp25/
+- year: 2026
+  label: With UbiComp/ISWC 2026
+  start: 2026-10-12
+  end: 2026-10-12
+  location: Shanghai, China (with UbiComp/ISWC 2026)
+  url: https://softwearables.github.io/ubicomp26/
+  deadlines:
+  - kind: submission
+    date: 2026-06-27
+    label: Demos, posters and reflections
+sources:
+- https://softwearables.github.io/
+- https://softwearables.github.io/ubicomp26/
+- https://softwearables.github.io/ubicomp25/
+- https://softwearables.github.io/uist24/
+- https://www.ubicomp.org/ubicomp-iswc-2026/workshops-2026/
+- https://portal.core.edu.au/conf-ranks/?search=Soft+Wearables&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The ICRA 2027 edition (24 or 28 May 2027, Seoul) is only a proposal on the workshop site; acceptance and dates are not confirmed

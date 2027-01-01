@@ -1,0 +1,77 @@
+id: eris
+name: ERIS
+full_name: International Conference on Education and Research in the Information Society
+type: conference
+tier: minor
+areas: [ai, data, general]
+region: europe
+language: english
+frequency: irregular
+organizer: Association for the Development of the Information Society (ADIS) with the Institute of Mathematics and Informatics of the Bulgarian Academy of Sciences, Sofia University and Plovdiv University
+organizer_country: [europe]
+proceedings: Springer Proceedings of the International Neural Networks Society (2025, Module 2); selected papers of Module 1 in journals
+archival: true
+fee: 110 EUR early, 150 EUR late (2025, regular); 70 or 100 EUR for students and ADIS members
+typical:
+  deadline_months: [8, 9]
+  conference_months: [9, 10, 11]
+links:
+  website: https://eris.adis.org/
+notes:
+- Computer science conference held in Plovdiv, Bulgaria, in person and online
+- Covers AI, machine learning, natural language processing, big data, e-learning systems, web technologies and security of the web environment
+- The 2025 edition had two modules with separate deadlines; accepted Module 2 papers go to the Springer series, per the home page
+- Selected papers of the Module 1 tracks are invited to the journals Mathematics and Informatics and Cybernetics and Information Technologies
+- The 2022 proceedings are in CEUR-WS Volume 3372
+- Full papers are 9 to 14 pages and short papers 5 to 8 pages; each paper is reviewed by two programme committee members
+- The 16th edition was in 2023 and the 17th in 2025, with none in 2024
+- Not listed in CORE ICORE2026
+editions:
+- year: 2025
+  label: 17th ERIS, Module 1
+  start: 2025-09-29
+  end: 2025-09-30
+  location: Plovdiv, Bulgaria (hybrid)
+  url: https://eris.adis.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-08-31
+    time: "23:59"
+    tz: UTC
+    label: Module 1
+  - kind: notification
+    date: 2025-09-15
+    label: Module 1
+- year: 2025
+  label: 17th ERIS, Module 2
+  start: 2025-11-03
+  end: 2025-11-04
+  location: Plovdiv, Bulgaria (hybrid)
+  url: https://eris.adis.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-09-20
+    time: "23:59"
+    tz: UTC
+    label: Module 2
+  - kind: notification
+    date: 2025-10-19
+    label: Module 2
+  - kind: camera_ready
+    date: 2025-10-31
+    label: Module 2
+sources:
+- https://eris.adis.org/
+- https://eris.adis.org/call-for-papers/
+- https://eris.adis.org/registration/
+- https://eris.adis.org/about-eris/
+- https://eris.adis.org/eris-2023/
+- https://eris.adis.org/eris-2022/
+- https://portal.core.edu.au/conf-ranks/?search=ERIS&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The home page gives the Springer series for all of Module 2, while the call for papers names only its neural networks track
+- No 2026 or 2027 edition is shown on the site
+- "The Module 1 camera-ready date differs between two pages of the site (October 15 and October 22, 2025)"

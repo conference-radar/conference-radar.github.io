@@ -1,0 +1,68 @@
+id: sor-si
+name: SOR
+full_name: International Symposium on Operations Research in Slovenia
+type: conference
+tier: minor
+areas: [general, ai, data]
+region: europe
+language: english
+frequency: biennial
+organizer: Slovenian Society Informatika, Section of Operations Research (SDI-SOR), with the University of Maribor, Faculty of Organizational Sciences, and Rudolfovo
+organizer_country: [europe]
+proceedings: SOR proceedings (free PDF with ISBN, published by the Slovenian Society Informatika)
+archival: true
+fee: 300 EUR regular, 250 EUR PhD students and SDI-SOR, HDOI or HORS members (2025, VAT included)
+typical:
+  deadline_months: [6]
+  conference_months: [9]
+links:
+  website: https://sor.fov.um.si/
+notes:
+- Slovenian operations research symposium, first held in 1993 and now every two years in odd years
+- Topics include optimization, decision theory, graphs and networks, simulation, artificial intelligence, decision support systems, data analysis and high performance computing
+- Operations research venue, at the edge of the EECS scope
+- Papers of at most 4 pages, peer reviewed; the 2025 proceedings have 556 pages
+- At least one paid registration is needed per paper
+- Journal versions of selected papers go to special issues, such as the Central European Journal of Operations Research
+- The 2025 edition had special sessions on high performance and quantum computing and on decision methods in cybersecurity, plus a doctoral consortium
+- Held in Bled in every edition listed since 2015; the 2021 proceedings are marked as online
+- Collaborates with KOI, the Croatian operational research conference held in even years
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 18th edition
+  start: 2025-09-24
+  end: 2025-09-26
+  location: Bled, Slovenia
+  url: https://sor.fov.um.si/call-for-papers/
+  deadlines:
+  - kind: submission
+    date: 2025-06-10
+    label: Papers (extended from 2025-06-01)
+  - kind: notification
+    date: 2025-07-10
+    label: Referee reports (extended from 2025-07-01)
+  - kind: camera_ready
+    date: 2025-08-25
+    label: Revised papers and proof of payment
+- year: 2027
+  label: 19th edition
+  start: 2027-09-22
+  end: 2027-09-24
+  location: Bled, Slovenia
+  url: https://sor.fov.um.si/seasons-greetings-and-save-the-date-for-sor27-bled-slovenia/
+  status: confirmed
+sources:
+- https://sor.fov.um.si/
+- https://sor.fov.um.si/call-for-papers/
+- https://sor.fov.um.si/about-sor-25/
+- https://sor.fov.um.si/instruction-to-authors/
+- https://sor.fov.um.si/registration/
+- https://sor.fov.um.si/past-events/
+- https://sor.fov.um.si/publications/
+- https://www.drustvo-informatika.si/sekcije-drustva?stran=publikacije-sor
+- https://portal.core.edu.au/conf-ranks/?search=SOR&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- 2027 deadlines not announced yet as of 2027-01-01
+- Deadline time and time zone not stated

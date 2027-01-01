@@ -1,0 +1,41 @@
+id: comnet-tunisia
+name: ComNet (Tunisia)
+full_name: IEEE International Conference on Communications and Networking
+type: conference
+tier: minor
+areas: [communications, networking]
+region: africa
+language: english
+frequency: annual
+organizer: Tunisian organizers (website on the ieee.tn domain)
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [11]
+links:
+  website: https://comnet.ieee.tn/
+notes:
+- Conference on communications and networking held in Tunisia every year in early November, mostly in Hammamet
+- On the IEEE Region 8 list of previous portfolio, flagship and co-sponsored conferences
+- IEEE published proceedings for each edition from 2022 (9th) to 2025 (12th)
+- Not the same as ComNet of MBCET in India or the Elsevier journal Computer Networks
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 12th edition
+  start: 2025-11-04
+  end: 2025-11-06
+  location: Hammamet, Tunisia
+  url: https://comnet.ieee.tn/
+sources:
+- https://ieeer8.org/technical-activities/conference-coordination/pages/archive/
+- https://api.crossref.org/works/10.1109/comnet68251.2025
+- https://api.crossref.org/works/10.1109/comnet64071.2024
+- https://api.crossref.org/works/10.1109/comnet60156.2023
+- https://api.crossref.org/works/10.1109/comnet55492.2022
+- https://portal.core.edu.au/conf-ranks/?search=ComNet&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The conference website could not be read (bot check), so paper deadlines are missing and it is unknown whether a 2026 edition took place
+- The IEEE proceedings record gives Tunis as the 2025 location; the IEEE Region 8 list gives Hammamet

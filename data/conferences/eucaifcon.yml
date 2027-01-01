@@ -1,0 +1,51 @@
+id: eucaifcon
+name: EuCAIFCon
+full_name: European AI for Fundamental Physics Conference
+type: conference
+tier: minor
+areas: [ai, data]
+region: europe
+language: english
+frequency: annual
+organizer: European Coalition for AI in Fundamental Physics (EuCAIF)
+organizer_country: [europe]
+proceedings: None (book of abstracts on the conference site, 2026)
+archival: false
+fee: 100 EUR (2026)
+typical:
+  deadline_months: [7]
+  conference_months: [8, 9]
+links:
+  website: https://eucaif.org/
+notes:
+- Sessions are organized by AI method, not by physics field
+- Topics include foundation models, simulation-based inference, generative models, explainability, agentic AI, and real-time inference on FPGAs
+- Submission is by abstract; accepted work is shown as a poster and a short talk in a parallel session (8+2 minutes in 2026)
+- "Earlier editions: Amsterdam (April 30 to May 3, 2024) and Sardinia (June 16 to 20, 2025)"
+- The fee was waived for up to 10 students in 2026
+editions:
+- year: 2026
+  label: 3rd edition
+  start: 2026-08-24
+  end: 2026-08-28
+  location: Heidelberg, Germany
+  url: https://indico.physi.uni-heidelberg.de/event/1277/
+  deadlines:
+  - kind: abstract
+    date: 2026-07-31
+    label: Abstracts (later ones still considered)
+- year: 2027
+  start: 2027-09-13
+  end: 2027-09-17
+  location: Paris, France
+  url: https://eucaif.org/
+sources:
+- https://eucaif.org/
+- https://indico.physi.uni-heidelberg.de/event/1277/
+- https://indico.physi.uni-heidelberg.de/event/1277/abstracts/
+- https://indico.physi.uni-heidelberg.de/event/1277/page/118-scientific-program
+- https://indico.nikhef.nl/event/4875/
+last_verified: 2027-01-01
+unverified:
+- Call for abstracts and deadlines for 2027 not announced yet
+- The 2026 pages mention no proceedings; whether the 2024 and 2025 editions published any was not confirmed

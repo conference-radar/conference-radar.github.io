@@ -1,0 +1,67 @@
+id: ieie-aisp
+name: AISP (IEIE)
+full_name: IEIE Conference on Artificial Intelligence Signal Processing
+name_local: 대한전자공학회 인공지능신호처리 학술대회
+type: conference
+tier: domestic
+areas: [ai, vision]
+region: korea
+language: korean
+frequency: annual
+organizer: IEIE (The Institute of Electronics and Information Engineers), Artificial Intelligence Signal Processing Society
+organizer_country: [korea]
+proceedings: IEIE event materials (limited-time download on the event page; domestic)
+archival: false
+fee: 300,000 KRW regular, 180,000 KRW student (2026, IEIE member, pre-registration)
+typical:
+  deadline_months: [8, 9]
+  conference_months: [9, 10]
+links:
+  website: https://aisp2026.github.io/
+notes:
+- Korean conference on image, video, audio and biomedical signal processing, computer vision and machine learning
+- Short papers of 2 to 4 pages including references, in HWP or PDF; reviewed, then given as talks or posters
+- Keynotes, tutorials and talks by young researchers; best paper awards are chosen from the oral presentations
+- Recent places were Sogang University (34th, 2024), Kyungpook National University (35th, 2025) and Korea University (36th, 2026)
+- Not the same as AISP at VIT-AP in India (aisp-vitap)
+editions:
+- year: 2025
+  label: 35th conference
+  start: 2025-09-25
+  end: 2025-09-26
+  location: Daegu, Korea (Kyungpook National University)
+  url: https://www.theieie.org/events/?part=02&c_id=954
+  deadlines:
+  - kind: submission
+    date: 2025-09-07
+    label: Papers (extended)
+- year: 2026
+  label: 36th conference
+  start: 2026-09-17
+  end: 2026-09-18
+  location: Seoul, Korea (Korea University)
+  url: https://aisp2026.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-09-06
+    label: Papers (extended from 2026-08-30)
+  - kind: notification
+    date: 2026-09-08
+  - kind: other
+    date: 2026-09-11
+    time: "18:00"
+    tz: KST
+    label: Pre-registration
+sources:
+- https://aisp2026.github.io/
+- https://aisp2026.github.io/pages/submit.html
+- https://aisp2026.github.io/pages/reg.html
+- https://www.theieie.org/events/?part=02&c_id=999&tab=5
+- https://www.theieie.org/events/?part=02&c_id=954
+- https://www.theieie.org/pages_conference/all.vm?year=2025&part=all&sector=ALL
+- https://www.theieie.org/pages_conference/all.vm?year=2024&part=all&sector=ALL
+last_verified: 2027-01-01
+unverified:
+- The 2027 edition is not on the IEIE event calendar yet (checked 2027-01-01)
+- The event pages have a download button for event materials that is now closed; whether it held the full papers is not stated
+- The English name is a translation of the Korean name

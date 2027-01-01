@@ -1,0 +1,68 @@
+id: autoware-workshop
+name: Autoware Workshop
+full_name: Autoware Workshop at the IEEE Intelligent Vehicles Symposium
+type: workshop
+tier: minor
+areas: [ai, vision, systems]
+region: worldwide
+language: english
+frequency: annual
+organizer: Autoware Foundation Centers of Excellence, TIER IV and partner universities
+organizer_country: [international]
+proceedings: IEEE Xplore (IEEE IV Workshops Proceedings)
+archival: true
+typical:
+  deadline_months: [1, 2]
+  conference_months: [6]
+links:
+  website: https://www.pflab.jp/iv2027workshop
+notes:
+- Full-day workshop on the open-source autonomous driving software Autoware, held with the IEEE Intelligent Vehicles Symposium (IEEE IV)
+- Peer-reviewed papers of 4 to 6 pages, or 2 pages for extended abstracts and posters, in IEEE conference format (2027)
+- IEEE IV publishes workshop papers in a separate IEEE IV Workshops Proceedings in IEEE Xplore
+- "Topics (2027): end-to-end and hybrid AI driving, runtime verification, 3D occupancy, simulation and digital twins, V2X cooperation"
+- 12 accepted papers in 2026, a record for the workshop
+- A separate Autoware workshop and tutorial was announced for IEEE ITSC 2026 in Naples
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 8th edition, with IEEE IV 2026
+  start: 2026-06-22
+  end: 2026-06-22
+  location: Detroit, MI, USA
+  url: https://www.autoware.org/news/watch-on-demand-autoware-tutorial-workshop-at-ieee-iv-2026
+  deadlines:
+  - kind: submission
+    date: 2026-01-30
+    label: Workshop papers (IEEE IV 2026)
+  - kind: camera_ready
+    date: 2026-03-15
+- year: 2027
+  label: 9th edition, with IEEE IV 2027 (June 15 to 18)
+  location: Perth, Australia
+  url: https://www.pflab.jp/iv2027workshop
+  deadlines:
+  - kind: submission
+    date: 2027-02-15
+    time: "23:59"
+    tz: PST
+    label: Workshop papers (IEEE IV 2027)
+  - kind: notification
+    date: 2027-03-01
+  - kind: camera_ready
+    date: 2027-03-15
+    time: "23:59"
+    tz: PST
+sources:
+- https://www.pflab.jp/iv2027workshop
+- https://ieee-iv.org/2027/contributions/accepted-workshops-tutorials/
+- https://ieee-iv.org/2027/contributions/call-for-workshop-and-tutorials-proposals/
+- https://ieee-iv.org/2026/contributions/call-for-workshop-papers/
+- https://www.autoware.org/news/watch-on-demand-autoware-tutorial-workshop-at-ieee-iv-2026
+- https://www.autoware.org/news/looking-back-at-autoware-at-ieee-iv-2026
+- https://www.autoware.org/news/1st-autoware-workshop-tutorial-at-itsc-2026
+- https://portal.core.edu.au/conf-ranks/?search=Autoware&by=all&source=ICORE2026
+unverified:
+- The day of the 2027 workshop within IEEE IV 2027 (June 15 to 18) is not announced yet
+- An older table on the IEEE IV 2027 site gives February 1, 2027 for workshop papers; the accepted workshops page says February 15, 2027
+last_verified: 2027-01-01

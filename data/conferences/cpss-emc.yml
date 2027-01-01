@@ -1,0 +1,55 @@
+id: cpss-emc
+name: CPSS EMC
+full_name: Annual Conference of the Electromagnetic Compatibility Technical Committee of the China Power Supply Society
+name_local: 中国电源学会电磁兼容专业委员会学术年会
+type: conference
+tier: domestic
+areas: [general]
+region: china
+language: chinese
+frequency: annual
+organizer: Electromagnetic Compatibility Technical Committee of the China Power Supply Society (CPSS), with the CPSS Magnetics Technical Committee (2026)
+organizer_country: [china]
+proceedings: Conference proceedings (Chinese papers); selected papers recommended to Chinese journals
+archival: false
+fee: "Early bird 1200 CNY, paper authors and CPSS members 1000 CNY, students 800 CNY; 200 CNY more after 2026-07-31 (2026)"
+typical:
+  deadline_months: [5]
+  conference_months: [8]
+links:
+  website: https://emc2026.cpss.org.cn/
+notes:
+- Chinese conference on electromagnetic compatibility of power electronics, covering EMC modeling and design, EMI suppression, testing and standards, magnetic components, and EMC with AI
+- Accepts Chinese papers or slide decks; all accepted Chinese papers go into the conference proceedings
+- Strong papers are recommended to Transactions of China Electrotechnical Society (电工技术学报) and Journal of Power Supply (电源学报) after further review
+- First edition in Wuhan in November 2023, second in Hangzhou in August 2024, fourth in Taiyuan in August 2026
+- The 2026 theme was EMC theory and methods for new energy and advanced electrical equipment, including power supplies for AI servers
+editions:
+- year: 2026
+  label: 4th edition
+  start: 2026-08-21
+  end: 2026-08-23
+  location: Taiyuan, Shanxi, China
+  url: https://emc2026.cpss.org.cn/
+  deadlines:
+  - kind: submission
+    date: 2026-05-20
+    label: Initial submission
+  - kind: notification
+    date: 2026-05-30
+  - kind: submission
+    date: 2026-06-15
+    label: Full papers
+  - kind: camera_ready
+    date: 2026-08-10
+sources:
+- https://emc2026.cpss.org.cn/
+- https://emc2026.cpss.org.cn/Home/Menu/56be7b3a-16ea-474a-a394-dda710dd543e_2026
+- https://emc2026.cpss.org.cn/Home/Menu/810293E3-74DD-41DC-8821-E878D984802A_2026
+- https://emc2024.cpss.org.cn/
+- https://emc2023.cpss.org.cn/
+unverified:
+- Dates and place of the 2025 (third) edition; its site was not open on 2027-01-01
+- Whether the proceedings are published outside the conference; the site names no ISBN, publisher or database, so the venue is marked non-archival
+- The 2027 edition was not announced as of 2027-01-01
+last_verified: 2027-01-01

@@ -1,0 +1,60 @@
+id: ictc-nanjing
+name: ICTC (Nanjing)
+full_name: Information Communication Technologies Conference
+name_local: 信息通信技术国际会议
+type: conference
+tier: minor
+areas: [communications, networking, data, security]
+region: china
+language: english
+frequency: annual
+organizer: Southeast University, supported by the Jiangsu Information Technology Application Society and the Alliance of Key Laboratories for Telecommunication Technology
+organizer_country: [china]
+proceedings: IEEE Xplore (2020 to 2026); ICTC 2027 Conference Proceedings (publisher not named yet)
+archival: true
+indexing: [EI Compendex, Scopus]
+fee: 465 USD regular, 420 USD student or IEEE member (2027, early bird); 60 USD per page above 5
+typical:
+  deadline_months: [2]
+  conference_months: [5]
+links:
+  website: https://www.ictc.net/
+notes:
+- Communications, wireless networks, signal processing, IoT, optical communications, information theory, cryptography, data science and machine learning
+- Started in 2020 (online) and held in Nanjing every year since 2021, in May except for August 2025
+- Proceedings of all editions from 2020 to 2026 are in IEEE Xplore
+- Single-blind review; papers of 4 to 10 pages in the IEEE template; at least one author must attend
+- Extended papers may be recommended to the journal Digital Communications and Networks
+- Not the same as the Korean ICTC (ICT Convergence)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-05-08
+  end: 2026-05-10
+  location: Nanjing, China
+  url: https://www.ictc.net/ictc2026.html
+- year: 2027
+  start: 2027-05-21
+  end: 2027-05-23
+  location: Nanjing, China
+  url: https://www.ictc.net/
+  deadlines:
+  - kind: submission
+    date: 2027-02-10
+    label: Full papers
+  - kind: notification
+    date: 2027-03-10
+  - kind: other
+    date: 2027-03-25
+    label: Registration
+sources:
+- https://www.ictc.net/
+- https://www.ictc.net/sub.html
+- https://www.ictc.net/reg.html
+- https://www.ictc.net/cfp.html
+- https://www.ictc.net/history.html
+- https://www.ictc.net/ictc2026.html
+- https://portal.core.edu.au/conf-ranks/?search=ICTC&by=all&source=ICORE2026
+unverified:
+- Whether the 2027 proceedings go to IEEE Xplore again (the 2027 pages name only EI Compendex and Scopus indexing)
+last_verified: 2027-01-01

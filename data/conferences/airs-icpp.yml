@@ -1,0 +1,48 @@
+id: airs-icpp
+name: AIRS (ICPP)
+full_name: "Workshop on Agentic AI in Real-World Systems: Infrastructure, Algorithms, and Deployment"
+type: workshop
+tier: minor
+areas: [ai, systems]
+region: worldwide
+language: english
+organizer: Researchers at Huazhong University of Science and Technology, National University of Singapore and Nanyang Technological University; co-located with ICPP
+organizer_country: [china, singapore]
+proceedings: None (non-archival)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [7]
+  conference_months: [9]
+links:
+  website: https://airs-workshop.github.io/
+notes:
+- Half-day workshop on runtime systems, LLM serving, scheduling, secure tool use and deployment for AI agents
+- Regular papers up to 8 pages; short, work-in-progress and vision papers up to 4 pages, excluding references (tentative limits in the 2026 call)
+- Double-blind review on OpenReview; papers under review elsewhere are allowed
+- A presenter must register for the full ICPP conference; there is no workshop-only rate
+- Three accepted papers were presented in 2026
+- Not the same as AIRS at QRS, the workshop on AI reliability and security (airs-qrs)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: With ICPP 2026
+  start: 2026-09-28
+  end: 2026-09-28
+  location: Singapore
+  url: https://airs-workshop.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-07-31
+    time: "23:59"
+    tz: UTC+8
+  - kind: notification
+    date: 2026-08-20
+sources:
+- https://airs-workshop.github.io/
+- https://airs-workshop.github.io/call-for-papers/
+- https://portal.core.edu.au/conf-ranks/?search=AIRS&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- No 2027 edition announced yet; the site shows only the 2026 edition

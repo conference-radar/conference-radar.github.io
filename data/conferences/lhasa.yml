@@ -1,0 +1,50 @@
+id: lhasa
+name: LHASA
+full_name: Workshop on Scaling Long-Horizon Agentic AI Systems for Scientific Discovery
+type: workshop
+tier: minor
+areas: [ai, systems]
+region: asia-pacific
+language: english
+organizer: Organizers from Argonne National Laboratory, NVIDIA and the University of Auckland; co-located with SupercomputingAsia
+organizer_country: [usa, new-zealand]
+proceedings: SupercomputingAsia workshop proceedings
+archival: true
+typical:
+  deadline_months: [12]
+  conference_months: [3]
+links:
+  website: https://lhasa-sca-workshop.org/
+notes:
+- New workshop at SupercomputingAsia 2027 on the supercomputing systems needed to run AI agents over hours, days and whole research campaigns
+- "Topics: scheduling, persistent agent state and memory, inference serving, federated execution, fault tolerance, provenance, autonomous laboratories, benchmarks"
+- Takes full papers, short papers, and position or lightning papers, submitted through Linklings
+- Accepted papers appear in the SupercomputingAsia workshop proceedings; extended versions of the strongest papers are invited to a journal special issue
+- SupercomputingAsia 2027 requires presenters to attend in person, and sells no workshop-only registration
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  start: 2027-03-01
+  end: 2027-03-01
+  location: Marina Bay Sands, Singapore (with SupercomputingAsia 2027)
+  url: https://lhasa-sca-workshop.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-12-20
+    tz: AoE
+  - kind: notification
+    date: 2027-01-01
+  - kind: camera_ready
+    date: 2027-01-20
+sources:
+- https://lhasa-sca-workshop.org/
+- https://sca27.sc-asia.org/lhasa-workshop/
+- https://sca27.sc-asia.org/programme/
+- https://sca27.sc-asia.org/submit/call-for-workshops/
+- https://portal.core.edu.au/conf-ranks/?search=LHASA&by=all&source=ICORE2026
+unverified:
+- SupercomputingAsia 2027 extended its general workshop paper deadline to 2027-01-04 (notification 2027-01-13, camera-ready 2027-01-31); the LHASA page still shows its own earlier dates
+- The publisher of the SupercomputingAsia 2027 workshop proceedings is not named on the workshop page
+- No later edition announced; this is the first one
+last_verified: 2027-01-01

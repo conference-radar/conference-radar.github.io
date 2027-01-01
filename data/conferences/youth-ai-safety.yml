@@ -1,0 +1,66 @@
+id: youth-ai-safety
+name: Youth and AI Safety
+full_name: Youth and AI Safety Workshop Series (Developmentally Safe AI for Youth)
+type: workshop
+tier: minor
+areas: [ai, security, general]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Researchers at the University of Chicago, University of Washington, University of Maryland and Brown University
+organizer_country: [usa]
+proceedings: None (accepted submissions shared on the workshop website)
+archival: false
+typical:
+  deadline_months: [2]
+  conference_months: [4, 5]
+links:
+  website: https://yamanyume.github.io/youthsafety/
+notes:
+- Workshop series on safe generative AI for young people, covering safeguards, privacy, parental alerts, accessibility and policy
+- Each edition has its own title and is held with an ACM conference; CHI 2026 in Barcelona, ASSETS 2026 (virtual) and CHI 2027 in Pittsburgh
+- CHI 2027 asks for a position paper or statement of interest of 1 to 2 pages; ASSETS 2026 asked for position papers of 2 to 4 pages
+- Submissions are selected for relevance and posted on the website, for CHI 2027 with the permission of the authors
+- At least one author of each accepted submission must attend
+- For CHI 2027 the organizers plan a public report and an archival paper that participants can co-author
+- Accepted as workshop W87 at CHI 2027, described there as the culmination of the series
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: Developmentally Safe Generative AI Environments for Youth, with CHI 2026
+  start: 2026-04-13
+  end: 2026-04-13
+  location: Barcelona, Spain
+  url: https://yamanyume.github.io/youthsafety/workshops/chi2026/index.html
+  deadlines:
+  - kind: submission
+    date: 2026-02-13
+    label: Statements of interest and position papers
+  - kind: notification
+    date: 2026-02-25
+- year: 2026
+  label: Safe and Accessible AI for Youth with Disabilities and Neurodivergence, with ASSETS 2026
+  start: 2026-10-24
+  end: 2026-10-24
+  location: Online
+  url: https://yamanyume.github.io/youthsafety/workshops/assets2026/index.html
+- year: 2027
+  label: Evaluating Current and Proposed Protections, with CHI 2027 (May 10 to 14)
+  location: Pittsburgh, PA, USA
+  url: https://yamanyume.github.io/youthsafety/workshops/chi2027/index.html
+  deadlines:
+  - kind: submission
+    date: 2027-02-12
+    tz: AoE
+    label: Position papers or statements of interest
+sources:
+- https://yamanyume.github.io/youthsafety/
+- https://yamanyume.github.io/youthsafety/workshops/chi2026/index.html
+- https://yamanyume.github.io/youthsafety/workshops/assets2026/index.html
+- https://yamanyume.github.io/youthsafety/workshops/chi2027/index.html
+- https://chi2027.acm.org/authors/workshops/accepted-workshops/
+- https://portal.core.edu.au/conf-ranks/?search=Youth&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The day of the 2027 workshop within CHI 2027 (May 10 to 14) and its notification date are not announced yet
+- The submission deadline of the ASSETS 2026 edition is no longer shown on its page

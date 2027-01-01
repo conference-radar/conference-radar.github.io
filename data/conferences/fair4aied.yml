@@ -1,0 +1,55 @@
+id: fair4aied
+name: Fair4AIED
+full_name: International Workshop on Algorithmic Fairness in AI in Education
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Volunteer academic committee (University of Illinois Urbana-Champaign, Columbia University, University of Cagliari)
+organizer_country: [usa, europe]
+proceedings: None (accepted abstracts on the workshop website)
+archival: false
+typical:
+  deadline_months: [5, 6]
+  conference_months: [6, 7]
+links:
+  website: https://fair4aied.github.io/2026/
+notes:
+- Co-located with the International Conference on Artificial Intelligence in Education (AIED)
+- The site also uses the title International Workshop on Fairness in Algorithmic Decision-Making for Education
+- Topics include fairness metrics, bias mitigation, auditing of AI systems for education, and procedural fairness
+- Submissions are 250-word abstracts with single-blind review by the organizers; accepted ones are short talks of about 5 to 7 minutes
+- Full day in 2025, half day in 2026
+editions:
+- year: 2025
+  label: With AIED 2025
+  start: 2025-07-26
+  end: 2025-07-26
+  location: Palermo, Italy
+  url: https://fair4aied.github.io/2025/
+  deadlines:
+  - kind: submission
+    date: 2025-06-30
+    time: "23:59"
+    tz: AoE
+    label: Abstracts of talks
+  - kind: notification
+    date: 2025-07-08
+- year: 2026
+  label: With AIED 2026
+  start: 2026-06-27
+  end: 2026-06-27
+  location: Seoul, Korea
+  url: https://fair4aied.github.io/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-05-15
+    label: Abstracts of talks
+  - kind: notification
+    date: 2026-05-27
+sources:
+- https://fair4aied.github.io/2026/
+- https://fair4aied.github.io/2025/
+last_verified: 2027-01-01

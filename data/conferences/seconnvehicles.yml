@@ -1,0 +1,70 @@
+id: seconnvehicles
+name: SeConnVehicles
+full_name: Workshop on Securely Connected Vehicles
+type: workshop
+tier: minor
+areas: [security, communications, networking, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Heilbronn University, Institute of Science Tokyo, Politecnico di Milano, Penn State and Virginia Tech Transportation Institute (2027); co-located with IEEE IV
+organizer_country: [international]
+proceedings: IEEE Xplore (IEEE IV Workshops Proceedings)
+archival: true
+typical:
+  deadline_months: [1, 2]
+  conference_months: [6]
+links:
+  website: https://aspire-dt.org/iv2027-workshop/
+notes:
+- Workshop on connected and automated vehicles, covering V2X security and privacy, digital twins, cooperative perception, UAVs and edge computing
+- The 2027 edition is subtitled Mobility and Network Digital Twins for Cooperative Driving and Road Safety; 2025 and 2026 used Digital Twin, UAVs, and Smart Transportation
+- Held with the IEEE Intelligent Vehicles Symposium every year since 2024, when it was called Workshop on Emerging Role of Smart Infrastructure and UAVs for Transportation Safety and Autonomy
+- Workshop papers are peer reviewed and go to the IEEE IV Workshops Proceedings, separate from the main IEEE IV proceedings
+- The 2027 edition is tied to the JST ASPIRE project on real-time digital twin platforms
+- Full-day program in 2026 and 2027
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 3rd edition
+  start: 2026-06-22
+  end: 2026-06-22
+  location: Detroit, USA (with IEEE IV 2026)
+  url: https://sites.google.com/view/seconnvehicles/home
+  deadlines:
+  - kind: submission
+    date: 2026-01-30
+  - kind: notification
+    date: 2026-02-28
+  - kind: camera_ready
+    date: 2026-03-15
+- year: 2027
+  label: 4th edition
+  start: 2027-06-15
+  end: 2027-06-18
+  location: Perth, Australia (one day during IEEE IV 2027)
+  url: https://aspire-dt.org/iv2027-workshop/
+  deadlines:
+  - kind: submission
+    date: 2027-02-15
+    time: "23:59"
+    tz: PST
+  - kind: notification
+    date: 2027-03-01
+  - kind: camera_ready
+    date: 2027-03-15
+sources:
+- https://aspire-dt.org/iv2027-workshop/
+- https://aspire-dt.org/iv2027-workshop/call-for-papers/
+- https://aspire-dt.org/iv2027-workshop/organizers/
+- https://ieee-iv.org/2027/contributions/accepted-workshops-tutorials/
+- https://ieee-iv.org/2027/contributions/call-for-workshop-and-tutorials-proposals/
+- https://sites.google.com/view/seconnvehicles/home
+- https://sites.google.com/view/b-stem-iot/home
+- https://ieee-iv.org/2026/contributions/workshop-and-tutorial-sites/
+- https://portal.core.edu.au/conf-ranks/?search=Connected+Vehicles&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The workshop's own call gives 2027-02-01 as the paper deadline; the IEEE IV 2027 page gives 2027-02-15 for all workshops. Submit by 2027-02-01 to be safe
+- The exact workshop day in 2027 is not announced; the dates shown are those of IEEE IV 2027
+- The 2026 page prints the notification date as February 28, 2025, which is read here as 2026

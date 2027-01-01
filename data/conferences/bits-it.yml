@@ -1,0 +1,64 @@
+id: bits-it
+name: BITS
+full_name: Annual Conference of the Bioinformatics Italian Society
+type: conference
+tier: minor
+areas: [data, ai]
+region: europe
+language: english
+frequency: annual
+organizer: Bioinformatics Italian Society (BITS)
+organizer_country: [europe]
+proceedings: Book of abstracts only (BITS website)
+archival: false
+fee: 270 EUR academic, 160 EUR student (2026, early, non-member)
+typical:
+  deadline_months: [3]
+  conference_months: [5, 6]
+links:
+  website: https://bioinformatics.it/
+notes:
+- Yearly meeting of the Italian bioinformatics community, open to non-members; also called the BITS Annual Meeting
+- Submissions are abstracts for talks or posters, reviewed double-blind by one to three referees; a later call takes poster abstracts
+- Tracks in 2027 include AI, models and tools, proteins, omics data, systems biology and health informatics
+- A book of abstracts is put online; some editions up to 2017 had journal supplements, for example in BMC Bioinformatics
+- Moves between Italian cities (Trento 2024, Naples 2025, Padua 2026, Catania 2027)
+- A biohackathon is held with the conference
+- Lower fee for members of BITS and ISCB
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 22nd edition
+  start: 2026-05-27
+  end: 2026-05-29
+  location: University of Padua, Padua, Italy
+  url: https://bioinformatics.it/bits2026
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-03-31
+    label: Abstracts (extended from 2026-03-23)
+  - kind: submission
+    date: 2026-04-26
+    label: Late poster abstracts (extended from 2026-04-22)
+- year: 2027
+  label: 23rd edition
+  start: 2027-06-16
+  end: 2027-06-18
+  location: Polo didattico Scienze Politiche, Catania, Italy
+  url: https://bioinformatics.it/bits2027/1862/welcome-to-bits-2027
+  status: confirmed
+sources:
+- https://bioinformatics.it/
+- https://bioinformatics.it/bits2027/1862/welcome-to-bits-2027
+- https://bioinformatics.it/bits2027/1876/tracks
+- https://bioinformatics.it/bits2026
+- https://bioinformatics.it/bits2026/1824/key-dates
+- https://bioinformatics.it/bits2026/1820/abstract-submission
+- https://bioinformatics.it/bits2026/1823/registration
+- https://bioinformatics.it/activities/annual-meeting-history
+- https://bioinformatics.it/activities/bits-proceedings
+- https://portal.core.edu.au/conf-ranks/?search=Bioinformatics%20Italian&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Abstract deadline of the 2027 edition not announced as of 2027-01-01

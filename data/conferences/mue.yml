@@ -1,0 +1,79 @@
+id: mue
+name: MUE
+full_name: International Conference on Multimedia and Ubiquitous Engineering
+type: conference
+tier: minor
+areas: [general, networking, vision, security, ai]
+region: asia-pacific
+language: english
+frequency: annual
+organizer: Korea Society of Digital Convergence (KSDC) and Korea Computer Industry Association (KCIA)
+organizer_country: [korea]
+proceedings: Springer LNEE (not every year); otherwise PDF proceedings without ISSN or ISBN
+archival: true
+indexing: [Scopus, EI]
+fee: "Author 700 USD by bank transfer, non-author 500 USD (2027, outside Korea); 790000 KRW for Korean authors"
+typical:
+  deadline_months: [3]
+  conference_months: [4]
+links:
+  website: http://www.mue-conference.org/
+notes:
+- Multimedia and ubiquitous computing conference with tracks on multimedia processing, pervasive computing, mobile networks, intelligent computing and security
+- Run by the same Korean associations as FutureTech, on the same dates and with the same journal special issues; CSA is their December conference
+- Held every year since 2007, in April in recent years, hybrid (on site and online); in China since 2024, Phnom Penh in 2023 and Jeju in 2020 to 2022
+- The 2027 publications page promises a PDF proceedings without ISSN or ISBN, and says papers with a signed copyright form appear in Springer Lecture Notes in Electrical Engineering (EI and Scopus)
+- The 2024 papers appeared in Springer LNEE in a joint MUE and FutureTech volume, published in 2026; the 2025 edition was not published in LNEE
+- The publications page asks for papers of 6 to 10 pages, the submission page for 6 to 8 pages
+- Selected papers are recommended to journal special issues (pending for 2027)
+- The submission deadline was extended in 2024, 2025 and 2026
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 20th edition
+  start: 2026-04-23
+  end: 2026-04-25
+  location: Qingdao, China (hybrid)
+  url: http://www.mue-conference.org/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-03-20
+    label: Papers (extended from 2026-02-14)
+  - kind: notification
+    date: 2026-03-25
+  - kind: camera_ready
+    date: 2026-03-30
+- year: 2027
+  label: 21st edition
+  start: 2027-04-21
+  end: 2027-04-23
+  location: Shanghai, China (hybrid)
+  url: http://www.mue-conference.org/2027/
+  deadlines:
+  - kind: submission
+    date: 2027-03-03
+    label: Papers
+  - kind: notification
+    date: 2027-03-17
+  - kind: camera_ready
+    date: 2027-03-31
+  - kind: other
+    date: 2027-03-31
+    label: Registration due
+sources:
+- http://www.mue-conference.org/2027/
+- http://www.mue-conference.org/2027/cfp.php
+- http://www.mue-conference.org/2027/publications.php
+- http://www.mue-conference.org/2027/submission.php
+- http://www.mue-conference.org/2027/registration.php
+- http://www.mue-conference.org/2026/
+- http://www.mue-conference.org/2026/publications.php
+- http://www.mue-conference.org/2025/
+- http://www.mue-conference.org/2024/
+- https://api.crossref.org/works/10.1007/978-981-95-1565-3
+- https://portal.core.edu.au/conf-ranks/?search=MUE&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- "The LNEE text on the 2026 and 2027 publications pages also names the CSA conference, so confirm with the organizers that MUE papers go to LNEE"
+- No Springer volume for the 2026 edition was found
+- The 2027 venue in Shanghai is not announced yet

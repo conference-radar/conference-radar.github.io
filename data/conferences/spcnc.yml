@@ -1,0 +1,71 @@
+id: spcnc
+name: SPCNC
+full_name: International Conference on Signal Processing, Computer Networks and Communications
+type: conference
+tier: minor
+areas: [communications, networking, ai]
+region: china
+language: english
+frequency: annual
+organizer: Changing host university each year (Wuhan University of Technology in 2025); earlier editions run by the AEIC Academic Exchange Center
+organizer_country: [china]
+proceedings: IEEE (submitted to IEEE Xplore)
+archival: true
+indexing: [EI, Scopus]
+fee: 545 USD per paper of 4 pages, 55 USD per extra page (2026)
+typical:
+  deadline_months: [11]
+  conference_months: [12]
+links:
+  website: https://www.icspcnc.org/
+notes:
+- Smaller commercially managed conference with a different host university each year, held since 2022
+- The 2022 to 2024 editions were run by the AEIC Academic Exchange Center, a commercial conference service
+- Topics cover signal processing, wireless and mobile networks, network protocols, network security, and machine learning for communications
+- Each paper is reviewed by two or three reviewers from the committees
+- The 2025 papers are published by IEEE; the 2022 proceedings were published by SPIE
+- 2022 and 2023 were online; 2025 was hybrid in Wuhan with more than 120 attendees
+- The 2026 chairs are mainly from Chongqing University and Chongqing University of Posts and Telecommunications
+- The 2026 paper deadline was only two weeks before the conference
+- Abstract-only presentation without publication is also offered
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 4th edition
+  start: 2025-12-05
+  end: 2025-12-07
+  location: Wuhan, China (hybrid)
+  url: https://www.icspcnc.org/spcnc2025
+- year: 2026
+  label: 5th edition
+  start: 2026-12-04
+  end: 2026-12-06
+  location: Chongqing, China
+  url: https://www.icspcnc.org/
+  deadlines:
+  - kind: submission
+    date: 2026-11-20
+    label: Full papers
+  - kind: camera_ready
+    date: 2026-11-27
+  - kind: notification
+    date: 2026-12-04
+sources:
+- https://www.icspcnc.org/
+- https://www.icspcnc.org/committee
+- https://www.icspcnc.org/Publication
+- https://www.icspcnc.org/RegistrationAll
+- https://www.icspcnc.org/submission
+- https://www.icspcnc.org/spcnc2022
+- https://www.icspcnc.org/spcnc2023
+- https://www.icspcnc.org/spcnc2024
+- https://www.icspcnc.org/spcnc2025
+- https://api.crossref.org/works/10.1109/spcnc68200.2025.11406455
+- https://api.crossref.org/works/10.1117/12.2674553
+- https://portal.core.edu.au/conf-ranks/?search=SPCNC&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The site has no report yet that the 2026 edition took place as planned
+- The site gives a notification date after the final paper date for 2026
+- 2027 edition not announced yet
+- Deadline time and time zone not stated

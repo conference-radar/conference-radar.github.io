@@ -1,0 +1,69 @@
+id: sice-hokkaido
+name: SICE Hokkaido Branch Conference
+full_name: SICE Hokkaido Branch Annual Conference
+name_local: 計測自動制御学会北海道支部学術講演会
+type: conference
+tier: domestic
+areas: [systems, ai, general]
+region: japan
+language: japanese
+frequency: annual
+organizer: SICE Hokkaido Branch
+organizer_country: [japan]
+proceedings: Conference proceedings (講演論文集, PDF), included in the registration fee
+archival: false
+fee: 3,000 JPY member, 1,000 JPY student member, 5,500 JPY non-member, 3,300 JPY other students, plus 4,000 JPY per paper (2027)
+typical:
+  deadline_months: [2]
+  conference_months: [3]
+links:
+  website: https://www.sice.or.jp/org/hokkaido/
+notes:
+- Yearly two-day regional conference of the Society of Instrument and Control Engineers (SICE) in Hokkaido, in early March
+- Covers measurement, control, systems and information in a broad sense
+- At least one author must be a SICE member
+- Papers of up to 4 pages and 15-minute talks including questions
+- Hybrid, in person and online; registration is in advance only
+- The copyright of the papers goes to SICE
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 58th
+  start: 2026-03-09
+  end: 2026-03-10
+  location: Hokkaido University, Sapporo, Japan, and online
+  url: https://www.sice.or.jp/org/hokkaido/2026/2026.html
+  deadlines:
+  - kind: abstract
+    date: 2026-02-05
+    label: Talk application
+  - kind: submission
+    date: 2026-02-13
+    label: Paper
+- year: 2027
+  label: 59th
+  start: 2027-03-07
+  end: 2027-03-08
+  location: Muroran Institute of Technology, Muroran, Japan, and online
+  url: https://www.sice.or.jp/org/hokkaido/2027/2027.html
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2027-02-04
+    label: Talk application
+  - kind: submission
+    date: 2027-02-12
+    label: Paper
+  - kind: other
+    date: 2027-02-19
+    label: Registration and paper fee for authors
+sources:
+- https://www.sice.or.jp/org/hokkaido/2027/2027.html
+- https://www.sice.or.jp/org/hokkaido/2026/2026.html
+- https://www.sice.or.jp/org/hokkaido/body.html
+- https://www.sice.or.jp/org/hokkaido/en/index.html
+- https://www.sice.jp/info/info_event/event_20260309.html
+- https://portal.core.edu.au/conf-ranks/?search=SICE&by=all&source=ICORE2026
+unverified:
+- No statement on peer review was found; treated as non-archival
+last_verified: 2027-01-01

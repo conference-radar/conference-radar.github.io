@@ -1,0 +1,49 @@
+id: icalepcs
+name: ICALEPCS
+full_name: International Conference on Accelerator and Large Experimental Physics Control Systems
+type: conference
+tier: minor
+areas: [systems, software, general]
+region: worldwide
+language: english
+frequency: biennial
+organizer: International Scientific Advisory Committee (ISAC) with a host laboratory; KEK in 2027
+organizer_country: [international]
+proceedings: JACoW
+archival: true
+typical:
+  conference_months: [9, 10]
+links:
+  website: https://icalepcs2027.org/
+notes:
+- Control systems for large scientific facilities such as particle accelerators, light sources, lasers, telescopes and fusion devices
+- Series started in 1987 (Villars-sur-Ollon, Switzerland, hosted by CERN) and is held in odd years
+- Rotates among the Americas, Asia with Oceania, and Europe with the Middle East and Africa
+- Hosted by Argonne National Laboratory in 2025 and by KEK in 2027
+- Open access proceedings on JACoW (CC BY 4.0) with DOIs
+- Abstracts are submitted first; authors of every accepted talk or poster must prepare a paper, and work that is not presented is left out of the proceedings (2025 rules)
+- Not listed in the CORE portal (ICORE2026)
+editions:
+- year: 2025
+  label: 20th ICALEPCS
+  start: 2025-09-20
+  end: 2025-09-26
+  location: Chicago, IL, USA
+  url: https://indico.jacow.org/event/86/
+  status: confirmed
+- year: 2027
+  label: 21st ICALEPCS
+  start: 2027-10-04
+  end: 2027-10-08
+  location: Mito, Ibaraki, Japan
+  url: https://icalepcs2027.org/
+  status: confirmed
+sources:
+- https://icalepcs2027.org/
+- https://proceedings.jacow.org/icalepcs2025/
+- https://indico.jacow.org/event/86/
+- https://indico.jacow.org/event/86/page/245-authors
+- https://www.jacow.org/Main/Proceedings
+last_verified: 2027-01-01
+unverified:
+- No 2027 submission deadlines are announced yet, and the 2025 deadlines were not found

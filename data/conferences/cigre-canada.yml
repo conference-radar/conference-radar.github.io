@@ -1,0 +1,68 @@
+id: cigre-canada
+name: CIGRE Canada
+full_name: CIGRE Canada Conference and Exhibition (CIGRE Energy Forum)
+type: conference
+tier: minor
+areas: [general]
+region: north-america
+language: english
+frequency: annual
+organizer: CIGRE Canada, with Pro4events Canada; hosted by a local company (Hatch in 2027)
+organizer_country: [canada]
+proceedings: Conference proceedings and eCIGRE (CIGRE online library)
+archival: true
+typical:
+  deadline_months: [3]
+  conference_months: [9]
+links:
+  website: https://cigre.ca/
+notes:
+- Yearly power system conference of the Canadian National Committee of CIGRE, with an exhibition and technical tours
+- The 2026 edition in Calgary had 278 papers from 26 countries and 1,002 delegates
+- Topics include grid planning, power electronics based systems, AI and digital twins, and cybersecurity of operational technology
+- A one-page synopsis is peer reviewed first; accepted authors then send a full paper of 6 to 8 pages
+- Papers are published on e-cigre.org only if an author registers and presents in person
+- The 2027 edition includes the international colloquium of CIGRE Study Committee B5 (protection and automation)
+- Awards of 2,000 dollars for the best paper, best student paper and best paper by a young professional
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-09-21
+  end: 2026-09-24
+  location: TELUS Convention Centre, Calgary, Canada
+  url: https://cigre.ca/wp-content/uploads/CIGRE-ENERGY-FORUM-2026-Post-Event-Report-1.pdf
+- year: 2027
+  label: With the SC B5 International Colloquium
+  start: 2027-09-20
+  end: 2027-09-23
+  location: Westin Harbour Castle, Toronto, Canada
+  url: https://cigre.ca/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2027-03-01
+    label: One-page synopsis
+  - kind: notification
+    date: 2027-04-12
+    label: Synopsis acceptance
+  - kind: submission
+    date: 2027-06-07
+    label: Final paper
+  - kind: notification
+    date: 2027-07-16
+    label: Final acceptance
+  - kind: other
+    date: 2027-08-30
+    label: Final presentation
+sources:
+- https://cigre.ca/
+- https://cigre.ca/2026/en/authors/
+- https://cigre.ca/2026/en/authors/general-information/
+- https://cigre.ca/wp-content/uploads/CIGRE_ENERGY_FORUM_TORONTO_CFP.pdf
+- https://cigre.ca/wp-content/uploads/CIGRE-ENERGY-FORUM-2026-Post-Event-Report-1.pdf
+- https://www.cigre.org/GB/events/next-events
+- https://portal.core.edu.au/conf-ranks/?search=CIGRE&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Time and time zone of the deadlines not stated
+- Registration fees for 2027 not published yet

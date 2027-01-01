@@ -1,0 +1,60 @@
+id: rfh
+name: RfH
+full_name: Robots for Humans Workshop
+type: workshop
+tier: minor
+areas: [ai, general]
+region: europe
+language: english
+frequency: annual
+organizer: Workshop organizers from CNR-ISTI, the Italian Institute of Technology, the Free University of Bozen-Bolzano and the University of Tartu; co-located with a different conference each year
+organizer_country: [europe]
+proceedings: None stated for the 2026 extended abstracts; the 2024 papers are in CEUR Workshop Proceedings (Vol-3794)
+archival: false
+typical:
+  deadline_months: [5]
+  conference_months: [6, 7, 8]
+links:
+  website: https://r4h-workshop.github.io/
+notes:
+- Interactive workshop on human-centered and social robots, with a new theme each year
+- Held with AVI 2024 in Arenzano (Genoa), IEEE RO-MAN 2025 in Eindhoven and ICSR + Art 2026 in London
+- The 2026 theme was social robots that spark children's creativity
+- The 2026 call took extended abstracts of up to 4 pages without references, lightly reviewed by the organizers, for short talks or posters
+- The 2024 workshop received 12 papers and accepted 9, of which 8 were published on CEUR-WS
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 2nd edition, with IEEE RO-MAN 2025
+  start: 2025-08-29
+  end: 2025-08-29
+  location: Eindhoven, Netherlands (with IEEE RO-MAN 2025)
+  url: https://r4h-workshop.github.io/second-edition
+  status: confirmed
+- year: 2026
+  label: 3rd edition, with ICSR + Art 2026
+  start: 2026-07-03
+  end: 2026-07-03
+  location: London, UK (with ICSR + Art 2026)
+  url: https://r4h-workshop.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-05-31
+    label: Extended abstracts
+  - kind: notification
+    date: 2026-06-15
+sources:
+- https://r4h-workshop.github.io/
+- https://r4h-workshop.github.io/call
+- https://r4h-workshop.github.io/organizers
+- https://r4h-workshop.github.io/program
+- https://r4h-workshop.github.io/second-edition
+- https://r4h-workshop.github.io/first-edition
+- https://ceur-ws.org/Vol-3794/
+- https://icsr2026.uk/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=Robots+for+Humans&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- No 2027 edition is announced on the site yet
+- The call and the 2025 page do not say whether papers of those editions are published

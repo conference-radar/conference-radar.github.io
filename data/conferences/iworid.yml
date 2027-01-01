@@ -1,0 +1,53 @@
+id: iworid
+name: iWoRiD
+full_name: International Workshop on Radiation Imaging Detectors
+type: workshop
+tier: minor
+areas: [general, systems]
+region: europe
+language: english
+frequency: annual
+organizer: International scientific committee with a local host, Ghent University in 2026
+organizer_country: [europe]
+proceedings: Journal of Instrumentation (JINST), proceedings section
+archival: true
+fee: 750 EUR early, 875 EUR late, students 500 and 625 EUR (2026)
+typical:
+  deadline_months: [4]
+  conference_months: [6, 7]
+links:
+  website: https://indico.cern.ch/event/1579489/
+notes:
+- Standalone yearly workshop on position-sensitive detectors for radiation imaging
+- Covers sensors, front-end electronics and readout chips, 3D ASICs, data acquisition and image reconstruction, with uses in physics, materials and life science, industry and space
+- Single-track program of plenary talks and posters, selected by abstract
+- A full paper is optional, up to 8 pages, peer-reviewed by JINST and due about three months after the event
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 27th edition
+  start: 2026-06-28
+  end: 2026-07-02
+  location: Ghent, Belgium
+  url: https://indico.cern.ch/event/1579489/overview
+  deadlines:
+  - kind: abstract
+    date: 2026-04-14
+    time: "23:59"
+    tz: CEST
+    label: Oral and poster abstracts
+  - kind: other
+    date: 2026-09-30
+    label: Full papers for JINST (optional, after the workshop)
+sources:
+- https://indico.cern.ch/event/1579489/overview
+- https://indico.cern.ch/event/1579489/abstracts/
+- https://indico.cern.ch/event/1579489/program
+- https://indico.cern.ch/event/1579489/page/39769-full-paper-proceedings
+- https://indico.cern.ch/event/1579489/page/39770-registration-information
+- https://indico.cern.ch/event/1579489/page/39771-committees
+- https://portal.core.edu.au/conf-ranks/?search=iWoRiD&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2026 registration page gives April 1, 2026 as the abstract deadline, while the call for abstracts gives April 14, 2026
+- No 2027 edition found on the 2026 site (checked 2027-01-01)

@@ -1,0 +1,63 @@
+id: iwpss
+name: IWPSS
+full_name: International Workshop on Planning and Scheduling for Space
+type: workshop
+tier: minor
+areas: [ai, systems]
+region: worldwide
+language: english
+frequency: biennial
+organizer: Jet Propulsion Laboratory (series chair) with local hosts, LAAS-CNRS, CNES, ONERA and Toulouse Business School in 2025
+organizer_country: [international]
+proceedings: IWPSS website (PDF)
+archival: false
+fee: 110 EUR early, 165 EUR late, students 70 and 105 EUR, online 50 and 60 EUR (2025)
+typical:
+  deadline_months: [1, 2]
+  conference_months: [4, 7]
+links:
+  website: https://sites.google.com/view/iwpss
+notes:
+- Workshop on AI planning and scheduling for space missions, from ground operations to onboard autonomy
+- Started in 1997 and held every two years since 2009
+- Often next to ICAPS or IJCAI; Berkeley 2019, virtual 2021, Prague 2023; Toulouse 2025 was standalone
+- Full papers of up to 8 pages or extended abstracts of up to 4 pages in AAAI style, single-blind review on OpenReview
+- Work already published elsewhere can be submitted as presentation only
+- Proceedings of almost all editions are free on the series website
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 14th edition
+  start: 2025-04-28
+  end: 2025-04-30
+  location: Toulouse, France
+  url: https://sites.google.com/view/iwpss2025
+  deadlines:
+  - kind: submission
+    date: 2025-02-13
+    time: "23:59"
+    tz: AoE
+    label: Papers (extended from 2025-01-28)
+  - kind: notification
+    date: 2025-03-12
+  - kind: camera_ready
+    date: 2025-03-28
+    time: "23:59"
+    tz: AoE
+- year: 2027
+  label: Announced for April 2027
+  location: Frascati, Italy
+  url: https://sites.google.com/view/iwpss/editions
+  status: tentative
+sources:
+- https://sites.google.com/view/iwpss
+- https://sites.google.com/view/iwpss/editions
+- https://sites.google.com/view/iwpss/proceedings
+- https://sites.google.com/view/iwpss2025/home
+- https://sites.google.com/view/iwpss2025/call-for-papers
+- https://sites.google.com/view/iwpss2025/attending/registration
+- https://sites.google.com/view/iwpss2025/committee
+- https://portal.core.edu.au/conf-ranks/?search=IWPSS&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The series website gives only "April 2027" and Frascati for the next edition; no exact dates or call for papers found (checked 2027-01-01)

@@ -1,0 +1,57 @@
+id: iccect
+name: ICCECT
+full_name: IEEE International Conference on Control, Electronics and Computer Technology
+type: conference
+tier: minor
+areas: [general, ai, systems]
+region: china
+language: english
+frequency: annual
+organizer: ICCECT organizing committee (no host institution named on the site)
+organizer_country: [china]
+proceedings: IEEE Xplore
+archival: true
+fee: 450 to 500 USD authors, 400 to 450 USD student authors (2027)
+typical:
+  deadline_months: [1]
+  conference_months: [4]
+links:
+  website: http://www.iccect.com/
+notes:
+- Held every April since 2023, each time listed for Jilin, China; 5th edition in 2027
+- The organizers describe the 2027 edition as an online conference held over Tencent Meeting and VooV Meeting
+- IEEE published the proceedings of 2023 to 2026; for 2027 accepted and presented papers will be submitted for inclusion in IEEE Xplore
+- The general chair is from Tibet University; the site does not name the sponsors yet
+- Papers of 4 to 6 pages in the IEEE format, submitted by email or online; review takes about one week
+- Topics are electronics and power engineering, computer science, and control engineering
+- Not listed in the CORE portal (ICORE2026)
+editions:
+- year: 2026
+  label: 4th ICCECT
+  start: 2026-04-28
+  end: 2026-04-30
+  location: Jilin, China
+  status: confirmed
+- year: 2027
+  label: 5th ICCECT
+  start: 2027-04-28
+  end: 2027-04-30
+  location: Jilin, China (online)
+  url: http://www.iccect.com/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-23
+  - kind: notification
+    date: 2027-03-05
+sources:
+- http://www.iccect.com/
+- http://www.iccect.com/Submission.html
+- http://www.iccect.com/Registration.html
+- http://www.iccect.com/Committees.html
+- http://www.iccect.com/Sponsors.html
+- https://api.crossref.org/works/10.1109/iccect68671.2026.11565132
+last_verified: 2027-01-01
+unverified:
+- The sponsors page still says Coming Soon, so the IEEE sponsorship of the 2027 edition is not confirmed
+- The 2026 dates come from the IEEE proceedings record (Crossref); the 2026 deadlines were not found

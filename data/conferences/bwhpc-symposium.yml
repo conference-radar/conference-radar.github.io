@@ -1,0 +1,53 @@
+id: bwhpc-symposium
+name: bwHPC Symposium
+full_name: bwHPC Symposium
+type: conference
+tier: minor
+areas: [systems, general]
+region: europe
+language: mixed
+frequency: annual
+organizer: bwHPC (high-performance computing project of Baden-Wuerttemberg) with a rotating host university
+organizer_country: [europe]
+proceedings: KOPS, the University of Konstanz repository (2026 edition, short papers from selected abstracts)
+archival: true
+fee: Free (2026)
+typical:
+  deadline_months: [8]
+  conference_months: [9, 10]
+links:
+  website: https://indico.kit.edu/event/5505/
+notes:
+- User symposium of the bwHPC high-performance computing services of the German state of Baden-Wuerttemberg
+- Scientific users, service operators and the bwHPC support centers present projects carried out on bwHPC systems; open to researchers from all fields
+- Submission is an abstract of about 500 words for a talk (about 15 minutes) or a poster
+- Authors of selected abstracts are invited to write short papers for the proceedings, which are peer reviewed
+- "Recent hosts: Mannheim (2023), Freiburg (2024), Konstanz (2026)"
+- Not listed in CORE ICORE2026
+editions:
+- year: 2026
+  start: 2026-09-24
+  end: 2026-09-24
+  location: Konstanz, Germany (University of Konstanz)
+  url: https://indico.kit.edu/event/5505/
+  deadlines:
+  - kind: abstract
+    date: 2026-08-24
+    time: "23:59"
+    tz: CEST
+    label: Talks and posters (extended deadline)
+  - kind: notification
+    date: 2026-09-04
+  - kind: other
+    date: 2026-09-14
+    label: Registration deadline
+sources:
+- https://indico.kit.edu/event/5505/
+- https://indico.kit.edu/event/5505/abstracts/
+- https://indico.kit.edu/event/6040/
+- https://indico.kit.edu/event/3981/
+- https://indico.kit.edu/event/3635/
+- https://portal.core.edu.au/conf-ranks/?search=bwHPC&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- A second Indico page for a bwHPC Symposium shows 28 July 2027, but its text is a copy of the 2026 page, so the 2027 date is not treated as announced

@@ -1,0 +1,60 @@
+id: modiot
+name: MoDIoT
+full_name: International Workshop on Model-Driven Engineering for the IoT
+type: workshop
+tier: minor
+areas: [software, systems, networking]
+region: worldwide
+language: english
+frequency: annual
+organizer: "MoDIoT workshop organizers (2026: Perflux Technologies, Sheffield Hallam University, Intel)"
+organizer_country: [international]
+proceedings: "IEEE Xplore (2025, MODELS joint workshop proceedings); not stated for 2026"
+archival: true
+typical:
+  deadline_months: [7]
+  conference_months: [8, 10]
+links:
+  website: https://modiot2025.imad.org/
+notes:
+- Workshop on model-driven engineering for the Internet of Things (domain-specific languages, code generation, digital twins, edge computing, verification, low-code)
+- "The host conference changes: MODELS 2025, then IEEE CASE 2026 with a robotics special edition"
+- The first edition was called International Workshop on Model-Based Development for the IoT
+- "2025: short papers up to 5 pages and full papers up to 10 pages in IEEE format, at least two reviewers per paper"
+- "2025: hybrid format, with the sessions listed in a remote room"
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st edition, with MODELS 2025
+  start: 2025-10-06
+  end: 2025-10-06
+  location: Grand Rapids, MI, USA (MODELS 2025, hybrid)
+  url: https://modiot2025.imad.org/
+  deadlines:
+  - kind: abstract
+    date: 2025-07-11
+    label: Abstract (extended from 2025-06-26)
+  - kind: submission
+    date: 2025-07-20
+    label: Papers (extended from 2025-07-03)
+  - kind: notification
+    date: 2025-07-31
+  - kind: camera_ready
+    date: 2025-08-07
+- year: 2026
+  label: 2nd edition, with IEEE CASE 2026
+  start: 2026-08-17
+  end: 2026-08-17
+  location: Shenyang, China (IEEE CASE 2026)
+  url: https://2026.ieeecase.org/workshops/
+sources:
+- https://modiot2025.imad.org/
+- https://modiot2025.imad.org/program
+- https://conf.researchr.org/track/models-2025/models-2025-workshops
+- https://api.crossref.org/works/10.1109/models-c68889.2025.11389122
+- https://2026.ieeecase.org/workshops/
+- https://2026.ieeecase.org/wp-content/uploads/sites/805/Program-overview.pdf
+- https://portal.core.edu.au/conf-ranks/?search=ModIoT&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- No call for papers, deadlines or proceedings found for the 2026 edition

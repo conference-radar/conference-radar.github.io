@@ -1,0 +1,70 @@
+id: pixel
+name: PIXEL
+full_name: International Workshop on Semiconductor Pixel Detectors for Particles and Imaging
+type: conference
+tier: minor
+areas: [systems, general]
+region: worldwide
+language: english
+frequency: biennial
+organizer: PIXEL International Advisory Committee with a local host (University of Miyazaki in 2026)
+organizer_country: [international]
+proceedings: Journal of Instrumentation (JINST)
+archival: true
+fee: 37,000 JPY early, 42,000 JPY late; students 32,000 / 37,000 JPY (2026)
+typical:
+  deadline_months: [6, 7]
+  conference_months: [9, 11]
+links:
+  website: https://indico.cern.ch/event/1519426/
+notes:
+  - Standalone workshop on semiconductor pixel detectors for particle tracking and X-ray imaging
+  - Also covers front-end and back-end electronics, radiation effects, and monolithic and 3D-integrated detectors
+  - Selection is by an abstract of up to 300 words; all talks are plenary, plus posters
+  - Peer-reviewed papers are written after the workshop, up to 5 pages for contributed talks and posters and 7 for invited talks
+  - Started in Genoa in 2000; Taipei 2018, Santa Fe 2022, Strasbourg 2024, Miyazaki 2026
+  - Not listed in ICORE2026
+editions:
+  - year: 2024
+    label: 11th edition
+    start: 2024-11-18
+    end: 2024-11-22
+    location: Strasbourg, France
+    url: https://indico.in2p3.fr/event/32425/
+    deadlines:
+      - kind: abstract
+        date: 2024-07-11
+        label: Abstracts (extended from 2024-07-05)
+      - kind: camera_ready
+        date: 2025-02-07
+        label: Papers for the proceedings
+  - year: 2026
+    label: 12th edition
+    start: 2026-09-08
+    end: 2026-09-12
+    location: Miyazaki, Japan
+    url: https://indico.cern.ch/event/1519426/
+    status: confirmed
+    deadlines:
+      - kind: abstract
+        date: 2026-06-07
+      - kind: notification
+        date: 2026-06-24
+      - kind: camera_ready
+        date: 2027-01-16
+        time: "23:59"
+        tz: JST
+        label: Papers for the JINST proceedings (extended from 2026-12-12)
+sources:
+  - https://indico.cern.ch/event/1519426/
+  - https://indico.cern.ch/event/1519426/abstracts/
+  - https://indico.cern.ch/event/1519426/page/37970-proceedings
+  - https://indico.cern.ch/event/1519426/attachments/3020672/5823589/PIXEL2026-Circular_1st_V3.pdf
+  - https://indico.in2p3.fr/event/32425/
+  - https://indico.in2p3.fr/event/32425/abstracts/
+  - https://portal.core.edu.au/conf-ranks/?search=PIXEL&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+  - The overview page and first circular give 2026-06-07 as the abstract deadline, while the submission form shows a single window on 2026-06-09 from 09:00 to 21:00
+  - The first circular gave 2026-06-21 for notification; the overview page gives 2026-06-24
+  - Place and dates of the next edition are not announced

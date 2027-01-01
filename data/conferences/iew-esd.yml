@@ -1,0 +1,50 @@
+id: iew-esd
+name: IEW
+full_name: International ESD Workshop
+type: workshop
+tier: minor
+areas: [communications, general]
+region: worldwide
+language: english
+organizer: EOS/ESD Association, Inc.
+organizer_country: [usa]
+proceedings: IEW proceedings of the EOS/ESD Association (poster titles, authors and text abstracts only)
+archival: false
+typical:
+  deadline_months: [11]
+  conference_months: [5]
+links:
+  website: https://www.esda.org/events/2027-international-esd-workshop-iew-europe
+notes:
+- Workshop of the EOS/ESD Association on electrostatic discharge and electrical overstress; 19th edition in 2027
+- Sister event of the EOS/ESD Symposium, which takes full papers
+- Submission is an abstract of at most 6 presentation slides; work in progress is welcome
+- Posters and slides are not published; the proceedings hold only title, authors and text abstract
+- Tutorials, seminars, invited talks, discussion groups and poster sessions with a five-minute teaser talk
+- Walk-on posters are accepted at the workshop without peer review
+- Topics include ESD design for ICs, chiplets and systems, EDA tools, modeling, test methods and ESD control
+- Not listed in CORE ICORE2026
+editions:
+- year: 2027
+  label: 19th edition (IEW-Europe)
+  start: 2027-05-10
+  end: 2027-05-12
+  location: IHK Akademie Westerham, Feldkirchen-Westerham, Germany
+  url: https://www.esda.org/events/2027-international-esd-workshop-iew-europe
+  deadlines:
+  - kind: abstract
+    date: 2026-11-16
+    label: Poster abstracts
+  - kind: notification
+    date: 2026-12-14
+  - kind: camera_ready
+    date: 2027-04-05
+    label: Final posters
+sources:
+- https://www.esda.org/events/2027-international-esd-workshop-iew-europe
+- https://www.esda.org/assets/IEW_2027_Westerham_Call_for_Posters_final-11-11-26.pdf
+- https://portal.core.edu.au/conf-ranks/?search=ESD+Workshop&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Dates and places of earlier editions (their pages are no longer on the official site), so how often it is held and its usual region are not confirmed
+- Registration fee

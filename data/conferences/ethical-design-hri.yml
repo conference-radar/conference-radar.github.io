@@ -1,0 +1,58 @@
+id: ethical-design-hri
+name: Ethical Design in HRI
+full_name: Workshop on Ethical Design in Human-Robot Interaction
+type: workshop
+tier: minor
+areas: [ai, systems]
+region: worldwide
+language: english
+frequency: annual
+organizer: Volunteer academic committee (Heriot-Watt University, McGill University, Simon Fraser University and others)
+organizer_country: [international]
+proceedings: Workshop proceedings posted by the organizers (OSF for 2026)
+archival: false
+typical:
+  deadline_months: [1, 5]
+  conference_months: [3, 7]
+links:
+  website: https://rosielab.github.io/design_ethics/
+notes:
+- Half-day workshop on ethics in the design of robots, held with a different robotics conference each time (ICSR 2026, HRI 2027)
+- Topics include ethical design methods, deceptive design, privacy, policy, and ethical design of robots powered by foundation models
+- The 2027 call asks for 3 to 4 pages in the HRI (ACM) format, sent by email and peer-reviewed; the 2026 call took extended abstracts of 3 to 5 pages with a light review
+- Accepted papers are presented as lightning talks and posters
+- Papers are published in the workshop proceedings only if the authors agree
+- The 2027 edition is hybrid
+editions:
+- year: 2026
+  label: 1st edition, with ICSR 2026
+  start: 2026-07-03
+  end: 2026-07-03
+  location: London, UK
+  url: https://rosielab.github.io/design_ethics/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-05-20
+    label: Extended abstracts
+  - kind: notification
+    date: 2026-06-06
+  - kind: camera_ready
+    date: 2026-06-20
+- year: 2027
+  label: 2nd edition, with HRI 2027
+  start: 2027-03-08
+  end: 2027-03-08
+  location: Santa Clara, California, USA
+  url: https://rosielab.github.io/design_ethics/2027/
+  deadlines:
+  - kind: submission
+    date: 2027-01-25
+  - kind: notification
+    date: 2027-02-03
+  - kind: camera_ready
+    date: 2027-02-10
+sources:
+- https://rosielab.github.io/design_ethics/2027/
+- https://rosielab.github.io/design_ethics/2026/
+- https://humanrobotinteraction.org/2027/workshops-tutorials/
+last_verified: 2027-01-01

@@ -1,0 +1,60 @@
+id: modprod
+name: MODPROD
+full_name: MODPROD Workshop on Model-Based Cyber-Physical Product Development
+type: workshop
+tier: minor
+areas: [systems, software]
+region: europe
+language: english
+frequency: annual
+organizer: MODPROD Center for Model-Based Cyber-Physical Product Development, Linköping University
+organizer_country: [europe]
+proceedings: Linköping University Electronic Press (Workshop and Conference Collection, presentation slides)
+archival: false
+fee: "2800 SEK regular, 5000 SEK late, excluding VAT (2027)"
+typical:
+  deadline_months: [12]
+  conference_months: [2]
+links:
+  website: https://modprod.github.io/
+notes:
+- Annual workshop of the MODPROD research center at Linköping University, held in early February in Linköping
+- Topics include system modeling and simulation, Modelica and FMI, model-based systems engineering, digital twins and AI in engineering
+- Mix of academic and industrial talks, with tutorials and keynotes; the 2027 theme is "AI in engineering - can we trust it?"
+- The proceedings published by Linköping University Electronic Press contain the presentation slides, not full papers
+- The OpenModelica Annual Workshop takes place at the same site the day before (2027-02-01), with its own fee
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 20th edition
+  start: 2026-02-03
+  end: 2026-02-04
+  location: Linköping, Sweden
+  url: https://wcc.ep.liu.se/index.php/MODPROD/issue/view/42
+- year: 2027
+  start: 2027-02-02
+  end: 2027-02-03
+  location: Linköping, Sweden
+  url: https://modprod.github.io/workshops/
+  deadlines:
+  - kind: submission
+    date: 2026-12-13
+  - kind: notification
+    date: 2026-12-18
+  - kind: other
+    date: 2027-01-14
+    label: Regular registration fee ends (the fee table on the same site says 2027-01-19)
+sources:
+- https://modprod.github.io/
+- https://modprod.github.io/workshops/
+- https://modprod.github.io/program_modprod/
+- https://modprod.github.io/program_openmodelica/
+- https://modprod.github.io/registration/
+- https://modprod.github.io/management/
+- https://wcc.ep.liu.se/index.php/MODPROD/about
+- https://wcc.ep.liu.se/index.php/MODPROD/issue/archive
+- https://wcc.ep.liu.se/index.php/MODPROD/issue/view/42
+- https://portal.core.edu.au/conf-ranks/?search=MODPROD&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The submission format and review process are not described on the site

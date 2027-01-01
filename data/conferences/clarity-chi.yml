@@ -1,0 +1,61 @@
+id: clarity-chi
+name: CLARITY (AI disclosure)
+full_name: Workshop on Cognitive Labels for Appropriate Reliance and Information Transparency in the Age of Generative AI
+type: workshop
+tier: minor
+areas: [ai, general]
+region: worldwide
+language: english
+frequency: irregular
+organizer: CLARITY workshop organizers (UCL, TU Delft, IBM, CWI, CYENS, BITS Pilani and others); co-located with ACM HCI conferences
+organizer_country: [europe, usa, india]
+proceedings: None (non-archival)
+archival: false
+typical:
+  deadline_months: [3, 7]
+  conference_months: [5, 9]
+links:
+  website: https://sites.google.com/view/aiclarity
+notes:
+- Workshop on how to label AI-generated content so that people trust it to the right degree
+- Topics are disclosure design, watermarking and provenance, uncertainty display, label fatigue, misinformation and rules such as the EU AI Act
+- The 1st edition at ACM HCOMP 2026 was a half-day event held together with the AI CHAOS! workshop
+- "HCOMP edition: research papers of 4 to 6 pages and position papers of 2 to 4 pages, light peer review, non-archival"
+- "CHI 2027 edition: no papers, only a short expression of interest; no proceedings are planned"
+- Not the Clarity workshop on speech for hearing devices
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition, at HCOMP 2026
+  start: 2026-09-27
+  end: 2026-09-27
+  location: Alexandria, Virginia, USA (with HCOMP 2026)
+  url: https://sites.google.com/view/aiclarity/1st-workshop
+  deadlines:
+  - kind: submission
+    date: 2026-07-31
+    tz: AoE
+    label: Papers (non-archival)
+  - kind: notification
+    date: 2026-08-07
+    tz: AoE
+- year: 2027
+  label: 2nd edition, at CHI 2027 (expression of interest instead of papers)
+  location: Pittsburgh, USA (with CHI 2027, 10 to 14 May 2027)
+  url: https://sites.google.com/view/aiclarity/2nd-workshop
+  deadlines:
+  - kind: other
+    date: 2027-03-11
+    tz: AoE
+    label: Expression of interest
+sources:
+- https://sites.google.com/view/aiclarity/1st-workshop/call-for-participation
+- https://sites.google.com/view/aiclarity/2nd-workshop
+- https://sites.google.com/view/aiclarity/2nd-workshop/call-for-participation
+- https://hcomp.acm.org/2026/
+- https://hcomp.acm.org/2026/attend.html
+- https://chi2027.acm.org/authors/workshops/accepted-workshops/
+- https://portal.core.edu.au/conf-ranks/?search=CLARITY&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- CHI 2027 workshop day and notification date not announced yet (checked 2027-01-01)

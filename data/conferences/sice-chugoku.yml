@@ -1,0 +1,65 @@
+id: sice-chugoku
+name: SICE Chugoku Branch Conference
+full_name: Annual Conference of the SICE Chugoku Branch
+name_local: 計測自動制御学会中国支部学術講演会
+type: conference
+tier: domestic
+areas: [systems, ai, general]
+region: japan
+language: japanese
+frequency: annual
+organizer: SICE Chugoku Branch
+organizer_country: [japan]
+proceedings: Conference proceedings (論文集, electronic), included in the fee for speakers
+archival: false
+fee: 8,000 JPY member, 9,000 JPY non-member, 5,000 JPY student for speakers; listeners 6,000, 7,000 and 3,000 JPY; listening without the proceedings is free for students only (2026)
+typical:
+  deadline_months: [9, 10]
+  conference_months: [11]
+links:
+  website: https://www.sice.or.jp/org/chugoku/
+notes:
+- Yearly one-day regional conference of the Society of Instrument and Control Engineers (SICE) in the Chugoku region (western Honshu), in November
+- Covers research, development and technical reports on measurement, control, systems and information
+- Open to everyone; SICE membership is only needed for the awards
+- Two-page paper and a 15-minute talk including questions, in person only
+- In 2026 it added 40-minute freestyle demo talks with a paper of up to two pages
+- Deadlines were extended in both 2025 and 2026
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 34th
+  start: 2025-11-29
+  end: 2025-11-29
+  location: Daiichi Central Building No. 1, Okayama, Japan
+  url: https://www.sice.or.jp/org/chugoku/conference2025/conference.html
+  deadlines:
+  - kind: abstract
+    date: 2025-09-19
+    label: Talk application (extended from 2025-09-12)
+  - kind: submission
+    date: 2025-10-10
+    label: Paper
+- year: 2026
+  label: 35th
+  start: 2026-11-14
+  end: 2026-11-14
+  location: Hiroshima University Higashi-Senda campus, Hiroshima, Japan
+  url: https://www.sice.or.jp/org/chugoku/conference2026/conference.html
+  deadlines:
+  - kind: abstract
+    date: 2026-09-11
+    label: Talk application (extended from 2026-08-28)
+  - kind: submission
+    date: 2026-10-09
+    label: Paper (extended from 2026-09-25)
+sources:
+- https://www.sice.or.jp/org/chugoku/conference2026/conference.html
+- https://www.sice.or.jp/org/chugoku/conference2025/conference.html
+- https://www.sice.jp/info/info_event/event_20251129.html
+- https://portal.core.edu.au/conf-ranks/?search=SICE&by=all&source=ICORE2026
+unverified:
+- Official English name not found; the English name here is a translation
+- No statement on peer review was found; treated as non-archival
+- No 2027 edition announced as of 2027-01-01
+last_verified: 2027-01-01

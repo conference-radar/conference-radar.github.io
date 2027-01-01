@@ -1,0 +1,49 @@
+id: uasp
+name: UASP
+full_name: IEEE Underwater Acoustic Signal Processing Workshop
+type: workshop
+tier: minor
+areas: [communications, general]
+region: north-america
+language: english
+frequency: biennial
+organizer: IEEE Providence Section, with support from the US Office of Naval Research
+organizer_country: [usa]
+proceedings: Book of abstracts on the workshop website
+archival: false
+typical:
+  deadline_months: [8]
+  conference_months: [10]
+links:
+  website: https://uasp.org/
+notes:
+- Small informal workshop on early-stage research in signal processing for underwater acoustics
+- Topics include detection, localization and tracking, underwater acoustic communications, sonar, marine mammal acoustics and signal processing for autonomous vehicles
+- Submission by abstract; no full papers, and the abstract booklets since 2001 are free on the website
+- Held in October of odd years in Rhode Island, USA (West Greenwich 2019, Exeter 2021 and 2023, Narragansett 2025)
+- Each edition has a special session (underwater acoustic communications in 2025) and gives the Donald W. Tufts UASP Award
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-10-15
+  end: 2025-10-17
+  location: Narragansett, RI, USA
+  url: https://uasp.org/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2025-08-08
+  - kind: notification
+    date: 2025-08-22
+sources:
+- https://uasp.org/
+- https://uasp.org/abstracts/
+- https://uasp.org/special-session/
+- https://uasp.org/awards/
+- https://uasp.org/abstractbooks/uasp2023abstracts.pdf
+- https://uasp.org/abstractbooks/uasp2021abstracts.pdf
+- https://uasp.org/abstractbooks/uasp2019abstracts.pdf
+- https://portal.core.edu.au/conf-ranks/?search=UASP&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- 2027 edition not announced yet

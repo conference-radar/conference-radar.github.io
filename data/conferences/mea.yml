@@ -1,0 +1,72 @@
+id: mea
+name: MEA
+full_name: International Conference on More Electric Aircraft
+type: conference
+tier: minor
+areas: [general]
+region: europe
+language: english
+frequency: irregular
+organizer: SEE (French society for electricity, electronics and ICT) and 3AF (French aerospace society)
+organizer_country: [europe]
+proceedings: Book of abstracts on the conference site (no proceedings publisher named)
+archival: false
+typical:
+  deadline_months: [9, 10]
+  conference_months: [2]
+links:
+  website: https://conference-mea.org/
+notes:
+- Two-day conference on hybrid and all-electric aircraft, alternating between Bordeaux and Toulouse, France
+- Topics include electric propulsion, high voltage and high current power systems, power conversion, energy storage, EMC, thermal management, reliability and certification
+- Extended abstract of at least 2 pages is reviewed; final articles are collected about a month before the event
+- Separate later call for posters, which needs only a title, keywords and a short abstract
+- MEA 2024 had about 250 participants (around half from outside France), 35 oral presentations and 32 posters
+- Recent editions were 2021 (Bordeaux), 2024 (Toulouse) and 2027 (Bordeaux)
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  start: 2024-02-07
+  end: 2024-02-08
+  location: ISAE-SUPAERO, Toulouse, France
+  url: https://conference-mea.org/mea-2024/
+  deadlines:
+  - kind: submission
+    date: 2023-10-02
+    label: Extended abstract
+  - kind: camera_ready
+    date: 2023-12-22
+    label: Final article
+- year: 2027
+  start: 2027-02-03
+  end: 2027-02-04
+  location: ENSEIRB-MATMECA, Bordeaux, France
+  url: https://conference-mea.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-09-15
+    label: Extended abstract
+  - kind: submission
+    date: 2026-12-15
+    label: Posters (may close earlier when full)
+  - kind: camera_ready
+    date: 2027-01-04
+    label: Final articles and posters
+sources:
+- https://conference-mea.org/
+- https://conference-mea.org/mea-2027/authors/call-for-papers/
+- https://conference-mea.org/mea-2027/authors/call-for-posters/
+- https://conference-mea.org/wp-content/uploads/2026/07/260702-MEA27-Call-for-papers.pdf
+- https://conference-mea.org/mea-2027/program-2/
+- https://conference-mea.org/mea-2027/about/mea-2024-highlights/
+- https://conference-mea.org/mea-2024/program/
+- https://conference-mea.org/mea-2024/papers-instructions/
+- https://conference-mea.org/wp-content/uploads/2024/02/MEA2024-Book-of-Abstracts-V2.pdf
+- https://portal.core.edu.au/conf-ranks/?search=MEA&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Whether the final articles are published beyond the participants is not stated
+- Month of the 2021 edition differs between official documents (February or October)
+- Notification is given only as November, without a day
+- Registration fee and deadline time zone not found on the pages checked

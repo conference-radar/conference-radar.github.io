@@ -1,0 +1,54 @@
+id: aipv
+name: AIPV
+full_name: Workshop on AI, Proof and Verification
+type: workshop
+tier: minor
+areas: [ai, software]
+region: worldwide
+language: english
+organizer: Researchers at the Czech Academy of Sciences, Aalborg University and TU Delft; co-located with FM
+organizer_country: [europe]
+proceedings: Workshop website (PDFs posted unless authors object; no formal proceedings announced)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [5]
+links:
+  website: https://aipvconf.org/
+notes:
+- Workshop on AI for theorem proving and formal verification, LLM reasoning, autoformalization and verification of neural networks
+- First edition in 2026 with FM 2026, two days, with 22 accepted contributions listed
+- Takes already published work, full papers (8 to 12 pages), extended abstracts and position papers (1 to 2 pages) and tool demos (1 to 4 pages)
+- The call describes only a brief relevance and clarity check, meant to enable participation
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition, with FM 2026
+  start: 2026-05-18
+  end: 2026-05-19
+  location: Tokyo, Japan
+  url: https://aipvconf.org/
+  deadlines:
+  - kind: submission
+    date: 2026-03-15
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-04-15
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-04-30
+    time: "23:59"
+    tz: AoE
+sources:
+- https://aipvconf.org/
+- https://aipvconf.org/accepted/
+- https://easychair.org/cfp/AIPV2026
+- https://conf.researchr.org/track/fm-2026/fm-2026-workshop--aipv
+- https://portal.core.edu.au/conf-ranks/?search=AIPV&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- No 2027 edition announced yet; only one edition so far

@@ -1,0 +1,58 @@
+id: sen-symposium
+name: SEN Symposium
+full_name: Dutch National Symposium on Software Engineering
+type: workshop
+tier: minor
+areas: [software]
+region: europe
+language: english
+frequency: annual
+organizer: VERSEN (Dutch national association for software engineering)
+organizer_country: [europe]
+proceedings: None (talks only)
+archival: false
+fee: Free, registration required (2026)
+typical:
+  deadline_months: [4]
+  conference_months: [5, 6]
+links:
+  website: https://www.sen-symposium.nl/
+notes:
+- One-day national meeting of the Dutch software engineering, programming languages and formal methods community
+- Keynotes and invited talks, plus contributed lightning talks of 5 to 10 minutes
+- Lightning talk proposals are one page with a lightweight evaluation; recently published results, ongoing work and thesis work are welcome
+- The call addresses researchers and practitioners in the Netherlands
+- The 2026 edition had a mentoring session for early career researchers
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-05-23
+  end: 2025-05-23
+  url: https://www.sen-symposium.nl/history/2025/program/
+- year: 2026
+  label: 12th edition
+  start: 2026-05-01
+  end: 2026-05-01
+  location: CWI, Amsterdam, Netherlands
+  url: https://www.sen-symposium.nl/
+  deadlines:
+  - kind: submission
+    date: 2026-04-10
+    tz: AoE
+    label: Lightning talk proposals
+  - kind: notification
+    date: 2026-04-17
+sources:
+- https://www.sen-symposium.nl/
+- https://www.sen-symposium.nl/Call%20for%20Contributions/
+- https://www.sen-symposium.nl/program/
+- https://www.sen-symposium.nl/registration/
+- https://www.sen-symposium.nl/about/
+- https://www.sen-symposium.nl/history/
+- https://www.sen-symposium.nl/history/2025/program/
+- https://www.sen-symposium.nl/history/2024/program/
+- https://portal.core.edu.au/conf-ranks/?search=Software+Engineering&by=all&source=ICORE2026
+unverified:
+- The venue of the 2025 edition was not found
+- No 2027 edition announced as of 2027-01-01
+last_verified: 2027-01-01

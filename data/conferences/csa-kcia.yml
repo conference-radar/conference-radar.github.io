@@ -1,0 +1,83 @@
+id: csa-kcia
+name: CSA (KCIA)
+full_name: International Conference on Computer Science and its Applications
+type: conference
+tier: minor
+areas: [general, networking, software, security, data, ai]
+region: southeast-asia
+language: english
+frequency: annual
+organizer: Korea Computer Industry Association (KCIA) and Korea Society of Digital Convergence (KSDC)
+organizer_country: [korea]
+proceedings: Springer LNEE
+archival: true
+indexing: [Scopus, EI]
+fee: "Author 1160 USD by bank transfer, non-author 960 USD (2026, outside Korea); 1160000 KRW for Korean authors"
+typical:
+  deadline_months: [10, 11]
+  conference_months: [12]
+links:
+  website: http://www.csa-conference.org/
+notes:
+- Broad computer science conference with tracks on networking, software, applications, security and privacy, big data and soft computing
+- Held every December, hybrid (on site and online); since 2022 in Laos, Vietnam or Thailand
+- Papers of 6 to 10 pages; authors who submit the copyright documents are published in Springer Lecture Notes in Electrical Engineering, the others only in the PDF proceedings
+- The submission deadline was extended in 2024, 2025 and 2026
+- Selected papers are recommended to journal special issues
+- Different from the CSA workshop at ARES, the CSA workshop at CANDAR and the CSA conference in Algiers
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 17th edition
+  start: 2025-12-17
+  end: 2025-12-20
+  location: Phu Quoc, Vietnam (hybrid)
+  url: http://csa-conference.org/2025
+  deadlines:
+  - kind: submission
+    date: 2025-11-14
+    label: Papers (extended from 2025-09-05)
+  - kind: notification
+    date: 2025-11-20
+  - kind: camera_ready
+    date: 2025-11-25
+- year: 2026
+  label: 18th edition
+  start: 2026-12-27
+  end: 2026-12-29
+  location: Ho Chi Minh City, Vietnam (hybrid)
+  url: http://csa-conference.org/2026
+  deadlines:
+  - kind: submission
+    date: 2026-11-02
+    label: Papers (final extension)
+  - kind: notification
+    date: 2026-11-14
+  - kind: camera_ready
+    date: 2026-11-24
+- year: 2027
+  label: 19th edition
+  start: 2027-12-21
+  end: 2027-12-23
+  location: Hanoi, Vietnam (hybrid)
+  url: http://csa-conference.org/2027
+  deadlines:
+  - kind: submission
+    date: 2027-10-15
+    label: Papers
+  - kind: notification
+    date: 2027-11-16
+  - kind: camera_ready
+    date: 2027-11-30
+sources:
+- http://www.csa-conference.org/
+- http://csa-conference.org/2027
+- http://csa-conference.org/2026
+- http://csa-conference.org/2026/publications.php
+- http://csa-conference.org/2026/registration.php
+- http://csa-conference.org/2025
+- http://csa-conference.org/2024
+- https://portal.core.edu.au/conf-ranks/?search=Computer+Science+and+its+Applications&by=all&source=ICORE2026
+unverified:
+- The Springer volume pages did not open in our check; LNEE publication is taken from the conference site
+last_verified: 2027-01-01

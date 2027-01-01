@@ -1,0 +1,85 @@
+id: mercado
+name: MERCADO
+full_name: Workshop on Multimodal Experiences for Remote Communication Around Data Online
+type: workshop
+tier: minor
+areas: [general, ai]
+region: worldwide
+language: english
+frequency: biennial
+organizer: MERCADO organizers from universities in North America, Europe, Japan and Australia
+organizer_country: [international]
+proceedings: None (accepted submissions are hosted on the workshop website)
+archival: false
+typical:
+  deadline_months: [2, 8]
+  conference_months: [5, 11]
+links:
+  website: https://sites.google.com/view/mercadoworkshop/home
+notes:
+- Workshop on multimodal and remote collaboration around data, across HCI, visualization, CSCW and immersive analytics
+- First two editions were half-day workshops at IEEE VIS (2023 Melbourne, 2025 Vienna); the third is at ACM CHI 2027
+- MERCADO 3 has the theme of real-time collaborative data monitoring and decision-making
+- The 2027 call asks for up to 1000 words or a 5-minute video; the 2025 call asked for short papers of up to 4 pages or abstracts of about 500 words
+- Submissions are not anonymous and not archival, so the content can be reused in later papers
+- At least one author per accepted submission must register for the host conference
+- Related NII Shonan Meeting 213 took place in June 2024
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 2nd edition
+  start: 2025-11-02
+  end: 2025-11-02
+  location: Vienna, Austria (with IEEE VIS 2025)
+  url: https://sites.google.com/view/mercadoworkshop/vis2025
+  deadlines:
+  - kind: submission
+    date: 2025-08-15
+    time: "23:59"
+    tz: AoE
+    label: Short papers (extended from 2025-08-01)
+  - kind: notification
+    date: 2025-09-01
+    label: Short papers
+  - kind: submission
+    date: 2025-09-30
+    time: "23:59"
+    tz: AoE
+    label: Provocation and discussion abstracts
+  - kind: camera_ready
+    date: 2025-10-01
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2025-10-15
+    label: Provocation and discussion abstracts
+- year: 2027
+  label: 3rd edition
+  start: 2027-05-10
+  end: 2027-05-14
+  location: Pittsburgh, PA, USA (with ACM CHI 2027)
+  url: https://sites.google.com/view/mercadoworkshop/chi27
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-02-03
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-02-11
+  - kind: camera_ready
+    date: 2027-03-12
+    time: "23:59"
+    tz: AoE
+sources:
+- https://sites.google.com/view/mercadoworkshop/home
+- https://sites.google.com/view/mercadoworkshop/chi27
+- https://sites.google.com/view/mercadoworkshop/call-for-participation-chi2027
+- https://sites.google.com/view/mercadoworkshop/vis2025
+- https://sites.google.com/view/mercadoworkshop/cfp
+- https://sites.google.com/view/mercadoworkshop/vis2023
+- https://chi2027.acm.org/
+- https://portal.core.edu.au/conf-ranks/?search=MERCADO&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Exact workshop day within CHI 2027 (dates shown are the whole CHI 2027 conference)

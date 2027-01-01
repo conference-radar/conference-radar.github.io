@@ -1,0 +1,56 @@
+id: icre
+name: ICRE
+full_name: International Conference on Reliability Engineering
+type: conference
+tier: minor
+areas: [systems, ai, general]
+region: worldwide
+language: english
+frequency: annual
+organizer: Shenzhen Weimin Reliability Systems Engineering Institute and the LASAR3 laboratory of Politecnico di Milano, technically sponsored by the IEEE Reliability Society
+organizer_country: [china, europe]
+proceedings: IEEE Xplore (2026); ICRE Conference Proceedings (2027, publisher not named)
+archival: true
+indexing: [EI Compendex, Scopus]
+fee: 525 USD regular, 500 USD IEEE member, 475 USD student (2027, author)
+typical:
+  deadline_months: [3]
+  conference_months: [7, 11]
+links:
+  website: https://icre.org/
+notes:
+- Reliability of electronic components, circuits and complex systems, digital twins, fault diagnosis and AI for reliability
+- Held in Italy every November from 2021 to 2025; moved to China and to July with the 10th edition in 2026
+- ICRE 2026 accepted 188 full papers and 30 long abstracts and drew more than 300 participants
+- Full papers of at least 5 pages, extra charge above 6 pages; abstract-only presentation is possible
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-07-19
+  end: 2026-07-21
+  location: Hangzhou, China
+  url: https://icre.org/icre2026.html
+- year: 2027
+  start: 2027-07-16
+  end: 2027-07-18
+  location: Harbin, China
+  url: https://icre.org/
+  deadlines:
+  - kind: submission
+    date: 2027-03-01
+  - kind: notification
+    date: 2027-04-01
+  - kind: camera_ready
+    date: 2027-04-15
+sources:
+- https://icre.org/
+- https://icre.org/icre_cfp.pdf
+- https://icre.org/cfp.html
+- https://icre.org/sub.html
+- https://icre.org/reg.html
+- https://icre.org/history.html
+- https://icre.org/icre2026.html
+- https://portal.core.edu.au/conf-ranks/?search=ICRE&by=all&source=ICORE2026
+unverified:
+- Publisher of the 2027 proceedings (the site promises EI Compendex and Scopus indexing but does not name IEEE for 2027)
+last_verified: 2027-01-01

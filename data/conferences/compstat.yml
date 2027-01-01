@@ -1,0 +1,65 @@
+id: compstat
+name: COMPSTAT
+full_name: International Conference on Computational Statistics
+type: conference
+tier: minor
+areas: [data, ai]
+region: europe
+language: english
+frequency: biennial
+organizer: European Regional Section of the International Association for Statistical Computing (IASC-ERS)
+organizer_country: [europe]
+proceedings: IASC website (book of abstracts)
+archival: false
+fee: 440 EUR early or 500 EUR standard (2026, academic); 390 or 450 EUR (IASC or ISI member); 290 or 330 EUR (PhD student)
+typical:
+  deadline_months: [4, 5]
+  conference_months: [8]
+links:
+  website: https://iasc-isi.org/previous-compstat-conferences/
+notes:
+- Long-running conference on statistical computing, held in Europe since 1974
+- Topics include machine learning, clustering and classification, text mining, data visualization, signal processing and time series
+- Submission is an abstract of at most 200 words; there are no full papers in the call
+- Each person can give only one presentation
+- The 2026 edition was hybrid, with online talks at the same fee and online posters
+- Up to three prizes of 500 EUR for early career researchers
+- Editions up to 2010 had proceedings volumes with Springer or Physica; recent editions have a book of abstracts
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 27th edition
+  start: 2026-08-25
+  end: 2026-08-28
+  location: Athens University Law School, Athens, Greece
+  url: https://compstat2026.org/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-04-24
+    label: Abstracts for invited and organized sessions
+  - kind: submission
+    date: 2026-05-29
+    label: Contributed abstracts (extended)
+  - kind: other
+    date: 2026-06-02
+    label: Registration of presenting authors (extended)
+- year: 2028
+  label: 28th edition
+  start: 2028-08-22
+  end: 2028-08-25
+  location: Palacky University, Olomouc, Czech Republic
+  status: confirmed
+sources:
+- https://compstat2026.org/
+- https://compstat2026.org/important_dates.php
+- https://compstat2026.org/submission.php
+- https://compstat2026.org/registration.php
+- https://compstat2026.org/announcements.php
+- https://compstat2026.org/bestpaperaward.php
+- https://iasc-isi.org/previous-compstat-conferences/
+- https://portal.core.edu.au/conf-ranks/?search=COMPSTAT&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- No website for the 2028 edition found yet; its dates are on the announcements page of the 2026 edition
+- An edition was also held in 2023, outside the two-year cycle

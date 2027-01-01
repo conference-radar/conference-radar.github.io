@@ -1,0 +1,57 @@
+id: icnc-neuromorphic
+name: ICNC (Neuromorphic)
+full_name: International Conference on Neuromorphic Computing
+type: conference
+tier: minor
+areas: [ai, systems]
+region: china
+language: english
+frequency: annual
+organizer: Huazhong University of Science and Technology (2026), with the Hubei Association of Automation as technical co-sponsor
+organizer_country: [china]
+proceedings: Springer CCIS
+archival: true
+indexing: [EI Compendex, Scopus, DBLP]
+fee: 400 USD or 2600 CNY (2026, with one paper); 300 USD or 2000 CNY without a paper
+typical:
+  deadline_months: [11]
+  conference_months: [12]
+links:
+  website: https://icnc2026.org/
+notes:
+- Covers neuromorphic hardware and memristors, brain-inspired algorithms, neural systems and cognitive computing
+- Held in Wuhan in 2021, 2023 and 2026, Chongqing in 2024 and Chengdu in 2025; no 2022 edition
+- Proceedings in Springer CCIS since 2025; the site links the 2021, 2023 and 2024 proceedings in IEEE Xplore
+- Full papers of 12 to under 30 pages, short papers from 6 pages; two or three reviewers per paper
+- Not the same as ICNC in Hawaii (Computing, Networking and Communications) or ICNC-FSKD (Natural Computation)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-12-12
+  end: 2025-12-14
+  location: Chengdu, China
+  url: https://icnc2026.org/history
+- year: 2026
+  start: 2026-12-25
+  end: 2026-12-27
+  location: Wuhan, China
+  url: https://icnc2026.org/
+  deadlines:
+  - kind: submission
+    date: 2026-11-15
+    label: Papers and special session proposals
+  - kind: notification
+    date: 2026-11-30
+  - kind: camera_ready
+    date: 2026-12-15
+    label: With author registration
+sources:
+- https://icnc2026.org/
+- https://icnc2026.org/history
+- https://icnc2026.org/publication
+- https://icnc2026.org/submission
+- https://icnc2026.org/registration
+- https://icnc2026.org/call-for-papers
+- https://api.crossref.org/works/10.1007/978-981-92-1599-7
+- https://portal.core.edu.au/conf-ranks/?search=Neuromorphic&by=all&source=ICORE2026
+last_verified: 2027-01-01

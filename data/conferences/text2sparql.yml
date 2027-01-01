@@ -1,0 +1,82 @@
+id: text2sparql
+name: TEXT2SPARQL
+full_name: International TEXT2SPARQL Challenge
+type: workshop
+tier: minor
+areas: [data, nlp, ai]
+region: europe
+language: english
+frequency: annual
+organizer: Agile Knowledge Engineering and Semantic Web (AKSW) e.V.; co-located with the Text2KG workshop at ESWC
+organizer_country: [europe]
+proceedings: CEUR-WS (2025), Leibniz University Hannover repository (2026)
+archival: true
+acceptance_rate: 67% (2025, 6/9)
+typical:
+  deadline_months: [7]
+  conference_months: [5, 6]
+links:
+  website: https://text2sparql.aksw.org/
+notes:
+- Challenge on translating natural language questions into SPARQL queries over knowledge graphs (DBpedia and a corporate graph)
+- Teams register an API endpoint, which the organizers query during the evaluation period, then present at ESWC
+- Task 2 in 2026 was a call for new question and query datasets
+- Papers are written and reviewed after the event; regular papers of at least 10 pages, short papers of 5 to 9 pages in the CEUR template
+- The 2025 volume is CEUR-WS Vol-4094; the 2026 volume has a DOI in the repository of Leibniz University Hannover
+- Presentations can be held online
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st
+  start: 2025-06-01
+  end: 2025-06-01
+  location: Portoroz, Slovenia (with Text2KG at ESWC 2025)
+  url: https://aksw.github.io/text2sparql.aksw.org/2025/
+- year: 2026
+  label: 2nd
+  start: 2026-05-10
+  end: 2026-05-10
+  location: Dubrovnik, Croatia (with Text2KG at ESWC 2026)
+  url: https://aksw.github.io/text2sparql.aksw.org/2026/
+  deadlines:
+  - kind: other
+    date: 2026-03-30
+    tz: PST
+    label: Endpoint registration
+  - kind: submission
+    date: 2026-03-30
+    tz: PST
+    label: Dataset papers
+  - kind: notification
+    date: 2026-04-20
+    tz: PST
+    label: Dataset papers
+  - kind: camera_ready
+    date: 2026-06-27
+    tz: PST
+    label: Dataset papers
+  - kind: submission
+    date: 2026-07-05
+    tz: PST
+    label: Challenge papers, after the event (extended from 2026-06-01)
+  - kind: notification
+    date: 2026-07-31
+    tz: PST
+    label: Challenge papers (moved from 2026-06-22)
+  - kind: camera_ready
+    date: 2026-08-07
+    tz: PST
+    label: Challenge papers (moved from 2026-06-27)
+sources:
+- https://aksw.github.io/text2sparql.aksw.org/2026/
+- https://aksw.github.io/text2sparql.aksw.org/2026/guidelines/
+- https://aksw.github.io/text2sparql.aksw.org/2026/program/
+- https://aksw.github.io/text2sparql.aksw.org/2026/participation/
+- https://aksw.github.io/text2sparql.aksw.org/2025/program/
+- https://ceur-ws.org/Vol-4094/
+- https://doi.org/10.15488/22504
+- https://portal.core.edu.au/conf-ranks/?search=TEXT2SPARQL&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- A third edition is not confirmed; the organizers only asked for feedback on a possible one
+- text2sparql.aksw.org did not open on 2027-01-01; the same site was read on its GitHub Pages address

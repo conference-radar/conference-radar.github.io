@@ -1,0 +1,46 @@
+id: dares
+name: DARES
+full_name: Workshop on AI-driven Data Engineering and Reusability for Earth and Space Sciences
+type: workshop
+tier: minor
+areas: [ai, data]
+region: europe
+language: english
+frequency: irregular
+organizer: University of Glasgow, NCSR Demokritos and National and Kapodistrian University of Athens; co-located with ECAI (2025)
+organizer_country: [europe]
+proceedings: CEUR-WS
+archival: true
+typical:
+  deadline_months: [7]
+  conference_months: [10]
+links:
+  website: https://dares25.github.io/
+notes:
+- Full-day workshop on AI methods for preparing, fusing, annotating and reusing large Earth observation and space datasets
+- Held with ECAI 2025 in Bologna; 11 of 14 submissions were accepted (8 regular, 3 short)
+- Full papers of 8 to 12 pages and short papers or extended abstracts of 2 to 6 pages, in the one-column CEURART style, single-blind review
+- Proceedings published as CEUR-WS Vol-4128
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: With ECAI 2025
+  start: 2025-10-25
+  end: 2025-10-25
+  location: Bologna, Italy
+  url: https://dares25.github.io/
+  deadlines:
+  - kind: submission
+    date: 2025-07-30
+    label: Papers (extended)
+  - kind: notification
+    date: 2025-08-22
+  - kind: camera_ready
+    date: 2025-09-12
+sources:
+- https://dares25.github.io/
+- https://ceur-ws.org/Vol-4128/
+- https://portal.core.edu.au/conf-ranks/?search=DARES&by=all&source=ICORE2026
+unverified:
+- No later edition was found as of 2027-01-01
+last_verified: 2027-01-01

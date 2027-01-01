@@ -1,0 +1,72 @@
+id: ncit-thailand
+name: nCIT
+full_name: National Conference on Information Technology
+name_local: การประชุมวิชาการระดับชาติทางด้านเทคโนโลยีสารสนเทศ
+type: conference
+tier: domestic
+areas: [general, ai, data, networking, security, software]
+region: southeast-asia
+frequency: annual
+organizer: Council of IT Deans of Thailand (CITT) with a rotating host university (2026 Faculty of Information Technology, Siam University)
+organizer_country: [thailand]
+proceedings: nCIT Proceedings (conference website)
+archival: false
+fee: "5,000 THB early bird, 7,000 THB regular for CITT members (2026)"
+typical:
+  deadline_months: [6, 8]
+  conference_months: [11]
+links:
+  website: https://ncit2026.siam.edu/
+notes:
+- Thai national IT conference, held together with the international InCIT conference on the same dates and at the same place
+- Not the same as NCCIT, the national conference held with IC2IT in May
+- Run by the Council of IT Deans of Thailand; the host university changes every year (2022 Panyapiwat Institute of Management, 2023 Mae Fah Luang, 2024 Rangsit, 2025 Prince of Songkla, 2026 Siam)
+- Papers of 4 to 6 A4 pages in double-column format, anonymous review with a plagiarism check, submission through the InCIT EasyChair site
+- Accepted papers may be recommended to national journals indexed in Scopus, which run their own review
+- Topics include AI and machine learning, data science, networking and security, software engineering
+- Hybrid format with on-site and online presentation
+- The 2026 site calls it the 10th edition, while the CITT history page counts the 2024 one as the 16th
+editions:
+- year: 2025
+  start: 2025-11-12
+  end: 2025-11-14
+  location: Phuket, Thailand (hybrid)
+  url: https://citt.or.th/conference-history/
+- year: 2026
+  start: 2026-11-12
+  end: 2026-11-14
+  location: Siam University, Bangkok, Thailand (hybrid)
+  url: https://ncit2026.siam.edu/
+  deadlines:
+  - kind: submission
+    date: 2026-06-08
+    label: Round 1 papers (the site shows 2026-06-15 struck through)
+  - kind: notification
+    date: 2026-07-15
+    label: Round 1 notification (extended from 2026-06-15)
+  - kind: submission
+    date: 2026-08-15
+    label: Round 2 papers
+  - kind: submission
+    date: 2026-08-23
+    label: Round 3 papers
+  - kind: notification
+    date: 2026-09-24
+    label: Final notification
+  - kind: camera_ready
+    date: 2026-10-10
+    label: Camera-ready (extended from 2026-10-06)
+  - kind: other
+    date: 2026-10-03
+    label: Early bird registration ends (extended from 2026-09-30)
+sources:
+- https://ncit2026.siam.edu/
+- https://ncit2026.siam.edu/submission.html
+- https://ncit2026.siam.edu/registration.html
+- https://ncit2026.siam.edu/proceedings.html
+- https://ncit2026.siam.edu/venue.html
+- https://citt.or.th/conference-history/
+last_verified: 2027-01-01
+unverified:
+- The 2026 proceedings page still says "coming soon", so the publication form is not confirmed
+- The 2027 host and dates are not announced

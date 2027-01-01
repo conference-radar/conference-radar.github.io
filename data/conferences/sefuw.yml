@@ -1,0 +1,64 @@
+id: sefuw
+name: SEFUW
+full_name: SpacE FPGA Users Workshop
+type: workshop
+tier: minor
+areas: [systems, general]
+region: europe
+language: english
+frequency: biennial
+organizer: European Space Agency (ESA)
+organizer_country: [europe]
+proceedings: ESA Indico (slides on the contribution pages)
+archival: false
+fee: Free in 2025; a fee applies in 2027, amount not published yet
+typical:
+  deadline_months: [2]
+  conference_months: [3, 4]
+links:
+  website: https://indico.esa.int/event/687/
+notes:
+- ESA workshop on FPGAs for space, for FPGA designers, vendors and research teams
+- Topics include radiation effects and fault tolerance, design and verification, AI on FPGAs, high-level synthesis, IP cores, in-orbit reconfiguration and flight experience
+- Selection is by abstract; slides of the talks are posted on ESA Indico and there are no formal proceedings
+- The 4th to 6th editions (2018, 2023, 2025) were held at ESTEC in Noordwijk; the 7th is in 2027
+- Three student grants give free entry to the 2027 workshop and gala dinner; the dinner otherwise costs 80 EUR on top of the fee
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 6th edition
+  start: 2025-03-25
+  end: 2025-03-27
+  location: ESA ESTEC, Noordwijk, Netherlands
+  url: https://indico.esa.int/event/531/
+  deadlines:
+  - kind: submission
+    date: 2025-02-03
+    label: Abstracts
+- year: 2027
+  label: 7th edition
+  start: 2027-04-20
+  end: 2027-04-22
+  location: ESA ESTEC, Noordwijk, Netherlands
+  url: https://indico.esa.int/event/687/
+  deadlines:
+  - kind: submission
+    date: 2027-02-12
+    time: "12:59"
+    tz: CET
+    label: Abstracts
+sources:
+- https://indico.esa.int/event/687/
+- https://indico.esa.int/event/687/abstracts/
+- https://indico.esa.int/event/687/page/1112-gala-dinner
+- https://indico.esa.int/event/531/
+- https://indico.esa.int/event/531/abstracts/
+- https://indico.esa.int/event/531/timetable/?view=standard
+- https://indico.esa.int/event/439/
+- https://indico.esa.int/event/232/
+- https://portal.core.edu.au/conf-ranks/?search=SEFUW&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2027 page does not print a venue; ESTEC follows from the dinner bus leaving from there and from earlier editions
+- Notification for 2027 is given only as late March
+- The 2025 submission system closed on 2025-03-11, later than the stated abstract deadline

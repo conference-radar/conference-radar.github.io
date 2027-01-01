@@ -1,0 +1,59 @@
+id: semnas-ristek
+name: SEMNAS RISTEK
+full_name: Seminar Nasional Riset dan Inovasi Teknologi (National Seminar on Research and Technology Innovation)
+type: conference
+tier: domestic
+areas: [general, ai, data, software]
+region: online
+language: mixed
+frequency: annual
+organizer: Information Systems Study Program, Universitas Indraprasta PGRI (UNINDRA), Jakarta
+organizer_country: [indonesia]
+proceedings: Prosiding SEMNAS RISTEK (online, open access with DOIs, ISSN 2527-5941)
+archival: true
+fee: 175000 IDR for papers in the first wave, 250000 IDR in the second wave, 50000 IDR without a paper (2027)
+typical:
+  deadline_months: [3, 5]
+  conference_months: [7]
+links:
+  website: https://semnasristek.unindra.ac.id/
+notes:
+- Indonesian national seminar on information technology, held every year since 2017
+- Covers AI, machine learning, data mining, decision support systems, software engineering, computer vision, IoT, networks and computer security
+- Papers are 6 pages in Indonesian, with double-blind peer review and a similarity limit of 30%
+- Held on Zoom in 2027, one day on a Saturday
+- 75 papers in 2026, 87 in 2025 and 62 in 2024
+- Earlier editions were held in January; the 2027 edition moved to July
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: 11th edition
+  start: 2027-07-24
+  end: 2027-07-24
+  location: Online (Zoom)
+  url: https://semnasristek.unindra.ac.id/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-03-11
+    label: Papers, first wave
+  - kind: camera_ready
+    date: 2027-04-15
+    label: First wave
+  - kind: submission
+    date: 2027-05-15
+    label: Papers, second wave
+  - kind: camera_ready
+    date: 2027-06-15
+    label: Second wave
+sources:
+- https://semnasristek.unindra.ac.id/
+- https://proceeding.unindra.ac.id/index.php/semnasristek/issue/archive
+- https://proceeding.unindra.ac.id/index.php/semnasristek/issue/view/91
+- https://proceeding.unindra.ac.id/index.php/semnasristek/about/editorialPolicies
+- https://portal.core.edu.au/conf-ranks/?search=RISTEK&by=all&source=ICORE2026
+unverified:
+- Whether editions before 2027 were held online was not found; the region follows the 2027 edition
+- The exact day of the 2026 edition was not found; the proceedings site only says January 2026
+- The 2027 proposal PDF gives 2027-02-15 as the end of the first wave; the website timeline says 2027-03-11, which is used here
+last_verified: 2027-01-01
