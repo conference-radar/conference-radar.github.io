@@ -14,13 +14,13 @@ archival: true
 indexing: [Scopus]
 fee: "1,300,000 COP early / 1,400,000 COP regular (2026, author, IEEE member)"
 typical:
-  deadline_months: [6]
-  conference_months: [9]
+  deadline_months: [5, 6]
+  conference_months: [8, 9]
 links:
-  website: https://2026.ieee-colcom.org/
+  website: https://2027.ieee-colcom.org/
 notes:
 - Organized by the IEEE Communications Society; described by its site as the main annual communications and computing conference in Colombia
-- 19th edition in 2026, held at Universidad Industrial de Santander in Bucaramanga
+- 19th edition in 2026, held at Universidad Industrial de Santander in Bucaramanga; the 20th is in Medellin in 2027, organized with the IEEE Computer Society Colombia Chapter
 - Tracks on wireless communications and networking, smart environments and IoT, cybersecurity, applied electromagnetics, and AI/ML for networking
 - Papers up to 6 pages in IEEE format, in English or Spanish (abstract must be in English), submitted via Microsoft CMT
 - Accepted and presented papers are eligible for IEEE Xplore and Scopus; no-show papers are excluded
@@ -44,7 +44,19 @@ editions:
   - kind: other
     date: 2026-08-10
     label: Poster notification
+- year: 2027
+  start: 2027-08-25
+  end: 2027-08-27
+  location: Medellin, Colombia
+  url: https://2027.ieee-colcom.org/
+  deadlines:
+  - kind: submission
+    date: 2027-05-20
+  - kind: notification
+    date: 2027-06-25
 sources:
+- https://2027.ieee-colcom.org/
+- https://2027.ieee-colcom.org/call-for-papers/
 - https://2026.ieee-colcom.org/
 - https://2026.ieee-colcom.org/call-for-papers/
 - https://2026.ieee-colcom.org/call-for-posters/
@@ -54,7 +66,6 @@ sources:
 - https://2026.ieee-colcom.org/wp-content/uploads/sites/50/2026/03/Colcom-2026-4_compressed.pdf
 - https://portal.core.edu.au/conf-ranks/?search=COLCOM&by=all&source=ICORE2026
 unverified:
-- Past edition locations (2025 and earlier sites did not resolve, also in a browser on 2026-12-23); region assumed from the conference being Colombian
-- COLCOM 2027 dates and location
+- Past edition locations (2025 and earlier sites did not resolve, also in a browser on 2027-01-01); region assumed from the conference being Colombian
 - Acceptance rate
-last_verified: 2026-10-31
+last_verified: 2027-01-01
