@@ -12,13 +12,16 @@ organizer_country: [usa]
 proceedings: IEEE Xplore (IPDPS Workshops)
 archival: true
 typical:
+  deadline_months: [1, 2]
   conference_months: [5, 6]
 links:
-  website: https://tcpp.cs.gsu.edu/curriculum/?q=edupar26
+  website: https://cdercenter.org/edupar-2027/
 notes:
 - Workshop on parallel and distributed computing education and curricula, run by the NSF/IEEE TCPP Curriculum Initiative
 - Co-located with IEEE IPDPS every year (New Orleans 2026, Bellevue near Seattle 2027)
 - IPDPS workshop proceedings are distributed at the conference and then submitted to IEEE Xplore
+- Full papers of 6 to 8 pages and short papers of 3 to 4 pages in IEEE format, plus 2-page poster and Peachy Parallel Assignment abstracts; double-anonymous review
+- 2027 is the 17th edition
 - Sister workshop EduHPC is held with SC
 - Not listed in the CORE ICORE2026 portal
 editions:
@@ -26,18 +29,38 @@ editions:
   start: 2026-05-26
   end: 2026-05-26
   location: New Orleans, USA (with IPDPS 2026)
-  url: https://tcpp.cs.gsu.edu/curriculum/?q=edupar26
+  url: https://cdercenter.org/edupar-2026/
+  deadlines:
+  - kind: submission
+    date: 2026-02-01
+    label: Papers, posters and Peachy assignments (extended)
+  - kind: notification
+    date: 2026-02-25
+  - kind: camera_ready
+    date: 2026-03-06
 - year: 2027
   start: 2027-06-01
   end: 2027-06-01
   location: Hyatt Regency Bellevue, Seattle area, USA (with IPDPS 2027)
-  url: https://www.ipdps.org/ipdps2027/2027-workshops.html
+  url: https://cdercenter.org/edupar-2027/
+  status: tentative
+  deadlines:
+  - kind: submission
+    date: 2027-01-17
+    label: Papers, posters and Peachy assignments
+  - kind: notification
+    date: 2027-02-21
+  - kind: camera_ready
+    date: 2027-03-06
+    label: Papers (posters and Peachy assignments due 2027-02-28)
 sources:
+- https://cdercenter.org/edupar-2027/
+- https://cdercenter.org/edupar-2026/
 - https://www.ipdps.org/ipdps2026/2026-workshops.html
 - https://www.ipdps.org/ipdps2027/2027-workshops.html
-- https://tcpp.cs.gsu.edu/curriculum/?q=edupar26
 - https://portal.core.edu.au/conf-ranks/?search=EduPar&by=all&source=ICORE2026
-last_verified: 2026-11-14
+last_verified: 2027-01-01
 unverified:
-- The EduPar website (tcpp.cs.gsu.edu) could not be reached on 2026-11-14 and also failed in a browser on 2026-12-23 (expired certificate), so paper deadlines, page limits and edition numbers are not recorded
-- Workshop dates are from the IPDPS workshops pages (EduPar listed among the Tuesday 26 May 2026 and Tuesday 1 June 2027 workshops)
+- The 2027 call for papers labels its dates as tentative; the workshop day (Tuesday 1 June 2027) is also on the IPDPS workshops page
+- The IPDPS 2027 workshops page lists the EduPar due date as January 17, 2026, which looks like a typo; the EduPar site says January 17, 2027
+- Deadline time zone not stated

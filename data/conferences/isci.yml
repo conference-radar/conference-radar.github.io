@@ -18,7 +18,8 @@ notes:
 - Listed as a conference on the IEEE Malaysia Section events calendar; held in Kuala Lumpur, Malaysia
 - Topics are AI and machine learning, computer applications and informatics, networks and communications, industrial
   electronics and IoT
-- Double-blind review; accepted and presented papers are intended for IEEE Xplore
+- Double-blind review; accepted and presented papers are intended for IEEE Xplore (the 2012, 2013, 2023 and 2026 proceedings were published by IEEE)
+- The 2026 edition is the 8th; earlier host cities include Penang 2012, Langkawi 2013 and Shah Alam 2023
 - 2026 edition held at the Concorde Hotel, Kuala Lumpur, tied in with Visit Malaysia Year 2026
 - Submission deadline extended to late April for an August symposium
 - Not ranked by CORE (ICORE2026) or CCF
@@ -39,14 +40,15 @@ editions:
     label: Author registration
 sources:
 - https://ieeemy.org/malaysiasection/event/ieee-symposium-on-computers-informatics-isci-2026/
+- https://api.crossref.org/works?query.container-title=IEEE+Symposium+on+Computers+Informatics+ISCI&filter=from-pub-date:2011-01,member:263&rows=8&select=DOI,container-title,event
+- https://api.crossref.org/works?query.container-title=IEEE+Symposium+on+Computers+Informatics+ISCI&filter=from-pub-date:2024-01,member:263&rows=3&select=DOI,container-title,event
 - https://portal.core.edu.au/conf-ranks/?search=ISCI&by=all&source=ICORE2026
 unverified:
-- The official site www.isci.asia did not resolve, also in a browser on 2026-12-23 (isci.asia redirects to a conference management system behind a
+- The official site www.isci.asia did not resolve, also in a browser on 2026-12-23 and 2027-01-01 (isci.asia redirects to a conference management system behind a
   captcha), so details come only from the IEEE Malaysia Section event page
 - Organizer and organizing country not stated on the event page (the paper submission system is hosted on a
   personal domain, ihsanyassin.com)
 - The IEEE Malaysia Section calendar lists the 7th ISCI 2025 in Bukit Bintang, Kuala Lumpur, but its listing date
   (August 19, 2025) conflicts with the text (August 9, 2025), so the 2025 edition is not recorded
-- Host cities of editions before 2025
-- Whether past ISCI proceedings actually appeared in IEEE Xplore
-last_verified: 2026-10-11
+- Past proceedings and host cities are from IEEE Crossref metadata; editions other than 2012, 2013, 2023 and 2026 were not found there
+last_verified: 2027-01-01

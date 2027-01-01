@@ -14,6 +14,7 @@ indexing: [Scopus, DBLP]
 rank:
   core: Unranked
 acceptance_rate: About 21% (2025, 22/103)
+fee: 450 USD regular, 250 USD student (2026, international); INR 16,000 regular, INR 5,000 student (2026, Indian)
 typical:
   deadline_months: [5, 6, 7, 9, 10]
   conference_months: [12]
@@ -27,6 +28,7 @@ notes:
   or ML are discouraged
 - Proceedings in Springer LNCS; recent editions ran a poster session for work in progress where the first author
   must be a student
+- Co-located with INDOCRYPT in 2026 for the first time
 - Not ranked by CORE and not on the CCF list
 editions:
 - year: 2025
@@ -56,7 +58,7 @@ editions:
 - year: 2026
   start: 2026-12-16
   end: 2026-12-19
-  location: Bengaluru, India
+  location: Bengaluru, India (The Chancery Pavilion)
   url: https://space2026.isec.tugraz.at/
   deadlines:
   - kind: abstract
@@ -80,21 +82,28 @@ editions:
     tz: AoE
     label: Cycle 2 (extended, firm)
   - kind: notification
-    date: 2026-11-09
+    date: 2026-11-20
     tz: AoE
-    label: Cycle 2
+    label: Cycle 2 (moved from 2026-10-19)
+  - kind: other
+    date: 2026-11-27
+    tz: AoE
+    label: Poster submission
 sources:
 - https://space2026.isec.tugraz.at/
 - https://space2026.isec.tugraz.at/call-for-papers/
+- https://space2026.isec.tugraz.at/call-for-posters/
+- https://space2026.cdacb.in/
 - http://web.archive.org/web/20250916015528/https://event.iitg.ac.in/space2025/
 - https://link.springer.com/book/10.1007/978-3-032-16342-4
 - https://link.springer.com/conference/space
 - https://www.iacr.org/events/
 - https://portal.core.edu.au/conf-ranks/?search=SPACE&by=all&source=ICORE2026
 unverified:
-- Registration fee, call for posters and fellowship details for SPACE 2026 not yet published (pages say coming soon)
+- Fellowship details for SPACE 2026 not published (the page still says coming soon on 2027-01-01)
+- SPACE 2027 not announced on the 2026 site as of 2027-01-01
 - Official SPACE 2025 site returns HTTP 403; its dates were read from a Wayback Machine snapshot of 2025-09-16;
-  it also failed in a browser on 2026-12-23 (403)
+  it also failed in a browser on 2026-12-23 and 2027-01-01 (403)
 - Claim that selected SPACE 2025 papers were invited to the Springer journal Cryptography and Communications could
   not be found on the archived 2025 site or the Springer book page
-last_verified: 2026-09-29
+last_verified: 2027-01-01

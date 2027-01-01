@@ -21,7 +21,7 @@ notes:
 - Run by an International Steering Committee of European EMC researchers; held in a different European city each year (Krakow 2023, Bruges 2024, Paris 2025, Prague 2026)
 - Full 4 to 6 page IEEE-format papers are peer-reviewed; final papers are submitted to IEEE Xplore
 - Workshops, tutorials and an industry exhibition alongside the technical program; best symposium paper and best student paper awards
-- 2027 edition is a joint symposium with the IEEE International Symposium on EMC, Signal and Power Integrity in Glasgow
+- 2027 edition in Glasgow is a joint symposium of EMC Europe and the IEEE EMC Society; the society's own annual EMC+SIPI symposium is a separate event (Portland, July 2027)
 - Not listed in ICORE2026 or the CCF list
 editions:
 - year: 2026
@@ -46,15 +46,31 @@ editions:
 - year: 2027
   start: 2027-08-23
   end: 2027-08-27
-  location: Glasgow, United Kingdom (SECC), joint with IEEE EMC+SIPI
-  url: https://emc2027.org/
+  location: Glasgow, United Kingdom (Scottish Event Campus)
+  url: https://www.emceurope2027.org/
+  deadlines:
+  - kind: other
+    date: 2027-01-25
+    label: Special session proposals
+  - kind: submission
+    date: 2027-02-22
+  - kind: other
+    date: 2027-03-22
+    label: Workshop and tutorial proposals
+  - kind: notification
+    date: 2027-04-26
+  - kind: camera_ready
+    date: 2027-05-31
 sources:
+- https://www.emceurope2027.org/
+- https://www.emceurope2027.org/timelines/
+- https://www.emceurope2027.org/call-for-papers/
+- https://www.emcs.org/event/2027-joint-emc-europe-international-symposium-on-electromagnetic-compatibility-signal-power-integrity/
+- https://2027.emcsipi.org/
 - https://emceurope.pwr.edu.pl/
 - https://emceurope.pwr.edu.pl/previous_events.php
 - https://emceurope.pwr.edu.pl/steering_committee.php
 - https://www.emceurope2026.org/
 - https://www.emceurope2026.org/Submission/
 - https://portal.core.edu.au/conf-ranks/?search=EMC&by=all&source=ICORE2026
-unverified:
-- emc2027.org could not be reached, also in a browser on 2026-12-23 (host name not found); 2027 deadlines unknown
-last_verified: 2026-10-17
+last_verified: 2027-01-01

@@ -33,19 +33,25 @@ editions:
   deadlines:
   - kind: submission
     date: 2026-07-24
+    time: "23:59"
+    tz: AoE
     label: Extended from 2026-06-29
   - kind: notification
     date: 2026-08-19
   - kind: camera_ready
-    date: 2026-08-26
+    date: 2026-08-31
+    time: "23:59"
+    tz: AoE
 sources:
+- https://sag.art.uniroma2.it/NL4AI/important-dates-6/
+- https://sag.art.uniroma2.it/NL4AI/call-for-papers-2026/
+- https://sag.art.uniroma2.it/NL4AI/workshop-program-2026/
 - https://easychair.org/cfp/nl4ai2026
 - https://aixia2026.unipg.it/workshops.html
 - https://ceur-ws.org/Vol-4315/
 - https://ceur-ws.org/
 - https://portal.core.edu.au/conf-ranks/?search=NL4AI&by=all&source=ICORE2026
 unverified:
-- Official site sag.art.uniroma2.it/NL4AI/ returned 503 when checked and also failed in a browser on 2026-12-23 (404); deadlines taken from the organizers' call for papers on EasyChair
-- Next edition (2027) not announced yet
+- Next edition (2027) not announced on the official site as of 2027-01-01
 - dblp page not checked
-last_verified: 2026-11-07
+last_verified: 2027-01-01

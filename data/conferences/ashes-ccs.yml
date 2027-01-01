@@ -7,10 +7,12 @@ areas: [security]
 region: worldwide
 language: english
 frequency: annual
+paused: Not among the ACM CCS 2025 or CCS 2026 workshops (CCS 2026 list checked 2027-01-01)
 organizer: ACM SIGSAC (co-located with ACM CCS)
 proceedings: ACM DL
 archival: true
 indexing: [ACM DL]
+acceptance_rate: 30% (2017, 6/20)
 typical:
   conference_months: [10, 11]
 links:
@@ -20,6 +22,7 @@ notes:
 - Not the same venue as AsHES (accelerators and hybrid systems, with IEEE IPDPS)
 - Location follows CCS (2022 Los Angeles, 2023 Copenhagen, 2024 Salt Lake City; virtual in 2020 and 2021)
 - Proceedings in the ACM Digital Library as a separate volume each year (2024 volume doi 10.1145/3689939)
+- 2024 general chairs were Chip Hong Chang (Nanyang Technological University) and Ulrich Rührmair (Technical University of Berlin)
 - Not held with CCS 2025 or CCS 2026; not listed on the CORE portal (ICORE2026) or the CCF list
 editions:
 - year: 2024
@@ -32,13 +35,13 @@ sources:
 - https://www.sigsac.org/ccs/CCS2025/events/
 - https://www.sigsac.org/ccs/CCS2026/workshops/workshops.html
 - https://doi.org/10.1145/3689939
+- https://dl.acm.org/doi/proceedings/10.1145/3689939
 - https://doi.org/10.1145/3605769
 - https://doi.org/10.1145/3560834
 - https://portal.core.edu.au/conf-ranks/?search=ASHES&by=all&source=ICORE2026
 unverified:
-- The official site ashesworkshop.org was unreachable (503 / TLS error) on 2026-10-31 and also failed in a browser on 2026-12-23 (SSL error), so 2024 deadlines, organizers
+- The official site ashesworkshop.org was unreachable (503 / TLS error) on 2026-10-31 and also failed in a browser on 2026-12-23 and 2027-01-01 (SSL error), so 2024 deadlines
   and organizer country could not be checked; the workshop date comes from the CCS 2024 workshops page
 - No 2025 or 2026 edition found (not among the CCS 2025 or CCS 2026 workshops)
-- Proceedings DOIs and past locations taken from the Crossref records of the ACM volumes (dl.acm.org blocks
-  automated access)
-last_verified: 2026-10-31
+- Proceedings DOIs and locations of the editions before 2024 taken from the Crossref records of the ACM volumes
+last_verified: 2027-01-01

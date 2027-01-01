@@ -7,7 +7,7 @@ areas: [software]
 region: europe
 language: english
 frequency: annual
-organizer: ETAPS Steering Committee
+organizer: ETAPS e.V. (non-profit association registered in Germany) and the ETAPS Steering Committee
 organizer_country: [europe]
 proceedings: Springer LNCS (ARCoSS subline)
 archival: true
@@ -61,9 +61,17 @@ editions:
     date: 2027-01-25
     tz: AoE
     label: All conferences
+- year: 2028
+  start: 2028-04-02
+  end: 2028-04-07
+  location: Karlsruhe, Germany
+  url: https://etaps.org/2028/
 sources:
+- https://etaps.org/2028/
 - https://etaps.org/2027/
 - https://etaps.org/2027/cfp/
+- https://etaps.org/about/etaps-conferences/
+- https://etaps.community/
 - https://etaps.org/2027/conferences/tacas/
 - https://etaps.org/past-editions/
 - https://etaps.org/about/proceedings
@@ -76,5 +84,5 @@ sources:
 unverified:
 - ETAPS as a whole is not listed in CORE ICORE2026, so rank.core is left out (member conference ranks are in the notes)
 - CCF rank checked via the ccfddl mirror of the CCF 2026 list, not on ccf.org.cn directly
-- Legal organizer (ETAPS association) details could not be read; the about page returned 403, also in a browser on 2026-12-23
-last_verified: 2026-10-11
+- ETAPS 2028 deadlines not announced as of 2027-01-01
+last_verified: 2027-01-01

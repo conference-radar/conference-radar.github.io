@@ -18,11 +18,15 @@ links:
   website: https://attend.ieee.org/isgt-asia-2026/
 notes:
 - Asia-Pacific edition of the IEEE PES ISGT smart grid conference series, sibling of ISGT Europe
-- Rotates around Asia and Oceania (2021 Brisbane, 2022 Singapore, 2023 Auckland, 2024 Bengaluru, 2026 Wuhan, 2027 Bangkok)
+- Rotates around Asia and Oceania (2021 Brisbane, 2022 Singapore, 2023 Auckland, 2024 Bengaluru, 2025 Guangzhou, 2026 Wuhan, 2027 Bangkok)
 - Power and energy focus; topics include AI-driven grid operation, digital twins, energy trading and smart grid cybersecurity and privacy
 - Papers are handled via EasyChair; proceedings published by IEEE (IEEE Xplore, print on demand via Curran)
 - Not listed in the CORE ICORE2026 portal
 editions:
+- year: 2025
+  start: 2025-11-07
+  end: 2025-11-09
+  location: Guangzhou, China
 - year: 2026
   start: 2026-10-30
   end: 2026-11-01
@@ -51,8 +55,9 @@ sources:
 - https://www.proceedings.com/67090.html
 - https://www.proceedings.com/72407.html
 - https://www.proceedings.com/78860.html
+- https://api.crossref.org/works/10.1109/isgtasia63446.2025.11431443
 - https://portal.core.edu.au/conf-ranks/?search=ISGT&by=all&source=ICORE2026
 unverified:
-- ISGT Asia 2025 host and dates not confirmed (ieee-isgt-asia.org also failed in a browser on 2026-12-23, expired certificate)
+- ISGT Asia 2025 dates and location are from IEEE Crossref metadata of the proceedings; ieee-isgt-asia.org failed in a browser on 2026-12-23 and 2027-01-01 (expired certificate), so the 2025 deadlines are not recorded
 - rank.ccf left out (power and energy venue, not expected in the CCF CS list)
-last_verified: 2026-12-23
+last_verified: 2027-01-01

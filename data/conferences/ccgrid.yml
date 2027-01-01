@@ -34,7 +34,15 @@ editions:
   start: 2026-05-18
   end: 2026-05-21
   location: Sydney, Australia
-  url: https://ccgrid2026.cdms.westernsydney.edu.au/
+  url: https://www.westernsydney.edu.au/ccgrid2026
+  deadlines:
+  - kind: submission
+    date: 2025-12-21
+    label: Abstract and paper
+  - kind: notification
+    date: 2026-02-10
+  - kind: camera_ready
+    date: 2026-03-15
 - year: 2027
   start: 2027-05-24
   end: 2027-05-27
@@ -59,8 +67,10 @@ sources:
 - https://clouds.cis.unimelb.edu.au/~rbuyya/ccgrid/
 - https://portal.core.edu.au/conf-ranks/?search=CCGrid&by=all&source=ICORE2026
 - https://github.com/ccfddl/ccf-deadlines (CCF 2026 list PDF)
+- https://www.westernsydney.edu.au/ccgrid2026
+- https://www.westernsydney.edu.au/ccgrid2026/submissions/papers
+- https://www.ccf.org.cn/Academic_Evaluation/ARCH_DCP_SS/
 unverified:
-- CCGrid 2026 deadlines not recorded; the 2026 site could not be opened (access denied; in a browser on 2026-12-23 it only redirects to the university home page), dates taken from the steering committee history page
 - CORE lists the venue under its old name (Cluster, Cloud and Grid Computing)
-- CCF rank checked in the CCF 2026 list PDF mirrored by ccfddl (ccf.org.cn blocks automated access)
-last_verified: 2026-12-04
+- CCF rank checked in the CCF 2026 list PDF mirrored by ccfddl; the category page on ccf.org.cn also shows C (read in a browser on 2027-01-01) but does not name its edition
+last_verified: 2027-01-01

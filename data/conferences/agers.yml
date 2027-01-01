@@ -11,6 +11,7 @@ organizer: IEEE Indonesia AES/GRSS Joint Chapter
 organizer_country: [indonesia]
 proceedings: IEEE Xplore
 archival: true
+fee: 130 USD on-site or 150 USD online (2026, general participant), 75 to 80 USD student participant
 typical:
   deadline_months: [11]
   conference_months: [12]
@@ -20,8 +21,8 @@ notes:
 - Run by the IEEE Indonesia Joint Aerospace and Electronic Systems / Geoscience and Remote Sensing Society Chapter,
   co-sponsored by the IEEE Indonesia Section and the Indonesian Society for Remote Sensing (MAPIN)
 - Sister conference of IEEE ICARES, run by the same chapter
-- Proceedings in IEEE Xplore every year since 2018 (no 2020 edition found)
-- Held in Indonesia (Jakarta 2018, 2019, 2021; Surabaya 2022, 2023; Manado 2024; Purwokerto 2025)
+- Proceedings in IEEE Xplore every year since 2018
+- Held in Indonesia (Jakarta 2018 to 2021; Surabaya 2022, 2023; Manado 2024; Purwokerto 2025; Jakarta 2026)
 - Topics cover remote sensing, geoscience, radar and electromagnetic scattering, sensors and platforms,
   electronics and AI for geoscience
 - 2026 edition is hybrid; not listed in the ICORE2026 CORE portal
@@ -33,14 +34,22 @@ editions:
   url: https://doi.org/10.1109/agers67633.2025.11446349
 - year: 2026
   start: 2026-12-17
-  location: Hotel Le Meridien (city not stated), hybrid
-  url: https://r10.ieee.org/indonesia-grsaes/
+  end: 2026-12-18
+  location: Jakarta, Indonesia (Hotel Le Meridien), hybrid
+  url: https://r10.ieee.org/indonesia-grsaes/agers-2026/
   deadlines:
   - kind: submission
+    date: 2026-11-01
+    label: Full papers (extended from 2026-10-01)
+  - kind: notification
     date: 2026-11-10
+  - kind: camera_ready
+    date: 2026-12-05
 sources:
 - https://cmanis.ieee.id/showsallconference
 - https://r10.ieee.org/indonesia-grsaes/
+- https://r10.ieee.org/indonesia-grsaes/agers-2026/
+- https://r10.ieee.org/indonesia-grsaes/registration-agers/
 - https://api.crossref.org/works/10.1109/agers67633.2025.11446349
 - https://api.crossref.org/works/10.1109/agers65212.2024.10932898
 - https://api.crossref.org/works/10.1109/agers61027.2023.10490588
@@ -48,7 +57,6 @@ sources:
 - https://api.crossref.org/works/10.1109/agers53903.2021.9617251
 - https://portal.core.edu.au/conf-ranks/?search=AGERS&by=all&source=ICORE2026
 unverified:
-- 2026 end date, host city, notification and camera-ready dates (the chapter site blocked automated access and also failed in a browser on 2026-12-23 with a bot check; start
-  date, venue hotel and submission deadline are from the IEEE Indonesia Section conference list)
-- Acceptance rate and fees not checked
-last_verified: 2026-11-14
+- 2027 edition not announced on the chapter site as of 2027-01-01
+- Acceptance rate not checked
+last_verified: 2027-01-01
