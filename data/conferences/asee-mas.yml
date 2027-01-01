@@ -18,10 +18,11 @@ typical:
   deadline_months: [2, 9]
   conference_months: [3, 4, 10, 11]
 links:
-  website: https://middleatlantic.asee.org/conferences
+  website: https://sites.asee.org/middleatlantic/
 notes:
 - Regional conference of the American Society for Engineering Education for the Middle Atlantic states of the USA
 - Held twice a year, in spring and in fall, each time at a different university
+- Every four years (2023, 2027) the joint ASEE Zone 1 Conference of the Northeast, St. Lawrence and Middle Atlantic sections replaces the section conferences
 - The topic is teaching and learning in engineering, not technical EECS results
 - An abstract is reviewed first, then a draft paper with three reviews, then the final paper (fall 2024)
 - Only papers that pass the whole review process are presented and put in the proceedings (fall 2024)
@@ -76,13 +77,32 @@ editions:
     date: 2024-10-17
     time: "23:59"
     tz: EST
+- year: 2025
+  label: Fall 2025
+  start: 2025-11-07
+  end: 2025-11-08
+  location: Stony Brook University, Stony Brook, New York, USA
+  url: https://peer.asee.org/collections/2025-fall-asee-middle-atlantic-section-conference
 - year: 2026
   label: Spring 2026
   start: 2026-03-27
   end: 2026-03-28
   location: University of Delaware, Newark, Delaware, USA
   url: https://engr.udel.edu/news/2026/04/engineering-education-from-classroom-to-community/
+- year: 2027
+  label: Held as the joint ASEE Zone 1 Conference
+  start: 2027-04-23
+  end: 2027-04-25
+  location: Northeastern University, Boston, Massachusetts, USA
+  url: https://2027zone1.sites.northeastern.edu/
+  deadlines:
+  - kind: abstract
+    date: 2027-01-10
 sources:
+- https://sites.asee.org/middleatlantic/
+- https://sites.asee.org/middleatlantic/conferences/
+- https://2027zone1.sites.northeastern.edu/
+- https://peer.asee.org/collections/2025-fall-asee-middle-atlantic-section-conference
 - https://www.farmingdale.edu/engineering/asee-conference/
 - https://engr.udel.edu/news/2026/04/engineering-education-from-classroom-to-community/
 - https://bme.udel.edu/2025/09/18/engineering-education-excellence/
@@ -95,8 +115,8 @@ sources:
 - https://sites.google.com/view/asee-ma-f18/
 - https://portal.core.edu.au/conf-ranks/?search=ASEE&by=all&source=ICORE2026
 unverified:
-- No fall 2026 or 2027 edition found as of 2027-01-01
-- The section site https://middleatlantic.asee.org/ could not be opened (HTTP 403, bot check) on 2027-01-01, so the spring 2026 deadlines are missing
-- The fall 2025 edition was at Stony Brook University; the page that was opened gives no exact dates
+- No fall 2026 edition on the section's conference page as of 2027-01-02
+- The section site does not give the fall 2025 and spring 2026 deadlines
+- The full paper deadline of the 2027 Zone 1 Conference is not on its web pages
 - Deadline time not stated for spring 2024; the fall 2024 time comes from the authors kit
-last_verified: 2027-01-01
+last_verified: 2027-01-02

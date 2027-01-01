@@ -13,11 +13,12 @@ proceedings: ASEE PEER repository
 archival: true
 rank:
   core: Unranked
+fee: 300 USD faculty, 75 USD student (2027)
 typical:
-  deadline_months: [11]
+  deadline_months: [11, 12]
   conference_months: [3]
 links:
-  website: https://gsw.asee.org/
+  website: https://sites.asee.org/gsw/
 notes:
 - Regional conference of the American Society for Engineering Education
 - The topic is teaching and learning in engineering; graduate and undergraduate students may also present technical research (2022 call)
@@ -30,17 +31,37 @@ editions:
   start: 2024-03-10
   end: 2024-03-12
   location: West Texas A&M University, Canyon, Texas, USA
+  deadlines:
+  - kind: abstract
+    date: 2023-12-12
+- year: 2025
+  start: 2025-03-09
+  end: 2025-03-11
+  location: University of Texas at Arlington, Arlington, Texas, USA
+  url: https://uta.engineering/asee-2025/
+  deadlines:
+  - kind: abstract
+    date: 2024-11-18
 - year: 2026
   start: 2026-03-08
   end: 2026-03-10
   location: Texas A&M University, College Station, Texas, USA
+  url: https://peer.asee.org/collections/asee-gulf-southwest-gsw-regional-conference
+- year: 2027
+  start: 2027-03-07
+  end: 2027-03-09
+  location: University of Texas at Austin, Austin, Texas, USA
+  url: https://bme.utexas.edu/event/asee-gsw-2027/
 sources:
+- https://sites.asee.org/gsw/conferences/
+- https://bme.utexas.edu/event/asee-gsw-2027/
+- https://uta.engineering/asee-2025/
+- https://peer.asee.org/collections/asee-gulf-southwest-gsw-regional-conference
 - https://engineering.unm.edu/news/2026/03/khraishi-wins-award-for-paper-at-asee-conference.html
 - https://www.wtamu.edu/_files/docs/ASEE%20GSW%20WTAMU%20ProgramRevised.pdf
 - https://www.pvamu.edu/engineering/2022-asee-gsw-conference/
 - https://portal.core.edu.au/conf-ranks/?search=ASEE&by=all&source=ICORE2026
 unverified:
-- No 2027 dates found as of 2027-01-01
-- The section site https://gsw.asee.org/ could not be opened (HTTP 403, bot check) on 2027-01-01, so the 2026 deadlines are missing
-- The usual deadline month comes from the 2022 call only (abstracts due 2021-11-15)
-last_verified: 2027-01-01
+- The date of the 2027 abstract deadline; the host page only says that submissions are closed (checked 2027-01-02) and the call itself is behind the ASEE login
+- The section site does not list the 2026 edition, so the 2026 deadlines are missing
+last_verified: 2027-01-02
