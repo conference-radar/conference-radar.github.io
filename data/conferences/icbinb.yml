@@ -13,13 +13,14 @@ organizer_country: [international]
 proceedings: PMLR (NeurIPS 2020 v137, NeurIPS 2021 v163, NeurIPS 2023 v239, ICLR 2025 v296)
 archival: true
 typical:
-  deadline_months: [1, 2]
-  conference_months: [4]
+  deadline_months: [1, 2, 9]
+  conference_months: [4, 12]
 links:
   website: https://icbinb.cc/
 notes:
 - Workshop on negative results, failure modes and surprising shortcomings of machine learning methods; yearly theme
 - Held with NeurIPS 2020 to 2023, then ICLR 2025 (Singapore) and ICLR 2026 (Rio de Janeiro)
+- A biology branch, ICBINB-BIO (Failure Modes of AI in Biology), was held at NeurIPS 2026 in Sydney; non-archival, full papers up to 8 pages and tiny papers up to 4 pages
 - ICLR 2025 edition published 14 papers in PMLR volume 296; earlier PMLR volumes 137 (2020), 163 (2021) and 239 (2023)
 - A non-archival option is always offered
 - Full papers up to 4 pages and tiny papers up to 2 pages (2026); double-blind review on OpenReview
@@ -57,8 +58,32 @@ editions:
     date: 2026-03-08
     time: "23:59"
     tz: AoE
+- year: 2026
+  label: "ICBINB-BIO: Failure Modes of AI in Biology (NeurIPS 2026)"
+  start: 2026-12-11
+  end: 2026-12-11
+  location: Sydney, Australia (co-located with NeurIPS 2026)
+  url: https://icbinb-bio.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-09-02
+    time: "23:59"
+    tz: AoE
+    label: Papers (extended from 2026-08-29)
+  - kind: notification
+    date: 2026-09-29
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-11-11
+    time: "23:59"
+    tz: AoE
+    label: Camera-ready and poster (extended from 2026-10-20)
 sources:
 - https://icbinb.cc/
+- https://icbinb-bio.github.io/
+- https://icbinb-bio.github.io/submit/
+- https://neurips.cc/virtual/2026/workshop/137508
 - https://sites.google.com/view/icbinb-2026/home
 - https://sites.google.com/view/icbinb-2026/submit
 - https://sites.google.com/view/icbinb-2025/home

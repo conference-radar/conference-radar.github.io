@@ -17,12 +17,13 @@ typical:
   deadline_months: [2, 4]
   conference_months: [9]
 links:
-  website: https://sites.google.com/view/iciap25
+  website: https://iciap2027.unimore.it/
   dblp: https://dblp.org/db/conf/iciap/index.html
 notes:
 - Organized every two years by CVPL, the Italian member society of the International Association for Pattern Recognition (IAPR)
 - Proceedings in Springer LNCS (the 2025 home page links two main conference volumes and two workshop volumes)
 - ICIAP 2025 (23rd edition) was hosted by Sapienza University of Rome
+- ICIAP 2027 (24th edition) is hosted by AImageLab, University of Modena and Reggio Emilia; papers rejected in the first round may be resubmitted to the second
 - Two submission rounds; double-blind review by two area chairs and at least three reviewers; 12 pages including references
 - Workshops and tutorials on the first two days, main conference on the last three
 - CORE ICORE2026 rank is National (Italy)
@@ -48,7 +49,66 @@ editions:
     label: Second round
   - kind: camera_ready
     date: 2025-07-10
+- year: 2027
+  label: 24th edition
+  start: 2027-09-13
+  end: 2027-09-17
+  location: Modena, Italy
+  url: https://iciap2027.unimore.it/
+  deadlines:
+  - kind: submission
+    date: 2027-02-11
+    time: "23:59"
+    tz: AoE
+    label: First round
+  - kind: other
+    date: 2027-02-18
+    time: "23:59"
+    tz: AoE
+    label: Workshop and tutorial proposals
+  - kind: other
+    date: 2027-03-26
+    label: Workshop and tutorial proposal notification
+  - kind: notification
+    date: 2027-03-31
+    label: First round
+  - kind: camera_ready
+    date: 2027-04-15
+    time: "23:59"
+    tz: AoE
+    label: First round (also author registration)
+  - kind: submission
+    date: 2027-04-15
+    time: "23:59"
+    tz: AoE
+    label: Second round
+  - kind: notification
+    date: 2027-06-02
+    label: Second round
+  - kind: other
+    date: 2027-06-16
+    time: "23:59"
+    tz: AoE
+    label: Second round author registration
+  - kind: camera_ready
+    date: 2027-06-30
+    time: "23:59"
+    tz: AoE
+    label: Second round
+  - kind: other
+    date: 2027-06-30
+    time: "23:59"
+    tz: AoE
+    label: Workshop author registration
+  - kind: camera_ready
+    date: 2027-07-10
+    time: "23:59"
+    tz: AoE
+    label: Workshop papers
 sources:
+- https://iciap2027.unimore.it/
+- https://iciap2027.unimore.it/call-for-papers.html
+- https://iciap2027.unimore.it/call-for-workshops.html
 - https://sites.google.com/view/iciap25
 - https://sites.google.com/view/iciap25/calls/call-for-papers
 - https://sites.google.com/view/iciap25/program/proceedings
@@ -56,5 +116,5 @@ sources:
 - https://iapr.org/conferences/conference-schedule/
 - https://portal.core.edu.au/conf-ranks/?search=ICIAP&by=all&source=ICORE2026
 unverified:
-- ICIAP 2027 dates, location and deadlines not yet announced on the CVPL site or the IAPR conference schedule (checked 2027-01-01)
+- ICIAP 2027 venue in Modena not yet announced (checked 2027-01-01)
 last_verified: 2027-01-01

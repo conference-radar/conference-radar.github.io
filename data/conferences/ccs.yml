@@ -20,11 +20,11 @@ typical:
   deadline_months: [1, 4]
   conference_months: [10, 11]
 links:
-  website: https://www.sigsac.org/ccs/CCS2026/
+  website: https://www.sigsac.org/ccs/CCS2027/
   dblp: https://dblp.org/db/conf/ccs/index.html
 notes:
 - Flagship conference of ACM SIGSAC; one of the 'Big 4' security conferences
-- Two review cycles (January and April) with mandatory abstract submission one week before; double-blind; minor
+- Two review cycles (January and April) with mandatory abstract submission a few days to one week before; double-blind; minor
   revision decisions possible; at most 7 papers per author per cycle
 - 'Location rotates worldwide: Taipei (2025), The Hague (2026), Atlanta (2027)'
 - Papers rejected in the first cycle cannot be resubmitted to the second cycle of the same year
@@ -106,7 +106,61 @@ editions:
   end: 2027-10-15
   location: Atlanta, USA
   url: https://www.sigsac.org/ccs/CCS2027/
-  deadlines: []
+  deadlines:
+  - kind: abstract
+    date: 2027-01-11
+    time: '23:59'
+    tz: AoE
+    label: First review cycle
+  - kind: submission
+    date: 2027-01-15
+    time: '23:59'
+    tz: AoE
+    label: First review cycle
+  - kind: other
+    date: 2027-01-18
+    time: '23:59'
+    tz: AoE
+    label: Online artifacts, first review cycle
+  - kind: other
+    date: 2027-03-03
+    label: Early-rejection notification, first review cycle
+  - kind: other
+    date: 2027-03-22
+    label: Author rebuttal deadline, first review cycle
+  - kind: notification
+    date: 2027-04-14
+    label: First review cycle
+  - kind: abstract
+    date: 2027-04-12
+    time: '23:59'
+    tz: AoE
+    label: Second review cycle
+  - kind: submission
+    date: 2027-04-19
+    time: '23:59'
+    tz: AoE
+    label: Second review cycle
+  - kind: other
+    date: 2027-04-22
+    time: '23:59'
+    tz: AoE
+    label: Online artifacts, second review cycle
+  - kind: other
+    date: 2027-06-02
+    label: Early-rejection notification, second review cycle
+  - kind: other
+    date: 2027-06-28
+    label: Author rebuttal deadline, second review cycle
+  - kind: notification
+    date: 2027-07-14
+    label: Second review cycle
+  - kind: camera_ready
+    date: 2027-07-05
+    label: First review cycle
+  - kind: camera_ready
+    date: 2027-08-08
+    label: Second review cycle
 sources:
 - https://www.sigsac.org/ccs/CCS2026/
 - https://www.sigsac.org/ccs/CCS2026/call-for/call-for-papers.html
@@ -114,10 +168,10 @@ sources:
 - https://www.sigsac.org/ccs/CCS2025/
 - https://www.sigsac.org/ccs/CCS2025/call-for-papers/
 - https://www.sigsac.org/ccs/CCS2027/
+- https://www.sigsac.org/ccs/CCS2027/cfp.html
 - https://portal.core.edu.au/conf-ranks/?search=CCS&by=all&source=ICORE2026&sort=atitle&page=1
 - http://jianying.space/conference-ranking.html
 unverified:
-- CCS 2027 submission deadlines not yet announced (2027 site says Coming Soon, checked 2027-01-01; draft CFP feedback closed 2026-12-14 and finalized CFP is coming soon)
 - CCS 2025 camera-ready dates not stated in the CFP
 - Acceptance rate taken from Jianying Zhou's statistics page
 last_verified: 2027-01-01

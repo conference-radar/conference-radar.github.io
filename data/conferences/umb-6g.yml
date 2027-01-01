@@ -6,22 +6,22 @@ tier: minor
 areas: [communications]
 region: worldwide
 language: english
-frequency: irregular
-paused: Not among the 27 IEEE ICC 2027 workshops (checked 2026-12-18)
-organizer: Workshop organizers with IEEE ICC (IEEE ComSoc)
+frequency: annual
+organizer: Workshop co-chairs (Politecnico di Milano, KU Leuven and imec, New York University) with IEEE ICC in 2026 and IEEE INFOCOM in 2027 (IEEE ComSoc)
 organizer_country: [international]
 proceedings: IEEE Xplore
 archival: true
 typical:
-  deadline_months: [1]
+  deadline_months: [12, 1]
   conference_months: [5]
 links:
-  website: https://icc2026.ieee-icc.org/workshop/ws07-workshop-upper-mid-band-7-24-ghz-6g-wireless-networks.html
+  website: https://infocom2027.ieee-infocom.org/workshop-upper-mid-band-fr3-wireless-networks
 notes:
 - Workshop co-located with IEEE ICC 2026 (Glasgow, WS07); first edition, not held at ICC 2024 or 2025
+- Moved to IEEE INFOCOM 2027 (Honolulu) as the 2nd Workshop on Upper Mid-Band (FR3) for Wireless Networks, with the same three co-chairs (Marco Mezzavilla, Sofie Pollin, Sundeep Rangan)
 - Covers FR3 (7 to 24 GHz) channel measurements and modeling, RF hardware and massive MIMO, spectrum management, ISAC, multi-band 6G and testbeds
-- Accepted and presented papers go into the IEEE ICC workshop proceedings in IEEE Xplore; in-person presentation required (no-show papers removed)
-- Submissions via EDAS through the ICC workshop call
+- For the 2026 edition, accepted and presented papers go into the IEEE ICC workshop proceedings in IEEE Xplore; in-person presentation required (no-show papers removed)
+- Submissions via EDAS in 2026 and ReviewsDue in 2027
 - Not listed in ICORE2026
 editions:
 - year: 2026
@@ -38,17 +38,32 @@ editions:
     date: 2026-03-08
   - kind: camera_ready
     date: 2026-03-22
+- year: 2027
+  label: 2nd edition, at IEEE INFOCOM 2027
+  start: 2027-05-24
+  end: 2027-05-24
+  location: Honolulu, Hawaii, USA (with IEEE INFOCOM 2027)
+  url: https://infocom2027.ieee-infocom.org/workshop-upper-mid-band-fr3-wireless-networks
+  deadlines:
+  - kind: submission
+    date: 2026-12-29
+  - kind: notification
+    date: 2027-02-02
+  - kind: camera_ready
+    date: 2027-02-16
 sources:
 - https://icc2026.ieee-icc.org/workshop/ws07-workshop-upper-mid-band-7-24-ghz-6g-wireless-networks.html
+- https://icc2026.ieee-icc.org/workshop/ws07-workshop-upper-mid-band-7-24-ghz-6g-wireless-networks/committees.html
 - https://icc2026.ieee-icc.org/program/workshops.html
 - https://icc2026.ieee-icc.org/authors/instructions-final-camera-ready-manuscripts.html
 - https://icc2025.ieee-icc.org/program/workshops
 - https://icc2024.ieee-icc.org/program/workshops
 - https://icc2027.ieee-icc.org/authors/call-workshop-papers
 - https://portal.core.edu.au/conf-ranks/?search=Mid-Band&by=all&source=ICORE2026
+- https://infocom2027.ieee-infocom.org/
 - https://infocom2027.ieee-infocom.org/call-workshop-papers
+- https://infocom2027.ieee-infocom.org/workshop-upper-mid-band-fr3-wireless-networks
 unverified:
-- Workshop organizers not named on the ICC page
-- No IEEE ICC 2027 edition (not among the 27 ICC 2027 workshops, checked 2026-12-18). IEEE INFOCOM 2027 has an Upper Mid-Band (FR3) workshop chaired by Sofie Pollin, Marco Mezzavilla and Sundeep Rangan, but the ICC 2026 page names no organizers, so whether it continues this workshop is not confirmed
+- The INFOCOM 2027 workshop page does not state where its papers are published
 - Deadline time zone not stated
-last_verified: 2026-12-23
+last_verified: 2027-01-01

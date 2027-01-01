@@ -6,7 +6,7 @@ tier: minor
 areas: [ai]
 region: worldwide
 language: english
-paused: "Not in the NeurIPS 2026 workshop lists (Atlanta, Sydney, Paris); official site still shows only the 2025 edition (checked 2026-12-23)"
+paused: "Not in the NeurIPS 2026 workshop lists (Atlanta, Sydney, Paris); official site still shows only the 2025 edition (checked 2027-01-01)"
 organizer: Workshop organizers from Mila, Universite de Montreal, University of Pennsylvania, Georgia Tech and Spotify; co-located with NeurIPS
 organizer_country: [canada, usa]
 proceedings: None (non-archival; not published in formal proceedings)
@@ -40,11 +40,14 @@ editions:
         date: 2025-10-31
         tz: AoE
 sources:
+  - https://neurips.cc/virtual/2026/loc/paris/events/workshop
+  - https://neurips.cc/virtual/2026/loc/sydney/events/workshop
+  - https://neurips.cc/virtual/2026/loc/atlanta/events/workshop
   - https://constrained-opt-ml.github.io/
   - https://constrained-opt-ml.github.io/organizers
   - https://neurips.cc/virtual/2025/events/workshop
   - https://neurips.cc/virtual/2026/events/workshop
   - https://portal.core.edu.au/conf-ranks/?search=COML&by=all&source=ICORE2026
-last_verified: 2026-12-23
+last_verified: 2027-01-01
 unverified:
   - Edition number and earlier editions not stated on the official site
