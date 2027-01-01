@@ -48,10 +48,24 @@ editions:
   label: ISMB20
   start: 2027-08-16
   end: 2027-08-19
-  location: Nanjing, China
+  location: Nanjing, China (Nanjing Zhongshan Hotel)
   url: https://ismb20.scimeeting.cn/
   status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2027-03-01
+    label: Digests
+  - kind: notification
+    date: 2027-05-16
+  - kind: submission
+    date: 2027-06-30
+    label: Final papers
+  - kind: other
+    date: 2027-07-01
+    label: Early-bird registration
 sources:
+- https://ismb20.scimeeting.cn/
+- https://ismb20.scimeeting.cn/en/web/index/38077_3314866_161708_
 - https://www.magneticbearings.org/
 - https://www.magneticbearings.org/related-events
 - https://www.magneticbearings.org/event/
@@ -61,6 +75,6 @@ sources:
 - https://www.jsme.or.jp/event/25-201/
 - https://jsme.or.jp/conference/ismb19/img/CFP_ISMB19.pdf
 - https://portal.core.edu.au/conf-ranks/?search=ISMB&by=all&source=ICORE2026
-last_verified: 2027-01-01
+last_verified: 2027-01-02
 unverified:
-- The ISMB20 site blocked automated access, so its deadlines are not listed; its dates and city are from the magneticbearings.org portal
+- ISMB20 fees are not on its site yet (checked 2027-01-02)

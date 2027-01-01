@@ -12,7 +12,9 @@ organizer: The Laser Society of Japan (LSJ)
 organizer_country: [japan]
 proceedings: LSJ website (abstract proceedings)
 archival: false
+fee: 14,000 JPY member, 4,000 JPY student member, 20,000 JPY non-member (2027, advance)
 typical:
+  deadline_months: [9, 10]
   conference_months: [1]
 links:
   website: https://www.lsj.or.jp/event/annual-meeting/
@@ -21,6 +23,7 @@ notes:
 - Covers lasers, optics and photonics; the 2027 symposia include optical wireless power transfer, terahertz waves, photonics for quantum information and lasers for space communications
 - Oral and poster presentations and proposed symposia; run by the regional branches in turn
 - The Laser Solution exhibition is held at the same time
+- Only members of the society can apply to give a talk or poster
 - The society website lists the proceedings (yokoshu) of the 2023 to 2026 meetings as downloads, but the entries had no public link when checked
 editions:
 - year: 2026
@@ -29,16 +32,36 @@ editions:
   end: 2026-01-15
   location: Osaka, Japan
   url: https://pub.confit.atlas.jp/ja/event/lsj46
+  deadlines:
+  - kind: camera_ready
+    date: 2025-10-16
 - year: 2027
   label: 47th
   start: 2027-01-18
   end: 2027-01-20
   location: Utsunomiya, Japan (Light Cube Utsunomiya)
   url: https://pub.confit.atlas.jp/ja/event/lsj47
+  deadlines:
+  - kind: submission
+    date: 2026-10-02
+    time: "18:00"
+    tz: JST
+    label: Presentation application (extended from 2026-09-18 and 2026-09-28)
+  - kind: camera_ready
+    date: 2026-10-15
+  - kind: other
+    date: 2026-12-03
+    time: "23:30"
+    tz: JST
+    label: Advance registration
 sources:
 - https://www.lsj.or.jp/event/annual-meeting/
+- https://pub.confit.atlas.jp/ja/event/lsj47
+- https://pub.confit.atlas.jp/ja/event/lsj47/content/Submission
+- https://pub.confit.atlas.jp/ja/event/lsj47/content/registration
+- https://pub.confit.atlas.jp/ja/event/lsj46/news
 - https://pub-files.atlas.jp/public/lsj47/pdf/47SanjoShosai_ja_20260515093750329.pdf
 - https://pub-files.atlas.jp/public/lsj47/pdf/47symposium_ja_20260818143407460.pdf
-last_verified: 2027-01-01
+last_verified: 2027-01-02
 unverified:
-- Submission deadlines; the meeting website (confit) could not be opened
+- Presentation application deadline of the 2026 meeting
