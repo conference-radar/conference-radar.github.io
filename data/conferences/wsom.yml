@@ -6,6 +6,7 @@ tier: minor
 areas: [ai]
 region: europe
 language: english
+frequency: biennial
 organizer: WSOM steering committee (founded by Teuvo Kohonen); 2026 edition co-organized with IDEAL 2026
 organizer_country: [international]
 proceedings: Springer LNNS
@@ -13,6 +14,7 @@ archival: true
 indexing: [DBLP]
 typical:
   deadline_months: [7]
+  conference_months: [7, 11]
 links:
   website: https://personen.fiw.thws.de/wsom/
 notes:
@@ -20,7 +22,13 @@ notes:
 - Steering committee founded by Teuvo Kohonen; members from Europe, the USA and Chile
 - 2026 is the 16th edition, co-organized with IDEAL 2026 in Manchester; submission and registration go through the IDEAL 2026 site
 - Proceedings planned in Springer Lecture Notes in Networks and Systems (LNNS)
+- "Recent editions: Barcelona 2019, Prague 2022, Mittweida 2024, Manchester 2026"
 editions:
+- year: 2024
+  start: 2024-07-10
+  end: 2024-07-12
+  location: Mittweida, Germany
+  url: https://link.springer.com/book/10.1007/978-3-031-67159-3
 - year: 2026
   start: 2026-11-19
   end: 2026-11-21
@@ -34,7 +42,11 @@ sources:
 - https://personen.fiw.thws.de/wsom/wsom_plus_2026_committees.html
 - https://www.ideal2026.org/calls/key-dates
 - https://portal.core.edu.au/conf-ranks/?search=WSOM&by=all&source=ICORE2026
+- https://link.springer.com/book/10.1007/978-3-031-67159-3
+- https://link.springer.com/conference/wsom
 unverified:
 - WSOM+ 2026 page lists notification 2026-09-01 and final version 2026-09-11, but the IDEAL 2026 key dates page (shared submission system) postponed notification to 2026-09-10 and final version to 2026-09-18, so these dates are left out
-- 2024 edition (15th, Mittweida, Germany) not recorded because the official site wsom.si-cim.de could not be loaded; it also failed in a browser on 2026-12-23 (connection timed out)
+- 2024 deadlines not recorded because the official site wsom.si-cim.de could not be loaded, it also failed in a browser on 2027-01-01 (connection timed out); the 2024 dates and place are from the Springer proceedings page
+- https://personen.fiw.thws.de/wsom/ also failed in a browser on 2027-01-01 (connection timed out), so it was not checked for news after the 2026 edition
+- The two-year rhythm is taken from the 2022, 2024 and 2026 editions, not from a statement by the organizers
 last_verified: 2026-10-25
