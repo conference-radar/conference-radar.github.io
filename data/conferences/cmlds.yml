@@ -1,0 +1,59 @@
+id: cmlds
+name: CMLDS
+full_name: International Conference on Computing, Machine Learning and Data Science
+type: conference
+tier: minor
+areas: [ai, data]
+region: asia-pacific
+language: english
+frequency: annual
+organizer: Southwest Jiaotong University (2027); Robotics Society of Singapore (2026)
+organizer_country: [china, singapore]
+proceedings: Proceedings of SPIE (2025 and 2026); ACM (2024); the publisher for 2027 is not named
+archival: true
+fee: 550 USD early or 600 USD regular per paper of 5 pages; students 500 or 550 USD (2027)
+typical:
+  deadline_months: [1]
+  conference_months: [4]
+links:
+  website: https://www.cmlds.net/
+notes:
+- Held in Chengdu in 2024, online in 2025 and in Singapore in 2026; returns to Chengdu in 2027
+- Double-blind review by 2 to 3 committee members, with results in 20 to 30 days
+- Full papers have at least 5 pages in two columns; extra pages cost 60 USD each
+- One-page abstracts are accepted for presentation only, without publication
+- The organizers submit the proceedings to EI Compendex and Scopus for indexing
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 3rd
+  start: 2026-04-24
+  end: 2026-04-26
+  location: Singapore
+  url: https://www.cmlds.net/2026%20history.html
+- year: 2027
+  label: 4th
+  start: 2027-04-16
+  end: 2027-04-18
+  location: Chengdu, China
+  url: https://www.cmlds.net/
+  deadlines:
+  - kind: submission
+    date: 2027-01-30
+    label: Full papers and abstracts
+  - kind: notification
+    date: 2027-02-28
+  - kind: other
+    date: 2027-03-20
+    label: Registration
+sources:
+- https://www.cmlds.net/
+- https://www.cmlds.net/submission.html
+- https://www.cmlds.net/registration.html
+- https://www.cmlds.net/2026%20history.html
+- https://www.cmlds.net/2025%20history.html
+- https://www.cmlds.net/history.html
+- https://portal.core.edu.au/conf-ranks/?search=CMLDS&by=all&source=ICORE2026
+unverified:
+- Publisher of the 2027 proceedings
+last_verified: 2027-01-01

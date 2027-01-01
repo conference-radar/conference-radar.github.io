@@ -1,0 +1,60 @@
+id: deic
+name: DEIC
+full_name: International Conference on Digital Economy and Intelligent Computing
+type: conference
+tier: minor
+areas: [ai, data, general]
+region: china
+language: english
+frequency: annual
+organizer: Shanghai Institute of Technology
+organizer_country: [china]
+proceedings: ACM ICPS (ACM DL)
+archival: true
+rank:
+  core: Unranked
+fee: 4800 CNY per paper up to 8 pages, 400 CNY per extra page, 1500 CNY without a paper (2027)
+typical:
+  deadline_months: [4]
+  conference_months: [6]
+links:
+  website: https://www.icdeic.com/
+notes:
+- Topics are the digital economy, machine learning and generative AI, big data and data security, IoT, blockchain and digital twins
+- 3rd edition in 2027, in Shanghai; the 2025 proceedings (also Shanghai) are in the ACM Digital Library
+- Accepted full papers are published by ACM and submitted to EI Compendex and Scopus for indexing
+- Authors can also submit only an abstract and give a talk without a paper
+- Run on the AiScholar (ais.cn) submission platform
+- Different from ICDEc, the International Conference on Digital Economy in Springer LNBIP; not listed in ICORE2026
+editions:
+- year: 2027
+  label: 3rd edition
+  start: 2027-06-11
+  end: 2027-06-13
+  location: Shanghai, China
+  url: https://www.icdeic.com/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-04-01
+    label: Full papers
+  - kind: notification
+    date: 2027-05-02
+  - kind: camera_ready
+    date: 2027-05-11
+  - kind: other
+    date: 2027-05-28
+    label: Registration
+sources:
+- https://www.icdeic.com/
+- https://www.icdeic.com/Publication
+- https://www.icdeic.com/registration
+- https://www.icdeic.com/committee
+- https://www.ais.cn/attendees/index/J6ZVZZ
+- https://api.crossref.org/works/10.1145/3746972.3746990
+- https://portal.core.edu.au/conf-ranks/?search=DEIC&by=all&source=ICORE2026
+unverified:
+- The ais.cn page gives 2027-03-31 as the first-round deadline and notification within 7 working days; the dates here are from the conference site
+- Dates and place of the 2026 edition were not found on an official page
+- Deadline time zone not stated
+last_verified: 2027-01-01

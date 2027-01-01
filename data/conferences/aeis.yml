@@ -1,0 +1,67 @@
+id: aeis
+name: AEIS
+full_name: International Conference on Advanced Enterprise Information System
+type: conference
+tier: minor
+areas: [software, systems, general]
+region: worldwide
+language: english
+frequency: annual
+organizer: Independent committee chaired from the University of Plymouth (UK), with a secretariat reached by a Chinese phone number
+proceedings: IEEE Xplore (Conference Publishing Services)
+archival: true
+indexing: [EI Compendex, Scopus]
+fee: 500 USD author, 470 USD student author, 300 USD delegate (2025)
+typical:
+  deadline_months: [10]
+  conference_months: [12]
+links:
+  website: https://www.aeis.org/
+notes:
+- Topics include enterprise architecture, information systems engineering, databases, decision support, and human-computer interaction
+- All five editions (2021 to 2025) have proceedings in IEEE Xplore, according to the site
+- Held online in 2021, 2022 and 2024, in London in 2023 (hybrid) and in Kyoto in 2025
+- Full papers of at least 5 pages; abstract-only talks are possible without publication
+- The 2025 programme was one day of talks, with a tour on the last day
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 4th edition
+  start: 2024-12-06
+  end: 2024-12-08
+  location: Online
+  url: https://www.aeis.org/2024.html
+- year: 2025
+  label: 5th edition
+  start: 2025-12-07
+  end: 2025-12-09
+  location: Ritsumeikan University, Suzaku Campus, Kyoto, Japan
+  url: https://www.aeis.org/
+  deadlines:
+  - kind: submission
+    date: 2025-10-30
+    label: Full papers or abstracts (extended from 2025-10-10)
+  - kind: notification
+    date: 2025-11-15
+  - kind: camera_ready
+    date: 2025-11-20
+    label: Camera ready and registration
+sources:
+- https://www.aeis.org/
+- https://www.aeis.org/cfp.html
+- https://www.aeis.org/submission.html
+- https://www.aeis.org/registration.html
+- https://www.aeis.org/committee.html
+- https://www.aeis.org/venue.html
+- https://www.aeis.org/schedule.html
+- https://www.aeis.org/2025.html
+- https://www.aeis.org/2024.html
+- https://www.aeis.org/2023.html
+- https://www.aeis.org/2022.html
+- https://www.aeis.org/2021.html
+- https://portal.core.edu.au/conf-ranks/?search=AEIS&by=all&source=ICORE2026
+unverified:
+- No 2026 edition found on the site as of 2027-01-01
+- Organizing body and its country not stated, so organizer_country is left out
+- Deadline time zone not stated
+last_verified: 2027-01-01

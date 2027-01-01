@@ -1,0 +1,84 @@
+id: chirp-chimnl
+name: CHIRP
+full_name: Transforming HCI Research in the Philippines Workshop
+type: workshop
+tier: minor
+areas: [general]
+region: southeast-asia
+language: english
+frequency: annual
+organizer: Manila ACM SIGCHI Chapter (CHI MNL); co-located with the Philippine Computing Science Congress (PCSC)
+organizer_country: [philippines]
+proceedings: CHIRP Workshop Proceedings on the workshop website (2025)
+archival: false
+typical:
+  deadline_months: [3, 4]
+  conference_months: [4, 5]
+links:
+  website: https://sigchimnl.org/chirp/chirp2026/
+notes:
+- One-day workshop on human-computer interaction research in the Philippines, held with PCSC since 2024
+- Takes posters (5 to 6 pages) and position papers (2 to 4 pages) in 2026; the 2025 edition took regular papers, works in progress and demos
+- Posters get at least two reviews; position papers are juried more lightly
+- Two submission rounds each year; the review aims at mentoring students and early career researchers
+- In 2025, 7 papers were submitted for peer review and 4 were accepted for the proceedings
+- Registration is through PCSC
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 2nd edition, with PCSC 2025
+  start: 2025-05-08
+  end: 2025-05-08
+  location: Baguio, Philippines
+  url: https://sigchimnl.org/chirp/chirp2025/
+  deadlines:
+  - kind: submission
+    date: 2025-03-22
+    tz: AoE
+    label: Round 1
+  - kind: notification
+    date: 2025-04-06
+    label: Round 1
+  - kind: submission
+    date: 2025-04-12
+    tz: AoE
+    label: Round 2 (extended from 2025-04-04)
+  - kind: notification
+    date: 2025-04-19
+    label: Round 2
+  - kind: camera_ready
+    date: 2025-05-02
+    tz: AoE
+- year: 2026
+  label: 3rd edition, with PCSC 2026
+  start: 2026-04-23
+  end: 2026-04-23
+  location: Davao, Philippines
+  url: https://sigchimnl.org/chirp/chirp2026/
+  deadlines:
+  - kind: submission
+    date: 2026-03-23
+    tz: UTC+8
+    label: Round 1
+  - kind: notification
+    date: 2026-03-30
+    label: Round 1
+  - kind: submission
+    date: 2026-04-04
+    tz: UTC+8
+    label: Round 2
+  - kind: camera_ready
+    date: 2026-04-18
+    tz: UTC+8
+sources:
+- https://sigchimnl.org/chirp/chirp2026/
+- https://sigchimnl.org/chirp/chirp2025/
+- https://sigchimnl.org/chirp/chirp2024/
+- https://sigchimnl.org/chirp/proceedings/chirp2026/
+- https://portal.core.edu.au/conf-ranks/?search=CHIRP&by=all&source=ICORE2026
+unverified:
+- Time of day of the 2026 deadlines; the page says 11:59 PH time without AM or PM
+- Proceedings of the 2026 edition; the workshop page says to be announced and its proceedings link still shows the 2025 volume
+- Whether the 2025 papers also appeared on CEUR-WS, as the call for papers planned
+- Next edition (2027) not announced when checked
+last_verified: 2027-01-01

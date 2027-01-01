@@ -1,0 +1,57 @@
+id: decs
+name: DECS
+full_name: International Conference on Digital Economy and Computer Science
+type: conference
+tier: minor
+areas: [security, data, general]
+region: china
+language: english
+frequency: annual
+organizer: Sichuan Technology and Business University, Sichuan Digital Economy Industry Development Research Institute and Shinawatra University (2026)
+organizer_country: [china, thailand]
+proceedings: ACM conference proceedings (ACM DL)
+archival: true
+rank:
+  core: Unranked
+fee: 715 USD or 4800 CNY per paper up to 8 pages, 656 USD or 4400 CNY early bird, 175 USD without a paper (2026)
+typical:
+  deadline_months: [9]
+  conference_months: [11]
+links:
+  website: https://www.icdecs.net/
+notes:
+- Two main tracks, blockchain and the digital economy, and blockchain security (cryptography, key management, intrusion detection, cloud)
+- 3rd edition in 2026; the 2024 edition was in Xiamen and the 2025 edition in Wuhan
+- Accepted papers go to ACM proceedings and are submitted to EI Compendex and Scopus for indexing
+- Papers reviewed by two or three reviewers; authors can also submit only an abstract and give a talk
+- Hybrid in 2026, with online talks
+- Different from DDECS (electronic circuits) and DECSoS; not listed in ICORE2026
+editions:
+- year: 2026
+  label: 3rd edition
+  start: 2026-11-13
+  end: 2026-11-15
+  location: Chengdu, China and online
+  url: https://www.icdecs.net/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-09-08
+  - kind: notification
+    date: 2026-10-13
+  - kind: other
+    date: 2026-10-29
+    label: Registration
+sources:
+- https://www.icdecs.net/
+- https://www.icdecs.net/Publication
+- https://www.icdecs.net/call_for_paper
+- https://www.icdecs.net/registration
+- https://www.icdecs.net/cpamfxvr
+- https://api.crossref.org/works/10.1145/3705618
+- https://api.crossref.org/works/10.1145/3785706
+- https://portal.core.edu.au/conf-ranks/?search=DECS&by=all&source=ICORE2026
+unverified:
+- 2027 edition not announced yet
+- Deadline time zone not stated
+last_verified: 2027-01-01

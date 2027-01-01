@@ -1,0 +1,56 @@
+id: deduktionstreffen
+name: Deduktionstreffen (DT)
+full_name: Deduktionstreffen, annual workshop of the GI Special Interest Group on Deduction Systems
+type: workshop
+tier: minor
+areas: [ai, software]
+region: europe
+language: english
+frequency: annual
+organizer: SIG Deduction Systems (Fachgruppe Deduktionssysteme) of the German Informatics Society (GI)
+organizer_country: [europe]
+proceedings: None (non-archival, abstracts are put on the workshop site)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5, 8]
+  conference_months: [8, 9]
+links:
+  website: https://fg-dedsys.gi.de/fachgruppe/jahrestreffen
+notes:
+- Informal workshop on automated reasoning and deduction systems, with a focus on young researchers and students
+- International submissions are welcome; the 2025 call asked for abstracts of up to 1 page in English
+- Usually part of a larger event, such as KI 2023 in Berlin, the GI Theorietag 2024 in Goettingen and CADE-30 in Stuttgart in 2025
+- The 2026 edition, planned for 11 August 2026 in Bremen with KI 2026, was cancelled
+- The yearly member meeting of the interest group is held at the same event
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: With CADE-30, jointly with the SIG Knowledge Representation and Reasoning
+  start: 2025-08-01
+  end: 2025-08-01
+  location: Stuttgart, Germany (with CADE-30)
+  url: https://dt2025.krportal.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-05-15
+    label: Abstracts (extended, earlier date not stated)
+  - kind: notification
+    date: 2025-05-31
+  - kind: camera_ready
+    date: 2025-06-15
+sources:
+- https://dt2025.krportal.org/
+- https://fg-dedsys.gi.de/fachgruppe/jahrestreffen
+- https://fg-dedsys.gi.de/aktivitaeten/veranstaltungen/archiv
+- https://fg-dedsys.gi.de/veranstaltung/deduktionstreffen-2026
+- https://fg-dedsys.gi.de/veranstaltung/deduktionstreffen-2025
+- https://fg-dedsys.gi.de/veranstaltung/jaehrlicher-workshop-und-mitgliederversammlung-2024
+- https://ki2026.gi.de/program/workshops-and-tutorials
+- https://portal.core.edu.au/conf-ranks/?search=Deduktionstreffen&by=all&source=ICORE2026
+unverified:
+- 2027 edition not announced yet
+- The 2025 site calls its dates tentative
+last_verified: 2027-01-01

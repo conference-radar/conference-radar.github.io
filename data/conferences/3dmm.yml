@@ -1,0 +1,60 @@
+id: 3dmm
+name: 3DMM
+full_name: International Workshop on 3D Multimedia Analytics, Search and Generation
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Tianjin University, JD Explore Academy, Shandong University and others; held with IEEE ICME
+organizer_country: [china]
+proceedings: IEEE Xplore (ICME workshop proceedings)
+archival: true
+indexing: [EI Compendex]
+typical:
+  deadline_months: [4]
+  conference_months: [6, 7]
+links:
+  website: https://2026.ieeeicme.org/workshops/
+notes:
+- Half-day workshop of the IEEE International Conference on Multimedia and Expo (ICME) on 3D data combined with text, audio, images and video
+- 5th edition in 2026
+- The ICME author page states that workshop papers are included in IEEE Xplore and indexed by EI Compendex
+- The 2025 call asked for papers of at most 6 pages including references, with a fast review track for papers rejected by the ICME main conference
+- Different from P3DMM (Physical Principles for Reliable 3D Modelling in Multimedia), also at ICME 2026
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-06-30
+  end: 2025-06-30
+  location: Nantes, France (with IEEE ICME 2025)
+  url: https://3dmm-icme2025.github.io/
+- year: 2026
+  label: 5th edition
+  start: 2026-07-05
+  end: 2026-07-05
+  location: Bangkok, Thailand (with IEEE ICME 2026)
+  url: https://2026.ieeeicme.org/workshops/
+  deadlines:
+  - kind: submission
+    date: 2026-04-01
+    label: General ICME workshop paper deadline (extended from 2026-03-25)
+  - kind: notification
+    date: 2026-04-25
+    label: General ICME workshop date
+  - kind: camera_ready
+    date: 2026-05-15
+    label: General ICME workshop date
+sources:
+- https://2026.ieeeicme.org/workshops/
+- https://2026.ieeeicme.org/important-dates/
+- https://2026.ieeeicme.org/author-information-and-submission-instructions/
+- https://api.conflux.events/public/83/program
+- https://2025.ieeeicme.org/workshops/
+- https://3dmm-icme2025.github.io/
+- https://portal.core.edu.au/conf-ranks/?search=3DMM&by=all&source=ICORE2026
+unverified:
+- The 2026 workshop site (3dmm-icme2026.github.io) returns 404, so its own deadlines could not be checked; ICME says some workshops have different ones
+- Next edition not announced
+last_verified: 2027-01-01

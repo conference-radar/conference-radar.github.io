@@ -1,0 +1,72 @@
+id: bike
+name: BiKE
+full_name: International Biochemical Knowledge Extraction Challenge
+type: workshop
+tier: minor
+areas: [data, nlp, ai]
+region: europe
+language: english
+frequency: irregular
+organizer: AKSW research group and HTWK Leipzig, with partners in Brazil and India; co-located with Text2KG at ESWC
+organizer_country: [europe]
+proceedings: CEUR Workshop Proceedings (joint volume with Text2KG)
+archival: true
+typical:
+  deadline_months: [4, 6]
+  conference_months: [5, 6]
+links:
+  website: https://aksw.github.io/bike/
+notes:
+- Challenge workshop on extracting natural product data from biochemical papers and building a knowledge graph, based on the NatUKE benchmark
+- Editions in 2023, 2025 and 2026, all held with ESWC
+- Two-stage submission; results first (before the workshop), then a 12-page paper in Springer LNCS style after the workshop
+- Papers are peer-reviewed; presentations can be given online
+- 2026 papers are in CEUR Vol-4233, 2025 papers in CEUR Vol-4020, both joint volumes with Text2KG
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 2nd BiKE
+  start: 2025-06-01
+  end: 2025-06-01
+  location: Portoroz, Slovenia (with ESWC 2025)
+  url: https://aksw.github.io/bike/2025
+  deadlines:
+  - kind: other
+    date: 2025-05-26
+    label: Results submission (extended from 2025-05-16)
+  - kind: submission
+    date: 2025-06-20
+    label: Papers
+  - kind: notification
+    date: 2025-06-30
+  - kind: camera_ready
+    date: 2025-07-14
+- year: 2026
+  label: 3rd BiKE
+  start: 2026-05-10
+  end: 2026-05-10
+  location: Dubrovnik, Croatia (with ESWC 2026)
+  url: https://aksw.github.io/bike/
+  deadlines:
+  - kind: other
+    date: 2026-04-17
+    label: Results submission
+  - kind: submission
+    date: 2026-06-19
+    label: Papers
+  - kind: notification
+    date: 2026-06-26
+  - kind: camera_ready
+    date: 2026-07-17
+sources:
+- https://aksw.github.io/bike/
+- https://aksw.github.io/bike/2025
+- https://aksw.github.io/bike/2023
+- https://ceur-ws.org/Vol-4233/
+- https://ceur-ws.org/Vol-4020/
+- https://2026.eswc-conferences.org/
+- https://portal.core.edu.au/conf-ranks/?search=BiKE&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- No 2027 edition announced as of 2027-01-01
+- The pages give deadlines with the zone PST but no time of day

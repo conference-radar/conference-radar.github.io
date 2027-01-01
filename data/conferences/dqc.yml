@@ -1,0 +1,62 @@
+id: dqc
+name: DQC (QCE)
+full_name: Distributed Quantum Computing Workshop (at IEEE Quantum Week)
+type: workshop
+tier: minor
+areas: [systems, networking]
+region: north-america
+language: english
+frequency: annual
+organizer: Quantum Software Consortium (QSC Canada) with IBM Quantum; co-located with IEEE Quantum Week (QCE)
+organizer_country: [canada]
+proceedings: IEEE Xplore (QCE proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6, 7]
+  conference_months: [9]
+links:
+  website: http://dqc-workshop.site/
+notes:
+- Workshop on connecting several quantum processors, covering distributed error correction, compilation, algorithms and quantum interconnects
+- Mostly invited talks; the 2026 program also had four accepted papers, which appear in the QCE26 proceedings
+- QCE workshop papers have at most 4 pages including references and at least three reviewers
+- Follows the DQC workshops at IEEE Quantum Week 2024 and 2025
+- Registration is through IEEE Quantum Week
+- Different from DQC-SI, a separate workshop at the same conference, and from QuNet at ACM SIGCOMM
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: With IEEE QCE 2026
+  start: 2026-09-17
+  end: 2026-09-17
+  location: Toronto, Canada (with IEEE QCE 2026)
+  url: http://dqc-workshop.site/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-06-29
+    tz: AoE
+    label: QCE26 date for all workshop papers (extended from 2026-06-22)
+  - kind: submission
+    date: 2026-07-09
+    tz: AoE
+    label: QCE26 date for all workshop papers (extended from 2026-06-29)
+  - kind: notification
+    date: 2026-07-20
+  - kind: camera_ready
+    date: 2026-07-27
+sources:
+- http://dqc-workshop.site/
+- http://dqc-workshop.site/program.js
+- https://qce.quantum.ieee.org/2026/submission-deadlines/
+- https://qce.quantum.ieee.org/2026/call-for-workshops/
+- https://qce.quantum.ieee.org/2026/wp-content/uploads/sites/13/2026/08/QCE26-WKS-TUT-PN-BOF-Schedule-V267.pdf
+- https://qce.quantum.ieee.org/2025/workshops-abstracts/
+- https://qce.quantum.ieee.org/2024/workshops-program/
+- https://portal.core.edu.au/conf-ranks/?search=DQC&by=all&source=ICORE2026
+unverified:
+- The workshop site lists no paper deadlines; those here are the common QCE26 workshop paper dates
+- 2027 edition not announced yet
+last_verified: 2027-01-01

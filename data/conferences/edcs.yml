@@ -1,0 +1,66 @@
+id: edcs
+name: EDCS
+full_name: International Conference on Educational Digitalization and Computer Science in the Guangdong-Hong Kong-Macao Greater Bay Area
+type: conference
+tier: minor
+areas: [general, ai]
+region: china
+language: english
+frequency: annual
+organizer: City University of Macau and its School of Education (2027)
+organizer_country: [china]
+proceedings: ACM ICPS (ACM DL)
+archival: true
+indexing: [EI, Scopus]
+fee: 720 USD regular, 8 pages (2027)
+typical:
+  deadline_months: [2]
+  conference_months: [4]
+links:
+  website: https://www.icedcs.net/
+notes:
+- Small conference on educational technology, AI in education and multimedia applications
+- Held in the Greater Bay Area (Shenzhen 2024 and 2025, Zhuhai 2026, Macao 2027)
+- Proceedings of the first three editions published by ACM; the ACM ICPS application for 2027 is in progress
+- Papers are reviewed by two or three reviewers; presentation without a paper is also offered
+- Not listed in CORE ICORE2026
+editions:
+- year: 2026
+  label: 3rd EDCS
+  start: 2026-04-24
+  end: 2026-04-26
+  location: Zhuhai, China
+  url: https://www.icedcs.net/2026
+- year: 2027
+  label: 4th EDCS
+  start: 2027-04-23
+  end: 2027-04-25
+  location: Macao, China
+  url: https://www.icedcs.net/
+  deadlines:
+  - kind: submission
+    date: 2027-02-09
+    label: Full papers
+  - kind: notification
+    date: 2027-03-24
+  - kind: other
+    date: 2027-04-08
+    label: Registration due
+sources:
+- https://www.icedcs.net/
+- https://www.icedcs.net/2026
+- https://www.icedcs.net/Publication
+- https://www.icedcs.net/committee
+- https://www.icedcs.net/registration
+- https://www.icedcs.net/program
+- https://api.crossref.org/works/10.1145/3828183
+- https://api.crossref.org/works/10.1145/3746469
+- https://api.crossref.org/works/10.1145/3686424
+- https://portal.core.edu.au/conf-ranks/?search=EDCS&by=all&source=ICORE2026
+unverified:
+- Dates of the 2026 edition were read from the banner image on the official 2026 history page
+- ACM publication of the 2027 proceedings is an application in progress according to the official site
+- The 2027 sponsor and organizer are shown only as logos on the official site
+- No deadline time or time zone stated
+- CCF 2026 list could not be loaded
+last_verified: 2027-01-01

@@ -1,0 +1,63 @@
+id: cvippr
+name: CVIPPR
+full_name: Asia Conference on Computer Vision, Image Processing and Pattern Recognition
+type: conference
+tier: minor
+areas: [vision, ai]
+region: china
+language: english
+frequency: annual
+organizer: Xi'an University of Technology, School of Computer Science and Engineering (2027)
+organizer_country: [china]
+proceedings: SPIE Digital Library (2025, 2027); IEEE Xplore (2026); ACM DL (2023, 2024)
+archival: true
+indexing: [EI, Scopus]
+fee: 550 USD or 3900 RMB regular author, 520 USD or 3600 RMB student (2027, early); 600 USD or 4200 RMB after 2027-01-16
+typical:
+  deadline_months: [1]
+  conference_months: [4, 5, 6]
+links:
+  website: https://www.cvippr.net/
+notes:
+- Annual since 2023; online in 2023, then Xiamen (2024 and 2025), Shanghai (2026) and Xi'an (2027)
+- The publisher changes between editions, ACM for 2023 and 2024, SPIE for 2025, IEEE for 2026, and SPIE announced for 2027
+- The site says all past volumes are indexed by EI Compendex and Scopus
+- Double-blind review with at least 2 to 3 reviewers per paper, results in 3 to 4 weeks, per the site
+- Papers up to 6 pages in the SPIE template, extra pages are charged
+- Abstract-only presentation and listener registration are also offered
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 4th CVIPPR
+  start: 2026-05-22
+  end: 2026-05-24
+  location: Shanghai, China
+  url: https://www.cvippr.net/CVIPPR%202026.html
+- year: 2027
+  label: 5th CVIPPR
+  start: 2027-04-16
+  end: 2027-04-18
+  location: Xi'an University of Technology, Xi'an, China
+  url: https://www.cvippr.net/
+  deadlines:
+  - kind: submission
+    date: 2027-01-20
+  - kind: notification
+    date: 2027-02-20
+  - kind: other
+    date: 2027-03-10
+    label: Registration
+sources:
+- https://www.cvippr.net/
+- https://www.cvippr.net/registration.html
+- https://www.cvippr.net/submission.html
+- https://www.cvippr.net/CVIPPR%202026.html
+- https://www.cvippr.net/CVIPPR%202025.html
+- https://www.cvippr.net/CVIPPR%202024.html
+- https://www.cvippr.net/CVIPPR%202023.html
+- https://portal.core.edu.au/conf-ranks/?search=CVIPPR&by=all&source=ICORE2026
+unverified:
+- CCF 2026 list not checked directly (ccf.org.cn could not be opened)
+- Deadlines of CVIPPR 2026 no longer shown on the site
+- No deadline time or time zone stated
+last_verified: 2027-01-01

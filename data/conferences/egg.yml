@@ -1,0 +1,48 @@
+id: egg
+name: EGG
+full_name: Electronics Goes Green
+type: conference
+tier: minor
+areas: [general]
+region: europe
+language: english
+frequency: irregular
+organizer: Fraunhofer Institute for Reliability and Microintegration IZM
+organizer_country: [europe]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  deadline_months: [11]
+  conference_months: [6, 9]
+links:
+  website: https://www.izm.fraunhofer.de/en/events/electronics-goes-green.html
+notes:
+- Conference on sustainable electronics, with topics such as life cycle assessment of components and ICs, circular economy and right to repair
+- Not annual; the 2016 and 2024 editions, both in Berlin, have proceedings in IEEE Xplore
+- Abstract submission first, then full papers (2024)
+- Mixes research, industry and policy participants
+- Not listed in CORE ICORE2026
+editions:
+- year: 2024
+  label: Electronics Goes Green 2024+
+  start: 2024-06-18
+  end: 2024-06-20
+  location: Berlin, Germany
+  url: https://www.izm.fraunhofer.de/en/events/electronics-goes-green.html
+  deadlines:
+  - kind: abstract
+    date: 2023-11-26
+  - kind: submission
+    date: 2024-04-05
+    label: Full papers
+sources:
+- https://www.izm.fraunhofer.de/en/events/electronics-goes-green.html
+- https://www.izm.fraunhofer.de/en/events.html
+- https://doi.org/10.23919/egg62010.2024
+- https://doi.org/10.23919/egg39268.2016
+- https://portal.core.edu.au/conf-ranks/?search=EGG&by=all&source=ICORE2026
+unverified:
+- No next edition on the Fraunhofer IZM events page (checked 2027-01-01)
+- The conference site electronicsgoesgreen.org returned a server error (checked 2027-01-01)
+- CCF 2026 list could not be loaded
+last_verified: 2027-01-01

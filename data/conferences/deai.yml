@@ -1,0 +1,67 @@
+id: deai
+name: DEAI
+full_name: Guangdong-Hong Kong-Macao Greater Bay Area International Conference on Digital Economy and Artificial Intelligence
+type: conference
+tier: minor
+areas: [ai, data, general]
+region: china
+language: english
+frequency: annual
+organizer: Jinan University, Guangzhou (2027)
+organizer_country: [china]
+proceedings: ACM DL (2024 to 2026)
+archival: true
+indexing: [EI, Scopus]
+fee: 720 USD or 4800 CNY per paper up to 8 pages; listener 225 USD (2027)
+typical:
+  deadline_months: [1]
+  conference_months: [3, 5]
+links:
+  website: https://www.icdeai.com/
+notes:
+- Annual since 2024, always in Guangdong province (Dongguan 2024 to 2026 with a second venue in Huizhou in 2025, Guangzhou 2027)
+- Combines AI and computing topics with digital economy, e-commerce and digital transformation
+- Earlier editions were held at a university in Dongguan with the Greater Bay Area industry-education alliance; Jinan University organizes 2027
+- Proceedings of 2024, 2025 and 2026 are published by ACM; the site says accepted papers are submitted to EI Compendex and Scopus
+- The organizers report 378 submitted papers for the 2025 edition
+- Presentation without a paper and listener registration are also offered
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 3rd DEAI
+  start: 2026-05-16
+  end: 2026-05-16
+  location: Dongguan, China
+  url: https://www.icdeai.com/2026
+- year: 2027
+  label: 4th DEAI
+  start: 2027-03-26
+  end: 2027-03-28
+  location: Guangzhou, China
+  url: https://www.icdeai.com/
+  deadlines:
+  - kind: submission
+    date: 2027-01-21
+    label: Full papers
+  - kind: notification
+    date: 2027-02-25
+  - kind: other
+    date: 2027-03-11
+    label: Registration
+sources:
+- https://www.icdeai.com/
+- https://www.icdeai.com/2026
+- https://www.icdeai.com/2025
+- https://www.icdeai.com/2024
+- https://www.icdeai.com/Publication
+- https://www.icdeai.com/registration
+- https://api.crossref.org/works/10.1145/3837873
+- https://api.crossref.org/works/10.1145/3745238
+- https://api.crossref.org/works/10.1145/3675417
+- https://portal.core.edu.au/conf-ranks/?search=DEAI&by=all&source=ICORE2026
+unverified:
+- The site does not name the publisher for the 2027 proceedings
+- CCF 2026 list not checked directly (ccf.org.cn could not be opened)
+- Deadlines of DEAI 2026 no longer shown on the site
+- No deadline time or time zone stated
+last_verified: 2027-01-01

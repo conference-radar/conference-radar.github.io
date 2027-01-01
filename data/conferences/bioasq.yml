@@ -1,0 +1,79 @@
+id: bioasq
+name: BioASQ
+full_name: BioASQ Workshop on Large-Scale Biomedical Semantic Indexing and Question Answering
+type: workshop
+tier: minor
+areas: [nlp, ai, data]
+region: europe
+language: english
+frequency: annual
+organizer: NCSR Demokritos (Greece) with the Barcelona Supercomputing Center, Aristotle University of Thessaloniki, University of Padua and others; a lab of CLEF
+organizer_country: [europe]
+proceedings: CEUR Workshop Proceedings (CLEF Working Notes)
+archival: true
+typical:
+  deadline_months: [5]
+  conference_months: [9]
+links:
+  website: https://bioasq.org/
+notes:
+- Workshop of the BioASQ challenge on biomedical question answering, semantic indexing and information extraction; running since 2013
+- Held as a lab of the CLEF conference; the 2027 edition is the 15th
+- Participant papers appear in the CLEF Working Notes at CEUR-WS (2026 in Vol-4283, 2025 in Vol-4038); the lab overview appears in the Springer LNCS volume of CLEF
+- Regular papers have at least 10 pages, short papers 5 to 9 pages (2026 rules)
+- Lab registration is required before taking part; it closes on 16 April 2027 for the 2027 edition
+- Challenge test sets are released from January to June 2027
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 14th BioASQ
+  start: 2026-09-21
+  end: 2026-09-24
+  location: Jena, Germany (with CLEF 2026)
+  url: https://bioasq.org/workshop2026
+  deadlines:
+  - kind: other
+    date: 2026-04-23
+    label: Lab registration closes
+  - kind: submission
+    date: 2026-05-28
+    label: Participant papers
+  - kind: notification
+    date: 2026-06-30
+  - kind: camera_ready
+    date: 2026-07-06
+- year: 2027
+  label: 15th BioASQ
+  start: 2027-09-07
+  end: 2027-09-10
+  location: Bucharest, Romania (with CLEF 2027)
+  url: https://bioasq.org/workshop2027
+  deadlines:
+  - kind: other
+    date: 2027-04-16
+    tz: AoE
+    label: Lab registration closes
+  - kind: submission
+    date: 2027-05-21
+    tz: AoE
+    label: Participant papers
+  - kind: notification
+    date: 2027-06-21
+  - kind: camera_ready
+    date: 2027-07-02
+    tz: AoE
+sources:
+- https://bioasq.org/workshop2027
+- https://bioasq.org/workshop15/important_dates
+- https://bioasq.org/workshop2026
+- https://bioasq.org/workshop14/important_dates
+- https://bioasq.org/workshop14/submissions
+- https://bioasq.org/workshop14/proceedings
+- https://bioasq.org/workshop13/proceedings
+- https://bioasq.org/participate/schedule
+- https://bioasq.org/about/organisers
+- https://clef2027.clef-initiative.eu/dates/
+- https://portal.core.edu.au/conf-ranks/?search=BioASQ&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Workshop dates are those of the whole CLEF conference; the exact day of the BioASQ sessions is not given

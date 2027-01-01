@@ -1,0 +1,75 @@
+id: ditrare
+name: DiTraRe Symposium
+full_name: DiTraRe Interdisciplinary Symposium on Digital Transformation of Research
+type: conference
+tier: minor
+areas: [ai, data]
+region: europe
+language: english
+organizer: Leibniz ScienceCampus DiTraRe (FIZ Karlsruhe and Karlsruhe Institute of Technology)
+organizer_country: [europe]
+proceedings: Symposium proceedings on KITopen (KIT repository)
+archival: false
+rank:
+  core: Unranked
+fee: 150 EUR plus VAT (2027)
+typical:
+  deadline_months: [2, 10]
+  conference_months: [4, 12]
+links:
+  website: https://www.ditrare.de/en/symposium-2027
+notes:
+- Interdisciplinary symposium on how AI and digital tools change research, with a focus on data infrastructures
+- Computing topics include AI-ready research data, metadata and knowledge graphs, LLMs and agents for research data, and sensitive health data; other sessions cover law, ethics and science governance
+- Abstracts of up to 500 words for a talk or a poster; at least one author must present in person
+- Full papers are written after the symposium, up to 10 pages for talks and 5 pages for posters without references
+- Non-archival here because the proceedings are in the university repository, not a formal series, and no peer review of the full papers is stated
+- "First edition in December 2025 in Karlsruhe: over 80 participants, 21 posters selected from 25 submissions"
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st edition
+  start: 2025-12-02
+  end: 2025-12-03
+  location: Karlsruhe, Germany
+  url: https://www.ditrare.de/en/symposium-2025
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-10-26
+    tz: AoE
+    label: Poster papers (extended from 2025-10-17)
+  - kind: notification
+    date: 2025-11-07
+    label: Postponed from 2025-11-05
+  - kind: camera_ready
+    date: 2025-12-17
+    label: Proceedings papers
+- year: 2027
+  label: 2nd edition
+  start: 2027-04-06
+  end: 2027-04-07
+  location: Karlsruhe, Germany
+  url: https://www.ditrare.de/en/symposium-2027
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-02-08
+    tz: AoE
+    label: Abstracts for talks and posters
+  - kind: notification
+    date: 2027-03-05
+  - kind: other
+    date: 2027-03-19
+    label: Registration
+  - kind: camera_ready
+    date: 2027-05-31
+    label: Full papers for the proceedings
+sources:
+- https://www.ditrare.de/en/symposium-2027
+- https://www.ditrare.de/en/symposium-2027/call-for-contributions
+- https://www.ditrare.de/en/symposium-2027/event-information
+- https://www.ditrare.de/en/symposium-2027/register
+- https://www.ditrare.de/en/symposium-2025
+- https://portal.core.edu.au/conf-ranks/?search=DiTraRe&by=all&source=ICORE2026
+last_verified: 2027-01-01

@@ -1,0 +1,74 @@
+id: aifm
+name: AIFM
+full_name: International Conference on Artificial Intelligence and Foundation Model
+type: conference
+tier: minor
+areas: [ai, nlp, vision]
+region: china
+language: english
+frequency: annual
+organizer: Hosted by Chinese institutions with a new host each year (Xinjiang Technical Institute of Physics and Chemistry in 2026)
+organizer_country: [china]
+proceedings: ACM DL (2025 and 2026 editions)
+archival: true
+indexing: [EI Compendex, Scopus]
+fee: 570 USD with a paper, 225 USD listener or poster (2027)
+typical:
+  deadline_months: [7]
+  conference_months: [6, 9, 11]
+links:
+  website: https://www.icaifm.org/
+notes:
+- Topics are foundation model theory and training, model security, applications, and embodied intelligence and robotics
+- Young series; the 2027 edition is the 3rd
+- Nearly one hundred attendees in 2026, according to the site
+- The site says 2027 papers go to a conference proceedings series indexed by EI Compendex and Scopus; it does not name the publisher
+- The registration fee covers a 4-page paper, and extra pages are charged
+- Presenting with only an abstract is possible, without publication
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st edition
+  start: 2025-11-16
+  end: 2025-11-16
+  location: Beijing, China
+  url: https://www.icaifm.org/history2025
+- year: 2026
+  label: 2nd edition
+  start: 2026-06-27
+  end: 2026-06-27
+  location: Urumqi, China
+  url: https://www.icaifm.org/history2026
+- year: 2027
+  label: 3rd edition
+  start: 2027-09-17
+  end: 2027-09-19
+  location: Nantong, China
+  url: https://www.icaifm.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-07-01
+    label: Full papers
+  - kind: notification
+    date: 2027-08-01
+  - kind: camera_ready
+    date: 2027-08-15
+  - kind: other
+    date: 2027-08-30
+    label: Registration
+sources:
+- https://www.icaifm.org/
+- https://www.icaifm.org/Publication
+- https://www.icaifm.org/Registration
+- https://www.icaifm.org/history2026
+- https://www.icaifm.org/history2025
+- https://api.crossref.org/works/10.1145/3849493
+- https://api.crossref.org/works/10.1145/3786709
+- https://portal.core.edu.au/conf-ranks/?search=AIFM&by=all&source=ICORE2026
+unverified:
+- Publisher of the 2027 proceedings not stated
+- The site reports the 2025 event in Beijing, while the ACM record of the 2025 proceedings names Guangzhou
+- The 2026 report only gives June 27 (opening and close); a registration day before it is possible
+- Deadlines of the 2025 and 2026 editions are no longer on the site
+last_verified: 2027-01-01

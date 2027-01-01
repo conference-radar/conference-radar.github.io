@@ -1,0 +1,57 @@
+id: bnnio
+name: BNNIO
+full_name: International Symposium on Neural Networks and Intelligent Optimization
+type: conference
+tier: minor
+areas: [ai]
+region: china
+language: english
+frequency: annual
+organizer: Conference committee with chairs from Hainan University and Universiti Tun Hussein Onn Malaysia (the site names no sponsoring society)
+organizer_country: [china]
+proceedings: ACM DL (ICPS)
+archival: true
+fee: 716 USD regular, 687 USD student, 8 pages (2027)
+typical:
+  deadline_months: [12]
+  conference_months: [2]
+links:
+  website: https://www.bnnio.net/
+notes:
+- Small symposium on neural networks and optimization; the 2027 edition is the 2nd
+- The first edition in 2026 was called International Symposium on Biological Neural Networks and Intelligent Optimization and has proceedings in the ACM Digital Library, which list Zhuhai, China as the place
+- Each paper is reviewed by two or three reviewers; proceedings papers have at least 8 pages
+- Presentation without a published paper is possible with an abstract only
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: 2nd BNNIO
+  start: 2027-02-26
+  end: 2027-02-28
+  location: Haikou, China
+  url: https://www.bnnio.net/
+  deadlines:
+  - kind: submission
+    date: 2026-12-08
+    label: Full papers
+  - kind: notification
+    date: 2027-01-12
+  - kind: camera_ready
+    date: 2027-01-27
+  - kind: other
+    date: 2027-02-11
+    label: Registration
+sources:
+- https://www.bnnio.net/
+- https://www.bnnio.net/program
+- https://www.bnnio.net/gdgwbani
+- https://www.bnnio.net/committee
+- https://www.bnnio.net/registration
+- https://www.bnnio.net/2026
+- https://api.crossref.org/works/10.1145/3796551
+- https://portal.core.edu.au/conf-ranks/?search=BNNIO&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Exact dates of the 2026 edition are not on the official site
+- The publication page still describes ACM ICPS for the 2026 papers; the home page states it for the 2027 edition
+- No deadline time or time zone stated

@@ -1,0 +1,62 @@
+id: cammic
+name: CAMMIC
+full_name: International Conference on Applied Mathematics, Modelling and Intelligent Computing
+type: conference
+tier: minor
+areas: [ai, data, general]
+region: china
+language: english
+frequency: annual
+organizer: Conference committee with a host university each year, supported by the AEIC Academic Exchange Center (commercial conference organizer)
+organizer_country: [china]
+proceedings: ACM DL (ICPS) since 2025; SPIE in 2023 to 2025
+archival: true
+fee: 630 USD (2026, 8 pages)
+typical:
+  deadline_months: [3]
+  conference_months: [3, 4]
+links:
+  website: https://www.icammic.org/
+notes:
+- Tracks on data mining, machine learning, modelling and simulation, computational science and intelligent systems
+- Held every year since 2021; the 2026 edition was the 6th
+- Proceedings in the ACM Digital Library for 2025 and 2026, and with SPIE for 2023, 2024 and 2025 (2025 has both)
+- Each paper is reviewed by two or three reviewers
+- The 2024 edition was held at Henan University in Kaifeng, China on 19 and 20 April 2024; the official site says the 2025 edition was held in Fukuoka, Japan
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 6th CAMMIC
+  start: 2026-03-27
+  end: 2026-03-29
+  location: Shanghai, China
+  url: https://www.icammic.org/
+  deadlines:
+  - kind: submission
+    date: 2026-03-20
+    label: Full papers
+  - kind: notification
+    date: 2026-02-25
+  - kind: camera_ready
+    date: 2026-03-30
+    label: Final papers
+sources:
+- https://www.icammic.org/
+- https://www.icammic.org/program
+- https://www.icammic.org/call_for_paper
+- https://www.icammic.org/registration
+- https://www.icammic.org/CAMMIC2025
+- https://www.icammic.org/CAMMIC2024
+- https://api.crossref.org/works/10.1145/3817124
+- https://api.crossref.org/works/10.1145/3745533
+- https://api.crossref.org/works/10.1117/12.3071831
+- https://api.crossref.org/works/10.1117/12.3036538
+- https://api.crossref.org/works/10.1117/12.2686106
+- https://portal.core.edu.au/conf-ranks/?search=CAMMIC&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2026 home page lists the notification (2026-02-25) before the full paper date (2026-03-20), so the paper date was probably extended
+- The 2026 place comes from the ACM proceedings record, not from the conference site
+- The ACM and SPIE records give Shanghai for the 2025 edition while the official site says Fukuoka, Japan
+- CAMMIC 2027 not announced on the official site as of 2027-01-01
+- No deadline time or time zone stated

@@ -1,0 +1,63 @@
+id: dapic
+name: DAPIC
+full_name: International Conference on Digital Analysis and Processing, Intelligent Computation
+type: conference
+tier: minor
+areas: [general, ai, vision]
+region: korea
+language: english
+frequency: annual
+proceedings: IEEE Xplore
+archival: true
+fee: 530 USD regular author, 490 USD student, 400 USD online (2027, before 2027-01-09)
+typical:
+  deadline_months: [9]
+  conference_months: [2]
+links:
+  website: https://www.dapic.org/
+notes:
+- Young series started in 2025; all three editions are in Incheon, South Korea, in late February
+- Proceedings of 2025 and 2026 are in IEEE Xplore, each online about three months after the conference
+- Topics are signal, image, video and language processing plus intelligent, autonomic and high performance computing
+- Full papers of up to 8 pages; extra pages cost 70 USD each
+- Double-blind review by at least two reviewers, per the site
+- Abstract-only, listener and online participation are also offered
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 2nd DAPIC
+  start: 2026-02-26
+  end: 2026-02-28
+  location: Incheon, South Korea
+  url: https://ieeexplore.ieee.org/xpl/conhome/11522674/proceeding
+- year: 2027
+  label: 3rd DAPIC
+  start: 2027-02-26
+  end: 2027-02-28
+  location: Harbor Park Hotel, Incheon, South Korea
+  url: https://www.dapic.org/
+  deadlines:
+  - kind: submission
+    date: 2026-09-14
+  - kind: notification
+    date: 2026-12-14
+  - kind: other
+    date: 2027-01-09
+    label: Registration
+sources:
+- https://www.dapic.org/
+- https://www.dapic.org/submission.html
+- https://www.dapic.org/cfp.html
+- https://www.dapic.org/paper-registration.html
+- https://www.dapic.org/venue.html
+- https://www.dapic.org/program.html
+- https://api.crossref.org/works/10.23919/dapic.2026.00030
+- https://api.crossref.org/works/10.1109/dapic66097.2025.00112
+- https://portal.core.edu.au/conf-ranks/?search=DAPIC&by=all&source=ICORE2026
+unverified:
+- The site does not name an organizing society or institution
+- Dates and place of the 2026 edition come from the IEEE record at Crossref; the conference site now shows only 2027
+- The site does not name the publisher for the 2027 proceedings
+- CCF 2026 list not checked directly (ccf.org.cn could not be opened)
+- No deadline time or time zone stated
+last_verified: 2027-01-01

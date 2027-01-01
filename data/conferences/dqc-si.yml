@@ -1,0 +1,57 @@
+id: dqc-si
+name: DQC-SI
+full_name: Workshop on Distributed Quantum Computing Systems and Infrastructure
+type: workshop
+tier: minor
+areas: [systems, networking]
+region: north-america
+language: english
+organizer: Florida Atlantic University, Oak Ridge National Laboratory and George Mason University; co-located with IEEE Quantum Week (QCE)
+organizer_country: [usa]
+proceedings: IEEE Xplore (QCE proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [6, 7]
+  conference_months: [9]
+links:
+  website: https://dqc-si.com/
+notes:
+- Workshop on systems and infrastructure for distributed quantum computing, from interconnects and networks to compilers and applications
+- No edition before 2026 was found
+- Research, work-in-progress and position papers of up to 4 pages including references, in IEEE format, with single-blind review
+- The 2026 program had invited talks and 11 contributed papers in three sessions
+- Registration is through IEEE Quantum Week
+- Different from the DQC workshop at the same conference, run by the Quantum Software Consortium
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: With IEEE QCE 2026
+  start: 2026-09-18
+  end: 2026-09-18
+  location: Toronto, Canada (with IEEE QCE 2026)
+  url: https://dqc-si.com/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-06-29
+    tz: AoE
+    label: Paper abstract (extended from 2026-06-22)
+  - kind: submission
+    date: 2026-07-09
+    tz: AoE
+    label: Full paper (extended from 2026-06-29)
+  - kind: notification
+    date: 2026-07-20
+  - kind: camera_ready
+    date: 2026-07-27
+sources:
+- https://dqc-si.com/
+- https://qce.quantum.ieee.org/2026/submission-deadlines/
+- https://qce.quantum.ieee.org/2026/wp-content/uploads/sites/13/2026/08/QCE26-WKS-TUT-PN-BOF-Schedule-V267.pdf
+- https://portal.core.edu.au/conf-ranks/?search=DQC-SI&by=all&source=ICORE2026
+unverified:
+- The workshop site still shows the original June 22 and June 29 dates; the extended dates are the common ones for QCE26 workshop papers
+- 2027 edition not announced yet
+last_verified: 2027-01-01

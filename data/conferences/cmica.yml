@@ -1,0 +1,53 @@
+id: cmica
+name: CMICA
+full_name: International Conference on Computational Methods, Intelligent Control and Aerospace
+type: conference
+tier: minor
+areas: [ai, general]
+region: china
+language: english
+frequency: multiple-per-year
+organizer: CMICA organizing committee, with chairs from Central South University and Harbin Institute of Technology (2026 Winter)
+organizer_country: [china]
+proceedings: ACM Digital Library (2nd edition, 2026); the publisher of the winter edition is not named
+archival: true
+fee: 530 USD (3,600 CNY) per paper, 500 USD for students, 210 USD without a paper (2026 Winter)
+typical:
+  deadline_months: [9]
+  conference_months: [11]
+links:
+  website: https://www.cmica.net/
+notes:
+- Covers intelligent control, computational methods including AI and machine learning, and aerospace systems
+- The 2nd edition (CMICA 2026) was in Changsha, China, with proceedings published by ACM
+- A separate winter edition (International Winter Conference) was announced for November 2026 in Harbin and is described as the inaugural one
+- Single-blind review by at least two reviewers; one registration covers 5 pages
+- Papers that are not presented are left out of the proceedings
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: CMICA 2026 Winter
+  start: 2026-11-27
+  end: 2026-11-29
+  location: Harbin, China
+  url: https://www.cmica.net/
+  deadlines:
+  - kind: submission
+    date: 2026-09-25
+    label: Full papers
+  - kind: notification
+    date: 2026-10-30
+  - kind: camera_ready
+    date: 2026-11-13
+sources:
+- https://www.cmica.net/
+- https://www.cmica.net/submission/
+- https://www.cmica.net/registration/
+- https://www.cmica.net/committee/
+- https://www.cmica.net/venue/
+- https://api.crossref.org/works/10.1145/3846279.3846324
+- https://portal.core.edu.au/conf-ranks/?search=CMICA&by=all&source=ICORE2026
+unverified:
+- Publisher of the 2026 Winter proceedings
+- Exact dates of the 2025 edition and of the 2026 edition in Changsha
+last_verified: 2027-01-01
