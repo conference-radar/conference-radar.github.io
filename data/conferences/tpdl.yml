@@ -7,7 +7,7 @@ areas: [data, ai]
 region: europe
 language: english
 frequency: annual
-organizer: Host university each year (University of the Algarve in 2026)
+organizer: Host university each year (University of the Algarve in 2026, University of Padua and Ca' Foscari University of Venice in 2027)
 organizer_country: [europe]
 proceedings: Springer LNCS
 archival: true
@@ -17,7 +17,7 @@ typical:
   deadline_months: [4, 5]
   conference_months: [9]
 links:
-  website: https://www.tpdl.eu/
+  website: https://tpdl.eu/
 notes:
 - The European digital library conference; called ECDL until 2010
 - Proceedings in Springer LNCS (2025 is LNCS volume 16097); in 2026 short, demo and doctoral consortium papers go to
@@ -25,6 +25,8 @@ notes:
 - Research and practitioner papers up to 15 pages plus references in LNCS style; separate short paper, demo and
   doctoral consortium tracks with later deadlines
 - 2025 (29th edition) was in Tampere, Finland, co-located with ADBIS 2025; 2026 (30th edition) in Faro, Portugal
+- 2027 (31st edition) in Venice, Italy, again with ADBIS; two tracks (computer science foundations, and digital humanities) share the same deadlines
+- 2027 page limits without references are 15 for full papers, 8 for short and vision papers, 6 for demos and 4 for the doctoral consortium
 - CORE B in ICORE2026
 editions:
 - year: 2025
@@ -93,7 +95,35 @@ editions:
     time: "23:59"
     tz: AoE
     label: Doctoral consortium (2nd call)
+- year: 2027
+  label: 31st TPDL
+  start: 2027-09-27
+  end: 2027-09-29
+  location: San Servolo Island, Venice, Italy (co-located with ADBIS 2027)
+  url: https://tpdl2027.dei.unipd.it/
+  status: tentative
+  deadlines:
+  - kind: other
+    date: 2027-02-20
+    time: "23:59"
+    tz: AoE
+    label: Workshop proposals
+  - kind: abstract
+    date: 2027-04-02
+    time: "23:59"
+    tz: AoE
+    label: Both tracks
+  - kind: submission
+    date: 2027-04-09
+    time: "23:59"
+    tz: AoE
+    label: Both tracks
 sources:
+- https://tpdl.eu/
+- https://tpdl2027.dei.unipd.it/
+- https://tpdl2027.dei.unipd.it/dates.html
+- https://tpdl2027.dei.unipd.it/call-for-papers.html
+- https://tpdl2027.dei.unipd.it/call-for-workshops.html
 - https://tpdl2026.ualg.pt/
 - https://tpdl2026.ualg.pt/important-dates/
 - https://tpdl2026.ualg.pt/call-for-papers/
@@ -104,6 +134,6 @@ sources:
 - https://tpdl2025.github.io/Calls/researchtrack.html
 - https://portal.core.edu.au/conf-ranks/?search=TPDL&by=all&source=ICORE2026&sort=atitle&page=1
 unverified:
-- TPDL 2027 dates and location not announced as of 2026-10-17 (series site tpdl.eu has a TLS certificate error; it also failed in a browser on 2026-12-23 for the same reason)
+- The 2027 deadlines are marked tentative on the official site; notification and camera-ready dates are to be announced
 - Series steering body not named on the 2025 site (only the Tampere University general chairs)
-last_verified: 2026-10-17
+last_verified: 2027-01-01
