@@ -39,6 +39,9 @@ editions:
   deadlines:
   - kind: notification
     date: 2027-06-20
+  - kind: other
+    date: 2027-09-01
+    label: Registration
 sources:
 - https://miel.elfak.ni.ac.rs/
 - https://miel.elfak.ni.ac.rs/ImportantDates
@@ -46,7 +49,6 @@ sources:
 - https://api.crossref.org/works/10.1109/miel66332.2025.11261103
 - https://api.crossref.org/works/10.1109/miel58498.2023.10315807
 - https://portal.core.edu.au/conf-ranks/?search=MIEL&by=all&source=ICORE2026
-last_verified: 2027-01-01
+last_verified: 2027-01-02
 unverified:
-- The conference site miel.elfak.ni.ac.rs has an incomplete TLS certificate chain and did not open with curl on 2027-01-01; its text was read through a web reader, and the 2023 and 2025 dates come from the IEEE record of the papers
 - The 2027 abstract deadline differs between two pages of the site (2027-05-30 on the dates page, 2027-04-25 in the author instructions), and the full paper deadline is printed as 2025-09-05, so neither is listed
