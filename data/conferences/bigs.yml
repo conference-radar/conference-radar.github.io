@@ -12,6 +12,7 @@ organizer_country: [international]
 proceedings: AIS eLibrary (optional for authors)
 archival: true
 typical:
+  deadline_months: [10]
   conference_months: [12]
 links:
   website: https://brightinternet.org/
@@ -21,6 +22,7 @@ notes:
 - The 2025 edition had an academic track for original research and a practice track with panels
 - Publication in the proceedings is optional; the AIS eLibrary holds three papers from 2025
 - Open to AIS members and non-members
+- Double-blind review; completed papers have at most 15 pages and research-in-progress papers at most 8 pages
 - Not listed in ICORE2026
 editions:
 - year: 2025
@@ -29,20 +31,34 @@ editions:
   location: Online (before ICIS 2025, Nashville, USA)
   url: https://aisel.aisnet.org/bigs2025/
   status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-11-07
+    label: Papers (extended from 2025-10-18)
+  - kind: notification
+    date: 2025-11-22
 - year: 2026
   start: 2026-12-11
   end: 2026-12-11
   location: Online (before ICIS 2026, Lisbon, Portugal)
-  url: https://icis2026.aisconferences.org/events/ancillary-meetings-and-call-for-papers/
+  url: https://brightinternet.org/bigs2026/call-for-papers/
   status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-10-17
+    label: Papers (extended from 2026-10-03)
+  - kind: notification
+    date: 2026-11-15
 sources:
+- https://brightinternet.org/bigs2026/call-for-papers/
+- https://brightinternet.org/bigs2025/call-for-papers/
+- https://brightinternet.org/bi-global-symposium/
 - https://aisel.aisnet.org/bigs/
 - https://aisel.aisnet.org/bigs2025/
 - https://icis2026.aisconferences.org/events/ancillary-meetings-and-call-for-papers/
 - https://icis2025.aisconferences.org/events/ancillary-meetings-and-call-for-papers/
 - https://portal.core.edu.au/conf-ranks/?search=BIGS&by=all&source=ICORE2026
-last_verified: 2027-01-01
+last_verified: 2027-01-02
 unverified:
-- Submission deadlines, because the symposium website could not be read
 - No 2026 papers in the AIS eLibrary yet
 - No 2027 edition announced yet
