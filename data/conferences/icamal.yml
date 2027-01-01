@@ -1,0 +1,61 @@
+id: icamal
+name: iCaMaL
+full_name: International Conference on Automation in Manufacturing, Transportation and Logistics
+type: conference
+tier: minor
+areas: [systems, ai, general]
+region: china
+language: english
+frequency: irregular
+organizer: iCaMaL steering committee (chair MengChu Zhou, Zhejiang Gongshang University; co-chair Wenfeng Li, Wuhan University of Technology)
+organizer_country: [china]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  deadline_months: [5]
+  conference_months: [8]
+links:
+  website: https://www.icamal2026.com/
+notes:
+- Covers automation and control for intelligent manufacturing, smart transportation and logistics
+- Papers of up to 6 pages in IEEE format; accepted papers are submitted for inclusion in IEEE Xplore
+- Early editions were academic meetings without papers; the paper track started with the Wuhan edition, followed by Hong Kong (2024)
+- The 2026 site mentions extended versions of selected papers in journal special issues, including IEEE T-ASE
+- Presentations are in English; the 2026 edition also had online sessions
+- Not listed in CORE ICORE2026
+editions:
+- year: 2024
+  start: 2024-08-07
+  end: 2024-08-09
+  location: Hong Kong
+- year: 2026
+  start: 2026-08-12
+  end: 2026-08-14
+  location: Hangzhou, China
+  url: https://www.icamal2026.com/
+  deadlines:
+  - kind: submission
+    date: 2026-05-25
+    label: Regular papers (extended from 2026-03-31)
+  - kind: submission
+    date: 2026-05-25
+    label: Special session papers (extended from 2026-04-15)
+  - kind: notification
+    date: 2026-06-10
+    label: Extended from 2026-05-15
+  - kind: camera_ready
+    date: 2026-06-20
+    label: Extended from 2026-06-15
+sources:
+- https://www.icamal2026.com/
+- https://www.icamal2026.com/index/page.html?id=1826
+- https://www.icamal2026.com/index/page.html?id=1822
+- https://www.icamal2026.com/index/page.html?id=1823
+- https://www.icamal2026.com/index/page.html?id=1898
+- https://api.crossref.org/works/10.1109/icamal62577.2024.10919789
+- https://portal.core.edu.au/conf-ranks/?search=iCaMaL&by=all&source=ICORE2026
+unverified:
+- Next edition after 2026 not announced as of 2027-01-01
+- No official page found for a 2025 edition, so the frequency is not clear
+- IEEE Xplore inclusion of the 2026 papers not checked
+last_verified: 2027-01-01

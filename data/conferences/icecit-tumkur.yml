@@ -1,0 +1,38 @@
+id: icecit-tumkur
+name: ICECIT (Tumkur)
+full_name: International Conference on Emerging Computation and Information Technologies
+type: conference
+tier: minor
+areas: [ai, software, data, general]
+region: south-asia
+language: english
+frequency: irregular
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [12]
+links:
+  website: https://ieeexplore.ieee.org/xpl/conhome/11450489/proceeding
+notes:
+- Two-day IEEE conference on AI, data, cloud and software topics, held in Tumkur (Tumakuru), Karnataka
+- 2nd edition in December 2017; the next edition with IEEE proceedings found was in December 2025
+- Not the Bangladesh ICECIT (Electronics, Communications and Information Technology, Khulna)
+- Not listed in ICORE2026
+editions:
+- year: 2017
+  label: 2nd edition
+  start: 2017-12-15
+  end: 2017-12-16
+  location: Tumakuru, India
+- year: 2025
+  start: 2025-12-19
+  end: 2025-12-20
+  location: Tumkur, India
+sources:
+- https://api.crossref.org/works/10.1109/icecit67774.2025.11450948
+- https://api.crossref.org/works/10.1109/icecit.2017.8453332
+- https://portal.core.edu.au/conf-ranks/?search=ICECIT&by=all&source=ICORE2026
+unverified:
+- No conference website was found; dates and places come from the records IEEE deposited with Crossref
+- Organizer, its country and submission deadlines not confirmed
+last_verified: 2027-01-01

@@ -1,0 +1,60 @@
+id: ieid
+name: IEID
+full_name: International Conference on Intelligent Equipment and Industrial Design
+type: conference
+tier: minor
+areas: [systems, ai, general]
+region: china
+language: english
+frequency: annual
+organizer: Host university with AEIC Academic Exchange Information Center; Zhongyuan University of Technology and Zhengzhou Advanced Research Institute of Harbin Institute of Technology in 2026
+organizer_country: [china]
+proceedings: IEEE Xplore (2025); the 2027 publisher is not named yet
+archival: true
+fee: 570 USD or 3,800 CNY per 4-page paper, 60 USD or 400 CNY per extra page (2027)
+typical:
+  deadline_months: [6]
+  conference_months: [8, 9]
+links:
+  website: https://www.icieid.org/
+notes:
+- Annual since 2025, with a different host university in China each time
+- Covers robotics, industrial IoT, control systems, fault diagnosis, smart sensors and human-machine interaction
+- The 2025 edition was supported by the IEEE Industrial Electronics Society and met online
+- More than 200 participants in 2026
+- Abstract-only submission is possible for a talk without a paper
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 2nd edition
+  start: 2026-09-23
+  end: 2026-09-25
+  location: Zhengzhou, China
+  url: https://www.icieid.org/2026
+- year: 2027
+  label: 3rd edition
+  start: 2027-08-13
+  end: 2027-08-15
+  location: Nanjing, China
+  url: https://www.icieid.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-06-14
+  - kind: notification
+    date: 2027-07-14
+  - kind: other
+    date: 2027-07-29
+    label: Registration
+sources:
+- https://www.icieid.org/
+- https://www.icieid.org/2026
+- https://www.icieid.org/2025
+- https://www.icieid.org/Publication
+- https://www.icieid.org/registration
+- https://www.icieid.org/submission
+- https://api.crossref.org/works/10.1109/ieid65666.2025.11255801
+- https://portal.core.edu.au/conf-ranks/?search=IEID&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The site says only that 2027 papers go to conference proceedings submitted to EI Compendex and Scopus; the publisher of the 2026 and 2027 proceedings is not stated

@@ -1,0 +1,81 @@
+id: dpcp
+name: CP/SAT DP
+full_name: CP/SAT Doctoral Program (Doctoral Program of the CP and SAT Conferences)
+type: workshop
+tier: minor
+areas: [ai, general]
+region: worldwide
+language: english
+frequency: annual
+organizer: Doctoral program chairs, held with the CP and SAT conferences
+organizer_country: [international]
+proceedings: None (papers made available online)
+archival: false
+typical:
+  deadline_months: [5, 6]
+  conference_months: [7, 8]
+links:
+  website: https://satcpdp26.github.io/
+notes:
+- Two-day program for research students in constraint programming and satisfiability, with student talks, posters, review training, mentoring and invited talks
+- Was the one-day Doctoral Program of the CP conference in 2024 (Girona); joint with SAT in 2025 (Glasgow) and 2026 (Lisbon, FLoC)
+- Original papers up to 8 pages plus one page of references in LIPIcs format; students with a paper accepted at CP or SAT can send a 2-page extended abstract
+- All reasonable submissions are accepted; double-blind review for papers, single-blind for extended abstracts
+- Accepted papers are put online but not formally published, so they can be reused in other submissions
+- Every participant reviews a paper, and attendance in person is required
+- Financial support is available for some students
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: With CP 2025 and SAT 2025
+  start: 2025-08-10
+  end: 2025-08-11
+  location: Glasgow, UK
+  url: https://satcpdp25.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-06-10
+    tz: AoE
+    label: Extended from 2025-06-08
+  - kind: notification
+    date: 2025-06-25
+  - kind: camera_ready
+    date: 2025-07-22
+    tz: AoE
+    label: Extended from 2025-07-15
+- year: 2026
+  label: With CP 2026 and SAT 2026 (FLoC 2026)
+  start: 2026-07-18
+  end: 2026-07-19
+  location: Lisbon, Portugal
+  url: https://satcpdp26.github.io/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-05-07
+    tz: AoE
+    label: Extended from 2026-05-05
+  - kind: submission
+    date: 2026-05-14
+    tz: AoE
+    label: Extended from 2026-05-12
+  - kind: other
+    date: 2026-05-19
+    tz: AoE
+    label: Financial support requests
+  - kind: notification
+    date: 2026-06-02
+  - kind: camera_ready
+    date: 2026-06-09
+    tz: AoE
+sources:
+- https://satcpdp26.github.io/
+- https://satcpdp25.github.io/
+- https://cp2025.a4cp.org/
+- https://cp2024.a4cp.org/cfdp.html
+- https://portal.core.edu.au/conf-ranks/?search=DPCP&by=all&source=ICORE2026
+unverified:
+- The 2026 news item gives the new abstract deadline as May 5, but the important dates list shows May 7
+- 2027 edition not announced yet (checked 2027-01-01)
+last_verified: 2027-01-01

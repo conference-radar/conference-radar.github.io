@@ -1,0 +1,67 @@
+id: dacs
+name: DACS
+full_name: International Conference on Data Analytics and Cyber Security
+type: conference
+tier: minor
+areas: [security, data, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: DACS steering committee with a host university (NIT Rourkela in 2026, Texas Woman's University in 2027)
+organizer_country: [international]
+proceedings: Springer LNNS (planned for 2026; the 2027 publisher is pending approval)
+archival: true
+fee: 8000 INR for Indian authors; 250 USD, or 200 USD for students, for other authors (2026)
+typical:
+  deadline_months: [7, 10]
+  conference_months: [12]
+links:
+  website: https://icdacs.github.io/
+notes:
+- Conference on data analytics, cyber security, their overlap (threat detection, security analytics) and emerging topics such as LLMs, IoT and quantum computing
+- Started as a symposium at larger conferences (SPTIoT with IEEE TrustCom from 2017, AINet with IEEE ISPA and COMPSAC in 2021 to 2023); independent under the DACS name since 2024
+- Held in India in 2024 (Bodh Gaya), 2025 (Amravati) and 2026 (Rourkela); the 2027 edition moves to Texas, USA
+- Papers of up to 12 pages in Springer format through Microsoft CMT; up to 3 extra pages for a fee (2026)
+- The 2026 site says Springer checks the selected papers before publishing them in LNNS
+- Extended versions of outstanding papers are recommended to journals such as SN Computer Science
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 9th DACS
+  start: 2026-12-21
+  end: 2026-12-23
+  location: Rourkela, India
+  url: https://icdacs.github.io/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-10-20
+  - kind: notification
+    date: 2026-11-10
+  - kind: camera_ready
+    date: 2026-11-30
+- year: 2027
+  label: 10th DACS
+  start: 2027-12-17
+  end: 2027-12-18
+  location: Denton, Texas, USA
+  url: https://icdacs.github.io/2027/
+  deadlines:
+  - kind: submission
+    date: 2027-07-15
+  - kind: notification
+    date: 2027-09-30
+  - kind: camera_ready
+    date: 2027-10-31
+sources:
+- https://icdacs.github.io/
+- https://icdacs.github.io/2026/
+- https://icdacs.github.io/2026/cfp.html
+- https://icdacs.github.io/2026/Submission.html
+- https://icdacs.github.io/2026/Registration.html
+- https://icdacs.github.io/2026/camera-ready.html
+- https://icdacs.github.io/2027/
+- https://portal.core.edu.au/conf-ranks/?search=DACS&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Publisher of the 2027 proceedings (the site says approval pending)
+- "Camera-ready 2026: the camera-ready page shows 2026-12-10, the home page 2026-11-30"

@@ -1,0 +1,65 @@
+id: imcs
+name: IMCS
+full_name: International Meeting on Chemical Sensors
+type: conference
+tier: minor
+areas: [general]
+region: worldwide
+language: english
+frequency: biennial
+organizer: IMCS steering committee with a local host (Concordia University in 2027)
+organizer_country: [international]
+proceedings: None (abstract-based meeting; optional peer-reviewed journal focus issue, ECS Sensors Plus in 2027)
+archival: false
+typical:
+  deadline_months: [12, 1]
+  conference_months: [6, 7]
+links:
+  website: https://imcs2027.com/
+notes:
+- Interdisciplinary sensor meeting held since 1983 (first edition in Fukuoka, Japan); 20th edition in Freiburg 2025, 21st in Montreal 2027
+- 2027 sessions include AI and machine learning for sensing, IoT and signal processing for sensors, MEMS/NEMS and CMOS compatible sensors, wearable sensors, microfluidics and quantum sensing, next to chemical sensing materials
+- Selection is by abstract, submitted to one of the special sessions
+- Presenters can later send a full paper to a separate peer-reviewed focus issue; acceptance to the meeting does not guarantee acceptance there (as stated in 2025)
+- The 2027 focus issue in ECS Sensors Plus opens on 2027-04-20, with article charges waived for authors who contribute to the meeting
+- The 2025 edition had 260 participants
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 20th IMCS
+  start: 2025-06-22
+  end: 2025-06-26
+  location: Konzerthaus Freiburg, Freiburg, Germany
+  url: https://imcs2025.com/
+- year: 2027
+  label: 21st IMCS
+  start: 2027-07-11
+  end: 2027-07-14
+  location: John Molson School of Business, Concordia University, Montreal, Canada
+  url: https://imcs2027.com/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-12-21
+    time: "23:55"
+    tz: EST
+    label: Abstracts
+  - kind: submission
+    date: 2027-01-18
+    time: "23:55"
+    tz: EST
+    label: Abstracts for sessions S12 (quantum sensing) and S-B (batteries and electrification) only
+sources:
+- https://imcs2027.com/
+- https://imcs2027.com/topics/
+- https://imcs2027.com/ecs-sensors-plus-imcs-2027/
+- https://imcs2027.com/committees/
+- https://imcs2027.com/venue-and-hotel/
+- https://imcs2025.com/
+- https://imcs2025.com/faq/
+- https://imcs2025.com/publication/
+- https://portal.core.edu.au/conf-ranks/?search=IMCS&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Abstract deadlines of the 2025 edition are no longer shown on its site
+- The 2027 site gives only "Feb 2027" for abstract acceptance, and does not say whether an abstract book is published

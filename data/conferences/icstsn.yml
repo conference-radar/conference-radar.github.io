@@ -1,0 +1,45 @@
+id: icstsn
+name: ICSTSN
+full_name: International Conference on Smart Technologies and Systems for Next Generation Computing
+type: conference
+tier: minor
+areas: [ai, security, networking, general]
+region: south-asia
+language: english
+frequency: annual
+organizer_country: [india]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [3, 4, 7, 11]
+notes:
+- Held in Villupuram, India, every year since 2022 (March 2022, April 2023, July 2024, November 2025)
+- Papers cover AI, IoT, wireless sensor networks, security, cloud computing and digital twins
+- Proceedings are published by IEEE
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 3rd edition
+  start: 2024-07-18
+  end: 2024-07-19
+  location: Villupuram, India
+  url: https://doi.org/10.1109/icstsn61422.2024.10670946
+  status: confirmed
+- year: 2025
+  label: 4th edition
+  start: 2025-11-20
+  end: 2025-11-21
+  location: Villupuram, India
+  url: https://doi.org/10.1109/icstsn67075.2025.11397913
+  status: confirmed
+sources:
+- https://api.crossref.org/works/10.1109/icstsn67075.2025.11397913
+- https://api.crossref.org/works/10.1109/icstsn61422.2024.10670946
+- https://api.crossref.org/works/10.1109/icstsn57873.2023.10151600
+- https://api.crossref.org/works/10.1109/icstsn53084.2022.9761367
+- https://portal.core.edu.au/conf-ranks/?search=ICSTSN&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Dates and location are taken from the IEEE proceedings record (Crossref); no official conference site was found
+- Organizer and submission deadlines are not confirmed
+- No next edition found

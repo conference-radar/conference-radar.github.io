@@ -1,0 +1,40 @@
+id: icfcr
+name: ICFCR
+full_name: International Conference on Futuristic Technologies in Control Systems and Renewable Energy
+type: conference
+tier: minor
+areas: [general]
+region: south-asia
+language: english
+frequency: biennial
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [7, 9]
+notes:
+- Conference on control systems, power and renewable energy
+- "Held every two years in Kerala, India: Malappuram in 2020, 2022 and 2024, Kuttippuram in 2026"
+- Held in September, except in July in 2022
+- Papers are published by IEEE
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  start: 2024-09-25
+  end: 2024-09-26
+  location: Malappuram, India
+  url: https://doi.org/10.1109/icfcr64128.2024
+- year: 2026
+  start: 2026-09-23
+  end: 2026-09-24
+  location: Kuttippuram, India
+  url: https://doi.org/10.1109/icfcr70898.2026
+sources:
+- https://api.crossref.org/works/10.1109/icfcr70898.2026
+- https://api.crossref.org/works/10.1109/icfcr64128.2024
+- https://api.crossref.org/works/10.1109/icfcr54831.2022
+- https://api.crossref.org/works/10.1109/icfcr50903.2020
+- https://portal.core.edu.au/conf-ranks/?search=ICFCR&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The conference website was not found, so dates come from the metadata IEEE registered for the proceedings DOI
+- Organizer, submission deadlines and the next edition not found

@@ -1,0 +1,40 @@
+id: icwite
+name: IEEE ICWITE
+full_name: IEEE International Conference for Women in Innovation, Technology and Entrepreneurship
+type: conference
+tier: minor
+areas: [ai, systems, general]
+region: south-asia
+language: english
+frequency: irregular
+organizer: IEEE Bangalore Section
+organizer_country: [india]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [2, 7, 9, 12]
+links:
+  website: https://icwite.ieeebangalore.org/
+notes:
+- First held in December 2022
+- Held in Bengaluru every time so far (2022, 2024, 2025, 2026)
+- Recent papers are mostly applied AI, IoT, security, robotics and hardware design
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-09-26
+  end: 2025-09-27
+  location: Bengaluru, India
+- year: 2026
+  start: 2026-07-24
+  end: 2026-07-25
+  location: Bengaluru, India
+sources:
+- https://api.crossref.org/works/10.1109/icwite70404.2026.11765942
+- https://api.crossref.org/works/10.1109/icwite64848.2025.11306983
+- https://api.crossref.org/works/10.1109/icwite59797.2024.10503360
+- https://portal.core.edu.au/conf-ranks/?search=ICWITE&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- No official call page found for 2025 or 2026, so the paper deadlines are missing; dates and places come from the IEEE proceedings records
+- The conference website did not open on 2027-01-01, so the organizer is taken from its web address only

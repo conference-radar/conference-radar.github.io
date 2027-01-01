@@ -1,0 +1,67 @@
+id: sf-sbseg
+name: Salão de Ferramentas (SBSeg)
+full_name: Salão de Ferramentas do SBSeg (Tools Session of the Brazilian Symposium on Cybersecurity)
+type: workshop
+tier: domestic
+areas: [security]
+region: latin-america
+language: mixed
+frequency: annual
+organizer: SBC (Sociedade Brasileira de Computação), co-located with SBSeg
+organizer_country: [other]
+proceedings: SBC OpenLib (SOL), Anais Estendidos do SBSeg
+archival: true
+typical:
+  deadline_months: [6, 7]
+  conference_months: [9]
+links:
+  website: https://www.sbseg2026.uff.br/chamadas/sf/
+notes:
+- Tools and demonstration track of SBSeg with its own call, reviewers and papers, for security software and systems
+- The 2025 edition was the 9th
+- Papers of up to 10 pages (8 for the body, 2 for references and appendices), in Portuguese or English, SBC template, sent through JEMS3
+- Open-source and closed-source tools are both accepted, but only open-source ones can win awards; a technical video is required
+- Single-blind review in 2026, double-blind in 2025
+- Every accepted tool must be demonstrated at SBSeg by a registered author, and its artifacts are evaluated
+- Papers are published open access in the extended proceedings of SBSeg (21 tool papers in 2026)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 9th edition
+  start: 2025-09-01
+  end: 2025-09-04
+  location: Foz do Iguaçu, Brazil (with SBSeg 2025)
+  url: https://sbseg2025.ppgia.pucpr.br/chamadas/sf/
+  deadlines:
+  - kind: other
+    date: 2025-06-06
+    label: Paper registration
+  - kind: submission
+    date: 2025-06-09
+  - kind: notification
+    date: 2025-07-03
+  - kind: camera_ready
+    date: 2025-07-10
+- year: 2026
+  start: 2026-09-01
+  end: 2026-09-04
+  location: Armação dos Búzios, Brazil (with SBSeg 2026)
+  url: https://www.sbseg2026.uff.br/chamadas/sf/
+  deadlines:
+  - kind: submission
+    date: 2026-07-24
+  - kind: notification
+    date: 2026-08-03
+  - kind: camera_ready
+    date: 2026-08-12
+sources:
+- https://www.sbseg2026.uff.br/chamadas/sf/
+- https://sbseg2025.ppgia.pucpr.br/chamadas/sf/
+- https://sol.sbc.org.br/index.php/sbseg_estendido/issue/view/1730
+- https://sol.sbc.org.br/index.php/sbseg_estendido/issue/archive
+- https://portal.core.edu.au/conf-ranks/?search=Salao+de+Ferramentas&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Day of the tools session within SBSeg (the edition dates are those of SBSeg)
+- The English name is a translation
+- No 2027 edition found on the pages checked

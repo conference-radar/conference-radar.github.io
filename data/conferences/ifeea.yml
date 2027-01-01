@@ -1,0 +1,63 @@
+id: ifeea
+name: IFEEA
+full_name: International Forum on Electrical Engineering and Automation
+type: conference
+tier: minor
+areas: [general, systems]
+region: china
+language: english
+frequency: annual
+organizer: Host university with AEIC Academic Exchange Information Center; Chang'an University in 2025
+organizer_country: [china]
+proceedings: IEEE Xplore
+archival: true
+indexing: [EI, Scopus]
+fee: 570 USD or 3,800 CNY per 4-page paper, 55 USD or 400 CNY per extra page (2026)
+typical:
+  deadline_months: [11]
+  conference_months: [11]
+links:
+  website: https://www.ifeea.info/
+notes:
+- Held in China each year with a different host university, in November from 2024 to 2026; 13th edition in 2026
+- Covers power systems, power electronics, control, automation, circuits and signal processing
+- Proceedings in IEEE Xplore, indexed by EI Compendex and Scopus
+- The paper deadline was only two weeks before the 2026 conference
+- More than 200 participants in 2025, more than 150 in 2024
+- Talks or posters without a paper are possible
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 12th edition
+  start: 2025-11-07
+  end: 2025-11-09
+  location: Xi'an, China
+  url: https://www.ifeea.info/2025
+- year: 2026
+  label: 13th edition
+  start: 2026-11-20
+  end: 2026-11-22
+  location: Wuhan, China
+  url: https://www.ifeea.info/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-11-06
+    label: Full papers
+  - kind: camera_ready
+    date: 2026-11-20
+  - kind: other
+    date: 2026-11-21
+    label: Registration
+sources:
+- https://www.ifeea.info/
+- https://www.ifeea.info/2025
+- https://www.ifeea.info/2024
+- https://www.ifeea.info/Publication
+- https://www.ifeea.info/registration
+- https://api.crossref.org/works/10.1109/ifeea66847.2025.11388396
+- https://portal.core.edu.au/conf-ranks/?search=IFEEA&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- No 2027 edition announced yet
+- Deadline time zone not stated

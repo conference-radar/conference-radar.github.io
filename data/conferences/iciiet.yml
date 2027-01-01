@@ -1,0 +1,38 @@
+id: iciiet
+name: ICIIET
+full_name: International Conference on Intelligent Innovations in Engineering and Technology
+type: conference
+tier: minor
+areas: [general, ai, security, communications]
+region: south-asia
+language: english
+frequency: irregular
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  conference_months: [9, 12]
+links:
+  website: https://ieeexplore.ieee.org/xpl/conhome/11373939/proceeding
+notes:
+- Held in Coimbatore, India, in September 2022 and December 2025
+- Proceedings of both editions are in IEEE Xplore
+- The 2025 papers cover deep learning, post-quantum encryption, 6G spectrum allocation, microservice security and sensors
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-12-04
+  end: 2025-12-06
+  location: Coimbatore, India
+  url: https://ieeexplore.ieee.org/xpl/conhome/11373939/proceeding
+sources:
+- https://ieeexplore.ieee.org/xpl/conhome/11373939/proceeding
+- https://api.crossref.org/works/10.1109/iciiet65921.2025.11378797
+- https://api.crossref.org/works/10.1109/iciiet55458.2022.9967640
+- https://portal.core.edu.au/conf-ranks/?search=ICIIET&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Dates and location are from the metadata IEEE registered with Crossref for the proceedings; no conference website could be opened, and the IEEE Xplore page refused automated access
+- Organizer, submission deadlines, fees and the next edition were not found on an official page
+- No proceedings of a 2023 or 2024 edition were found in Crossref

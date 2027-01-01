@@ -1,0 +1,60 @@
+id: icaids
+name: ICAIDS
+full_name: International Conference on Artificial Intelligence, Digital Media Technology and Social Computing
+type: conference
+tier: minor
+areas: [ai, data, vision]
+region: china
+language: english
+frequency: annual
+organizer_country: [china]
+proceedings: ACM ICPS (2026, announced for 2027); IEEE Xplore (2025)
+archival: true
+fee: 720 USD per paper of up to 8 pages (2027)
+typical:
+  deadline_months: [12]
+  conference_months: [1]
+links:
+  website: https://www.icaids.net/
+notes:
+- AI, digital media and social computing conference held in China with a parallel online venue
+- 1st edition in Shanghai in April 2025, 2nd in Sanya in 2026, 3rd in Haikou in January 2027
+- The 2025 proceedings were published by IEEE, the 2026 proceedings by ACM
+- The site says papers are indexed by EI Compendex and Scopus
+- Papers are reviewed by two or three reviewers
+- Presentation with an abstract only, without publication, is possible
+- No organizing society or host institution is named on the site; the local chairs are from Chongqing University
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st ICAIDS
+  start: 2025-04-11
+  end: 2025-04-13
+  location: Shanghai, China
+- year: 2027
+  label: 3rd ICAIDS
+  start: 2027-01-29
+  end: 2027-01-31
+  location: Haikou, China (and online)
+  url: https://www.icaids.net/
+  deadlines:
+  - kind: submission
+    date: 2026-12-01
+  - kind: other
+    date: 2027-01-15
+    label: Registration
+sources:
+- https://www.icaids.net/
+- https://www.icaids.net/Publication
+- https://www.icaids.net/submission
+- https://www.icaids.net/registration
+- https://www.icaids.net/program
+- https://www.icaids.net/committee
+- https://api.crossref.org/works/10.1109/icaids67687.2025
+- https://api.crossref.org/works/10.1145/3806262
+- https://portal.core.edu.au/conf-ranks/?search=ICAIDS&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Exact dates of the 2nd edition (Sanya, 2026), which the publisher record does not give
+- Notification date for 2027 (the site shows "Dec 2027 15", which looks like a typing error)
+- Organizing institution (not named on the site)

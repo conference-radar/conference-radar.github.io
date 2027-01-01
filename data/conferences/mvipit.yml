@@ -1,0 +1,68 @@
+id: mvipit
+name: MVIPIT
+full_name: International Conference on Machine Vision, Image Processing and Imaging Technology
+type: conference
+tier: minor
+areas: [vision, ai]
+region: china
+language: english
+frequency: annual
+organizer: MVIPIT organizing committee (general chairs from Northeastern University, China, and Hong Kong University of Science and Technology in 2026)
+organizer_country: [china]
+proceedings: IEEE Xplore (2023 and 2024 editions)
+archival: true
+fee: 500 USD or 3600 CNY regular, 460 USD or 3400 CNY student, per paper (2026)
+typical:
+  deadline_months: [7]
+  conference_months: [9]
+links:
+  website: https://www.mvipit.org/
+notes:
+- Machine vision, image processing and imaging technology, including deep learning for vision, 3D vision and biomedical imaging
+- Held every September in a different Chinese city (Hangzhou 2023, Zhangjiakou 2024, Shenyang 2025, Shanghai 2026)
+- The 2023 and 2024 proceedings were published by IEEE; the 2025 and 2026 calls do not name the publisher
+- Papers of at least 8 pages excluding references; extra page fee from page 12 (2026)
+- An author of each paper must attend and present; presentation-only participation from a short abstract is also possible
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 3rd MVIPIT
+  start: 2025-09-27
+  end: 2025-09-29
+  location: Shenyang, China
+  url: https://www.mvipit.org/home-2025/
+  deadlines:
+  - kind: submission
+    date: 2025-07-01
+    label: Full papers
+  - kind: notification
+    date: 2025-08-20
+- year: 2026
+  label: 4th MVIPIT
+  start: 2026-09-18
+  end: 2026-09-20
+  location: Shanghai, China
+  url: https://www.mvipit.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-07-05
+    label: Full papers
+  - kind: notification
+    date: 2026-08-15
+  - kind: other
+    date: 2026-09-10
+    label: Registration
+sources:
+- https://www.mvipit.org/
+- https://www.mvipit.org/home-2025/
+- https://www.mvipit.org/home-2023/
+- https://www.mvipit.org/author/
+- https://www.mvipit.org/committees-2026/
+- https://api.crossref.org/works/10.1109/mvipit65697.2024.00006
+- https://portal.core.edu.au/conf-ranks/?search=MVIPIT&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Publisher of the 2025 and 2026 proceedings (no IEEE record found for them)
+- Time zone of the deadlines not stated
+- No 2027 edition announced yet

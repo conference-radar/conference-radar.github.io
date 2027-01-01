@@ -1,0 +1,33 @@
+id: iceci-aligarh
+name: ICECI (Aligarh)
+full_name: International Conference on Emerging Computational Intelligence
+type: conference
+tier: minor
+areas: [ai, data, general]
+region: south-asia
+language: english
+frequency: irregular
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [4]
+links:
+  website: https://ieeexplore.ieee.org/xpl/conhome/11519070/proceeding
+notes:
+- Two-day IEEE conference on machine learning and computational intelligence applications
+- 2nd edition in April 2026 in Aligarh
+- Not ICETCI (Emerging Techniques in Computational Intelligence), which is held in Hyderabad
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 2nd edition
+  start: 2026-04-04
+  end: 2026-04-05
+  location: Aligarh, India
+sources:
+- https://api.crossref.org/works/10.1109/iceci69159.2026.11519403
+- https://portal.core.edu.au/conf-ranks/?search=ICECI&by=all&source=ICORE2026
+unverified:
+- No conference website was found; dates and places come from the records IEEE deposited with Crossref
+- Organizer, its country and submission deadlines not confirmed
+last_verified: 2027-01-01

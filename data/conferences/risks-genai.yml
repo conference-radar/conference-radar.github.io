@@ -1,0 +1,73 @@
+id: risks-genai
+name: RisksGenAI
+full_name: Workshop on Risks and Unintended Harms of Generative AI Systems
+type: workshop
+tier: minor
+areas: [ai, security, data]
+region: europe
+language: english
+frequency: annual
+organizer: Workshop chairs (University of Salerno, Politecnico di Torino, Politecnico di Milano, IIT-CNR); co-located with ITADATA
+organizer_country: [europe]
+proceedings: CEUR-WS (CEUR Workshop Proceedings, open access)
+archival: true
+typical:
+  deadline_months: [8, 9]
+  conference_months: [9, 11]
+links:
+  website: https://risks-genai.github.io/
+notes:
+- Half-day workshop on failures, bias, misuse, data protection and governance of generative AI
+- Held with ITADATA, the Italian big data and data science conference (Turin 2025, Bari 2026)
+- Regular papers of 5 to 12 pages and short papers of 5 to 8 pages, excluding references
+- Also takes non-archival papers, such as work already published or under review elsewhere, which stay out of the proceedings
+- At least two reviewers per submission; submitted through the ITADATA page on Microsoft CMT
+- Small program with two invited talks and a short paper session in 2026
+- The ITADATA 2025 workshops volume (CEUR-WS Vol-4130) includes a paper from the 2025 edition
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st edition, with ITADATA 2025
+  start: 2025-09-11
+  end: 2025-09-11
+  location: Turin, Italy (with ITADATA 2025)
+  url: https://risks-genai.github.io/2025/
+  deadlines:
+  - kind: submission
+    date: 2025-08-07
+    tz: AoE
+    label: Papers (extended from 2025-07-28)
+  - kind: notification
+    date: 2025-08-16
+    tz: AoE
+  - kind: camera_ready
+    date: 2025-09-01
+    tz: AoE
+- year: 2026
+  label: 2nd edition, with ITADATA 2026
+  start: 2026-11-12
+  end: 2026-11-12
+  location: Bari, Italy (with ITADATA 2026)
+  url: https://risks-genai.github.io/2026/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-09-01
+  - kind: notification
+    date: 2026-10-15
+    label: Notification (extended from 2026-09-15)
+  - kind: camera_ready
+    date: 2026-10-31
+    label: Camera-ready (extended from 2026-10-15)
+sources:
+- https://risks-genai.github.io/
+- https://risks-genai.github.io/2025/
+- https://risks-genai.github.io/2026/
+- https://ceur-ws.org/Vol-4130/
+- https://www.itadata.it/2026/workshops
+- https://www.itadata.it/2026/program
+- https://portal.core.edu.au/conf-ranks/?search=RisksGenAI&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The CEUR-WS volume with the 2026 papers was not found yet
+- 2027 edition not announced yet

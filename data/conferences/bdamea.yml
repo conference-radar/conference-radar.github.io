@@ -1,0 +1,64 @@
+id: bdamea
+name: BDAMEA
+full_name: International Conference on Big Data Applications, Mechatronics Engineering and Automation
+type: conference
+tier: minor
+areas: [data, ai, general]
+region: china
+language: english
+frequency: annual
+organizer: BDAMEA organizing committee (the site names no sponsoring society)
+organizer_country: [china]
+proceedings: IEEE Xplore
+archival: true
+fee: 570 USD or 3800 CNY per paper (2026, 4 pages), 510 USD before 2026-11-10; 60 USD per extra page; attendee without paper 225 USD
+typical:
+  deadline_months: [10]
+  conference_months: [12]
+links:
+  website: https://www.bdamea.net/
+notes:
+- Young series; the first edition was in Suzhou in December 2025 and its papers are in IEEE Xplore
+- Covers big data and intelligent applications, automation and information technology, and mechatronic engineering
+- Accepted 2026 papers were announced for publication by IEEE and submission to IEEE Xplore, EI Compendex and Scopus
+- Papers have at least 4 pages and are reviewed by two or three committee reviewers, per the site
+- The 2026 program had one day of talks, between a registration day and an academic visit day
+- Papers are submitted through ais.cn or paper-sub.com
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-12-12
+  end: 2025-12-14
+  location: Suzhou, China
+  url: https://www.bdamea.net/egivgqth
+  status: confirmed
+- year: 2026
+  label: 2nd BDAMEA
+  start: 2026-12-25
+  end: 2026-12-27
+  location: Suzhou, China
+  url: https://www.bdamea.net/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-10-10
+  - kind: notification
+    date: 2026-11-10
+  - kind: camera_ready
+    date: 2026-11-25
+  - kind: other
+    date: 2026-12-10
+    label: Registration
+sources:
+- https://www.bdamea.net/
+- https://www.bdamea.net/program
+- https://www.bdamea.net/Publication
+- https://www.bdamea.net/RegistrationAll
+- https://www.bdamea.net/egivgqth
+- https://api.crossref.org/works/10.1109/bdamea68159.2025.11406334
+- https://portal.core.edu.au/conf-ranks/?search=BDAMEA&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The date and place of the 2025 edition come from the IEEE record in Crossref, because the conference site does not give them
+- The 2026 papers are not confirmed in IEEE Xplore yet
+- No 2027 edition announced yet

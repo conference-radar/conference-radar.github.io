@@ -1,0 +1,77 @@
+id: iceert
+name: ICEERT
+full_name: International Conference on Information Control, Electrical Engineering and Rail Transit
+type: conference
+tier: minor
+areas: [general]
+region: china
+language: english
+frequency: annual
+organizer: Chinese university hosts (Heilongjiang University in 2026)
+organizer_country: [china]
+proceedings: IET Conference Proceedings (2026), Springer LNEE (2022 to 2024)
+archival: true
+indexing: [EI, Scopus]
+fee: 570 USD regular, 510 USD early bird, 4 pages (2027)
+typical:
+  deadline_months: [6, 9]
+  conference_months: [8, 11]
+links:
+  website: https://www.iceert.org/
+notes:
+- Tracks on information control, electrical engineering systems and rail transit technology
+- First held in 2021; the 2021 papers were published by CPS and submitted to IEEE Xplore
+- The 2022, 2023 and 2024 proceedings are in Springer Lecture Notes in Electrical Engineering
+- The 2026 site names the IET (ISSN 2732-4494) as publisher; the 2027 site does not name a publisher yet
+- No 2025 edition (4th in 2024, 5th in 2026)
+- Several editions were moved online (2021 to 2024)
+- Not the same as EITRT, another Chinese rail and electrical engineering conference
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 5th edition
+  start: 2026-08-14
+  end: 2026-08-16
+  location: Harbin, China
+  url: https://2026.iceert.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-06-15
+  - kind: notification
+    date: 2026-07-15
+  - kind: other
+    date: 2026-08-01
+    label: Registration deadline
+- year: 2027
+  label: 6th edition
+  start: 2027-11-12
+  end: 2027-11-14
+  location: Guangzhou, China
+  url: https://www.iceert.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-09-12
+    label: Full paper
+  - kind: notification
+    date: 2027-09-28
+  - kind: camera_ready
+    date: 2027-10-12
+  - kind: other
+    date: 2027-10-29
+    label: Registration deadline
+sources:
+- https://www.iceert.org/
+- https://www.iceert.org/RegistrationAll
+- https://www.iceert.org/Publication
+- https://www.iceert.org/Index
+- https://www.iceert.org/2026
+- https://www.iceert.org/2021
+- https://2026.iceert.org/
+- https://api.crossref.org/works/10.1007/978-981-95-1798-5
+- https://portal.core.edu.au/conf-ranks/?search=ICEERT&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2027 page gives Guangzhou as the place but also invites authors to Changsha in another sentence
+- Publisher of the 2027 proceedings

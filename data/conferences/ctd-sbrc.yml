@@ -1,0 +1,65 @@
+id: ctd-sbrc
+name: CTD (SBRC)
+full_name: Thesis and Dissertation Contest in Computer Networks and Distributed Systems (SBRC)
+name_local: Concurso de Teses e Dissertações (SBRC)
+type: workshop
+tier: domestic
+areas: [networking, systems]
+region: latin-america
+language: mixed
+frequency: annual
+organizer: SBC (Sociedade Brasileira de Computação), co-located with SBRC
+organizer_country: [other]
+proceedings: SBC OpenLib (SOL), Anais Estendidos do SBRC
+archival: true
+acceptance_rate: 63.1% (12 of 19, 2026)
+typical:
+  deadline_months: [1, 2]
+  conference_months: [5]
+links:
+  website: https://sbrc.sbc.org.br/2027/index.php/ctd/
+notes:
+- Contest for the best PhD theses and master's dissertations in computer networks and distributed systems, held inside SBRC
+- The 2027 edition takes works defended between 2026-01-01 and 2026-12-31
+- Extended abstract of up to 10 pages in the SBC template, in Portuguese or English, sent through JEMS3 with a text of up to 6 pages on derived results, the full thesis and proof of defense
+- Each work is reviewed by at least three committee members, then finalists are chosen in a discussion phase
+- Finalists must register and present in person; for 2027 remote or recorded talks are not accepted
+- Extended abstracts of finalists are published in the SBRC extended proceedings in SBC OpenLib with a DOI
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-05-25
+  end: 2026-05-26
+  location: Praia do Forte, Bahia, Brazil (with SBRC 2026)
+  url: https://sbrc.sbc.org.br/2026/concurso-de-teses-e-dissertacoes/
+  deadlines:
+  - kind: submission
+    date: 2026-02-08
+    label: Final deadline (extended from 2026-01-16 and 2026-02-01)
+  - kind: notification
+    date: 2026-03-15
+  - kind: camera_ready
+    date: 2026-03-29
+- year: 2027
+  start: 2027-05-17
+  end: 2027-05-21
+  location: Foz do Iguaçu, Paraná, Brazil (with SBRC 2027)
+  url: https://sbrc.sbc.org.br/2027/index.php/ctd/
+  deadlines:
+  - kind: submission
+    date: 2027-01-31
+  - kind: notification
+    date: 2027-03-08
+  - kind: camera_ready
+    date: 2027-03-22
+sources:
+- https://sbrc.sbc.org.br/2027/index.php/ctd/
+- https://sbrc.sbc.org.br/2027/index.php/sobre-o-evento/
+- https://sbrc.sbc.org.br/2026/concurso-de-teses-e-dissertacoes/
+- https://sol.sbc.org.br/index.php/sbrc_estendido/issue/view/1687
+- https://sol.sbc.org.br/index.php/sbrc_estendido/issue/archive
+- https://portal.core.edu.au/conf-ranks/?search=ctd&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Days of the contest within SBRC 2027 (the edition dates are those of SBRC)
+- The English name is a translation

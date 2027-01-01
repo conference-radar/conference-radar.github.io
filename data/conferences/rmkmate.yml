@@ -1,0 +1,60 @@
+id: rmkmate
+name: RMKMATE
+full_name: International Conference on Research Methodologies in Knowledge Management, Artificial Intelligence and Telecommunication Engineering
+type: conference
+tier: minor
+areas: [general, ai, communications]
+region: south-asia
+language: english
+organizer: R.M.K. Engineering College, Chennai
+organizer_country: [india]
+proceedings: IEEE Xplore
+archival: true
+fee: 10,000 INR for Indian and 175 USD for foreign non-members (2027); 9,000 INR and 150 USD for IEEE members
+typical:
+  conference_months: [4, 5, 8]
+links:
+  website: https://rmkec.ac.in/rmkmate/
+notes:
+- Broad conference run by R.M.K. Engineering College near Chennai, India; 4th edition in 2027
+- Tracks cover soft computing, AI and security, networks and data mining, and communications, signal processing, VLSI and control
+- Earlier editions were held in November 2023, May 2025 and April 2026, all in Chennai
+- The 2023, 2025 and 2026 proceedings were published by IEEE
+- Papers up to 5 pages, double-blind review, submitted through Microsoft CMT
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 3rd edition
+  start: 2026-04-15
+  end: 2026-04-16
+  location: Chennai, India
+  url: https://doi.org/10.1109/rmkmate69073.2026
+- year: 2027
+  label: 4th edition
+  start: 2027-08-11
+  end: 2027-08-12
+  location: Chennai, India
+  url: https://rmkec.ac.in/rmkmate/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-05-28
+    label: Full papers
+  - kind: camera_ready
+    date: 2027-07-20
+  - kind: notification
+    date: 2027-07-25
+  - kind: other
+    date: 2027-08-02
+    label: Last date for registration
+sources:
+- https://rmkec.ac.in/rmkmate/
+- https://api.crossref.org/works/10.1109/rmkmate69073.2026
+- https://api.crossref.org/works/10.1109/rmkmate64874.2025.11042282
+- https://api.crossref.org/works/10.1109/rmkmate59243.2023.10369197
+- https://portal.core.edu.au/conf-ranks/?search=RMKMATE&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2027 site lists the camera-ready date (July 20) before the notification date (July 25); one of them may be a mistake
+- The 2027 publications page only says it will be updated soon; IEEE publication is taken from the 2023, 2025 and 2026 editions
+- The 2026 dates come from the DOI record registered by IEEE; the 2026 deadlines were not found

@@ -1,0 +1,56 @@
+id: jses-conference
+name: JSES Conference
+full_name: Annual Research Conference of the Japan Solar Energy Society
+name_local: 日本太陽エネルギー学会 研究発表会
+type: conference
+tier: domestic
+areas: [general]
+region: japan
+language: japanese
+frequency: annual
+organizer: Japan Solar Energy Society (JSES)
+organizer_country: [japan]
+proceedings: J-STAGE (Proceedings of the JSES Conference)
+archival: false
+fee: 11,000 JPY member, 23,000 JPY non-member in advance; 13,000 and 25,000 JPY from 3 November (2026)
+typical:
+  deadline_months: [9]
+  conference_months: [11]
+links:
+  website: https://www.jses-solar.jp/conference
+notes:
+- Yearly domestic conference of the Japan Solar Energy Society, held in a different Japanese city each autumn
+- Covers photovoltaics, PV output forecasting, energy management, solar heat, zero-energy houses and solar fuels
+- Apply to present by late September, then send the paper about a month later
+- Papers since 2022 are on J-STAGE; attendees get the electronic proceedings, and there is no printed volume
+- The organizing committee decides on acceptance before papers are sent in. J-STAGE marks the proceedings as peer reviewed, but the 2026 call describes no peer review
+- Anyone may present, but the young researcher and student awards are for JSES members only and need a 4-page paper
+- Recent hosts are Fukui (2022), Izumisano (2023), Sapporo (2024), Tokyo (2025) and Takamatsu (2026)
+editions:
+- year: 2026
+  start: 2026-11-12
+  end: 2026-11-13
+  location: Sunport Hall Takamatsu, Takamatsu, Japan
+  url: https://www.jses-solar.jp/conference/conference-2026
+  deadlines:
+  - kind: abstract
+    date: 2026-09-25
+    label: Application to present
+  - kind: notification
+    date: 2026-10-09
+  - kind: submission
+    date: 2026-10-23
+    label: Proceedings paper
+  - kind: other
+    date: 2026-11-02
+    label: Advance registration
+sources:
+- https://www.jses-solar.jp/conference/conference-2026
+- https://www.jses-solar.jp/conference/2026program
+- https://www.jses-solar.jp/conference/history
+- https://www.jstage.jst.go.jp/browse/jsesc/-char/ja
+- https://www.jstage.jst.go.jp/browse/jsesc/_pubinfo/-char/ja
+unverified:
+- 2027 edition not announced yet
+- Whether the papers are peer reviewed (J-STAGE says so, the call does not)
+last_verified: 2027-01-01

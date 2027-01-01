@@ -1,0 +1,60 @@
+id: cetnt
+name: CETNT
+full_name: Annual National Conference of Electrical Theory and New Technologies
+name_local: 电工理论与新技术学术年会
+type: conference
+tier: domestic
+areas: [general]
+region: china
+language: mixed
+frequency: biennial
+organizer: Electrical Theory and New Technology committees of the Chinese Society for Electrical Engineering (CSEE) and the China Electrotechnical Society (CES)
+organizer_country: [china]
+proceedings: Springer LNEE
+archival: true
+indexing: [EI]
+typical:
+  deadline_months: [6]
+  conference_months: [8]
+links:
+  website: http://www.cetnt.cn/
+notes:
+- Chinese national conference on electromagnetics, circuits, electromagnetic compatibility, wireless power transfer, electrical machines and new electrical technologies
+- Called an annual conference, but the site lists editions every second year (2019 Zhangjiakou, 2021 Harbin, 2023 Tianjin, 2025 Shenyang)
+- Papers can be submitted in Chinese or English; papers for the Springer LNEE volume must be translated into English
+- Strong Chinese papers are recommended to journals such as Transactions of China Electrotechnical Society and Proceedings of the CSEE
+- Authors first submit a two-page abstract, then the full paper after acceptance
+- The 2023 edition had more than 520 participants and over 260 oral papers, according to the site
+- The 2025 edition was the 11th in the Springer record
+- Not listed in ICORE2026
+editions:
+- year: 2023
+  start: 2023-08-18
+  end: 2023-08-20
+  location: Tianjin, China
+  url: http://www.cetnt.cn/home/106/show
+- year: 2025
+  start: 2025-08-08
+  end: 2025-08-10
+  location: Shenyang, China
+  url: http://www.cetnt.cn/index/home
+  deadlines:
+  - kind: submission
+    date: 2025-06-30
+    label: Two-page abstract
+  - kind: notification
+    date: 2025-07-20
+  - kind: camera_ready
+    date: 2025-07-31
+    label: Full paper
+sources:
+- http://www.cetnt.cn/
+- http://www.cetnt.cn/index/home
+- http://www.cetnt.cn/home/3/about
+- http://www.cetnt.cn/home/8/about
+- http://www.cetnt.cn/home/106/show
+- https://api.crossref.org/works/10.1007/978-981-95-6841-3_49
+- https://portal.core.edu.au/conf-ranks/?search=CETNT&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The next edition is not announced yet; the site still shows 2025

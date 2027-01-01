@@ -1,0 +1,57 @@
+id: h2r-corl
+name: H2R (CoRL)
+full_name: Human-to-Robot Workshop at CoRL
+type: workshop
+tier: minor
+areas: [ai, vision]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Workshop organizers (2026 from University of Maryland, Yonsei University, NVIDIA, KAIST, NYU and others), co-located with CoRL
+organizer_country: [usa, korea]
+proceedings: None (accepted papers listed on the workshop website)
+archival: false
+typical:
+  deadline_months: [9, 10]
+  conference_months: [9, 11]
+links:
+  website: https://scaling-h2r-corl.github.io/
+notes:
+- Robotics workshop on teaching robots from human data, such as egocentric video, motion and touch sensing, and retargeting to robot hands
+- "2025 title: Human to Robot (H2R), Workshop on Sensorizing, Modeling, and Learning from Humans"
+- "2026 title: Scaling H2R, Scaling Laws and Diversity in Human-to-Robot; the page says it continues the H2R line of inquiry, with a different organizing team"
+- Long papers of 8 pages and short papers of 4 pages; papers from the CoRL main track are not accepted (2026)
+- Submissions through OpenReview; contributed papers are presented as short talks or posters
+- Half-day session in 2026, full day in 2025
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-09-27
+  end: 2025-09-27
+  location: Seoul, South Korea (with CoRL 2025)
+  url: https://sites.google.com/view/h2r-corl2025/home
+  deadlines:
+  - kind: submission
+    date: 2025-09-04
+    time: "20:00"
+    tz: UTC
+- year: 2026
+  start: 2026-11-12
+  end: 2026-11-12
+  location: Austin, TX, USA (with CoRL 2026)
+  url: https://scaling-h2r-corl.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-10-14
+    tz: AoE
+sources:
+- https://scaling-h2r-corl.github.io/
+- https://sites.google.com/view/h2r-corl2025/home
+- https://openreview.net/group?id=robot-learning.org/CoRL/2025/Workshop/H2R
+- https://openreview.net/group?id=robot-learning.org/CoRL/2026/Workshop/Scaling_H2R
+- https://www.corl.org/program/workshops
+- https://portal.core.edu.au/conf-ranks/?search=H2R&by=all&source=ICORE2026
+unverified:
+- The workshop pages mention no proceedings but do not say explicitly that papers are non-archival
+- No 2027 edition announced as of 2027-01-01
+last_verified: 2027-01-01

@@ -1,0 +1,50 @@
+id: ssiv
+name: SSIV
+full_name: International Workshop on Safety and Security of Intelligent Vehicles
+type: workshop
+tier: minor
+areas: [security, systems, networking]
+region: worldwide
+language: english
+frequency: annual
+paused: "Not on the DSN 2025 or DSN 2026 list of accepted workshops; no edition found since 2024 (checked 2027-01-01)"
+organizer: Workshop chairs from the University of Lisbon, CNRS, University of Sao Paulo, Universite Polytechnique Hauts-de-France and ISAE-SUPAERO, with IEEE/IFIP DSN
+organizer_country: [europe, other]
+proceedings: IEEE Xplore (DSN-W supplement)
+archival: true
+typical:
+  deadline_months: [3]
+  conference_months: [6]
+links:
+  website: https://sites.google.com/icmc.usp.br/ssiv
+notes:
+- Co-located with the IEEE/IFIP DSN conference at every edition from 2015 to 2024
+- Covers safety, security, real-time and certification issues of cars, drones and mobile robots
+- Full papers up to 8 pages, short papers up to 4 pages (2024)
+- Small workshop with a keynote and a panel; 12 of 16 submissions accepted in 2023, 4 of 5 in 2022
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 10th edition, with DSN 2024
+  start: 2024-06-24
+  end: 2024-06-24
+  location: Brisbane, Australia
+  url: https://sites.google.com/icmc.usp.br/ssiv
+  deadlines:
+  - kind: submission
+    date: 2024-03-29
+    label: Papers (extended from 2024-03-22)
+  - kind: notification
+    date: 2024-04-12
+  - kind: camera_ready
+    date: 2024-05-01
+sources:
+- https://sites.google.com/icmc.usp.br/ssiv
+- https://sites.google.com/icmc.usp.br/ssiv/cfp
+- https://sites.google.com/icmc.usp.br/ssiv/about
+- https://dsn2025.github.io/cfworkshops.html
+- https://dsn2026.github.io/cfworkshops.html
+- https://portal.core.edu.au/conf-ranks/?search=SSIV&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Deadline time and time zone not stated

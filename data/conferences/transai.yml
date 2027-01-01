@@ -1,0 +1,69 @@
+id: transai
+name: TransAI
+full_name: International Conference on Transdisciplinary Artificial Intelligence
+type: conference
+tier: minor
+areas: [ai]
+region: north-america
+language: english
+frequency: annual
+organizer: TransAI organizing committee (contact at the University of California, Irvine), technically sponsored by the IEEE Computer Society
+organizer_country: [usa]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  deadline_months: [6]
+  conference_months: [9]
+links:
+  website: https://www.transai.org/
+notes:
+- Conference on AI methods and their use in other disciplines; five editions from 2019 to 2023
+- From 2024 to 2026 it ran as four separate conferences (AIxB, AIxHEART, AIxMHC and AIxSET), which return to TransAI as sub-conferences in 2027
+- The four sub-conferences share the 2027 dates and place; AIxHEART, AIxMHC and AIxSET have their own entries here
+- Regular and workshop papers 8 pages, short papers 4, position papers 2 (IEEE format); at least three reviewers per paper
+- Each accepted paper needs a full-rate registration and a presentation; posters are in person only
+- Held in Laguna Hills, California (2019, 2022, 2023) or online (2020, 2021); hybrid since 2022
+- Not listed in ICORE2026
+editions:
+- year: 2023
+  label: 5th edition
+  start: 2023-09-25
+  end: 2023-09-27
+  location: Laguna Hills, California, USA (hybrid)
+  url: https://www.transai.org/history
+  status: confirmed
+- year: 2027
+  start: 2027-09-27
+  end: 2027-09-29
+  location: VOCO Laguna Hills, Laguna Hills, California, USA (hybrid)
+  url: https://www.transai.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-06-10
+    tz: PDT
+    label: Papers
+  - kind: other
+    date: 2027-07-05
+    tz: PDT
+    label: Workshop proposals
+  - kind: notification
+    date: 2027-07-20
+    tz: PDT
+  - kind: submission
+    date: 2027-07-30
+    tz: PDT
+    label: Workshop papers and poster abstracts
+  - kind: camera_ready
+    date: 2027-08-21
+    tz: PDT
+    label: Camera-ready and registration
+sources:
+- https://www.transai.org/
+- https://www.transai.org/importantdates
+- https://www.transai.org/submission
+- https://www.transai.org/history
+- https://www.transai.org/committees
+- https://api.crossref.org/works?query.bibliographic=Transdisciplinary+AI+TransAI&filter=type:proceedings
+- https://portal.core.edu.au/conf-ranks/?search=TransAI&by=all&source=ICORE2026
+last_verified: 2027-01-01

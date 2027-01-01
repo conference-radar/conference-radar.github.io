@@ -1,0 +1,57 @@
+id: eai-bdta
+name: EAI BDTA
+full_name: EAI International Conference on Big Data Technologies and Applications
+type: conference
+tier: minor
+areas: [data, ai]
+region: worldwide
+language: english
+frequency: irregular
+organizer: EAI (European Alliance for Innovation)
+organizer_country: [europe]
+proceedings: Springer (up to 2023); EAI Endorsed Transactions journals (2024 papers)
+archival: true
+paused: The official site still shows the 2024 edition as the latest, no later edition announced (checked 2027-01-01)
+typical:
+  deadline_months: [8, 9]
+  conference_months: [10, 11]
+links:
+  website: https://infoscale.eai-conferences.org/2024/
+notes:
+- EAI conference on big data analytics, machine learning and big data applications, formerly called INFOSCALE
+- The 2024 call promised Springer proceedings, but the 2024 papers linked from the site are in EAI Endorsed Transactions journals
+- The 2024 edition was online (host city Lincoln, UK); 2020 to 2022 were virtual and 2023 was in Edinburgh
+- Regular papers 12 to 16 pages, short papers 6 to 8 pages in Springer format (2024)
+- Main track and late track with separate deadlines
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 14th edition
+  start: 2024-11-01
+  end: 2024-11-01
+  location: Online (Lincoln, UK)
+  url: https://infoscale.eai-conferences.org/2024/
+  deadlines:
+  - kind: submission
+    date: 2024-08-11
+    label: Main track
+  - kind: notification
+    date: 2024-08-31
+    label: Main track
+  - kind: submission
+    date: 2024-09-20
+    label: Late track
+  - kind: notification
+    date: 2024-09-29
+    label: Late track
+  - kind: camera_ready
+    date: 2024-10-20
+sources:
+- https://infoscale.eai-conferences.org/2024/
+- https://infoscale.eai-conferences.org/2024/submission/index.html
+- https://link.springer.com/conference/bdta
+- https://portal.core.edu.au/conf-ranks/?search=BDTA&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The camera-ready date differs on the official site (homepage 2024-10-20, call for papers page 2024-10-13); the homepage date is kept
+- Whether a 2025 edition took place; its page only points back to the 2024 site

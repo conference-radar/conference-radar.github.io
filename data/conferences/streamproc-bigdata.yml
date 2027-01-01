@@ -1,0 +1,49 @@
+id: streamproc-bigdata
+name: Stream Processing (BigData)
+full_name: Workshop on Stream Processing, Stream-based AI and Stream Data Management in Big Data
+type: workshop
+tier: minor
+areas: [data, ai, systems]
+region: worldwide
+language: english
+frequency: annual
+paused: "Not in the IEEE BigData 2026 workshop schedule; no edition found since 2025 (checked 2027-01-01)"
+organizer: Workshop chairs from EURA NOVA, Telecom Paris and Politecnico di Milano, with IEEE BigData
+organizer_country: [europe]
+proceedings: IEEE Computer Society Press (workshop proceedings of IEEE BigData)
+archival: true
+typical:
+  deadline_months: [10]
+  conference_months: [12]
+links:
+  website: https://workshop.euranova.eu/
+notes:
+- Co-located with the IEEE International Conference on Big Data
+- Earlier editions were called Workshop on Real-time and Stream Analytics in Big Data; the site lists them for 2016 to 2023, with none for 2024
+- Covers stream processing engines, stream mining, continual learning, complex event processing and temporal graphs
+- Papers up to 6 pages (2025)
+- The 2025 edition was a hybrid half day
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 9th edition, with IEEE BigData 2025
+  start: 2025-12-08
+  end: 2025-12-11
+  location: Macau, China
+  url: https://workshop.euranova.eu/bigdata25.html
+  deadlines:
+  - kind: submission
+    date: 2025-10-05
+  - kind: notification
+    date: 2025-11-04
+  - kind: camera_ready
+    date: 2025-11-23
+sources:
+- https://workshop.euranova.eu/bigdata25.html
+- https://conferences.cis.um.edu.mo/ieeebigdata2025/workshops.html
+- https://bigdataieee.org/BigData2026/program/workshop-schedule/
+- https://portal.core.edu.au/conf-ranks/?search=Stream+Processing&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The workshop page gives only the dates of the whole conference (8 to 11 December 2025), not the day of the workshop
+- Deadline time and time zone not stated

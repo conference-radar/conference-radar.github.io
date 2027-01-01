@@ -1,0 +1,73 @@
+id: irais
+name: IRAIS
+full_name: IRAIS Annual Conference on Information Systems (Iranian Scholars Chapter of the Association for Information Systems)
+type: conference
+tier: minor
+areas: [general, ai, security]
+region: online
+language: english
+frequency: annual
+organizer: Iranian Scholars Chapter of the Association for Information Systems (IRAIS)
+organizer_country: [usa]
+proceedings: AIS eLibrary (abstracts only)
+archival: false
+typical:
+  deadline_months: [6]
+  conference_months: [7]
+links:
+  website: https://irais.org/
+notes:
+- Small one-day information systems conference held online every July since 2023; 4th edition in 2026
+- Chaired by researchers at US universities
+- "Tracks in 2026: artificial intelligence, healthcare analytics, cybersecurity and general information systems"
+- Submissions are extended abstracts of at most 2 pages including references, in English, for complete papers or research in progress
+- Abstracts are peer reviewed; the 2025 and 2026 proceedings in the AIS eLibrary hold abstracts only
+- Includes a keynote and an industry panel
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 3rd edition
+  start: 2025-07-19
+  end: 2025-07-19
+  location: Online
+  url: https://irais.org/irais2025/
+  deadlines:
+  - kind: submission
+    date: 2025-06-19
+    time: "23:59"
+    tz: EDT
+    label: Extended abstracts
+  - kind: notification
+    date: 2025-07-05
+  - kind: camera_ready
+    date: 2025-07-12
+- year: 2026
+  label: 4th edition
+  start: 2026-07-25
+  end: 2026-07-25
+  location: Online
+  url: https://irais.org/irais-2026/
+  deadlines:
+  - kind: submission
+    date: 2026-06-25
+    label: Extended abstracts
+  - kind: notification
+    date: 2026-07-05
+  - kind: camera_ready
+    date: 2026-07-12
+sources:
+- https://irais.org/irais-2026/
+- https://irais.org/irais-2026-conference-report/
+- https://irais.org/conference-submission/
+- https://irais.org/conference-program-committees/
+- https://irais.org/irais2025/
+- https://irais.org/irais2024/
+- https://irais.org/irais2023/
+- https://aisel.aisnet.org/irais/
+- https://aisel.aisnet.org/irais2026/
+- https://aisel.aisnet.org/irais2025/
+- https://portal.core.edu.au/conf-ranks/?search=IRAIS&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2026 deadline is given as 23:59 CST without saying which zone is meant (probably US Central)
+- No 2027 edition announced yet

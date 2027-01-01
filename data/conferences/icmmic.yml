@@ -1,0 +1,62 @@
+id: icmmic
+name: ICMMIC
+full_name: International Conference on Machine Manufacturing and Intelligent Control
+type: conference
+tier: minor
+areas: [general, ai]
+region: china
+language: english
+frequency: annual
+organizer: Guangxi University (2027 host)
+organizer_country: [china]
+proceedings: IEEE Xplore
+archival: true
+indexing: [EI, Scopus]
+fee: 545 USD or 3800 CNY per 4-page paper (2027)
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4]
+  conference_months: [6, 7, 9]
+links:
+  website: https://www.icmmic.com/
+notes:
+- Half of the scope is intelligent control (adaptive, fuzzy, neural and predictive control, robots, multi-agent systems), half is smart manufacturing (machine vision, industrial IoT, digital twins)
+- The 2025 (Tianshui, September) and 2026 (Huzhou, June) proceedings were published by IEEE
+- Abstract-only submission is possible for a talk without publication
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 6th ICMMIC
+  start: 2026-06-12
+  end: 2026-06-14
+  location: Huzhou, China
+- year: 2027
+  label: 7th ICMMIC
+  start: 2027-07-16
+  end: 2027-07-18
+  location: Nanning, China
+  url: https://www.icmmic.com/
+  deadlines:
+  - kind: submission
+    date: 2027-04-30
+    label: Full paper
+  - kind: other
+    date: 2027-05-25
+    label: Registration deadline
+  - kind: camera_ready
+    date: 2027-05-27
+    label: Final paper
+sources:
+- https://www.icmmic.com/
+- https://www.icmmic.com/call_for_paper
+- https://www.icmmic.com/submission
+- https://www.icmmic.com/registration
+- https://www.icmmic.com/publication
+- https://api.crossref.org/works/10.1109/icmmic70515.2026.11690526
+- https://api.crossref.org/works/10.1109/icmmic66805.2025.11265586
+- https://portal.core.edu.au/conf-ranks/?search=ICMMIC&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2027 site does not name the proceedings publisher; IEEE is taken from the 2025 and 2026 editions
+- The 2026 dates and location are from the metadata IEEE registered with Crossref; the site now shows only 2027

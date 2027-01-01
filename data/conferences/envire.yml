@@ -1,0 +1,55 @@
+id: envire
+name: EnviRE
+full_name: International Workshop on Environment-Driven Requirements Engineering
+type: workshop
+tier: minor
+areas: [software, ai]
+region: worldwide
+language: english
+frequency: annual
+paused: "Not in the RE 2026 workshop programme; no edition found since 2025 (checked 2027-01-01)"
+organizer: EnviRE organizers (Peking University, East China Normal University, The Open University, University of Cincinnati), co-located with the IEEE International Requirements Engineering Conference (RE)
+organizer_country: [international]
+proceedings: IEEE Xplore (RE workshops proceedings, REW)
+archival: true
+typical:
+  deadline_months: [6]
+  conference_months: [6, 8, 9]
+links:
+  website: https://homepages.uc.edu/~niunn/EnviRE/
+notes:
+- Workshop on modelling the environment in which software operates, for AI-based, IoT and cyber-physical systems
+- Held with the IEEE RE conference every year from 2021 to 2025 (online in 2021 and 2022, then Hannover, Reykjavik and Valencia)
+- The 2025 edition was the 5th, a full day with a keynote and 10 papers
+- Position and short papers up to 4 pages, long papers up to 8 pages
+- The RE 2025 workshop call planned the workshop proceedings as a separate volume in the IEEE Digital Library
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-09-01
+  end: 2025-09-01
+  location: Valencia, Spain (co-located with RE 2025)
+  url: https://homepages.uc.edu/~niunn/EnviRE/EnviRE2025.html
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-06-19
+    time: "23:59"
+    tz: AoE
+    label: Workshop papers (extended from 2025-06-09)
+  - kind: notification
+    date: 2025-07-07
+  - kind: camera_ready
+    date: 2025-07-17
+    time: "23:59"
+    tz: AoE
+sources:
+- https://homepages.uc.edu/~niunn/EnviRE/
+- https://homepages.uc.edu/~niunn/EnviRE/EnviRE2025.html
+- https://conf.researchr.org/track/RE-2025/RE-2025-workshops
+- https://conf.researchr.org/track/RE-2026/RE-2026-workshops
+- https://conf.researchr.org/track/RE-2027/RE-2027-workshops
+- https://portal.core.edu.au/conf-ranks/?search=EnviRE&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- RE 2027 (Milan, 23-27 August 2027) has not listed its workshops yet

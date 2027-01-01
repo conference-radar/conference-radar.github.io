@@ -1,0 +1,51 @@
+id: sumob
+name: SuMob
+full_name: ACM SIGSPATIAL Workshop on Sustainable Urban Mobility
+type: workshop
+tier: minor
+areas: [data, general]
+region: worldwide
+language: english
+frequency: irregular
+paused: Not among the ACM SIGSPATIAL 2025 or 2026 workshops (checked 2027-01-01)
+organizer: Workshop organizers from Leibniz University Hannover, the University of Melbourne and Universite Gustave Eiffel, with ACM SIGSPATIAL
+organizer_country: [europe, australia]
+proceedings: ACM DL
+archival: true
+typical:
+  deadline_months: [8]
+  conference_months: [10, 11]
+links:
+  website: https://www.ikg.uni-hannover.de/de/workshop
+notes:
+- Workshop on computational methods, simulation and data analytics for sustainable urban mobility, co-located with ACM SIGSPATIAL
+- First edition in Hamburg in 2023 as the International Workshop on Sustainable Mobility, second edition in Atlanta in 2024
+- Full papers of 8 to 10 pages, short and data papers of 4 pages, vision papers of 2 pages; single-blind review
+- Vision papers are discussed at the workshop but not published
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 2nd SuMob
+  start: 2024-10-29
+  end: 2024-10-29
+  location: Atlanta, GA, USA (with ACM SIGSPATIAL 2024)
+  url: https://www.ikg.uni-hannover.de/de/workshop
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2024-08-30
+    time: "23:59"
+    tz: CET
+  - kind: notification
+    date: 2024-09-20
+  - kind: camera_ready
+    date: 2024-09-27
+sources:
+- https://www.ikg.uni-hannover.de/de/workshop
+- https://sigspatial2024.sigspatial.org/workshops/
+- https://sigspatial2025.sigspatial.org/workshop/
+- https://sigspatial2026.sigspatial.org/workshops.html
+- https://api.crossref.org/works/10.1145/3681779
+- https://api.crossref.org/works/10.1145/3615899
+- https://portal.core.edu.au/conf-ranks/?search=SuMob&by=all&source=ICORE2026
+last_verified: 2027-01-01

@@ -1,0 +1,38 @@
+id: icc-robins
+name: ICC-ROBINS
+full_name: International Conference on Cognitive Robotics and Intelligent Systems
+type: conference
+tier: minor
+areas: [ai, systems, general]
+region: south-asia
+language: english
+frequency: irregular
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [4, 6]
+links:
+  website: https://ieeexplore.ieee.org/xpl/conhome/11085141/proceeding
+notes:
+- IEEE conference on robotics, machine learning and intelligent systems, with many applied AI and security papers
+- 1st edition in April 2024 and 2nd edition in June 2025, both in Coimbatore
+- Not the IEEE ROBIO or other robotics conferences with similar names
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  start: 2024-04-17
+  end: 2024-04-19
+  location: Coimbatore, India
+- year: 2025
+  label: 2nd edition
+  start: 2025-06-25
+  end: 2025-06-26
+  location: Coimbatore, India
+sources:
+- https://api.crossref.org/works/10.1109/icc-robins64345.2025.11086238
+- https://api.crossref.org/works/10.1109/icc-robins60238.2024.10533955
+- https://portal.core.edu.au/conf-ranks/?search=ROBINS&by=all&source=ICORE2026
+unverified:
+- No conference website was found; dates and places come from the records IEEE deposited with Crossref
+- Organizer, its country and submission deadlines not confirmed
+last_verified: 2027-01-01

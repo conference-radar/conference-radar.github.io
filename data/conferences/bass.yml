@@ -1,0 +1,52 @@
+id: bass
+name: BASS
+full_name: International Workshop on Behavioral Authentication for System Security
+type: workshop
+tier: minor
+areas: [security]
+region: europe
+language: english
+frequency: irregular
+paused: Not among the ARES 2026 workshops, and no ARES 2027 workshop list yet (checked 2027-01-01)
+organizer: Sant'Anna School of Advanced Studies Pisa, IIT-CNR and University of Urbino (co-located workshop of ARES)
+organizer_country: [europe]
+proceedings: Springer LNCS
+archival: true
+typical:
+  deadline_months: [5]
+  conference_months: [8]
+links:
+  website: https://2024.ares-conference.eu/bass
+notes:
+- Workshop of ARES (International Conference on Availability, Reliability and Security) in 2019, 2021, 2024 and 2025; the
+  first edition was co-located with SECRYPT 2018
+- ARES papers including workshop papers are published in Springer LNCS since 2025 (ACM ICPS until 2024)
+- Behavioral analysis of people, systems and software for security, such as continuous authentication, intrusion and malware
+  detection, profiling and its privacy
+- Papers up to 18 pages including references (2025)
+- Small workshop; the 2025 edition was a single 90 minute session with 3 papers and a panel
+- Not listed in CORE ICORE2026
+editions:
+- year: 2025
+  start: 2025-08-14
+  end: 2025-08-14
+  location: Ghent, Belgium
+  url: https://2025.ares-conference.eu/
+  deadlines:
+  - kind: submission
+    date: 2025-05-12
+    tz: AoE
+    label: Extended
+  - kind: notification
+    date: 2025-05-30
+    tz: AoE
+  - kind: camera_ready
+    date: 2025-06-13
+    tz: AoE
+sources:
+- https://2025.ares-conference.eu/data/sessions.json
+- https://2024.ares-conference.eu/bass
+- https://www.ares-conference.eu/conference/workshops
+- https://www.ares-conference.eu/archive
+- https://portal.core.edu.au/conf-ranks/?search=BASS&by=all&source=ICORE2026
+last_verified: 2027-01-01

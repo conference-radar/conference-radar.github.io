@@ -1,0 +1,64 @@
+id: etech4d
+name: ETECH4D
+full_name: IEEE Workshop on Electrical Power Systems and Applications in Mountain and Alpine Contexts
+type: workshop
+tier: minor
+areas: [communications, general]
+region: europe
+language: english
+frequency: annual
+organizer: AEIT with the IEEE Italy Section chapters PES and IA/PEL (sponsors)
+organizer_country: [europe]
+proceedings: IEEE Xplore (accepted papers are submitted for inclusion)
+archival: true
+fee: 200 EUR regular, 150 EUR student, 50 EUR one day (2027)
+typical:
+  deadline_months: [3, 4, 5]
+  conference_months: [6, 7]
+links:
+  website: https://etech4d.info/
+notes:
+- Standalone workshop on electrical engineering for alpine regions, first held in 2026
+- Topics include microgrids and smart grids, mountain renewable power, e-mobility and charging, ski lifts and snowmaking, and grid resilience
+- Submit an extended abstract (digest) of up to 4 pages; final papers are up to 6 pages in the IEEE two-column format (2026 call)
+- The site says accepted papers will be submitted for inclusion into IEEE Xplore, subject to its scope and quality requirements
+- Held near Cortina d'Ampezzo in the Italian Dolomites
+editions:
+- year: 2026
+  label: 1st edition
+  start: 2026-06-22
+  end: 2026-06-25
+  location: Cortina d'Ampezzo and Borca di Cadore, Italy
+  url: https://etech4d.info/wp-content/uploads/2026/03/ETECH4D_revised_v3.pdf
+  deadlines:
+  - kind: submission
+    date: 2026-05-10
+    label: Paper digest (extended from 2026-04-20)
+  - kind: notification
+    date: 2026-05-20
+    label: Extended from 2026-05-10
+  - kind: camera_ready
+    date: 2026-06-06
+    label: Final paper (extended from 2026-05-30)
+- year: 2027
+  label: 2nd edition
+  start: 2027-07-05
+  end: 2027-07-08
+  location: Borca di Cadore (Cortina d'Ampezzo), Italy
+  url: https://etech4d.info/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-03-22
+    label: Abstract (paper digest)
+  - kind: notification
+    date: 2027-05-03
+  - kind: camera_ready
+    date: 2027-05-21
+sources:
+- https://etech4d.info/
+- https://etech4d.info/wp-content/uploads/2026/03/ETECH4D_revised_v3.pdf
+unverified:
+- IEEE Xplore volume of the 2026 edition not found
+- The submission section of the site still shows the 2026 dates next to the 2027 ones
+last_verified: 2027-01-01

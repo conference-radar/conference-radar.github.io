@@ -1,0 +1,92 @@
+id: aixmm
+name: AIxMM
+full_name: Conference on Artificial Intelligence x Multimedia
+type: conference
+tier: minor
+areas: [ai, vision, data]
+region: north-america
+language: english
+frequency: annual
+paused: The IEEE ICSC 2027 site names only AIxDKE and RoboticCC as co-located conferences, and the AIxMM site shows no 2027 edition (checked 2027-01-01)
+organizer: Same organizer group as IEEE ICSC and AIxDKE (general co-chair at the University of California, Irvine)
+organizer_country: [usa]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  deadline_months: [11]
+  conference_months: [2]
+links:
+  website: http://www.aixmm.org/
+notes:
+- Conference on combining AI and multimedia (content understanding, retrieval, coding, multimedia security, generative AI)
+- First held in February 2025, second in February 2026, both at The Hills Hotel in Laguna Hills, California (hybrid), co-located with IEEE ICSC
+- Proceedings of the 2025 edition are published by IEEE
+- Regular papers, 4-page short papers and 2-page position papers in IEEE double-column format, at least three reviewers per paper
+- Accepted papers must be registered and presented or they are removed from the proceedings
+- Poster session in 2026 with abstracts only, in person
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-02-03
+  end: 2025-02-05
+  location: Laguna Hills, California, USA
+  url: https://semanticcomputing.wixsite.com/aixmm2025
+  deadlines:
+  - kind: submission
+    date: 2024-11-17
+    time: "23:59"
+    tz: PST
+    label: Papers (extended)
+  - kind: notification
+    date: 2024-12-15
+    tz: PST
+    label: Extended
+  - kind: camera_ready
+    date: 2025-01-01
+    tz: PST
+- year: 2026
+  start: 2026-02-02
+  end: 2026-02-04
+  location: Laguna Hills, California, USA
+  url: https://semanticcomputing.wixsite.com/aixmm
+  deadlines:
+  - kind: other
+    date: 2025-09-01
+    tz: PDT
+    label: Workshop proposals
+  - kind: submission
+    date: 2025-11-03
+    time: "23:59"
+    tz: PST
+    label: Papers (extended from 2025-10-10)
+  - kind: notification
+    date: 2025-12-08
+    tz: PST
+    label: Extended from 2025-12-01
+  - kind: other
+    date: 2025-12-15
+    time: "23:59"
+    tz: PST
+    label: Poster abstracts
+  - kind: other
+    date: 2025-12-15
+    tz: PST
+    label: Workshop papers (extended from 2025-12-10)
+  - kind: camera_ready
+    date: 2025-12-31
+    tz: PST
+sources:
+- https://semanticcomputing.wixsite.com/aixmm
+- https://semanticcomputing.wixsite.com/aixmm/dates
+- https://semanticcomputing.wixsite.com/aixmm/submission
+- https://semanticcomputing.wixsite.com/aixmm/history
+- https://semanticcomputing.wixsite.com/aixmm/committees
+- https://semanticcomputing.wixsite.com/aixmm2025
+- https://semanticcomputing.wixsite.com/aixmm2025/dates
+- https://api.crossref.org/works/10.1109/aixmm62960.2025.00012
+- https://www.semanticcomputing.org/
+- https://portal.core.edu.au/conf-ranks/?search=AIxMM&by=all&source=ICORE2026
+unverified:
+- Whether the 2026 papers have appeared in IEEE Xplore
+- Official pages give deadlines in PT; PDT assumed for September and PST for later dates
+last_verified: 2027-01-01

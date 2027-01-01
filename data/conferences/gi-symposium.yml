@@ -1,0 +1,55 @@
+id: gi-symposium
+name: IEEE GI Symposium
+full_name: IEEE Global Internet Symposium
+type: workshop
+tier: minor
+areas: [networking]
+region: worldwide
+language: english
+paused: Not among the IEEE INFOCOM 2025, IEEE INFOCOM 2026 or IEEE CloudNet 2026 workshops (checked 2027-01-01)
+organizer: Internet Technical Committee (ITC) of IEEE ComSoc and the Internet Society
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: C
+typical:
+  deadline_months: [9]
+  conference_months: [11]
+links:
+  website: https://cloudnet2024.ieee-cloudnet.org/workshops/global-internet-gi-symposium-2024.html
+notes:
+- Symposium of the Internet Technical Committee, a joint committee of IEEE ComSoc and the Internet Society
+- Covers Internet architecture, SDN and NFV, measurement, routing, content delivery, security and experimental systems
+- The 29th edition in 2024 was held with IEEE CloudNet as a half-day event; it is the latest one found
+- Papers up to 6 pages including references in IEEE format, not anonymous, submitted via EDAS
+- Position papers and papers that compare competing technologies are also welcome
+- Accepted papers must be presented and are submitted to IEEE Xplore
+- Rank C in ICORE2026
+editions:
+- year: 2024
+  label: 29th GI Symposium
+  start: 2024-11-29
+  end: 2024-11-29
+  location: Rio de Janeiro, Brazil (with IEEE CloudNet 2024)
+  url: https://cloudnet2024.ieee-cloudnet.org/workshops/global-internet-gi-symposium-2024.html
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2024-09-30
+    label: Papers (extended from 2024-09-02 and 2024-09-21)
+  - kind: notification
+    date: 2024-10-16
+  - kind: camera_ready
+    date: 2024-10-21
+sources:
+- https://cloudnet2024.ieee-cloudnet.org/workshops/global-internet-gi-symposium-2024.html
+- https://cloudnet2024.ieee-cloudnet.org/program/gi-technical-program.html
+- https://cloudnet2026.ieee-cloudnet.org/call-workshops-and-special-sessions-papers
+- https://infocom2025.ieee-infocom.org/program/workshops
+- https://infocom2026.ieee-infocom.org/workshops
+- https://portal.core.edu.au/conf-ranks/?search=Global+Internet&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The committee website could not be opened, so a 2025 or 2026 edition with another conference is not ruled out
+- Deadline time and time zone not stated

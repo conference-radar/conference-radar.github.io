@@ -1,0 +1,40 @@
+id: iccams
+name: ICCAMS
+full_name: International Conference on New Frontiers in Communication, Automation, Management and Security
+type: conference
+tier: minor
+areas: [communications, ai, networking, security, general]
+region: south-asia
+language: english
+frequency: irregular
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [7, 10]
+notes:
+- Held in Bangalore, India in 2023 and 2025 (2nd edition)
+- Papers cover machine learning applications, network security, blockchain, communications and automation
+- Not the International Conference on Connected and Autonomous Mobility Systems (ICCAMS 2027, Coimbatore)
+- Not listed in CORE ICORE2026
+editions:
+- year: 2023
+  start: 2023-10-27
+  end: 2023-10-28
+  location: Bangalore, India
+- year: 2025
+  label: 2nd ICCAMS
+  start: 2025-07-11
+  end: 2025-07-12
+  location: Bangalore, India
+  url: https://ieeexplore.ieee.org/xpl/conhome/11233230/proceeding
+sources:
+- https://api.crossref.org/works/10.1109/iccams65118.2025.11234076
+- https://api.crossref.org/works/10.1109/iccams60113.2023.10526197
+- https://iccams.com/
+- https://api.crossref.org/works?query.container-title=New+Frontiers+in+Communication+Automation+Management+and+Security&filter=from-pub-date:2020,prefix:10.1109&rows=200&select=event,container-title,DOI,title
+- https://portal.core.edu.au/conf-ranks/?search=ICCAMS&by=all&source=ICORE2026
+unverified:
+- No official conference site could be opened; dates and places come from the IEEE records in Crossref
+- Organizer (and its country) and submission deadlines not found
+- Next edition not found as of 2027-01-01
+last_verified: 2027-01-01

@@ -1,0 +1,51 @@
+id: geoprivacy
+name: GeoPrivacy
+full_name: ACM SIGSPATIAL International Workshop on Geo-Privacy and Data Utility for Smart Societies
+type: workshop
+tier: minor
+areas: [security, data]
+region: worldwide
+language: english
+paused: Not among the ACM SIGSPATIAL 2025 or 2026 workshops (checked 2027-01-01)
+organizer: Workshop organizers from Osaka University, with ACM SIGSPATIAL
+organizer_country: [japan]
+proceedings: ACM DL
+archival: true
+typical:
+  deadline_months: [9]
+  conference_months: [10]
+links:
+  website: https://www.geoprivacy.net/
+notes:
+- Workshop on privacy and usefulness of location data, co-located with ACM SIGSPATIAL
+- First edition with SIGSPATIAL 2023 in Hamburg, second with SIGSPATIAL 2024 in Atlanta
+- Regular papers up to 6 pages and position papers up to 4 pages, ACM format, single-blind review
+- Half-day event in 2024 with one keynote and six papers
+- Accepted papers appear in the ACM Digital Library if an author registers and presents
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 2nd GeoPrivacy
+  start: 2024-10-29
+  end: 2024-10-29
+  location: Atlanta, GA, USA (with ACM SIGSPATIAL 2024)
+  url: https://www.geoprivacy.net/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2024-09-17
+    time: "23:59"
+    tz: EDT
+    label: Papers (extended from 2024-09-01)
+  - kind: notification
+    date: 2024-09-29
+  - kind: camera_ready
+    date: 2024-10-04
+sources:
+- https://www.geoprivacy.net/
+- https://api.crossref.org/works/10.1145/3615889.3628514
+- https://api.crossref.org/works/10.1145/3681768.3698501
+- https://sigspatial2025.sigspatial.org/workshop/
+- https://sigspatial2026.sigspatial.org/workshops.html
+- https://portal.core.edu.au/conf-ranks/?search=GeoPrivacy&by=all&source=ICORE2026
+last_verified: 2027-01-01

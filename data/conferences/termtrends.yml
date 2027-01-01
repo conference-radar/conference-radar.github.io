@@ -1,0 +1,51 @@
+id: termtrends
+name: TermTrends
+full_name: Workshop on Trends in Terminology Generation and Modelling
+type: workshop
+tier: minor
+areas: [nlp, data]
+region: europe
+language: english
+frequency: irregular
+organizer: Universidad Politecnica de Madrid, University of Aveiro and University of Padova
+organizer_country: [europe]
+proceedings: ACL Anthology (volume of the LDK 2025 proceedings, Unior Press)
+archival: true
+typical:
+  deadline_months: [4, 5]
+  conference_months: [6, 9]
+links:
+  website: https://termtrends.linkeddata.es/
+notes:
+- Half-day workshop on terminological resources, linked data (SKOS, OntoLex-Lemon, TBX) and language models
+- Started as a tutorial in 2022; workshop at LDK 2023 (Vienna), MDTT 2024 (Granada) and LDK 2025 (Naples)
+- The 2025 theme was terminological resources and large language models
+- The 2025 volume in the ACL Anthology is small, with three papers
+- Hybrid format in 2024 and 2025
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-09-09
+  end: 2025-09-09
+  location: Naples, Italy (LDK 2025, hybrid)
+  url: https://termtrends.linkeddata.es/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-05-29
+    label: Papers (extended from 2025-05-15)
+  - kind: notification
+    date: 2025-06-12
+    label: Extended from 2025-06-10
+  - kind: camera_ready
+    date: 2025-06-26
+sources:
+- https://termtrends.linkeddata.es/
+- https://termtrends.linkeddata.es/previous24.html
+- https://termtrends.linkeddata.es/previous23.html
+- https://aclanthology.org/venues/termtrends/
+- https://aclanthology.org/volumes/2025.termtrends-1/
+- https://portal.core.edu.au/conf-ranks/?search=TermTrends&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- No edition after 2025 was found on the workshop site

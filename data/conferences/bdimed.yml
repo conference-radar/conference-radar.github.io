@@ -1,0 +1,62 @@
+id: bdimed
+name: BDIMed
+full_name: International Conference on Big Data and Intelligent Medicine
+type: conference
+tier: minor
+areas: [data, ai]
+region: china
+language: english
+frequency: annual
+organizer: A host university each year (Chongqing College of Traditional Chinese Medicine in 2026)
+organizer_country: [china]
+proceedings: ACM DL (ICPS)
+archival: true
+indexing: [EI, Scopus]
+fee: 716 USD or 4800 CNY per paper (2027, 8 pages); 60 USD per extra page; presentation only 300 USD; listener 225 USD
+typical:
+  deadline_months: [4]
+  conference_months: [6]
+links:
+  website: https://www.bdimed.org/
+notes:
+- Covers health data analytics, medical image analysis, health information systems, medical IoT and AI diagnosis
+- Accepted papers go to the ACM International Conference Proceedings Series and are submitted to EI Compendex and Scopus
+- The first edition in October 2025 was a sub-forum of ISAIMS 2025 in Wuhan
+- Wuhan University of Science and Technology was the supporting institution in 2026
+- Papers are reviewed by two or three committee reviewers, per the site
+- Papers are submitted through ais.cn or paper-sub.com
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 2nd BDIMed
+  start: 2026-06-26
+  end: 2026-06-28
+  location: Chongqing, China
+  url: https://www.bdimed.org/History2026
+  status: confirmed
+- year: 2027
+  label: 3rd BDIMed
+  start: 2027-06-18
+  end: 2027-06-20
+  location: Shanghai, China
+  url: https://www.bdimed.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-04-05
+    label: Full papers
+  - kind: notification
+    date: 2027-05-15
+  - kind: camera_ready
+    date: 2027-06-02
+sources:
+- https://www.bdimed.org/
+- https://www.bdimed.org/Publication
+- https://www.bdimed.org/History2026
+- https://www.bdimed.org/History2025
+- https://www.bdimed.org/RegistrationAll
+- https://api.crossref.org/works/10.1145/3816325
+- https://portal.core.edu.au/conf-ranks/?search=BDIMed&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Submission deadlines of the 2026 edition are no longer on the site

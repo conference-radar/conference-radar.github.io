@@ -1,0 +1,54 @@
+id: tested
+name: TestEd
+full_name: International Software Testing Education Workshop
+type: workshop
+tier: minor
+areas: [software]
+region: worldwide
+language: english
+frequency: irregular
+paused: Not among the ICST 2025, ICST 2026 or ICST 2027 workshops (checked 2027-01-01)
+organizer: Workshop co-chairs from University of Namur, University of Virginia, University of Sheffield and Texas Christian University (2024), at IEEE ICST
+organizer_country: [europe, usa]
+proceedings: IEEE Xplore (ICST Workshops)
+archival: true
+typical:
+  deadline_months: [2]
+  conference_months: [4, 5]
+links:
+  website: https://conf.researchr.org/home/icst-2024/testEd-2024
+notes:
+- Workshop on teaching software testing in universities and industry, co-located with IEEE ICST
+- Held with ICST 2020 (virtual), ICST 2023 (Dublin) and ICST 2024 (Toronto)
+- Full papers up to 8 pages and short papers up to 4 pages go into the proceedings; one-page talk, demonstration and panel proposals do not
+- Three single-anonymous reviews per paper (2024)
+- ICST itself has had an Education track since 2025, when TestEd no longer appears in its workshop list
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 3rd edition
+  start: 2024-05-28
+  end: 2024-05-28
+  location: Toronto, Canada (ICST 2024)
+  url: https://conf.researchr.org/home/icst-2024/testEd-2024
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2024-02-01
+    tz: AoE
+  - kind: notification
+    date: 2024-03-01
+    tz: AoE
+  - kind: camera_ready
+    date: 2024-03-08
+    tz: AoE
+sources:
+- https://conf.researchr.org/home/icst-2024/testEd-2024
+- https://conf.researchr.org/home/icst-2023/tested-2023
+- https://conf.researchr.org/series/icst
+- https://conf.researchr.org/home/icst-2025
+- https://conf.researchr.org/home/icst-2026
+- https://conf.researchr.org/home/icst-2027
+- https://api.crossref.org/works/10.1109/icstw60967.2024.00063
+- https://portal.core.edu.au/conf-ranks/?search=TestEd&by=all&source=ICORE2026
+last_verified: 2027-01-01

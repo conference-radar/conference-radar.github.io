@@ -1,0 +1,53 @@
+id: bigspatial
+name: BigSpatial
+full_name: ACM SIGSPATIAL International Workshop on Analytics for Big Geospatial Data
+type: workshop
+tier: minor
+areas: [data, systems]
+region: worldwide
+language: english
+frequency: annual
+paused: Not among the ACM SIGSPATIAL 2025 or 2026 workshops (checked 2027-01-01)
+organizer: Workshop organizers from North Carolina State University, University at Buffalo, Esri and Juniper Networks, with ACM SIGSPATIAL
+organizer_country: [usa]
+proceedings: ACM DL
+archival: true
+typical:
+  deadline_months: [9]
+  conference_months: [10, 11]
+links:
+  website: https://bigspatial2024.github.io/
+notes:
+- Workshop co-located with ACM SIGSPATIAL; the 12th edition in 2024 is the latest one found
+- Covers large-scale analysis, indexing, mining and visualization of spatial and spatio-temporal data on clusters, GPUs and clouds
+- Research papers up to 10 pages, position papers up to 4 pages, ACM format; all papers are peer reviewed
+- Accepted papers appear in the ACM Digital Library if an author registers and presents
+- Followed SIGSPATIAL to Chicago (2019), Seattle (2022), Hamburg (2023) and Atlanta (2024)
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 12th BigSpatial
+  start: 2024-10-29
+  end: 2024-10-29
+  location: Atlanta, GA, USA (with ACM SIGSPATIAL 2024)
+  url: https://bigspatial2024.github.io/
+  deadlines:
+  - kind: submission
+    date: 2024-09-04
+    time: "23:59"
+    tz: PST
+    label: Papers (extended from 2024-08-31)
+  - kind: notification
+    date: 2024-09-27
+sources:
+- https://bigspatial2024.github.io/
+- https://bigspatial2024.github.io/organizer
+- https://bigspatial2024.github.io/program
+- https://bigspatial2023.github.io/
+- https://bigspatial2022.github.io/
+- https://bigspatial2019.github.io/
+- https://sigspatial2025.sigspatial.org/workshop/
+- https://sigspatial2026.sigspatial.org/workshops.html
+- https://api.crossref.org/works/10.1145/3681763.3698477
+- https://portal.core.edu.au/conf-ranks/?search=BigSpatial&by=all&source=ICORE2026
+last_verified: 2027-01-01

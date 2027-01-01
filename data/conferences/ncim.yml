@@ -1,0 +1,45 @@
+id: ncim
+name: NCIM
+full_name: International Conference on Next-Generation Computing, IoT and Machine Learning
+type: conference
+tier: minor
+areas: [ai, networking, general]
+region: south-asia
+language: english
+frequency: biennial
+organizer: Department of Computer Science and Engineering, Dhaka University of Engineering and Technology (DUET), Gazipur
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [6]
+links:
+  website: https://ieeexplore.ieee.org/xpl/conhome/11159657/proceeding
+notes:
+- Computing, Internet of Things and machine learning conference in Bangladesh
+- Held in Gazipur in June 2023 and June 2025, both with proceedings published by IEEE
+- The 2023 edition allowed online presentation for authors from abroad
+- Not listed in ICORE2026
+editions:
+- year: 2023
+  start: 2023-06-16
+  end: 2023-06-17
+  location: Gazipur, Bangladesh
+- year: 2025
+  label: 2nd NCIM
+  start: 2025-06-27
+  end: 2025-06-28
+  location: Gazipur, Bangladesh
+  status: confirmed
+sources:
+- https://api.crossref.org/works/10.1109/ncim65934.2025.11159847
+- https://api.crossref.org/works/10.1109/ncim59001.2023.10212462
+- https://www.duet.ac.bd/event/conference
+- https://www.duet.ac.bd/event/1/International-Conference-on-Next-Generation-Computing-IoT-and-Machine-Learning
+- https://portal.core.edu.au/conf-ranks/?search=NCIM&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The conference websites (ncim.duet.ac.bd, and confncim.com from 2023) showed no content, so deadlines and fees are missing
+- The 2025 dates and place come from the IEEE proceedings record
+- DUET as organizer is confirmed by its event list for 2023 only
+- No 2027 edition seen; the two-year rhythm is inferred from 2023 and 2025

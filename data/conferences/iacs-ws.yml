@@ -1,0 +1,65 @@
+id: iacs-ws
+name: IACS WS
+full_name: International Standardization Workshop on Industrial Automation and Control Systems (according to IEC 62443)
+type: workshop
+tier: minor
+areas: [security, systems]
+region: europe
+language: english
+frequency: annual
+organizer: Workshop chairs from smartspacelab.eu, Fraunhofer FOKUS, TH Augsburg and Framatome, at the GI INFORMATIK conference
+organizer_country: [europe]
+proceedings: GI Lecture Notes in Informatics (LNI), INFORMATIK proceedings
+archival: true
+typical:
+  deadline_months: [6, 7]
+  conference_months: [9]
+links:
+  website: https://easychair.org/cfp/10th-IACS-WS25
+notes:
+- Workshop series that accompanies standardization work on the IEC 62443 standards for the security of industrial automation and control systems
+- Held at INFORMATIK, the annual conference of the German Informatics Society (GI) (Wiesbaden 2024, Potsdam 2025)
+- Scientific full papers (about 12 pages) and work in progress papers (about 6 pages), plus posters (2025)
+- Abstract registration comes before the paper deadline
+- The 2025 edition was hybrid
+- Not listed in ICORE2026 or in the CCF 2026 list
+editions:
+- year: 2024
+  label: 9th IACS WS
+  start: 2024-09-26
+  end: 2024-09-26
+  location: Wiesbaden, Germany (with INFORMATIK 2024)
+  url: https://easychair.org/cfp/9th-IACS-WS24
+  deadlines:
+  - kind: abstract
+    date: 2024-05-06
+  - kind: submission
+    date: 2024-06-27
+  - kind: notification
+    date: 2024-07-09
+  - kind: camera_ready
+    date: 2024-08-06
+- year: 2025
+  label: 10th IACS WS
+  start: 2025-09-18
+  end: 2025-09-19
+  location: Potsdam, Germany (with INFORMATIK 2025)
+  url: https://easychair.org/cfp/10th-IACS-WS25
+  deadlines:
+  - kind: abstract
+    date: 2025-06-13
+  - kind: submission
+    date: 2025-07-14
+  - kind: notification
+    date: 2025-08-14
+  - kind: camera_ready
+    date: 2025-09-04
+sources:
+- https://easychair.org/cfp/10th-IACS-WS25
+- https://easychair.org/cfp/9th-IACS-WS24
+- https://informatik2025.gi.de/programm/workshops-a-z
+- https://portal.core.edu.au/conf-ranks/?search=IACS&by=all&source=ICORE2026
+unverified:
+- The call for papers gives September 18-19, 2025, while the INFORMATIK 2025 workshop list shows the workshop on September 19 only
+- No 2026 edition found as of 2027-01-01 (the workshop list on the INFORMATIK 2026 site was empty)
+last_verified: 2027-01-01

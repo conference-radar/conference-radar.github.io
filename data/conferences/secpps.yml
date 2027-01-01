@@ -1,0 +1,56 @@
+id: secpps
+name: SECPPS
+full_name: International Workshop on Software Engineering for Cyber-Physical Production Systems
+type: workshop
+tier: minor
+areas: [software, systems]
+region: europe
+language: mixed
+frequency: multiple-per-year
+organizer: SECPPS community, with organizers from the University of Southern Denmark and JKU Linz (2027), at the German-speaking Software Engineering conference (SE)
+organizer_country: [europe]
+proceedings: None (talk abstracts only)
+archival: false
+typical:
+  deadline_months: [1]
+  conference_months: [2]
+links:
+  website: https://secpps.github.io/
+notes:
+- Half-day workshop on software engineering for industrial automation and production systems, with invited talks, proposed talks and discussion
+- Talk proposals are abstracts of at most one page sent to the organizers by mail; talks last up to 20 minutes
+- Accepted talks are listed on the site on a rolling basis
+- The series also runs separate community meetings and special sessions at IEEE ETFA (2023, 2024 and 2025), which have their own calls
+- The community meeting planned for May 2026 in Karlsruhe was cancelled
+- Talks have been given in German or English
+- "The 2024 edition also took peer-reviewed short papers, published in the GI Digital Library; the 2026 and 2027 calls are for talk abstracts only"
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-02-24
+  end: 2026-02-24
+  location: Bern, Switzerland (with SE 2026)
+  url: https://secpps.github.io/se26/
+  deadlines:
+  - kind: abstract
+    date: 2026-01-16
+    label: Talk abstracts
+- year: 2027
+  start: 2027-02-22
+  end: 2027-02-22
+  location: Dortmund, Germany (with SE 2027)
+  url: https://secpps.github.io/se27/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2027-01-15
+    label: Talk proposals (abstract of at most one page)
+sources:
+- https://secpps.github.io/
+- https://secpps.github.io/se27/
+- https://secpps.github.io/se26/
+- https://secpps.github.io/se24/
+- https://secpps.github.io/etfa25/
+- https://se2027.cs.tu-dortmund.de/programm/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=SECPPS&by=all&source=ICORE2026
+last_verified: 2027-01-01

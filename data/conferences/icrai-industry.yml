@@ -1,0 +1,43 @@
+id: icrai-industry
+name: ICRAI (Industry)
+full_name: International Conference on Robotics and Automation in Industry
+type: conference
+tier: minor
+areas: [ai, systems, general]
+region: south-asia
+language: english
+frequency: irregular
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [3, 5, 12]
+notes:
+- Held in Pakistan; Peshawar in March 2023, Rawalpindi in December 2024, Islamabad in May 2026
+- Papers cover robotics, control, machine learning, UAVs and medical devices
+- Proceedings are published by IEEE
+- Different from ICRAI, the International Conference on Robotics and Artificial Intelligence
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  start: 2024-12-18
+  end: 2024-12-19
+  location: Rawalpindi, Pakistan
+  url: https://doi.org/10.1109/icrai62391.2024.10894585
+  status: confirmed
+- year: 2026
+  start: 2026-05-04
+  end: 2026-05-05
+  location: Islamabad, Pakistan
+  url: https://doi.org/10.1109/icrai70912.2026.11551951
+  status: confirmed
+sources:
+- https://api.crossref.org/works/10.1109/icrai70912.2026.11551951
+- https://api.crossref.org/works/10.1109/icrai62391.2024.10894585
+- https://api.crossref.org/works/10.1109/icrai57502.2023.10102634
+- https://portal.core.edu.au/conf-ranks/?search=ICRAI&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Dates and location are taken from the IEEE proceedings record (Crossref); no official conference site was found
+- Organizer and submission deadlines are not confirmed
+- No next edition found

@@ -1,0 +1,47 @@
+id: fmlts
+name: FMLTS
+full_name: Workshop on the Future of Machine Learning for Time Series
+type: workshop
+tier: minor
+areas: [ai, data]
+region: asia-pacific
+language: english
+frequency: annual
+organizer: Organizers from Monash University and Oracle (workshop of ACML)
+organizer_country: [australia]
+proceedings: None (paper PDFs on the workshop website)
+archival: false
+typical:
+  deadline_months: [10]
+  conference_months: [12]
+links:
+  website: https://fmlts.github.io/
+notes:
+- Workshop of ACML 2026 on time series classification, forecasting, anomaly detection, benchmarking and foundation models
+- Non-archival; dual and concurrent submissions are welcome
+- Papers of 4 to 6 pages (excluding references and appendices) in the ACML template, anonymized, submitted through OpenReview
+- Aims for three reviews per paper; accepted papers are talks or posters
+- Half-day programme in 2026 with two invited talks; some papers were presented remotely
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-12-01
+  end: 2026-12-01
+  location: RMIT, Melbourne, Australia (with ACML 2026)
+  url: https://fmlts.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-10-18
+  - kind: notification
+    date: 2026-11-03
+    label: Moved from 2026-10-30
+  - kind: camera_ready
+    date: 2026-11-13
+sources:
+- https://fmlts.github.io/
+- https://www.acml-conf.org/2026/
+- https://portal.core.edu.au/conf-ranks/?search=FMLTS&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The organizers say they look forward to a next edition, but no date or host conference is announced; the yearly rhythm is assumed
+- Deadline time zone not stated

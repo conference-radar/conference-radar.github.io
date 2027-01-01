@@ -1,0 +1,54 @@
+id: ctic-sbcas
+name: CTIC (SBCAS)
+full_name: Undergraduate Research Contest of the Brazilian Symposium on Computing Applied to Health
+name_local: Concurso de Trabalhos de Iniciação Científica do Simpósio Brasileiro de Computação Aplicada à Saúde
+type: workshop
+tier: domestic
+areas: [ai, data]
+region: latin-america
+language: mixed
+frequency: annual
+organizer: SBC (Sociedade Brasileira de Computação) special committee on computing applied to health (CE-CAS), co-located with SBCAS
+organizer_country: [other]
+proceedings: SBC OpenLib (SOL), Anais Estendidos do SBCAS
+archival: true
+acceptance_rate: 46.7% (14 of 30, 2026); 60% (18 of 30, 2025)
+typical:
+  deadline_months: [3]
+  conference_months: [6]
+links:
+  website: https://www.sbcas2026.com/ctic
+notes:
+- Undergraduate research contest of SBCAS, the Brazilian Symposium on Computing Applied to Health
+- Open to students enrolled at Brazilian institutions or graduated after 2025-06-30, for work done since 2025-01-01 (2026 edition)
+- Topics include AI and LLMs for health, medical image and signal processing, telemedicine, health information systems and security of health systems
+- Anonymous papers of up to 6 pages in Portuguese or English in the SBC format, with proof of student status, through JEMS
+- At least three reviewers per paper; the student must give the talk
+- The best three works receive an award, and the best authors are invited to extend the paper for REIC, the SBC undergraduate research journal
+- Not the same as CTIC of the SBC congress (CSBC) or CTIC-ES at SBES
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-06-03
+  end: 2026-06-04
+  location: Ouro Preto, Minas Gerais, Brazil (with SBCAS 2026)
+  url: https://www.sbcas2026.com/ctic
+  deadlines:
+  - kind: submission
+    date: 2026-03-09
+    label: Hard deadline (extended from 2026-03-02)
+  - kind: notification
+    date: 2026-04-15
+  - kind: camera_ready
+    date: 2026-04-30
+sources:
+- https://www.sbcas2026.com/ctic
+- https://www.sbcas2026.com/programacao
+- https://sol.sbc.org.br/index.php/sbcas_estendido
+- https://sol.sbc.org.br/index.php/sbcas_estendido/issue/view/1515
+- https://portal.core.edu.au/conf-ranks/?search=CTIC&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- CTIC 2027 (SBCAS 2027) dates and location
+- "Final version: the proceedings give 2026-05-05 instead of 2026-04-30"
+- The English name is a translation

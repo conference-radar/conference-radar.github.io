@@ -1,0 +1,37 @@
+id: iccds-chennai
+name: ICCDS (Chennai)
+full_name: International Conference on Computing and Data Science
+type: conference
+tier: minor
+areas: [data, ai, vision, security, general]
+region: south-asia
+language: english
+frequency: irregular
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [4, 7]
+notes:
+- Held in Chennai, India in 2024 and 2025 (2nd edition)
+- Papers cover machine learning applications, image analysis, IoT, cloud computing and security
+- Not listed in CORE ICORE2026
+editions:
+- year: 2024
+  start: 2024-04-26
+  end: 2024-04-27
+  location: Chennai, India
+- year: 2025
+  label: 2nd ICCDS
+  start: 2025-07-25
+  end: 2025-07-26
+  location: Chennai, India
+  url: https://ieeexplore.ieee.org/xpl/conhome/11208896/proceeding
+sources:
+- https://api.crossref.org/works/10.1109/iccds64403.2025.11209288
+- https://api.crossref.org/works/10.1109/iccds60734.2024.10560359
+- https://portal.core.edu.au/conf-ranks/?search=ICCDS&by=all&source=ICORE2026
+unverified:
+- No official conference site could be opened; dates and places come from the IEEE records in Crossref
+- Organizer (and its country) and submission deadlines not found
+- No 2026 edition found as of 2027-01-01, so the frequency is not clear
+last_verified: 2027-01-01

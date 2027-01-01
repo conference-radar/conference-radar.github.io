@@ -1,0 +1,76 @@
+id: icast-es
+name: ICAST-ES
+full_name: International Conference on Applied Science and Technology (Engineering Science)
+type: conference
+tier: minor
+areas: [general, communications, ai, networking, systems]
+region: southeast-asia
+language: english
+frequency: annual
+organizer: Indonesian Society of Applied Science (ISAS), hosted by Politeknik Elektronika Negeri Surabaya (PENS); IEEE Indonesia Section technical co-sponsorship
+organizer_country: [indonesia]
+proceedings: IEEE Xplore
+archival: true
+fee: 350 USD regular, 300 USD early bird, 250 USD online (2027, presenter, non ISAS member)
+typical:
+  deadline_months: [7]
+  conference_months: [10]
+links:
+  website: https://icast-es.isas.or.id/
+notes:
+- Engineering Science track of iCAST, the conference of the Indonesian polytechnics society ISAS; the Social Science track publishes with EDP Sciences
+- Tracks are power and energy, computing, robotics and control, and communication, networking and broadcasting
+- Papers of 4 to 6 pages in IEEE format, double blind review, submission through EDAS
+- Accepted papers are submitted for inclusion in IEEE Xplore; papers not presented are excluded
+- About 162 papers accepted in the Engineering Science track in 2026
+- Hybrid, onsite or online
+- Not the IEEE iCAST on Awareness Science and Technology, EAI ICAST, or the ICAST on Adaptive Science and Technology in Ghana
+- Not listed in CORE ICORE2026
+editions:
+- year: 2026
+  label: 9th iCAST
+  start: 2026-10-09
+  end: 2026-10-10
+  location: Surabaya, Indonesia (hybrid)
+  url: https://icast-es.isas.or.id/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-08-23
+    label: Full papers, second extension (extended from 2026-07-08)
+  - kind: notification
+    date: 2026-08-03
+    label: Extended from 2026-07-30
+  - kind: camera_ready
+    date: 2026-09-01
+  - kind: notification
+    date: 2026-09-04
+    label: Final acceptance
+- year: 2027
+  start: 2027-10-17
+  end: 2027-10-17
+  location: Surabaya, Indonesia (hybrid)
+  url: https://icast-es.isas.or.id/2027/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-07-16
+    label: Full papers
+  - kind: notification
+    date: 2027-08-07
+  - kind: other
+    date: 2027-08-20
+    label: Early bird registration
+  - kind: camera_ready
+    date: 2027-09-09
+  - kind: notification
+    date: 2027-09-12
+    label: Final acceptance
+sources:
+- https://icast-es.isas.or.id/2027/
+- https://icast-es.isas.or.id/2026/
+- https://isas.or.id/berita/icast-2026-di-surabaya-perkuat-riset-terapan-untuk-pembangunan-berkelanjutan
+- https://api.crossref.org/works/10.1109/icast69934.2026.11826554
+- https://portal.core.edu.au/conf-ranks/?search=ICAST&by=all&source=ICORE2026
+unverified:
+- Deadline times and time zone not stated
+last_verified: 2027-01-01

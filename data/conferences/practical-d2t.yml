@@ -1,0 +1,55 @@
+id: practical-d2t
+name: Practical D2T
+full_name: Workshop on Practical LLM-assisted Data-to-Text Generation
+type: workshop
+tier: minor
+areas: [nlp, ai]
+region: worldwide
+language: english
+frequency: irregular
+paused: Not among the INLG 2025 or INLG 2026 workshops, and the workshop site still shows 2024 (checked 2027-01-01)
+organizer: Charles University (Prague) with partners in Germany, the UK and Ireland; held with INLG in 2024
+organizer_country: [europe]
+proceedings: ACL Anthology
+archival: true
+typical:
+  deadline_months: [7]
+  conference_months: [9]
+links:
+  website: https://practicald2t.github.io/
+notes:
+- Workshop on generating text from structured data with large language models; 1st edition in 2023, 2nd in 2024
+- Long papers up to 8 pages and short papers up to 4 pages, references and appendices excluded
+- Authors could choose an archival paper or a non-archival submission
+- The 2024 edition had a special track on neuro-symbolic methods and a hackathon on evaluation and semantic accuracy
+- Very small, with 2 papers in the 2024 proceedings
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 2nd edition
+  start: 2024-09-23
+  end: 2024-09-23
+  location: Tokyo, Japan (with INLG 2024)
+  url: https://practicald2t.github.io/
+  deadlines:
+  - kind: submission
+    date: 2024-07-26
+    time: "23:59"
+    tz: AoE
+    label: Long and short papers (extended from 2024-07-22)
+  - kind: notification
+    date: 2024-08-19
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2024-08-28
+    time: "23:59"
+    tz: AoE
+sources:
+- https://practicald2t.github.io/
+- https://practicald2t.github.io/_pages/cfp
+- https://aclanthology.org/volumes/2024.practicald2t-1/
+- https://2025.inlgmeeting.org/workshops-tutorials.html
+- https://2026.inlgmeeting.org/workshops-tutorials.html
+- https://portal.core.edu.au/conf-ranks/?search=D2T&by=all&source=ICORE2026
+last_verified: 2027-01-01

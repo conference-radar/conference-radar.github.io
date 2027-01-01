@@ -1,0 +1,62 @@
+id: btfm
+name: BTFM
+full_name: International Conference on Blockchain Technology and Foundation Models
+name_local: 区块链技术与基础模型国际学术会议
+type: conference
+tier: minor
+areas: [security, ai]
+region: china
+language: english
+frequency: annual
+organizer: Hanshan Normal University (sponsor, 2027)
+organizer_country: [china]
+proceedings: IEEE Xplore (2026 edition; the 2027 publisher is not stated)
+archival: true
+fee: 3800 CNY (about 545 USD) for authors, 3600 CNY for student authors, 300 CNY per extra page (2027)
+typical:
+  deadline_months: [12]
+  conference_months: [3]
+links:
+  website: https://www.btfm.net/
+notes:
+- First edition in Shenzhen in March 2026, second in March 2027
+- Covers blockchain architectures, consensus, smart contracts, security and privacy, foundation models, LLMs, federated and trustworthy AI
+- The 2026 papers were published by IEEE; the site says they are indexed in Scopus and EI Compendex
+- The fee covers four pages, extra pages are charged
+- Abstract-only submissions can be presented but are not published
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st BTFM
+  start: 2026-03-20
+  end: 2026-03-22
+  location: Shenzhen, China
+- year: 2027
+  label: 2nd BTFM
+  start: 2027-03-19
+  end: 2027-03-21
+  location: Chaozhou, China
+  url: https://www.btfm.net/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-12-25
+    label: Full papers
+  - kind: notification
+    date: 2027-01-29
+  - kind: camera_ready
+    date: 2027-02-19
+sources:
+- https://www.btfm.net/
+- https://www.btfm.net/committees.html
+- https://www.btfm.net/registration.html
+- https://www.btfm.net/submission.html
+- https://www.btfm.net/venue2.html
+- https://www.btfm.net/program.html
+- https://api.crossref.org/works/10.1109/btfm69084.2026.11484237
+- https://portal.core.edu.au/conf-ranks/?search=BTFM&by=all&source=ICORE2026
+unverified:
+- The home and venue pages place the 2027 edition in Chaozhou, but the program page says Guangzhou
+- Publisher of the 2027 proceedings is not stated on the site
+- No time zone given for the deadlines
+last_verified: 2027-01-01

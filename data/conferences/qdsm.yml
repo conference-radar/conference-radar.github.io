@@ -1,0 +1,44 @@
+id: qdsm
+name: QDSM
+full_name: International Workshop on Quantum Data Science and Management
+type: workshop
+tier: minor
+areas: [data]
+region: worldwide
+language: english
+frequency: irregular
+paused: Not in the VLDB 2025 or VLDB 2026 workshop proceedings lists (checked 2027-01-01)
+organizer: Workshop chairs (University of Luebeck, University of Helsinki, OTH Regensburg, University of Oklahoma), co-located with VLDB
+organizer_country: [europe, usa]
+proceedings: VLDB Workshop Proceedings (vldb.org)
+archival: true
+typical:
+  conference_months: [8, 9]
+links:
+  website: https://vldb.org/workshops/2024/
+notes:
+- Workshop on quantum computing for data science and data management, including query optimization, quantum machine learning and post-quantum security for databases
+- Held with VLDB 2023 (1st) and VLDB 2024 in Guangzhou (2nd)
+- Research, system, experiments and analysis, application, vision and demo papers
+- At least three reviewers per paper; single-anonymous review with a double-anonymous option
+- The 2024 proceedings on vldb.org hold five papers and a workshop summary
+- QC&DKM, the quantum workshop at VLDB 2026, has other organizers and is listed separately
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 2nd edition, with VLDB 2024
+  start: 2024-08-30
+  end: 2024-08-30
+  location: Guangzhou, China (with VLDB 2024)
+  url: https://vldb.org/2024/?program-schedule-workshops
+sources:
+- https://vldb.org/2024/?program-schedule-workshops
+- https://vldb.org/workshops/2024/
+- https://vldb.org/workshops/2024/proceedings/QDSM/QDSM.1.pdf
+- https://www.vldb.org/2023/?program-schedule-workshops
+- https://www.vldb.org/2025/Workshops/vldb.html
+- https://vldb.org/2026/Workshops/vldb.html
+- https://portal.core.edu.au/conf-ranks/?search=QDSM&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Submission dates of the 2024 edition; the workshop's own site (www.ifis.uni-luebeck.de/~groppe/qdsm) showed only raw page code on 2027-01-01

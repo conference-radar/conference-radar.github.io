@@ -1,0 +1,67 @@
+id: itadata-shpc
+name: Scientific HPC (ITADATA)
+full_name: Workshop Scientific HPC in the pre-Exascale era
+type: workshop
+tier: minor
+areas: [systems, data]
+region: europe
+language: english
+frequency: annual
+organizer: Chairs from INAF (Italian National Institute for Astrophysics) and the University of Turin, at the ITADATA conference
+organizer_country: [europe]
+proceedings: CEUR-WS (CEUR Workshop Proceedings, open access)
+archival: true
+typical:
+  deadline_months: [8, 9]
+  conference_months: [9, 11]
+links:
+  website: https://www.itadata.it/2026/workshop-shpc
+notes:
+- One-day workshop on high-performance computing for scientific applications, mainly astrophysics and cosmology, held with ITADATA in Italy
+- "Editions: Pisa 2024, Turin 2025 and Bari 2026"
+- Short papers of 5 to 9 pages and regular papers of at least 10 pages, each reviewed by two committee members
+- Extended abstracts of invited speakers are also published on CEUR-WS, without peer review
+- Papers of the 2025 edition are in CEUR-WS volume 4130
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-09-09
+  end: 2025-09-09
+  location: Turin, Italy (with ITADATA 2025)
+  url: https://www.itadata.it/2025/workshops
+  deadlines:
+  - kind: submission
+    date: 2025-08-06
+    label: Title, abstract and paper (extended from 2025-07-27)
+  - kind: notification
+    date: 2025-08-17
+    label: Extended from 2025-08-08
+  - kind: camera_ready
+    date: 2025-09-28
+- year: 2026
+  start: 2026-11-10
+  end: 2026-11-10
+  location: Bari, Italy (with ITADATA 2026)
+  url: https://www.itadata.it/2026/workshop-shpc
+  deadlines:
+  - kind: abstract
+    date: 2026-09-15
+    label: Preliminary title and abstract
+  - kind: submission
+    date: 2026-09-30
+    label: Title, abstract and paper (extended from 2026-09-01)
+  - kind: notification
+    date: 2026-10-15
+    label: Extended from 2026-09-15
+  - kind: camera_ready
+    date: 2026-10-31
+    label: Extended from 2026-10-15
+sources:
+- https://www.itadata.it/2026/workshop-shpc
+- https://www.itadata.it/2026/workshops
+- https://www.itadata.it/
+- https://www.itadata.it/2025/workshops
+- https://www.itadata.it/2025/index
+- https://www.itadata.it/2024/workshops
+- https://portal.core.edu.au/conf-ranks/?search=SHPC&by=all&source=ICORE2026
+last_verified: 2027-01-01

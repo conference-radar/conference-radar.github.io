@@ -1,0 +1,77 @@
+id: kses-conference
+name: KSES Conference
+full_name: Korean Solar Energy Society Spring and Autumn Conferences
+name_local: 한국태양에너지학회 춘계·추계학술발표대회
+type: conference
+tier: domestic
+areas: [general]
+region: korea
+language: korean
+frequency: multiple-per-year
+organizer: KSES (Korean Solar Energy Society, 한국태양에너지학회)
+organizer_country: [korea]
+proceedings: KSES online abstract book (PDF and web proceedings on the society website)
+archival: false
+fee: 190,000 KRW member, 120,000 KRW student member, 300,000 KRW non-member (2026, pre-registration)
+typical:
+  deadline_months: [3, 9]
+  conference_months: [4, 10]
+links:
+  website: https://conference.kses.re.kr/
+notes:
+- Domestic conferences of KSES, two a year, each three days long
+- Renewable energy venue, at the edge of the EECS scope; about a third of the topics are on buildings
+- Topics include photovoltaics, solar thermal, wind energy, resource assessment, energy storage and sector coupling, solar hydrogen, building energy systems and zero energy buildings
+- Abstracts only, given as a talk or a poster; the best paper award also needs a full paper
+- Talks are 15 minutes including questions
+- Presenters have to be registered on the society website before they can submit
+- Daegu in spring 2026 and Boryeong in autumn 2026
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: Spring 2026
+  start: 2026-04-22
+  end: 2026-04-24
+  location: Daegu, Korea (EXCO)
+  url: https://conference.kses.re.kr/support/change-conference/
+  deadlines:
+  - kind: submission
+    date: 2026-03-23
+    label: Abstracts (extended from 2026-03-16)
+  - kind: other
+    date: 2026-03-30
+    label: Full papers for the best paper award (extended from 2026-03-23)
+  - kind: other
+    date: 2026-04-03
+    label: Pre-registration closes
+- year: 2026
+  label: Autumn 2026
+  start: 2026-10-14
+  end: 2026-10-16
+  location: Boryeong, Korea (Muchangpo Beache Palace)
+  url: https://www.kses.re.kr/conferences/393/summary/
+  deadlines:
+  - kind: submission
+    date: 2026-09-30
+    time: "11:59"
+    tz: KST
+    label: Abstracts (extended from 2026-09-16)
+  - kind: other
+    date: 2026-10-07
+    label: Pre-registration closes
+sources:
+- https://www.kses.re.kr/conferences/393/summary/
+- https://www.kses.re.kr/conferences/393/abstract-submission/
+- https://www.kses.re.kr/conferences/393/preregistration-info/
+- https://conference.kses.re.kr/confs/info/introduction/
+- https://conference.kses.re.kr/confs/info/impdates/
+- https://conference.kses.re.kr/confs/info/special/
+- https://conference.kses.re.kr/support/change-conference/
+- https://www.kses.re.kr/boards/notice/39862/detail/community/notice/
+- https://www.kses.re.kr/boards/notice/42101/detail/community/notice/
+- https://www.kses.re.kr/media/staticdata_uploads/2026/10/19/1012-1_-2026.pdf
+- https://portal.core.edu.au/conf-ranks/?by=all&source=ICORE2026&search=KSES
+last_verified: 2027-01-01
+unverified:
+- Whether the abstracts are reviewed
+- 2027 dates (not announced)

@@ -1,0 +1,53 @@
+id: iwcts
+name: IWCTS
+full_name: ACM SIGSPATIAL International Workshop on Computational Transportation Science
+type: workshop
+tier: minor
+areas: [data, ai]
+region: worldwide
+language: english
+frequency: irregular
+paused: Not among the ACM SIGSPATIAL 2025 or 2026 workshops (checked 2027-01-01)
+organizer: Computational Urban Sciences Group, Oak Ridge National Laboratory (2024)
+organizer_country: [usa]
+proceedings: ACM DL
+archival: true
+typical:
+  deadline_months: [9]
+  conference_months: [10, 11]
+links:
+  website: https://cusgornl.github.io/IWCTS2024/
+notes:
+- Workshop on computing for transportation, co-located with ACM SIGSPATIAL (Hamburg 2023, Atlanta 2024)
+- Topics include intelligent transportation systems, connected and automated vehicles, mobility data, traffic simulation and generative AI for mobility
+- The 17th edition (2024) is the latest one found; the workshop is not on the SIGSPATIAL 2025 and 2026 workshop lists
+- Full papers up to 10 pages, short, position and demo papers up to 4 pages, in ACM format
+- At least one author had to register for both SIGSPATIAL and the workshop for the paper to appear in the ACM DL
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  start: 2024-10-29
+  end: 2024-10-29
+  location: Atlanta, GA, USA (with ACM SIGSPATIAL 2024)
+  url: https://cusgornl.github.io/IWCTS2024/
+  deadlines:
+  - kind: submission
+    date: 2024-09-01
+    time: "23:59"
+  - kind: notification
+    date: 2024-09-25
+  - kind: camera_ready
+    date: 2024-10-02
+sources:
+- https://cusgornl.github.io/IWCTS2024/
+- https://sigspatial2024.sigspatial.org/
+- https://sigspatial2024.sigspatial.org/workshops/
+- https://sigspatial2024.sigspatial.org/workshop-program/
+- https://sigspatial2025.sigspatial.org/workshop/
+- https://sigspatial2026.sigspatial.org/workshops.html
+- "https://api.crossref.org/works?query.container-title=Workshop+on+Computational+Transportation+Science&filter=from-pub-date:2023&rows=10"
+- https://portal.core.edu.au/conf-ranks/?search=IWCTS&by=all&source=ICORE2026
+unverified:
+- The 2024 page gives the submission time zone as both PDT and AoE
+- Whether the workshop will return at a later SIGSPATIAL
+last_verified: 2027-01-01

@@ -1,0 +1,52 @@
+id: se-meretra
+name: SE-MeReTra
+full_name: Workshop on Meta Research and Knowledge Transfer in Software Engineering
+type: workshop
+tier: minor
+areas: [software]
+region: europe
+language: mixed
+frequency: irregular
+organizer: GI working group on meta-research in software engineering and knowledge transfer, with organizers from KIT, University of Potsdam and FernUniversität in Hagen
+organizer_country: [europe]
+proceedings: GI Digital Library (joint SE workshop proceedings, LNI format)
+archival: true
+typical:
+  deadline_months: [12]
+  conference_months: [2]
+links:
+  website: https://se2027.cs.tu-dortmund.de/programm/workshops/
+notes:
+- Workshop on the quality, reproducibility and impact of software engineering research and on transfer between research, industry and administration
+- Third edition in 2027, with the German-speaking Software Engineering conference (SE 2027); not on the workshop lists of SE 2025 or SE 2026
+- Topics include empirical research, open science, evidence synthesis and research assessment
+- The dates are the common ones for all SE 2027 workshop papers; the workshop had no page of its own yet
+- Papers of SE 2027 workshops appear in one joint volume in the GI Digital Library
+editions:
+- year: 2027
+  start: 2027-02-22
+  end: 2027-02-22
+  location: Dortmund, Germany (with SE 2027)
+  url: https://se2027.cs.tu-dortmund.de/programm/workshops/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-12-01
+    tz: AoE
+    label: Common SE 2027 workshop paper deadline
+  - kind: notification
+    date: 2026-12-21
+  - kind: camera_ready
+    date: 2027-01-05
+    tz: AoE
+sources:
+- https://se2027.cs.tu-dortmund.de/programm/workshops/
+- https://se2027.cs.tu-dortmund.de/calls/workshop-beitraege/
+- https://se2027.cs.tu-dortmund.de/calls/workshop-vorschlaege/
+- https://nfdixcs.org/event/3rd-working-workshop-on-research-data-management-for-and-in-software-engineering-rdmxse
+- https://se2026.inf.unibe.ch/de/workshops/
+- https://se2025.sdq.kastel.kit.edu/workshops/
+unverified:
+- Dates and places of the first and second editions
+- Any deadline of its own that differs from the common SE 2027 workshop dates
+last_verified: 2027-01-01

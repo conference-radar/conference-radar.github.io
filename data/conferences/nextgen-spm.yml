@@ -1,0 +1,54 @@
+id: nextgen-spm
+name: NextGen-SPM (AgentOps)
+full_name: International Workshop on Rethinking Software Processes and Project Management in the Age of Agentic AI
+type: workshop
+tier: minor
+areas: [software, ai]
+region: worldwide
+language: english
+organizer: Organizers from University of Prince Mugrin, University of Haripur, CSIRO, Monash University and Chalmers University of Technology; co-located with ACM FSE
+organizer_country: [international]
+proceedings: ACM DL (planned, FSE companion proceedings)
+archival: true
+typical:
+  deadline_months: [2]
+  conference_months: [7]
+links:
+  website: https://sites.google.com/view/agentops2027
+notes:
+- Workshop on software processes, planning, estimation, governance and quality when AI agents are part of the development team
+- FSE 2027 lists it as NextGen-SPM 2027, while the workshop site uses the name AgentOps 2027
+- First edition in 2027, on the Tuesday of the FSE 2027 week
+- Full papers up to 8 pages, short papers up to 4 and position papers up to 2, all plus references, in the ACM sigconf format
+- Papers of five pages or less can be published as extended abstracts without an article processing charge
+- At least one author of each accepted paper must register and present in person
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: 1st edition, with ACM FSE 2027
+  start: 2027-07-13
+  end: 2027-07-13
+  location: Shenzhen, China
+  url: https://sites.google.com/view/agentops2027
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-02-11
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-03-18
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-04-08
+    time: "23:59"
+    tz: AoE
+sources:
+- https://sites.google.com/view/agentops2027/home
+- https://sites.google.com/view/agentops2027/call-for-papers
+- https://conf.researchr.org/track/fse-2027/fse-2027-workshops
+- https://portal.core.edu.au/conf-ranks/?search=NextGen-SPM&by=all&source=ICORE2026
+unverified:
+- The workshop site says its dates follow the schedule suggested by FSE 2027 and will be confirmed
+last_verified: 2027-01-01

@@ -1,0 +1,50 @@
+id: q-casa
+name: Q-CASA
+full_name: IPDPS Workshop on Quantum Computing Algorithms, Systems, and Applications
+type: workshop
+tier: minor
+areas: [systems, general]
+region: worldwide
+language: english
+frequency: annual
+paused: Not among the IPDPS 2026 or IPDPS 2027 workshops (checked 2027-01-01)
+organizer: Iowa State University, as a workshop of IEEE IPDPS
+organizer_country: [usa]
+proceedings: IEEE Xplore (IPDPS Workshops)
+archival: true
+typical:
+  deadline_months: [2]
+  conference_months: [5, 6]
+links:
+  website: https://www.ece.iastate.edu/q-casa-workshop/
+notes:
+- Workshop on algorithms, systems and applications for today's quantum computers that are not fault tolerant
+- Held with IEEE IPDPS in 2023, 2024 and 2025
+- Papers up to 10 pages in IEEE format, references included
+- Mix of invited talks and a few contributed papers
+- Expanded versions could be considered for a special issue of The Journal of Supercomputing (2025)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-06-03
+  end: 2025-06-03
+  location: Milan, Italy (with IPDPS 2025)
+  url: https://www.ece.iastate.edu/q-casa-workshop/
+  deadlines:
+  - kind: submission
+    date: 2025-02-23
+    label: Papers (extended from 2025-02-16)
+  - kind: notification
+    date: 2025-03-20
+sources:
+- https://www.ece.iastate.edu/q-casa-workshop/
+- https://www.ece.iastate.edu/q-casa-workshop/past-workshops/2023-workshop/
+- https://www.ece.iastate.edu/q-casa-workshop/past-workshops/2024-workshop/
+- https://www.ipdps.org/ipdps2025/2025-workshops.html
+- https://www.ipdps.org/ipdps2026/2026-workshops.html
+- https://www.ipdps.org/ipdps2027/2027-workshops.html
+- https://api.crossref.org/works/10.1109/ipdpsw66978.2025.00080
+- https://portal.core.edu.au/conf-ranks/?search=Q-CASA&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The workshop site gives June 3-4 for 2025, while the IPDPS list places it on June 3 only

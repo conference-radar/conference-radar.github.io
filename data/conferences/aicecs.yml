@@ -1,0 +1,37 @@
+id: aicecs
+name: AICECS
+full_name: International Conference on Artificial Intelligence, Computational Electronics and Communication System
+type: conference
+tier: minor
+areas: [ai, communications, general]
+region: south-asia
+language: english
+frequency: irregular
+organizer: Manipal Institute of Technology, Manipal Academy of Higher Education
+organizer_country: [india]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [12]
+links:
+  website: https://ieeexplore.ieee.org/xpl/conhome/10955970/proceeding
+notes:
+- "Conference on AI, electronics and communication systems; the third edition was held in Manipal, India"
+- The 2024 proceedings are in IEEE Xplore (IEEE conference record 63354)
+- First edition in 2021, held online by Manipal Institute of Technology; its papers appeared in the Journal of Physics Conference Series, volume 2161 (2022)
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2024
+  label: 3rd edition
+  start: 2024-12-12
+  end: 2024-12-14
+  location: Manipal, India
+  url: https://ieeexplore.ieee.org/xpl/conhome/10955970/proceeding
+  status: confirmed
+sources:
+- https://ieeexplore.ieee.org/xpl/conhome/10955970/proceeding
+- https://api.crossref.org/works/10.1109/aicecs63354.2024.10956700
+- https://api.crossref.org/works/10.1088/1742-6596/2161/1/011001
+unverified:
+- No conference website could be opened, so the deadlines and any edition after 2024 are not confirmed; the 2024 dates come from the record IEEE registered with Crossref
+last_verified: 2027-01-01

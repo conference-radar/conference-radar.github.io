@@ -1,0 +1,42 @@
+id: aimla
+name: AIMLA
+full_name: "International Conference on Artificial Intelligence and Machine Learning Applications (Theme: Healthcare and Internet of Things)"
+type: conference
+tier: minor
+areas: [ai, networking]
+region: south-asia
+language: english
+frequency: annual
+organizer_country: [india]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [3, 4]
+links:
+  website: https://ieeexplore.ieee.org/xpl/conhome/11521060/proceeding
+notes:
+- Indian conference on applications of AI and machine learning, with healthcare and the Internet of Things as its theme
+- The 2024, 2025 and 2026 editions (2nd to 4th) were all in Namakkal, Tamil Nadu
+- Proceedings published by IEEE
+- Not the "International Conference on AI, Machine Learning and Applications", which uses the same acronym
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 3rd edition
+  start: 2025-04-29
+  end: 2025-04-30
+  location: Namakkal, India
+- year: 2026
+  label: 4th edition
+  start: 2026-04-16
+  end: 2026-04-17
+  location: Namakkal, India
+sources:
+- https://api.crossref.org/works/10.1109/aimla67915.2026.11522305
+- https://api.crossref.org/works/10.1109/aimla63829.2025.11041372
+- https://api.crossref.org/works/10.1109/aimla59606.2024.10531542
+- https://portal.core.edu.au/conf-ranks/?search=AIMLA&by=all&source=ICORE2026
+unverified:
+- No conference website found; dates and places come from the IEEE proceedings metadata in Crossref
+- Host institution and submission deadlines
+last_verified: 2027-01-01

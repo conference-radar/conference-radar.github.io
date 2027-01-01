@@ -1,0 +1,41 @@
+id: icsseecc
+name: ICSSEECC
+full_name: International Conference on Smart Systems for Electrical, Electronics, Communication and Computer Engineering
+type: conference
+tier: minor
+areas: [systems, communications, ai, general]
+region: south-asia
+language: english
+frequency: irregular
+organizer_country: [india]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [6, 8]
+notes:
+- Held in Coimbatore, India; June 2024 and August 2026
+- Papers cover assistive devices, antennas, embedded systems, machine learning and security
+- Proceedings of both editions are published by IEEE
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  start: 2024-06-28
+  end: 2024-06-29
+  location: Coimbatore, India
+  url: https://doi.org/10.1109/icsseecc61126.2024.10649527
+  status: confirmed
+- year: 2026
+  start: 2026-08-28
+  end: 2026-08-29
+  location: Coimbatore, India
+  url: https://doi.org/10.1109/icsseecc69062.2026.11722249
+  status: confirmed
+sources:
+- https://api.crossref.org/works/10.1109/icsseecc69062.2026.11722249
+- https://api.crossref.org/works/10.1109/icsseecc61126.2024.10649527
+- https://portal.core.edu.au/conf-ranks/?search=ICSSEECC&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Dates and location are taken from the IEEE proceedings record (Crossref); no official conference site was found
+- Organizer and submission deadlines are not confirmed
+- No next edition found

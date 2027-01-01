@@ -1,0 +1,46 @@
+id: icece-pk
+name: ICECE (Lahore)
+full_name: International Conference on Energy Conservation and Efficiency
+type: conference
+tier: minor
+areas: [general, communications]
+region: south-asia
+language: english
+frequency: annual
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [3, 11]
+links:
+  website: https://ieeexplore.ieee.org/xpl/conhome/11272874/proceeding
+notes:
+- Two-day IEEE conference on power systems, smart grids, renewable energy and energy efficiency
+- Running since 2017, always in Lahore; the 8th edition was in November 2025
+- Months vary; editions were in October or November until 2019, in March from 2021 to 2024 and in November in 2025
+- Not the Bangladesh ICECE (Electrical and Computer Engineering) nor the Chinese ICECE, which share the acronym
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 7th edition
+  start: 2024-03-06
+  end: 2024-03-07
+  location: Lahore, Pakistan
+- year: 2025
+  label: 8th edition
+  start: 2025-11-03
+  end: 2025-11-04
+  location: Lahore, Pakistan
+sources:
+- https://api.crossref.org/works/10.1109/icece69114.2025.11272923
+- https://api.crossref.org/works/10.1109/icece61222.2024.10505256
+- https://api.crossref.org/works/10.1109/icece58062.2023.10092491
+- https://api.crossref.org/works/10.1109/icece54634.2022.9758965
+- https://api.crossref.org/works/10.1109/icece51984.2021.9406297
+- https://api.crossref.org/works/10.1109/ece.2019.8921281
+- https://api.crossref.org/works/10.1109/ece.2018.8554965
+- https://api.crossref.org/works/10.1109/ece.2017.8248831
+- https://portal.core.edu.au/conf-ranks/?search=ICECE&by=all&source=ICORE2026
+unverified:
+- No conference website was found; dates and places come from the records IEEE deposited with Crossref
+- Organizer, its country and submission deadlines not confirmed
+last_verified: 2027-01-01

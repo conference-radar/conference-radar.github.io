@@ -1,0 +1,61 @@
+id: ml4wireless
+name: ML4Wireless
+full_name: Workshop on Machine Learning for Wireless Communication and Networks
+type: workshop
+tier: minor
+areas: [ai, communications, networking]
+region: worldwide
+language: english
+frequency: irregular
+paused: Not among the ICML 2026 workshops or the 47 AAAI-27 workshops (checked 2027-01-01)
+organizer: Singapore University of Technology and Design, Sapienza University of Rome and Huawei (AAAI 2026 edition)
+organizer_country: [singapore, europe, china]
+proceedings: None (non-archival, papers on the workshop website)
+archival: false
+typical:
+  deadline_months: [10, 11]
+  conference_months: [1, 7]
+links:
+  website: https://sites.google.com/view/ml4wirelessaaai26/home
+notes:
+- Workshop co-located with large AI conferences, at ICML 2025 in July 2025 and at AAAI 2026 in January 2026
+- Topics include semantic communication, generative models for wireless, neural compression, distributed learning over wireless networks and AI for radio access networks
+- Technical papers up to 7 pages (without references and appendices) and short or position papers up to 4 pages, in AAAI format (2026)
+- Single-blind peer review on OpenReview; accepted papers get a talk or a poster
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: ML4Wireless at ICML 2025
+  start: 2025-07-18
+  end: 2025-07-18
+  location: Vancouver, Canada (with ICML 2025)
+  url: https://icml.cc/virtual/2025/workshop/39965
+- year: 2026
+  label: ML4Wireless at AAAI 2026
+  start: 2026-01-27
+  end: 2026-01-27
+  location: Singapore (with AAAI 2026)
+  url: https://sites.google.com/view/ml4wirelessaaai26/home
+  deadlines:
+  - kind: submission
+    date: 2025-11-07
+    tz: AoE
+    label: Papers (extended from 2025-10-26)
+  - kind: notification
+    date: 2025-11-09
+    label: Date set before the deadline extension
+sources:
+- https://sites.google.com/view/ml4wirelessaaai26/home
+- https://sites.google.com/view/ml4wirelessaaai26/call-for-papers
+- https://sites.google.com/view/ml4wirelessaaai26/schedule
+- https://sites.google.com/view/ml4wirelessaaai26/organizers
+- https://icml.cc/virtual/2025/workshop/39965
+- https://icml.cc/virtual/2025/events/workshop
+- https://icml.cc/Conferences/2025
+- https://icml.cc/virtual/2026/events/workshop
+- https://aaai.org/conference/aaai/aaai-27/workshop-program/
+- https://portal.core.edu.au/conf-ranks/?search=ML4Wireless&by=all&source=ICORE2026
+unverified:
+- The 2026 site gives January 27 in its header but January 25 or 26 in its older date lists
+- 2025 submission deadline not found on an official page
+last_verified: 2027-01-01

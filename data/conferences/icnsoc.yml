@@ -1,0 +1,37 @@
+id: icnsoc
+name: ICNSoC
+full_name: International Conference on Networks and Soft Computing
+type: conference
+tier: minor
+areas: [networking, ai, general]
+region: south-asia
+language: english
+frequency: irregular
+organizer_country: [india]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [6]
+notes:
+- Held in the Guntur area of Andhra Pradesh, India; first edition in August 2014, second in June 2025 at Vadlamudi
+- The first edition was published under the short name ICNSC2014
+- Papers cover machine learning, medical imaging, IoT, blockchain and networks
+- Proceedings of both editions are published by IEEE
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 2nd edition
+  start: 2025-06-12
+  end: 2025-06-14
+  location: Vadlamudi, India
+  url: https://doi.org/10.1109/icnsoc66817.2025.00050
+  status: confirmed
+sources:
+- https://api.crossref.org/works/10.1109/icnsoc66817.2025.00050
+- https://api.crossref.org/works/10.1109/cnsc.2014.6906704
+- https://portal.core.edu.au/conf-ranks/?search=ICNSoC&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Dates and location are taken from the IEEE proceedings record (Crossref); no official conference site was found
+- Organizer and submission deadlines are not confirmed
+- No next edition found

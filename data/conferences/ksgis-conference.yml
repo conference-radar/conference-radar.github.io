@@ -1,0 +1,82 @@
+id: ksgis-conference
+name: KSGIS Conference
+full_name: Korean Society for Geospatial Information Science Spring, Autumn and New Year Conferences
+name_local: 대한공간정보학회 춘계·추계·신년학술대회
+type: conference
+tier: domestic
+areas: [data, general]
+region: korea
+language: korean
+frequency: multiple-per-year
+organizer: Korean Society for Geospatial Information Science (대한공간정보학회, also Korea Spatial Information Society)
+organizer_country: [korea]
+proceedings: KSGIS online conference proceedings (자료집, linked from the conference leaflet)
+archival: false
+fee: "Autumn 2026: 150,000 KRW regular, 70,000 KRW graduate student, 30,000 KRW undergraduate (pre-registration); New Year 2027: 300,000 KRW for everyone"
+typical:
+  deadline_months: [1, 10]
+  conference_months: [1, 5, 11]
+links:
+  website: https://ksgis.or.kr/
+notes:
+- Domestic conferences of the society, in spring (May) and autumn (October or November), plus a New Year conference and workshop on Jeju
+- Geographic information venue, at the edge of the EECS scope
+- Topics include surveying and spatial data processing, GeoAI and spatial intelligence, spatial information services, digital twins and spatial data policy
+- Full paper or extended abstract; talks of 15 minutes or short talks of 5 minutes
+- Presenters have to register and pay before the paper is accepted for publication
+- Papers for the New Year conference appear in a poster session without a talk
+- November 19 of the autumn 2026 conference was only a technical tour; the sessions were on November 20
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: Spring 2026
+  start: 2026-05-14
+  end: 2026-05-15
+  location: Seoul, Korea (University of Seoul)
+  url: https://ksgis.or.kr/homepage/custom/past_conf
+- year: 2026
+  label: Autumn 2026
+  start: 2026-11-19
+  end: 2026-11-20
+  location: Anyang, Korea (Anyang University)
+  url: https://ksgis.or.kr/board/notice/article/284760
+  deadlines:
+  - kind: submission
+    date: 2026-10-23
+    time: "12:00"
+    tz: KST
+    label: Full papers and extended abstracts (extended from 2026-10-16)
+  - kind: other
+    date: 2026-11-02
+    time: "12:00"
+    tz: KST
+    label: Pre-registration closes
+- year: 2027
+  label: New Year Conference 2027
+  start: 2027-01-28
+  end: 2027-01-30
+  location: Jeju, Korea (Maison Glad Jeju)
+  url: https://ksgis.or.kr/board/notice/article/289643
+  deadlines:
+  - kind: submission
+    date: 2027-01-18
+    time: "12:00"
+    tz: KST
+    label: Full papers and extended abstracts for the poster session (no extension)
+  - kind: other
+    date: 2027-01-18
+    time: "12:00"
+    tz: KST
+    label: Registration closes
+sources:
+- https://ksgis.or.kr/homepage/custom/26fconf_info
+- https://ksgis.or.kr/board/notice/article/284760
+- https://ksgis.or.kr/homepage/boardMedia/232623
+- https://www.kstudy.com/fbook/KSIS/2024/
+- https://ksgis.or.kr/board/notice/article/289643
+- https://ksgis.or.kr/homepage/custom/past_conf
+- https://portal.core.edu.au/conf-ranks/?by=all&source=ICORE2026&search=KSGIS
+last_verified: 2027-01-01
+unverified:
+- Whether papers are peer reviewed
+- Spring 2027 dates (not announced)

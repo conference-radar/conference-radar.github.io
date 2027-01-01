@@ -1,0 +1,51 @@
+id: acm-mse
+name: ACM Mid-Southeast
+full_name: ACM Mid-Southeast Conference
+type: conference
+tier: minor
+areas: [general]
+region: north-america
+language: english
+frequency: annual
+organizer: ACM Mid-Southeast Chapter
+organizer_country: [usa]
+proceedings: Conference website (peer-reviewed papers as PDF)
+archival: false
+typical:
+  deadline_months: [9, 10]
+  conference_months: [11]
+links:
+  website: https://www.acmmidsoutheast.org/
+notes:
+- Fall conference of the ACM Mid-Southeast Chapter (Alabama, Georgia, Kentucky, Mississippi, South Carolina and Tennessee); the 2026 edition was the 68th
+- Held at the Glenstone Lodge in Gatlinburg, Tennessee; the site says it is always held there
+- Different from ACMSE, the ACM Southeast Conference
+- Four-page peer-reviewed papers in ACM format, or abstracts without peer review for a talk or a poster; separate faculty/professional and student categories
+- The website lists 3 peer-reviewed papers for 2026 and 8 for 2025
+- Covers all areas of computing, including computer science education
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-11-12
+  end: 2026-11-13
+  location: Gatlinburg, TN, USA
+  url: https://www.acmmidsoutheast.org/
+  deadlines:
+  - kind: submission
+    date: 2026-09-25
+    label: Peer-reviewed papers
+  - kind: submission
+    date: 2026-10-13
+    label: Abstracts for talks and posters (not peer reviewed)
+  - kind: notification
+    date: 2026-10-16
+    label: Peer-reviewed papers
+sources:
+- https://www.acmmidsoutheast.org/
+- https://www.acmmidsoutheast.org/publications
+- https://www.acmmidsoutheast.org/schedule
+- https://portal.core.edu.au/conf-ranks/?search=ACM+Mid-Southeast&by=all&source=ICORE2026
+unverified:
+- 2027 edition not announced yet
+- No ACM Digital Library proceedings mentioned on the site; papers are only seen as downloads there
+last_verified: 2027-01-01

@@ -1,0 +1,59 @@
+id: siggreen
+name: SIGGreen Workshop
+full_name: Pre-ICIS Workshop of the AIS Special Interest Group on Green Information Systems
+type: workshop
+tier: minor
+areas: [general]
+region: worldwide
+language: english
+frequency: annual
+organizer: AIS SIGGreen (Association for Information Systems Special Interest Group on Green Information Systems)
+organizer_country: [international]
+proceedings: AIS eLibrary (AISeL), optional full paper after the workshop
+archival: true
+typical:
+  deadline_months: [10]
+  conference_months: [12]
+links:
+  website: https://communities.aisnet.org/siggreen/workshops
+notes:
+- One-day workshop on sustainability research in information systems, held just before the ICIS conference in the same city
+- Covers both lowering the footprint of IT (for example carbon-aware computing) and using information systems for sustainability
+- Submit an extended abstract of up to 2 pages; each one gets two open (unblinded) reviews
+- Authors commit to review at least two other submissions and may be discussants
+- Authors can submit a full paper for the AIS eLibrary proceedings after the workshop
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: With ICIS 2025
+  start: 2025-12-14
+  end: 2025-12-14
+  location: Nashville, TN, USA
+  url: https://icis2025.aisconferences.org/events/ancillary-meetings-and-call-for-papers/
+- year: 2026
+  label: With ICIS 2026
+  start: 2026-12-13
+  end: 2026-12-13
+  location: Lisbon, Portugal (Lisbon Congress Centre)
+  url: https://communities.aisnet.org/siggreen/workshops/cfp163
+  deadlines:
+  - kind: submission
+    date: 2026-10-01
+    label: Extended abstracts
+  - kind: notification
+    date: 2026-10-16
+  - kind: other
+    date: 2027-01-28
+    label: Full workshop paper for the AIS eLibrary (optional)
+sources:
+- https://communities.aisnet.org/siggreen/workshops/cfp163
+- https://communities.aisnet.org/siggreen/workshops/agenda968
+- https://aisel.aisnet.org/sprouts_proceedings_siggreen/
+- https://aisel.aisnet.org/sprouts_proceedings_siggreen_2025/
+- https://icis2026.aisconferences.org/events/ancillary-meetings-and-call-for-papers/
+- https://icis2025.aisconferences.org/events/ancillary-meetings-and-call-for-papers/
+- https://portal.core.edu.au/conf-ranks/?search=SIGGreen&by=all&source=ICORE2026
+unverified:
+- The 2026 call gives its dates without a year; the page is headed SIG Green Pre-ICIS Workshop 2026
+- 2025 submission dates not found
+last_verified: 2027-01-01

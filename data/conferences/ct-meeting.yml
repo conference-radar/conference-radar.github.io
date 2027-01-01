@@ -1,0 +1,67 @@
+id: ct-meeting
+name: CT Meeting
+full_name: International Conference on Image Formation in X-Ray Computed Tomography
+type: conference
+tier: minor
+areas: [vision]
+region: worldwide
+language: english
+frequency: biennial
+organizer: Conference chairs from the community (University of Utah in 2026; German Cancer Research Center DKFZ with the Society of High Performance Computational Imaging in 2028)
+organizer_country: [international]
+proceedings: CT Meeting proceedings (one open PDF on the conference website)
+typical:
+  deadline_months: [1]
+  conference_months: [6, 7]
+links:
+  website: https://www.ct-meeting.org/
+notes:
+- Informal, workshop-style meeting of about 200 people on X-ray CT imaging; held in even years since 2010
+- Topics include image reconstruction, deep learning and generative models, artifact reduction, photon-counting CT, spectral imaging, dose, motion compensation and security applications
+- Two-column papers in IEEE format, 4 pages for the 2028 submission; the 2026 final versions could have up to 6 pages
+- Talks of 20 minutes plus poster sessions, each opened by one-slide poster teasers
+- Proceedings of all editions are free to download from the website
+- Recent hosts were Baltimore 2022, Bamberg 2024 and Salt Lake City 2026; the 2020 meeting was online
+- It covers the signal and image processing side of CT, so it sits between medical physics and computational imaging
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 9th CT Meeting
+  start: 2026-06-01
+  end: 2026-06-03
+  location: Salt Lake City, Utah, USA
+  url: https://ctm2026.shpci.org/
+  deadlines:
+  - kind: camera_ready
+    date: 2026-05-07
+- year: 2028
+  label: 10th CT Meeting
+  start: 2028-07-10
+  end: 2028-07-14
+  location: Oberstdorf, Germany
+  url: https://www.ct-meeting.org/
+  deadlines:
+  - kind: submission
+    date: 2028-01-17
+    label: 4-page abstract
+  - kind: notification
+    date: 2028-03-13
+  - kind: camera_ready
+    date: 2028-05-01
+    label: Revised abstract
+  - kind: other
+    date: 2028-07-04
+    label: Poster teaser slides
+sources:
+- https://www.ct-meeting.org/welcome.html
+- https://www.ct-meeting.org/invitation.html
+- https://www.ct-meeting.org/schedule.html
+- https://www.ct-meeting.org/authors.html
+- https://www.ct-meeting.org/meeting.html
+- https://ctm2026.shpci.org/
+- https://ctm2026.shpci.org/?p=submit
+- https://portal.core.edu.au/conf-ranks/?search=Image+Formation&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- First submission deadline of the 2026 edition (no longer shown on its website)
+- Whether the proceedings have an ISSN or are indexed

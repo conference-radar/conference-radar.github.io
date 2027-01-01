@@ -1,0 +1,59 @@
+id: parsocial
+name: ParSocial
+full_name: IEEE Workshop on Parallel and Distributed Processing for Computational Social Systems
+type: workshop
+tier: minor
+areas: [systems, data, ai]
+region: worldwide
+language: english
+frequency: annual
+paused: Not on the IPDPS 2026 or IPDPS 2027 workshop lists (checked 2027-01-01)
+organizer: Chairs from Washington State University and Dartmouth College, with a steering committee led from the University of Illinois Urbana-Champaign (2025)
+organizer_country: [usa]
+proceedings: IEEE Xplore (IPDPS workshops proceedings)
+archival: true
+typical:
+  deadline_months: [2]
+  conference_months: [5, 6]
+links:
+  website: https://lcid.ischool.illinois.edu/parsocial/
+notes:
+- One-day workshop co-located with IEEE IPDPS; 9th edition in 2025
+- Covers social network analysis, social data and large-scale social simulation on parallel and distributed systems
+- Regular papers up to 10 pages and short papers up to 4 pages in IEEE format, references included
+- "Small workshop: 5 papers in the 2025 program"
+- The submission deadline was extended in most years (2016, 2017, 2020 to 2023 and 2025)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-06-03
+  end: 2025-06-03
+  location: Milan, Italy (with IPDPS 2025)
+  url: https://lcid.ischool.illinois.edu/parsocial/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-02-21
+    tz: AoE
+    label: Regular and short papers (extended from 2025-02-14)
+  - kind: notification
+    date: 2025-02-28
+  - kind: camera_ready
+    date: 2025-03-13
+    label: Extended from 2025-03-07
+sources:
+- https://lcid.ischool.illinois.edu/parsocial/
+- https://lcid.ischool.illinois.edu/parsocial/dates.html
+- https://lcid.ischool.illinois.edu/parsocial/about.html
+- https://lcid.ischool.illinois.edu/parsocial/registration.html
+- https://lcid.ischool.illinois.edu/parsocial/organization.html
+- https://lcid.ischool.illinois.edu/parsocial/schedule.html
+- https://lcid.ischool.illinois.edu/parsocial/archive.html
+- https://lcid.ischool.illinois.edu/parsocial/archives/parsocial-2023/dates.html
+- https://www.ipdps.org/ipdps2025/2025-workshops.html
+- https://www.ipdps.org/ipdps2026/2026-workshops.html
+- https://www.ipdps.org/ipdps2027/2027-workshops.html
+- https://portal.core.edu.au/conf-ranks/?search=ParSocial&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Whether the workshop returns after 2025; its site still shows the 2025 edition

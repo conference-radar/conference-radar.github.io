@@ -1,0 +1,65 @@
+id: ksdt-conference
+name: KSDT Conference
+full_name: Korean Society of Semiconductor and Display Technology Domestic Conference
+name_local: 한국반도체디스플레이기술학회 국내학술대회
+type: conference
+tier: domestic
+areas: [systems, general]
+region: korea
+language: korean
+frequency: annual
+organizer: KSDT (Korean Society of Semiconductor and Display Technology, 한국반도체디스플레이기술학회)
+organizer_country: [korea]
+proceedings: Abstract book (abstracts of up to 2 pages; the books of 2018 to 2020 are on the society website)
+archival: false
+typical:
+  deadline_months: [4, 5]
+  conference_months: [5]
+links:
+  website: https://www.ksdt.kr/sub03/sub01.php
+notes:
+- One-day domestic conference of KSDT at the end of May, hosted by a university near Seoul in 2025 and 2026
+- Semiconductor and display technology venue, at the edge of the EECS scope
+- Sessions in 2026 were materials, devices and processes; equipment and parts; test and packaging; and energy. The theme was AI for semiconductors, displays and energy
+- Abstracts of up to 2 pages in the Korean template, given as a talk or a poster
+- Abstracts are printed as submitted
+- There were separate spring and autumn conferences until 2019, and an online autumn conference in 2020
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-05-30
+  end: 2025-05-30
+  location: Yongin, Korea (Myongji University)
+  url: https://www.ksdt.kr/bbs/board.php?tbl=bbs52&mode=VIEW&num=140
+  deadlines:
+  - kind: submission
+    date: 2025-05-16
+    label: Abstracts
+  - kind: other
+    date: 2025-05-20
+    label: Pre-registration closes
+- year: 2026
+  start: 2026-05-29
+  end: 2026-05-29
+  location: Seongnam, Korea (Gachon University)
+  url: https://www.ksdt.kr/bbs/board.php?tbl=bbs52&mode=VIEW&num=154
+  deadlines:
+  - kind: submission
+    date: 2026-04-30
+    label: Abstracts (extended from 2026-03-31)
+  - kind: other
+    date: 2026-05-20
+    label: Pre-registration closes
+sources:
+- https://www.ksdt.kr/sub03/sub01_3.php
+- https://www.ksdt.kr/bbs/board.php?tbl=bbs52&mode=VIEW&num=154
+- https://www.ksdt.kr/bbs/board.php?tbl=bbs52&mode=VIEW&num=150
+- https://www.ksdt.kr/bbs/board.php?tbl=bbs52&mode=VIEW&num=140
+- https://www.ksdt.kr/bbs/board.php?tbl=bbs32&mode=VIEW&num=30
+- https://www.ksdt.kr/bbs/board.php?tbl=bbs37
+- https://www.ksdt.kr/sub01/sub03.php
+- https://portal.core.edu.au/conf-ranks/?by=all&source=ICORE2026&search=KSDT
+last_verified: 2027-01-01
+unverified:
+- Whether the abstracts are reviewed
+- 2027 dates (not announced)

@@ -1,0 +1,59 @@
+id: usic
+name: USIC
+full_name: Asia Conference on Unmanned Systems and Intelligent Control
+type: conference
+tier: minor
+areas: [systems, ai]
+region: asia-pacific
+language: english
+frequency: annual
+organizer: USIC organizing committee (no host society named on the site)
+proceedings: Springer LNNS
+archival: true
+typical:
+  deadline_months: [9, 10]
+  conference_months: [9, 11]
+links:
+  website: https://www.usic.asia/
+notes:
+- Young series; first edition (USIC 2025) in Hong Kong in November 2025, second in Singapore in September 2026
+- Covers unmanned ground, aerial, surface and underwater vehicles, intelligent control, robotics, sensing and perception, networking for unmanned systems, and AI for autonomous systems
+- Proceedings in Springer Lecture Notes in Networks and Systems (LNNS); the USIC 2025 volume is titled "Unmanned Systems and Intelligent Control"
+- Very short review cycle; the 2026 paper deadline was one week before the conference, with notification promised within one week
+- General chairs in 2026 were Maki Habib (American University in Cairo) and Youmin Zhang (Concordia University)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-09-12
+  end: 2026-09-14
+  location: Singapore
+  url: https://www.usic.asia/
+  deadlines:
+  - kind: submission
+    date: 2026-09-05
+    tz: AoE
+    label: Full papers
+- year: 2025
+  start: 2025-11-07
+  end: 2025-11-09
+  location: Hong Kong
+  url: https://www.usic.asia/2025/
+  deadlines:
+  - kind: submission
+    date: 2025-10-15
+    tz: AoE
+    label: Full papers
+  - kind: notification
+    date: 2025-10-20
+sources:
+- https://www.usic.asia/
+- https://www.usic.asia/2025/
+- https://www.usic.asia/committee.html
+- https://www.usic.asia/files/USIC%202026%20CFP%20flyer.pdf
+- https://api.crossref.org/works/10.1007/978-3-032-16548-0
+- https://portal.core.edu.au/conf-ranks/?search=USIC&by=all&source=ICORE2026
+unverified:
+- USIC 2027 dates and location not yet announced
+- Organizing institution or society not stated on the site
+- Whether the September 2026 paper deadline was extended from an earlier date is not stated
+last_verified: 2027-01-01

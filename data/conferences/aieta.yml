@@ -1,0 +1,59 @@
+id: aieta
+name: AIETA
+full_name: International Conference on AI in Education Technology and Applications
+type: conference
+tier: minor
+areas: [ai, data, general]
+region: china
+language: english
+frequency: annual
+organizer: Organizing committee with chairs from Beijing City University (China) and, for the Malaysia session, Taylor's University
+organizer_country: [china, malaysia]
+proceedings: IOS Press Frontiers in Artificial Intelligence and Applications (2027); IEEE Xplore (2026)
+archival: true
+fee: 570 USD or 3800 CNY per paper up to 6 pages (2027, regular)
+typical:
+  deadline_months: [1]
+  conference_months: [3]
+links:
+  website: https://www.aieta.org/
+notes:
+- AI in education technology, with tracks on learning analytics, adaptive learning systems and AI applications in teaching
+- 1st edition in Lanzhou, China in March 2026, with the papers in IEEE Xplore
+- The 2nd edition has parallel sessions in Beijing and in Malaysia on the same dates
+- Accepted full papers of 2027 go to the IOS Press series Frontiers in Artificial Intelligence and Applications and are submitted to EI Compendex and Scopus
+- An abstract alone is enough for a presentation without publication
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2026
+  label: 1st edition
+  start: 2026-03-27
+  end: 2026-03-29
+  location: Lanzhou, China
+  status: confirmed
+- year: 2027
+  label: 2nd edition
+  start: 2027-03-26
+  end: 2027-03-28
+  location: Beijing, China (with a parallel session in Malaysia)
+  url: https://www.aieta.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-10
+  - kind: notification
+    date: 2027-02-11
+  - kind: other
+    date: 2027-03-11
+    label: Registration
+sources:
+- https://www.aieta.org/
+- https://www.aieta.org/Publication
+- https://www.aieta.org/submission
+- https://www.aieta.org/registration
+- https://www.aieta.org/committee
+- https://www.aieta.org/pdciztad
+- https://api.crossref.org/works/10.1109/aieta69357.2026.11508795
+unverified:
+- The city and venue of the Malaysia session are not stated
+last_verified: 2027-01-01

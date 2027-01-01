@@ -1,0 +1,43 @@
+id: bidede
+name: BiDEDE
+full_name: International Workshop on Big Data in Emergent Distributed Environments
+type: workshop
+tier: minor
+areas: [data, systems]
+region: worldwide
+language: english
+paused: Not on the SIGMOD 2025 or SIGMOD 2026 workshop lists (checked 2027-01-01)
+organizer: University of Lübeck with international co-organizers, co-located with ACM SIGMOD/PODS
+organizer_country: [international]
+proceedings: ACM DL
+archival: true
+typical:
+  conference_months: [6]
+links:
+  website: https://www.ifis.uni-luebeck.de/~groppe/bidede
+notes:
+- Workshop on big data management in new kinds of distributed environments
+- Held with ACM SIGMOD/PODS in Philadelphia (2022), Seattle (2023) and Santiago (2024)
+- Half-day workshop in 2024
+- Own proceedings volume in the ACM Digital Library for 2022, 2023 and 2024
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  start: 2024-06-09
+  end: 2024-06-09
+  location: Santiago, Chile (with SIGMOD/PODS 2024)
+  url: https://2024.sigmod.org/sigmod_workshops.shtml
+  status: confirmed
+sources:
+- https://2024.sigmod.org/sigmod_workshops.shtml
+- https://2023.sigmod.org/sigmod_workshops.shtml
+- https://2025.sigmod.org/sigmod_workshops.shtml
+- https://2026.sigmod.org/sigmod_workshops.shtml
+- https://api.crossref.org/works/10.1145/3663741
+- https://api.crossref.org/works/10.1145/3579142
+- https://api.crossref.org/works/10.1145/3530050
+- https://portal.core.edu.au/conf-ranks/?search=BiDEDE&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Submission deadlines, because the workshop website no longer displays its pages correctly
+- Proceedings were confirmed through the ACM records in Crossref, not on the ACM Digital Library page

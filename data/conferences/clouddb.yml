@@ -1,0 +1,53 @@
+id: clouddb
+name: CloudDB
+full_name: Workshop on Cloud Databases
+type: workshop
+tier: minor
+areas: [data, systems]
+region: worldwide
+language: english
+frequency: irregular
+paused: Not among the VLDB 2025 or VLDB 2026 workshops and no later edition announced (checked 2027-01-01)
+organizer: Workshop co-chairs (University of Chicago, Tsinghua University, Simon Fraser University, Huawei); co-located with VLDB
+organizer_country: [usa, china, canada]
+proceedings: VLDB Workshops proceedings (vldb.org)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5, 6]
+  conference_months: [8]
+links:
+  website: https://clouddbworkshop.github.io/2024/
+notes:
+- One-day VLDB workshop on cloud-native databases, disaggregation, serverless databases, multitenancy and autonomous tuning
+- Held with VLDB 2023 in Vancouver and VLDB 2024 in Guangzhou
+- Long papers up to 12 pages and short papers up to 6 pages, plus references, in VLDB format; single-blind review
+- Program is mostly keynotes and a panel; the 2024 proceedings hold two papers
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 2nd edition
+  start: 2024-08-30
+  end: 2024-08-30
+  location: Guangzhou, China (with VLDB 2024)
+  url: https://clouddbworkshop.github.io/2024/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2024-06-15
+    tz: AoE
+    label: Extended deadline
+  - kind: notification
+    date: 2024-07-05
+  - kind: camera_ready
+    date: 2024-07-31
+sources:
+- https://clouddbworkshop.github.io/2024/
+- https://clouddbworkshop.github.io/2023/
+- https://vldb.org/workshops/2024/
+- https://vldb.org/workshops/2024/proceedings/CloudDB/
+- https://www.vldb.org/2025/?program-schedule-workshops
+- https://vldb.org/2026/workshops.html
+- https://portal.core.edu.au/conf-ranks/?search=CloudDB&by=all&source=ICORE2026
+last_verified: 2027-01-01

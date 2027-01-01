@@ -1,0 +1,56 @@
+id: komma
+name: KommA
+full_name: Kommunikation in der Automation (annual colloquium on industrial communication)
+type: conference
+tier: domestic
+areas: [networking, communications, systems]
+region: europe
+language: mixed
+frequency: annual
+organizer: inIT (TH OWL, Lemgo) and ifak (Magdeburg), supported by VDE and the Gesellschaft für Informatik
+organizer_country: [europe]
+proceedings: KommA electronic proceedings (Tagungsband; papers of 2015 to 2022 can be downloaded from the paper archive on the conference site)
+archival: true
+fee: 209 EUR for speakers and committee members, 363 EUR regular (2026)
+typical:
+  deadline_months: [3]
+  conference_months: [11]
+links:
+  website: https://www.jk-komma.de/
+notes:
+- One-day colloquium for research and industry in the German-speaking countries on industrial communication
+- Topics include fieldbuses, real-time Ethernet and TSN, industrial wireless and 5G/6G, IoT, OPC UA and the Asset Administration Shell, OT security, and AI for automation engineering
+- Papers and talks are in German or English
+- Two-step submission, an abstract of 1 to 2 pages in March and the full paper (up to 12 pages) in October
+- Talks of about 15 minutes, or a 5-minute pitch followed by a poster
+- The 17th edition was in 2026 in Lemgo, with an evening event the day before
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-11-10
+  end: 2026-11-10
+  location: Lemgo, Germany (Innovation Campus Lemgo)
+  url: https://www.jk-komma.de/
+  deadlines:
+  - kind: abstract
+    date: 2026-03-30
+    label: Abstract of 1 to 2 pages (extended from 2026-03-16)
+  - kind: notification
+    date: 2026-05-29
+  - kind: camera_ready
+    date: 2026-10-02
+    label: Final full paper
+  - kind: other
+    date: 2026-10-30
+    label: Registration closes
+sources:
+- https://www.jk-komma.de/
+- https://www.jk-komma.de/author.php
+- https://www.jk-komma.de/programm.php
+- https://www.jk-komma.de/archive.html
+- https://portal.core.edu.au/conf-ranks/?by=all&source=ICORE2026&search=KommA
+last_verified: 2027-01-01
+unverified:
+- KommA 2027 is mentioned at the end of the 2026 program, without a date or place
+- The review process is not described (the site only names a program committee)
+- The paper archive stops at 2022, so it is not clear where the newer proceedings are

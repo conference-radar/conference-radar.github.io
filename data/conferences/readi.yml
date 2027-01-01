@@ -1,0 +1,72 @@
+id: readi
+name: READI
+full_name: Workshop on Tools and Resources to Empower People with REAding DIfficulties
+type: workshop
+tier: minor
+areas: [nlp, ai]
+region: europe
+language: english
+frequency: biennial
+organizer: Workshop organizing committee (UCLouvain, Universite de Strasbourg, University of Exeter and others), co-located with LREC
+organizer_country: [europe]
+proceedings: ACL Anthology (published by ELRA)
+archival: true
+indexing: [ACL Anthology]
+typical:
+  deadline_months: [3]
+  conference_months: [5]
+links:
+  website: https://readixtsar.github.io/
+notes:
+- Workshop on text simplification, readability assessment and reading aids for children learning to read and people with reading difficulties
+- Editions in 2020, 2022, 2024 and 2026, in the years of the LREC conference
+- The 2026 edition was a joint workshop with TSAR, called READIxTSAR, at LREC 2026; TSAR is also listed separately
+- Papers of 4 to 8 pages in the LREC format, double-blind review
+- The 2026 joint proceedings have 17 papers and the 2024 proceedings have 9 papers
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 3rd edition, with LREC-COLING 2024
+  start: 2024-05-20
+  end: 2024-05-20
+  location: Torino, Italy (with LREC-COLING 2024)
+  url: https://cental.uclouvain.be/readi2024/
+  deadlines:
+  - kind: submission
+    date: 2024-03-03
+  - kind: notification
+    date: 2024-03-29
+  - kind: camera_ready
+    date: 2024-04-10
+- year: 2026
+  label: Joint READIxTSAR workshop, with LREC 2026
+  start: 2026-05-11
+  end: 2026-05-11
+  location: Palma, Mallorca, Spain (with LREC 2026)
+  url: https://readixtsar.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-03-02
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-03-23
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-03-30
+    time: "23:59"
+    tz: AoE
+sources:
+- https://readixtsar.github.io/
+- https://readixtsar.github.io/contents/Call%20for%20Papers.md
+- https://readixtsar.github.io/contents/Organization.md
+- https://cental.uclouvain.be/readi2024/
+- https://cental.uclouvain.be/readi2024/call-for-papers.html
+- https://aclanthology.org/venues/readi/
+- https://aclanthology.org/volumes/2024.readi-1/
+- https://aclanthology.org/volumes/2026.readi-1/
+- https://portal.core.edu.au/conf-ranks/?search=READI&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- No later edition announced; whether READI and TSAR stay joined is not stated

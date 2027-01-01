@@ -1,0 +1,81 @@
+id: icaia
+name: ICAIA (Marrakech)
+full_name: International Scientific Conference on Artificial Intelligence and its Applications (Colloque Scientifique International L'Intelligence Artificielle et ses Applications)
+type: conference
+tier: minor
+areas: [ai, security, general]
+region: africa
+language: mixed
+organizer: HEEC Marrakech with Cadi Ayyad University, ENSA Kenitra and EST Kenitra
+organizer_country: [other]
+proceedings: No formal proceedings series; selected papers may go to partner journals (2027), accepted abstracts in the HEEC school journal (2025)
+archival: false
+fee: 400 MAD, about 40 EUR (2025)
+typical:
+  deadline_months: [2, 3, 9]
+  conference_months: [5, 10]
+links:
+  website: https://icaia27.sciencesconf.org/
+notes:
+- Multidisciplinary AI conference held at HEEC in Marrakech, Morocco
+- 3rd edition in May 2027, 2nd edition in 2025
+- Two-step submission in 2027, an extended abstract of 800 to 1,000 words and then a full paper of at most 20 pages
+- Double-blind review
+- The 2027 call accepts English, French and Arabic; the submission page names only French and English
+- Topics include generative AI, trust and security of AI, IoT, NLP for Arabic and Amazigh, and AI governance
+- The 2025 edition was postponed from June 7
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 2nd ICAIA
+  start: 2025-10-18
+  end: 2025-10-18
+  location: Marrakech, Morocco (HEEC)
+  url: https://icaia25.sciencesconf.org/
+  deadlines:
+  - kind: abstract
+    date: 2025-09-01
+  - kind: notification
+    date: 2025-09-25
+- year: 2027
+  label: 3rd ICAIA
+  start: 2027-05-20
+  end: 2027-05-21
+  location: Marrakech, Morocco (HEEC)
+  url: https://icaia27.sciencesconf.org/
+  deadlines:
+  - kind: abstract
+    date: 2027-02-01
+    label: Extended abstract
+  - kind: notification
+    date: 2027-02-15
+    label: Abstract acceptance
+  - kind: submission
+    date: 2027-03-15
+    label: Full paper
+  - kind: notification
+    date: 2027-03-25
+    label: Full paper
+  - kind: camera_ready
+    date: 2027-04-15
+  - kind: other
+    date: 2027-04-30
+    label: Registration
+  - kind: other
+    date: 2027-06-30
+    label: Extended versions to partner journals
+sources:
+- https://icaia27.sciencesconf.org/?lang=en
+- https://icaia27.sciencesconf.org/page/page_personnalisable_3?lang=en
+- https://icaia27.sciencesconf.org/page/page_personnalisable?lang=en
+- https://icaia27.sciencesconf.org/page/page_personnalisable_4?lang=en
+- https://icaia25.sciencesconf.org/page/page_personnalisable?lang=fr
+- https://icaia25.sciencesconf.org/page/page_personnalisable_2?lang=fr
+- https://icaia25.sciencesconf.org/page/page_personnalisable_3?lang=fr
+- https://icaia25.sciencesconf.org/page/page_personnalisable_7?lang=fr
+- https://icaia25.sciencesconf.org/program?lang=fr
+- https://portal.core.edu.au/conf-ranks/?search=ICAIA&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2025 site disagrees with itself on the date. The important dates page says 2025-10-18, the programme page still says 2025-06-21
+- Names of the partner journals

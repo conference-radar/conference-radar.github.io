@@ -1,0 +1,45 @@
+id: icsss-chennai
+name: ICSSS (Chennai)
+full_name: International Conference on Smart Structures and Systems
+type: conference
+tier: minor
+areas: [ai, communications, systems, general]
+region: south-asia
+language: english
+frequency: irregular
+organizer_country: [india]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [4, 11, 12]
+notes:
+- Held in Chennai, India; 8th edition in April 2022, 9th in November 2023, 10th in December 2025
+- Despite the title, papers are mostly on machine learning, IoT, wireless sensor networks, embedded systems, MEMS and antennas
+- Proceedings are published by IEEE
+- Different from ICSSS, the International Conference on System Safety and Security
+- Not listed in ICORE2026
+editions:
+- year: 2023
+  label: 9th edition
+  start: 2023-11-23
+  end: 2023-11-24
+  location: Chennai, India
+  url: https://doi.org/10.1109/icsss58085.2023.10407733
+  status: confirmed
+- year: 2025
+  label: 10th edition
+  start: 2025-12-12
+  end: 2025-12-13
+  location: Chennai, India
+  url: https://doi.org/10.1109/icsss66939.2025.11346409
+  status: confirmed
+sources:
+- https://api.crossref.org/works/10.1109/icsss66939.2025.11346409
+- https://api.crossref.org/works/10.1109/icsss58085.2023.10407733
+- https://api.crossref.org/works/10.1109/icsss54381.2022.9782241
+- https://portal.core.edu.au/conf-ranks/?search=ICSSS&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Dates and location are taken from the IEEE proceedings record (Crossref); no official conference site was found
+- Organizer and submission deadlines are not confirmed
+- No next edition found

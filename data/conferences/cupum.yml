@@ -1,0 +1,77 @@
+id: cupum
+name: CUPUM
+full_name: International Conference on Computational Urban Planning and Urban Management
+type: conference
+tier: minor
+areas: [data, ai, general]
+region: worldwide
+language: english
+frequency: biennial
+organizer: CUPUM Board of Directors with a host university (UCL CASA in 2025, UNSW City Futures Research Centre in 2027)
+organizer_country: [international]
+proceedings: Edited book of selected papers (Springer in 2025, TU Delft OPEN Publishing in 2027); other papers on OSF (2025)
+archival: true
+fee: 975 AUD academic, 575 AUD student (2027, early until 2027-03-15); 1275 and 675 AUD later; GST included
+typical:
+  deadline_months: [2]
+  conference_months: [6, 7]
+links:
+  website: https://cupum.co/
+notes:
+- Conference on computing for cities, held in odd years since 1989
+- Topics include AI and large language models for cities, urban simulation, digital twins, planning support systems, urban data, visualisation and urban analytics
+- Three routes in 2027, a peer-reviewed book chapter of 4000 to 6000 words, a conference paper as an extended abstract of 1500 to 2000 words, or a poster with a 250-word abstract
+- The book chapter route closes much earlier, about ten months before the conference
+- At least one author of each accepted contribution must register and attend
+- Recent hosts were Helsinki 2021, Montreal 2023 and London 2025; Sydney is next in 2027
+- Application venue for urban planning, not a core computer science one
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 19th CUPUM
+  location: London, UK
+  url: https://cupum.co/cupum-2025-london/
+- year: 2027
+  label: 20th CUPUM
+  start: 2027-07-05
+  end: 2027-07-09
+  location: Sydney, Australia
+  url: https://cupum2027.com.au/
+  deadlines:
+  - kind: abstract
+    date: 2026-09-04
+    label: Book chapters, extended abstract
+  - kind: submission
+    date: 2026-10-30
+    label: Book chapters, selected drafts
+  - kind: notification
+    date: 2026-12-18
+    label: Book chapters, feedback
+  - kind: camera_ready
+    date: 2027-01-29
+    label: Book chapters, revised version
+  - kind: submission
+    date: 2027-02-12
+    label: Conference papers and poster abstracts
+  - kind: notification
+    date: 2027-04-09
+    label: Conference papers and posters
+  - kind: camera_ready
+    date: 2027-05-12
+    label: Revised papers and digital posters
+sources:
+- https://cupum.co/
+- https://cupum.co/governance/
+- https://cupum.co/cupum-2025-london/
+- https://cupum.co/cupum-2027/
+- https://cupum2027.com.au/
+- https://cupum2027.com.au/call-for-papers/
+- https://cupum2027.com.au/key-dates/
+- https://cupum2027.com.au/register/
+- https://www.flickr.com/photos/thebartlett-ucl/albums/72177720327163127/
+- https://portal.core.edu.au/conf-ranks/?search=CUPUM&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Exact days of the 2025 edition (the host only says June 2025 on the pages that opened)
+- "Revised papers and digital posters 2027: the home page shows 2027-06-18, the key dates and call pages show 2027-05-12"
+- "Early bird end 2027: the home page also shows 2027-04-28, and the key dates page lets accepted authors use the early rate until 2027-04-20"

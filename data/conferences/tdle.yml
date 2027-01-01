@@ -1,0 +1,55 @@
+id: tdle
+name: TDLE
+full_name: International Workshop Towards Digital Language Equality
+type: workshop
+tier: minor
+areas: [nlp, ai]
+region: europe
+language: english
+frequency: irregular
+paused: No separate TDLE among the LREC 2026 workshops; the ELE project joined the SIGUL 2026 joint workshop instead (checked 2027-01-01)
+organizer: European Language Equality (ELE) consortium, with the HiTZ Center of the University of the Basque Country; co-located with LREC
+organizer_country: [europe]
+proceedings: ACL Anthology (2024 volume published by ELRA and ICCL)
+archival: true
+typical:
+  deadline_months: [2]
+  conference_months: [5, 6]
+links:
+  website: https://european-language-equality.eu/tdle-2024/
+notes:
+- Half-day workshop on language technology support for all languages; the 2024 edition focused on the sustainability of language resources and tools
+- First edition on June 20, 2022 at LREC 2022 in Marseille, second edition at LREC-COLING 2024 in Torino
+- Papers up to 8 pages excluding references, three double-blind reviews
+- The 2024 proceedings have 6 papers
+- At LREC 2026 (Palma, May 11 to 12) ELE was part of the SIGUL 2026 Joint Workshop with ELE, EURALI and DCLRL, listed here as SIGUL
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 2nd edition, with LREC-COLING 2024
+  start: 2024-05-25
+  end: 2024-05-25
+  location: Torino, Italy
+  url: https://european-language-equality.eu/tdle-2024/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2024-02-29
+    label: Papers (extended)
+  - kind: notification
+    date: 2024-03-14
+  - kind: camera_ready
+    date: 2024-03-29
+sources:
+- https://european-language-equality.eu/tdle-2024/
+- https://european-language-equality.eu/tdle-2024/dates
+- https://european-language-equality.eu/wp-content/uploads/2024/02/Third-Final-CfP-Second-TDLE-Workshop_final.pdf
+- https://aclanthology.org/venues/tdle/
+- https://aclanthology.org/volumes/2024.tdle-1/
+- https://european-language-equality.eu/tdle-2022/
+- https://aclanthology.org/events/lrec-2026/
+- https://aclanthology.org/2026.sigul-1.0.pdf
+- https://portal.core.edu.au/conf-ranks/?search=TDLE&by=all&source=ICORE2026
+unverified:
+- No edition after 2024 is listed in the ACL Anthology or on the project site (checked 2027-01-01)
+last_verified: 2027-01-01

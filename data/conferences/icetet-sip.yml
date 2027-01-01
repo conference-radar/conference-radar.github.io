@@ -1,0 +1,38 @@
+id: icetet-sip
+name: ICETET-SIP
+full_name: International Conference on Emerging Trends in Engineering and Technology - Signal and Information Processing
+type: conference
+tier: minor
+areas: [communications, general]
+region: south-asia
+language: english
+frequency: irregular
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [4, 8, 11]
+notes:
+- Signal and information processing conference held in Nagpur, India
+- "Recent editions: 9th in November 2019, 10th in April 2022, 11th in April 2023, 12th in August 2025"
+- Papers are published by IEEE
+- The parent ICETET series was organized by G. H. Raisoni College of Engineering, Nagpur (7th edition, 2015, in Kobe, Japan)
+- Not the same as ICETET-2027 in Bareilly, India (icetet2027.in), which has other organizers
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 12th edition
+  start: 2025-08-01
+  end: 2025-08-02
+  location: Nagpur, India
+  url: https://doi.org/10.1109/icetetsip64213.2025
+sources:
+- https://icetet.org/
+- https://api.crossref.org/works/10.1109/icetetsip64213.2025
+- https://api.crossref.org/works/10.1109/icetet-sip58143.2023
+- https://api.crossref.org/works/10.1109/icetet-sip-2254415.2022
+- https://api.crossref.org/works/10.1109/icetet-sip-1946815.2019
+- https://portal.core.edu.au/conf-ranks/?search=ICETET&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- No current conference website was found, so dates come from the metadata IEEE registered for the proceedings DOI
+- Organizer of the recent editions, submission deadlines and the next edition not found

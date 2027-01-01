@@ -1,0 +1,82 @@
+id: dsa-isc
+name: DSA ISC
+full_name: Decision Science Alliance International Summer Conference
+type: conference
+tier: minor
+areas: [ai, general]
+region: europe
+language: english
+frequency: annual
+organizer: Decision Science Alliance
+organizer_country: [europe]
+proceedings: Springer LNCS
+archival: true
+acceptance_rate: "About 46% (2025, 25 full and 7 short papers from 70 submissions)"
+typical:
+  deadline_months: [3, 4]
+  conference_months: [6]
+links:
+  website: https://decisionsciencesummit.com/
+notes:
+- Conference on AI, machine learning, optimization and simulation for decision making
+- Since 2026 it is the scientific stream of the Decision Science Summit (DSS), which also has industry round tables, workshops and a startup contest
+- Run by the Decision Science Alliance, a non-profit association based in Lugano, Switzerland, with a host university each year
+- "Editions: Milan 2023, Valencia 2024, Catania 2025, Madrid 2026"
+- Double-blind review; full papers up to 15 pages, short papers 8 pages in Springer LNCS format (2026)
+- Full and short papers appear in Springer LNCS after the event; abstracts only go into an electronic book
+- The 2024 proceedings have 33 full and 38 short papers from 101 submissions
+- Extended versions of the best papers are invited to journal special issues
+- Each accepted paper requires one conference ticket
+- The summit site announces the next edition for June 2027 in Rome, without exact dates (checked 2027-01-01)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 3rd edition
+  start: 2025-06-19
+  end: 2025-06-20
+  location: University of Catania, Catania, Italy
+  url: https://decisionsciencesummit.com/catania/
+  deadlines:
+  - kind: submission
+    date: 2025-04-28
+    label: Regular and short papers
+  - kind: notification
+    date: 2025-05-17
+  - kind: camera_ready
+    date: 2025-05-25
+  - kind: abstract
+    date: 2025-05-31
+    label: Abstract-only submissions
+- year: 2026
+  label: 4th edition
+  start: 2026-06-18
+  end: 2026-06-19
+  location: Universidad Politécnica de Madrid, Madrid, Spain
+  url: https://decisionsciencesummit.com/madrid-2026/
+  deadlines:
+  - kind: abstract
+    date: 2026-03-09
+    label: Extended abstracts
+  - kind: submission
+    date: 2026-03-15
+    label: Springer full and short papers (optional)
+  - kind: notification
+    date: 2026-03-30
+  - kind: camera_ready
+    date: 2026-05-04
+- year: 2027
+  location: Rome, Italy
+  url: https://decisionsciencesummit.com/
+  status: tentative
+sources:
+- https://decisionsciencesummit.com/call-for-papers-dss26/
+- https://decisionsciencesummit.com/madrid-2026/
+- https://decisionsciencesummit.com/catania/
+- https://decisionsciencesummit.com/2025/08/27/call-4-papers/
+- https://decisionsciencesummit.com/about-the-summit/
+- https://decisionsciencealliance.org/events/
+- https://portal.core.edu.au/conf-ranks/?search=Decision+Science&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Exact dates and paper deadlines of the 2027 edition
+- The 2026 LNCS volume was still listed as forthcoming

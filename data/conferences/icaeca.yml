@@ -1,0 +1,53 @@
+id: icaeca
+name: ICAECA
+full_name: International Conference on Advancements in Electrical, Electronics, Communication, Computing and Automation
+type: conference
+tier: minor
+areas: [general, communications, ai]
+region: south-asia
+language: english
+frequency: biennial
+organizer: Kumaraguru College of Technology (KCT), with technical sponsorship of the IEEE Madras Section
+organizer_country: [india]
+proceedings: IEEE Xplore
+archival: true
+fee: 450 USD regular, 400 USD early bird for foreign academics who are not IEEE members; half price online (2025)
+typical:
+  deadline_months: [2]
+  conference_months: [4, 6, 10]
+links:
+  website: https://icaeca.kct.ac.in/
+notes:
+- Organized by Kumaraguru College of Technology in Coimbatore, India
+- "Held every two years so far: October 2021, June 2023, April 2025, always in Coimbatore"
+- Proceedings published by IEEE; the 2025 site says that selected papers are forwarded to IEEE Xplore
+- Topics are power and energy, embedded and communication systems, automation, AI and data science, security and IoT
+- Papers of 4 to 6 pages in IEEE format
+- Online presentation was offered only to foreign authors in 2025
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 3rd ICAECA
+  start: 2025-04-04
+  end: 2025-04-05
+  location: Coimbatore, India (Kumaraguru College of Technology)
+  url: https://icaeca.kct.ac.in/
+  deadlines:
+  - kind: submission
+    date: 2025-02-07
+  - kind: notification
+    date: 2025-03-12
+  - kind: camera_ready
+    date: 2025-03-31
+  - kind: other
+    date: 2025-03-30
+    label: Registration
+sources:
+- https://icaeca.kct.ac.in/
+- https://api.crossref.org/works/10.1109/icaeca63854.2025
+- https://api.crossref.org/works/10.1109/icaeca56562.2023
+- https://api.crossref.org/works/10.1109/icaeca52838.2021
+- https://portal.core.edu.au/conf-ranks/?search=ICAECA&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Dates of the next edition, expected in 2027 (the site still shows 2025)

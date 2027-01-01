@@ -1,0 +1,77 @@
+id: l2s
+name: L2S
+full_name: Workshop on Learning to Sense
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: worldwide
+language: english
+frequency: irregular
+organizer: University of Siegen, University of Mannheim, KU Leuven and Seoul National University (DFG Research Unit 5336 Learning to Sense)
+organizer_country: [europe, korea]
+proceedings: CVPR Workshop Proceedings for the 2027 Exploration Papers (the 2025 NeurIPS call named PMLR)
+archival: true
+typical:
+  deadline_months: [3]
+  conference_months: [6]
+links:
+  website: https://l2s-workshop.github.io/
+notes:
+- Workshop on designing sensors and machine learning models together, for example learned optics, color filters, bit depth and work on RAW data
+- First edition at NeurIPS 2025 in San Diego, second (Learning to Sense 2.0) at CVPR 2027 in Seattle
+- Exploration Papers of up to 8 pages are archival and reviewed double-blind on OpenReview
+- Extended abstracts of 4 pages for the RAWDet-7 object detection challenge are non-archival and reviewed single-blind
+- Negative results are welcome
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-12-07
+  end: 2025-12-07
+  location: San Diego, USA (NeurIPS 2025)
+  url: https://sites.google.com/view/l2s-workshop/home
+  deadlines:
+  - kind: submission
+    date: 2025-09-11
+    time: "23:59"
+    tz: AoE
+    label: Full papers and extended abstracts (extended from 2025-08-22)
+  - kind: notification
+    date: 2025-09-25
+  - kind: camera_ready
+    date: 2025-10-15
+    time: "23:59"
+    tz: AoE
+- year: 2027
+  location: Seattle, USA (CVPR 2027)
+  url: https://l2s-workshop.github.io/cvpr2027/
+  status: tentative
+  deadlines:
+  - kind: submission
+    date: 2027-03-08
+    tz: AoE
+    label: Exploration Papers
+  - kind: notification
+    date: 2027-03-25
+    label: Exploration Papers
+  - kind: camera_ready
+    date: 2027-04-15
+    tz: AoE
+    label: Exploration Papers
+  - kind: submission
+    date: 2027-05-14
+    tz: AoE
+    label: Challenge Extended Abstracts and final challenge entry
+  - kind: notification
+    date: 2027-05-21
+    label: Challenge Extended Abstracts
+sources:
+- https://l2s-workshop.github.io/cvpr2027/
+- https://sites.google.com/view/l2s-workshop/home
+- https://sites.google.com/view/l2s-workshop/call-for-papers
+- https://neurips.cc/virtual/2025/loc/san-diego/events/workshop
+- https://cvpr.thecvf.com/Conferences/2027
+- https://portal.core.edu.au/conf-ranks/?by=all&source=ICORE2026&search=L2S
+last_verified: 2027-01-01
+unverified:
+- The exact day in June 2027 is not announced, and the organizers call all 2027 deadlines provisional
+- The published PMLR volume of the 2025 workshop was not found

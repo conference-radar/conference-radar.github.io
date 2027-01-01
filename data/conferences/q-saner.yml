@@ -1,0 +1,54 @@
+id: q-saner
+name: Q-SANER
+full_name: International Workshop on Quantum Software Analysis, Evolution and Reengineering
+type: workshop
+tier: minor
+areas: [software]
+region: worldwide
+language: english
+frequency: annual
+paused: Not in the SANER 2026 workshop program or among the seven SANER 2027 workshops (checked 2027-01-01)
+organizer: Workshop chairs (2025 from King's College London and National Institute of Informatics), co-located with IEEE SANER
+organizer_country: [europe, japan]
+proceedings: SANER companion proceedings
+archival: true
+typical:
+  deadline_months: [11]
+  conference_months: [3]
+links:
+  website: https://q-se.github.io/q-saner2025/
+notes:
+- Workshop on analysis, evolution and reengineering of quantum software and circuits, compilers and quantum computer emulators
+- Held with SANER every year from 2022 (1st) to 2025 (4th)
+- Workshop papers go into a separate section of the SANER proceedings, the companion proceedings
+- Regular papers of 8 pages and position papers of 2 pages; lightning talks are abstract only and not published
+- Full double-blind review, as in SANER 2025
+- Separate from the Q-SE workshop on quantum software engineering
+- Not listed in ICORE2026 (only the host conference SANER is)
+editions:
+- year: 2025
+  label: 4th edition, with SANER 2025
+  start: 2025-03-04
+  end: 2025-03-04
+  location: Montreal, Canada (with SANER 2025)
+  url: https://q-se.github.io/q-saner2025/
+  deadlines:
+  - kind: submission
+    date: 2024-11-29
+    tz: AoE
+  - kind: notification
+    date: 2024-12-18
+    tz: AoE
+  - kind: camera_ready
+    date: 2025-01-10
+    tz: AoE
+sources:
+- https://q-se.github.io/q-saner2025/
+- https://q-se.github.io/q-saner2024/
+- https://q-se.github.io/qsaner2023/
+- https://q-se.github.io/qsaner2022/
+- https://conf.researchr.org/track/saner-2025/saner-2025-workshops-track
+- https://conf.researchr.org/track/saner-2026/saner-2026-workshops-tutorials-track
+- https://conf.researchr.org/track/saner-2027/saner-2027-workshops-tutorials-track
+- https://portal.core.edu.au/conf-ranks/?search=Q-SANER&by=all&source=ICORE2026
+last_verified: 2027-01-01

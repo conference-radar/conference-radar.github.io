@@ -1,0 +1,54 @@
+id: stesi
+name: STESI
+full_name: International Conference on Smart Technologies for Energy, Sustainability and Industry
+type: conference
+tier: minor
+areas: [general, ai]
+region: south-asia
+language: english
+frequency: annual
+organizer: Manipal University Jaipur
+organizer_country: [india]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  deadline_months: [3]
+  conference_months: [7, 8]
+links:
+  website: https://www.stesi.in/
+notes:
+- First held in July 2026 at Manipal University Jaipur, with technical co-sponsorship of the IEEE Delhi Section and the IEEE PES Delhi Chapter
+- The organizers report more than 900 submissions and more than 200 published papers for 2026
+- Tracks cover power electronics, renewable energy, smart grids, hydrogen, electric mobility, AI and IoT for energy, and power system stability
+- Held on site; online participation is only for international authors (2027)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition
+  start: 2026-07-22
+  end: 2026-07-23
+  location: Jaipur, India
+  url: https://www.stesi.in/stesi-2026
+- year: 2027
+  label: 2nd edition
+  start: 2027-08-05
+  end: 2027-08-06
+  location: Jaipur, India
+  url: https://www.stesi.in/
+  deadlines:
+  - kind: submission
+    date: 2027-03-15
+  - kind: notification
+    date: 2027-04-15
+  - kind: camera_ready
+    date: 2027-04-30
+sources:
+- https://www.stesi.in/
+- https://www.stesi.in/stesi-2026
+- https://api.crossref.org/works/10.1109/stesi70017.2026
+- https://portal.core.edu.au/conf-ranks/?search=STESI&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Deadlines of the 2026 edition not recorded
+- Fee and page limit not recorded because those pages of the site could not be opened for checking
+- Deadline time and time zone not stated

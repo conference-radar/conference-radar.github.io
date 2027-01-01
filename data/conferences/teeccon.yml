@@ -1,0 +1,36 @@
+id: teeccon
+name: TEECCON
+full_name: International Conference on Trends in Electrical, Electronics, and Computer Engineering
+type: conference
+tier: minor
+areas: [general, communications]
+region: south-asia
+language: english
+frequency: irregular
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [5, 8, 11]
+links:
+  website: https://ieeexplore.ieee.org/xpl/conhome/10939029/proceeding
+notes:
+- Broad conference on electrical, electronics and computer engineering held in Bangalore (Bengaluru), India
+- "Earlier editions: May 26 to 27, 2022 and August 23 to 24, 2023 (2nd), both in Bangalore"
+- Proceedings of the 2022, 2023 and 2024 editions are published by IEEE
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 3rd edition
+  start: 2024-11-07
+  end: 2024-11-08
+  location: Bangalore, India
+  url: https://doi.org/10.1109/TEECCON64024.2024.10941479
+  status: confirmed
+sources:
+- https://api.crossref.org/works/10.1109/teeccon64024.2024.10941479
+- https://api.crossref.org/works/10.1109/teeccon59234.2023.10335705
+- https://api.crossref.org/works/10.1109/teeccon54414.2022.9854842
+- https://portal.core.edu.au/conf-ranks/?search=TEECCON&by=all&source=ICORE2026
+unverified:
+- No conference website could be opened, so the organizer, the deadlines and any edition after 2024 are not confirmed; dates come from the records IEEE registered with Crossref
+last_verified: 2027-01-01

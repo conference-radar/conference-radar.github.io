@@ -1,0 +1,52 @@
+id: icrtcst
+name: ICRTCST
+full_name: International Conference on Recent Trends in Computer Science and Technology
+type: conference
+tier: minor
+areas: [general, ai, security]
+region: south-asia
+language: english
+frequency: irregular
+organizer: "RVS College of Engineering and Technology, Jamshedpur"
+organizer_country: [india]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [1, 2, 4]
+notes:
+- Organized with IEEE by RVS College of Engineering and Technology, Jamshedpur, India
+- 4th edition in February 2022, 5th in April 2024, 6th in January 2026
+- Hybrid, with online and on-site sessions; the 2026 edition had 26 technical tracks
+- Covers computer science, electronics and electrical engineering
+- Proceedings are published by IEEE
+- IEEE has retracted at least 38 papers of the 2026 proceedings (count of retracted titles in the Crossref records on 2027-01-01)
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 5th edition
+  start: 2024-04-09
+  end: 2024-04-10
+  location: Jamshedpur, India
+  url: https://doi.org/10.1109/icrtcst61793.2024.10578440
+  status: confirmed
+- year: 2026
+  label: 6th edition
+  start: 2026-01-29
+  end: 2026-01-30
+  location: RVS College of Engineering and Technology, Jamshedpur, India
+  url: https://www.rvscollege.ac.in/two-day-international-conference-begins-at-rvs-college-of-engineering-technology/
+  status: confirmed
+sources:
+- https://www.rvscollege.ac.in/two-day-international-conference-begins-at-rvs-college-of-engineering-technology/
+- https://www.rvscollege.ac.in/two-day-international-conference-concludes-at-rvs-college-of-engineering-technology/
+- https://www.rvscollege.ac.in/exploring-innovations5th-ieee-conference-on-recent-trends-in-computer-science-and-technology/
+- https://api.crossref.org/works/10.1109/icrtcst68392.2026.11545453
+- https://api.crossref.org/works/10.1109/icrtcst61793.2024.10578440
+- https://api.crossref.org/works/10.1109/icrtcst54752.2022.9782005
+- https://api.crossref.org/works?query.container-title=Recent+Trends+in+Computer+Science+and+Technology+ICRTCST&filter=from-pub-date:2026-01,prefix:10.1109&rows=1000&select=DOI,title,container-title
+- https://portal.core.edu.au/conf-ranks/?search=ICRTCST&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Exact dates are taken from the IEEE proceedings record (Crossref); the college news pages confirm the 2026 edition, and the conference's own website was not found
+- Submission deadlines are not confirmed
+- No next edition found

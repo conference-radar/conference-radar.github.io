@@ -1,0 +1,45 @@
+id: poc-cav
+name: PoC (CAV)
+full_name: Principles of Certification Workshop
+type: workshop
+tier: minor
+areas: [software, ai]
+region: worldwide
+language: english
+organizer: Held with CAV; chairs from Leiden University and Nanyang Technological University
+organizer_country: [europe, singapore]
+proceedings: None (no published proceedings)
+archival: false
+typical:
+  deadline_months: [4]
+  conference_months: [7]
+links:
+  website: https://theory.liacs.nl/poc2027/
+notes:
+- First edition in 2027, held with the International Conference on Computer-Aided Verification (CAV)
+- Covers certificates that show a verification result is correct, for programs, hardware, SAT and SMT solving, probabilistic systems, control systems and AI
+- Extended abstracts of up to 3 pages in LNCS format
+- No published proceedings, so presentations of already published or ongoing work are welcome
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: 1st edition
+  start: 2027-07-19
+  end: 2027-07-19
+  location: Amsterdam, Netherlands (with CAV 2027)
+  url: https://theory.liacs.nl/poc2027/
+  deadlines:
+  - kind: submission
+    date: 2027-04-29
+    label: Extended abstracts
+  - kind: notification
+    date: 2027-05-15
+sources:
+- https://theory.liacs.nl/poc2027/
+- https://theory.liacs.nl/poc2027/cfp.html
+- https://conferences.i-cav.org/2027/
+- https://portal.core.edu.au/conf-ranks/?search=PoC&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- First edition, so it is not known whether it will repeat every year
+- The submission link is not published yet

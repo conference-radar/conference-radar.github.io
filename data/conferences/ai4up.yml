@@ -1,0 +1,62 @@
+id: ai4up
+name: AI4UP
+full_name: Workshop on AI for Urban Planning
+type: workshop
+tier: minor
+areas: [ai, data]
+region: worldwide
+language: english
+frequency: annual
+paused: "Not among the 47 workshops of the AAAI-27 workshop program; no 3rd edition found (checked 2027-01-01)"
+organizer: Workshop organizing committee (University of Macau, Seoul National University, University of Kansas, Arizona State University and others); co-located with AAAI
+organizer_country: [china, korea, usa]
+proceedings: None (accepted papers are listed on the workshop website)
+archival: false
+typical:
+  deadline_months: [11, 12]
+  conference_months: [1, 3]
+links:
+  website: https://ai-for-urban-planning.github.io/AAAI26-workshop/
+notes:
+- AAAI workshop on AI methods for urban planning, land use, mobility and sustainable cities
+- 1st edition at AAAI 2025 in Philadelphia (March 3, 2025), 2nd at AAAI 2026 in Singapore
+- No proceedings are announced; accepted papers are recommended to journals matched to the topic
+- Short papers up to 4 pages and long papers up to 8 pages in AAAI format, double-blind review on OpenReview
+- Papers previously submitted to other venues are welcome
+- Extra tracks in 2026 for task and problem definitions and for tutorials, with proposals up to 2 pages
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2025
+  label: 1st edition, with AAAI 2025
+  start: 2025-03-03
+  end: 2025-03-03
+  location: Philadelphia, Pennsylvania, USA
+  url: https://ai-for-urban-planning.github.io/AAAI25-workshop/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2024-12-08
+    tz: AoE
+    label: Papers (extended from 2024-11-22)
+  - kind: notification
+    date: 2024-12-19
+    tz: AoE
+- year: 2026
+  label: 2nd edition, with AAAI 2026
+  start: 2026-01-26
+  end: 2026-01-26
+  location: Singapore Expo, Singapore
+  url: https://ai-for-urban-planning.github.io/AAAI26-workshop/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-11-07
+    label: Papers (extended from 2025-10-22)
+  - kind: notification
+    date: 2025-11-16
+sources:
+- https://ai-for-urban-planning.github.io/AAAI26-workshop/
+- https://ai-for-urban-planning.github.io/AAAI26-workshop/papers.html
+- https://ai-for-urban-planning.github.io/AAAI25-workshop/
+- https://aaai.org/conference/aaai/aaai-27/workshop-program/
+last_verified: 2027-01-01

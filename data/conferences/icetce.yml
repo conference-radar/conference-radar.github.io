@@ -1,0 +1,72 @@
+id: icetce
+name: ICETCE
+full_name: International Conference on Emerging Technologies in Computer Engineering
+type: conference
+tier: minor
+areas: [ai, systems, general]
+region: south-asia
+language: english
+frequency: annual
+organizer: Swami Keshvanand Institute of Technology, Management and Gramothan (SKIT), Jaipur
+organizer_country: [india]
+proceedings: IEEE Xplore
+archival: true
+fee: 130 USD faculty, 105 USD IEEE member faculty, 100 USD research scholar (2026)
+typical:
+  deadline_months: [7]
+  conference_months: [11]
+links:
+  website: https://icetce.skit.ac.in/
+notes:
+- Run by the computer science and information technology departments of SKIT in Jaipur, India
+- The subtitle and focus change every year; responsible AI and green digital infrastructure in 2026
+- Technically sponsored by the IEEE Delhi Section in 2025 and 2026
+- The 2025 proceedings are published by IEEE; 2026 papers are submitted for possible inclusion in IEEE Xplore
+- The 2022 proceedings are in Springer CCIS
+- Grew out of a national conference (NCETCE) that started in 2011
+- Held in February until 2024 and in November since 2025
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 8th edition
+  start: 2025-11-21
+  end: 2025-11-22
+  location: Jaipur, India
+  url: https://icetce.skit.ac.in/2025/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-07-25
+    label: Full paper (extended)
+  - kind: notification
+    date: 2025-09-08
+  - kind: camera_ready
+    date: 2025-09-27
+- year: 2026
+  label: 9th edition
+  start: 2026-11-20
+  end: 2026-11-21
+  location: Jaipur, India
+  url: https://icetce.skit.ac.in/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-07-15
+    label: Full paper
+  - kind: notification
+    date: 2026-09-25
+  - kind: camera_ready
+    date: 2026-09-30
+sources:
+- https://icetce.skit.ac.in/
+- https://icetce.skit.ac.in/reg
+- https://icetce.skit.ac.in/previous_conference
+- https://icetce.skit.ac.in/2025/
+- https://icetce.skit.ac.in/2024/
+- https://api.crossref.org/works/10.1109/icetce66848.2025
+- https://api.crossref.org/works/10.1007/978-3-031-07012-9
+- https://portal.core.edu.au/conf-ranks/?search=ICETCE&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- IEEE Xplore publication of the 2026 papers not confirmed yet
+- No 2027 edition announced yet

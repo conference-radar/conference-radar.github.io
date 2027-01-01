@@ -1,0 +1,70 @@
+id: scrs-aita
+name: AITA (SCRS)
+full_name: "International Conference on Artificial Intelligence: Theory and Applications"
+type: conference
+tier: minor
+areas: [ai, general]
+region: south-asia
+language: english
+frequency: annual
+organizer: ICFAI Business School (IBS) Bangalore, technically sponsored by the Soft Computing Research Society (SCRS)
+organizer_country: [india]
+proceedings: Springer LNNS
+archival: true
+indexing: [Scopus]
+fee: 250 USD regular author, 200 USD for SCRS members (2025, authors from outside India)
+typical:
+  deadline_months: [5, 6]
+  conference_months: [8]
+links:
+  website: https://scrs.in/conference/aita2025
+notes:
+- Series supported by the Soft Computing Research Society (SCRS, New Delhi), which runs many conferences each year with Indian host institutions
+- Held every August from 2023 to 2025 at IBS Bangalore, with an online option via Google Meet
+- Full papers appear after the conference in Springer Lecture Notes in Networks and Systems (two volumes each for 2023 and 2024, three for 2025, which came out in 2026)
+- Short papers under 6 pages go to the SCRS book series (SBS Proceedings), which is not indexed in Scopus; abstracts and posters only appear in the conference souvenir
+- Submission via Microsoft CMT
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 2nd AITA
+  start: 2024-08-09
+  end: 2024-08-10
+  location: Bengaluru, India (hybrid)
+  url: https://scrs.in/conference/aita2024
+  deadlines:
+  - kind: submission
+    date: 2024-06-20
+    label: Full papers (extended from 2024-06-01)
+  - kind: notification
+    date: 2024-07-11
+- year: 2025
+  label: 3rd AITA
+  start: 2025-08-01
+  end: 2025-08-02
+  location: Bengaluru, India (hybrid)
+  url: https://scrs.in/conference/aita2025
+  deadlines:
+  - kind: submission
+    date: 2025-05-24
+    label: Full papers
+  - kind: notification
+    date: 2025-07-03
+  - kind: camera_ready
+    date: 2025-07-18
+    label: Camera-ready and registration
+sources:
+- https://scrs.in/conference/aita2025
+- https://scrs.in/conference/aita2025/page/call_for_papers
+- https://scrs.in/conference/aita2025/page/Venue
+- https://scrs.in/conference/aita2025/page/registration_fee
+- https://scrs.in/conference/aita2025/page/Camera_Ready_Paper_Submission
+- https://scrs.in/conference/aita2025/page/Previous_AITA_Conferences
+- https://scrs.in/conference/aita2024
+- https://scrs.in/conference/aita2024/page/Venue
+- https://api.crossref.org/works/10.1007/978-3-032-19185-4
+- https://scrs.in/conference/aita2023
+- https://portal.core.edu.au/conf-ranks/?search=AITA&by=all&source=ICORE2026
+unverified:
+- No page for a 2026 or 2027 edition found on the SCRS site (checked 2027-01-01)
+last_verified: 2027-01-01

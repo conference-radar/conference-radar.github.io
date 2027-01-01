@@ -1,0 +1,60 @@
+id: icept-giki
+name: ICEPT (GIKI)
+full_name: International Conference on Emerging Power Technologies
+type: conference
+tier: minor
+areas: [general]
+region: south-asia
+language: english
+frequency: biennial
+organizer: Ghulam Ishaq Khan Institute of Engineering Sciences and Technology (GIKI)
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  deadline_months: [2]
+  conference_months: [4, 5]
+links:
+  website: https://giki.edu.pk/icept/
+notes:
+- Power and energy conference covering smart grids, power electronics, renewable energy and AI for power systems
+- Also takes papers on IoT, cybersecurity and communication networks for the grid
+- Held in odd years since 2021 at the GIK Institute in Topi, Pakistan
+- The 2021, 2023 and 2025 proceedings are in IEEE Xplore; 2027 papers are subject to IEEE approval
+- Not the same as ICEPT, the electronic packaging conference held in China
+- Not listed in ICORE2026 under this name
+editions:
+- year: 2025
+  label: 3rd edition
+  start: 2025-04-10
+  end: 2025-04-11
+  location: Topi, Pakistan
+  url: https://doi.org/10.1109/icept66058.2025
+- year: 2027
+  label: 4th edition
+  start: 2027-05-06
+  end: 2027-05-07
+  location: GIK Institute, Topi, Pakistan
+  url: https://giki.edu.pk/icept/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-02-28
+  - kind: notification
+    date: 2027-03-31
+  - kind: camera_ready
+    date: 2027-04-07
+  - kind: other
+    date: 2027-04-15
+    label: Registration deadline
+sources:
+- https://giki.edu.pk/icept/
+- https://giki.edu.pk/icept/important-dates-icept/
+- https://giki.edu.pk/icept/author-guidelines/
+- https://api.crossref.org/works/10.1109/icept66058.2025
+- https://api.crossref.org/works/10.1109/icept58859.2023
+- https://api.crossref.org/works/10.1109/icept51706.2021
+- https://portal.core.edu.au/conf-ranks/?search=ICEPT&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The registration page still shows the 2025 deadline, so the 2027 fee is not recorded

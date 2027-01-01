@@ -1,0 +1,57 @@
+id: cdp-cascon
+name: CDP
+full_name: Workshop on Compiler-Driven Performance
+type: workshop
+tier: minor
+areas: [software, systems]
+region: north-america
+language: english
+frequency: annual
+paused: Not among the workshops listed for CASCON 2026 (checked 2027-01-01)
+organizer: CDP co-chairs from the University of Alberta, IBM Canada and Huawei Canada, at the CASCON conference
+organizer_country: [canada]
+proceedings: None (slides on the workshop site)
+archival: false
+typical:
+  deadline_months: [9]
+  conference_months: [11]
+links:
+  website: https://cdp-workshop.github.io/CDP/
+notes:
+- One-day workshop on compiler analysis, optimization and code generation, held with the CASCON conference; the site lists editions from 2003
+- "Submissions are one-page extended abstracts through EasyChair; there are no proceedings and slides are posted on the site"
+- Work that was already published or is under review elsewhere is welcome
+- The 2025 edition was the 21st; the site lists no editions for 2020, 2021 and 2023
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  start: 2024-11-12
+  end: 2024-11-12
+  location: Toronto, Canada (with CASCON 2024)
+  url: https://cdp-workshop.github.io/CDP24/
+  deadlines:
+  - kind: submission
+    date: 2024-09-23
+    label: One-page abstract
+  - kind: notification
+    date: 2024-09-25
+- year: 2025
+  start: 2025-11-10
+  end: 2025-11-10
+  location: York University, Toronto, Canada (with CASCON 2025)
+  url: https://cdp-workshop.github.io/CDP/
+  deadlines:
+  - kind: submission
+    date: 2025-09-22
+    label: One-page abstract
+  - kind: notification
+    date: 2025-09-26
+sources:
+- https://cdp-workshop.github.io/CDP/
+- https://cdp-workshop.github.io/CDP/call/
+- https://cdp-workshop.github.io/CDP/organization/
+- https://cdp-workshop.github.io/CDP24/
+- https://conf.researchr.org/home/cascon-2025/cdp
+- https://conf.researchr.org/track/cascon-2026/casconworkshops2026
+- https://portal.core.edu.au/conf-ranks/?search=CDP&by=all&source=ICORE2026
+last_verified: 2027-01-01

@@ -1,0 +1,60 @@
+id: theorietag-algorithmen
+name: Theorietag Algorithmen
+full_name: Workshop über Algorithmen und Komplexität (Theorietag, Workshop on Algorithms, Complexity and Logic)
+type: conference
+tier: domestic
+areas: [general]
+region: europe
+language: mixed
+frequency: multiple-per-year
+organizer: GI special interest groups Algorithms, Complexity, and Logic in Computer Science, with a host university
+organizer_country: [europe]
+proceedings: None
+archival: false
+fee: Free (2025; lunch and dinner at own cost)
+typical:
+  deadline_months: [2, 9]
+  conference_months: [3, 10]
+links:
+  website: https://fg-algo.gi.de/aktivitaeten/veranstaltungen
+notes:
+- Meeting of the German theoretical computer science community on algorithms, complexity and logic, usually held once or twice a year (spring and autumn)
+- Now run jointly by three special interest groups of the German Informatics Society (GI)
+- No formal proceedings, so published and unpublished work can both be presented; talks are proposed with a title and abstract
+- Meant as a place for young researchers, including Master and PhD projects, to present and meet senior researchers
+- The 87th edition was attached to STACS 2025 in Jena; the 88th was in Augsburg and the 89th in Ilmenau
+- Different from the Theorietag on automata and formal languages, which is run by another GI group
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 88th edition
+  start: 2025-10-09
+  end: 2025-10-10
+  location: Augsburg, Germany (University of Augsburg)
+  url: https://www.uni-augsburg.de/de/fakultaet/fai/conferences/theorietag-2025/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-09-26
+    label: Talk title and abstract
+- year: 2026
+  label: 89th edition
+  start: 2026-03-31
+  end: 2026-04-01
+  location: Ilmenau, Germany (TU Ilmenau)
+  url: https://www.tu-ilmenau.de/en/algo/theorietag-2026
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-02-27
+    label: Talk title and abstract, and registration
+sources:
+- https://fg-algo.gi.de/veranstaltung/89-workshop-ueber-algorithmen-und-komplexitaet-theorietag
+- https://www.tu-ilmenau.de/en/algo/theorietag-2026
+- https://www.uni-augsburg.de/de/fakultaet/fai/conferences/theorietag-2025/
+- https://fg-kp.gi.de/aktivitaeten/theorietage
+- https://fg-loginf.gi.de/
+- https://portal.core.edu.au/conf-ranks/?search=Theorietag&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- No edition after March 2026 was found; the GI algorithms group page lists no planned events

@@ -1,0 +1,73 @@
+id: aibsd
+name: AIBSD
+full_name: Workshop on Artificial Intelligence with Biased or Scarce Data
+type: workshop
+tier: minor
+areas: [ai, vision]
+region: worldwide
+language: english
+frequency: biennial
+organizer: Workshop organizers from Mitsubishi Electric Research Laboratories (MERL), NEC Laboratories America and UII America; co-located with AAAI
+organizer_country: [usa]
+proceedings: None in 2026 (papers on the workshop website); MDPI Computer Sciences & Mathematics Forum in 2022 and 2024
+archival: false
+typical:
+  deadline_months: [10, 11]
+  conference_months: [1, 2]
+links:
+  website: https://aibsdworkshop.github.io/
+notes:
+- Workshop on learning from biased or scarce data, including fairness, few-shot learning, explainability and privacy
+- Held with AAAI in 2022 (virtual), 2024 (Vancouver) and 2026 (Singapore)
+- Accepted papers are posted on the workshop website and do not appear in the AAAI proceedings
+- The 2022 and 2024 editions also had workshop proceedings in the MDPI Computer Sciences & Mathematics Forum (volumes 3 and 9); the 2026 page mentions no such proceedings
+- Papers up to 7 pages without references in AAAI format, double-blind review via CMT
+- At least one author must present in person
+- Half-day program in 2026 with five oral talks, a keynote and a poster session
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2024
+  label: With AAAI 2024
+  start: 2024-02-26
+  end: 2024-02-26
+  location: Vancouver, Canada
+  url: https://aibsdworkshop.github.io/2024/index.html
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2023-11-24
+    tz: AoE
+    label: Papers (extended from 2023-11-17)
+  - kind: notification
+    date: 2023-12-11
+  - kind: camera_ready
+    date: 2023-12-18
+    tz: AoE
+- year: 2026
+  label: With AAAI 2026
+  start: 2026-01-27
+  end: 2026-01-27
+  location: Singapore Expo, Singapore
+  url: https://aibsdworkshop.github.io/2026/index.html
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-10-22
+    time: "23:59"
+    tz: EST
+  - kind: notification
+    date: 2025-11-05
+  - kind: camera_ready
+    date: 2025-11-12
+    time: "23:59"
+    tz: EST
+sources:
+- https://aibsdworkshop.github.io/
+- https://aibsdworkshop.github.io/2026/index.html
+- https://aibsdworkshop.github.io/2024/index.html
+- https://aibsdworkshop.github.io/2022/index.html
+- https://www.mdpi.com/2813-0324/9/1
+- https://aaai.org/conference/aaai/aaai-27/workshop-program/
+unverified:
+- No next edition announced; the workshop is not in the AAAI-27 program, which fits its two-year rhythm (checked 2027-01-01)
+last_verified: 2027-01-01

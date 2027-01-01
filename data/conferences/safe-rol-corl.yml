@@ -1,0 +1,69 @@
+id: safe-rol-corl
+name: SAFE-ROL (CoRL)
+full_name: Workshop on Safe and Robust Robot Learning for Operation in the Real World
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: annual
+paused: Not among the accepted CoRL 2026 workshops (checked 2027-01-01)
+organizer: Workshop organizers (2025 from FieldAI, CMU, Stanford, Mercedes-Benz, NVIDIA and University of Washington), co-located with CoRL
+organizer_country: [usa, europe]
+proceedings: None (accepted papers posted online, non-archival)
+archival: false
+typical:
+  deadline_months: [8, 10]
+  conference_months: [9, 11]
+links:
+  website: https://sites.google.com/view/corl-2025-safe-rol-workshop
+notes:
+- Robotics workshop on safe and robust robot learning, covering data curation, generalization, and validation and verification
+- Held with CoRL in 2024 (Munich) and 2025 (Seoul)
+- Papers of 6 pages recommended and 8 pages at most in the CoRL template, submitted through OpenReview (2025)
+- Double-blind, non-public review; only accepted papers are made public
+- The call states that posted papers are not official proceedings and are non-archival
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  start: 2024-11-09
+  end: 2024-11-09
+  location: Munich, Germany (with CoRL 2024)
+  url: https://sites.google.com/view/corl-2024-safe-rol-workshop
+  deadlines:
+  - kind: submission
+    date: 2024-10-09
+    time: "23:59"
+    tz: AoE
+    label: Papers (extended from 2024-10-05)
+  - kind: notification
+    date: 2024-10-20
+  - kind: camera_ready
+    date: 2024-11-03
+    time: "23:59"
+    tz: AoE
+- year: 2025
+  label: 2nd SAFE-ROL
+  start: 2025-09-27
+  end: 2025-09-27
+  location: Seoul, South Korea (with CoRL 2025)
+  url: https://sites.google.com/view/corl-2025-safe-rol-workshop
+  deadlines:
+  - kind: submission
+    date: 2025-08-22
+    tz: AoE
+    label: Papers (extended from 2025-08-20)
+  - kind: notification
+    date: 2025-09-06
+    tz: AoE
+  - kind: camera_ready
+    date: 2025-09-14
+    tz: AoE
+sources:
+- https://sites.google.com/view/corl-2025-safe-rol-workshop
+- https://sites.google.com/view/corl-2025-safe-rol-workshop/call-for-papers
+- https://sites.google.com/view/corl-2024-safe-rol-workshop
+- https://sites.google.com/view/corl-2024-safe-rol-workshop/call-for-papers
+- https://www.corl.org/program/workshops
+- https://portal.core.edu.au/conf-ranks/?search=SAFE-ROL&by=all&source=ICORE2026
+last_verified: 2027-01-01

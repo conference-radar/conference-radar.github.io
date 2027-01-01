@@ -1,0 +1,62 @@
+id: nat
+name: NAT
+full_name: Neuroadaptive Technology Conference
+type: conference
+tier: minor
+areas: [ai]
+region: europe
+language: english
+frequency: irregular
+organizer: Society for Neuroadaptive Technology, with BTU Cottbus-Senftenberg and the brAIn network
+organizer_country: [europe]
+proceedings: BTU Cottbus-Senftenberg open access volume with DOI
+archival: true
+fee: 500 EUR standard, 300 EUR student (2026, early bird)
+typical:
+  deadline_months: [2]
+  conference_months: [4]
+links:
+  website: https://neuroadaptive.org/conference/
+notes:
+- Neuroadaptive technology, where AI systems adapt to brain and physiological signals; covers passive brain-computer interfaces, user modelling, affective computing and neuroethics
+- The site calls it biennial, but the listed editions are 2019, 2022, 2025 and 2026
+- Fifth conference in 2026, held at the Weizenbaum Institute in Berlin
+- Full papers of up to 6 pages and short papers of up to 2 pages; talks or posters, and already published work is welcome
+- Proceedings volumes are free to download from the university repository, with a DOI for the 2025 volume
+- The first two days are scientific; the third day is open to industry and the public (2026)
+- Sponsors paid for free student tickets in 2025 and 2026
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: NAT'25
+  start: 2025-04-07
+  end: 2025-04-10
+  location: Berlin, Germany
+  url: https://neuroadaptive.org/conference/2025/
+- year: 2026
+  label: NAT'26
+  start: 2026-04-22
+  end: 2026-04-24
+  location: Weizenbaum Institute, Berlin, Germany
+  url: https://neuroadaptive.org/conference/2026/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-02-28
+    label: Papers and abstracts (extended from 2026-02-06)
+  - kind: notification
+    date: 2026-03-12
+  - kind: camera_ready
+    date: 2026-03-27
+sources:
+- https://neuroadaptive.org/conference/
+- https://neuroadaptive.org/conference/2026/
+- https://neuroadaptive.org/conference/2025/
+- https://neuroadaptive.org/nat26-proceedings-now-available/
+- https://neuroadaptive.org/nat25-proceedings-available/
+- https://portal.core.edu.au/conf-ranks/?search=NAT&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Next edition not announced yet
+- Time zone of the deadlines not stated
+- The 2026 repository page with the proceedings did not load

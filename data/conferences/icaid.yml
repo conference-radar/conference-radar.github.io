@@ -1,0 +1,60 @@
+id: icaid
+name: ICAID (Digital Economy)
+full_name: International Conference on Artificial Intelligence, Internet and Digital Economy
+type: conference
+tier: minor
+areas: [ai, networking, security, data]
+region: china
+language: english
+organizer_country: [china]
+proceedings: ACM ICPS (announced for 2026); IEEE Xplore (2025)
+archival: true
+fee: 720 USD per paper of up to 8 pages (2026)
+typical:
+  deadline_months: [10]
+  conference_months: [4, 12]
+links:
+  website: https://www.icaid.net/
+notes:
+- AI, internet technology, blockchain and digital economy conference held in China
+- 5th edition in Harbin in December 2026, 4th edition in Guangzhou in April 2025
+- The 2025 proceedings were published by IEEE; the 2026 site announces ACM ICPS
+- The site says papers are submitted to EI Compendex and Scopus for indexing
+- Presentation with an abstract only, without publication, is possible
+- No organizing society or host institution is named on the site; the general and local chairs are from Dalian University of Technology
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 4th ICAID
+  start: 2025-04-25
+  end: 2025-04-27
+  location: Guangzhou, China
+  url: https://www.icaid.net/uxtzxttk
+- year: 2026
+  label: 5th ICAID
+  start: 2026-12-25
+  end: 2026-12-27
+  location: Harbin, China
+  url: https://www.icaid.net/
+  deadlines:
+  - kind: submission
+    date: 2026-10-20
+  - kind: notification
+    date: 2026-11-25
+  - kind: other
+    date: 2026-12-10
+    label: Registration
+sources:
+- https://www.icaid.net/
+- https://www.icaid.net/Publication
+- https://www.icaid.net/submission
+- https://www.icaid.net/registration
+- https://www.icaid.net/committee
+- https://www.icaid.net/uxtzxttk
+- https://api.crossref.org/works/10.1109/icaid65275.2025
+- https://portal.core.edu.au/conf-ranks/?search=ICAID&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Organizing institution (not named on the site)
+- Publication of the 2026 papers in ACM ICPS, which is only announced so far
+- Dates and places of the 2023 and 2024 editions (their history pages are empty)
