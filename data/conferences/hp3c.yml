@@ -1,0 +1,76 @@
+id: hp3c
+name: HP3C
+full_name: International Conference on High Performance Compilation, Computing and Communications
+name_local: 高性能编译、计算和通信会议
+type: conference
+tier: minor
+areas: [systems, networking, software]
+region: china
+language: english
+frequency: annual
+organizer: HP3C committee with a host institution each year (National Supercomputer Center in Jinan in 2026)
+organizer_country: [china]
+proceedings: ACM DL (International Conference Proceedings Series)
+archival: true
+indexing: [EI Compendex, Scopus]
+rank:
+  core: Unranked
+fee: 600 USD (2026, author), 550 USD (student first author)
+typical:
+  deadline_months: [4, 5]
+  conference_months: [6, 8]
+links:
+  website: https://www.hp3c.net/
+notes:
+- Small conference on compilers, HPC architectures, parallel algorithms and networking for HPC; 10th edition in 2026
+- Recent places were Jinan (2023, 2025, 2026) and Guangzhou (2024); 2021 and 2022 were virtual
+- Every edition from 2017 to 2025 is listed by the organizers as published in the ACM Digital Library
+- The organizers state indexing in EI Compendex and Scopus
+- Full papers need at least 4 pages in the LaTeX template or 8 pages in the Word template
+- Abstract-only presentations are accepted and not published
+- Not to be confused with IEEE HPCC
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 8th
+  start: 2024-06-07
+  end: 2024-06-09
+  location: Guangzhou, China
+  url: https://www.hp3c.net/hp3c-24.html
+- year: 2025
+  label: 9th
+  start: 2025-08-27
+  end: 2025-08-29
+  location: Jinan, China
+  url: https://www.hp3c.net/hp3c-25.html
+- year: 2026
+  label: 10th
+  start: 2026-06-24
+  end: 2026-06-26
+  location: Jinan, China
+  url: https://www.hp3c.net/
+  deadlines:
+  - kind: submission
+    date: 2026-05-10
+    label: Full paper (extended from 2026-04-20)
+  - kind: notification
+    date: 2026-05-25
+  - kind: camera_ready
+    date: 2026-05-30
+    label: Camera-ready and registration
+sources:
+- https://www.hp3c.net/
+- https://www.hp3c.net/sub.html
+- https://www.hp3c.net/reg.html
+- https://www.hp3c.net/pub.html
+- https://www.hp3c.net/news.html
+- https://www.hp3c.net/committee.html
+- https://www.hp3c.net/hp3c-25.html
+- https://www.hp3c.net/hp3c-24.html
+- https://www.hp3c.net/hp3c-23.html
+- https://www.hp3c.net/hp3c-22.html
+- https://www.hp3c.net/hp3c-21.html
+- https://portal.core.edu.au/conf-ranks/?search=HP3C&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- HP3C 2027 is not announced yet

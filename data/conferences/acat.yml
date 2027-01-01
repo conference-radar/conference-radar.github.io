@@ -1,0 +1,72 @@
+id: acat
+name: ACAT
+full_name: International Workshop on Advanced Computing and Analysis Techniques in Physics Research
+type: conference
+tier: minor
+areas: [ai, data, systems]
+region: worldwide
+language: english
+frequency: irregular
+organizer: ACAT International Advisory Committee; 2027 edition by the University of Tokyo (ICEPP), Nagoya University (KMI), KEK and Tokyo City University
+organizer_country: [international]
+proceedings: "Journal of Physics: Conference Series (IOP)"
+archival: true
+fee: 65,000 JPY regular, 45,000 JPY student (2027, early bird); 80,000 / 60,000 JPY standard
+typical:
+  deadline_months: [11]
+  conference_months: [3, 9, 10]
+links:
+  website: https://indico.cern.ch/event/1632258/
+notes:
+- Brings together physicists and computer scientists on AI and machine learning, scientific computing and data analysis for particle, nuclear and astrophysics
+- Started in 1990 as AIHENP (Artificial Intelligence for High Energy and Nuclear Physics)
+- Held about every 18 months in changing countries (Stony Brook 2024, Hamburg 2025, Tokyo 2027); hosts are being sought for autumn 2028
+- Selection is by abstract; papers are written for the proceedings
+- Three parallel tracks with talks and posters; remote presentations are not possible, but listening by Zoom is free
+- "Recent proceedings volumes appeared in the Journal of Physics: Conference Series (for example vol. 2438 for ACAT 2021)"
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 23rd edition
+  start: 2025-09-08
+  end: 2025-09-12
+  location: Hamburg, Germany
+  url: https://indico.cern.ch/event/1488410/
+- year: 2027
+  label: 24th edition
+  start: 2027-03-05
+  end: 2027-03-10
+  location: Tokyo, Japan (Tokyo City University, Setagaya Campus)
+  url: https://indico.cern.ch/event/1632258/
+  deadlines:
+  - kind: abstract
+    date: 2026-11-15
+    label: Contributed talks (extended from 2026-11-01)
+  - kind: abstract
+    date: 2026-12-01
+    label: Mini-symposia
+  - kind: abstract
+    date: 2027-02-01
+    time: "17:00"
+    tz: JST
+    label: Posters
+  - kind: other
+    date: 2027-02-15
+    time: "09:00"
+    tz: JST
+    label: Registration
+sources:
+- https://indico.cern.ch/event/1632258/
+- https://indico.cern.ch/event/1632258/abstracts/
+- https://indico.cern.ch/event/1632258/page/44741-workshop-editions
+- https://indico.cern.ch/event/1632258/page/43807-mini-symposia
+- https://indico.cern.ch/event/1632258/page/45390-hosting-next-acat2028-edition
+- https://indico.cern.ch/event/1488410/
+- https://indico.cern.ch/event/1330797/page/30999-info-for-presenters
+- https://indico.cern.ch/event/855454/
+- https://twiki.cern.ch/twiki/bin/view/ACAT/PastWorkshops
+- https://portal.core.edu.au/conf-ranks/?search=ACAT&by=all&source=ICORE2026
+unverified:
+- Publisher of the ACAT 2025 and 2027 proceedings (the pages mention proceedings but not the series; IOP is confirmed up to ACAT 2024)
+- Abstract deadline of ACAT 2025 (no longer shown on the closed call)
+last_verified: 2027-01-01

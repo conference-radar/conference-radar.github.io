@@ -1,0 +1,53 @@
+id: btr
+name: BTR
+full_name: Bridging Transportation Researchers Conference
+type: conference
+tier: minor
+areas: [data, ai, general]
+region: online
+language: english
+frequency: annual
+organizer: BTR organizing committee (volunteers from universities worldwide)
+organizer_country: [international]
+proceedings: None (selected papers go to a special issue of Transportation Planning and Technology)
+archival: false
+fee: Free
+typical:
+  deadline_months: [4, 5]
+  conference_months: [8]
+links:
+  website: https://bridgingtransport.org/
+notes:
+- Free, fully online transportation research conference, aimed especially at researchers who cannot get a visa or afford travel
+- Covers all of transportation research; the 2026 program had sessions on AI and machine learning for transportation, intelligent transportation systems, traffic prediction and autonomous systems
+- Double-blind peer review of manuscripts of up to 10,000 words, submitted via Microsoft CMT
+- No proceedings, so the work can still be sent to a journal; recently published work can also be presented
+- Runs over two days on Zoom in an Eastern and a Western track, so that every time zone can attend at least half of it
+editions:
+- year: 2026
+  label: BTR 8
+  start: 2026-08-12
+  end: 2026-08-13
+  location: Online
+  url: https://bridgingtransport.org/archive-directory/archive-of-btr-8-august-2026/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-05-07
+    label: Papers (extended from 2026-03-31)
+- year: 2027
+  label: BTR 9
+  start: 2027-08-05
+  end: 2027-08-06
+  location: Online
+  url: https://bridgingtransport.org/
+  status: confirmed
+sources:
+- https://bridgingtransport.org/
+- https://bridgingtransport.org/paper-submission/
+- https://bridgingtransport.org/archive-directory/archive-of-btr-8-august-2026/
+- https://bridgingtransport.org/btr-program/
+- https://bridgingtransport.org/organizing-committee/
+last_verified: 2027-01-01
+unverified:
+- The BTR 9 submission deadline is not announced; the submission page already names BTR 9 but still shows the 2026 deadline (2026-05-07), which is listed here under the 2026 edition

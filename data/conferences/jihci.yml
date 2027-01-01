@@ -1,0 +1,74 @@
+id: jihci
+name: JIHCI
+full_name: Ibero-American Conference on Human-Computer Interaction (Jornadas Iberoamericanas de Interacción Humano-Computadora, HCI-COLLAB)
+type: conference
+tier: minor
+areas: [general, software, ai]
+region: latin-america
+language: mixed
+frequency: annual
+organizer: HCI-COLLAB Ibero-American network with a host university (University of Talca in 2026)
+organizer_country: [international]
+proceedings: Springer CCIS (selected long papers); other papers in the ISBN proceedings of the host university
+archival: true
+fee: 120 USD early, 150 USD regular (2026, foreign author presenting in person)
+typical:
+  deadline_months: [3, 6]
+  conference_months: [5, 11]
+links:
+  website: https://jihci2026.utalca.cl/
+notes:
+- Main event of the Ibero-American network HCI-COLLAB, held every year since 2015; also written JIHC (11JIHC'25, 12JIHC'26)
+- Topics include accessibility, UX evaluation, AI-based and adaptive interfaces, games, VR/AR and HCI in education
+- Main track takes long papers in English (10 to 15 pages); workshops also take short papers (8 to 10 pages)
+- Workshop papers could be in Spanish, Portuguese or English in 2025, but only in English in 2026
+- Double-blind review with at least three reviewers
+- Selected long papers go to Springer CCIS, the others to proceedings with ISBN edited by the host university
+- Online presentation is possible in a virtual track
+- 2026 edition held together with the Jornadas Chilenas de la Computación
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 11JIHC'25
+  start: 2025-05-07
+  end: 2025-05-09
+  location: Zacatecas, Mexico (hybrid)
+  url: https://11jihc.uaz.edu.mx/
+  deadlines:
+  - kind: submission
+    date: 2025-03-15
+    label: Papers (extended from 2025-02-28)
+  - kind: notification
+    date: 2025-04-07
+  - kind: camera_ready
+    date: 2025-04-28
+    label: Camera ready (extended from 2025-04-25)
+- year: 2026
+  label: 12JIHC'26
+  start: 2026-11-10
+  end: 2026-11-12
+  location: Talca, Chile (hybrid)
+  url: https://jihci2026.utalca.cl/
+  deadlines:
+  - kind: abstract
+    date: 2026-03-30
+  - kind: submission
+    date: 2026-06-07
+    label: Full papers (extended from 2026-04-26)
+  - kind: notification
+    date: 2026-07-06
+    label: Notification (moved from 2026-06-01)
+  - kind: camera_ready
+    date: 2026-08-31
+    label: Camera ready (extended from 2026-06-22, then 2026-07-26)
+sources:
+- https://jihci2026.utalca.cl/
+- https://jihci2026.utalca.cl/comites.html
+- https://11jihc.uaz.edu.mx/
+- https://11jihc.uaz.edu.mx/cfp/
+- https://hci-collab.uxartetic.com/home
+- https://portal.core.edu.au/conf-ranks/?search=JIHC&by=all&source=ICORE2026
+unverified:
+- 2027 edition not announced on the pages checked
+- Deadline time zones not stated
+last_verified: 2027-01-01

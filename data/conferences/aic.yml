@@ -1,0 +1,51 @@
+id: aic
+name: AIC
+full_name: International Workshop on Artificial Intelligence and Cognition
+type: workshop
+tier: minor
+areas: [ai]
+region: europe
+language: english
+frequency: irregular
+organizer: AIC workshop series (founded by Antonio Lieto, University of Salerno); 2025 chairs from Örebro University and University of Salerno
+organizer_country: [europe]
+proceedings: CEUR-WS
+archival: true
+typical:
+  deadline_months: [6, 7]
+  conference_months: [6, 9, 10]
+links:
+  website: https://www.aicworkshopseries.org/
+  dblp: https://dblp.org/db/conf/aic/
+notes:
+- Workshop series on cognitively inspired AI, cognitive architectures, commonsense reasoning and cognitive robotics, started in Turin in 2013
+- Yearly until 2019, then 2022 (Örebro), 2023 (Bremen) and 2025 (Bologna, 10th edition)
+- Sometimes a stand-alone event, sometimes a workshop of a larger conference (ECAI in 2025)
+- Full papers (8 to 14 pages), short papers (4 to 7 pages) and extended abstracts of recent journal papers, CEUR format
+- "The 2022 edition accepted 21 of 37 papers (8 regular, 13 short) for CEUR-WS Vol-3400"
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-10-25
+  end: 2025-10-26
+  location: Bologna, Italy (workshop of ECAI 2025)
+  url: https://codesign-lab.org/aic25/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2025-06-13
+    tz: AoE
+  - kind: submission
+    date: 2025-07-25
+    tz: AoE
+    label: Papers (extended from 2025-06-26)
+sources:
+- https://www.aicworkshopseries.org/
+- https://codesign-lab.org/aic25/
+- https://codesign-lab.org/aic25/aic25-programme.pdf
+- https://ceur-ws.org/Vol-3400/
+- https://portal.core.edu.au/conf-ranks/?search=AIC&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The CEUR-WS volumes of the 2023 and 2025 editions are announced as "to appear" and were not found in the CEUR-WS index
+- No edition after 2025 announced on the series website

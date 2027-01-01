@@ -1,0 +1,64 @@
+id: etc-transport
+name: ETC (Transport)
+full_name: European Transport Conference
+type: conference
+tier: minor
+areas: [general]
+region: europe
+language: english
+frequency: annual
+organizer: Association for European Transport (AET)
+organizer_country: [europe]
+proceedings: AET website (ETC online conference proceedings)
+archival: false
+typical:
+  deadline_months: [2]
+  conference_months: [9]
+links:
+  website: https://aetransport.org/etc
+notes:
+- Annual conference of the Association for European Transport, running since 1973; mixes researchers, consultants and public authorities
+- Covers transport modelling and simulation, data and AI in transport planning, traffic management, rail, aviation, freight and policy
+- Selection is by abstract, reviewed by thirteen programme committees; the optional full paper can be uploaded from May to October 31 (2027)
+- Full papers go into the online proceedings on the AET website; only authors who ask for it are considered for journal peer review
+- Selected papers are invited to special issues of the Journal of Urban Mobility and European Transport Research Review (2027)
+- ETC 2026 had 315 presentations and 586 delegates from 36 countries
+- "Recent hosts: Milan (2023), Antwerp (2024, 2025) and Porto (2026, 2027)"
+- Not listed in CORE ICORE2026 or the CCF 2026 list
+editions:
+- year: 2026
+  start: 2026-09-09
+  end: 2026-09-11
+  location: Porto, Portugal
+  url: https://aetransport.org/past-etc-papers/etc-conference-papers-2026
+- year: 2027
+  label: 55th
+  start: 2027-09-08
+  end: 2027-09-10
+  location: Porto, Portugal
+  url: https://aetransport.org/etc
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2027-02-07
+    tz: UTC
+  - kind: notification
+    date: 2027-05-15
+    label: Abstract acceptance (by this date)
+  - kind: other
+    date: 2027-10-31
+    label: Full papers for the proceedings and peer review
+sources:
+- https://aetransport.org/etc
+- https://aetransport.org/programme
+- https://aetransport.org/about-etc
+- https://aetransport.org/publication-opportunities
+- https://aetransport.org/aet-news/etc-2026-technical-visit-to-the-cgi
+- https://aetransport.org/reviews-of-past-conferences
+- https://aetransport.org/past-etc-papers/etc-conference-papers-2025
+- https://portal.core.edu.au/conf-ranks/?search=European+Transport&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The key dates table on the 2027 call page still says Antwerp; the conference page and the AET home page give Porto
+- The abstract deadline is given as midnight UTC on 2027-02-07
+- The ETC 2026 submission dates are no longer on the website

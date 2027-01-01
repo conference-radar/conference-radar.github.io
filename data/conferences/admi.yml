@@ -1,0 +1,66 @@
+id: admi
+name: ADMI
+full_name: ADMI Symposium on Computing at Minority Institutions
+type: conference
+tier: minor
+areas: [general]
+region: north-america
+language: english
+frequency: annual
+organizer: Association of Computer Science Departments at Minority Institutions (ADMI)
+organizer_country: [usa]
+proceedings: ADMI website
+archival: false
+fee: 250 USD (2027, student); 275 to 300 USD (2027, early)
+typical:
+  deadline_months: [1, 2]
+  conference_months: [3]
+links:
+  website: https://admiusa.org/
+notes:
+- Symposium of computer science departments at US minority-serving institutions, for faculty, graduate and undergraduate students
+- Takes faculty papers, student papers in any area of computing, and one-page poster abstracts from undergraduates
+- Also runs a codeathon and a cybersecurity capture-the-flag contest
+- Papers use the ACM format, but the proceedings are posted on the ADMI website, not in the ACM Digital Library
+- "Theme of 2027: Demystifying Artificial Intelligence"
+- Limited support for registration and lodging, with priority for student presenters
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-03-26
+  end: 2026-03-29
+  location: Orangeburg, SC, USA
+  url: https://admiusa.org/admi2026/index.php
+  deadlines:
+  - kind: submission
+    date: 2026-02-06
+    label: Papers and poster abstracts
+  - kind: notification
+    date: 2026-02-20
+  - kind: camera_ready
+    date: 2026-03-02
+- year: 2027
+  start: 2027-03-18
+  end: 2027-03-21
+  location: Memphis, TN, USA (Hilton Memphis)
+  url: https://admiusa.org/admi2027/index.php
+  deadlines:
+  - kind: submission
+    date: 2027-01-26
+    label: Papers and poster abstracts
+  - kind: notification
+    date: 2027-02-13
+  - kind: camera_ready
+    date: 2027-02-22
+sources:
+- https://admiusa.org/
+- https://admiusa.org/admi2027/index.php
+- https://admiusa.org/admi2027/ADMICall2027.pdf
+- https://admiusa.org/admi2027/register.php
+- https://admiusa.org/admi2027/hotel.php
+- https://admiusa.org/admi2026/ADMICall2026.pdf
+- https://admiusa.org/admi2024/proceedings.php
+- https://portal.core.edu.au/conf-ranks/?search=ADMI&by=all&source=ICORE2026
+unverified:
+- Full papers after the 2023 symposium (the proceedings links on the 2026 and 2027 sites lead to the 2025 program)
+last_verified: 2027-01-01

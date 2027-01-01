@@ -1,0 +1,65 @@
+id: aws-css
+name: AWS (CSS)
+full_name: AI Security Workshop
+name_local: AIセキュリティワークショップ
+type: workshop
+tier: domestic
+areas: [security, ai]
+region: japan
+language: japanese
+frequency: annual
+organizer: Volunteers of IPSJ CSEC and of the JSAI Special Interest Group on Safety and Security (SIG-SEC)
+organizer_country: [japan]
+proceedings: IPSJ Digital Library (as part of the CSS symposium papers); not peer-reviewed
+archival: false
+fee: Same as CSS, 15,400 JPY student member, 18,700 JPY student non-member, 39,600 JPY general (2026, early rate until 2026-09-11)
+typical:
+  deadline_months: [8]
+  conference_months: [10]
+links:
+  website: https://www.iwsec.org/aws/2026/
+notes:
+- Held every year since 2023 as a track of CSS (Computer Security Symposium), with its own program committee
+- Registration and paper submission are shared with CSS; choose the AWS track when submitting
+- Topics are security for AI, AI for security, fake media, and AI and legal regulation
+- Papers in the AWS track are eligible for the CSS paper awards
+- The 2026 program also had an invited talk session and a panel on AI security education
+- Not related to Amazon Web Services
+editions:
+- year: 2025
+  start: 2025-10-27
+  end: 2025-10-31
+  location: Okayama, Japan (with CSS 2025)
+  url: https://www.iwsec.org/aws/2025/
+  status: confirmed
+- year: 2026
+  start: 2026-10-19
+  end: 2026-10-23
+  location: Hamamatsu, Japan (with CSS 2026)
+  url: https://www.iwsec.org/aws/2026/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-08-03
+    time: "23:59"
+    tz: JST
+    label: Presentation application with abstract (via CSS)
+  - kind: submission
+    date: 2026-08-21
+    time: "17:00"
+    tz: JST
+    label: Final manuscript (camera-ready, no review)
+sources:
+- https://www.iwsec.org/aws/2026/
+- https://www.iwsec.org/aws/2025/
+- https://www.iwsec.org/aws/2024/
+- https://www.iwsec.org/aws/2023/
+- https://www.iwsec.org/css/2026/
+- https://www.iwsec.org/css/2026/cfp.html
+- https://www.iwsec.org/css/2026/fee.html
+- https://www.iwsec.org/css/2025/
+- https://www.ipsj.or.jp/e-library/digital_library.html
+last_verified: 2027-01-01
+unverified:
+- Dates are those of the whole CSS week; the AWS sessions take up only part of it
+- CSS 2027 and AWS 2027 not announced when checked

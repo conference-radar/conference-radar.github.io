@@ -1,0 +1,62 @@
+id: cosyne
+name: COSYNE
+full_name: Computational and Systems Neuroscience
+type: conference
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: COSYNE, Inc. (nonprofit)
+organizer_country: [usa]
+proceedings: None (300-word summaries published online, no full papers)
+archival: false
+fee: "Main meeting 295 USD student or postdoc, 415 USD academic; with workshops 575 and 815 USD (2027, early rate)"
+typical:
+  conference_months: [2, 3]
+links:
+  website: https://www.cosyne.org/
+notes:
+  - Annual meeting of computational and systems neuroscience since 2004, with over 1,000 participants
+  - Single-track main meeting of four days, then two days of parallel workshops
+  - Submissions are two-page PDF abstracts with double-blind review; talks and posters are selected from them
+  - Summaries are citable but do not count as full proceedings, so the work can still be published elsewhere
+  - Pure machine learning studies without ties to the brain are usually not accepted
+  - Alternates between Lisbon (2022, 2024, 2026) and Montreal (2023, 2025, 2027)
+  - Travel grants for presenters and new attendees
+  - Not listed in ICORE2026
+editions:
+  - year: 2026
+    start: 2026-03-12
+    end: 2026-03-16
+    location: Lisbon and Cascais, Portugal
+    url: https://www.cosyne.org/past-conferences
+  - year: 2027
+    start: 2027-03-11
+    end: 2027-03-16
+    location: Montreal, Canada
+    url: https://www.cosyne.org/
+    status: confirmed
+    deadlines:
+      - kind: other
+        date: 2027-01-31
+        time: "23:59"
+        tz: AoE
+        label: Presenter registration
+      - kind: other
+        date: 2027-02-02
+        time: "23:59"
+        tz: EST
+        label: Early bird registration
+sources:
+  - https://www.cosyne.org/
+  - https://www.cosyne.org/abstracts-submission
+  - https://www.cosyne.org/about-cosyne
+  - https://www.cosyne.org/registration
+  - https://www.cosyne.org/workshops-call
+  - https://www.cosyne.org/travel-grants
+  - https://www.cosyne.org/past-conferences
+  - https://portal.core.edu.au/conf-ranks/?search=Cosyne&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+  - Abstract deadline for 2027; the site only says that submission is closed, with notification in December 2026

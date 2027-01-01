@@ -1,0 +1,52 @@
+id: amicsa
+name: AMICSA
+full_name: International Workshop on Analogue and Mixed-Signal Integrated Circuits for Space Applications
+type: workshop
+tier: minor
+areas: [systems, general]
+region: europe
+language: english
+frequency: irregular
+organizer: European Space Agency (ESA) with a local host, Universidade Nova de Lisboa in 2025
+organizer_country: [europe]
+proceedings: ESA Indico (papers and slides on the contribution pages)
+archival: false
+fee: 650 EUR early, 850 EUR late, plus VAT (2025)
+typical:
+  deadline_months: [2]
+  conference_months: [6]
+links:
+  website: https://indico.esa.int/event/480/
+notes:
+- ESA workshop on analogue, mixed-signal and custom chips for space and other harsh environments
+- Topics include radiation hardening, radiation test results, IP core reuse, qualification and flight experience
+- Selection is by abstract; a full paper is due shortly before the workshop
+- Held every two years from 2006 to 2018, then in 2021 (online), 2022 (Madrid) and 2025 (Lisbon)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 10th edition
+  start: 2025-06-16
+  end: 2025-06-18
+  location: Lisbon, Portugal (Universidade Nova de Lisboa)
+  url: https://indico.esa.int/event/480/
+  deadlines:
+  - kind: submission
+    date: 2025-02-28
+    label: Abstracts (extended from 2025-02-17)
+  - kind: notification
+    date: 2025-03-24
+  - kind: camera_ready
+    date: 2025-06-02
+    label: Full papers
+sources:
+- https://indico.esa.int/event/480/overview
+- https://indico.esa.int/event/480/page/784-calendar
+- https://indico.esa.int/event/480/page/786-previous-events
+- https://indico.esa.int/event/480/page/807-registration-instructions
+- https://indico.esa.int/event/480/timetable/?view=standard
+- https://portal.core.edu.au/conf-ranks/?search=AMICSA&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Next edition not announced on the 2025 site (checked 2027-01-01)
+- No formal proceedings volume was found

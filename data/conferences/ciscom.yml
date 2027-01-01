@@ -1,0 +1,76 @@
+id: ciscom
+name: CISCom
+full_name: International Conference on Computational Intelligence and Soft Computing
+type: conference
+tier: minor
+areas: [ai, general]
+region: worldwide
+language: english
+frequency: annual
+organizer: CISCom steering committee with Indian and host universities (Lasell University in 2027)
+organizer_country: [india, international]
+proceedings: Springer CCIS
+archival: true
+acceptance_rate: About 25% (2026, 135/538 including desk rejects); 18% (2025, 52/283)
+fee: 300 to 425 USD for authors; 17,000 to 30,000 INR for SAARC authors (2027 site)
+typical:
+  deadline_months: [7, 8]
+  conference_months: [10, 11]
+links:
+  website: https://www.ciscom.org/
+notes:
+- Young series on computational intelligence, soft computing, cyber-physical systems and digital healthcare; 2027 is the third edition
+- Hybrid format with one in-person day and one or two online days
+- Double-blind review with three reviewers; papers of 8 to 14 pages in the CCIS template
+- Proceedings in Springer Communications in Computer and Information Science (CCIS); the site also names an MDPI proceedings journal
+- Held in Melaka, Malaysia (2025) and at the University of Malta (2026)
+- Similarity and AI-generated text limits are checked before review
+- Not listed in ICORE2026 or the CCF list
+editions:
+- year: 2026
+  label: 2nd CISCom
+  start: 2026-10-14
+  end: 2026-10-16
+  location: University of Malta, Msida, Malta (hybrid)
+  url: https://2026oct.ciscom.org/
+  deadlines:
+  - kind: submission
+    date: 2026-08-31
+    label: Papers (extended from 2026-08-15)
+  - kind: notification
+    date: 2026-08-25
+    label: Papers submitted up to August 15
+  - kind: notification
+    date: 2026-09-05
+    label: Papers submitted August 15 to 31
+  - kind: camera_ready
+    date: 2026-09-13
+- year: 2027
+  label: 3rd CISCom
+  start: 2027-10-14
+  end: 2027-10-16
+  location: Lasell University, Newton, MA, USA (hybrid)
+  url: https://www.ciscom.org/
+  deadlines:
+  - kind: other
+    date: 2027-05-05
+    label: Special session proposals
+  - kind: submission
+    date: 2027-07-05
+  - kind: notification
+    date: 2027-08-16
+  - kind: camera_ready
+    date: 2027-09-25
+sources:
+- https://www.ciscom.org/
+- https://www.ciscom.org/call-for-papers/
+- https://www.ciscom.org/publications/
+- https://www.ciscom.org/registration/
+- https://www.ciscom.org/committees/
+- https://2026oct.ciscom.org/
+- https://2026oct.ciscom.org/call-for-papers/
+- https://2025.ciscom.org/
+- https://portal.core.edu.au/conf-ranks/?search=CISCom&by=all&source=ICORE2026
+unverified:
+- The CCIS volumes of the 2026 edition were not checked
+last_verified: 2027-01-01

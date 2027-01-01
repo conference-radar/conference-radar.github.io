@@ -1,0 +1,75 @@
+id: c3ai
+name: C3AI
+full_name: International Conference on Computing, Communication, Cybersecurity and AI
+type: conference
+tier: minor
+areas: [security, ai, communications, general]
+region: europe
+language: english
+frequency: annual
+organizer: Organizing team led by Aston University with Cardiff Metropolitan University
+organizer_country: [europe]
+proceedings: Springer LNNS
+archival: true
+indexing: [Scopus, DBLP]
+typical:
+  deadline_months: [5]
+  conference_months: [7]
+links:
+  website: https://www.thec3ai.com/
+notes:
+- Small UK conference held every July in a different city (London 2024, Birmingham 2025, Edinburgh 2026, Cardiff 2027)
+- Four tracks (computing, communication, cyber security, AI)
+- "The author pages for 2026 and 2027 say paper submission is by invitation only before the deadline: contact the organizers by email first"
+- Papers up to 12 pages in Springer LNNS format, submitted via Microsoft CMT
+- The 2024 and 2025 proceedings appeared in Springer Lecture Notes in Networks and Systems; the 2025 volume came out in 2026
+- The site states Scopus and DBLP indexing
+- Very short schedule, with acceptance notices about four weeks before the conference
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-07-09
+  end: 2026-07-10
+  location: Edinburgh, UK
+  url: https://sites.google.com/view/thec3ai-2026/home
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-05-30
+    label: Full papers (by invitation)
+  - kind: notification
+    date: 2026-06-10
+  - kind: camera_ready
+    date: 2026-06-25
+- year: 2027
+  start: 2027-07-08
+  end: 2027-07-09
+  location: Cardiff, UK
+  url: https://sites.google.com/view/thec3ai-2027/home
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-05-30
+    label: Full papers (by invitation)
+  - kind: notification
+    date: 2027-06-10
+  - kind: other
+    date: 2027-06-15
+    label: Early registration ends
+  - kind: camera_ready
+    date: 2027-06-25
+sources:
+- https://www.thec3ai.com/
+- https://sites.google.com/view/thec3ai-2027/home
+- https://sites.google.com/view/thec3ai-2027/authors
+- https://sites.google.com/view/thec3ai-2027/organising-team
+- https://sites.google.com/view/thec3ai-2026/home
+- https://sites.google.com/view/thec3ai-2026/authors
+- https://sites.google.com/view/the-c3ai-2025
+- https://api.crossref.org/works/10.1007/978-3-032-16791-0
+- https://api.crossref.org/works/10.1007/978-3-031-74443-3
+- https://portal.core.edu.au/conf-ranks/?search=C3AI&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Publication of the 2026 proceedings volume was not confirmed
+- Deadline time zone not stated

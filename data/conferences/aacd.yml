@@ -1,0 +1,49 @@
+id: aacd
+name: AACD
+full_name: ACM Workshop on Adaptive and Autonomous Cyber Defense
+type: workshop
+tier: minor
+areas: [security]
+region: worldwide
+language: english
+paused: "Not in the ACM CCS 2025 or CCS 2026 workshop lists; no later edition found (checked 2027-01-01)"
+organizer: Workshop chairs and steering committee (chaired from George Mason University); co-located with ACM CCS
+organizer_country: [usa]
+proceedings: ACM DL
+archival: true
+typical:
+  deadline_months: [6, 7]
+  conference_months: [10, 11]
+links:
+  website: https://aacd24.github.io/
+notes:
+- Workshop on moving target defense, system randomization and diversity, and adaptive and autonomous defenses
+- Co-located with ACM CCS; the 11th edition was held with CCS 2024
+- Papers up to 10 pages (short papers 4, SoK papers 15) in ACM double-column format, excluding appendices
+- Submissions did not have to be anonymized in 2024
+- Small workshop, with 4 papers and 4 keynote talks in the 2024 program
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 11th edition, with ACM CCS 2024
+  start: 2024-10-14
+  end: 2024-10-14
+  location: Salt Lake City, Utah, USA
+  url: https://aacd24.github.io/
+  deadlines:
+  - kind: submission
+    date: 2024-07-07
+    label: Papers (extended from 2024-06-20)
+  - kind: notification
+    date: 2024-08-24
+    label: Postponed from 2024-08-08
+  - kind: camera_ready
+    date: 2024-09-05
+sources:
+- https://aacd24.github.io/
+- https://www.sigsac.org/ccs/CCS2025/events/
+- https://www.sigsac.org/ccs/CCS2026/workshops/workshops.html
+- https://portal.core.edu.au/conf-ranks/?search=AACD&by=all&source=ICORE2026
+unverified:
+- Whether it continues the ACM Workshop on Moving Target Defense (MTD, last listed with CCS 2023) is not stated on the AACD page
+last_verified: 2027-01-01

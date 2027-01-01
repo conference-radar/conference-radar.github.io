@@ -1,0 +1,75 @@
+id: caai-cisc
+name: CISC (CAAI)
+full_name: Chinese Intelligent Systems Conference
+name_local: 中国智能系统会议
+type: conference
+tier: minor
+areas: [ai, general]
+region: china
+language: mixed
+frequency: annual
+organizer: CAAI (Chinese Association for Artificial Intelligence), Technical Committee on Intelligent Aerospace Systems
+organizer_country: [china]
+proceedings: Springer LNEE
+archival: true
+indexing: [EI]
+typical:
+  deadline_months: [4, 5]
+  conference_months: [10]
+links:
+  website: https://sias.buaa.edu.cn/
+notes:
+- Chinese conference on theory, technology and applications of intelligent systems, sponsored by CAAI and hosted by a different university each year
+- Papers must be in English and appear in Springer Lecture Notes in Electrical Engineering, indexed in EI
+- Two days with invited plenary talks, topical forums and parallel paper sessions; 205 papers in 2026 and 168 in 2025
+- Recent editions were in Guilin (2024, 20th), Beijing (2025, 21st) and Suzhou (2026, 22nd, hosted by Soochow University)
+- Not the Taiwanese CISC (Cryptology and Information Security Conference) or the Korean CISC-S and CISC-W
+- Not listed in ICORE2026 or the CCF list
+editions:
+- year: 2025
+  label: 21st CISC
+  start: 2025-10-25
+  end: 2025-10-26
+  location: Beijing, China (Jiuhua Resort)
+  url: https://sias.buaa.edu.cn/info/1007/1592.htm
+  deadlines:
+  - kind: submission
+    date: 2025-05-30
+    time: "23:59"
+    tz: UTC+8
+    label: Papers (extended from 2025-04-30)
+  - kind: notification
+    date: 2025-06-20
+  - kind: camera_ready
+    date: 2025-07-10
+- year: 2026
+  label: 22nd CISC
+  start: 2026-10-24
+  end: 2026-10-25
+  location: Suzhou, China (Kempinski Hotel Suzhou)
+  url: https://sias.buaa.edu.cn/info/1007/1652.htm
+  deadlines:
+  - kind: submission
+    date: 2026-05-31
+    time: "23:59"
+    tz: UTC+8
+    label: Papers (extended from 2026-04-30)
+  - kind: notification
+    date: 2026-06-20
+  - kind: camera_ready
+    date: 2026-07-10
+sources:
+- https://sias.buaa.edu.cn/info/1007/1652.htm
+- https://sias.buaa.edu.cn/info/1007/1662.htm
+- https://sias.buaa.edu.cn/info/1007/1682.htm
+- https://sias.buaa.edu.cn/info/1006/1692.htm
+- https://sias.buaa.edu.cn/info/1007/1592.htm
+- https://sias.buaa.edu.cn/info/1007/1602.htm
+- https://sias.buaa.edu.cn/info/1006/1643.htm
+- https://event.caai.cn/385
+- https://www.caai.cn/site/content/5054.html
+- https://www.caai.cn/site/content/4214.html
+- https://portal.core.edu.au/conf-ranks/?search=Chinese+Intelligent+Systems&by=all&source=ICORE2026
+unverified:
+- No page for the 2027 edition yet (checked 2027-01-01)
+last_verified: 2027-01-01

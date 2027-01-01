@@ -1,0 +1,67 @@
+id: cenet
+name: CENet
+full_name: International Conference on Computer Engineering and Networks
+type: conference
+tier: minor
+areas: [networking, communications, ai, general]
+region: china
+language: english
+frequency: annual
+organizer: CENet organizing committee, with a local host university (Hengyang Normal University in 2026)
+organizer_country: [china]
+proceedings: Springer LNEE
+archival: true
+indexing: [EI]
+fee: 3,800 RMB or 560 USD (2026, one paper)
+typical:
+  deadline_months: [7]
+  conference_months: [10, 11]
+links:
+  website: https://www.tocenet.org/
+notes:
+- Held every year in China since 2011 (as ICM in 2011 and 2012, as CENet since 2013)
+- Topics include Internet of Things and smart systems, AI applications, communication systems, and medical engineering and information systems
+- Papers of 10 to 13 pages in the Springer template, double-blind review with at least two reviewers
+- The proceedings of the 13th to 15th editions are in Springer Lecture Notes in Electrical Engineering
+- Selected papers may be invited to submit an extended version to a journal
+- The host city changes every year (Wuxi 2023, Kashi 2024, Hefei 2025, Hengyang 2026)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 15th edition
+  start: 2025-10-17
+  end: 2025-10-19
+  location: Hefei, China
+  url: https://www.tocenet.org/?page_id=13896
+- year: 2026
+  label: 16th edition
+  start: 2026-10-16
+  end: 2026-10-18
+  location: Hengyang, China (parallel session in Jinan)
+  url: https://www.tocenet.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-07-31
+    label: Full papers (extended from 2026-07-20)
+  - kind: notification
+    date: 2026-08-15
+  - kind: other
+    date: 2026-08-31
+    label: Author registration
+  - kind: camera_ready
+    date: 2026-09-18
+sources:
+- https://www.tocenet.org/
+- https://www.tocenet.org/?page_id=13325
+- https://www.tocenet.org/?page_id=13360
+- https://www.tocenet.org/?page_id=13896
+- https://www.tocenet.org/?page_id=10029
+- https://api.crossref.org/works/10.1007/978-981-95-3324-4
+- https://api.crossref.org/works/10.1007/978-981-96-4963-1
+- https://api.crossref.org/works/10.1007/978-981-99-9239-3
+- https://portal.core.edu.au/conf-ranks/?search=CENet&by=all&source=ICORE2026
+unverified:
+- The 2026 site uses the Springer template but does not name the proceedings series; LNEE is taken from the 13th to 15th editions
+- Next edition (2027) not announced as of 2027-01-01
+last_verified: 2027-01-01

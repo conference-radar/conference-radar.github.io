@@ -1,0 +1,74 @@
+id: camtraps
+name: CamTraps
+full_name: International Workshop on Camera Traps, AI, and Ecology
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: University of Bristol and University of Jena (workshop series organizers), with a local host each year
+organizer_country: [europe]
+proceedings: IET special issue for accepted papers (2027 edition); CEUR-WS in 2024
+archival: false
+acceptance_rate: 83% (2024, 10/12)
+typical:
+  deadline_months: [7, 12]
+  conference_months: [1, 9]
+links:
+  website: https://camtrapai.github.io/
+notes:
+- Standalone hybrid workshop on AI for wildlife camera trap images and video (detection, species recognition, re-identification, tracking, behaviour)
+- "Editions: online 2022, Bristol 2023, Jena 2023, Hagenberg 2024, Seattle 2025, Fribourg 2027 (6th)"
+- Brings together ecologists who collect camera trap data and computer vision researchers
+- "Two tracks for 2027: double-blind 4-page papers, and 1-page abstracts for shorter talks"
+- Authors of accepted 2027 papers are invited to submit a final version to an IET special issue
+- The 2024 papers were published as CEUR-WS volume 3786 (5 regular and 5 short papers)
+- On-site places were limited to 30 people in 2025
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-09-09
+  end: 2025-09-10
+  location: Seattle, USA (hybrid, hosted by Ai2)
+  url: https://camtrapai.github.io/workshop-2025.html
+  deadlines:
+  - kind: submission
+    date: 2025-07-02
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2025-08-14
+  - kind: camera_ready
+    date: 2025-08-28
+    time: "23:59"
+    tz: AoE
+- year: 2027
+  start: 2027-01-21
+  end: 2027-01-22
+  location: Fribourg, Switzerland (hybrid, University of Fribourg)
+  url: https://camtrapai.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-12-04
+    tz: AoE
+    label: Papers, 4 pages (extended from 2026-11-27)
+  - kind: submission
+    date: 2026-12-18
+    tz: AoE
+    label: Abstract only track, 1 page
+  - kind: notification
+    date: 2027-01-06
+    label: Notification (extended from 2026-12-30)
+  - kind: camera_ready
+    date: 2027-01-15
+sources:
+- https://camtrapai.github.io/
+- https://camtrapai.github.io/workshop-2025.html
+- https://camtrapai.github.io/workshops-overview.html
+- https://camtrap2024.github.io/
+- https://ceur-ws.org/Vol-3786/
+- https://portal.core.edu.au/conf-ranks/?search=Camera+Traps&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Where the 2025 papers were published is not stated on the workshop site

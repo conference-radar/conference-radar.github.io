@@ -1,0 +1,66 @@
+id: bws-css
+name: BWS (CSS)
+full_name: Blockchain Security Workshop
+name_local: ブロックチェーンセキュリティワークショップ
+type: workshop
+tier: domestic
+areas: [security, crypto]
+region: japan
+language: japanese
+frequency: annual
+organizer: BWS committee set up within IPSJ CSEC (Special Interest Group on Computer Security)
+organizer_country: [japan]
+proceedings: IPSJ Digital Library (as part of the CSS proceedings); not peer-reviewed
+archival: false
+fee: Same as CSS, 15,400 JPY student member, 18,700 JPY student non-member, 39,600 JPY general (2026, early rate until 2026-09-11)
+typical:
+  deadline_months: [8]
+  conference_months: [10]
+links:
+  website: https://www.iwsec.org/bws/index.html
+notes:
+- Held every year since 2021 with CSS (Computer Security Symposium), with its own program committee; 2026 was the 6th edition
+- Registration and paper submission are shared with CSS; choose the BWS track when submitting
+- Topics include smart contract vulnerabilities, wallets, DeFi, zero-knowledge proofs, consensus, verifiable credentials and attacks on blockchains
+- Papers are eligible for the CSS paper awards and for the BWS Innovation Research Award
+- The 2026 program also had an invited talk session on smart contract threats and a panel on post-quantum migration of blockchains
+- Hybrid, but speakers must present on-site
+editions:
+- year: 2025
+  label: 5th BWS
+  start: 2025-10-27
+  end: 2025-10-31
+  location: Okayama, Japan (with CSS 2025)
+  url: https://www.iwsec.org/bws/2025/
+  status: confirmed
+- year: 2026
+  label: 6th BWS
+  start: 2026-10-19
+  end: 2026-10-23
+  location: Hamamatsu, Japan (with CSS 2026)
+  url: https://www.iwsec.org/bws/2026/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-08-03
+    time: "23:59"
+    tz: JST
+    label: Presentation application with abstract (via CSS)
+  - kind: submission
+    date: 2026-08-21
+    time: "17:00"
+    tz: JST
+    label: Final manuscript (camera-ready, no review)
+sources:
+- https://www.iwsec.org/bws/index.html
+- https://www.iwsec.org/bws/2026/
+- https://www.iwsec.org/bws/2025/
+- https://www.iwsec.org/bws/2021/
+- https://www.iwsec.org/css/2026/
+- https://www.iwsec.org/css/2026/cfp.html
+- https://www.iwsec.org/css/2026/fee.html
+- https://cir.nii.ac.jp/crid/1050589221515430016
+last_verified: 2027-01-01
+unverified:
+- Dates are those of the whole CSS week; the 2026 BWS sessions were on October 21 and 22
+- CSS 2027 and BWS 2027 not announced when checked

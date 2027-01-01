@@ -1,0 +1,64 @@
+id: acic
+name: ACIC
+full_name: American Causal Inference Conference
+type: conference
+tier: minor
+areas: [ai, data]
+region: north-america
+language: english
+frequency: annual
+organizer: Society for Causal Inference (SCI)
+organizer_country: [usa]
+proceedings: None (abstract book)
+archival: false
+fee: 725 USD early and 800 USD regular for non-members, 250 to 500 USD for members (2027)
+typical:
+  deadline_months: [10]
+  conference_months: [2, 5]
+links:
+  website: https://sci-info.org/2027-meeting/
+notes:
+- Annual meeting of the Society for Causal Inference on theory, methods and applications of causal inference
+- Topics include causal discovery, causal fairness, policy learning, networks and interference, and machine learning for causal inference
+- Talks and posters are selected from a title and a short abstract; the society publishes an abstract book but no papers
+- Held in May until 2026 (Seattle 2024, Detroit 2025, Salt Lake City 2026); moves to February from 2027
+- Short courses on the first day, a recruitment fair and mentoring roundtables; all presentations are in person
+- The society lists Seattle for 2028 (February 8 to 11) and Boston for 2029 (February 19 to 22)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-05-11
+  end: 2026-05-14
+  location: Salt Lake City, Utah, USA
+  url: https://sci-info.org/past-related-events/
+- year: 2027
+  start: 2027-02-08
+  end: 2027-02-11
+  location: Pittsburgh, Pennsylvania, USA
+  url: https://sci-info.org/2027-meeting/
+  deadlines:
+  - kind: submission
+    date: 2026-10-09
+    label: Abstracts, invited sessions and short courses
+  - kind: submission
+    date: 2026-12-02
+    time: "23:59"
+    tz: PST
+    label: Latebreaker poster abstracts
+  - kind: other
+    date: 2027-01-11
+    label: Early registration
+- year: 2028
+  start: 2028-02-08
+  end: 2028-02-11
+  location: Seattle, Washington, USA
+  url: https://sci-info.org/2027-meeting/
+sources:
+- https://sci-info.org/2027-meeting/
+- https://sci-info.org/annual-meeting/submissions/
+- https://sci-info.org/annual-meeting/meeting-registration/
+- https://sci-info.org/past-related-events/
+- https://portal.core.edu.au/conf-ranks/?search=causal+inference&by=all&source=ICORE2026
+unverified:
+- Notification dates for 2027 and the 2026 submission dates are not on the pages checked
+last_verified: 2027-01-01

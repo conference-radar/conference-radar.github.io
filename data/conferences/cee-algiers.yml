@@ -1,0 +1,43 @@
+id: cee-algiers
+name: CEE (Algiers)
+full_name: International Conference on Electrical Engineering
+type: conference
+tier: minor
+areas: [general, communications, networking, security, ai]
+region: africa
+language: english
+organizer: Ecole Militaire Polytechnique (EMP), Algiers
+organizer_country: [other]
+proceedings: CEE proceedings (publisher not named in the call)
+typical:
+  deadline_months: [1]
+  conference_months: [4]
+links:
+  website: http://www.emp.mdn.dz/events/cee/cee2027/index.html
+notes:
+- Electrical engineering conference of the Ecole Militaire Polytechnique in Bordj El-Bahri, Algiers; 5th edition in 2027
+- Ten tracks, including communication networks and signal processing, cybersecurity and post-quantum cryptography, AI, embedded systems and IoT, RF, antennas and radar, and power systems
+- Full papers of 4 to 6 pages in English, at least two independent reviewers
+- Accepted and presented papers appear in the conference proceedings; extended versions of selected papers are recommended to partner journals
+- The same school also runs CSA (Algiers), a computer science conference
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: 5th edition
+  start: 2027-04-27
+  end: 2027-04-28
+  location: Ecole Militaire Polytechnique, Algiers, Algeria
+  url: http://www.emp.mdn.dz/events/cee/cee2027/index.html
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-20
+    label: Full papers (abstract registration due the same day)
+sources:
+- https://easychair.org/cfp/CEE-2027
+- https://portal.core.edu.au/conf-ranks/?search=CEE&by=all&source=ICORE2026
+unverified:
+- The official site on emp.mdn.dz did not answer on 2027-01-01; all details come from the organizers' EasyChair call
+- Publisher and indexing of the proceedings are not stated
+- Dates of the earlier editions and how often the conference is held were not found
+last_verified: 2027-01-01

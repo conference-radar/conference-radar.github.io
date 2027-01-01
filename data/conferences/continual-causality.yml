@@ -1,0 +1,70 @@
+id: continual-causality
+name: Continual Causality
+full_name: Continual Causality Bridge (AAAI Bridge Program)
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Organizers from TU Darmstadt, hessian.AI, DFKI, University of Bremen, RWTH Aachen, DeepMind, Mila and IIT Hyderabad; part of the AAAI Bridge Program
+organizer_country: [europe, india]
+proceedings: None for 2027 (accepted papers on the bridge website); PMLR for the 2023 and 2024 editions
+archival: false
+typical:
+  deadline_months: [12]
+  conference_months: [2]
+links:
+  website: https://www.continualcausality.com/
+notes:
+  - Bridge program event at the AAAI conference that joins the continual learning and causality communities
+  - Held with AAAI 2023, 2024 and 2025, not in the AAAI 2026 bridge list, and back with AAAI 2027 as the 4th edition
+  - Both 2027 tracks are non-archival, so the work can be submitted elsewhere later
+  - Novel work is a vision paper of 2 pages or a short paper of 4 pages in AAAI format, with double-blind review on OpenReview
+  - Recent papers already accepted at a top venue after AAAI 2026 can also be presented
+  - The program has a tutorial, invited vision talks, posters, a panel and breakout sessions
+  - Papers of the 2023 and 2024 editions are in PMLR volumes 208 and 268
+  - Not listed in ICORE2026
+editions:
+  - year: 2025
+    label: 3rd edition, with AAAI 2025
+    start: 2025-02-25
+    end: 2025-02-25
+    location: Philadelphia, USA (with AAAI 2025)
+    url: https://www.continualcausality.com/25/overview
+  - year: 2027
+    label: 4th edition, with AAAI 2027
+    start: 2027-02-17
+    end: 2027-02-17
+    location: Montreal, Canada (with AAAI 2027)
+    url: https://www.continualcausality.com/
+    status: confirmed
+    deadlines:
+      - kind: submission
+        date: 2026-12-07
+        tz: AoE
+        label: Novel work, 2 or 4 pages (extended from 2026-12-01)
+      - kind: notification
+        date: 2026-12-13
+        label: Novel work
+      - kind: submission
+        date: 2027-01-08
+        tz: AoE
+        label: Previously published work
+      - kind: notification
+        date: 2027-01-15
+        label: Previously published work
+sources:
+  - https://www.continualcausality.com/
+  - https://www.continualcausality.com/cfp/
+  - https://www.continualcausality.com/papers/
+  - https://www.continualcausality.com/Past/
+  - https://www.continualcausality.com/organizers/
+  - https://www.continualcausality.com/25/overview
+  - https://proceedings.mlr.press/v208/
+  - https://proceedings.mlr.press/v268/
+  - https://aaai.org/conference/aaai/aaai-27/bridge-program/
+  - https://aaai.org/conference/aaai/aaai-26/bridge-program/
+  - https://aaai.org/conference/aaai/aaai-25/bridge-program/
+  - https://portal.core.edu.au/conf-ranks/?search=Continual+Causality&by=all&source=ICORE2026
+last_verified: 2027-01-01

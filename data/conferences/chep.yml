@@ -1,0 +1,72 @@
+id: chep
+name: CHEP
+full_name: Conference on Computing in High Energy and Nuclear Physics
+type: conference
+tier: minor
+areas: [systems, software, data, networking, ai]
+region: worldwide
+language: english
+frequency: irregular
+organizer: High energy and nuclear physics computing community, with a local host (Chulalongkorn University in 2026)
+organizer_country: [international]
+proceedings: EPJ Web of Conferences
+archival: true
+typical:
+  deadline_months: [12, 1]
+  conference_months: [5, 10]
+links:
+  website: https://indico.cern.ch/event/1471803/
+notes:
+- Main conference on computing, networking and software for particle and nuclear physics experiments, held since 1985
+- Takes place about every 18 months and rotates between the Americas, Asia and Europe
+- Usually draws more than 500 participants
+- Tracks cover data management, real-time computing, distributed computing, simulation, software, infrastructure and sustainability, and analysis workflows
+- Talks and posters are selected from abstracts; papers are submitted and peer reviewed after the conference
+- Open access proceedings; up to 8 pages for parallel talks and posters, 12 pages for plenary talks
+- Work from other data-intensive sciences, HPC centers and quantum computing is also welcome
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  start: 2024-10-19
+  end: 2024-10-25
+  location: Krakow, Poland
+  url: https://indico.cern.ch/event/1338689/
+- year: 2026
+  label: 28th edition
+  start: 2026-05-25
+  end: 2026-05-29
+  location: Chulalongkorn University, Bangkok, Thailand
+  url: https://indico.cern.ch/event/1471803/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-01-16
+    time: "23:59"
+    tz: CET
+    label: Abstracts for talks and posters (extended from 2025-12-19)
+  - kind: notification
+    date: 2026-02-27
+    label: Abstract acceptance (sent Feb 23 to 27)
+  - kind: other
+    date: 2026-04-05
+    time: "23:59"
+    tz: UTC+7
+    label: Early registration
+  - kind: other
+    date: 2026-09-25
+    label: Proceedings papers, after the conference (extended from 2026-08-28)
+  - kind: camera_ready
+    date: 2027-01-22
+    label: Revised proceedings papers, tentative (extended from 2026-12-04)
+sources:
+- https://indico.cern.ch/event/1471803/
+- https://indico.cern.ch/event/1471803/page/39488-key-dates
+- https://indico.cern.ch/event/1471803/page/40062-proceedings
+- https://indico.cern.ch/event/1471803/page/39489-conference-organization-and-partners
+- https://indico.cern.ch/event/1338689/
+- https://indico.jlab.org/event/459/
+- https://portal.core.edu.au/conf-ranks/?search=CHEP&by=all&source=ICORE2026
+unverified:
+- Next edition not found on the official pages as of 2027-01-01
+- The 2024 dates (Oct 19 to 25) include a pre-conference training workshop on Oct 19 and 20
+last_verified: 2027-01-01

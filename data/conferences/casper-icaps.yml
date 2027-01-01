@@ -1,0 +1,60 @@
+id: casper-icaps
+name: CASP:ER
+full_name: "Constraint And Satisfiability-based Planning: an Exploratory Research Workshop"
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Chairs from the University of Amsterdam, University of Genova, Free University of Bozen-Bolzano and Fondazione Bruno Kessler; co-located with ICAPS
+organizer_country: [europe]
+proceedings: None (non-archival; 2026 abstracts posted on the ICAPS site)
+archival: false
+typical:
+  deadline_months: [5, 7]
+  conference_months: [6, 11]
+links:
+  website: https://icaps26.icaps-conference.org/program/workshops/casp_er/
+notes:
+- Workshop of ICAPS on planning with constraint programming and SAT solvers; first held at ICAPS 2025
+- "Short format in 2026: abstracts of 1 page or extended abstracts of up to 4 pages plus references, AAAI style, anonymous, via EasyChair"
+- The 2026 edition selected submissions on relevance, novelty and discussion value instead of full peer review
+- The 2025 call planned CEUR-WS proceedings with 5-page extended abstracts; 2026 moved to a non-archival format
+- 11 accepted papers in 2026
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-11-11
+  end: 2025-11-11
+  location: Melbourne, Australia (with ICAPS 2025)
+  url: https://icaps25.icaps-conference.org/program/workshops/casp_er/
+  deadlines:
+  - kind: submission
+    date: 2025-07-07
+  - kind: notification
+    date: 2025-08-10
+  - kind: camera_ready
+    date: 2025-09-07
+- year: 2026
+  start: 2026-06-29
+  end: 2026-06-29
+  location: Dublin, Ireland (with ICAPS 2026)
+  url: https://icaps26.icaps-conference.org/program/workshops/casp_er/
+  deadlines:
+  - kind: submission
+    date: 2026-05-12
+    label: Submission (extended from 2026-04-27)
+  - kind: notification
+    date: 2026-05-25
+  - kind: camera_ready
+    date: 2026-06-01
+sources:
+- https://icaps26.icaps-conference.org/program/workshops/casp_er/
+- https://icaps25.icaps-conference.org/program/workshops/casp_er/
+- https://icaps27.icaps-conference.org/
+- https://portal.core.edu.au/conf-ranks/?search=Satisfiability-based&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- ICAPS 2027 (Columbia, SC, USA) has not published its workshop list as of 2027-01-01
+- No CEUR-WS volume for the 2025 edition was found in the CEUR-WS index as of 2027-01-01

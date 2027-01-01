@@ -1,0 +1,57 @@
+id: decor
+name: DECOR
+full_name: International Workshop on Data Engineering Meets Intelligent Food and Cooking Recipes
+type: workshop
+tier: minor
+areas: [data, ai]
+region: worldwide
+language: english
+frequency: annual
+paused: "Not in the IEEE ICDE 2026 or ICDE 2027 workshop lists (checked 2027-01-01)"
+organizer: Workshop co-chairs (National Institute of Informatics, Wayne State University, Brunel University London, University of Washington), at IEEE ICDE
+organizer_country: [international]
+proceedings: IEEE Xplore (ICDE Workshops, ICDEW)
+archival: true
+typical:
+  deadline_months: [12, 2]
+  conference_months: [5]
+links:
+  website: https://research.nii.ac.jp/decor/DECOR2025.html
+notes:
+- Workshop at IEEE ICDE on data engineering for food and cooking recipes, for example recipe knowledge graphs, food recommendation and multimodal recipe understanding
+- Held every year from 2018 to 2025; the 2025 edition was the 8th
+- Full, short and demo papers of up to 8 pages in IEEE format
+- Two submission rounds, each with a revision step
+editions:
+- year: 2025
+  label: 8th edition
+  start: 2025-05-19
+  end: 2025-05-19
+  location: Hong Kong (with IEEE ICDE 2025)
+  url: https://research.nii.ac.jp/decor/DECOR2025.html
+  deadlines:
+  - kind: submission
+    date: 2024-12-15
+    label: First round
+  - kind: notification
+    date: 2025-02-03
+    label: First round, final
+  - kind: submission
+    date: 2025-02-23
+    label: Second round
+  - kind: notification
+    date: 2025-03-10
+    label: Second round, final
+  - kind: camera_ready
+    date: 2025-03-25
+sources:
+- https://research.nii.ac.jp/decor/DECOR2025.html
+- http://research.nii.ac.jp/decor/DECOR2025program.html
+- http://research.nii.ac.jp/decor/DECOR2024.html
+- https://ieee-icde.org/2025/workshop/
+- https://icde2026.github.io/workshops.html
+- https://icde2027.github.io/workshops.html
+- https://api.crossref.org/works/10.1109/icdew67478.2025.00039
+last_verified: 2027-01-01
+unverified:
+- The workshop site does not name the proceedings; the IEEE ICDEW 2025 volume was confirmed from the DOI record of a paper in the DECOR 2025 program

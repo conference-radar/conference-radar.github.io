@@ -1,0 +1,75 @@
+id: dbp
+name: DBP
+full_name: Digital Building Permit Conference
+type: conference
+tier: minor
+areas: [data, software, general]
+region: europe
+language: english
+frequency: annual
+organizer: European Network for Digital Building Permits (EUnet4DBP), with a host university each year
+organizer_country: [europe]
+proceedings: Open-access volume, publisher varies (Taylor & Francis / CRC Press 2026, Springer Lecture Notes in Civil Engineering 2025)
+archival: true
+fee: "400 EUR early, 490 EUR standard; students 250 EUR early, 340 EUR standard (2025)"
+typical:
+  deadline_months: [6]
+  conference_months: [11, 12]
+links:
+  website: https://eu4dbp.net/
+notes:
+- Conference on digital and automated building permit checking, including BIM and GeoBIM data, ontologies, interoperability and compliance checking software
+- Peer-reviewed paper track (6 to 12 pages, anonymised), poster track (2-page extended abstract) and practice track (500-word abstract)
+- Poster and practice contributions appear in a separate book of abstracts
+- Mixed audience of researchers, municipalities, regulators and software vendors
+- Held in Barcelona in April 2024, Vienna in December 2025 and Munich in November 2026
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-11-25
+  end: 2026-11-27
+  location: Munich, Germany
+  url: https://dbpc26.de/
+  deadlines:
+  - kind: abstract
+    date: 2026-04-08
+    label: Research papers, optional (extended from 2026-04-01)
+  - kind: submission
+    date: 2026-06-15
+    time: "23:59"
+    tz: CET
+    label: Full research papers (extended from 2026-05-31)
+  - kind: notification
+    date: 2026-07-15
+    label: Full research papers
+  - kind: camera_ready
+    date: 2026-08-07
+    time: "23:59"
+    tz: CET
+    label: Full research papers
+  - kind: submission
+    date: 2026-08-14
+    time: "23:59"
+    tz: CET
+    label: Poster extended abstracts (extended from 2026-08-01)
+  - kind: submission
+    date: 2026-08-31
+    label: Practice track abstracts
+- year: 2027
+  start: 2027-11-29
+  end: 2027-12-01
+  location: TU Delft, Delft, Netherlands
+  url: https://dbpc27.events.digigo.nu/
+  status: confirmed
+sources:
+- https://dbpc26.de/
+- https://dbpc26.de/submission
+- https://eu4dbp.net/dbpc26/
+- https://eu4dbp.net/dbpc24/
+- https://dbp25.conf.tuwien.ac.at/
+- https://dbp25.conf.tuwien.ac.at/submission/
+- https://dbp25.conf.tuwien.ac.at/registration/
+- https://portal.core.edu.au/conf-ranks/?search=Building+Permit&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Borderline scope; construction and public administration topics next to data and software

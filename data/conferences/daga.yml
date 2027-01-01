@@ -1,0 +1,79 @@
+id: daga
+name: DAGA
+full_name: Jahrestagung für Akustik (German Annual Conference on Acoustics)
+type: conference
+tier: domestic
+areas: [communications, general]
+region: europe
+language: mixed
+frequency: annual
+organizer: Deutsche Gesellschaft für Akustik (DEGA), with a German university each year
+organizer_country: [europe]
+proceedings: "Fortschritte der Akustik - DAGA (DEGA online proceedings)"
+archival: false
+fee: "390 EUR standard, 340 EUR member, 95 EUR student, 60 EUR student member (2027, until 2027-01-31)"
+typical:
+  deadline_months: [11]
+  conference_months: [3]
+links:
+  website: https://www.dega-akustik.de/daga-jahrestagung
+notes:
+- Annual meeting of the German Acoustical Society (DEGA); the 2027 edition is the 53rd
+- Held with the German Physical Society (DPG), the Information Technology Society (ITG) in VDE and the DIN/VDI standards committee NALS
+- Covers all of acoustics, from hearing and machine acoustics to noise and vibration
+- Selection is by a short abstract of up to 200 words, in German or alternatively in English
+- Accepted authors submit a manuscript of up to 4 pages after the conference for the online proceedings
+- Late posters can be submitted until 1 February, five to seven weeks before the conference
+- The 2025 edition was the joint DAS|DAGA 2025
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 52nd edition
+  start: 2026-03-23
+  end: 2026-03-26
+  location: Dresden, Germany
+  url: https://www.daga2026.de/
+  deadlines:
+  - kind: abstract
+    date: 2025-11-01
+    label: Talks and posters
+  - kind: abstract
+    date: 2026-02-01
+    label: Late posters
+  - kind: camera_ready
+    date: 2026-04-17
+    label: Manuscript for the proceedings
+- year: 2027
+  label: 53rd edition
+  start: 2027-03-08
+  end: 2027-03-11
+  location: Darmstadt, Germany
+  url: https://www.daga2027.de/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-11-01
+    label: Talks and posters
+  - kind: notification
+    date: 2026-12-04
+  - kind: abstract
+    date: 2027-02-01
+    label: Late posters
+  - kind: camera_ready
+    date: 2027-03-31
+    label: Manuscript for the proceedings
+sources:
+- https://www.daga2027.de/
+- https://www.daga2027.de/autorinnen
+- https://www.daga2027.de/hinweis-manuskript
+- https://www.daga2027.de/registrierung
+- https://www.daga2027.de/organisation
+- https://www.daga2026.de/
+- https://www.daga2026.de/autorinnen
+- https://pub.dega-akustik.de/
+- https://www.dega-akustik.de/publikationen/online-proceedings
+- https://portal.core.edu.au/conf-ranks/?search=DAGA&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- No peer review of the manuscripts is mentioned on the author pages, so the venue is marked non-archival
+- Borderline scope; much of the program is non-EE acoustics (noise, building and machine acoustics)

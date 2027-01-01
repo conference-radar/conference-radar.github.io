@@ -1,0 +1,57 @@
+id: hic
+name: HIC
+full_name: International Conference on Hydroinformatics
+type: conference
+tier: minor
+areas: [ai, data, general]
+region: worldwide
+language: english
+frequency: biennial
+organizer: IAHR/IWA Joint Committee on Hydroinformatics with a host university (University of Zaragoza in 2026)
+organizer_country: [international]
+proceedings: HIC proceedings with ISBN and DOIs in the IAHR e-library
+archival: true
+fee: 600 EUR early, 250 EUR student (2026, high-income country, non-member)
+typical:
+  deadline_months: [12, 2]
+  conference_months: [6]
+links:
+  website: https://hic2026.org/
+notes:
+- Main conference on AI, data, modelling and high performance computing for water systems
+- Series of the joint hydroinformatics committee of IAHR and IWA; 14th edition in 2022, 15th in 2024, 16th in 2026
+- Submission is a 2-page abstract; a full paper is optional after the abstract is accepted for oral presentation
+- Full papers are peer reviewed and get a DOI in the IAHR e-library
+- Lower fees for IAHR/IWA members, students and low-income countries
+- Not listed in ICORE2026 or the CCF list
+editions:
+- year: 2026
+  start: 2026-06-22
+  end: 2026-06-26
+  location: Zaragoza, Spain
+  url: https://hic2026.org/
+  deadlines:
+  - kind: abstract
+    date: 2025-12-10
+  - kind: submission
+    date: 2026-02-23
+    label: Full papers (optional)
+  - kind: notification
+    date: 2026-03-23
+    label: Full papers
+- year: 2028
+  start: 2028-06-05
+  end: 2028-06-09
+  location: Pescara, Italy
+  url: https://www.hic2028.org/
+sources:
+- https://hic2026.org/
+- https://hic2026.org/abstracts-papers-and-posters/
+- https://hic2026.org/registration/
+- https://hic2026.org/committees/
+- https://www.iahr.org/index/committe/15
+- https://portal.core.edu.au/conf-ranks/?search=Hydroinformatics&by=all&source=ICORE2026
+unverified:
+- The HIC 2028 website is still under construction; its dates and place come from the IAHR committee page
+- Deadline time zones not stated
+last_verified: 2027-01-01

@@ -1,0 +1,73 @@
+id: cns-ocns
+name: CNS (OCNS)
+full_name: Annual Computational Neuroscience Meeting
+type: conference
+tier: minor
+areas: [ai, general]
+region: worldwide
+language: english
+frequency: annual
+organizer: Organization for Computational Neurosciences (OCNS)
+organizer_country: [international]
+proceedings: Abstracts only, on Zenodo or a similar open-access platform (since 2026)
+archival: false
+typical:
+  deadline_months: [3]
+  conference_months: [7]
+links:
+  website: https://www.cnsorg.org/cns-2027
+notes:
+- Main annual meeting of OCNS, written CNS*2027; 2027 is the 36th edition
+- Computational neuroscience and neural modelling, with some overlap with AI and machine learning
+- Submissions are abstracts for posters and talks, not full papers; a late-breaking poster call follows in spring
+- Since 2026 each published abstract gets its own DOI on Zenodo or a similar platform; earlier abstracts were in BMC Neuroscience (up to 2020) and the Journal of Computational Neuroscience (2021 to 2023)
+- Five days in July with tutorials, a main meeting and workshops; travel awards are offered
+- Recent meetings were in Leipzig (2023), Natal (2024), Florence (2025) and Halifax (2026)
+- Not the IEEE Conference on Communications and Network Security, also called CNS
+- Not listed in ICORE2026 or the CCF list
+editions:
+- year: 2026
+  label: 35th CNS
+  start: 2026-07-11
+  end: 2026-07-15
+  location: Halifax, Nova Scotia, Canada
+  url: https://www.cnsorg.org/cns-2026
+  deadlines:
+  - kind: other
+    date: 2026-02-02
+    label: Tutorial and workshop proposals
+  - kind: submission
+    date: 2026-03-18
+    label: Abstracts (extended)
+  - kind: submission
+    date: 2026-06-04
+    label: Late-breaking poster abstracts
+- year: 2027
+  label: 36th CNS
+  start: 2027-07-10
+  end: 2027-07-14
+  location: Gran Canaria, Spain
+  url: https://www.cnsorg.org/cns-2027
+  deadlines:
+  - kind: other
+    date: 2027-02-02
+    label: Tutorial and workshop proposals
+  - kind: submission
+    date: 2027-03-11
+    label: Abstracts
+  - kind: submission
+    date: 2027-06-04
+    label: Late-breaking poster abstracts
+sources:
+- https://www.cnsorg.org/cns-2027
+- https://www.cnsorg.org/cns-2027-dates
+- https://www.cnsorg.org/cns-2026
+- https://www.cnsorg.org/cns-2026-dates
+- https://www.cnsorg.org/cns-2026-abstract-submission
+- https://www.cnsorg.org/abstractsannual-meeting-publications
+- https://www.cnsorg.org/past-annual-meetings
+- https://portal.core.edu.au/conf-ranks/?search=Computational+Neuroscience&by=all&source=ICORE2026
+unverified:
+- The OCNS dates page calls its 2027 deadlines tentative and subject to change
+- Abstract decisions are only given as mid-April 2027
+last_verified: 2027-01-01

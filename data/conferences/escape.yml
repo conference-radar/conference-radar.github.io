@@ -1,0 +1,74 @@
+id: escape
+name: ESCAPE
+full_name: European Symposium on Computer Aided Process Engineering
+type: conference
+tier: minor
+areas: [general, systems, ai]
+region: europe
+language: english
+frequency: annual
+organizer: EFCE Working Party on Computer Aided Process Engineering with a local host (NTNU in 2027)
+organizer_country: [europe]
+proceedings: Systems and Control Transactions (PSE Press)
+archival: true
+fee: 825 EUR regular, 575 EUR student (2027, early bird)
+typical:
+  deadline_months: [1, 10]
+  conference_months: [6]
+links:
+  website: https://cape-wp.com/events/escape_series/
+notes:
+- Annual symposium of the process systems engineering community, held in a different European city each year
+- Topics include process modelling and simulation, optimization, scheduling, process control, digital twins and machine learning for process systems
+- Two steps, an abstract in autumn and then a full paper of 5 to 8 pages in January (2027 rules)
+- Authors can choose a 2-page extended abstract instead, which is not published in the proceedings
+- The proceedings are open access and peer reviewed; the 2026 volume has about 2,700 pages
+- Each registration covers one paper; an additional paper costs 300 EUR (2027)
+- The 2027 edition adds the 1st EFCE Forum on AI for Process Systems Engineering on June 10
+- "Recent hosts: Athens (2023), Florence (2024), Ghent (2025), Sheffield (2026) and Trondheim (2027)"
+- Not listed in CORE ICORE2026 or the CCF 2026 list
+editions:
+- year: 2026
+  label: 36th
+  start: 2026-06-21
+  end: 2026-06-24
+  location: Sheffield, UK
+  url: https://www.escape36.co.uk/
+- year: 2027
+  label: 37th
+  start: 2027-06-07
+  end: 2027-06-10
+  location: Trondheim, Norway
+  url: https://www.escape37.com/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-10-16
+  - kind: other
+    date: 2026-11-09
+    label: Abstract acceptance
+  - kind: submission
+    date: 2027-01-17
+    label: Full papers and extended abstracts
+  - kind: other
+    date: 2027-03-08
+    label: Reviews sent to authors
+  - kind: camera_ready
+    date: 2027-03-21
+    label: Revised papers
+  - kind: notification
+    date: 2027-04-01
+    label: Final decision
+sources:
+- https://www.escape37.com/
+- https://www.escape37.com/presentations-posters
+- https://www.escape37.com/registration
+- https://www.escape36.co.uk/
+- https://psecommunity.org/sct5
+- https://cape-wp.com/events/
+- https://cape-wp.com/events/escape_series/
+- https://portal.core.edu.au/conf-ranks/?search=ESCAPE&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The ESCAPE 36 submission dates are no longer on its website
+- Time and time zone of the 2027 deadlines are not stated

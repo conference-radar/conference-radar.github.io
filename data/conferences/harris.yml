@@ -1,0 +1,78 @@
+id: harris
+name: HARRIS
+full_name: Hardware Reverse Engineering Workshop
+type: workshop
+tier: minor
+areas: [security]
+region: worldwide
+language: english
+frequency: annual
+organizer: HARRIS Steering Committee; 2027 hosted by the National Integrated Centre for Evaluation (NiCE) at Nanyang Technological University
+organizer_country: [europe, singapore]
+proceedings: None
+archival: false
+fee: 325 EUR regular, 225 EUR student until Feb 20, 2026; 425 and 325 EUR after (2026)
+typical:
+  deadline_months: [11, 1]
+  conference_months: [3]
+links:
+  website: https://harris-workshop.org/
+notes:
+- In-person workshop on hardware reverse engineering (chip imaging, netlist recovery, FPGA bitstreams, obfuscation, hardware Trojans, hardware assurance)
+- Talks are selected from abstracts of up to 300 words, each reviewed by at least three program committee members; double-blind by default in 2027
+- No proceedings, so the presented work can still be submitted elsewhere; already published work and work in progress are also welcome
+- Talks are 20 minutes including questions; slides of selected talks are posted on the edition sites
+- Held in Bochum, Germany for the first four editions (2023 to 2026, MPI-SP, CASA and Ruhr University Bochum); moves between institutions from 2027
+- 2027 is the first edition in Asia, with tutorials on March 1 and the workshop on March 2 and 3; two submission rounds for the first time
+- HARRIS 2028 will be at Eindhoven University of Technology, the Netherlands
+- Attendees come from academia, industry and government
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 4th edition
+  start: 2026-03-24
+  end: 2026-03-25
+  location: Bochum, Germany
+  url: https://harris2026.mpi-sp.org/
+  deadlines:
+  - kind: submission
+    date: 2026-01-19
+    tz: AoE
+    label: Talk abstracts (extended from 2026-01-14)
+  - kind: notification
+    date: 2026-02-02
+    tz: AoE
+- year: 2027
+  label: 5th edition
+  start: 2027-03-01
+  end: 2027-03-03
+  location: Singapore (NTU)
+  url: https://2027.harris-workshop.org/
+  deadlines:
+  - kind: submission
+    date: 2026-11-15
+    tz: AoE
+    label: Talk abstracts, round 1
+  - kind: notification
+    date: 2026-12-01
+    label: Round 1
+  - kind: submission
+    date: 2027-01-18
+    tz: AoE
+    label: Talk abstracts, round 2
+  - kind: notification
+    date: 2027-02-01
+    label: Round 2
+sources:
+- https://harris-workshop.org/
+- https://harris-workshop.org/series/
+- https://2027.harris-workshop.org/
+- https://2027.harris-workshop.org/call-for-abstracts/
+- https://2027.harris-workshop.org/about/
+- https://harris2026.mpi-sp.org/
+- https://harris2026.mpi-sp.org/call-for-abstracts/
+- https://harris2026.mpi-sp.org/registration/
+- https://portal.core.edu.au/conf-ranks/?search=HARRIS&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Registration fee for 2027 (registration opens in 2027)

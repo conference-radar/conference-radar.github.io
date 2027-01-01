@@ -1,0 +1,71 @@
+id: bioinfo-giw
+name: BIOINFO / GIW
+full_name: Annual Conference of the Korean Society for Bioinformatics (BIOINFO), held in 2026 as BIOINFO/GIW ISCB-Asia
+name_local: 한국생명정보학회 정기학술대회
+type: conference
+tier: minor
+areas: [data, ai]
+region: korea
+language: mixed
+frequency: annual
+organizer: Korean Society for Bioinformatics (KSBi)
+organizer_country: [korea]
+proceedings: None (accepted abstracts on the conference website; optional special issue in Computational and Structural Biotechnology Journal)
+archival: false
+fee: 620 USD academic non-member, 500 USD ISCB or KSBi member, students 300 / 250 USD (2026, early)
+typical:
+  deadline_months: [8, 10]
+  conference_months: [10, 11]
+links:
+  website: https://www.ksbi.or.kr/
+notes:
+- Annual conference of KSBi, the Korean Society for Bioinformatics
+- "The 2026 edition was joint with GIW (35th, started in 1990 as the Genome Informatics Workshop) and ISCB-Asia"
+- Abstract-only submissions of 200 words; authors asking for a talk add a long abstract of up to 2 pages
+- Participants of the 2026 edition could send extended work to a special issue of Computational and Structural Biotechnology Journal
+- The Korea-China-Japan Bioinformatics Symposium was a satellite event in 2026
+- BIOINFO 2024 was held in October, with abstracts due in early October
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: BIOINFO/GIW ISCB-Asia 2026
+  start: 2026-11-17
+  end: 2026-11-20
+  location: Yonsei University, Seoul, Korea
+  url: https://giw2026.ksbi.or.kr/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-08-15
+    time: "23:59"
+    tz: AoE
+    label: Abstracts and highlights (talks and posters)
+  - kind: notification
+    date: 2026-09-16
+    label: Talks and posters
+  - kind: submission
+    date: 2026-09-30
+    time: "23:59"
+    tz: AoE
+    label: Late-breaking posters (extended from 2026-09-15)
+  - kind: notification
+    date: 2026-10-07
+    label: Late-breaking posters
+  - kind: other
+    date: 2026-10-15
+    label: Early registration ends
+sources:
+- https://giw2026.ksbi.or.kr/
+- https://giw2026.ksbi.or.kr/key-dates
+- https://giw2026.ksbi.or.kr/call-for-abstracts
+- https://giw2026.ksbi.or.kr/call-for-highlights
+- https://giw2026.ksbi.or.kr/registration
+- https://giw2026.ksbi.or.kr/welcome-message
+- https://giw2026.ksbi.or.kr/csbj-oral-and-poster-award
+- https://www.ksbi.or.kr/
+- https://www.ksbi.or.kr/community/board_view.asp?idx=664&boardID=1
+- https://portal.core.edu.au/conf-ranks/?search=GIW&by=all&source=ICORE2026
+- https://portal.core.edu.au/conf-ranks/?search=BIOINFO&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Next edition (2027) not announced when checked, and whether it is again joint with GIW

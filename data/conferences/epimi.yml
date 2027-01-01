@@ -1,0 +1,50 @@
+id: epimi
+name: EPIMI
+full_name: MICCAI Workshop on the Ethical and Philosophical Issues in Medical Imaging
+type: workshop
+tier: minor
+areas: [ai, vision]
+region: worldwide
+language: english
+frequency: irregular
+organizer: EPIMI workshop organizers (held with MICCAI)
+organizer_country: [international]
+proceedings: Springer LNCS
+archival: true
+typical:
+  deadline_months: [7]
+  conference_months: [9, 10]
+links:
+  website: https://sites.google.com/view/epimi/home
+notes:
+- MICCAI workshop on bioethics, philosophy of medicine and the humanities as they relate to medical imaging and medical AI
+- Takes both theoretical position papers and empirical papers; topics include bias, privacy, regulation, reproducibility and environmental impact
+- The 2026 edition was the 4th and was run jointly with the FAIMI (fairness) and BRIDGE workshops, with a shared OpenReview site
+- Springer lists proceedings for 2022, 2023 and 2024, mostly in volumes shared with other MICCAI workshops
+- Papers of 8 to 12 pages including references in Springer format, double-blind review with a rebuttal
+- Not listed in CORE ICORE2026 or the CCF 2026 list
+editions:
+- year: 2026
+  label: 4th
+  start: 2026-09-27
+  end: 2026-09-27
+  location: Strasbourg, France
+  url: https://sites.google.com/view/epimi/home
+  deadlines:
+  - kind: submission
+    date: 2026-07-06
+    label: Position and empirical papers (extended from 2026-07-01)
+  - kind: notification
+    date: 2026-07-31
+  - kind: camera_ready
+    date: 2026-08-01
+sources:
+- https://sites.google.com/view/epimi/home
+- https://sites.google.com/view/epimi/submit
+- https://sites.google.com/view/epimi/program
+- https://link.springer.com/conference/epimi
+- https://portal.core.edu.au/conf-ranks/?search=EPIMI&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- No 2025 edition was found (2026 is numbered 4th after 2022, 2023 and 2024), so the frequency is set to irregular
+- The 2027 edition is not announced yet

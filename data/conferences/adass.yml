@@ -1,0 +1,66 @@
+id: adass
+name: ADASS
+full_name: Astronomical Data Analysis Software and Systems
+type: conference
+tier: minor
+areas: [software, data]
+region: worldwide
+language: english
+frequency: annual
+organizer: ADASS Program Organizing Committee with a different host institution each year (ICRAR in 2026)
+organizer_country: [international]
+proceedings: ASP Conference Series (Astronomical Society of the Pacific)
+archival: true
+typical:
+  deadline_months: [8]
+  conference_months: [11]
+links:
+  website: https://www.adass.org/
+notes:
+- International conference on software, algorithms and data systems for astronomy, for both scientists and programmers; held every year since 1991
+- Talks, posters, demonstrations, tutorials and Birds of a Feather sessions; selection is by abstract
+- Papers from all presentation types can go into the proceedings, published as a volume of the ASP Conference Series
+- Proceedings come out late; the 2024 and 2025 volumes were still listed as in preparation on 2027-01-01
+- The themes for 2026 included AI for data discovery, AI for software engineering, and science platforms for petabyte-scale data
+- The IVOA Interoperability Meeting followed the 2026 conference on 6 to 8 November
+- Recent hosts were Tucson (2023), Malta (2024), Goerlitz (2025) and Perth (2026)
+- The next conferences are planned in Toronto (2027), Beijing (2028) and Prague (2029)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-11-01
+  end: 2026-11-05
+  location: Perth, Australia (University of Western Australia)
+  url: https://adass2026.icrar.org/
+  deadlines:
+  - kind: abstract
+    date: 2026-08-01
+    label: Talk and tutorial abstracts
+  - kind: other
+    date: 2026-09-15
+    label: Birds of a Feather abstracts
+  - kind: other
+    date: 2026-09-21
+    label: Demo booth applications
+  - kind: abstract
+    date: 2026-10-01
+    label: Poster abstracts
+  - kind: other
+    date: 2026-11-08
+    label: Draft proceedings papers
+  - kind: camera_ready
+    date: 2026-12-06
+    label: Final proceedings papers
+sources:
+- https://www.adass.org/
+- https://www.adass.org/futureven.html
+- https://www.adass.org/pastven.html
+- https://www.adass.org/proceedings.html
+- https://www.adass.org/paperpolicy.html
+- https://adass2026.icrar.org/
+- https://adass2026.icrar.org/about
+- https://adass2026.icrar.org/call-for-contrib
+- https://portal.core.edu.au/conf-ranks/?search=ADASS&by=all&source=ICORE2026
+unverified:
+- Dates of ADASS 2027 (only the city, Toronto, is announced; checked 2027-01-01)
+last_verified: 2027-01-01

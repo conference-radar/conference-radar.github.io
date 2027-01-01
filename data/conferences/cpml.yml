@@ -1,0 +1,60 @@
+id: cpml
+name: CPML
+full_name: AAAI Bridge on Constraint Programming and Machine Learning
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Eugene Freuder (bridge chair) and a steering committee from Europe and North America; part of the AAAI Bridge Program
+organizer_country: [international]
+proceedings: None (posters and talks; accepted 2025 submissions posted on the bridge website)
+archival: false
+typical:
+  deadline_months: [11, 12]
+  conference_months: [2]
+links:
+  website: https://cpml-bridge.github.io/2027
+notes:
+  - Bridge program event at the AAAI conference on combining constraint programming and machine learning
+  - Held with AAAI 2023, 2024 and 2025, not in the AAAI 2026 bridge list, and back with AAAI 2027
+  - The 2027 call is for posters only, including work in progress, published work, demos, tools and proposals
+  - The 2027 bridge has two days with talks, posters, a panel and a hackathon, and a half day shared with the AAAI tutorial on LLMs for constraint modeling
+  - Attendance is open to all with AAAI registration
+  - Not listed in ICORE2026
+editions:
+  - year: 2025
+    label: With AAAI 2025
+    start: 2025-02-26
+    end: 2025-02-26
+    location: Philadelphia, USA (with AAAI 2025)
+    url: https://osullivan.ucc.ie/CPML2025/
+    deadlines:
+      - kind: submission
+        date: 2024-11-25
+      - kind: notification
+        date: 2024-12-09
+  - year: 2027
+    label: With AAAI 2027
+    start: 2027-02-16
+    end: 2027-02-17
+    location: Montreal, Canada (with AAAI 2027)
+    url: https://cpml-bridge.github.io/2027
+    status: confirmed
+    deadlines:
+      - kind: submission
+        date: 2026-12-01
+        label: Posters
+      - kind: notification
+        date: 2026-12-13
+sources:
+  - https://cpml-bridge.github.io/2027
+  - https://osullivan.ucc.ie/CPML2025/
+  - https://osullivan.ucc.ie/CPML2024/index.html
+  - https://osullivan.ucc.ie/CPML2023/index.html
+  - https://aaai.org/conference/aaai/aaai-27/bridge-program/
+  - https://aaai.org/conference/aaai/aaai-26/bridge-program/
+  - https://aaai.org/conference/aaai/aaai-25/bridge-program/
+  - https://portal.core.edu.au/conf-ranks/?search=CPML&by=all&source=ICORE2026
+last_verified: 2027-01-01

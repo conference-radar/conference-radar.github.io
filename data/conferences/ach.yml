@@ -1,0 +1,66 @@
+id: ach
+name: ACH
+full_name: Association for Computers and the Humanities Conference
+type: conference
+tier: minor
+areas: [general, data, nlp]
+region: online
+language: mixed
+frequency: annual
+organizer: Association for Computers and the Humanities (ACH)
+organizer_country: [usa]
+proceedings: None (revised abstracts in the online program)
+archival: false
+fee: 95 USD regular, 55 USD members, 40 USD students, 25 USD student members (2026)
+typical:
+  deadline_months: [2, 4]
+  conference_months: [6]
+links:
+  website: https://ach.org/conferences/
+notes:
+- Digital humanities conference of the ACH, held since 2019 and intentionally online since 2020
+- Covers digital humanities tools and infrastructures, cultural heritage, data visualization, and machine learning and LLMs for the humanities
+- Submissions are abstracts of 250 to 500 words (papers, panels, creative presentations) in English or Spanish, with open (not anonymous) peer review
+- No proceedings volume; accepted proposals are revised and published in the online program
+- The 2026 edition had 69 presentations, with in-person regional hubs next to the online conference
+- Different from the ADHO DH conference, which ACH also lists on its conference page
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-06-11
+  end: 2025-06-13
+  location: Online
+  url: https://ach2025.ach.org/en/
+  deadlines:
+  - kind: submission
+    date: 2025-04-14
+    time: "23:59"
+    tz: UTC-4
+    label: Proposals
+  - kind: notification
+    date: 2025-05-15
+- year: 2026
+  start: 2026-06-24
+  end: 2026-06-26
+  location: Online
+  url: https://ach2026.ach.org/en/
+  deadlines:
+  - kind: submission
+    date: 2026-02-23
+    time: "23:59"
+    tz: UTC-4
+    label: Proposals
+  - kind: notification
+    date: 2026-04-15
+sources:
+- https://ach2026.ach.org/en/
+- https://ach2026.ach.org/en/cfp/
+- https://ach2026.ach.org/en/program/
+- https://ach2025.ach.org/en/
+- https://ach2025.ach.org/en/cfp/
+- https://ach.org/conferences/
+- https://portal.core.edu.au/conf-ranks/?search=ACH&by=all&source=ICORE2026
+unverified:
+- The 2026 deadline is given in "Central Time (GMT-4)", which is not consistent; the stated GMT-4 offset is recorded
+- The 2027 edition was not announced on the ACH site on 2027-01-01
+last_verified: 2027-01-01

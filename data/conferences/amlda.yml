@@ -1,0 +1,62 @@
+id: amlda
+name: AMLDA
+full_name: International Conference on Applied Machine Learning and Data Analytics
+type: conference
+tier: minor
+areas: [ai, data]
+region: worldwide
+language: english
+frequency: irregular
+organizer: AMLDA steering committee with a host university, Vardhaman College of Engineering (Hyderabad) in 2024 and 2027
+organizer_country: [india]
+proceedings: Springer CCIS
+archival: true
+typical:
+  deadline_months: [3, 10]
+  conference_months: [6, 12]
+links:
+  website: https://icamlda.org/
+notes:
+- Applied machine learning and data analytics, with applications in healthcare, biometrics, agriculture, robotics and satellite imaging
+- Springer CCIS volumes are listed on the site for the 2022 and 2023 editions; the 2027 call uses the Springer CCIS template
+- Regular papers have 8 to 15 pages and position papers 6 to 8 pages (2027)
+- Held online in 2022, in Lübeck in 2023 and in Hyderabad in 2024; no 2025 or 2026 edition is listed
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 7th edition
+  start: 2024-12-20
+  end: 2024-12-21
+  location: Hyderabad, India (Vardhaman College of Engineering)
+  url: https://icamlda.org/conferences/2024.html
+  deadlines:
+  - kind: submission
+    date: 2024-10-15
+  - kind: notification
+    date: 2024-12-05
+- year: 2027
+  label: 8th edition
+  start: 2027-06-11
+  end: 2027-06-12
+  location: Hyderabad, India (Vardhaman College of Engineering)
+  url: https://icamlda.org/conferences/2027.html
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-03-10
+  - kind: notification
+    date: 2027-04-30
+  - kind: camera_ready
+    date: 2027-05-15
+sources:
+- https://icamlda.org/conferences/2027.html
+- https://icamlda.org/conferences/2024.html
+- https://icamlda.org/conferences/2023.html
+- https://icamlda.org/conferences/2022.html
+- https://icamlda.org/conferences.html
+- https://portal.core.edu.au/conf-ranks/?search=AMLDA&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Publication of the 2024 proceedings could not be confirmed
+- The 2027 page asks for the Springer CCIS template but does not name the publisher of the proceedings
+- The 2024 page lists the camera-ready date (2024-11-10) before the notification date (2024-12-05)

@@ -1,0 +1,87 @@
+id: hilton-head
+name: Hilton Head Workshop
+full_name: Solid-State Sensors, Actuators and Microsystems Workshop (Hilton Head)
+type: workshop
+tier: minor
+areas: [general]
+region: north-america
+language: english
+frequency: biennial
+organizer: Transducer Research Foundation (TRF)
+organizer_country: [usa]
+proceedings: Technical Digest by the Transducer Research Foundation (free online about 12 months later)
+archival: true
+rank:
+  core: Unranked
+fee: 975 USD early, 1175 USD standard (2026, participant, most meals included)
+typical:
+  deadline_months: [1]
+  conference_months: [6]
+links:
+  website: https://www.hh2028.org/
+notes:
+- Workshop on MEMS, sensors, actuators and microsystems, held every two years since 1984 (2020 was cancelled); 22nd edition in 2026
+- Standalone event with 350 to 500 participants, always on Hilton Head Island, South Carolina
+- Different from the Transducers conference, which has a nearly identical full name
+- Started as a regional meeting for North and South America; open to authors from all countries since 2020
+- Authors submit an abstract; accepted contributed papers are up to 4 pages and late news papers up to 2 pages
+- The digest goes to participants first and appears on the TRF website about 12 months later, with DOI numbers
+- The organizers state that deadlines are not extended
+- Open posters have a separate, later deadline
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 22nd
+  start: 2026-05-31
+  end: 2026-06-04
+  location: Hilton Head Island, South Carolina, USA
+  url: https://www.hh2026.org/
+  deadlines:
+  - kind: submission
+    date: 2026-01-20
+    time: "23:59"
+    tz: UTC-10
+    label: Contributed abstract
+  - kind: notification
+    date: 2026-02-26
+    label: Contributed abstract
+  - kind: submission
+    date: 2026-03-19
+    time: "23:59"
+    tz: UTC-10
+    label: Late news abstract
+  - kind: notification
+    date: 2026-04-09
+    label: Late news
+  - kind: camera_ready
+    date: 2026-04-16
+    time: "23:59"
+    tz: UTC-10
+    label: Contributed and late news manuscripts
+  - kind: submission
+    date: 2026-04-22
+    time: "23:59"
+    tz: UTC-10
+    label: Open poster abstract
+  - kind: notification
+    date: 2026-04-29
+    label: Open poster
+- year: 2028
+  start: 2028-06-04
+  end: 2028-06-08
+  location: Hilton Head Island, South Carolina, USA
+  url: https://www.hh2028.org/
+sources:
+- https://www.hh2028.org/
+- https://www.hh2026.org/
+- https://www.hh2026.org/authors/deadlines.html
+- https://www.hh2026.org/authors/selection_criteria.html
+- https://www.hh2026.org/about/workshop_info.html
+- https://www.hh2026.org/about/previous_workshops.html
+- https://www.hh2026.org/attendees/registration.html
+- https://transducer-research-foundation.org/technical_digests/past_digests.html
+- https://transducer-research-foundation.org/technical_digests/reprint_permission.html
+- https://portal.core.edu.au/conf-ranks/?search=Microsystems&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Deadlines for 2028 are not announced yet

@@ -1,0 +1,64 @@
+id: cais-acsi
+name: CAIS/ACSI
+full_name: Annual Conference of the Canadian Association for Information Science
+type: conference
+tier: minor
+areas: [data, general]
+region: north-america
+language: mixed
+frequency: annual
+organizer: Canadian Association for Information Science (CAIS/ACSI)
+organizer_country: [canada]
+proceedings: Proceedings of the Annual Conference of CAIS (open journal site hosted by the University of Alberta Library)
+archival: true
+fee: Free and open to all (2026, online edition)
+typical:
+  deadline_months: [1, 2]
+  conference_months: [5, 6]
+links:
+  website: https://cais-acsi.ca/conferences
+notes:
+- Annual conference of the Canadian information science society; 54th edition in 2026, 55th in 2027
+- Topics include information seeking, knowledge organization, information systems, social media, bibliometrics and information policy
+- Information science focus; only partly a computing venue
+- Submissions in English or French; all proposals are peer reviewed, papers and lightning talks anonymously
+- "Lengths for 2027: full papers 2000 to 3000 words, lightning talks 1000 to 2000 words, posters and panels 500 to 1000 words"
+- The 2026 edition was online and free; 2027 is hybrid at the Université de Montréal
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-06-22
+  end: 2026-06-26
+  location: Online (hosted by the University of British Columbia)
+  url: https://cais2026.ca/
+  deadlines:
+  - kind: submission
+    date: 2026-02-07
+    label: Papers, lightning talks and panels (extended from 2026-01-31)
+  - kind: notification
+    date: 2026-03-23
+  - kind: other
+    date: 2026-03-31
+    label: Student forum applications
+  - kind: camera_ready
+    date: 2026-05-11
+- year: 2027
+  start: 2027-06-01
+  end: 2027-06-03
+  location: Montreal, Canada (hybrid, Université de Montréal)
+  url: https://cais2027.ca/
+  deadlines:
+  - kind: submission
+    date: 2027-01-08
+    label: Full papers, lightning talks, posters and panels
+sources:
+- https://cais2027.ca/
+- https://cais2027.ca/call-for-papers/
+- https://cais2026.ca/
+- https://cais2026.ca/call-for-papers/
+- https://cais2026.ca/program/
+- https://cais-acsi.ca/conferences
+- https://portal.core.edu.au/conf-ranks/?search=Canadian+Association+for+Information&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- "2027 notification (mid-March), student forum (late March) and final version (end of April) are given without exact days"

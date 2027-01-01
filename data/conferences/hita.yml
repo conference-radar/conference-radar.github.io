@@ -1,0 +1,69 @@
+id: hita
+name: HITA
+full_name: "International Conference on Hybrid Intelligence: Theories and Applications"
+type: conference
+tier: minor
+areas: [ai]
+region: south-asia
+language: english
+frequency: annual
+organizer: STEM-Research Society with a host university each year (NMIMS Navi Mumbai in 2026)
+organizer_country: [india]
+proceedings: Springer LNNS (Lecture Notes in Networks and Systems)
+archival: true
+indexing: [Scopus]
+rank:
+  core: Unranked
+typical:
+  deadline_months: [8, 9]
+  conference_months: [10, 11]
+links:
+  website: https://hita.stemrs.in/
+notes:
+- Young conference on machine learning, metaheuristics, swarm intelligence and other hybrid intelligent methods, with applications
+- 3rd edition in 2026 (Navi Mumbai); the 2nd was at Sri Sri University, Cuttack, in 2025
+- Hybrid format, online and in person
+- Full papers of 12 to 15 pages or short papers of 6 to 8 pages
+- Proceedings are published after the conference in Springer LNNS, which the organizers state is Scopus indexed
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 2nd
+  start: 2025-11-20
+  end: 2025-11-21
+  location: Cuttack, Odisha, India (hybrid)
+  url: https://hita.stemrs.in/HITA2025/
+  deadlines:
+  - kind: submission
+    date: 2025-09-15
+  - kind: notification
+    date: 2025-09-30
+  - kind: camera_ready
+    date: 2025-10-10
+    time: "23:59"
+    tz: IST
+- year: 2026
+  label: 3rd
+  start: 2026-10-30
+  end: 2026-10-31
+  location: Navi Mumbai, India (hybrid)
+  url: https://hita.stemrs.in/
+  deadlines:
+  - kind: submission
+    date: 2026-08-15
+    label: Full paper (extended from 2026-08-01)
+  - kind: notification
+    date: 2026-09-15
+  - kind: camera_ready
+    date: 2026-09-20
+    time: "23:59"
+    tz: IST
+sources:
+- https://hita.stemrs.in/
+- https://hita.stemrs.in/assets/images/cfp_hita.jpg
+- https://hita.stemrs.in/HITA2025/
+- https://portal.core.edu.au/conf-ranks/?search=Hybrid+Intelligence&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2026 page shows the August 15 submission date struck through without a new date, so a later extension is possible
+- The website says submission for HITA 2027 will open soon; no dates or place yet

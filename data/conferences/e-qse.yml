@@ -1,0 +1,53 @@
+id: e-qse
+name: E-QSE
+full_name: International Workshop on Empirical Studies for Quantum Software Engineering
+type: workshop
+tier: minor
+areas: [software]
+region: europe
+language: english
+frequency: annual
+paused: The 2026 edition was cancelled and no 2027 edition is announced (checked 2027-01-01)
+organizer: E-QSE workshop chairs (held with EASE)
+organizer_country: [europe]
+proceedings: ACM DL (EASE proceedings)
+archival: true
+typical:
+  deadline_months: [3]
+  conference_months: [6]
+links:
+  website: https://conf.researchr.org/series/e-qse
+notes:
+- Workshop of the EASE conference on empirical research about quantum software engineering
+- Held in 2024 (Salerno) and 2025 (Istanbul); the 3rd edition, planned with EASE 2026 in Glasgow, was cancelled
+- Very small, with three papers in the 2025 program
+- Regular papers up to 10 pages and short papers up to 5 pages including references, double-blind review by three reviewers
+- Authors of 2025 papers were invited to submit extended versions to a special issue of Empirical Software Engineering
+- Not listed in CORE ICORE2026 or the CCF 2026 list
+editions:
+- year: 2025
+  label: 2nd
+  start: 2025-06-17
+  end: 2025-06-17
+  location: Istanbul, Turkey
+  url: https://conf.researchr.org/home/ease-2025/e-qse-2025
+  deadlines:
+  - kind: submission
+    date: 2025-03-16
+    tz: AoE
+  - kind: notification
+    date: 2025-04-13
+    tz: AoE
+  - kind: camera_ready
+    date: 2025-04-27
+    tz: AoE
+sources:
+- https://conf.researchr.org/series/e-qse
+- https://conf.researchr.org/home/ease-2025/e-qse-2025
+- https://conf.researchr.org/home/ease-2026/e-qse-2026
+- https://sites.google.com/view/e-qse/call-for-papers
+- https://conf.researchr.org/home/ease-2027
+- https://portal.core.edu.au/conf-ranks/?search=E-QSE&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- EASE 2027 (Hanoi, June 2027) has not published its workshop list yet

@@ -1,0 +1,53 @@
+id: hor-rewriting
+name: HOR
+full_name: International Workshop on Higher-Order Rewriting
+type: workshop
+tier: minor
+areas: [software, general]
+region: europe
+language: english
+frequency: irregular
+organizer: HOR steering committee (Universite Paris 7 and Vrije Universiteit), as a workshop of FSCD
+organizer_country: [europe]
+proceedings: None (informal electronic proceedings on the workshop website)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5]
+  conference_months: [7]
+links:
+  website: https://hor.irif.fr/
+notes:
+- Informal workshop on the theory, implementation and applications of higher-order rewriting, including lambda calculi and proof checking
+- Running since 2002; recent editions were with FSCD in 2016, 2018, 2019, 2023 and 2025 (12th edition)
+- Submissions are extended abstracts of 2 to 5 pages; work in progress and short versions of published papers are welcome
+- Submitting to HOR does not preclude formal publication elsewhere
+- Not in the FLoC 2026 program, which hosted FSCD 2026
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 12th
+  start: 2025-07-14
+  end: 2025-07-14
+  location: Birmingham, United Kingdom (with FSCD 2025)
+  url: https://hor2025.github.io/
+  deadlines:
+  - kind: submission
+    date: 2025-05-20
+    tz: AoE
+    label: Extended abstract (extended from 2025-05-15)
+  - kind: notification
+    date: 2025-06-06
+  - kind: camera_ready
+    date: 2025-06-27
+    tz: AoE
+sources:
+- https://hor.irif.fr/
+- https://hor2025.github.io/
+- https://hor2023.github.io/
+- https://program.floc26.org/
+- https://portal.core.edu.au/conf-ranks/?search=Rewriting&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- No edition after 2025 is announced on the series page

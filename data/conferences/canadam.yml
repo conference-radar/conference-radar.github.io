@@ -1,0 +1,71 @@
+id: canadam
+name: CanaDAM
+full_name: Canadian Discrete and Algorithmic Mathematics Conference
+type: conference
+tier: minor
+areas: [general]
+region: north-america
+language: english
+frequency: biennial
+organizer: CanaDAM Executive Committee, with a Canadian host university
+organizer_country: [canada]
+proceedings: None (talks only, selected from titles and abstracts)
+archival: false
+typical:
+  deadline_months: [2]
+  conference_months: [5, 6]
+links:
+  website: https://www.canadam.ca/
+notes:
+- Biennial meeting held in odd years since 2007, moving around Canada (2021 was online)
+- Covers graph theory, combinatorics, combinatorial algorithms, optimization, computational complexity, computational geometry and coding theory, with applications including AI, cryptography and large networks
+- Plenary talks, a public interest lecture, invited and contributed minisymposia, and contributed talks; no papers are submitted
+- In 2027 each participant may present at most one talk (plenary speakers may add one)
+- Submitters must describe any contribution AI made to the research (2027)
+- Travel funding for students and postdocs, and for participants based in developing countries
+- Host cities are asked to accommodate 350 or more attendees
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-05-20
+  end: 2025-05-23
+  location: Ottawa, Canada (University of Ottawa)
+  url: https://www.canadam.ca/2025/
+- year: 2027
+  start: 2027-06-14
+  end: 2027-06-18
+  location: Kelowna, Canada (University of British Columbia, Okanagan)
+  url: https://www.canadam.ca/2027/
+  deadlines:
+  - kind: submission
+    date: 2027-02-16
+    tz: AoE
+    label: Contributed talks (title and abstract) and contributed minisymposium proposals
+  - kind: notification
+    date: 2027-03-15
+    label: Contributed talks and minisymposia
+  - kind: other
+    date: 2027-03-26
+    tz: AoE
+    label: Travel funding applications
+  - kind: other
+    date: 2027-04-12
+    tz: AoE
+    label: Titles and abstracts of minisymposium talks
+  - kind: other
+    date: 2027-04-26
+    tz: AoE
+    label: Early registration
+  - kind: other
+    date: 2027-05-25
+    tz: AoE
+    label: Registration closes
+sources:
+- https://www.canadam.ca/
+- https://www.canadam.ca/2027/
+- https://www.canadam.ca/2025/
+- https://canadam.org/Bylaws/
+- https://portal.core.edu.au/conf-ranks/?search=CanaDAM&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- 2027 registration prices are not announced yet

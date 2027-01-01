@@ -1,0 +1,65 @@
+id: apisat
+name: APISAT
+full_name: Asia-Pacific International Symposium on Aerospace Technology
+type: conference
+tier: minor
+areas: [general, systems]
+region: asia-pacific
+language: english
+frequency: annual
+organizer: Aerospace societies of China (CSAA), Australia (RAeS Australian Division), Japan (JSASS) and Korea (KSAS), in turn
+organizer_country: [japan, korea, china, australia]
+proceedings: J-STAGE in 2026 (set by the host society each year)
+archival: true
+fee: 100,000 JPY early, 80,000 JPY for members of the four societies, 50,000 JPY students (2026)
+typical:
+  deadline_months: [5, 6]
+  conference_months: [10]
+links:
+  website: http://www.apisat.org/
+notes:
+- Yearly symposium shared by the four national aerospace societies since 2009
+- Mostly aeronautics and space engineering; the parts closest to EECS are avionics, guidance and control, navigation, UAVs, sensors and air traffic systems
+- Accepted from a 300 to 500 word abstract; every presenter must also submit a full paper of up to 10 pages (2026)
+- In 2026 authors chose between peer review with open access publication on J-STAGE and a version without review for participants only
+- Recent editions were in Niigata (2022), Lingshui (2023), Adelaide (2024), Seoul (2025) and Sapporo (2026)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 17th edition
+  start: 2026-10-27
+  end: 2026-10-29
+  location: Sapporo, Japan (Sapporo Convention Center)
+  url: https://smartconf.jp/content/apisat2026
+  deadlines:
+  - kind: submission
+    date: 2026-06-05
+    tz: JST
+    label: Abstracts (extended from 2026-05-29)
+  - kind: notification
+    date: 2026-06-17
+    label: Abstracts
+  - kind: submission
+    date: 2026-07-31
+    tz: JST
+    label: Full papers for review, J-STAGE proceedings only (extended from 2026-07-24)
+  - kind: notification
+    date: 2026-08-28
+    label: Paper review feedback
+  - kind: camera_ready
+    date: 2026-09-30
+    tz: JST
+    label: Final full papers, all authors (extended from 2026-09-18)
+sources:
+- https://smartconf.jp/content/apisat2026
+- https://smartconf.jp/content/apisat2026/abstracts
+- https://smartconf.jp/content/apisat2026/paper_submission
+- https://smartconf.jp/content/apisat2026/registration
+- http://www.apisat.org/Data/List/About
+- http://www.apisat.org/Data/List/Past-Events
+- http://www.apisat.org/Data/List/Proceedings
+- http://www.apisat.org/Data/List/Topic-Interest
+- https://portal.core.edu.au/conf-ranks/?search=APISAT&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Next edition (2027) not announced (checked 2027-01-01)

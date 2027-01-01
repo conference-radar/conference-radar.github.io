@@ -1,0 +1,63 @@
+id: erf
+name: ERF
+full_name: European Robotics Forum (Scientific Track)
+type: conference
+tier: minor
+areas: [ai, systems]
+region: europe
+language: english
+frequency: annual
+organizer: euRobotics with a local co-host
+organizer_country: [europe]
+proceedings: Springer Proceedings in Advanced Robotics (SPAR), open access
+archival: true
+typical:
+  deadline_months: [10, 11]
+  conference_months: [3]
+links:
+  website: https://eu-robotics.net/european-robotics-forum/
+notes:
+- Large annual meeting of the European robotics community, started in San Sebastian in 2010; over 1,500 participants
+- Mostly workshops, exhibition and networking; the peer-reviewed Scientific Track is the part that takes papers (about 50 in 2027)
+- Scientific Track papers are 4 to 8 pages in the SPAR template with single-blind review, presented as a talk or a pitch and poster
+- The 2027 volume is open access at no charge to authors
+- The 2027 track covers robotics and AI for robotics, with a focus on sustainable and circular industry
+- "Recent hosts: Stuttgart (2025), Stavanger (2026) and Birmingham (2027)"
+- Not listed in CORE ICORE2026 or the CCF 2026 list
+editions:
+- year: 2026
+  start: 2026-03-23
+  end: 2026-03-27
+  location: Stavanger, Norway
+  url: https://eu-robotics.net/erf-2026/
+- year: 2027
+  start: 2027-03-02
+  end: 2027-03-04
+  location: Birmingham, UK
+  url: https://erf2027.eu/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-11-15
+    time: "23:59"
+    tz: CET
+    label: Scientific Track papers (extended from 2026-10-12)
+  - kind: notification
+    date: 2026-12-16
+    time: "23:59"
+    tz: CET
+  - kind: camera_ready
+    date: 2027-01-18
+    time: "23:59"
+    tz: CET
+sources:
+- https://erf2027.eu/
+- https://erf2027.eu/scientific-track/
+- https://erf2027.eu/2026/08/31/call-for-papers-scientific-track-erf2027/
+- https://eu-robotics.net/european-robotics-forum/
+- https://eu-robotics.net/erf-2026/
+- https://eu-robotics.net/erf-2025/
+- https://portal.core.edu.au/conf-ranks/?search=European+Robotics&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The ERF 2026 paper deadlines are missing because that edition's website could not be opened

@@ -1,0 +1,52 @@
+id: acoit
+name: ACOIT
+full_name: Asian Conference on Intelligent Technologies
+type: conference
+tier: minor
+areas: [ai, networking, general]
+region: south-asia
+language: english
+frequency: irregular
+organizer: Dr. T. Thimmaiah Institute of Technology, Kolar Gold Fields
+organizer_country: [india]
+proceedings: IEEE Xplore (subject to approval)
+archival: true
+typical:
+  conference_months: [1, 9]
+links:
+  website: https://acoit.in/
+notes:
+- Small conference of an engineering college in Kolar Gold Fields, Karnataka, India; the 2027 edition is the 3rd
+- Covers machine learning, data analytics, high performance computing, communication and networks, and algorithms
+- The 2024 papers were published by IEEE; for 2027 the site says papers are submitted for possible inclusion in IEEE Xplore and that inclusion is not guaranteed
+- Papers of up to 6 pages in IEEE format, submitted through Microsoft CMT, with double-blind review by at least three reviewers
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  start: 2024-09-06
+  end: 2024-09-07
+  location: Kolar, India
+  url: https://doi.org/10.1109/acoit62457.2024.10939688
+- year: 2027
+  label: 3rd
+  start: 2027-01-07
+  end: 2027-01-08
+  location: Kolar Gold Fields, Karnataka, India
+  url: https://acoit.in/
+  deadlines:
+  - kind: notification
+    date: 2026-12-24
+  - kind: camera_ready
+    date: 2026-12-30
+sources:
+- https://acoit.in/
+- https://acoit.in/important-dates/
+- https://acoit.in/paper-submission/
+- https://acoit.in/call-for-papers/
+- https://api.crossref.org/works/10.1109/acoit62457.2024.10939688
+- https://portal.core.edu.au/conf-ranks/?search=ACOIT&by=all&source=ICORE2026
+unverified:
+- The paper submission deadline for 2027 is no longer shown on the important dates page
+- The date and place of the 2nd edition are not on the site
+- The 2024 dates and place are from the metadata that IEEE registered for the proceedings
+last_verified: 2027-01-01
