@@ -19,8 +19,8 @@ links:
 notes:
 - SIAM conference on the mathematics of control, covering optimal and stochastic control, mean field games, control of partial differential equations and learning-based control
 - Held every two years (2023, 2025, 2027)
-- Talks are accepted from abstracts of up to 1500 characters, as minisymposium talks, contributed talks or posters
-- SIAM publishes a proceedings volume with DOIs for each edition (2019, 2021, 2023 and 2025 found); an abstract submission alone is not a proceedings paper
+- Talks are accepted from abstracts of up to 1500 characters, as minisymposium talks or contributed talks; CT27 does not take posters
+- SIAM publishes a refereed proceedings volume with DOIs for each edition (2019, 2021, 2023 and 2025 found); a full paper of up to 8 pages is optional and is submitted separately from the talk abstract
 - CT25 shared its welcome reception and poster session with the SIAM annual meeting (AN25) and the geometric design conference (GD25)
 - Not listed in ICORE2026
 editions:
@@ -39,7 +39,8 @@ editions:
 - year: 2027
   start: 2027-08-02
   end: 2027-08-04
-  url: https://meetings.siam.org/start.cfm?CONFCODE=CT27
+  location: Arlington, Virginia, USA (DoubleTree by Hilton Washington DC - Crystal City)
+  url: https://www.siam.org/conferences-events/siam-conferences/ct27
   status: confirmed
   deadlines:
   - kind: other
@@ -51,8 +52,16 @@ editions:
     date: 2027-02-08
     time: "23:59"
     tz: EST
-    label: Contributed talk, poster and minisymposium talk abstracts
+    label: Contributed talk and minisymposium talk abstracts
+  - kind: submission
+    date: 2027-02-08
+    label: Full papers for the proceedings (optional)
+  - kind: camera_ready
+    date: 2027-05-24
+    label: Final proceedings papers
 sources:
+- https://www.siam.org/conferences-events/siam-conferences/ct27
+- https://www.siam.org/conferences-events/siam-conferences/ct27/submissions/
 - https://meetings.siam.org/
 - https://meetings.siam.org/start.cfm?CONFCODE=CT27
 - https://meetings.siam.org/start.cfm?CONFCODE=CT25
@@ -64,9 +73,8 @@ sources:
 - https://api.crossref.org/works/10.1137/1.9781611976847
 - https://api.crossref.org/works/10.1137/1.9781611975758
 - https://portal.core.edu.au/conf-ranks/?search=Control+and+Its+Applications&by=all&source=ICORE2026
-last_verified: 2027-01-01
+last_verified: 2027-01-02
 unverified:
-- CT27 location and proceedings paper deadline (the siam.org conference page could not be opened)
+- CT27 notifications are given only as months (March 2027 for talks, April 2027 for proceedings papers)
 - CT25 location is taken from the program of the SIAM annual meeting (AN25), which shared rooms and joint sessions with CT25
-- The proceedings are confirmed from the DOI records SIAM registered with Crossref, not from a call for papers
 - Usual region (only the 2025 host city could be read on an official page)
