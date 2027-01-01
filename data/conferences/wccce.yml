@@ -12,7 +12,7 @@ organizer_country: [canada]
 proceedings: ACM DL
 archival: true
 typical:
-  deadline_months: [2]
+  deadline_months: [1, 2]
   conference_months: [4, 5]
 links:
   website: https://wcces.ca/
@@ -39,9 +39,20 @@ editions:
 - year: 2027
   start: 2027-04-29
   end: 2027-04-30
-  location: Kamloops, Canada
-  url: https://wcces.ca/
+  location: Kamloops, Canada (Thompson Rivers University)
+  url: https://event.fourwaves.com/wccce
+  deadlines:
+  - kind: submission
+    date: 2027-01-31
+    time: "23:59"
+    tz: PST
+    label: All tracks
+  - kind: notification
+    date: 2027-03-08
+  - kind: camera_ready
+    date: 2027-03-22
 sources:
+- https://event.fourwaves.com/wccce
 - https://wcces.ca/
 - https://event.fourwaves.com/wccce2026/
 - https://event.fourwaves.com/wccce2026/pages/3b7bb20c-4e26-4c5f-995f-ccf45e8fff75
@@ -49,7 +60,7 @@ sources:
 - https://event.fourwaves.com/wccce-2025-calgary/pages/e6beea94-0b2f-47bd-9e88-68374fafe48b
 - https://api.crossref.org/works/10.1145/3828792
 - https://portal.core.edu.au/conf-ranks/?search=WCCCE&by=all&source=ICORE2026
-last_verified: 2026-11-07
+last_verified: 2027-01-01
 unverified:
-- WCCCE 2027 call for participation and deadlines not yet published (conference web site TBA as of 2026-11-07)
+- The WCCCE 2027 page gives the submission deadline as 11:59 p.m. PST in the important dates and as 11:59 PM MST in the submission period; PST recorded
 - ACM DL publication of the 2026 proceedings confirmed only through the Crossref DOI record (10.1145/3828792); dl.acm.org and dblp were not reachable

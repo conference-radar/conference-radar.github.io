@@ -12,10 +12,10 @@ organizer_country: [usa]
 proceedings: IEEE Xplore
 archival: true
 typical:
-  deadline_months: [2, 5]
+  deadline_months: [1, 2, 5]
   conference_months: [9, 10]
 links:
-  website: https://dasconline.org/2026
+  website: https://dasconline.org/
 notes:
 - R&D conference on digital avionics (avionics architectures, air traffic management, autonomy, UAS, aviation
   cybersecurity and communications); founded by AIAA in 1975, annual since 1990
@@ -47,11 +47,28 @@ editions:
   - kind: camera_ready
     date: 2026-06-19
 - year: 2027
+  label: 46th DASC
   start: 2027-09-12
-  end: 2027-09-16
+  end: 2027-09-17
   location: Belfast, Northern Ireland, UK
-  url: https://dasconline.org/
+  url: https://dasconline.org/2027
+  deadlines:
+  - kind: abstract
+    date: 2027-01-31
+  - kind: other
+    date: 2027-02-22
+    label: Abstract acceptance
+  - kind: submission
+    date: 2027-05-09
+    label: Full paper
+  - kind: notification
+    date: 2027-05-30
+  - kind: camera_ready
+    date: 2027-07-07
 sources:
+- https://dasconline.org/2027
+- https://dasconline.org/2027/authors/call-for-papers
+- https://dasconline.org/2027/about/conference-history
 - https://dasconline.org/2026
 - https://dasconline.org/2026/authors/call-for-papers
 - https://dasconline.org/2026/author-instructions-for-papers-and-panels
@@ -60,8 +77,7 @@ sources:
 - https://dasconline.org/2026/dasc-conference
 - https://dasconline.org/2026/registration
 - https://portal.core.edu.au/conf-ranks/?search=DASC&by=all&source=ICORE2026
-last_verified: 2026-10-31
+last_verified: 2027-01-01
 unverified:
-- 44th DASC (2025) location and dates not confirmed from an official page (the 2025 site is offline and the history page lists editions only up to 2024)
-- DASC 2027 call for papers and deadlines not announced yet (2027 website coming soon)
+- DASC 2027 end date, the 2027 site says September 17 while the 2026 site says September 16
 - Registration fees are not shown on the 2026 registration page text; deadline times and time zones not stated

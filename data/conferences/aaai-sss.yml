@@ -44,12 +44,44 @@ editions:
   - kind: other
     date: 2026-12-08
     label: Proposal acceptance notification
+  - kind: submission
+    date: 2027-01-21
+    label: Papers, Reasoning to Readiness (R2R)
+  - kind: submission
+    date: 2027-01-22
+    tz: AoE
+    label: Papers, MAKE 2027
+  - kind: submission
+    date: 2027-01-22
+    label: Papers, Will AI Help Us Think
+  - kind: submission
+    date: 2027-01-29
+    label: Papers, Knowing When Not to Answer
+  - kind: submission
+    date: 2027-01-29
+    label: Papers, Recursive Self-Improvement for Science and Engineering
+  - kind: submission
+    date: 2027-02-05
+    time: '23:59'
+    tz: AoE
+    label: Position papers, Building the Science of AI Evaluation
+  - kind: submission
+    date: 2027-02-15
+    label: Two-page abstracts, MASST
+  - kind: notification
+    date: 2027-02-12
+    label: R2R, MAKE, Will AI Help Us Think, Knowing When Not to Answer, Recursive Self-Improvement
+  - kind: camera_ready
+    date: 2027-02-26
+    label: R2R, MAKE, Will AI Help Us Think, Knowing When Not to Answer, Recursive Self-Improvement
   - kind: other
     date: 2027-02-27
     time: '23:59'
     tz: EST
     label: Early registration and refund request deadline
 sources:
+- https://kauroy1994.github.io/AAAI-R2R-2027/cfp.html
+- https://science-of-ai-eval.github.io/
 - https://aaai.org/conference/spring-symposia/
 - https://aaai.org/conference/spring-symposia/sss26/
 - https://aaai.org/conference/spring-symposia/aaai-2027-spring-symposium-series/
@@ -59,6 +91,6 @@ sources:
 - https://aaai.org/conference/spring-symposia/sss25
 - https://ojs.aaai.org/index.php/AAAI-SS/issue/view/734
 unverified:
-- Paper submission deadlines of the individual 2027 symposia (9 accepted symposia are now listed on the official 2027 page as of 2026-12-19, without individual CFP links or paper deadlines)
+- Paper deadlines of two of the nine 2027 symposia (Global Nurses In and On the Loop, Vibe-Coded and Verifiable) are not on the official 2027 page as of 2027-01-01
 - Acceptance rate
-last_verified: 2026-12-23
+last_verified: 2027-01-01

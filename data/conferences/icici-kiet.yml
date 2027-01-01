@@ -17,7 +17,7 @@ typical:
   deadline_months: [11, 12]
   conference_months: [4]
 links:
-  website: https://events.vtools.ieee.org/m/511827
+  website: https://www.old.kiet.edu/icici2027/
 notes:
 - Organized by KIET, Ghaziabad (Delhi NCR), India; technically co-sponsored by the IEEE Computational Intelligence
   Society according to the event page
@@ -25,8 +25,27 @@ notes:
 - Tracks on AI and machine learning, data science, IoT, cyber security and cryptography, NLP and speech, computer
   vision, computational intelligence and interdisciplinary research
 - Held in hybrid mode; submission through Microsoft CMT
+- The organizers link the published ICICI-2026 proceedings on IEEE Xplore
 - Not listed in CORE (ICORE2026)
 editions:
+- year: 2027
+  label: ICICI-2027 (held in January 2028)
+  start: 2028-01-07
+  end: 2028-01-08
+  location: Ghaziabad, India (hybrid)
+  url: https://www.old.kiet.edu/icici2027/
+  deadlines:
+  - kind: submission
+    date: 2027-08-30
+    time: "23:59"
+    tz: IST
+  - kind: notification
+    date: 2027-11-30
+  - kind: camera_ready
+    date: 2027-12-30
+    time: "23:59"
+    tz: IST
+    label: Camera-ready and registration
 - year: 2026
   start: 2026-04-24
   end: 2026-04-25
@@ -41,11 +60,14 @@ editions:
   - kind: camera_ready
     date: 2026-03-15
 sources:
+- https://www.old.kiet.edu/icici2027/
+- https://www.old.kiet.edu/icici2027/programs.html
+- https://www.old.kiet.edu/icici2027/submission.html
+- https://www.old.kiet.edu/icici2027/schedule.html
+- https://www.kiet.edu/programs/undergraduate-programs/cse-aiml/
 - https://events.vtools.ieee.org/m/511827
 - https://portal.core.edu.au/conf-ranks/?search=ICICI&by=all&source=ICORE2026
-last_verified: 2026-12-23
+last_verified: 2027-01-01
 unverified:
-- The conference's own site (www.kiet.edu/icici2026) no longer opens, so all facts come from the organizers' IEEE
-  vTools page
-- Whether the 2026 papers have appeared in IEEE Xplore
-- No 2027 edition found as of 2026-12-23; how often it is held is not stated
+- ICICI-2027 dates conflict on official pages. The important dates, call for papers and registration pages say January 7 to 8, 2028 (used here), but the home page banner says April 23 to 24, 2027 and the KIET department page says April 24 to 25, 2027 (checked 2027-01-01)
+- The 2026 facts come from the organizers' IEEE vTools page; how often the conference is held is not stated

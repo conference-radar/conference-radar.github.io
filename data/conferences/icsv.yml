@@ -55,7 +55,14 @@ editions:
   url: https://icsv33.org/
   deadlines:
   - kind: abstract
-    date: 2026-12-31
+    date: 2027-01-31
+    label: Extended from 2026-12-31
+  - kind: notification
+    date: 2027-02-12
+    label: Abstract acceptance, peer-reviewed papers (at the latest)
+  - kind: notification
+    date: 2027-02-28
+    label: Abstract acceptance, non-peer-reviewed papers
   - kind: submission
     date: 2027-02-28
     label: Peer-reviewed papers
@@ -79,6 +86,6 @@ sources:
 - https://iiav.org/index.php?va=viewpage&vaid=26
 - https://iiav.org/index.php?va=viewpage&vaid=28
 - https://portal.core.edu.au/conf-ranks/?search=ICSV&by=all&source=ICORE2026
-last_verified: 2026-12-23
+last_verified: 2027-01-01
 unverified:
 - Time and time zone of the deadlines are not stated

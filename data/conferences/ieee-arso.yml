@@ -16,10 +16,10 @@ typical:
   deadline_months: [1, 2]
   conference_months: [6]
 links:
-  website: https://ieee-arso.org/
+  website: https://2027.ieee-arso.org/
 notes:
 - IEEE RAS sponsored conference on the social impact of robotics (HRI, safety standards, ethics and law, robots in work, healthcare, service and education)
-- 2026 is the 22nd edition, hosted by TU Wien in Vienna
+- 2026 was the 22nd edition, hosted by TU Wien in Vienna; 2027 is the 23rd, in Mountain View and at Stanford University
 - Regular papers 4 to 6 pages, published in IEEE Xplore and indexed by EI; position papers 2 to 4 pages go into the proceedings but not IEEE Xplore
 - Double-blind review; submission via PaperPlaza; camera-ready up to 8 pages with extra page charges
 - Not listed in CORE ICORE2026 and not on the CCF 2026 list
@@ -41,13 +41,33 @@ editions:
     date: 2026-03-22
   - kind: camera_ready
     date: 2026-04-23
+- year: 2027
+  label: 23rd IEEE ARSO
+  start: 2027-03-13
+  end: 2027-03-15
+  location: Mountain View and Stanford, CA, USA
+  url: https://2027.ieee-arso.org/
+  deadlines:
+  - kind: submission
+    date: 2026-12-15
+    label: Regular and position papers
+  - kind: other
+    date: 2027-01-22
+    label: Organized session proposals
+  - kind: notification
+    date: 2027-01-31
+  - kind: camera_ready
+    date: 2027-02-15
 sources:
 - https://ieee-arso.org/
 - https://ieee-arso.org/contribute/
 - https://ieee-arso.org/wp-content/uploads/sites/789/IEEEARSO_2026_CfP_fino3.pdf
 - https://portal.core.edu.au/conf-ranks/?search=ARSO&by=all&source=ICORE2026
 - https://www.ccf.org.cn/Academic_Evaluation/By_category/ (CCF 2026 list, not listed)
+- https://2027.ieee-arso.org/
+- https://2027.ieee-arso.org/contribute/
+- https://2027.ieee-arso.org/conference-venue/
 unverified:
-- ARSO 2027 not announced on an official page yet
 - Region set to worldwide from the rotating host cities; earlier editions not checked on official pages
-last_verified: 2026-11-07
+- The 2027 paper deadline (2026-12-15) is struck through on the official page with no new date shown, so an extension could not be confirmed (checked 2027-01-01)
+last_verified: 2027-01-01

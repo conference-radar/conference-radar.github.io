@@ -4,8 +4,9 @@ full_name: International Workshop on Agentic AI Networking
 type: workshop
 tier: minor
 areas: [networking, ai]
-region: europe
+region: worldwide
 language: english
+frequency: annual
 organizer: Advanced Networking Technology and Security (ANTS) Lab, Ontario Tech University; co-sponsored by the IEEE ComSoc Network Intelligence sub-committee
 organizer_country: [canada]
 proceedings: IEEE Xplore
@@ -14,9 +15,9 @@ typical:
   deadline_months: [2]
   conference_months: [5]
 links:
-  website: https://businessandit.ontariotechu.ca/ants/conferences/agennet26.php
+  website: https://businessandit.ontariotechu.ca/ants/conferences/agennet27.php
 notes:
-- Workshop co-located with IEEE/IFIP NOMS; first held at NOMS 2026 in Rome
+- Workshop co-located with IEEE/IFIP NOMS; first held at NOMS 2026 in Rome, second at NOMS 2027 in Montreal
 - Topics are agentic AI for network control and management, multi-agent coordination, agentic Internet architecture and protocols, trust and safety
 - Full papers up to 6 pages in IEEE format including references; submission via the NOMS JEMS3 system
 - Accepted papers must be presented and go into the workshop proceedings and IEEE Xplore
@@ -37,12 +38,25 @@ editions:
     date: 2026-03-02
   - kind: camera_ready
     date: 2026-03-16
+- year: 2027
+  label: AgenNet 2027 (at NOMS 2027, May 10 or 14)
+  location: Montreal, Canada (with IEEE/IFIP NOMS 2027)
+  url: https://businessandit.ontariotechu.ca/ants/conferences/agennet27.php
+  deadlines:
+  - kind: submission
+    date: 2027-02-13
+  - kind: notification
+    date: 2027-03-05
+  - kind: camera_ready
+    date: 2027-03-12
 sources:
+- https://businessandit.ontariotechu.ca/ants/conferences/agennet27.php
+- https://noms2027.ieee-noms.org/authors/call-workshop-papers
 - https://businessandit.ontariotechu.ca/ants/conferences/agennet26.php
 - https://noms2026.ieee-noms.org/workshops
 - https://portal.core.edu.au/conf-ranks/?search=AgenNet&by=all&source=ICORE2026
 unverified:
 - Not listed in CORE ICORE2026 or the CCF list
 - The page gives only the extended submission deadline; the original deadline is not stated
-- No 2027 edition announced yet
-last_verified: 2026-11-07
+- "Exact day of the 2027 workshop: the page says May 10 or 14, 2027 (TBD)"
+last_verified: 2027-01-01

@@ -17,12 +17,12 @@ typical:
   deadline_months: [2]
   conference_months: [5]
 links:
-  website: https://emas.in.tu-clausthal.de/
+  website: https://emas-workshop.github.io/
   dblp: https://dblp.uni-trier.de/db/conf/emas
 notes:
 - Workshop on agent-oriented software engineering, programming multi-agent systems and declarative agent languages
 - Formed in 2012 at a Dagstuhl seminar as a merger of the AOSE, DALT and ProMAS workshops; first held in 2013
-- Held at AAMAS every year, so it follows AAMAS around the world (London 2023, Auckland 2024, Detroit 2025, Paphos 2026)
+- Held at AAMAS every year, so it follows AAMAS around the world (London 2023, Auckland 2024, Detroit 2025, Paphos 2026, Hanoi 2027)
 - Revised and extended papers appear afterwards in a Springer post-proceedings volume (EMAS 2023 -> LNCS 14378, EMAS 2024 -> LNCS 15152)
 - Regular (16 pages), short (8 pages), student (6 pages) and tool or demo (4 pages) papers in LNCS format via OpenReview; single-blind review
 - Two-day workshop with best paper and best student paper awards
@@ -53,6 +53,24 @@ editions:
     date: 2026-07-08
     tz: AoE
     label: Revised papers for LNAI post-proceedings
+- year: 2027
+  start: 2027-05-03
+  end: 2027-05-04
+  location: Hanoi, Vietnam (at AAMAS 2027)
+  url: https://emas-workshop.github.io/2027/
+  deadlines:
+  - kind: abstract
+    date: 2027-01-21
+    tz: AoE
+  - kind: submission
+    date: 2027-01-31
+    tz: AoE
+  - kind: notification
+    date: 2027-03-05
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-03-31
+    tz: AoE
 sources:
 - https://emas.in.tu-clausthal.de/
 - https://emas.in.tu-clausthal.de/2025/cfp
@@ -62,6 +80,6 @@ sources:
 - https://emas-workshop.github.io/2026/proceedings
 - https://cyprusconferences.org/aamas2026/workshops/
 - https://portal.core.edu.au/conf-ranks/?search=EMAS&by=all&source=ICORE2026
-unverified:
-- EMAS 2027 (expected at AAMAS 2027) not announced yet
-last_verified: 2026-10-17
+- https://emas-workshop.github.io/2027/
+- https://emas-workshop.github.io/2027/cfp/
+last_verified: 2027-01-01

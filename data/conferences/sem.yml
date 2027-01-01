@@ -15,14 +15,14 @@ typical:
   deadline_months: [2, 5]
   conference_months: [7, 11]
 links:
-  website: https://starsem2026.github.io/
+  website: https://starsem-2027.github.io/
 notes:
 - Organized and sponsored by ACL SIGLEX; proceedings in the ACL Anthology (volumes every year since 2012)
-- Co-located with a major ACL conference each year (EMNLP 2025 in Suzhou, ACL 2026 in San Diego), so the location
+- Co-located with a major ACL conference each year (EMNLP 2025 in Suzhou, ACL 2026 in San Diego, ACL 2027 in Kyoto), so the location
   follows that conference
 - Accepts direct submissions and ARR commitments; long papers up to 8 pages and short papers up to 4 pages (plus 1
   page each when accepted)
-- 2026 edition was a one-day event because of ACL venue size limits; travel support for student lead authors was
+- 2027 edition will also be a one-day event; the 2026 one was one day because of ACL venue size limits; travel support for student lead authors was
   offered in 2025
 - Not found in the ICORE2026 or CCF 2026 lists
 editions:
@@ -48,7 +48,32 @@ editions:
     date: 2026-05-20
     time: "23:59"
     tz: AoE
+- year: 2027
+  location: Kyoto, Japan (with ACL 2027, August 18 or 19, 2027)
+  url: https://starsem-2027.github.io/
+  deadlines:
+  - kind: submission
+    date: 2027-03-19
+    time: "23:59"
+    tz: AoE
+    label: Commitment of ARR-reviewed papers
+  - kind: submission
+    date: 2027-04-12
+    time: "23:59"
+    tz: AoE
+    label: Direct submission (long and short papers)
+  - kind: notification
+    date: 2027-05-22
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-06-12
+    time: "23:59"
+    tz: AoE
 sources:
+- https://starsem-2027.github.io/
+- https://starsem-2027.github.io/calls/
+- https://2027.aclweb.org/program/workshops/
 - https://starsem2026.github.io/
 - https://starsem2026.github.io/dates/
 - https://starsem2026.github.io/calls/
@@ -56,6 +81,6 @@ sources:
 - https://aclanthology.org/venues/starsem/
 - https://portal.core.edu.au/conf-ranks/?search=SEM&by=all&source=ICORE2026
 unverified:
-- '*SEM 2027 dates and location not yet announced as of 2026-10-11'
+- Exact day of *SEM 2027 not fixed yet (the site says August 18 or 19, 2027)
 - Not found in the ICORE2026 portal (searched SEM, Lexical, Computational Semantics), so no CORE rank is given
-last_verified: 2026-10-11
+last_verified: 2027-01-01

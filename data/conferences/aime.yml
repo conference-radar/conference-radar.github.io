@@ -45,12 +45,31 @@ editions:
   - kind: camera_ready
     date: 2026-04-30
     tz: AoE
+- year: 2027
+  label: 25th AIME
+  start: 2027-07-05
+  end: 2027-07-08
+  location: KIT Royal Tropical Institute, Amsterdam, Netherlands
+  url: https://aime27.aimedicine.info/
+  deadlines:
+  - kind: abstract
+    date: 2027-01-31
+    tz: AoE
+  - kind: submission
+    date: 2027-02-07
+    tz: AoE
+  - kind: notification
+    date: 2027-04-19
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-05-02
+    tz: AoE
 sources:
+- https://aime27.aimedicine.info/
+- https://aime27.aimedicine.info/call-for-papers/
 - https://aime26.aimedicine.info/
 - https://aime26.aimedicine.info/call-for-papers/
 - https://aime26.aimedicine.info/proceedings/
 - https://aimedicine.info/aime/
 - https://portal.core.edu.au/conf-ranks/?search=AIME&by=all&source=ICORE2026
-unverified:
-- AIME 2027 dates and location not announced on the society site as of 2026-10-11
-last_verified: 2026-10-11
+last_verified: 2027-01-01

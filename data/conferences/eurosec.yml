@@ -27,7 +27,7 @@ notes:
   via HotCRP
 - Welcomes early ideas, negative results, and reproduction or refutation of previous results; many papers later grow
   into full papers at top security venues
-- Location follows EuroSys (2024 Athens, 2025 Rotterdam, 2026 Edinburgh); registration goes through EuroSys
+- Location follows EuroSys (2024 Athens, 2025 Rotterdam, 2026 Edinburgh, 2027 Rabat); registration goes through EuroSys
 - Not listed in ICORE2026 or the CCF 2026 list
 editions:
 - year: 2025
@@ -60,7 +60,22 @@ editions:
     label: Extended from 2026-03-02
   - kind: camera_ready
     date: 2026-03-27
+- year: 2027
+  label: 20th EuroSec
+  start: 2027-04-19
+  end: 2027-04-19
+  location: Rabat, Morocco (with EuroSys 2027)
+  url: https://eurosec-workshop.github.io/
+  deadlines:
+  - kind: submission
+    date: 2027-01-22
+    tz: AoE
+  - kind: notification
+    date: 2027-03-05
+  - kind: camera_ready
+    date: 2027-03-19
 sources:
+- https://2027.eurosys.org/workshops.html
 - https://eurosec-workshop.github.io/
 - https://eurosec-workshop.github.io/eurosec-2025/index.html
 - https://secopera.eu/eurosec-2024/
@@ -72,7 +87,6 @@ sources:
 - https://portal.core.edu.au/conf-ranks/?search=EuroSec&by=all&source=ICORE2026&sort=atitle&page=1
 - https://github.com/WenyanLiu/CCFrank4dblp/blob/master/data/ccfRankUrl.js
 unverified:
-- EuroSec 2027 dates and deadlines (not announced yet; EuroSys 2027 is in Rabat, Morocco)
 - Acceptance rate (not published on the workshop site)
 - CCF 2026 list checked via the CCFrank4dblp mirror, not on ccf.org.cn directly (site blocks automated access)
-last_verified: 2026-10-04
+last_verified: 2027-01-01

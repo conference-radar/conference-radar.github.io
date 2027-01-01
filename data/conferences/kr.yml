@@ -16,8 +16,8 @@ rank:
   ccf: B
 acceptance_rate: 24.4% (2026, 112/459 across the three technical tracks; main track 24.8%)
 typical:
-  deadline_months: [2, 5]
-  conference_months: [7, 11]
+  deadline_months: [2, 4, 5]
+  conference_months: [7, 9, 11]
 links:
   website: https://kr.org/
   dblp: https://dblp.org/db/conf/kr/
@@ -27,7 +27,7 @@ notes:
 - Annual; rotates worldwide and is often co-located (FLoC 2026 in Lisbon, with ICAPS and CPAIOR in Melbourne 2025)
 - Main track plus special tracks (KR in the Wild, KR meets Machine Learning and Explanation in 2026), a Recently
   Published Research track, a Video track, workshops and a Doctoral Consortium
-- Deadline month varies with the conference date (February for July 2026, May for November 2025)
+- Deadline month varies with the conference date (February for July 2026, May for November 2025, April for September 2027)
 - "Acceptance rate: 24.4% in 2026 (112 of 459 submissions)"
 editions:
 - year: 2025
@@ -79,7 +79,33 @@ editions:
   - kind: camera_ready
     date: 2026-05-03
     tz: AoE
+- year: 2027
+  label: 24th conference
+  start: 2027-09-21
+  end: 2027-09-24
+  location: Buenos Aires, Argentina (workshops September 18 to 20)
+  url: https://kr.org/KR2027/
+  deadlines:
+  - kind: abstract
+    date: 2027-04-23
+    tz: AoE
+    label: Main track
+  - kind: submission
+    date: 2027-04-28
+    tz: AoE
+    label: Main track
+  - kind: notification
+    date: 2027-06-30
+    tz: AoE
+    label: Main track
+  - kind: camera_ready
+    date: 2027-07-14
+    tz: AoE
+    label: Main track
 sources:
+- https://kr.org/KR2027/
+- https://kr.org/KR2027/dates.html
+- https://kr.org/KR2027/call_main_track.html
 - https://kr.org/KR2026/
 - https://kr.org/KR2026/dates.html
 - https://kr.org/KR2025/
@@ -90,6 +116,6 @@ sources:
 - https://portal.core.edu.au/conf-ranks/?search=KR&by=acronym&source=ICORE2026
 - https://github.com/ccfddl/ccf-deadlines (CCF 2026 list PDF)
 unverified:
-- KR 2027 dates, location and deadlines (not announced yet; kr.org/KR2027/ is not public)
+- KR 2027 deadlines are from the preliminary call and cover the main track only; special track dates not announced as of 2027-01-01
 - CCF rank taken from the ccfddl copy of the CCF list; the official CCF page could not be loaded
-last_verified: 2026-10-04
+last_verified: 2027-01-01

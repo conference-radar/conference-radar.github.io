@@ -16,7 +16,7 @@ typical:
   deadline_months: [2]
   conference_months: [6]
 links:
-  website: https://www.art-science.org/nicograph/nicoint2026/
+  website: https://www.art-science.org/nicograph/nicoint2027/
 notes:
 - International conference on computer graphics, visual computing, interactive media and digital art, run by the
   Society for Art and Science (Japan); 25th edition in 2026
@@ -24,7 +24,9 @@ notes:
 - Accepted full (6 to 8 pages) and short (3 to 4 pages) papers are published by IEEE CPS and submitted to IEEE
   Xplore and the Computer Society digital library; posters (1 to 2 pages) are a separate later track, with a few strong posters invited to IEEE Xplore
 - Single-blind review; deadlines are 23:59 GMT
-- Held in Japan in June (Hokkaido 2023, Hachioji 2024, Kanazawa 2025, Nagoya 2026); online in 2021 (July) and 2022
+- The 2027 call says full and short papers are eligible for IEEE CPS publication, but acceptance does not guarantee it
+- A separate journal track runs as the co-located International Workshop for Science and Art, published as a special issue of the Journal of the Society for Art and Science
+- Held in Japan in June (Hokkaido 2023, Hachioji 2024, Kanazawa 2025, Nagoya 2026, Iizuka 2027); online in 2021 (July) and 2022
 - Not listed in the CORE portal (ICORE2026, 0 results); not on the CCF list
 editions:
 - year: 2025
@@ -69,6 +71,54 @@ editions:
     time: "23:59"
     tz: UTC
     label: Posters
+- year: 2027
+  start: 2027-06-11
+  end: 2027-06-13
+  location: Iizuka, Fukuoka, Japan (Kyushu Institute of Technology)
+  url: https://www.art-science.org/nicograph/nicoint2027/
+  deadlines:
+  - kind: submission
+    date: 2027-01-20
+    time: "23:59"
+    tz: UTC
+    label: Journal track
+  - kind: abstract
+    date: 2027-01-27
+    time: "23:59"
+    tz: UTC
+    label: Full/short papers
+  - kind: submission
+    date: 2027-02-03
+    time: "23:59"
+    tz: UTC
+    label: Full/short papers
+  - kind: notification
+    date: 2027-02-24
+    label: Journal track, first round
+  - kind: notification
+    date: 2027-03-18
+    label: Full/short papers
+  - kind: other
+    date: 2027-03-24
+    time: "23:59"
+    tz: UTC
+    label: Journal track resubmission
+  - kind: submission
+    date: 2027-03-29
+    time: "23:59"
+    tz: UTC
+    label: Posters
+  - kind: notification
+    date: 2027-04-05
+    label: Posters
+  - kind: camera_ready
+    date: 2027-04-12
+    time: "23:59"
+    tz: UTC
+    label: Full/short papers and posters
+  - kind: notification
+    date: 2027-04-19
+    label: Journal track, second round
 sources:
 - https://www.art-science.org/nicograph/nicoint2026/
 - https://www.art-science.org/nicograph/nicoint2025/
@@ -78,7 +128,8 @@ sources:
 - https://www.art-science.org/nicograph/nicoint2021/
 - https://www.art-science.org/nicograph/
 - https://portal.core.edu.au/conf-ranks/?search=NICOGRAPH&by=all&source=ICORE2026
+- https://www.art-science.org/nicograph/nicoint2027/
+- https://www.art-science.org/nicograph/nicoint2027-workshop/
 unverified:
-- NICOGRAPH International 2027 dates and venue not yet announced
 - Acceptance rate not published
-last_verified: 2026-10-31
+last_verified: 2027-01-01

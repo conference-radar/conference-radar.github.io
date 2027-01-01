@@ -17,14 +17,20 @@ typical:
   deadline_months: [12]
   conference_months: [5]
 links:
-  website: https://aast.edu/en/conferences/ICMSI2026/
+  website: https://aast.edu/en/conferences/ICMSI2027/index.php
 notes:
-- Held every May since 2024 at the AASTMT main campus in Alexandria, Egypt
+- Held every May from 2024 to 2026 and planned for June in 2027, at the AASTMT main campus in Alexandria, Egypt
 - Covers AI and machine learning, biomedical, security, IoT, energy and smart grid, and quantum computing
 - Accepted and presented papers that meet IEEE requirements are submitted to IEEE Xplore
 - Regular papers of 6 pages, blind review
 - Not listed in ICORE2026
 editions:
+- year: 2027
+  label: 4th edition
+  start: 2027-06-20
+  end: 2027-06-22
+  location: Alexandria, Egypt
+  url: https://aast.edu/en/conferences/ICMSI2027/index.php
 - year: 2026
   label: 3rd edition
   start: 2026-05-09
@@ -40,12 +46,14 @@ editions:
     date: 2026-03-31
     label: Camera-ready and registration
 sources:
+- https://aast.edu/en/conferences/ICMSI2027/index.php
+- https://aast.edu/en/conferences/ICMSI2027/contenttemp.php?page_id=101130002
 - https://aast.edu/en/conferences/ICMSI2026/
 - https://api.crossref.org/works/10.1109/icmisi69868.2026
 - https://api.crossref.org/works/10.1109/icmisi65108.2025
 - https://api.crossref.org/works/10.1109/icmisi61517.2024
 - https://portal.core.edu.au/conf-ranks/?search=ICMISI&by=all&source=ICORE2026
-last_verified: 2026-12-23
+last_verified: 2027-01-01
 unverified:
-- 2027 edition not announced on the official site yet
+- 2027 deadlines not announced yet; the 2027 site says paper submission opens soon and its linked call for papers is still the 2026 one (checked 2027-01-01)
 - Deadline time zone not stated

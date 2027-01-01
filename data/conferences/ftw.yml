@@ -7,7 +7,6 @@ areas: [software]
 region: worldwide
 language: english
 frequency: annual
-paused: "Not among the ICSE 2027 or FSE 2027 accepted workshops; no 2027 edition announced (checked 2026-12-23)"
 organizer: FTW organizing committee, co-located with ICSE (IEEE/ACM)
 organizer_country: [international]
 proceedings: ACM DL or IEEE Xplore (ICSE workshop proceedings; ACM in 2024 and 2026, IEEE in 2025)
@@ -16,11 +15,12 @@ typical:
   deadline_months: [11]
   conference_months: [4]
 links:
-  website: https://conf.researchr.org/series/ftw
+  website: https://gruberma.github.io/ftw/
 notes:
 - ICSE workshop on flaky tests and non-determinism in testing, aimed at both academia and industry
 - Held with ICSE since 2024; Lisbon 2024, Ottawa 2025, Rio de Janeiro 2026 (3rd edition)
-- Short papers up to 6 pages plus 2 pages of references (double-blind) or extended abstracts up to 2 pages (single-blind, APC free)
+- The workshop site says FTW will continue in 2027, with short papers up to 5 pages and extended abstracts up to 2 pages, both including references
+- In 2026, short papers up to 6 pages plus 2 pages of references (double-blind) or extended abstracts up to 2 pages (single-blind, APC free)
 - Program includes a keynote and a panel discussion with experts from academia and industry
 - 2026 proceedings in the ACM Digital Library as "Proceedings of the 2026 IEEE/ACM 3rd International Flaky Tests Workshop"
 - Not listed in the CORE portal (ICORE2026) or on the CCF 2026 list
@@ -40,6 +40,9 @@ editions:
   - kind: camera_ready
     date: 2026-01-26
     tz: AoE
+- year: 2027
+  url: https://gruberma.github.io/ftw/
+  status: tentative
 sources:
 - https://conf.researchr.org/home/icse-2026/ftw-2026
 - https://conf.researchr.org/series/ftw
@@ -48,7 +51,9 @@ sources:
 - https://doi.org/10.1145/3786178
 - https://doi.org/10.1145/3643656
 - https://portal.core.edu.au/conf-ranks/?search=FTW&by=all&source=ICORE2026
-last_verified: 2026-12-23
+- https://gruberma.github.io/ftw/
+- https://conf.researchr.org/track/icst-2027/icst-2027-workshops
+last_verified: 2027-01-01
 unverified:
-- FTW 2027 not announced (not among the ICSE 2027 workshops or FSE 2027 accepted workshops listed as of 2026-12-23)
+- The workshop site says FTW continues in 2027 but gives no dates, place or host conference as of 2027-01-01; it is not among the ICSE 2027, ICST 2027 or FSE 2027 accepted workshops
 - Acceptance rate not found on an official page

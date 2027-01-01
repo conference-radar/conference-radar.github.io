@@ -15,9 +15,9 @@ typical:
   deadline_months: [1, 2]
   conference_months: [5]
 links:
-  website: https://sites.google.com/view/3nd-ieee-ifip-noms-gain-ws/startseite
+  website: https://tutschku.github.io/gain2027/
 notes:
-- Co-located with IEEE/IFIP NOMS; third edition at NOMS 2026 in Rome (half-day, six papers plus a round table)
+- Co-located with IEEE/IFIP NOMS since 2024 (Seoul 2024, Honolulu 2025); third edition at NOMS 2026 in Rome (half-day, six papers plus a round table)
 - Generative AI and LLMs for network management along the FCAPS model; the 2026 scope adds agentic AI
 - Papers up to 6 pages in IEEE two-column format; submission via JEMS3; peer reviewed, in-person presentation expected
 - Accepted and presented papers go into the NOMS proceedings and are submitted to IEEE Xplore
@@ -39,12 +39,32 @@ editions:
   - kind: camera_ready
     date: 2026-03-22
     label: Moved from 2026-03-16
+- year: 2027
+  label: 4th GAIN (at NOMS 2027)
+  start: 2027-05-10
+  end: 2027-05-14
+  location: Montreal, Canada (with IEEE/IFIP NOMS 2027)
+  url: https://tutschku.github.io/gain2027/
+  deadlines:
+  - kind: submission
+    date: 2027-02-13
+    time: '23:59'
+    tz: AoE
+  - kind: notification
+    date: 2027-03-05
+    time: '23:59'
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-03-12
+    time: '23:59'
+    tz: AoE
 sources:
+- https://tutschku.github.io/gain2027/
+- https://noms2027.ieee-noms.org/ws4-generative-ai-network-management-gain
 - https://sites.google.com/view/3nd-ieee-ifip-noms-gain-ws/startseite
 - https://noms2026.ieee-noms.org/workshops
 - https://noms2026.ieee-noms.org/call-workshop-papers
 - https://portal.core.edu.au/conf-ranks/?search=GAIN&by=all&source=ICORE2026
 unverified:
-- Hosts of the 1st and 2nd editions not confirmed from an official page
-- No 2027 edition announced yet (NOMS 2027 workshops not published)
-last_verified: 2026-11-07
+- Exact workshop day within NOMS 2027 (10 or 14 May 2027) not fixed yet; the dates shown are those of NOMS 2027
+last_verified: 2027-01-01

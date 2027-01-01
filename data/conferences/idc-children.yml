@@ -62,21 +62,37 @@ editions:
   - kind: abstract
     date: 2027-01-18
     tz: AoE
-    label: Full and short papers
+    label: Full and short papers, pictorials
   - kind: submission
     date: 2027-01-25
     tz: AoE
-    label: Full and short papers
+    label: Full and short papers, pictorials
   - kind: notification
     date: 2027-03-22
     tz: AoE
+    label: Full and short papers, pictorials
   - kind: camera_ready
     date: 2027-04-19
     tz: AoE
+    label: Full and short papers, pictorials
+  - kind: other
+    date: 2027-03-22
+    tz: AoE
+    label: Work in progress submission
+  - kind: notification
+    date: 2027-04-12
+    tz: AoE
+    label: Work in progress
+  - kind: camera_ready
+    date: 2027-05-03
+    tz: AoE
+    label: Work in progress
 sources:
 - https://idc.hosting.acm.org/2027/
 - https://idc.hosting.acm.org/2027/calls/full-and-short-papers/
 - https://idc.hosting.acm.org/2027/calls/
+- https://idc.hosting.acm.org/2027/calls/pictorials/
+- https://idc.hosting.acm.org/2027/calls/work-in-progress/
 - https://idc.hosting.acm.org/2026/index.php
 - https://idc.hosting.acm.org/2026/calls/full-and-short-papers/
 - https://portal.core.edu.au/conf-ranks/?search=IDC&by=all&source=ICORE2026
@@ -84,4 +100,4 @@ sources:
 unverified:
 - ACM article processing charge rates for 2027 to be confirmed
 - CCF rank checked via the ccfddl mirror of the CCF 2026 list PDF, not on ccf.org.cn directly (site behind a captcha)
-last_verified: 2026-12-23
+last_verified: 2027-01-01

@@ -27,7 +27,8 @@ notes:
 - Regular papers up to 16 pages and short papers up to 6 pages excluding references, LIPIcs format
 - Lightweight double-blind review; submissions should come with a formalization or other evidence of an implementation
 - Joins FLoC every four years (Haifa 2022, Lisbon 2026); mostly held in Europe (Rome 2021, Bialystok 2023, Tbilisi
-  2024, Reykjavik 2025, Lisbon 2026)
+  2024, Reykjavik 2025, Lisbon 2026, Glasgow 2027)
+- The whole ITP 2027 event runs 2 to 7 August 2027; the conference itself is 3 to 6 August
 - CORE B (ICORE2026)
 editions:
 - year: 2026
@@ -46,15 +47,32 @@ editions:
     date: 2026-04-26
   - kind: camera_ready
     date: 2026-05-24
+- year: 2027
+  start: 2027-08-03
+  end: 2027-08-06
+  location: Glasgow, Scotland, UK (University of Strathclyde)
+  url: https://itp-conference-2027.github.io/
+  deadlines:
+  - kind: abstract
+    date: 2027-02-08
+    tz: AoE
+  - kind: submission
+    date: 2027-02-15
+    tz: AoE
+  - kind: notification
+    date: 2027-04-26
+  - kind: camera_ready
+    date: 2027-05-25
 sources:
+- https://itp-conference-2027.github.io/
+- https://itp-conference-2027.github.io/call-for/papers.html
 - https://itp-conference.github.io/
 - https://itp-conference-2026.github.io/
 - https://itp-conference-2026.github.io/cfp.html
 - https://www.floc26.org/
 - https://portal.core.edu.au/conf-ranks/?search=ITP&by=all&source=ICORE2026&sort=atitle&page=1
 - https://github.com/ccfddl/ccf-deadlines (CCF 2026 list mirror)
-last_verified: 2026-10-17
+last_verified: 2027-01-01
 unverified:
-- ITP 2027 not announced on the series site yet
 - Not in the CCF 2026 list per the ccfddl mirror of the list (ccf.org.cn is behind a captcha); rank.ccf left out
 - Region counts Tbilisi (Georgia, 2024) as Europe; Haifa 2022 was the only edition of the last six clearly outside Europe

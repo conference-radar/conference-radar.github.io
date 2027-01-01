@@ -17,11 +17,11 @@ typical:
   deadline_months: [1]
   conference_months: [5]
 links:
-  website: https://www-agent-sec.github.io/
+  website: https://wasst-workshop.github.io/
 notes:
 - Half-day, in-person workshop at The Web Conference 2027 on attacks on web agents, agent failures and malicious agents; first edition
 - Archival track with long papers up to 8 pages and short papers up to 4 pages, excluding references and appendices
-- Non-archival track for work already published or under review, up to 8 pages
+- Non-archival track also takes short and long papers
 - Accepted archival papers appear in the Companion Proceedings of The Web Conference 2027, subject to the camera-ready deadline
 - Double-blind review, ACM sigconf format, submission via OpenReview
 - Not listed in ICORE2026
@@ -30,22 +30,25 @@ editions:
   start: 2027-05-10
   end: 2027-05-11
   location: Dublin, Ireland (with The Web Conference 2027)
-  url: https://www-agent-sec.github.io/
+  url: https://wasst-workshop.github.io/
   deadlines:
   - kind: submission
-    date: 2027-01-04
-    time: "00:00"
-    tz: UTC
-    label: Both tracks
+    date: 2027-01-13
+    time: "23:59"
+    tz: AoE
+    label: Both tracks (extended from 2027-01-04)
   - kind: notification
     date: 2027-02-01
+    label: Common date of The Web Conference workshops
   - kind: camera_ready
     date: 2027-02-16
+    label: Common date of The Web Conference workshops
 sources:
-- https://www-agent-sec.github.io/
+- https://wasst-workshop.github.io/
 - https://www2027.thewebconf.org/workshops/
+- https://www2027.thewebconf.org/important-dates/
 - https://portal.core.edu.au/conf-ranks/?search=WASST&by=all&source=ICORE2026
 unverified:
 - Exact workshop day; The Web Conference workshops take place on May 10 and 11, 2027
-- The Web Conference page gives the workshop paper deadline as January 4, 2027 AoE; the WASST site says 00:00 UTC, which is earlier
-last_verified: 2026-12-23
+- The WASST site gives only the submission deadline and points to The Web Conference for other dates; the conference list still shows January 4, 2027 for workshop papers, and the common notification date may move for WASST
+last_verified: 2027-01-01

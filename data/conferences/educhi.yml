@@ -15,13 +15,13 @@ typical:
   deadline_months: [2, 3]
   conference_months: [5, 6, 7]
 links:
-  website: https://educhi.org/
+  website: https://educhi.acm.org/
 notes:
 - Annual symposium on HCI education research, pedagogy and teaching practice, run by the EduCHI Steering Committee in cooperation with ACM SIGCHI
 - Community founded in 2018; the 2023 symposium was a one-day event held as part of CHI 2023, and it has been standalone at a host university since 2024
 - Papers archived in the ACM DL via the ACM International Conference Proceedings Series; APC may apply for authors outside ACM Open
 - Double-blind review with at least three reviewers and a PC meeting; no page limit, 5,000 to 8,000 words expected for research papers
-- Also has lightning talks and a pedagogy workshop
+- Also has posters (they replace the lightning talks from 2027) and workshops, including a pedagogy workshop
 - Hybrid, with in-person and online-only registration (New York 2024, Bloomington 2025, Toronto 2026)
 - 21 paper presentations in 2026
 - Not listed in ICORE2026 or the CCF list
@@ -44,7 +44,38 @@ editions:
   - kind: camera_ready
     date: 2026-04-17
     tz: AoE
+- year: 2027
+  label: 9th symposium
+  start: 2027-06-22
+  end: 2027-06-24
+  location: Newcastle upon Tyne, UK (Northumbria University) and online
+  url: https://educhi.acm.org/2027/
+  deadlines:
+  - kind: abstract
+    date: 2027-02-05
+    tz: AoE
+    label: Papers
+  - kind: submission
+    date: 2027-02-12
+    tz: AoE
+    label: Papers
+  - kind: submission
+    date: 2027-02-19
+    tz: AoE
+    label: Posters and workshops
+  - kind: notification
+    date: 2027-03-26
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-04-09
+    tz: AoE
+    label: Initial upload to TAPS (updated manuscript on PCS due 2027-04-02)
 sources:
+- https://educhi.acm.org/
+- https://educhi.acm.org/2027/
+- https://educhi.acm.org/2027/contributing/papers/
+- https://educhi.acm.org/2027/contributing/posters/
+- https://educhi.acm.org/2027/contributing/workshops/
 - https://educhi.org/
 - https://educhi.org/2026/
 - https://educhi.org/2026/for-authors/papers/
@@ -52,8 +83,6 @@ sources:
 - https://educhi.org/2024/
 - https://educhi.org/2023/
 - https://portal.core.edu.au/conf-ranks/?search=EduCHI&by=all&source=ICORE2026&sort=atitle&page=1
-last_verified: 2026-10-17
+last_verified: 2027-01-01
 unverified:
-- EduCHI 2027 announced on educhi.org with host, location and dates TBA
-- "EduCHI 2026 dates: header says May 20 to 22, a later update says held May 21 to 22"
 - CCF absence checked via the CCFrank4dblp mirror of the CCF list, not on ccf.org.cn directly

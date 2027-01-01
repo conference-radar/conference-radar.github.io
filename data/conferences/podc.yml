@@ -23,8 +23,9 @@ links:
 notes:
 - Sponsored by ACM SIGACT and ACM SIGOPS; the leading venue for the theory of distributed computing
 - Proceedings published by ACM (ACM DL), fully open access from 2026; authors outside ACM Open pay an APC
-- Regular papers (first 10 pages carry the evaluation) and brief announcements (up to 5 pages)
-- Lightweight double-blind review; papers are expected to be presented in person (limited exceptions)
+- Regular papers (first 10 pages carry the evaluation until 2026; at most 15 pages without references for 2027) and brief announcements (up to 5 pages)
+- Lightweight double-blind review until 2026; 2027 submissions are not anonymous and will be posted publicly, with at most 5 regular submissions per author
+- Papers are expected to be presented in person (limited exceptions)
 - Selected papers invited to a special issue of Distributed Computing; up to two may be considered for JACM
 - Rotates between North America and Europe with occasional other hosts (Huatulco, Mexico 2025; Egham, UK 2026;
   Reykjavik, Iceland 2027)
@@ -52,6 +53,19 @@ editions:
   end: 2027-06-25
   location: Reykjavik, Iceland (Reykjavik University)
   url: https://www.podc.org/podc2027/
+  deadlines:
+  - kind: abstract
+    date: 2027-02-02
+    time: "23:59"
+    tz: AoE
+  - kind: submission
+    date: 2027-02-08
+    time: "23:59"
+    tz: AoE
+  - kind: other
+    date: 2027-02-28
+    tz: AoE
+    label: Workshop and tutorial proposals (second deadline)
 sources:
 - https://www.podc.org/
 - https://www.podc.org/podc2026/
@@ -61,7 +75,8 @@ sources:
 - https://www.podc.org/podc2025/
 - https://portal.core.edu.au/conf-ranks/?search=PODC&by=all&source=ICORE2026
 - https://github.com/ccfddl/ccf-deadlines
+- https://www.podc.org/podc2027/call-for-workshops-and-tutorials/
 unverified:
-- PODC 2027 deadlines not yet announced (call for papers page is a placeholder as of 2026-10-11)
 - CCF rank checked via the ccfddl mirror of the CCF 2026 list PDF, not on ccf.org.cn directly (site behind a captcha)
-last_verified: 2026-10-11
+- PODC 2027 rebuttal and notification dates are TBD on the official page (checked 2027-01-01)
+last_verified: 2027-01-01

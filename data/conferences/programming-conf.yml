@@ -19,6 +19,7 @@ links:
 notes:
 - "Journal-first: to present a research paper, authors submit to the Programming journal; papers accepted in the three issues of the preceding cycle are presented"
 - Journal has three submission deadlines per year (Feb 1, Jun 1 and Oct 1, AoE) with two rounds of review and a revision step
+- The next journal submission deadline is February 1, 2027 (AoE); it comes after the three issues presented at the 2027 conference
 - Journal is diamond open access, free for authors and readers, articles under a Creative Commons license
 - Several co-located workshops (MoreVMs, PX, Substrates, VIMPL, QP and others) with deadlines around December
 - Held in Europe most years (Lund 2024, Prague 2025, Munich 2026), Tokyo in 2023 and Kyoto in 2027; 2021 was online and 2022 was hybrid from Porto
@@ -84,10 +85,19 @@ editions:
   - kind: other
     date: 2027-02-08
     label: Substrates workshop demos and short talks
+  - kind: submission
+    date: 2027-02-04
+    tz: AoE
+    label: Posters and demos
+  - kind: notification
+    date: 2027-02-08
+    tz: AoE
+    label: Posters and demos
 sources:
 - https://2027.programming-conference.org/
 - https://2027.programming-conference.org/track/programming-2027-papers
 - https://2027.programming-conference.org/dates
+- https://2027.programming-conference.org/track/programming-2027-posters
 - https://2027.programming-conference.org/committee/programming-2027-organizing-committee
 - https://2026.programming-conference.org/
 - https://2026.programming-conference.org/track/programming-2026-papers
@@ -95,6 +105,7 @@ sources:
 - https://programming-journal.org/
 - https://aosa-inc.org/
 - https://portal.core.edu.au/conf-ranks/?search=programming&by=all&source=ICORE2026
-last_verified: 2026-12-23
+last_verified: 2027-01-01
 unverified:
 - Journal deadline dates for each issue are taken from the standard journal timeline (normal operation), not from an issue-specific announcement
+- The 2028 edition is not announced as of 2027-01-01

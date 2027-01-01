@@ -13,16 +13,17 @@ proceedings: IEEE Xplore
 archival: true
 typical:
   deadline_months: [5, 8]
-  conference_months: [9, 12]
+  conference_months: [8, 9, 12]
 links:
-  website: https://www.itc-asia.info.hiroshima-cu.ac.jp/2025/
+  website: https://www.castest.com.cn/itcasia_2026
 notes:
 - Asian offshoot of the IEEE International Test Conference (ITC), started in Taipei in 2017
 - Topics are VLSI and system test (DFT, ATPG, BIST, memory test, fault diagnosis, test for AI, hardware security)
 - Regular papers up to 6 pages in IEEE two-column format; at least one full registration per accepted paper
-- The 2023 call stated that papers go to IEEE Xplore; technically co-sponsored by the IEEE Computer Society in 2023
+- The 2023 and 2026 calls state that papers are submitted to IEEE Xplore; technically co-sponsored by the IEEE Computer Society in 2023
 - Outstanding papers can be invited in extended form to ITC in the US
 - The 2025 edition (9th) was held jointly with ATS 2025 alongside SEMICON Japan at Tokyo Big Sight, with one joint call for papers
+- The 2026 edition (10th) was a standalone conference in Ningbo, with a tutorial day before two days of sessions
 - Deadlines are usually extended several times
 - Not listed in ICORE2026
 editions:
@@ -39,7 +40,29 @@ editions:
     date: 2025-09-24
   - kind: camera_ready
     date: 2025-10-24
+- year: 2026
+  label: 10th edition
+  start: 2026-08-19
+  end: 2026-08-21
+  location: Ningbo Qianhu Hotel, Ningbo, China
+  url: https://www.castest.com.cn/itcasia_2026
+  deadlines:
+  - kind: abstract
+    date: 2026-04-25
+    label: Extended from 2026-04-18
+  - kind: submission
+    date: 2026-05-02
+    label: Regular papers (extended from 2026-04-25)
+  - kind: notification
+    date: 2026-06-21
+    label: Extended from 2026-05-29
+  - kind: camera_ready
+    date: 2026-07-05
 sources:
+- https://www.castest.com.cn/itcasia_2026
+- https://www.castest.com.cn/itcasia2026_cfp
+- https://www.castest.com.cn/itcasia2026_venue
+- https://www.castest.com.cn/itcasia2026_program
 - https://www.itc-asia.info.hiroshima-cu.ac.jp/2025/
 - https://www.itc-asia.info.hiroshima-cu.ac.jp/2025/call-for-papers/
 - https://www.itc-asia.info.hiroshima-cu.ac.jp/2025/wp-content/uploads/sites/6/2025/08/ats-itc-asia2025_cfp_v20250805_resized.pdf
@@ -48,8 +71,8 @@ sources:
 - https://www.itc-asia.info.hiroshima-cu.ac.jp/2023/call-for-papers/
 - https://portal.core.edu.au/conf-ranks/?search=ITC-Asia&by=all&source=ICORE2026
 unverified:
-- ITC-Asia 2026 (reportedly Ningbo, China, August 2026) not confirmed on an official page as of 2026-12-20; the official site still shows 2025 and /2026/ and /2027/ return 404
-- The 2025 call mentions official proceedings but does not name IEEE Xplore; IEEE Xplore is taken from the 2023 call
+- ITC-Asia 2027 not announced as of 2027-01-01
+- The 2026 camera-ready date is July 5 on the call poster of the official home page, but June 30 on the call for papers page
 - CCF 2026 list not checked directly (ccf.org.cn blocks automated access); no CCF rank recorded
 - dblp page not checked (bot check)
-last_verified: 2026-12-23
+last_verified: 2027-01-01

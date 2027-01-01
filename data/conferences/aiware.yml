@@ -15,10 +15,10 @@ typical:
   deadline_months: [2, 7]
   conference_months: [7, 11]
 links:
-  website: https://2026.aiwareconf.org/
+  website: https://2027.aiwareconf.org/
 notes:
 - ACM conference on AI-powered software and AI for software engineering, started in 2024
-- Co-located with a major SE conference (FSE 2024 in Porto de Galinhas, ASE 2025 in Seoul, FSE 2026 in Montreal), so the deadline month moves with the host
+- Co-located with a major SE conference (FSE 2024 in Porto de Galinhas, ASE 2025 in Seoul, FSE 2026 in Montreal, FSE 2027 in Shenzhen), so the deadline month moves with the host
 - Accepted papers published in the ACM Digital Library
 - Review on OpenReview; reviews become public once the author-reviewer discussion starts
 - Full papers 8 pages, short papers 2 to 4 pages, surveys 14 to 20 pages, ACM sigconf format
@@ -56,7 +56,29 @@ editions:
     date: 2026-03-28
   - kind: camera_ready
     date: 2026-05-07
+- year: 2027
+  label: 4th edition, with FSE 2027
+  start: 2027-07-13
+  end: 2027-07-14
+  location: Shenzhen, China
+  url: https://2027.aiwareconf.org/
+  deadlines:
+  - kind: submission
+    date: 2027-02-26
+    tz: AoE
+    label: Main track
+  - kind: notification
+    date: 2027-04-16
+    tz: AoE
+    label: Main track
+  - kind: camera_ready
+    date: 2027-05-14
+    tz: AoE
+    label: Main track
 sources:
+- https://2027.aiwareconf.org/
+- https://2027.aiwareconf.org/dates
+- https://2027.aiwareconf.org/track/aiware-2027-papers
 - https://2026.aiwareconf.org/
 - https://2026.aiwareconf.org/track/aiware-2026-papers
 - https://2026.aiwareconf.org/series/aiware
@@ -64,5 +86,5 @@ sources:
 - https://2025.aiwareconf.org/track/aiware-2025-papers
 - https://portal.core.edu.au/conf-ranks/?search=AIware&by=all&source=ICORE2026
 unverified:
-- AIware 2027 dates, location and host conference not yet announced
-last_verified: 2026-10-17
+- Dates of the AIware 2027 arXiv, benchmark and dataset, and industry demo tracks not announced yet (checked 2027-01-01)
+last_verified: 2027-01-01

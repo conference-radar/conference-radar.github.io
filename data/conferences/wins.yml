@@ -8,22 +8,37 @@ region: europe
 language: english
 frequency: annual
 organizer: BME Department of Telecommunications and Artificial Intelligence (TMIT) with BME HIT and HVT; 2026
-  edition a joint event with IFIP
+  and 2027 editions joint events with IFIP
 organizer_country: [europe]
-proceedings: Workshop proceedings PDF (organizer download; 2024 volume in the BME OMIKK repository)
-archival: false
+proceedings: IFIP Digital Library (announced for 2027; earlier volumes were PDFs from the organizers)
+archival: true
 typical:
   deadline_months: [12]
   conference_months: [2]
 links:
-  website: https://www.tmit.bme.hu/WINS2026
+  website: https://www.hit.bme.hu/page/WINS_2027
 notes:
 - Small workshop-style event at the Budapest University of Technology and Economics (BME), Hungary, each February
 - Topics span communication theory, quantum and optical comms, SDN/NFV, IoT, AI in networks and network security
 - Papers up to 6 pages in IEEE two-column format, submitted via EasyChair
-- 2023 and 2024 proceedings were posted for download by the organizers; no formal publisher named
+- 2023 and 2024 proceedings were posted for download by the organizers; the 2027 call says accepted papers go in the official proceedings in the IFIP Digital Library
 - Not listed in the CORE ICORE2026 portal or the CCF list
 editions:
+- year: 2027
+  start: 2027-02-08
+  end: 2027-02-09
+  url: https://www.hit.bme.hu/page/WINS_2027
+  deadlines:
+  - kind: abstract
+    date: 2026-12-21
+    label: Title and abstract (extended from 2026-12-14)
+  - kind: submission
+    date: 2026-12-28
+    label: Full papers (extended from 2026-12-21)
+  - kind: notification
+    date: 2027-01-12
+  - kind: camera_ready
+    date: 2027-01-28
 - year: 2026
   start: 2026-02-09
   end: 2026-02-10
@@ -41,12 +56,13 @@ editions:
   - kind: camera_ready
     date: 2026-02-03
 sources:
+- https://www.hit.bme.hu/page/WINS_2027
 - https://www.tmit.bme.hu/WINS2026
 - https://www.tmit.bme.hu/WINS_2024
 - https://www.tmit.bme.hu/WINS_2023
 - https://repozitorium.omikk.bme.hu/collections/adfe0950-6c27-4fa0-9205-6d7a05a2bec0
 - https://portal.core.edu.au/conf-ranks/?search=WINS&by=all&source=ICORE2026
-last_verified: 2026-12-23
+last_verified: 2027-01-01
 unverified:
 - The 2026 page does not say where the papers are published
-- No 2027 edition announced as of 2026-12-23 (https://www.tmit.bme.hu/WINS2027 returns 404)
+- The 2027 page does not state the venue as of 2027-01-01 (hosted by BME in Budapest; earlier editions were held at BME)

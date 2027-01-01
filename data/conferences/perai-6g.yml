@@ -7,7 +7,6 @@ areas: [networking, communications, ai]
 region: worldwide
 language: english
 frequency: annual
-paused: Not among the IEEE INFOCOM 2026 workshops or the 13 IEEE INFOCOM 2027 workshops (checked 2026-12-18)
 organizer: PerAI-6G organizers with IEEE INFOCOM (IEEE ComSoc)
 organizer_country: [international]
 proceedings: IEEE Xplore
@@ -16,14 +15,14 @@ typical:
   deadline_months: [1]
   conference_months: [5]
 links:
-  website: https://infocom2025.ieee-infocom.org/4th-workshop-pervasive-network-intelligence-6g-networks-perai-6g-call-papers.html
+  website: https://infocom2027.ieee-infocom.org/workshop-pervasive-network-intelligence-6g-networks-perai-6g-cfp
 notes:
 - One-day workshop co-located with IEEE INFOCOM; 4th edition held with INFOCOM 2025 in London
 - Accepted and presented papers appear in the IEEE INFOCOM workshop proceedings and IEEE Xplore
-- Papers up to 6 pages in IEEE two-column format including references, submitted via EDAS
+- Papers up to 6 pages in IEEE two-column format including references, submitted on reviewsdue.com in 2027
 - Topics are AI across end, edge and cloud in 6G, network slicing, distributed and federated learning, digital twins and space-air-ground networks
 - Steering committee Nirwan Ansari (NJIT) and Yang Xiao (University of Alabama)
-- Not on the IEEE INFOCOM 2026 or IEEE INFOCOM 2027 workshop lists
+- Not held with IEEE INFOCOM 2026; back on the IEEE INFOCOM 2027 workshop list
 - Not listed in ICORE2026
 editions:
 - year: 2025
@@ -40,15 +39,28 @@ editions:
   - kind: camera_ready
     date: 2025-02-26
     label: Firm
+- year: 2027
+  start: 2027-05-24
+  end: 2027-05-24
+  location: Honolulu, USA (with IEEE INFOCOM 2027)
+  url: https://infocom2027.ieee-infocom.org/workshop-pervasive-network-intelligence-6g-networks-perai-6g-cfp
+  deadlines:
+  - kind: submission
+    date: 2027-01-17
+  - kind: notification
+    date: 2027-02-02
+  - kind: camera_ready
+    date: 2027-02-16
 sources:
+- https://infocom2027.ieee-infocom.org/workshop-pervasive-network-intelligence-6g-networks-perai-6g-cfp
+- https://infocom2027.ieee-infocom.org/call-workshop-proposals
 - https://infocom2025.ieee-infocom.org/4th-workshop-pervasive-network-intelligence-6g-networks-perai-6g-call-papers.html
 - https://infocom2025.ieee-infocom.org/4th-workshop-pervasive-network-intelligence-6g-networks-perai-6g-committee.html
 - https://infocom2026.ieee-infocom.org/workshops
 - https://infocom2027.ieee-infocom.org/call-workshop-papers
 - https://portal.core.edu.au/conf-ranks/?search=PerAI-6G&by=all&source=ICORE2026&sort=atitle&page=1
 unverified:
-- 'No later edition found: not among the IEEE INFOCOM 2026 workshops or the 13 IEEE INFOCOM 2027 workshops (checked 2026-12-18)'
 - Host conferences of the first three editions not checked
 - Time zone of the deadlines (not stated on the workshop page)
 - CCF 2026 list not checked on ccf.org.cn directly; workshop not expected to be listed
-last_verified: 2026-12-23
+last_verified: 2027-01-01

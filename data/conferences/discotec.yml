@@ -62,6 +62,29 @@ editions:
   location: Augsburg, Germany (University of Augsburg)
   url: https://www.discotec.org/2027/
   status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2027-01-28
+    time: "23:59"
+    tz: AoE
+  - kind: submission
+    date: 2027-02-04
+    time: "23:59"
+    tz: AoE
+    label: Paper submission
+  - kind: other
+    date: 2027-02-11
+    time: "23:59"
+    tz: AoE
+    label: Artefact submission
+  - kind: notification
+    date: 2027-03-22
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-04-01
+    time: "23:59"
+    tz: AoE
 sources:
 - https://www.discotec.org/
 - https://www.discotec.org/2026/
@@ -76,6 +99,5 @@ sources:
 - https://portal.core.edu.au/conf-ranks/?search=DAIS&by=all&source=ICORE2026
 - https://portal.core.edu.au/conf-ranks/?search=FORTE&by=all&source=ICORE2026
 unverified:
-- DisCoTec 2027 paper deadlines are TBA on the official dates page (as of 2026-10-17)
 - FORTE CCF C taken from the CCFrank4dblp mirror of the CCF list (ccf.org.cn behind a captcha)
-last_verified: 2026-10-17
+last_verified: 2027-01-01

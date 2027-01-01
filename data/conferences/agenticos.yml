@@ -13,12 +13,12 @@ proceedings: Workshop website (PDFs of accepted papers, non-archival)
 archival: false
 typical:
   deadline_months: [2, 7]
-  conference_months: [3, 9]
+  conference_months: [3, 4, 9]
 links:
   website: https://os-for-agent.github.io/
 notes:
 - Workshop on OS abstractions, isolation, scheduling, state and observability for AI agent workloads
-- 1st edition at ASPLOS 2026 (Pittsburgh, March 2026), 2nd at SOSP 2026 (Prague, September 2026); two editions in 2026
+- 1st edition at ASPLOS 2026 (Pittsburgh, March 2026), 2nd at SOSP 2026 (Prague, September 2026), 3rd at ASPLOS 2027 (Heraklion, April 2027)
 - No formal proceedings; accepted papers appear only on the workshop website, so later publication elsewhere is allowed
 - Two tracks, vision papers (1 to 2 pages) and research papers (up to 6 pages), excluding references, ACM double-column format
 - At least two reviews per paper (single-blind at ASPLOS 2026, double-blind at SOSP 2026); submissions under review elsewhere are accepted
@@ -56,7 +56,13 @@ editions:
   - kind: camera_ready
     date: 2026-08-29
     label: 2nd AgenticOS (SOSP 2026)
+- year: 2027
+  label: 3rd AgenticOS
+  location: Heraklion, Crete, Greece (ASPLOS 2027)
+  url: https://www.asplos-conference.org/asplos2027/workshops-and-tutorials/
 sources:
+- https://www.asplos-conference.org/asplos2027/workshops-and-tutorials/
+- https://www.asplos-conference.org/asplos2027/call-for-workshops-and-tutorials/
 - https://os-for-agent.github.io/
 - https://os-for-agent.github.io/asplos-2026.html
 - https://sigops.org/s/conferences/sosp/2026/workshops.html
@@ -64,6 +70,6 @@ sources:
 - https://portal.core.edu.au/conf-ranks/?search=AgenticOS&by=all&source=ICORE2026
 unverified:
 - Original (pre-extension) SOSP 2026 submission deadline not shown on the site
-- No 3rd edition announced as of 2026-11-07
+- Exact day and deadlines of the 3rd edition not announced as of 2027-01-01 (ASPLOS 2027 workshops are on April 11 and 12, 2027; the workshop site still shows the 2nd edition)
 - Not in the CCF 2026 list as far as checked (workshop)
-last_verified: 2026-11-07
+last_verified: 2027-01-01

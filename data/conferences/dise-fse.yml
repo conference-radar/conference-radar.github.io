@@ -4,22 +4,22 @@ full_name: International Workshop on Data Intensive Software Engineering
 type: workshop
 tier: minor
 areas: [software, data, ai]
-region: north-america
+region: worldwide
 language: english
-organizer: DISE workshop organizers (UCLA, Virginia Tech, Concordia University, University of Waterloo, CUHK, Singapore Management University, University College Dublin); co-located with ACM FSE
+organizer: DISE workshop organizers (UCLA, Virginia Tech, Concordia University, University of Waterloo, CUHK Shenzhen, Singapore Management University, National University of Singapore, Amazon Web Services); co-located with ACM FSE
 organizer_country: [usa, canada]
-proceedings: ACM DL (FSE 2026 workshop proceedings)
+proceedings: ACM DL (FSE workshop proceedings)
 archival: true
 typical:
   deadline_months: [2]
   conference_months: [7]
 links:
-  website: https://seed-vt.github.io/dise/
+  website: https://seed-vt.github.io/dise-2027/
 notes:
 - One-day workshop on testing, debugging, monitoring and log analytics of data-intensive and AI-enabled software systems
 - First edition co-located with ACM FSE 2026 in Montreal (Concordia SGW campus) on 5 July 2026
-- Position statements (2 pages), short papers (4+1 pages), full papers (10+2 pages) and non-archival arXiv presentations; FSE industry track format, double-blind review via HotCRP
-- Full and short papers appear in the FSE 2026 workshop proceedings; position statements and arXiv presentations are non-archival
+- "2027: position statements (1 to 2 pages), extended abstracts (up to 5 pages), long papers (6 to 10 pages) and arXiv presentations; HotCRP, double-blind review except for arXiv presentations (suitability review)"
+- Extended abstracts and long papers appear in the FSE workshop proceedings; position statements and arXiv presentations are non-archival
 - Breakout sessions aim at a joint community article (for example in IEEE Software)
 - Not listed in CORE ICORE2026 or the CCF 2026 list
 editions:
@@ -40,14 +40,26 @@ editions:
     tz: AoE
 - year: 2027
   label: Second edition, with ACM FSE 2027
+  start: 2027-07-12
+  end: 2027-07-12
   location: Shenzhen, China (co-located with ACM FSE 2027)
-  url: https://conf.researchr.org/track/fse-2027/fse-2027-workshops
+  url: https://seed-vt.github.io/dise-2027/
+  deadlines:
+  - kind: submission
+    date: 2027-02-11
+    tz: AoE
+  - kind: notification
+    date: 2027-03-18
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-04-01
+    tz: AoE
 sources:
+- https://seed-vt.github.io/dise-2027/
 - https://seed-vt.github.io/dise/
 - https://conf.researchr.org/home/fse-2026/dise-2026
 - https://conf.researchr.org/track/fse-2027/fse-2027-workshops
 - https://portal.core.edu.au/conf-ranks/?search=DISE&by=all&source=ICORE2026
 unverified:
-- DISE 2027 is accepted at FSE 2027 (July 12-16, 2027, Shenzhen), but its dedicated website, exact workshop day, and confirmed deadlines are not yet announced (FSE 2027 suggests Feb 11, 2027 for workshop paper submissions and sets a hard camera-ready deadline of Apr 8, 2027)
 - DBLP page not checked (dblp.org blocks automated access)
-last_verified: 2026-12-23
+last_verified: 2027-01-01

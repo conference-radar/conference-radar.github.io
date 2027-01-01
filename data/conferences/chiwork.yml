@@ -55,13 +55,33 @@ editions:
   - kind: notification
     date: 2027-03-30
     label: Full papers
+  - kind: camera_ready
+    date: 2027-04-20
+    label: Full papers
+  - kind: other
+    date: 2027-02-18
+    tz: AoE
+    label: Workshop proposals
+  - kind: submission
+    date: 2027-04-01
+    tz: AoE
+    label: Late-breaking work and demos
+  - kind: notification
+    date: 2027-05-17
+    label: Late-breaking work and demos
+  - kind: camera_ready
+    date: 2027-05-31
+    label: Late-breaking work and demos
 sources:
 - https://chiwork.org/
+- https://chiwork.org/27/
+- https://chiwork.org/27/call-for-papers/
+- https://chiwork.org/27/call-for-workshops/
+- https://chiwork.org/27/call-for-late-breaking-work-demos/
 - https://chiwork.org/26
 - https://chiwork.org/26/call-for-papers/
 - https://chiwork.org/25
 - https://portal.core.edu.au/conf-ranks/?search=CHIWORK&by=all&source=ICORE2026
 unverified:
-- The 2027 site does not yet state the proceedings publisher; ACM DL is taken from the 2026 call for papers
-- Camera-ready and other track deadlines for 2027 are not announced yet
-last_verified: 2026-10-17
+- Student consortium dates for 2027 are not announced yet (checked 2027-01-01)
+last_verified: 2027-01-01

@@ -63,19 +63,44 @@ editions:
   end: 2027-08-10
   location: Denver, CO, USA
   url: https://www.usenix.org/conference/soups2027
-  deadlines: []
+  deadlines:
+  - kind: abstract
+    date: 2027-02-18
+    time: '23:59'
+    tz: AoE
+    label: Mandatory paper registration
+  - kind: submission
+    date: 2027-02-25
+    time: '23:59'
+    tz: AoE
+  - kind: other
+    date: 2027-03-30
+    time: '23:59'
+    tz: AoE
+    label: Early rejection notification
+  - kind: other
+    date: 2027-04-16
+    label: Author response period (until 2027-04-23)
+  - kind: notification
+    date: 2027-05-11
+    time: '23:59'
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-06-17
+    time: '23:59'
+    tz: AoE
 sources:
 - https://soups.page/
 - https://soups.page/cfp.html
 - https://www.usenix.org/conferences/upcoming
 - https://www.usenix.org/conference/soups2027
+- https://www.usenix.org/conference/soups2027/call-for-papers
 - https://www.usenix.org/conference/usenixsecurity27
 - https://www.usenix.org/conference/soups2026
 - https://www.usenix.org/sites/default/files/soups2025_message.pdf
 - https://portal.core.edu.au/conf-ranks/?search=SOUPS&by=all&source=ICORE2026&sort=atitle&page=1
 - https://github.com/ccfddl/ccf-deadlines
 unverified:
-- SOUPS 2027 CFP deadlines not yet announced (typically mid February)
 - SOUPS 2026 acceptance rate not found (full proceedings front matter not checked)
 - Registration fee not found
-last_verified: 2026-09-28
+last_verified: 2027-01-01

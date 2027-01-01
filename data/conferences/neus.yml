@@ -17,7 +17,7 @@ typical:
 links:
   website: https://www.neusconference.org/
 notes:
-- Started in 2024 (UC Berkeley), then 2025 University of Pennsylvania and 2026 University of Southern California
+- Started in 2024 (UC Berkeley), then 2025 University of Pennsylvania, 2026 University of Southern California and 2027 Vanderbilt University
 - Covers neuro-symbolic AI at the meeting point of machine learning, control and cyber-physical systems, and formal methods
 - All accepted papers appear in PMLR (volume 288 for 2025)
 - "Paper types: research papers (up to 10 pages), tutorial papers (20 to 30 pages), challenge problem and case study papers"
@@ -52,15 +52,30 @@ editions:
   - kind: camera_ready
     date: 2026-05-15
     label: Pre-conference final versions
+- year: 2027
+  label: 4th edition
+  start: 2027-06-02
+  end: 2027-06-04
+  location: Nashville, Tennessee, USA
+  url: https://cps-vo.org/group/neus-2027
+  deadlines:
+  - kind: submission
+    date: 2027-02-15
+  - kind: notification
+    date: 2027-04-06
+  - kind: camera_ready
+    date: 2027-05-04
+    label: Pre-conference final versions
 sources:
+- https://cps-vo.org/group/neus-2027
+- https://cps-vo.org/group/neus-2027/venue
 - https://www.neusconference.org/
 - https://sites.google.com/usc.edu/neus2026/home
 - https://sites.google.com/usc.edu/neus2026/organization
 - https://neus-2025.github.io/index.html
 - https://proceedings.mlr.press/v288/
 - https://portal.core.edu.au/conf-ranks/?search=NeuS&by=all&source=ICORE2026
-last_verified: 2026-10-17
+last_verified: 2027-01-01
 unverified:
-- NeuS 2027 dates and location not yet announced
 - Original 2026 submission deadline before the extension is not stated on the official page
 - Not found in ICORE2026 or the CCF list

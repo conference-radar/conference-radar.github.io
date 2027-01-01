@@ -28,15 +28,18 @@ notes:
 editions:
 - year: 2027
   start: 2027-05-10
-  end: 2027-05-11
+  end: 2027-05-10
   location: Dublin, Ireland (with The Web Conference 2027)
   url: https://greenweb27.github.io/
   deadlines:
   - kind: submission
-    date: 2027-01-04
+    date: 2027-01-11
+    time: "23:59"
     tz: AoE
+    label: All paper types (extended from 2027-01-04)
   - kind: notification
-    date: 2027-02-01
+    date: 2027-02-08
+    label: Moved from 2027-02-01
   - kind: camera_ready
     date: 2027-02-16
     tz: AoE
@@ -44,6 +47,4 @@ sources:
 - https://greenweb27.github.io/
 - https://www2027.thewebconf.org/workshops/
 - https://portal.core.edu.au/conf-ranks/?search=GreenWeb&by=all&source=ICORE2026
-unverified:
-- Exact workshop day; The Web Conference workshops take place on May 10 and 11, 2027
-last_verified: 2026-12-23
+last_verified: 2027-01-01

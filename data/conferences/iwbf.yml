@@ -7,7 +7,7 @@ areas: [security, vision]
 region: europe
 language: english
 frequency: annual
-organizer: IWBF advisory board with a different European host institution each year (EURECOM in 2026), publicity with the European Association for Biometrics (EAB)
+organizer: IWBF advisory board with a different host institution each year (EURECOM in 2026, RMIT University in 2027), publicity with the European Association for Biometrics (EAB)
 organizer_country: [europe]
 proceedings: IEEE Xplore
 archival: true
@@ -16,10 +16,10 @@ typical:
   deadline_months: [1, 2]
   conference_months: [4]
 links:
-  website: https://iwbf2026.github.io/
+  website: https://events.rmit.edu.au/event/iwbf2027/
 notes:
 - Standalone two-day workshop on biometrics, multimedia forensics, deepfake detection and forensic science
-- 14th edition in 2026; recent editions in Rome 2021, Salzburg 2022, Barcelona 2023, Enschede 2024, Munich 2025 and Sophia Antipolis 2026
+- 14th edition in 2026; recent editions in Rome 2021, Salzburg 2022, Barcelona 2023, Enschede 2024, Munich 2025 and Sophia Antipolis 2026; the 15th edition is in Melbourne in 2027
 - Papers up to 6 pages in IEEE format, double-blind review; proceedings in IEEE Xplore
 - Regular, position and blue sky papers accepted
 - One author must register at the regular rate and present in person
@@ -43,7 +43,24 @@ editions:
     date: 2026-03-15
     time: "23:59"
     tz: CET
+- year: 2027
+  start: 2027-04-01
+  end: 2027-04-02
+  location: RMIT City Campus, Melbourne, Australia
+  url: https://events.rmit.edu.au/event/iwbf2027/
+  status: tentative
+  deadlines:
+  - kind: submission
+    date: 2027-01-15
+    label: Papers (listed as expected date)
+  - kind: notification
+    date: 2027-02-19
+  - kind: camera_ready
+    date: 2027-03-05
 sources:
+- https://events.rmit.edu.au/event/iwbf2027/
+- https://events.rmit.edu.au/event/iwbf2027/information-for-authors
+- https://eab.org/events/upcoming_events.html
 - https://iwbf2026.github.io/
 - https://iwbf2026.github.io/callforpapers.html
 - https://iwbf2026.github.io/papersubmission.html
@@ -52,6 +69,7 @@ sources:
 - https://doi.org/10.1109/iwbf68042.2026
 - https://api.crossref.org/works?query.bibliographic=International+Workshop+on+Biometrics+and+Forensics+IWBF&filter=type:proceedings
 - https://portal.core.edu.au/conf-ranks/?search=IWBF&by=all&source=ICORE2026&sort=atitle&page=1
-last_verified: 2026-10-17
+last_verified: 2027-01-01
 unverified:
-- 2027 edition not yet announced
+- IWBF 2027 key dates are listed as expected on the official page
+- IEEE Xplore inclusion of IWBF 2027 is pending approval according to the official page

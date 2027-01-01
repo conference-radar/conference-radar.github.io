@@ -26,6 +26,7 @@ links:
 notes:
 - Flagship IACR general conference, held every August at UCSB in Santa Barbara, USA
 - Two-round double-blind review with a rebuttal phase; proceedings in Springer LNCS
+- From 2027, papers must be registered one week before the submission deadline; each person may co-author at most five submissions
 - Affiliated workshops run on the weekend before the main conference
 - Authors may present in person or remotely by uploading a video (2026 CFP)
 - Students presenting accepted papers get registration waived; limited IACR stipends for others
@@ -53,6 +54,38 @@ editions:
   - kind: camera_ready
     date: 2026-06-08
     label: Final versions due
+- year: 2027
+  start: 2027-08-16
+  end: 2027-08-19
+  location: Santa Barbara, USA
+  url: https://crypto.iacr.org/2027/
+  deadlines:
+  - kind: abstract
+    date: 2027-02-04
+    time: "23:59"
+    tz: AoE
+    label: Mandatory paper registration
+  - kind: submission
+    date: 2027-02-11
+    time: "23:59"
+    tz: AoE
+    label: Paper submission
+  - kind: notification
+    date: 2027-03-28
+    label: First round notification
+  - kind: other
+    date: 2027-04-04
+    time: "23:59"
+    tz: AoE
+    label: Rebuttal deadline
+  - kind: notification
+    date: 2027-05-07
+    label: Final notification
+  - kind: camera_ready
+    date: 2027-06-08
+    time: "23:59"
+    tz: AoE
+    label: Final versions due
 sources:
 - https://crypto.iacr.org/2026/
 - https://crypto.iacr.org/2026/callforpapers.php
@@ -61,7 +94,6 @@ sources:
 - https://iacr.org/events/
 - https://portal.core.edu.au/conf-ranks/?search=CRYPTO&by=all&source=ICORE2026&sort=atitle&page=1
 - https://link.springer.com/book/10.1007/978-3-032-01855-7
-unverified:
-- 'CRYPTO 2027 dates and deadline are not yet announced (crypto.iacr.org/2027 returns 404, not on the IACR calendar);
-  by pattern: February deadline, August conference in Santa Barbara'
-last_verified: 2026-09-28
+- https://crypto.iacr.org/2027/
+- https://crypto.iacr.org/2027/callforpapers.php
+last_verified: 2027-01-01

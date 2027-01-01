@@ -13,7 +13,7 @@ archival: true
 rank:
   core: Unranked
 typical:
-  deadline_months: [1]
+  deadline_months: [2]
   conference_months: [5]
 links:
   website: https://pdmai-dasfaa27.github.io/
@@ -34,9 +34,10 @@ editions:
   status: tentative
   deadlines:
   - kind: submission
-    date: 2027-01-30
+    date: 2027-02-10
     time: "23:59"
     tz: AoE
+    label: Papers (extended from 2027-01-30)
   - kind: notification
     date: 2027-03-01
   - kind: camera_ready
@@ -45,7 +46,7 @@ sources:
 - https://pdmai-dasfaa27.github.io/
 - https://dasfaa2027.github.io/CallforWorkshops/list.htm
 - https://portal.core.edu.au/conf-ranks/?search=PDMAI&by=all&source=ICORE2026
-last_verified: 2026-12-23
+last_verified: 2027-01-01
 unverified:
 - The exact workshop day is not announced; the dates shown are those of DASFAA 2027
 - The workshop page says its dates will be adjusted to the official DASFAA 2027 workshop timeline

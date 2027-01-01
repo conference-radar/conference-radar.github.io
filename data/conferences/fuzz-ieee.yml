@@ -28,6 +28,8 @@ notes:
 - Proceedings in IEEE Xplore; a paper appears only if an author registers and presents it, in person or online (WCCI 2026)
 - WCCI 2026 allowed in-person or online presentation at the same fee; one regular registration covers up to two papers
 - FUZZ-IEEE 2027 is in Sydney, Australia (10 to 13 July 2027), organized by the University of Technology Sydney
+- FUZZ-IEEE 2027 uses double-anonymous review; full papers up to 6 pages with references, plus up to 2 extra pages at a charge
+- New in 2027, Companion Proceedings with invited short papers (up to 3 pages) from selected submissions not accepted as full papers
 editions:
 - year: 2026
   label: Part of IEEE WCCI 2026
@@ -67,11 +69,22 @@ editions:
     label: Full papers
   - kind: notification
     date: 2027-04-01
+  - kind: submission
+    date: 2027-04-16
+    label: Companion Proceedings short papers (by invitation)
+  - kind: notification
+    date: 2027-04-25
+    label: Companion Proceedings short papers
   - kind: camera_ready
     date: 2027-05-01
+  - kind: camera_ready
+    date: 2027-05-05
+    label: Companion Proceedings short papers
 sources:
 - https://attend.ieee.org/fuzz-2027/
 - https://attend.ieee.org/fuzz-2027/call-for-proposals/
+- https://attend.ieee.org/fuzz-2027/initial-author-instructions/
+- https://attend.ieee.org/fuzz-2027/companion-proceedings/
 - https://attend.ieee.org/wcci-2026/
 - https://attend.ieee.org/wcci-2026/important-dates-deadlines/
 - https://attend.ieee.org/wcci-2026/fuzz-ieee-2026/
@@ -83,6 +96,6 @@ sources:
 unverified:
 - FUZZ-IEEE acceptance rate (no official figure found)
 - Time zone of FUZZ-IEEE 2027 deadlines and specific venue in Sydney (not stated on the site yet)
-- Page limit and extra page fee (not stated on the current WCCI 2026 pages)
+- FUZZ-IEEE 2027 registration fees and extra page fee (registration page not available yet)
 - CCF rank (not found in the CCFrank4dblp mirror; ccf.org.cn is behind a captcha)
-last_verified: 2026-12-23
+last_verified: 2027-01-01

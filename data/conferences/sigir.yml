@@ -95,6 +95,49 @@ editions:
     time: "23:59"
     tz: AoE
     label: Short papers
+  - kind: abstract
+    date: 2027-01-14
+    time: "23:59"
+    tz: AoE
+    label: Industry papers
+  - kind: submission
+    date: 2027-01-21
+    time: "23:59"
+    tz: AoE
+    label: Industry papers, presentation and panel proposals
+  - kind: abstract
+    date: 2027-01-28
+    time: "23:59"
+    tz: AoE
+    label: Perspectives papers
+  - kind: submission
+    date: 2027-02-04
+    time: "23:59"
+    tz: AoE
+    label: Perspectives papers
+  - kind: notification
+    date: 2027-04-12
+    tz: AoE
+    label: Perspectives papers
+  - kind: abstract
+    date: 2027-02-04
+    time: "23:59"
+    tz: AoE
+    label: Resources, reproducibility and demonstration papers
+  - kind: submission
+    date: 2027-02-11
+    time: "23:59"
+    tz: AoE
+    label: Resources, reproducibility and demonstration papers
+  - kind: notification
+    date: 2027-04-05
+    tz: AoE
+    label: Resources, reproducibility and demonstration papers, industry track
+  - kind: camera_ready
+    date: 2027-04-30
+    time: "23:59"
+    tz: AoE
+    label: Resources, reproducibility, demonstration, perspectives and industry papers
 sources:
 - https://sigir2027.org/
 - https://sigir2027.org/pages/submit-tracks.html
@@ -109,4 +152,4 @@ sources:
 unverified:
 - 'SIGIR 2026 full paper acceptance: a third-party aggregator reports 18.3% (233/1271) and the program lists 234
   accepted full papers; no official submission count found, so the acceptance_rate field is left empty'
-last_verified: 2026-12-23
+last_verified: 2027-01-01

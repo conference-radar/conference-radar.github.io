@@ -86,10 +86,23 @@ editions:
     time: "23:59"
     tz: AoE
     label: Main track
+  - kind: other
+    date: 2027-03-22
+    tz: AoE
+    label: Posters submission
+  - kind: notification
+    date: 2027-04-15
+    tz: AoE
+    label: Posters
+  - kind: camera_ready
+    date: 2027-04-22
+    tz: AoE
+    label: Posters
 sources:
 - https://www.computingfrontiers.org/2027/
 - https://www.computingfrontiers.org/2027/cfp.html
 - https://www.computingfrontiers.org/2027/assets/cf27-deadlines.ics
+- https://www.computingfrontiers.org/2027/posters.html
 - https://www.computingfrontiers.org/2026/
 - https://www.computingfrontiers.org/2025/
 - https://www.computingfrontiers.org/2024/
@@ -99,7 +112,7 @@ sources:
 - https://portal.core.edu.au/conf-ranks/?search=Computing+Frontiers&by=all&source=ICORE2026
 - https://www.ccf.org.cn/Academic_Evaluation/ARCH_DCP_SS/
 unverified:
-- CF 2027 artifact submission and notification dates are TBD on the official CFP page as of 2026-12-19
+- CF 2027 artifact submission and notification dates are TBD on the official CFP page as of 2027-01-01
 - CCF rank checked via the ccfddl mirror of the CCF 2026 list PDF, not on ccf.org.cn directly (site behind a captcha)
 - Acceptance rate not stated on the official site
-last_verified: 2026-12-23
+last_verified: 2027-01-01

@@ -49,8 +49,17 @@ editions:
   location: Seattle, USA (with IPDPS 2027)
   url: https://www.intel4ec-workshop.nl/intel4ec-2027
   deadlines:
+  - kind: submission
+    date: 2027-01-15
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-02-26
+    time: "23:59"
+    tz: AoE
   - kind: camera_ready
     date: 2027-03-06
+    time: "23:59"
     tz: AoE
 sources:
 - https://www.intel4ec-workshop.nl/
@@ -65,6 +74,4 @@ sources:
 - https://www.ipdps.org/ipdps2026/2026-workshops.html
 - https://www.ipdps.org/ipdps2027/2027-workshops.html
 - https://portal.core.edu.au/conf-ranks/?search=Intel4EC&by=all&source=ICORE2026
-unverified:
-- 2027 submission and notification dates are TBA on the official site
-last_verified: 2026-11-07
+last_verified: 2027-01-01

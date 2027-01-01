@@ -32,10 +32,10 @@ editions:
   url: https://ieeesoutheastcon.org/
   deadlines:
   - kind: submission
-    date: 2026-12-31
+    date: 2027-01-15
     time: "23:59"
     tz: EST
-    label: Regular papers and extended abstracts
+    label: Regular papers and extended abstracts (extended from 2026-12-31)
   - kind: camera_ready
     date: 2027-02-25
 sources:
@@ -46,10 +46,8 @@ sources:
 - https://api.crossref.org/works?query.bibliographic=SoutheastCon+2026&filter=type:proceedings
 - https://portal.core.edu.au/conf-ranks/?search=SoutheastCon&by=all&source=ICORE2026&sort=atitle&page=1
 unverified:
-- The call for papers (marked draft) gives the submission window as September 15 to December 30, 2026, while the
-  submission instructions page says December 31, 2026 at 11:59 p.m. US Eastern Time
 - The home page gives April 15-18, 2027, while the submission instructions list in-person presentations on April
   16-17 and virtual presentations on April 9-11, 2027
 - Past locations taken from IEEE proceedings metadata via Crossref; dates of the 2026 edition not shown on the
   official site any more
-last_verified: 2026-12-23
+last_verified: 2027-01-01

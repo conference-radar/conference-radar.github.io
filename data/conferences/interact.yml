@@ -87,6 +87,14 @@ editions:
   - kind: notification
     date: 2027-05-25
     label: Short papers and other tracks
+  - kind: notification
+    date: 2027-02-16
+    label: Workshop proposals
+  - kind: camera_ready
+    date: 2027-06-07
+    time: "23:59"
+    tz: AoE
+    label: Short papers and other tracks (not for doctoral consortium)
   - kind: camera_ready
     date: 2027-06-07
     time: "23:59"
@@ -96,6 +104,8 @@ sources:
 - https://interact2027.org/
 - https://interact2027.org/calls/
 - https://interact2027.org/full-papers/
+- https://interact2027.org/short-papers/
+- https://interact2027.org/doctoral-consortium/
 - https://interact.ifip-tc13.org/editions/2025/
 - https://interact.ifip-tc13.org/editions/2025/full-papers/index.html
 - https://interact.ifip-tc13.org/editions/2025/proceedings/index.html
@@ -107,4 +117,4 @@ unverified:
   and 2027 were checked on official pages
 - Acceptance rate and registration fee not published on the official sites
 - The old interact2025.org domain no longer belongs to the conference; use the IFIP TC13 edition archive
-last_verified: 2026-10-17
+last_verified: 2027-01-01

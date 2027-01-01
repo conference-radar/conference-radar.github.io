@@ -54,10 +54,17 @@ editions:
   - kind: camera_ready
     date: 2026-03-20
 - year: 2027
-  start: 2027-04-07
-  end: 2027-04-09
+  start: 2027-06-21
+  end: 2027-06-23
   location: Shenzhen, China
   url: https://2027.giis-conference.org/
+  deadlines:
+  - kind: submission
+    date: 2027-03-08
+  - kind: notification
+    date: 2027-04-12
+  - kind: camera_ready
+    date: 2027-05-03
 sources:
 - http://giis2025.giis-conference.org/
 - https://2026.giis-conference.org/
@@ -65,6 +72,5 @@ sources:
 - https://2026.giis-conference.org/committee/
 - https://2027.giis-conference.org/
 - https://portal.core.edu.au/conf-ranks/?search=GIIS&by=all&source=ICORE2026
-unverified:
-- GIIS 2027 deadlines are TBA on the official site
-last_verified: 2026-10-11
+- https://2027.giis-conference.org/call-for-papers/
+last_verified: 2027-01-01

@@ -27,7 +27,7 @@ notes:
 - Accepted papers form an issue of PACMSE (Proceedings of the ACM on Software Engineering); 18 pages plus 4 pages
   of references
 - Double-anonymous review with a major revision round
-- FSE 2027 will be held in Shenzhen, China (July 2027); research deadline 2 Oct 2026
+- FSE 2027 will be held in Shenzhen, China (July 2027); research deadline was 3 Oct 2026 after a one-day extension
 - 'ACM is fully open access: authors outside ACM Open institutions pay an APC (USD 500 member / 750 non-member,
   2027 subsidized rate) unless a waiver applies'
 editions:
@@ -69,9 +69,9 @@ editions:
   url: https://conf.researchr.org/home/fse-2027
   deadlines:
   - kind: submission
-    date: 2026-10-02
+    date: 2026-10-03
     tz: AoE
-    label: Research papers
+    label: Research papers (extended from 2026-10-02)
   - kind: other
     date: 2026-10-15
     time: '23:59'
@@ -89,6 +89,10 @@ editions:
     tz: AoE
     label: Industry papers
   - kind: submission
+    date: 2027-01-26
+    tz: AoE
+    label: Tool demonstrations
+  - kind: submission
     date: 2027-01-29
     tz: AoE
     label: Software Engineering Education track
@@ -96,13 +100,24 @@ editions:
     date: 2027-02-11
     tz: AoE
     label: Workshop papers
+  - kind: submission
+    date: 2027-02-12
+    tz: AoE
+    label: Ideas, Visions and Reflections track
   - kind: other
     date: 2027-03-05
     tz: AoE
     label: Major revision due
   - kind: notification
+    date: 2027-03-20
+    label: Industry papers
+  - kind: notification
     date: 2027-03-31
     label: Final notification
+  - kind: camera_ready
+    date: 2027-04-03
+    tz: AoE
+    label: Industry papers
 sources:
 - https://conf.researchr.org/home/fse-2027
 - https://conf.researchr.org/track/fse-2027/fse-2027-papers
@@ -116,5 +131,5 @@ sources:
 unverified:
 - 'FSE 2025 acceptance rate: csconferences dataset lists 135/515 (26%) without a cited source; not confirmed against
   official front matter'
-- FSE 2027 separate paper registration (abstract) deadline, none listed yet
-last_verified: 2026-09-29
+- FSE 2027 camera-ready deadline for research papers is not listed yet
+last_verified: 2027-01-01

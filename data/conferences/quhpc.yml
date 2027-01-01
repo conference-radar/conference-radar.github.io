@@ -16,13 +16,14 @@ typical:
   deadline_months: [1]
   conference_months: [3]
 links:
-  website: https://lrz-qc.pages.gitlab.lrz.de/quhpc/
+  website: https://mnm-team.github.io/quhpc/
 notes:
 - Workshop on practical use cases that combine quantum computing and HPC, and on measuring their performance
 - Topics include hybrid workflows, programming models, metrics, benchmarks, performance modelling, classical baselines and reproducibility
 - Positive and negative results are welcome
 - Held with SupercomputingAsia 2027 (SCA2027) at Marina Bay Sands, Singapore
 - SCA2027 accepts workshop papers in its conference proceedings, for which ACM is the designated publisher
+- Half-day program; full papers up to 18 pages and short papers up to 10 pages in the single-column ACM format, including references; single-blind review
 - Presenters must attend in person
 - Not listed in ICORE2026
 editions:
@@ -31,13 +32,13 @@ editions:
   start: 2027-03-01
   end: 2027-03-01
   location: Singapore (with SCA2027)
-  url: https://sca27.sc-asia.org/quhpc-workshop/
+  url: https://mnm-team.github.io/quhpc/
   status: confirmed
   deadlines:
   - kind: submission
     date: 2027-01-04
     tz: AoE
-    label: Common SCA2027 workshop paper date (extended from 2026-11-24)
+    label: Hard deadline (extended from 2026-12-08)
   - kind: notification
     date: 2027-01-13
     tz: AoE
@@ -45,13 +46,12 @@ editions:
     date: 2027-01-31
     tz: AoE
 sources:
+- https://mnm-team.github.io/quhpc/
 - https://sca27.sc-asia.org/quhpc-workshop/
 - https://sca27.sc-asia.org/submit/call-for-workshops/
 - https://sca27.sc-asia.org/submit/
 - https://sca27.sc-asia.org/submit/call-for-papers/
 - https://portal.core.edu.au/conf-ranks/?search=QuHPC&by=all&source=ICORE2026
-last_verified: 2026-12-23
+last_verified: 2027-01-01
 unverified:
-- "https://lrz-qc.pages.gitlab.lrz.de/quhpc/ could not be opened on 2026-12-24 (HTTP 502, connection to the server failed); it also failed in a browser on 2026-12-24"
-- The deadlines are the common SCA2027 workshop dates; SCA2027 says individual workshops may differ, and the workshop's own site could not be opened on 2026-12-23
-- Page limit and review type not checked
+- The workshop site says papers are planned for the SCA2027 workshop proceedings; not confirmed yet

@@ -74,7 +74,7 @@ editions:
   - kind: camera_ready
     date: 2027-03-12
     tz: AoE
-    label: Research and industry tracks
+    label: All tracks
   - kind: submission
     date: 2027-02-01
     tz: AoE
@@ -91,6 +91,22 @@ editions:
     date: 2027-02-01
     tz: AoE
     label: Tutorial proposals
+  - kind: submission
+    date: 2027-02-04
+    tz: AoE
+    label: Artifact track
+  - kind: notification
+    date: 2027-02-22
+    tz: AoE
+    label: Poster and demo track
+  - kind: notification
+    date: 2027-03-01
+    tz: AoE
+    label: Data challenge track
+  - kind: notification
+    date: 2027-03-05
+    tz: AoE
+    label: Emerging research and artifact tracks
 sources:
 - https://icpe.spec.org/
 - https://icpe2027.spec.org/
@@ -105,6 +121,5 @@ sources:
 - https://portal.core.edu.au/conf-ranks/?search=ICPE&by=all&source=ICORE2026
 unverified:
 - CCF rank (ICPE not found in the CCF list mirrors checked)
-- Artifact evaluation deadline for ICPE 2027 not listed
 - Acceptance rate
-last_verified: 2026-11-20
+last_verified: 2027-01-01

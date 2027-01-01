@@ -12,7 +12,7 @@ organizer_country: [international]
 proceedings: Springer LNCS
 archival: true
 typical:
-  deadline_months: [5]
+  deadline_months: [4, 5]
   conference_months: [6, 7, 8]
 links:
   website: https://agi-conference.org/
@@ -41,7 +41,12 @@ editions:
   end: 2026-07-30
   location: San Francisco, CA, USA (San Francisco State University)
   url: https://agi-conference.org/
+  deadlines:
+  - kind: submission
+    date: 2026-04-20
+    label: Contributed papers (extended)
 sources:
+- https://easychair.org/cfp/AGI-26
 - https://agi-conference.org/
 - https://agi-conference.org/archive
 - https://agi-conf.org/2025/
@@ -49,6 +54,6 @@ sources:
 - https://link.springer.com/book/10.1007/978-3-032-00686-8
 - https://portal.core.edu.au/conf-ranks/?search=AGI&by=all&source=ICORE2026&sort=atitle&page=1
 unverified:
-- AGI-27 (20th edition) is announced on agi-conference.org for summer 2027; dates, location and call for papers not yet announced as of 2026-12-23 (agi-conf.org/2027 is a page not found)
-- AGI-26 submission deadlines not confirmed (the official agi-conf.org/2026 pages return HTTP 500, also in a browser on 2026-12-23)
-last_verified: 2026-12-23
+- AGI-27 (20th edition) is announced on agi-conference.org for summer 2027; dates, location and call for papers not yet announced as of 2027-01-01
+- AGI-26 deadline is from the organizers' EasyChair call; the agi-conf.org/2026 and agi-conf.org/2027 pages could not be opened (HTTP 403 bot check, 2027-01-01)
+last_verified: 2027-01-01

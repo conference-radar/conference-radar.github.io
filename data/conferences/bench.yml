@@ -9,20 +9,20 @@ language: english
 frequency: annual
 organizer: International Open Benchmark Council (BenchCouncil)
 organizer_country: [china]
-proceedings: Springer LNCS
+proceedings: BenchCouncil Proceedings on Evaluation Science and Engineering (PEvaluation) since 2026; Springer LNCS until 2025
 archival: true
-indexing: [EI]
 typical:
   deadline_months: [9]
   conference_months: [11, 12]
 links:
-  website: https://www.benchcouncil.org/bench2026/
+  website: https://press.benchcouncil.org/conferences/Bench
 notes:
 - Organized by the International Open Benchmark Council (BenchCouncil); grew out of the BPOE and SDBA workshops held with ASPLOS, VLDB and ICS
 - Renamed from Symposium on Benchmarking, Measuring and Optimizing to Symposium on Evaluation Science and Engineering in 2025
 - Topics include benchmarks, datasets, metrics, measurement, workload characterization and evaluation methodology
-- Full papers up to 15 pages and short papers up to 12 pages in LNCS format (excluding references), double-blind review
-- Revised selected papers in Springer LNCS (Bench 2024 and Bench 2025 volumes confirmed); extended versions invited to BenchCouncil Transactions on Benchmarks, Standards and Evaluations
+- Since 2026 papers can be submitted all year (continuous submission, double-blind review); papers accepted by a cut-off date are presented at that year's symposium
+- Until 2025 full papers were up to 15 pages and short papers up to 12 pages in LNCS format; 2026 uses the PEvaluation template
+- Papers up to Bench 2025 are in Springer LNCS (indexed by EI); Bench 2026 papers go to the BenchCouncil's own proceedings (PEvaluation), and distinguished papers are recommended to BenchCouncil Transactions on Benchmarks, Standards and Evaluations
 - Held with the Federated Intelligent Computing and Chip Conference; in China since 2023 (Sanya, Guangzhou, Guanghan, Guilin); 2021 moved online (planned for Atlanta)
 - Not listed in ICORE2026; not on the CCF 2026 list
 editions:
@@ -46,11 +46,21 @@ editions:
     time: "23:59"
     tz: AoE
 - year: 2026
-  start: 2026-11-06
-  end: 2026-11-08
+  label: 18th edition, moved from November 6 to 8 because of limited hotel availability
+  start: 2026-11-27
+  end: 2026-11-29
   location: Guilin, Guangxi, China
-  url: https://www.benchcouncil.org/bench2026/
+  url: https://press.benchcouncil.org/conferences/Bench/events/Bench-2026
+  deadlines:
+  - kind: notification
+    date: 2026-11-01
+    tz: AoE
+    label: Acceptance deadline for inclusion in Bench 2026 (continuous submission)
 sources:
+- https://www.benchcouncil.org/
+- https://press.benchcouncil.org/conferences/Bench
+- https://press.benchcouncil.org/conferences/Bench/events/Bench-2026
+- https://press.benchcouncil.org/conferences/Bench/events/Bench-2026/pages/Call-for-Papers
 - https://www.benchcouncil.org/bench2026/
 - https://www.benchcouncil.org/bench2026/committees.html
 - https://www.benchcouncil.org/bench2025/
@@ -66,9 +76,10 @@ sources:
 - https://portal.core.edu.au/conf-ranks/?search=Bench&by=all&source=ICORE2026
 - https://github.com/ccfddl/ccf-deadlines/blob/main/.readme_assets/ccf_recommended_2026.pdf
 unverified:
-- Bench 2026 deadlines not sourced; the bench2026 CFP and submission pages still show the 2025 dates
-- No Bench 2027 edition announced as of 2026-12-24 (the bench2027 address only returns Access Denied, also in a browser)
+- The old bench2026 pages on www.benchcouncil.org still show November 6 to 8 and the 2025 deadlines; the home page and the BenchCouncil Press pages give the new dates
+- Indexing of the new PEvaluation proceedings not confirmed
+- No Bench 2027 edition announced as of 2027-01-01
 - dblp page not checked
 - LNCS volume numbers not confirmed (Springer pages not reachable)
 - Format of Bench 2022 (online or in person) not checked
-last_verified: 2026-12-24
+last_verified: 2027-01-01

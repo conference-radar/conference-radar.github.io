@@ -67,13 +67,31 @@ editions:
     date: 2027-01-29
     tz: AoE
     label: Full paper
+  - kind: notification
+    date: 2027-02-05
+    label: Poster proposals
   - kind: other
     date: 2027-02-12
     label: Author registration (papers)
+  - kind: camera_ready
+    date: 2027-03-05
+    tz: AoE
+    label: Poster short papers and registration
+  - kind: submission
+    date: 2027-03-12
+    tz: AoE
+    label: Student design proposals
   - kind: submission
     date: 2027-04-02
     tz: AoE
     label: Late Breaking Work paper proposals
+  - kind: notification
+    date: 2027-04-26
+    label: Late Breaking Work paper proposals
+  - kind: camera_ready
+    date: 2027-05-31
+    tz: AoE
+    label: Late Breaking Work papers and registration
 sources:
 - https://2027.hci.international/
 - https://2027.hci.international/deadlines.html
@@ -89,4 +107,4 @@ unverified:
 - Acceptance rate and registration fee not checked
 - organizer_country set to international (founder in the USA, general chair in Greece, 22 international boards)
 - Absence from the CCF list checked via a mirror of the CCF list (CCFrank4dblp), not on ccf.org.cn directly (site behind a captcha)
-last_verified: 2026-12-23
+last_verified: 2027-01-01

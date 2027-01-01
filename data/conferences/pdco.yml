@@ -13,7 +13,7 @@ organizer_country: [europe, china]
 proceedings: IEEE Xplore (IPDPS Workshops)
 archival: true
 typical:
-  deadline_months: [2]
+  deadline_months: [1, 2]
   conference_months: [5, 6]
 links:
   website: https://sites.google.com/view/ieeepdco
@@ -26,7 +26,7 @@ notes:
   system
 - Small workshop with about 20 submissions and about 20 attendees a year; organizers state an average acceptance
   rate around 60%
-- Location follows IPDPS (St. Petersburg 2023, San Francisco 2024, Milan 2025, New Orleans 2026)
+- Location follows IPDPS (St. Petersburg 2023, San Francisco 2024, Milan 2025, New Orleans 2026, Seattle 2027)
 acceptance_rate: About 60% (average over recent years, stated by the organizers)
 editions:
 - year: 2026
@@ -43,14 +43,27 @@ editions:
     date: 2026-02-23
   - kind: camera_ready
     date: 2026-03-06
+- year: 2027
+  label: 17th PDCO
+  start: 2027-06-02
+  end: 2027-06-02
+  location: Seattle, USA (with IPDPS 2027)
+  url: https://sites.google.com/view/ieeepdco
+  deadlines:
+  - kind: submission
+    date: 2027-01-22
+  - kind: notification
+    date: 2027-02-19
+  - kind: camera_ready
+    date: 2027-03-06
 sources:
+- https://www.ipdps.org/ipdps2027/2027-workshops.html
 - https://sites.google.com/view/ieeepdco
 - https://sites.google.com/view/ieeepdco/submissions
 - https://sites.google.com/view/ieeepdco/committees
 - https://www.ipdps.org/ipdps2026/2026-workshops.html
 - https://www.ipdps.org/ipdps2027/2027-call-for-workshops.html
 - https://portal.core.edu.au/conf-ranks/?search=PDCO&by=all&source=ICORE2026
-last_verified: 2026-10-17
+last_verified: 2027-01-01
 unverified:
-- PDCO 2027 not announced yet; IPDPS 2027 is June 1 to 5, 2027 in Seattle and workshop days are June 1 and 2
 - Not listed on the CORE portal (ICORE2026) and not on the CCF 2026 list

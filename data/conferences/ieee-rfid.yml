@@ -74,35 +74,51 @@ editions:
   deadlines:
   - kind: other
     date: 2026-11-10
+    time: "23:59"
+    tz: AoE
     label: Special session proposals
   - kind: other
     date: 2026-12-10
+    time: "23:59"
+    tz: AoE
     label: Workshop proposals
   - kind: submission
     date: 2026-12-21
+    time: "23:59"
+    tz: AoE
     label: Papers (option B, JRFID)
   - kind: submission
     date: 2027-01-14
+    time: "23:59"
+    tz: AoE
     label: Papers (option A)
   - kind: notification
     date: 2027-03-30
+    time: "23:59"
+    tz: AoE
     label: Papers (option A)
   - kind: other
     date: 2027-04-08
+    time: "23:59"
+    tz: AoE
     label: Poster submission
   - kind: notification
     date: 2027-04-20
+    time: "23:59"
+    tz: AoE
     label: Posters
   - kind: camera_ready
     date: 2027-05-05
+    time: "23:59"
+    tz: AoE
     label: Final papers (option A) and final abstracts (option B)
 sources:
 - https://2027.ieee-rfid.org/
 - https://2027.ieee-rfid.org/authors/
+- https://2027.ieee-rfid.org/files/2026/09/CfP-260903.pdf
 - https://2026.ieee-rfid.org/
 - https://2026.ieee-rfid.org/call-for-papers/
 - https://portal.core.edu.au/conf-ranks/?search=RFID&by=all&source=ICORE2026
 unverified:
-- IEEE RFID 2027 deadline time zone not stated on the 2027 site (2026 used 23:59 AoE)
 - Acceptance rate
-last_verified: 2026-12-23
+last_verified: 2027-01-01

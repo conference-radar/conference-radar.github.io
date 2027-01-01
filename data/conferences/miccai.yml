@@ -20,7 +20,7 @@ typical:
   deadline_months: [2]
   conference_months: [9, 10]
 links:
-  website: https://conferences.miccai.org/2026/
+  website: https://conferences.miccai.org/2027/en/
   dblp: https://dblp.org/db/conf/miccai/
 notes:
 - Annual flagship conference of the MICCAI Society on medical image computing, medical imaging AI and computer
@@ -66,6 +66,29 @@ editions:
   end: 2027-10-01
   location: Auckland, New Zealand
   url: https://conferences.miccai.org/2027/en/
+  deadlines:
+  - kind: abstract
+    date: 2027-02-11
+    time: "23:59"
+    tz: PST
+    label: Abstract registration (intention to submit)
+  - kind: submission
+    date: 2027-02-25
+    time: "23:59"
+    tz: PST
+  - kind: other
+    date: 2027-05-06
+    tz: PDT
+    label: Early acceptance notification and reviews released
+  - kind: notification
+    date: 2027-06-11
+    tz: PDT
+  - kind: camera_ready
+    date: 2027-06-25
+    label: Camera-ready for all other papers (early accepted papers 2027-05-24)
+  - kind: other
+    date: 2027-06-25
+    label: Author registration deadline
 sources:
 - https://conferences.miccai.org/2026/en/
 - https://conferences.miccai.org/2026/en/IMPORTANT-DATES.html
@@ -73,11 +96,12 @@ sources:
 - https://conferences.miccai.org/2026/en/OPEN-ACCESS-AND-PROCEEDINGS.html
 - https://conferences.miccai.org/2026/en/REGISTRATION.html
 - https://conferences.miccai.org/2027/en/
+- https://conferences.miccai.org/2027/en/IMPORTANT-DATES.html
+- https://conferences.miccai.org/2027/en/CALL-FOR-PAPERS.html
 - https://miccai.org/index.php/about-miccai/past-conferences/
 - https://link.springer.com/book/10.1007/978-3-032-38059-3
 - https://portal.core.edu.au/conf-ranks/?search=MICCAI&by=all&source=ICORE2026&sort=atitle&page=1
 - https://github.com/ccfddl/ccf-deadlines (CCF list mirror)
 unverified:
-- MICCAI 2027 deadlines (call and submission pages still under construction)
 - CCF rank checked via the ccfddl mirror of the CCF list, not on ccf.org.cn directly (site behind a captcha)
-last_verified: 2026-10-04
+last_verified: 2027-01-01

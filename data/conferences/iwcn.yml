@@ -12,7 +12,7 @@ organizer_country: [international]
 proceedings: IEEE Xplore
 archival: true
 indexing: [EI, Scopus]
-fee: 650 USD regular, 450 USD student (2027, early bird, about NT$20,800 and NT$14,400)
+fee: 650 USD regular, 450 USD student (2027, early bird, about NT$21,450 and NT$14,850)
 typical:
   deadline_months: [12]
   conference_months: [4, 5]
@@ -40,12 +40,13 @@ editions:
   url: https://www.iwcn2027.com/
   deadlines:
   - kind: abstract
-    date: 2027-01-08
+    date: 2027-01-15
     time: "23:59"
     tz: PST
-    label: Two-page abstract (extended from 2026-12-22)
+    label: Two-page abstract (final extension, extended from 2026-12-22 and 2027-01-08)
   - kind: notification
-    date: 2027-02-01
+    date: 2027-02-03
+    label: Acceptance notification (moved from 2027-02-01)
   - kind: other
     date: 2027-02-26
     label: Early registration
@@ -63,7 +64,7 @@ sources:
 - https://www.iwcn.info/past-events
 - http://iwcn2025.com/
 - https://portal.core.edu.au/conf-ranks/?search=IWCN&by=all&source=ICORE2026
-last_verified: 2026-12-23
+last_verified: 2027-01-01
 unverified:
 - IEEE Xplore inclusion of the 2027 papers (the site says "submitted for inclusion")
 - Deadlines of the 2025 edition

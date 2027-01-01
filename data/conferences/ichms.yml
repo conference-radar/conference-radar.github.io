@@ -15,12 +15,12 @@ typical:
   deadline_months: [2]
   conference_months: [7]
 links:
-  website: https://www.ieeesmc.org/ichms-2026/
+  website: https://www.ieeesmc.org/ichms-2027/
 notes:
-- IEEE SMC Society conference on human-machine systems (human-AI collaboration, human factors, HRI, autonomous systems); 2026 is the 6th edition
+- IEEE SMC Society conference on human-machine systems (human-AI collaboration, human factors, HRI, autonomous systems); 2026 is the 6th edition and 2027 the 7th
 - Accepted and presented papers go to IEEE Xplore; no-show papers are removed
-- Regular papers up to 6 pages plus up to 2 extra pages for a fee; submission through PaperCept
-- Hybrid participation allowed, but online authors pay the full registration fee
+- Full papers up to 6 pages plus up to 2 extra pages for a fee; the 2027 call also takes 2-page short papers
+- The 2026 edition allowed hybrid participation; 2027 is an in-person event
 - 2026 edition held at Nanyang Technological University, Singapore, with co-located summer schools (ISACT, CHAIS)
 - Not listed in CORE ICORE2026 or the CCF list
 editions:
@@ -43,7 +43,33 @@ editions:
     date: 2026-03-31
   - kind: camera_ready
     date: 2026-04-25
+- year: 2027
+  label: 7th edition
+  start: 2027-07-28
+  end: 2027-07-30
+  location: Natal, Brazil
+  url: https://www.ieeesmc.org/ichms-2027/
+  deadlines:
+  - kind: other
+    date: 2027-01-31
+    label: Workshop and special session proposals
+  - kind: notification
+    date: 2027-02-02
+    label: Workshop and special session proposals
+  - kind: submission
+    date: 2027-02-28
+    label: Full and short papers (all sessions)
+  - kind: notification
+    date: 2027-04-02
+    label: Papers
+  - kind: camera_ready
+    date: 2027-04-16
+    label: Camera-ready and early registration
 sources:
+- https://www.ieeesmc.org/ichms-2027/
+- https://www.ieeesmc.org/ichms-2027/authors/
+- https://www.ieeesmc.org/ichms-2027/past-events/
+- https://www.ieeesmc.org/ichms-2027/wp-content/uploads/sites/31/2026/11/Template_CallForPapers.pdf
 - https://www.ieeesmc.org/ichms-2026/
 - https://www.ieeesmc.org/ichms-2026/home-2/
 - https://www.ieeesmc.org/ichms-2026/submission/
@@ -53,8 +79,6 @@ sources:
 - https://events.vtools.ieee.org/m/434038
 - https://portal.core.edu.au/conf-ranks/?search=ICHMS&by=all&source=ICORE2026&sort=atitle&page=1
 unverified:
-- Region worldwide from recent hosts (2024 Toronto, 2025 Abu Dhabi, 2026 Singapore); locations of the 2020 to 2022 editions not checked on an official page
-- 2027 edition not announced (the ichms-2027 site is still a placeholder)
 - 'Camera-ready date conflicts on the site: home page says 30 April 2026, submissions page says 25 April 2026'
-- Typical months taken from the 2026 edition only
-last_verified: 2026-10-17
+- Typical months taken from the 2026 and 2027 editions only
+last_verified: 2027-01-01

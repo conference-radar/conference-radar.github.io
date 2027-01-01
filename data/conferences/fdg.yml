@@ -72,15 +72,15 @@ editions:
     date: 2026-12-01
     label: Workshop and panel proposal notification
   - kind: abstract
-    date: 2027-01-04
-    time: "23:59"
-    tz: AoE
-    label: Metadata for full papers and abstract-only submissions
-  - kind: submission
     date: 2027-01-11
     time: "23:59"
     tz: AoE
-    label: Full papers and abstract-only submissions
+    label: Metadata for full papers and abstract-only submissions (extended from 2027-01-04)
+  - kind: submission
+    date: 2027-01-18
+    time: "23:59"
+    tz: AoE
+    label: Full papers and abstract-only submissions (extended from 2027-01-11)
   - kind: notification
     date: 2027-03-01
     label: Full papers and abstract-only submissions
@@ -106,10 +106,11 @@ sources:
 - https://portal.core.edu.au/conf-ranks/?search=FDG&by=all&source=ICORE2026
 - http://www.sasdg.org/
 - http://www.sasdg.org/fdg-call-for-proposals.html
-last_verified: 2026-12-23
+last_verified: 2027-01-01
 unverified:
 - Worldwide rotation (region) is judged from past host cities, not from an official statement
 - The call for papers page says August 10-14 while the home page and schedule say August 10-13
 - Typical months are taken from the 2026 and 2027 editions only; earlier editions were held at other times of year
 - FDG 2027 site says it is pursuing ACM ICPS publication in the ACM DL, not yet confirmed
+- FDG 2027 running text on the author page still gives the old January 4 and January 11 dates; the date list and section headings give January 11 and January 18
 - Indexing not stated

@@ -55,13 +55,22 @@ editions:
   end: 2027-06-09
   location: Chengdu, China
   url: https://gdn2027.github.io/
-  status: tentative
+  status: confirmed
   deadlines:
   - kind: submission
     date: 2027-01-24
     label: Springer proceedings
+  - kind: notification
+    date: 2027-03-07
+    label: Springer proceedings
+  - kind: camera_ready
+    date: 2027-03-28
+    label: Springer proceedings
   - kind: submission
     date: 2027-02-21
+    label: Local proceedings
+  - kind: notification
+    date: 2027-03-07
     label: Local proceedings
   - kind: submission
     date: 2027-03-14
@@ -75,7 +84,6 @@ sources:
 - https://gdnconference.org/gdn2026/springer-proceedings/
 - https://portal.core.edu.au/conf-ranks/?search=GDN&by=all&source=ICORE2026
 unverified:
-- The 2027 page is a preliminary announcement and says final arrangements will be confirmed later
-- 2027 notification and camera-ready dates are not published yet
+- The 2027 conference venue in Chengdu is still to be confirmed on the site
 - Deadline time zone not stated on the official pages
-last_verified: 2026-12-23
+last_verified: 2027-01-01

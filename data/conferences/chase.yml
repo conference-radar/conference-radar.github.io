@@ -55,13 +55,13 @@ editions:
   url: https://conf.researchr.org/home/chase-2027
   deadlines:
   - kind: abstract
-    date: 2026-10-16
-    tz: AoE
-    label: Research track (recommended, used for bidding)
-  - kind: submission
     date: 2026-10-23
     tz: AoE
-    label: Research track
+    label: Research track (recommended, used for bidding; extended from 2026-10-16)
+  - kind: submission
+    date: 2026-10-30
+    tz: AoE
+    label: Research track (extended from 2026-10-23)
   - kind: notification
     date: 2026-12-18
     label: Research track
@@ -71,11 +71,17 @@ editions:
     label: Research track
   - kind: submission
     date: 2027-01-28
+    tz: AoE
+    label: Doctoral and Early Career Symposium (not published)
+  - kind: notification
+    date: 2027-02-04
+    tz: AoE
     label: Doctoral and Early Career Symposium
 sources:
 - https://conf.researchr.org/home/chase-2027
 - https://conf.researchr.org/dates/chase-2027
 - https://conf.researchr.org/track/chase-2027/chase-2027-papers
+- https://conf.researchr.org/track/chase-2027/chase-2027-decs-papers
 - https://conf.researchr.org/home/chase-2026
 - https://conf.researchr.org/track/chase-2026/chase-2026-papers
 - https://conf.researchr.org/series/chase
@@ -83,6 +89,7 @@ sources:
 unverified:
 - The CHASE 2027 call asks for the IEEE template but also mentions publication in the ACM Digital Library; the 2027
   publisher is not stated clearly
+- The CHASE 2027 call text still gives October 16 and 23, 2026 for abstracts and papers; the dates page gives October 23 and 30, used here
 - The CHASE 2027 call lists the camera-ready date as January 29th, 2026; the dates page shows 2027-01-29
 - Acceptance rate not published on the official site
-last_verified: 2026-10-17
+last_verified: 2027-01-01

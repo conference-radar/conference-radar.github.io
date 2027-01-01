@@ -44,20 +44,22 @@ editions:
     tz: AoE
 - year: 2027
   label: 2nd edition, with The Web Conference 2027
-  start: 2027-05-10
+  start: 2027-05-11
   end: 2027-05-11
   location: Dublin, Ireland (with The Web Conference 2027)
   url: https://llmandagents4recsys.github.io/2027/
   status: confirmed
   deadlines:
   - kind: submission
-    date: 2027-01-04
+    date: 2027-01-11
     time: "23:59"
     tz: AoE
+    label: Papers (extended from 2027-01-04)
   - kind: notification
-    date: 2027-02-01
+    date: 2027-02-08
     time: "23:59"
     tz: AoE
+    label: Moved from 2027-02-01
   - kind: camera_ready
     date: 2027-02-16
     time: "23:59"
@@ -73,6 +75,5 @@ sources:
 - https://www2027.thewebconf.org/important-dates/
 - https://portal.core.edu.au/conf-ranks/?search=LARS&by=all&source=ICORE2026
 unverified:
-- Exact 2027 workshop day (May 10 or 11) not yet announced (listed as TBD on the LARS 2027 site)
-- LARS 2027 uses conference-published workshop dates; site notes any LARS-specific changes will be announced there
-last_verified: 2026-12-23
+- The LARS 2027 site calls its January 11 and February 8 dates conference dates, but the conference site still lists January 4 and February 1 (checked 2027-01-01)
+last_verified: 2027-01-01

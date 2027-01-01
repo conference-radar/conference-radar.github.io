@@ -48,28 +48,38 @@ editions:
   end: 2027-07-16
   location: Boston, Massachusetts, USA
   url: https://2027.worldhaptics.org/
-  status: tentative
+  status: confirmed
   deadlines:
-  - kind: submission
+  - kind: abstract
     date: 2027-01-29
+    time: "23:59"
+    tz: AoE
+    label: Long and regular papers (title and abstract required)
+  - kind: submission
+    date: 2027-02-05
+    time: "23:59"
+    tz: AoE
     label: Long and regular papers
   - kind: notification
-    date: 2027-04-16
+    date: 2027-04-20
     label: Long and regular papers
   - kind: submission
-    date: 2027-04-30
+    date: 2027-05-07
+    time: "23:59"
+    tz: AoE
     label: Work-in-progress papers
   - kind: camera_ready
-    date: 2027-05-14
+    date: 2027-05-21
 sources:
 - https://2027.worldhaptics.org/
+- https://2027.worldhaptics.org/long-and-regular-papers/
+- https://2027.worldhaptics.org/work-in-progress-papers/
 - https://2025.worldhaptics.org/
 - https://2025.worldhaptics.org/conference-overview/
 - https://2025.worldhaptics.org/papers-a/
 - https://portal.core.edu.au/conf-ranks/?search=Haptics&by=all&source=ICORE2026
 - https://www.ccf.org.cn/Academic_Evaluation/By_category/ (CCF 2026 list PDF, IEEE World Haptics Conference in the human-computer interaction C list)
 unverified:
-- 2027 dates are marked tentative on the official site; no time zone given
 - 2025 long and regular paper submission deadline no longer shown on the 2025 site
 - dblp conf/haptics stream covers both WHC and the IEEE Haptics Symposium
-last_verified: 2026-11-07
+last_verified: 2027-01-01

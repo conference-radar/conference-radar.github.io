@@ -20,8 +20,9 @@ links:
 notes:
 - Biennial Nordic computer vision and image analysis conference; the host society rotates (Danish DSAGM ran 2025 in Reykjavik, Norwegian NOBIM runs 2027 in Gjovik)
 - Full papers in Springer LNCS (2025 in two volumes); a separate abstract-only track is not published
-- Up to 12 pages plus 2 pages of references; double-blind review by three reviewers, single round without rebuttal
+- Up to 12 pages plus up to 3 pages of references (2027); double-blind review by three reviewers, single round without rebuttal
 - In-person presentation required; reviews of accepted papers are published
+- The 2027 dates include the tutorial and workshop days (June 7 and 8); the main conference is June 9 to 11
 - Not listed in ICORE2026
 editions:
 - year: 2025
@@ -47,11 +48,16 @@ editions:
     time: "23:59"
     tz: PDT
 - year: 2027
-  start: 2027-06-08
+  start: 2027-06-07
   end: 2027-06-11
   location: Gjovik, Norway
   url: https://scia2027.org/
   deadlines:
+  - kind: other
+    date: 2027-01-08
+    time: "23:59"
+    tz: AoE
+    label: Workshop and tutorial proposals
   - kind: submission
     date: 2027-01-26
     label: Full papers
@@ -70,9 +76,9 @@ sources:
 - https://scia2027.org/
 - https://scia2027.org/index.php/dates/
 - https://scia2027.org/index.php/call-for-papers/
+- https://scia2027.org/index.php/call-for-workshops-and-tutorials/
 - https://scia2027.org/index.php/organization-team/
 - https://portal.core.edu.au/conf-ranks/?search=SCIA&by=all&source=ICORE2026
 unverified:
 - Acceptance rate and registration fees not found on the official sites
-- 2027 end date includes the tutorial and workshop day (June 8); main conference is June 9 to 11
-last_verified: 2026-10-11
+last_verified: 2027-01-01

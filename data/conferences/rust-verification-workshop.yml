@@ -15,7 +15,7 @@ typical:
   deadline_months: [1, 2]
   conference_months: [4, 5]
 links:
-  website: https://sites.google.com/view/rustverify2026/home
+  website: https://sites.google.com/view/rustverify2027/home
 notes:
 - Informal workshop on formal verification of Rust programs, for language designers, developers and verification tool builders
 - No published proceedings; talk proposals of at most 2 pages, slides and working documents posted on the website
@@ -41,13 +41,22 @@ editions:
   start: 2027-04-12
   end: 2027-04-13
   location: Copenhagen, Denmark (with ETAPS 2027)
-  url: https://etaps.org/2027/colocated-events
+  url: https://sites.google.com/view/rustverify2027/home
+  deadlines:
+  - kind: submission
+    date: 2027-01-24
+    tz: AoE
+    label: Talk and demo proposals
+  - kind: notification
+    date: 2027-01-31
+    tz: AoE
 sources:
+- https://sites.google.com/view/rustverify2027/home
 - https://sites.google.com/view/rustverify2026/home
 - https://sites.google.com/view/rustverify2025/home
 - https://etaps.org/2027/colocated-events
 - https://etaps.org/2027/
 - https://portal.core.edu.au/conf-ranks/?search=Rust&by=all&source=ICORE2026
 unverified:
-- RW 2027 call for talks and deadlines not announced yet
-last_verified: 2026-11-07
+- RW 2027 submission portal is still TBA as of 2027-01-01
+last_verified: 2027-01-01

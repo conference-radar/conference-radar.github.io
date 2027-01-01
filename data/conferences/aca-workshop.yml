@@ -7,6 +7,7 @@ areas: [ai]
 region: north-america
 language: english
 frequency: irregular
+paused: "Not in the NeurIPS 2026 workshop lists (Atlanta, Sydney, Paris); official site still shows only the 2025 edition (checked 2027-01-01)"
 organizer: Workshop organizers (University of Waterloo, Simon Fraser University, MPI-IS and ELLIS Institute Tuebingen, CMU, UT Austin, ETS Montreal); co-located with NeurIPS
 organizer_country: [canada, usa, europe]
 proceedings: None (non-archival)
@@ -37,6 +38,9 @@ editions:
     date: 2025-09-22
     label: Moved from 2025-09-19
 sources:
+- https://neurips.cc/virtual/2026/loc/paris/events/workshop
+- https://neurips.cc/virtual/2026/loc/sydney/events/workshop
+- https://neurips.cc/virtual/2026/loc/atlanta/events/workshop
 - https://acaworkshop.github.io/
 - https://acaworkshop.github.io/cfp.html
 - https://acaworkshop.github.io/about.html
@@ -44,6 +48,6 @@ sources:
 - https://portal.core.edu.au/conf-ranks/?search=Collective+Action&by=all&source=ICORE2026
 unverified:
 - Only one edition (NeurIPS 2025) found; the site does not mention earlier editions
-- Not in the NeurIPS 2026 workshop list, and no later edition announced as of 2026-12-20
+- Not in the NeurIPS 2026 workshop list, and no later edition announced as of 2027-01-01
 - Camera-ready date for 2025 not stated
-last_verified: 2026-12-23
+last_verified: 2027-01-01

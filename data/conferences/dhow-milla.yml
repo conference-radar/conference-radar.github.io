@@ -1,22 +1,23 @@
 id: dhow-milla
-name: DHOW-MiLLA
-full_name: Joint Workshop on Diffusion of Harmful Content on Online Web and Countering Misinformation in the Age of LLMs and Agents
+name: DHOW
+full_name: "International Workshop on DHOW: Diffusion of Harmful Content on Online Web"
 type: workshop
 tier: minor
 areas: [nlp, ai, data]
 region: worldwide
 language: english
 frequency: annual
-paused: "Not among The Web Conference 2027 accepted workshops; no 2027 edition announced, WebSci 2027 workshop list not found (checked 2026-12-23)"
 organizer: Workshop organizers (University of Hildesheim, University of Southampton, University of Duisburg-Essen, IIT BHU Varanasi, Fujitsu Research and others)
 organizer_country: [europe]
-proceedings: ACM DL (The Web Conference Companion Proceedings)
+proceedings: ACM DL (companion proceedings of the host conference)
 archival: true
 links:
-  website: https://dhow-workshop.github.io/2026/
+  website: https://dhow-workshop.github.io/2027/
 notes:
 - Workshop on harmful content on the Web (misinformation, hate speech, deepfakes, LLM-generated and multimodal harmful content)
-- Continues the DHOW workshop, held at ACM WebSci 2024 (Stuttgart) and ACM Multimedia 2025 (Dublin); the 2026 edition merged it with a workshop on misinformation in the age of LLMs and agents at The Web Conference 2026
+- Continues the DHOW workshop, held at ACM WebSci 2024 (Stuttgart) and ACM Multimedia 2025 (Dublin); the 2026 edition merged it with a workshop on misinformation in the age of LLMs and agents at The Web Conference 2026 under the name DHOW-MiLLA
+- 5th edition in 2027 is at ACM WebSci 2027 (Singapore) under the name DHOW, with papers in the WebSci 2027 companion proceedings
+- 2027 full papers 6 to 10 pages, short papers up to 5 pages; single-blind review
 - The host conference changes from year to year, so dates and proceedings follow the host
 - 2026 papers appear in The Web Conference 2026 Companion Proceedings (ACM DL); DHOW 2025 papers appeared in the ACM MM 2025 workshop proceedings and DHOW 2024 in the WebSci 2024 Companion
 - 2026 long papers 8 pages plus references and appendix (12 pages max), short papers 4 pages; double-blind review on OpenReview
@@ -42,7 +43,28 @@ editions:
     date: 2026-02-02
     time: "23:59"
     tz: AoE
+- year: 2027
+  label: 5th edition, with ACM WebSci 2027
+  start: 2027-05-25
+  end: 2027-05-25
+  location: Singapore (with ACM WebSci 2027)
+  url: https://dhow-workshop.github.io/2027/
+  deadlines:
+  - kind: submission
+    date: 2027-01-29
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-02-12
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-03-04
+    time: "23:59"
+    tz: AoE
 sources:
+- https://dhow-workshop.github.io/2027/
+- https://websci27.webscience.org/important-dates
 - https://dhow-workshop.github.io/2026/
 - https://dhow-workshop.github.io/2026/2/
 - https://dhow-workshop.github.io/2025/
@@ -57,6 +79,6 @@ sources:
 unverified:
 - The workshop site still shows the original April 13-14, 2026 dates; the June 30, 2026 date is from The Web Conference 2026 program after the conference was postponed
 - The workshop site does not state that the 2026 workshop was virtual; Online is inferred from The Web Conference 2026 being held as a virtual conference (stated by the co-located BeyondFacts, FAAW and GLOW sites)
-- No 2027 edition announced as of 2026-12-23 (not among the WWW 2027 accepted workshops; no 2027 page on the workshop site)
-- A separate DHOW workshop (4th edition, without MiLLA) was listed for May 26, 2026 at ACM WebSci 2026 in Braunschweig; it is not recorded as an edition here, and a 2027 edition at WebSci or another host is still possible
-last_verified: 2026-12-23
+- The 2027 submission site is not announced yet (the workshop page says TBD, checked 2027-01-01)
+- A separate DHOW workshop (4th edition, without MiLLA) was listed for May 26, 2026 at ACM WebSci 2026 in Braunschweig; it is not recorded as an edition here
+last_verified: 2027-01-01

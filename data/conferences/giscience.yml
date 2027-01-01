@@ -63,6 +63,9 @@ editions:
     date: 2027-04-02
     tz: AoE
     label: Short papers submission
+  - kind: notification
+    date: 2027-05-07
+    label: Short papers
   - kind: camera_ready
     date: 2027-05-30
     label: Full and short papers
@@ -70,6 +73,9 @@ editions:
     date: 2027-05-14
     tz: AoE
     label: Abstracts and demos submission
+  - kind: notification
+    date: 2027-05-30
+    label: Abstracts and demos
 sources:
 - https://giscience2027.org/
 - https://geods.github.io/GIScience2027/
@@ -81,4 +87,4 @@ sources:
 unverified:
 - giscience.org (series site) could not be loaded (certificate error); dblp page blocked automated access
 - Deadline times not stated (only AoE)
-last_verified: 2026-11-07
+last_verified: 2027-01-01

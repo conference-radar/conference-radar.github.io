@@ -61,6 +61,10 @@ editions:
     tz: AoE
     label: Submission fee payment ($20, or fee waiver)
   - kind: other
+    date: 2027-01-29
+    tz: AoE
+    label: Workshop proposals
+  - kind: other
     date: 2027-02-23
     label: First-stage rejection notification
   - kind: notification
@@ -85,4 +89,4 @@ sources:
 unverified:
 - 'ICML 2026 acceptance: a third-party aggregator reports 26.6% (6352/23918); no official ICML figure found, so
   the acceptance_rate field is left empty'
-last_verified: 2026-12-23
+last_verified: 2027-01-01

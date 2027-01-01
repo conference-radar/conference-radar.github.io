@@ -69,13 +69,19 @@ editions:
     label: Research papers
   - kind: abstract
     date: 2027-02-22
-    label: Industry papers; short papers and emerging results
+    label: Industry papers; short papers and emerging results; reproducibility and negative results
   - kind: submission
     date: 2027-03-01
-    label: Industry papers; short papers and emerging results
+    label: Industry papers; short papers and emerging results; reproducibility and negative results
+  - kind: other
+    date: 2027-03-01
+    label: Tutorial proposals
   - kind: submission
     date: 2027-03-02
     label: Workshop papers
+  - kind: submission
+    date: 2027-03-06
+    label: Journal first proposals
   - kind: submission
     date: 2027-03-08
     label: Doctoral symposium
@@ -84,7 +90,34 @@ editions:
     tz: AoE
     label: Research papers
   - kind: submission
+    date: 2027-03-15
+    label: AI models and data
+  - kind: submission
     date: 2027-03-16
+    label: Posters and vision
+  - kind: notification
+    date: 2027-04-05
+    label: Short papers and emerging results
+  - kind: notification
+    date: 2027-04-06
+    label: Workshop papers; journal first
+  - kind: notification
+    date: 2027-04-12
+    label: Industry papers; doctoral symposium; reproducibility and negative results
+  - kind: camera_ready
+    date: 2027-04-19
+    label: Short papers and emerging results
+  - kind: camera_ready
+    date: 2027-04-20
+    label: Workshop papers
+  - kind: notification
+    date: 2027-04-28
+    label: Posters and vision
+  - kind: camera_ready
+    date: 2027-05-03
+    label: Doctoral symposium
+  - kind: camera_ready
+    date: 2027-05-05
     label: Posters and vision
 sources:
 - https://conf.researchr.org/home/ease-2026
@@ -98,5 +131,6 @@ sources:
 unverified:
 - CCF rank checked via the ccfddl mirror of the CCF 2026 list, not on ccf.org.cn directly (site behind a captcha)
 - EASE 2027 Research papers track states AoE; other tracks' time zones not checked on the track pages
+- Camera-ready dates of the 2027 research and industry tracks not on the dates page
 - Recent acceptance rate not found on an official page
-last_verified: 2026-12-23
+last_verified: 2027-01-01

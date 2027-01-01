@@ -7,8 +7,8 @@ areas: [ai, nlp]
 region: japan
 language: english
 frequency: annual
-organizer: JURISIN steering committee (workshop chairs Ken Satoh, Center for Juris-informatics, and Yoshinobu Kano, Shizuoka
-  University), at JSAI-isAI (Japanese Society for Artificial Intelligence)
+organizer: JURISIN steering committee (workshop chairs Ken Satoh, Center for Juris-informatics, and Hiroaki Yamada, Tokyo
+  Metropolitan University), at JSAI-isAI (Japanese Society for Artificial Intelligence)
 organizer_country: [japan]
 proceedings: Springer LNAI (JSAI-isAI proceedings); other presented papers in JURISIN local proceedings (ISBN 978-4-915905-98-8
   for 2026)
@@ -17,7 +17,7 @@ typical:
   deadline_months: [1, 2]
   conference_months: [5, 6]
 links:
-  website: https://jurisinformaticscenter.github.io/jurisin2026/
+  website: https://jurisinformaticscenter.github.io/jurisin2027/
 notes:
 - AI and law workshop (legal reasoning, argumentation, legal NLP, legal knowledge bases, generative AI and law), running
   since 2007; the 2026 edition was the 20th
@@ -43,14 +43,30 @@ editions:
     label: Extended from Mar 10
   - kind: camera_ready
     date: 2026-03-25
+- year: 2027
+  label: 21st edition, with JSAI-isAI 2027 (two days during June 6 to 8, exact days to be announced)
+  start: 2027-06-06
+  end: 2027-06-08
+  location: DEJIMA MESSE NAGASAKI, Nagasaki, Japan (hybrid)
+  url: https://jurisinformaticscenter.github.io/jurisin2027/
+  deadlines:
+  - kind: submission
+    date: 2027-02-05
+    label: Papers
+  - kind: notification
+    date: 2027-03-05
+  - kind: camera_ready
+    date: 2027-03-29
 sources:
+- https://jurisinformaticscenter.github.io/jurisin2027/
 - https://jurisinformaticscenter.github.io/jurisin2026/
 - https://jurisinformaticscenter.github.io/jurisin2025/
 - https://jurisinformaticscenter.github.io/jurisin2024/
 - http://research.nii.ac.jp/~ksatoh/jurisin2023/
 - https://www.ai-gakkai.or.jp/isai/
 - https://portal.core.edu.au/conf-ranks/?search=JURISIN&by=all&source=ICORE2026
-last_verified: 2026-10-31
+last_verified: 2027-01-01
 unverified:
-- Whether JURISIN runs at JSAI-isAI 2027 (Nagasaki, June 6-8, 2027) and its 2027 deadlines; no 2027 page yet
+- Which two days of June 6 to 8, 2027 are used is not announced yet; the JURISIN page has no 2027 proceedings details yet (the JSAI-isAI 2027 page says workshop proceedings are scheduled to be published by Springer)
+- The JSAI-isAI 2027 page gives general workshop dates (papers 2027-01-25, notification 2027-02-24) that differ from the JURISIN page; the JURISIN dates are used
 - Registration fee (set by JSAI-isAI)

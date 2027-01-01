@@ -8,13 +8,13 @@ region: taiwan
 language: english
 frequency: annual
 organizer: IEEE Consumer Technology Society with a Taiwanese host university and TCES (2026 hosted by National Central
-  University, Taoyuan)
+  University, Taoyuan; 2027 at National Penghu University of Science and Technology)
 organizer_country: [taiwan]
 proceedings: IEEE Xplore
 indexing: [IEEE Xplore, DBLP, Scopus]
 rank:
   core: Unranked
-fee: 18,000 TWD, about 600 USD (2026, author registration, non-IEEE member, early)
+fee: 18,000 TWD, about 600 USD (2027, author registration, non-IEEE member, early)
 typical:
   deadline_months: [2, 3]
   conference_months: [7]
@@ -26,7 +26,7 @@ notes:
 - Taiwanese edition of IEEE ICCE, supported by IEEE Consumer Technology Society; held every summer in Taiwan since
   2014
 - Only 2-page papers, single-blind review; IEEE Xplore proceedings
-- City changes each year (2025 Kaohsiung, 2026 Taoyuan)
+- City changes each year (2025 Kaohsiung, 2026 Taoyuan, 2027 Penghu)
 - Low barrier venue with frequent deadline extensions; one author registration covers up to 2 papers
 - Final papers must have a similarity score below 33% or they are withdrawn
 editions:
@@ -70,6 +70,23 @@ editions:
   - kind: camera_ready
     date: 2026-05-20
     label: 2-page final paper
+- year: 2027
+  start: 2027-05-31
+  end: 2027-06-02
+  location: Penghu, Taiwan
+  url: https://www.icce-tw.org/
+  deadlines:
+  - kind: submission
+    date: 2027-01-29
+    label: 2-page paper
+  - kind: notification
+    date: 2027-04-01
+  - kind: other
+    date: 2027-04-09
+    label: Author and early-bird registration
+  - kind: camera_ready
+    date: 2027-05-20
+    label: 2-page final paper
 sources:
 - https://www.icce-tw.org/
 - https://www.icce-tw.org/date.html
@@ -79,8 +96,8 @@ sources:
 - https://web.archive.org/web/20250604234016/https://www.icce-tw.org/
 - https://web.archive.org/web/20250523014136/https://www.icce-tw.org/date.html
 unverified:
-- ICCE-TW 2027 location and dates not yet announced
+- Online registration closes on May 2, 2027 per the dates and registration pages, but May 3 per the home page
 - Author registration deadline is May 1 on the dates page but May 5 on the registration page (2026)
 - Acceptance rate not published
 - https://www.icce-tw.org/committee.html is a stale page from IET ICETA 2022; the real 2026 committee is on organizing.html
-last_verified: 2026-09-28
+last_verified: 2027-01-01

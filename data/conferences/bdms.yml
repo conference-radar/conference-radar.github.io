@@ -46,10 +46,13 @@ editions:
   end: 2027-05-30
   location: Shenyang, China
   url: https://liweideng0830.github.io/BDMS2027-DASFAA-Workshop/
-  status: tentative
+  status: confirmed
   deadlines:
   - kind: submission
-    date: 2027-01-30
+    date: 2027-02-10
+    time: "23:59"
+    tz: AoE
+    label: Papers (extended from 2027-01-30)
   - kind: notification
     date: 2027-03-01
   - kind: camera_ready
@@ -61,7 +64,6 @@ sources:
 - https://yan20191113.github.io/DASFAA_2026.github.io/
 - https://link.springer.com/book/10.1007/978-981-96-0914-7
 - https://portal.core.edu.au/conf-ranks/?search=BDMS&by=all&source=ICORE2026
-last_verified: 2026-12-23
+last_verified: 2027-01-01
 unverified:
-- The 2027 workshop page gives April 27 as the workshop date, but the DASFAA 2027 site says May 27 to 30; the DASFAA dates are used here and the exact workshop day is not confirmed
-- The 2027 paper dates are marked tentative on the workshop page
+- The 2027 workshop day is not announced; the dates shown are those of DASFAA 2027

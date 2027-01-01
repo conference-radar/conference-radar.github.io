@@ -83,9 +83,75 @@ editions:
     date: 2027-04-30
     tz: AoE
     label: Research papers
+  - kind: submission
+    date: 2027-02-20
+    time: "23:59"
+    tz: AoE
+    label: Industry track papers
+  - kind: notification
+    date: 2027-03-17
+    tz: AoE
+    label: Industry track papers
+  - kind: camera_ready
+    date: 2027-04-30
+    time: "23:59"
+    tz: AoE
+    label: Industry track papers
+  - kind: submission
+    date: 2027-04-05
+    time: "23:59"
+    tz: AoE
+    label: Vision papers
+  - kind: notification
+    date: 2027-04-30
+    tz: AoE
+    label: Vision papers
+  - kind: camera_ready
+    date: 2027-05-14
+    time: "23:59"
+    tz: AoE
+    label: Vision papers
+  - kind: submission
+    date: 2027-04-05
+    time: "23:59"
+    tz: AoE
+    label: Demo and poster papers
+  - kind: notification
+    date: 2027-04-20
+    tz: AoE
+    label: Demo and poster papers
+  - kind: camera_ready
+    date: 2027-04-27
+    time: "23:59"
+    tz: AoE
+    label: Demo and poster papers
+  - kind: submission
+    date: 2027-04-01
+    time: "23:59"
+    tz: AoE
+    label: Doctoral forum papers
+  - kind: notification
+    date: 2027-04-15
+    tz: AoE
+    label: Doctoral forum papers
+  - kind: submission
+    date: 2027-04-07
+    time: "23:59"
+    tz: AoE
+    label: Workshop papers
+  - kind: notification
+    date: 2027-04-21
+    tz: AoE
+    label: Workshop papers
+  - kind: camera_ready
+    date: 2027-04-30
+    time: "23:59"
+    tz: AoE
+    label: Workshop papers
 sources:
 - https://mdm2027.github.io/
 - https://mdm2027.github.io/callsResearch.html
+- https://mdm2027.github.io/calls.html
 - https://mdm2027.github.io/prev.html
 - https://mdm-2026.github.io/
 - https://mdm-2026.github.io/callsResearch.html
@@ -101,6 +167,5 @@ sources:
 unverified:
 - CCF rank checked via the CCFrank4dblp mirror (full name matched), not on ccf.org.cn directly (captcha)
 - Acceptance rate not stated on the official sites
-- MDM 2027 deadlines for workshops, industry, demo and doctoral tracks not announced yet
 - The 2026 research call listed camera-ready as April 30 while the camera-ready page gave May 17; May 17 is recorded
-last_verified: 2026-10-04
+last_verified: 2027-01-01

@@ -46,6 +46,8 @@ editions:
   deadlines:
   - kind: submission
     date: 2027-01-18
+    time: "23:59"
+    tz: AoE
     label: Full manuscript
   - kind: notification
     date: 2027-03-01
@@ -54,12 +56,13 @@ editions:
     label: Camera-ready and author registration
 sources:
 - https://whiceb.cug.edu.cn/en/
+- https://www.paperfox.ai/conference/whiceb2027/submit
 - https://whiceb.cug.edu.cn/en/submissions
 - https://whiceb.cug.edu.cn/en/registration
 - https://whiceb.cug.edu.cn/en/category/tracks-descriptions
 - https://portal.core.edu.au/conf-ranks/?search=WHICEB&by=all&source=ICORE2026
 unverified:
-- Deadline times and time zones not stated
+- Time and time zone of the camera-ready deadline not stated
 - The 2026 deadlines are no longer on the site
 - Fees for 2027 not published yet (the registration page still shows 2026)
-last_verified: 2026-12-23
+last_verified: 2027-01-01

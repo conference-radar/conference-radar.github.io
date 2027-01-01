@@ -37,12 +37,26 @@ editions:
     date: 2026-03-02
   - kind: camera_ready
     date: 2026-03-16
+- year: 2027
+  label: 2nd MCT (at NOMS 2027)
+  start: 2027-05-10
+  end: 2027-05-14
+  location: Montreal, Canada (with IEEE/IFIP NOMS 2027)
+  url: https://noms-mct.lre.epita.fr/
+  deadlines:
+  - kind: submission
+    date: 2027-02-13
+  - kind: notification
+    date: 2027-03-05
+  - kind: camera_ready
+    date: 2027-03-12
 sources:
+- https://noms2027.ieee-noms.org/ws5-management-complex-threats-mct
 - https://noms-mct.lre.epita.fr/
 - https://noms-mct.lre.epita.fr/dca_2025/index.html
 - https://noms2026.ieee-noms.org/workshops
 - https://portal.core.edu.au/conf-ranks/?search=MCT&by=all&source=ICORE2026
 unverified:
 - Not listed in CORE ICORE2026 or the CCF list
-- No 2027 edition announced yet
-last_verified: 2026-11-07
+- Exact workshop day within NOMS 2027 (10 or 14 May 2027) not fixed yet; the dates shown are those of NOMS 2027
+last_verified: 2027-01-01

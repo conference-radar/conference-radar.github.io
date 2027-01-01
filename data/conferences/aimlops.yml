@@ -17,7 +17,7 @@ typical:
 links:
   website: https://aimlops.future-iot.org/
 notes:
-- Co-located with IEEE/IFIP NOMS; first edition at NOMS 2026 in Rome (WS1, full day)
+- Co-located with IEEE/IFIP NOMS; first edition at NOMS 2026 in Rome (WS1, full day), second at NOMS 2027 in Montreal
 - Built around the NOMS 2026 theme "AI for Management and Management for AI" (LLMs, DRL and XAI for network management, plus MLOps and AI lifecycle management)
 - The same website lists the Manage-IoT workshops (IoT management, NOMS/IM 2021 to 2025) as previous editions
 - Papers up to 6 pages in IEEE two-column format including references; submission via JEMS3
@@ -40,7 +40,19 @@ editions:
     label: Moved from 2026-03-02
   - kind: camera_ready
     date: 2026-03-16
+- year: 2027
+  label: 2nd AIMLOps (at NOMS 2027, May 10 or 14)
+  location: Montreal, Canada (with IEEE/IFIP NOMS 2027)
+  url: https://aimlops.future-iot.org/
+  deadlines:
+  - kind: submission
+    date: 2027-02-13
+  - kind: notification
+    date: 2027-03-05
+  - kind: camera_ready
+    date: 2027-03-12
 sources:
+- https://noms2027.ieee-noms.org/authors/call-workshop-papers
 - https://aimlops.future-iot.org/
 - https://aimlops.future-iot.org/previous-editions/
 - https://noms2026.ieee-noms.org/workshops
@@ -48,5 +60,5 @@ sources:
 - https://noms2026.ieee-noms.org/instructions-camera-ready-upload
 - https://portal.core.edu.au/conf-ranks/?search=AIMLOps&by=all&source=ICORE2026
 unverified:
-- No 2027 edition announced yet (NOMS 2027 workshops not published)
-last_verified: 2026-11-07
+- "Exact day of the 2027 workshop: the site says May 10 or 14, 2027, to be confirmed"
+last_verified: 2027-01-01

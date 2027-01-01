@@ -77,6 +77,30 @@ editions:
     date: 2027-01-31
     tz: AoE
     label: Tool track
+  - kind: notification
+    date: 2027-02-24
+    tz: AoE
+    label: Tool track
+  - kind: camera_ready
+    date: 2027-03-22
+    tz: AoE
+    label: Tool track
+  - kind: submission
+    date: 2027-01-15
+    tz: AoE
+    label: Journal-first track
+  - kind: notification
+    date: 2027-01-24
+    tz: AoE
+    label: Journal-first track
+  - kind: submission
+    date: 2027-01-22
+    tz: AoE
+    label: Industry track (talks)
+  - kind: notification
+    date: 2027-02-05
+    tz: AoE
+    label: Industry track (talks)
 sources:
 - https://conf.researchr.org/home/techdebt-2027
 - https://conf.researchr.org/track/TechDebt-2027/TechDebt-2027-main
@@ -90,4 +114,4 @@ unverified:
 - The CFP says papers go into the TechDebt proceedings but does not name the publisher; IEEE for 2025 is from the DOI registry (Crossref), 2026 and 2027 publisher assumed to stay IEEE
 - The 2027 home page says "Apri 25-26, 2026", an evident typo; the header gives Apr 25 to 26, 2027
 - Acceptance rate not found on an official page
-last_verified: 2026-10-31
+last_verified: 2027-01-01

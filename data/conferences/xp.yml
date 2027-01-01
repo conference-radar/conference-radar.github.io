@@ -55,9 +55,9 @@ editions:
   url: https://conf.researchr.org/home/xp-2027
   deadlines:
   - kind: other
-    date: 2026-12-13
+    date: 2026-12-14
     tz: AoE
-    label: Workshop proposals
+    label: Research workshop proposals (extended from 2026-12-13)
   - kind: abstract
     date: 2027-01-24
     tz: AoE
@@ -77,16 +77,27 @@ editions:
     tz: AoE
     label: PhD symposium submission
   - kind: other
-    date: 2027-01-24
+    date: 2027-01-31
     tz: AoE
-    label: Experience report proposals
+    label: Experience report proposals (extended from 2027-01-24)
   - kind: other
     date: 2027-01-31
     tz: AoE
     label: Industry and practice submissions
   - kind: other
-    date: 2027-02-12
-    label: Education and training submissions
+    date: 2027-03-07
+    tz: AoE
+    label: Education and training submissions (extended from 2027-02-12)
+  - kind: notification
+    date: 2027-04-09
+    label: Education and training
+  - kind: other
+    date: 2027-03-12
+    tz: AoE
+    label: Poster submissions
+  - kind: notification
+    date: 2027-03-26
+    label: Posters and PhD symposium
 sources:
 - https://conf.researchr.org/series/xp
 - https://conf.researchr.org/home/xp-2026
@@ -100,11 +111,11 @@ sources:
 - https://conf.researchr.org/track/xp-2027/xp-2027-experience-reports
 - https://conf.researchr.org/track/xp-2027/xp-2027-industry---practice
 - https://conf.researchr.org/track/xp-2027/xp-2027-agile-training-and-education
+- https://conf.researchr.org/track/xp-2027/xp-2027-posters
 - https://link.springer.com/book/10.1007/978-3-032-22375-3
 - https://portal.core.edu.au/conf-ranks/?search=XP&by=all&source=ICORE2026
 - https://github.com/ccfddl/ccf-deadlines (CCF 2026 list PDF)
 unverified:
-- XP 2027 poster track deadlines not announced yet as of 2026-10-31; education track deadline has no time zone stated and its notification is TBD
 - Region based on recent editions; locations of 2021 to 2024 editions not rechecked on official pages
 - Acceptance rate not stated on the official site
-last_verified: 2026-10-31
+last_verified: 2027-01-01

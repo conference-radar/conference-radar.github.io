@@ -19,10 +19,10 @@ links:
 notes:
 - Workshop on reconfigurable computing (FPGAs, CGRAs, high-level synthesis, CAD and runtime reconfiguration); 33rd
   edition in 2026
-- Co-located with IEEE IPDPS every year, so it moves with IPDPS (New Orleans 2026); two-day workshop
+- Co-located with IEEE IPDPS every year, so it moves with IPDPS (New Orleans 2026, Seattle 2027); two days in 2026, one day in 2027
 - Proceedings submitted to IEEE Xplore with the IPDPS workshops; top papers invited to an ACM TRETS special issue
-- Full papers up to 6 pages and short papers up to 4 pages plus up to 2 pages of references; single-blind review by at
-  least three PC members; submission through Linklings
+- Full papers up to 6 pages and short papers up to 4 pages plus up to 2 pages of references; review by at least
+  three PC members (double-blind since 2027); submission through Linklings
 - Steering committee from USC, LSU, KIT and Politecnico di Milano; best paper and other awards, PhD forum
 - Not found on the CORE portal (ICORE2026); not on the CCF 2026 list
 editions:
@@ -30,7 +30,7 @@ editions:
   start: 2026-05-25
   end: 2026-05-26
   location: New Orleans, USA (with IPDPS 2026)
-  url: https://raw.necst.it/
+  url: https://raw.necst.it/2026/index.php
   deadlines:
   - kind: submission
     date: 2026-02-07
@@ -43,12 +43,28 @@ editions:
   - kind: camera_ready
     date: 2026-03-13
     label: Extended from March 6
+- year: 2027
+  start: 2027-06-01
+  end: 2027-06-01
+  location: Seattle, USA (with IPDPS 2027)
+  url: https://raw.necst.it/
+  deadlines:
+  - kind: submission
+    date: 2027-01-29
+    time: "23:59"
+    tz: AoE
+    label: Papers
+  - kind: notification
+    date: 2027-02-19
+  - kind: camera_ready
+    date: 2027-03-05
 sources:
+- https://raw.necst.it/2026/index.php
+- https://www.ipdps.org/ipdps2027/2027-workshops.html
 - https://raw.necst.it/
 - https://portal.core.edu.au/conf-ranks/?search=RAW&by=all&source=ICORE2026
 - https://portal.core.edu.au/conf-ranks/?search=Reconfigurable&by=all&source=ICORE2026
 - https://www.ipdps.org/
 unverified:
-- RAW 2027 not yet announced; IPDPS 2027 (Seattle, June 1-5, 2027) lists its workshops as announced in November 2026
 - CCF rank checked via a mirror of the CCF 2026 list, not on ccf.org.cn directly
-last_verified: 2026-10-17
+last_verified: 2027-01-01

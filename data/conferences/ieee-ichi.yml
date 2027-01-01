@@ -59,13 +59,29 @@ editions:
     date: 2027-04-19
     tz: AoE
     label: Regular track
+  - kind: notification
+    date: 2027-03-13
+    label: Posters and demos
+  - kind: camera_ready
+    date: 2027-04-06
+    label: Posters and demos
+  - kind: submission
+    date: 2027-03-01
+    tz: EST
+    label: Workshop papers (tentative)
+  - kind: submission
+    date: 2027-03-15
+    label: Doctoral consortium
 sources:
 - https://ichi2027.github.io/ICHI2027/
 - https://ichi2027.github.io/ICHI2027/call-for-papers.html
+- https://ichi2027.github.io/ICHI2027/call-for-posters.html
+- https://ichi2027.github.io/ICHI2027/call-for-workshops.html
+- https://ichi2027.github.io/ICHI2027/call-for-doctorial-consortium.html
 - https://ichi2027.github.io/ICHI2027/call-for-young-scholar-symposium.html
 - https://api.crossref.org/works?query.container-title=IEEE+International+Conference+on+Healthcare+Informatics+ICHI
 - https://portal.core.edu.au/conf-ranks/?search=ICHI&by=all&source=ICORE2026
-last_verified: 2026-12-23
+last_verified: 2027-01-01
 unverified:
 - 2026 and earlier dates and locations are from IEEE Crossref metadata of the proceedings; the past official sites could not be opened, and no working 2025 or 2026 site was found in a browser on 2026-12-23
 - CCF 2026 list not checked directly on ccf.org.cn

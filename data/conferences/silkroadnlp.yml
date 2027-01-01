@@ -47,28 +47,40 @@ editions:
     time: "23:59"
     tz: AoE
 - year: 2027
-  label: 2nd edition, with EACL 2027 (March 9 to 14; workshop day TBA)
+  label: 2nd edition, with EACL 2027
+  start: 2027-03-14
+  end: 2027-03-14
   location: Athens, Greece
   url: https://www.silkroadnlp.org/callforpapers
   deadlines:
   - kind: submission
-    date: 2026-12-15
+    date: 2026-12-21
     time: "23:59"
     tz: AoE
-    label: Direct submission
+    label: Direct submission (extended from 2026-12-15)
   - kind: other
     date: 2026-12-22
     time: "23:59"
     tz: AoE
     label: Pre-reviewed ARR commitment
   - kind: notification
-    date: 2027-01-05
+    date: 2027-01-24
     time: "23:59"
     tz: AoE
   - kind: camera_ready
+    date: 2027-02-02
+    time: "23:59"
+    tz: AoE
+  - kind: other
+    date: 2027-01-08
+    time: "23:59"
+    tz: AoE
+    label: Shared task results submission
+  - kind: submission
     date: 2027-01-09
     time: "23:59"
     tz: AoE
+    label: Shared task system description papers
 sources:
 - https://www.silkroadnlp.org/
 - https://www.silkroadnlp.org/callforpapers
@@ -78,7 +90,4 @@ sources:
 - https://aclanthology.org/venues/silkroadnlp/
 - https://aclanthology.org/volumes/2026.silkroadnlp-1/
 - https://portal.core.edu.au/conf-ranks/?search=SilkRoadNLP&by=all&source=ICORE2026
-unverified:
-- Exact day of the 2027 workshop within EACL 2027 (March 9 to 14)
-- Shared task dates for 2027 not yet announced
-last_verified: 2026-12-11
+last_verified: 2027-01-01

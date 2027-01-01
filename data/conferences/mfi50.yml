@@ -38,7 +38,21 @@ editions:
     date: 2026-03-02
   - kind: camera_ready
     date: 2026-03-16
+- year: 2027
+  label: 8th MFI5.0 (at NOMS 2027)
+  start: 2027-05-10
+  end: 2027-05-14
+  location: Montreal, Canada (with IEEE/IFIP NOMS 2027)
+  url: https://mfi50.icb.at/
+  deadlines:
+  - kind: submission
+    date: 2027-02-13
+  - kind: notification
+    date: 2027-03-05
+  - kind: camera_ready
+    date: 2027-03-12
 sources:
+- https://noms2027.ieee-noms.org/ws2-management-industry-50-mfi50
 - https://mfi50.icb.at/
 - https://mfi50.icb.at/CFP-MFI50-2026.pdf
 - https://mfi50.icb.at/index.2025.html
@@ -53,5 +67,5 @@ sources:
 - https://portal.core.edu.au/conf-ranks/?search=MFI&by=all&source=ICORE2026
 unverified:
 - The workshop site itself does not state the proceedings; IEEE Xplore is from the NOMS 2026 camera-ready instructions for workshop papers
-- No 2027 edition announced yet (NOMS 2027 workshops not published)
-last_verified: 2026-11-07
+- Exact workshop day within NOMS 2027 (10 or 14 May 2027) not fixed yet; the dates shown are those of NOMS 2027
+last_verified: 2027-01-01

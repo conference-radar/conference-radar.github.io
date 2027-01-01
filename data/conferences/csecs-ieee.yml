@@ -42,11 +42,12 @@ editions:
   status: confirmed
   deadlines:
   - kind: submission
-    date: 2027-01-10
+    date: 2027-01-20
+    label: Extended from 2027-01-10
   - kind: notification
-    date: 2027-02-10
+    date: 2027-02-20
   - kind: other
-    date: 2027-03-20
+    date: 2027-03-05
     label: Paper registration
 sources:
 - https://www.csecs.net/
@@ -55,4 +56,4 @@ sources:
 - https://api.crossref.org/works/10.1109/csecs69124.2026.11541588
 - https://portal.core.edu.au/conf-ranks/?search=CSECS&by=all&source=ICORE2026
 - https://conferences.ieee.org/conferences_events/conferences/conferencedetails/73623
-last_verified: 2026-12-24
+last_verified: 2027-01-01

@@ -13,7 +13,7 @@ proceedings: IEEE Xplore
 indexing: [IEEE Xplore, Scopus]
 rank:
   core: Unranked
-fee: 400 USD onsite non-student non-IEEE-member author, 350 USD onsite student; online from 250 USD (2026)
+fee: 375 USD onsite non-student non-IEEE-member author, 350 USD onsite student; online from 250 USD (2027)
 typical:
   deadline_months: [2, 4, 12]
   conference_months: [7, 8]
@@ -23,7 +23,7 @@ notes:
 - Organized by Telkom University with Multimedia University (Malaysia); usually held in Bandung, Indonesia
 - 2026 edition was planned for Bali but moved to Bandung (Telkom University) on the same dates
 - Proceedings in IEEE Xplore every year since 2013, including 2026 (the site had said indexing was pending)
-- Two submission rounds; 6-page IEEE format; hybrid with online presentation option
+- Two submission rounds in 2025 and 2026, one announced for 2027; 6-page IEEE format; hybrid with online presentation option
 - 'Broad scope: AI/ML, data science, IoT and smart infrastructure, IT applications including cybersecurity'
 editions:
 - year: 2025
@@ -76,9 +76,26 @@ editions:
   - kind: camera_ready
     date: 2026-06-05
     label: Round 2
+- year: 2027
+  label: 15th ICoICT
+  start: 2027-07-28
+  end: 2027-07-29
+  location: Bali, Indonesia (to be confirmed)
+  url: https://icoict.telkomuniversity.ac.id/
+  deadlines:
+  - kind: submission
+    date: 2027-02-10
+  - kind: notification
+    date: 2027-03-10
+  - kind: other
+    date: 2027-03-24
+    label: Author registration
+  - kind: camera_ready
+    date: 2027-03-31
 sources:
 - https://icoict.telkomuniversity.ac.id/
 - https://icoict.telkomuniversity.ac.id/call-for-paper/
+- https://icoict.telkomuniversity.ac.id/registration/
 - https://icoict.telkomuniversity.ac.id/history/
 - https://web.archive.org/web/20260509233413/https://icoict.telkomuniversity.ac.id/
 - https://web.archive.org/web/20260509234625/https://icoict.telkomuniversity.ac.id/urgent-notice-relocation-of-icoict-2026/
@@ -87,11 +104,11 @@ sources:
 - https://api.crossref.org/works/10.1109/icoict71118.2026.11664762
 - https://ieeexplore.ieee.org/xpl/conhome/11192824/proceeding
 unverified:
-- ICoICT 2027 not announced or not found as of 2026-09-28
+- ICoICT 2027 venue (the site says Bali, to be confirmed) and proceedings indexing (the site says an application is pending)
 - '2026 end date: home page and registration page say sessions on 30 to 31 July, while the CFP, relocation notice
   and IEEE record say 30 July to 1 August (1 August was an optional Bali tour in the original plan)'
 - Whether the 2025 Round 2 deadline (15 April 2025) was later extended
 - Acceptance rate not published
 - No DBLP venue page found for ICoICT (dblp.org blocked automated access; no archived copy of dblp.org/db/conf/icoict
   exists)
-last_verified: 2026-09-28
+last_verified: 2027-01-01

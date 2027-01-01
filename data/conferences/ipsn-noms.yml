@@ -15,7 +15,7 @@ typical:
   deadline_months: [1, 2]
   conference_months: [5]
 links:
-  website: https://ipsn2026.spilab.es/
+  website: https://ipsn2027.spilab.es/
 notes:
 - IEEE/IFIP workshop co-located with NOMS (NOMS 2023, 2024, 2025 and 2026); 5th edition in 2026
 - Not the ACM/IEEE IPSN conference on information processing in sensor networks
@@ -40,7 +40,23 @@ editions:
     date: 2026-03-02
   - kind: camera_ready
     date: 2026-03-16
+- year: 2027
+  label: 6th IPSN (at NOMS 2027)
+  start: 2027-05-10
+  end: 2027-05-14
+  location: Montreal, Canada (with IEEE/IFIP NOMS 2027)
+  url: https://ipsn2027.spilab.es/
+  deadlines:
+  - kind: submission
+    date: 2027-02-13
+  - kind: notification
+    date: 2027-03-05
+  - kind: camera_ready
+    date: 2027-03-12
 sources:
+- https://ipsn2027.spilab.es/
+- https://ipsn2027.spilab.es/call-for-papers/
+- https://noms2027.ieee-noms.org/ws3-intelligence-provisioning-network-and-service-management-softwarized-networks-ipsn
 - https://ipsn2026.spilab.es/
 - https://ipsn2026.spilab.es/call-for-papers/
 - https://ipsn2026.spilab.es/program-2/
@@ -55,5 +71,5 @@ sources:
 unverified:
 - The workshop site does not state the proceedings; IEEE Xplore is from the NOMS 2026 camera-ready instructions for workshop papers
 - Host of the 1st edition not confirmed
-- No 2027 edition announced yet (NOMS 2027 workshops not published)
-last_verified: 2026-11-07
+- Exact workshop day within NOMS 2027 (10 or 14 May 2027) not fixed yet; the dates shown are those of NOMS 2027
+last_verified: 2027-01-01

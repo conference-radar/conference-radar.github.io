@@ -7,17 +7,17 @@ areas: [security]
 region: europe
 language: english
 frequency: annual
-organizer: Fraunhofer IAO with a local host (2026 HTW Dresden); proceedings published by Gesellschaft fuer Informatik (GI)
+organizer: Fraunhofer IAO with a local host (2026 HTW Dresden, 2027 Oslo Metropolitan University); proceedings published by Gesellschaft fuer Informatik (GI)
 organizer_country: [europe]
 proceedings: GI LNI (Lecture Notes in Informatics)
 archival: true
 indexing: [Scopus]
 fee: 390 EUR early bird, 490 EUR regular (2026)
 typical:
-  deadline_months: [2]
+  deadline_months: [1, 2]
   conference_months: [5]
 links:
-  website: https://www.htw-dresden.de/hochschule/aktuelles/veranstaltungen/open-identity-summit/call-for-papers
+  website: https://openidentity.eu/
 notes:
 - Small European venue on digital identity, identity management, privacy and trust services; the 2026 edition is
   the 13th
@@ -43,7 +43,23 @@ editions:
   - kind: other
     date: 2026-04-27
     label: Early registration
+- year: 2027
+  start: 2027-05-26
+  end: 2027-05-28
+  location: Oslo, Norway (Oslo Metropolitan University)
+  url: https://uni.oslomet.no/openidentitysummit2027/
+  deadlines:
+  - kind: submission
+    date: 2027-01-31
+  - kind: notification
+    date: 2027-03-31
+  - kind: camera_ready
+    date: 2027-04-23
 sources:
+- https://uni.oslomet.no/openidentitysummit2027/
+- https://uni.oslomet.no/openidentitysummit2027/call-for-papers/
+- https://uni.oslomet.no/openidentitysummit2027/wp-content/uploads/sites/1651/2026/11/OID_CfP2027_public.pdf
+- https://uni.oslomet.no/openidentitysummit2027/venue/
 - https://www.htw-dresden.de/hochschule/aktuelles/veranstaltungen/open-identity-summit/call-for-papers
 - https://www.htw-dresden.de/hochschule/aktuelles/veranstaltungen/open-identity-summit/submission
 - https://www.htw-dresden.de/hochschule/aktuelles/veranstaltungen/open-identity-summit/organizers-an-pc
@@ -52,7 +68,7 @@ sources:
 - https://dl.gi.de/handle/20.500.12116/48555
 - https://portal.core.edu.au/conf-ranks/?search=Open+Identity&by=all&source=ICORE2026&sort=atitle&page=1
 unverified:
-- Open Identity Summit 2027 not announced yet
+- The 2027 conference dates appear only in the banner image of the call for papers PDF, not in the text of the site
 - Locations of editions before 2026 not checked on an official page
 - Acceptance rate not published
-last_verified: 2026-10-17
+last_verified: 2027-01-01

@@ -124,6 +124,8 @@ editions:
     label: Tutorial proposals
   - kind: other
     date: 2027-01-04
+    time: '17:00'
+    tz: PST
     label: Round 3 revised paper submission
   - kind: notification
     date: 2027-01-20
@@ -142,7 +144,15 @@ editions:
     label: Demos
   - kind: camera_ready
     date: 2027-02-10
+    time: '17:00'
+    tz: PST
     label: Round 3
+  - kind: notification
+    date: 2027-01-29
+    label: Tutorials
+  - kind: camera_ready
+    date: 2027-02-10
+    label: Tutorials
   - kind: camera_ready
     date: 2027-02-12
     tz: AoE
@@ -169,5 +179,6 @@ unverified:
 - EDBT 2027 research and demo deadlines are given as 5 pm PT (the research call says 5pm PST); PDT assumed for June
   and October
 - EDBT 2026 round 3 revised paper deadline (listed as January 5, 2025 on the official page, an apparent typo)
+- EDBT 2028 dates, place and submission rounds not announced as of 2027-01-01 (edbt.org and the EDBT 2027 site)
 - EDBT 2027 registration fees and acceptance rate (not announced)
-last_verified: 2026-12-23
+last_verified: 2027-01-01

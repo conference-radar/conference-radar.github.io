@@ -6,7 +6,7 @@ tier: minor
 areas: [crypto]
 region: europe
 language: english
-frequency: irregular
+frequency: biennial
 organizer: Keccak team and colleagues (Radboud University, STMicroelectronics, University of Milan)
 organizer_country: [europe]
 proceedings: None (slides on the workshop website)
@@ -20,8 +20,8 @@ notes:
 - One-day workshop on permutation-based cryptography (cryptanalysis, modes, protocols, implementations, side-channel and fault attacks)
 - Invited talks plus contributed talks selected by the organizers from abstracts of at most two pages sent by email
 - Unpublished results, works in progress and recently published work are all welcome; no proceedings, slides are posted on the program page
-- Editions in Milan 2018, Lyon 2023 (with Eurocrypt) and Madrid 2025 (with Eurocrypt); held the Sunday before Eurocrypt
-- Organizers 2025 are Stelvio Cimato, Joan Daemen, Silvia Mella and Gilles Van Assche
+- Editions in Milan 2018, then every two years with Eurocrypt (Lyon 2023, Madrid 2025, Eindhoven 2027); held the Sunday before Eurocrypt
+- Organizers in 2025 and 2027 are Stelvio Cimato, Joan Daemen, Silvia Mella and Gilles Van Assche
 - Not listed in CORE ICORE2026 and not on the CCF list
 editions:
 - year: 2025
@@ -35,7 +35,21 @@ editions:
     label: Talk proposals (abstract up to 2 pages)
   - kind: notification
     date: 2025-03-15
+- year: 2027
+  start: 2027-04-11
+  end: 2027-04-11
+  location: Eindhoven, Netherlands (Eurocrypt 2027)
+  url: https://permutationbasedcrypto.org/2027/
+  deadlines:
+  - kind: submission
+    date: 2027-02-07
+    label: Talk proposals (abstract up to 2 pages)
+  - kind: notification
+    date: 2027-02-15
 sources:
+- https://permutationbasedcrypto.org/2027/
+- https://permutationbasedcrypto.org/2027/call
+- https://permutationbasedcrypto.org/2027/files/PBC_2027_call.pdf
 - https://permutationbasedcrypto.org/2025/
 - https://permutationbasedcrypto.org/2025/call
 - https://permutationbasedcrypto.org/2025/files/PBC_2025_call.pdf
@@ -43,6 +57,4 @@ sources:
 - https://eurocrypt.iacr.org/2026/affiliated.php
 - https://eurocrypt.iacr.org/2027/
 - https://portal.core.edu.au/conf-ranks/?search=PBC&by=all&source=ICORE2026
-unverified:
-- No 2026 edition found (permutationbasedcrypto.org/2026/ returns 404 and it is not among the Eurocrypt 2026 affiliated events); no 2027 edition announced as of 2026-12-23 (/2027/ returns 404)
-last_verified: 2026-12-23
+last_verified: 2027-01-01

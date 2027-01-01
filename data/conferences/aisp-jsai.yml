@@ -20,7 +20,7 @@ typical:
   deadline_months: [1, 2]
   conference_months: [5, 6]
 links:
-  website: https://sites.google.com/view/aisp2026
+  website: https://sites.google.com/view/aisp2027
 notes:
 - Workshop of the JSAI International Symposia on AI (JSAI-isAI), held alongside the JSAI annual conference in Japan
   each May or June
@@ -31,7 +31,7 @@ notes:
 - 'Small venue: the 1st edition (Osaka, 2025) had 4 regular papers plus keynote and invited talks; hybrid, online
   presentation allowed'
 - The 2026 edition issued a CFP but is not among the accepted JSAI-isAI 2026 workshops and has no papers in the
-  2026 LNAI volume, so check whether the series continues
+  2026 LNAI volume; the 2027 edition is on the JSAI-isAI 2027 list of accepted workshops
 editions:
 - year: 2025
   start: 2025-05-26
@@ -64,7 +64,21 @@ editions:
     label: Extended from Feb 24
   - kind: camera_ready
     date: 2026-03-29
+- year: 2027
+  start: 2027-06-06
+  end: 2027-06-08
+  location: Nagasaki, Japan (with JSAI-isAI 2027)
+  url: https://sites.google.com/view/aisp2027
+  deadlines:
+  - kind: submission
+    date: 2027-01-25
+  - kind: notification
+    date: 2027-02-24
+  - kind: camera_ready
+    date: 2027-03-29
 sources:
+- https://sites.google.com/view/aisp2027
+- https://sites.google.com/view/aisp2027/call-for-papers
 - https://sites.google.com/view/aisp2026
 - https://sites.google.com/view/aisp2026/submission
 - https://sites.google.com/view/aisp2025
@@ -80,7 +94,6 @@ sources:
 unverified:
 - 'Whether AISP 2026 actually took place: it is not listed among the accepted workshops on the JSAI-isAI 2026 page
   (only SCIDOCA, JURISIN, AI-Biz), and the JSAI-isAI 2026 LNAI volume (15 papers) contains no AISP papers'
-- Whether AISP will run at JSAI-isAI 2027 (Nagasaki, June 6-8, 2027; isAI suggested workshop paper deadline Jan
-  25, 2027, notification Feb 24, camera-ready Mar 29); workshop proposals are notified Oct 24, 2026
+- Time and time zone of the 2027 deadlines, page limits and publication details (to be announced on the AISP 2027 site)
 - 2026 registration fee (listed as TBA on the AISP site)
-last_verified: 2026-09-28
+last_verified: 2027-01-01

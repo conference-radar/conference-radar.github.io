@@ -18,8 +18,8 @@ links:
   website: https://humanai4se.github.io/
 notes:
 - FSE workshop on human-centered AI for software engineering (human-AI collaboration, explainable AI for SE, trust, ethics and fairness, SE education with AI)
-- Held with FSE since 2025; Trondheim 2025 (1st, with FSE and ISSTA), Montreal 2026 (2nd)
-- Full papers up to 8 pages plus 2 pages of references, short papers up to 4 plus 1, position papers up to 2 pages, extended abstracts up to 5 pages (APC free)
+- Held with FSE since 2025; Trondheim 2025 (1st, with FSE and ISSTA), Montreal 2026 (2nd), Shenzhen 2027 (3rd)
+- Full papers up to 8 pages plus 2 pages of references, short papers up to 4 plus 1 (2026 only), position papers up to 2 pages, extended abstracts up to 5 pages (APC free)
 - Double-blind review by at least three PC members; accepted papers published in the ACM Digital Library as part of the FSE companion proceedings
 - Linked special issue on HumanAISE in Empirical Software Engineering (EMSE) for extended versions of selected papers
 - Not listed in the CORE portal (ICORE2026) or on the CCF 2026 list
@@ -28,7 +28,7 @@ editions:
   start: 2026-07-05
   end: 2026-07-05
   location: Montreal, Canada (with FSE 2026)
-  url: https://humanai4se.github.io/
+  url: https://conf.researchr.org/home/fse-2026/humanaise-2026
   deadlines:
   - kind: submission
     date: 2026-02-12
@@ -39,6 +39,14 @@ editions:
   - kind: camera_ready
     date: 2026-04-09
     tz: AoE
+- year: 2027
+  location: Shenzhen, China (with FSE 2027)
+  url: https://humanai4se.github.io/
+  deadlines:
+  - kind: camera_ready
+    date: 2027-04-08
+    tz: AoE
+    label: Hard deadline set by FSE 2027 for all workshops
 sources:
 - https://humanai4se.github.io/
 - https://humanai4se.github.io/archive/2025/
@@ -46,8 +54,9 @@ sources:
 - https://conf.researchr.org/series/humanaise
 - https://conf.researchr.org/track/fse-2026/fse-2026-workshops
 - https://portal.core.edu.au/conf-ranks/?search=HumanAISE&by=all&source=ICORE2026
+- https://conf.researchr.org/track/fse-2027/fse-2027-workshops
 unverified:
-- HumanAISE 2027 not announced yet (no FSE 2027 workshop page found as of 2026-11-07)
 - Region set to worldwide because it follows FSE, which rotates globally (only two editions so far)
 - Acceptance rate not found on an official page
-last_verified: 2026-11-07
+- "HumanAISE 2027 submission and notification dates are TBA on the workshop site; FSE 2027 only suggests 2027-02-11 and 2027-03-18 to its workshops, and says workshops are held in the two days before the main conference, without naming the day (checked 2027-01-01)"
+last_verified: 2027-01-01
