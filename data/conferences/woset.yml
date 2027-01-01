@@ -1,0 +1,52 @@
+id: woset
+name: WOSET
+full_name: Workshop on Open-Source EDA Technology
+type: workshop
+tier: minor
+areas: [systems, software]
+region: online
+language: english
+frequency: irregular
+organizer: UC Santa Cruz (co-chairs Jose Renau and Matthew Guthaus)
+organizer_country: [usa]
+proceedings: Workshop website (open PDFs)
+archival: false
+typical:
+  deadline_months: [9]
+  conference_months: [11]
+links:
+  website: https://woset-workshop.github.io/
+notes:
+- Workshop on open-source electronic design automation tools, designs and technology libraries
+- Held in 2018 to 2022 and 2024; there was no workshop in 2023
+- Run on Zoom as a half-day event in 2024
+- Regular papers of 4 pages and work in progress abstracts of 2 pages (plus 1 page of references), with a recorded video, submitted through OpenReview
+- Papers, videos and article numbers are posted on the workshop website
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  start: 2024-11-18
+  end: 2024-11-18
+  location: Online
+  url: https://woset-workshop.github.io/WOSET2024.html
+  deadlines:
+  - kind: submission
+    date: 2024-09-30
+    tz: AoE
+    label: (extended from 2024-09-23)
+  - kind: notification
+    date: 2024-10-25
+    label: (moved from 2024-10-18)
+  - kind: other
+    date: 2024-11-08
+    label: Video due
+sources:
+- https://woset-workshop.github.io/
+- https://woset-workshop.github.io/WOSET2024.html
+- https://woset-workshop.github.io/WOSET2024-schedule.html
+- https://github.com/woset-workshop/woset-workshop.github.io
+- https://portal.core.edu.au/conf-ranks/?search=WOSET&by=all&source=ICORE2026
+unverified:
+- No 2025 or 2026 edition is shown on the workshop website (checked 2027-01-01)
+- The 2024 deadlines come from the earlier version of the home page kept in the website's public repository
+last_verified: 2027-01-01

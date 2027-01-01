@@ -1,0 +1,61 @@
+id: mobisecserv
+name: MobiSecServ
+full_name: International Conference on Mobile and Secure Services
+type: conference
+tier: minor
+areas: [security, networking, communications]
+region: north-america
+language: english
+frequency: irregular
+proceedings: IEEE Xplore
+archival: true
+fee: 820 USD for IEEE members, 850 USD for others (2024)
+typical:
+  deadline_months: [8]
+  conference_months: [11]
+links:
+  website: https://www.mobisecserv.org/
+notes:
+- The site presents the University of Florida and Telecom Paris as the institutions behind the conference
+- "Topics: secure elements, trusted execution environments, NFC and proximity communication, IoT security, mobile payments"
+- Regular papers up to 6 pages, short papers up to 2 pages, work-in-progress papers up to 4 pages
+- Small event, usually in Miami; the 2022 edition was virtual
+- "Editions so far: every February or March from 2015 to 2020, then February 2022, November 2023 and November 2024"
+- No edition after 2024 is announced on the official site (checked 2027-01-01)
+editions:
+- year: 2024
+  start: 2024-11-09
+  end: 2024-11-10
+  location: Miami Beach, FL, USA
+  url: https://www.mobisecserv.org/
+  deadlines:
+  - kind: submission
+    date: 2024-08-14
+    label: Full and short papers
+  - kind: notification
+    date: 2024-09-09
+    label: Full and short papers
+  - kind: submission
+    date: 2024-09-23
+    label: Work-in-progress papers
+  - kind: camera_ready
+    date: 2024-09-30
+    label: Full and short papers
+  - kind: notification
+    date: 2024-10-07
+    label: Work-in-progress papers
+  - kind: camera_ready
+    date: 2024-10-14
+    label: Work-in-progress papers
+sources:
+- https://www.mobisecserv.org/
+- https://www.mobisecserv.org/call.html
+- https://www.mobisecserv.org/author.html
+- https://www.mobisecserv.org/registration.html
+- https://www.mobisecserv.org/mobisecserv2023/index.html
+- https://api.crossref.org/works/10.1109/mobisecserv63327.2024.10759891
+- https://portal.core.edu.au/conf-ranks/?search=MobiSecServ&by=all&source=ICORE2026
+unverified:
+- Whether the series continues after 2024
+- The lower part of the 2024 home page shows slightly different deadlines (2024-08-19 for papers, 2024-09-23 for their camera-ready versions, 2024-09-19 for work in progress) from the call for papers used here
+last_verified: 2027-01-01

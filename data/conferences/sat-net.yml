@@ -1,0 +1,43 @@
+id: sat-net
+name: SAT-NET
+full_name: International Conference on Satellite Internet
+type: conference
+tier: minor
+areas: [networking, communications]
+region: china
+language: english
+frequency: annual
+organizer_country: [china]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [10]
+links:
+  website: https://doi.org/10.23919/sat-netcps00096.2026
+notes:
+- Conference on satellite internet, with papers on low Earth orbit satellite networks, inter-satellite routing and satellite edge computing
+- Held every October in China since 2024 (Xi'an, Hangzhou, Chuzhou)
+- The publisher of record of the 2026 proceedings is Xidian University; the 2024 and 2025 volumes carry IEEE DOIs
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2025
+  start: 2025-10-27
+  end: 2025-10-29
+  location: Hangzhou, China
+  url: https://doi.org/10.1109/sat-net68046.2025
+  status: confirmed
+- year: 2026
+  start: 2026-10-16
+  end: 2026-10-18
+  location: Chuzhou, Anhui, China
+  url: https://doi.org/10.23919/sat-netcps00096.2026
+  status: confirmed
+sources:
+- https://api.crossref.org/works/10.23919/sat-netcps00096.2026
+- https://api.crossref.org/works/10.1109/sat-net68046.2025
+- https://api.crossref.org/works/10.1109/sat-net62854.2024
+- https://portal.core.edu.au/conf-ranks/?search=SAT-NET&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The conference website was not found, so deadlines and the organizing society are missing; dates and places come from the proceedings records
+- No 2027 edition was found

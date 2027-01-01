@@ -1,0 +1,59 @@
+id: nss-mic
+name: IEEE NSS/MIC/RTSD
+full_name: IEEE Nuclear Science Symposium, Medical Imaging Conference and International Symposium on Room Temperature Semiconductor Detectors
+type: conference
+tier: minor
+areas: [vision, general]
+region: worldwide
+language: english
+frequency: annual
+organizer: IEEE Nuclear and Plasma Sciences Society (NPSS)
+organizer_country: [international]
+proceedings: IEEE Xplore (conference record of abstracts only)
+archival: false
+fee: 799 EUR IEEE member, 949 EUR non-member, 330 EUR IEEE student (2026, early)
+typical:
+  deadline_months: [5]
+  conference_months: [10, 11]
+links:
+  website: https://ieee-npss.org/nss-mic-conference-links/
+notes:
+- Annual meeting of the IEEE Nuclear and Plasma Sciences Society for radiation detectors, nuclear instrumentation and medical imaging (PET, SPECT, CT)
+- Topics near EECS include readout electronics and data acquisition, image reconstruction, signal processing, and AI for detectors and medical imaging
+- Submission is an abstract of up to 2000 characters plus a two-page summary; only the abstract is published in IEEE Xplore, and it is the full conference record
+- Abstracts that are not presented are withdrawn from IEEE Xplore; authors are encouraged to send full papers to IEEE TNS, TRPMS or TMI
+- Eight-day hybrid event with short courses, workshops and an exhibition
+- Rotates between North America, Europe and Asia (Milan 2022, Vancouver 2023, Tampa 2024, Yokohama 2025, Granada 2026)
+- Planned for Pasadena in 2027 and Athens in 2028
+- Not listed in CORE ICORE2026 or the CCF 2026 list
+editions:
+- year: 2026
+  start: 2026-11-07
+  end: 2026-11-14
+  location: Granada, Spain
+  url: https://nssmic.ieee.org/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-05-12
+    time: "23:59"
+    tz: CEST
+    label: Abstract and summary, grant applications
+- year: 2027
+  start: 2027-10-30
+  end: 2027-11-06
+  location: Pasadena, CA, USA
+  url: https://nssmic.ieee.org/2027/
+  status: confirmed
+sources:
+- https://ieee-npss.org/conferences/
+- https://ieee-npss.org/nss-mic-conference-links/
+- https://nssmic.ieee.org/2026/
+- https://nssmic.ieee.org/2026/abstract/
+- https://nssmic.ieee.org/2026/information/
+- https://nssmic.ieee.org/2026/registration/
+- https://nssmic.ieee.org/2026/program/
+- https://portal.core.edu.au/conf-ranks/?search=Nuclear+Science&by=all&source=ICORE2026
+- https://github.com/ccfddl/ccf-deadlines/blob/main/.readme_assets/ccf_recommended_2026.pdf
+unverified:
+- Abstract deadline for 2027 is not announced yet (checked 2027-01-01)
+last_verified: 2027-01-01

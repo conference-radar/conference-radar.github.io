@@ -1,0 +1,50 @@
+id: wcae
+name: WCAE
+full_name: Workshop on Computer Architecture Education
+type: workshop
+tier: minor
+areas: [systems, general]
+region: worldwide
+language: english
+frequency: irregular
+paused: Not among the ISCA 2026 workshops and tutorials, and no later edition found (checked 2027-01-01)
+organizer: Ed Gehringer (North Carolina State University), held with ISCA
+organizer_country: [usa]
+proceedings: ACM DL
+archival: true
+rank:
+  core: "National: USA"
+typical:
+  deadline_months: [5]
+  conference_months: [6]
+links:
+  website: http://go.ncsu.edu/wcae2025
+notes:
+- Workshop on teaching computer architecture, including courses, simulators, FPGA and RISC-V labs, and textbooks
+- Running since 1995 in conjunction with ISCA, HPCA or MICRO; over 225 papers presented by 2025
+- Papers up to 8 pages in the ACM proceedings template; anonymous submission is allowed but not required
+- The 2025 call says papers are included in the ACM Digital Library
+- ICORE2026 lists it as a national (USA) venue
+editions:
+- year: 2025
+  start: 2025-06-21
+  end: 2025-06-21
+  location: Waseda University, Tokyo, Japan (with ISCA 2025)
+  url: http://go.ncsu.edu/wcae2025
+  deadlines:
+  - kind: abstract
+    date: 2025-05-12
+  - kind: submission
+    date: 2025-05-19
+  - kind: notification
+    date: 2025-05-26
+  - kind: camera_ready
+    date: 2025-06-04
+sources:
+- http://go.ncsu.edu/wcae2025
+- https://docs.google.com/document/d/1X3zUB2vRHbYJEWyBMXAjjm1gXRV84k8gOU6_Lts8g8E/edit
+- https://iscaconf.org/isca2026/program/workshops.php
+- https://portal.core.edu.au/conf-ranks/?search=WCAE&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Whether a workshop is planned with ISCA 2027 (Atlanta); its workshop list is not published yet

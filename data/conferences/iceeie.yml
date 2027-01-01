@@ -1,0 +1,41 @@
+id: iceeie
+name: ICEEIE
+full_name: International Conference on Electrical, Electronics and Information Engineering
+type: conference
+tier: minor
+areas: [general, ai]
+region: southeast-asia
+language: english
+frequency: biennial
+organizer: Universitas Negeri Malang
+organizer_country: [indonesia]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [9]
+links:
+  website: https://iceeie.um.ac.id/
+notes:
+- Covers electrical engineering, control, power and applied machine learning
+- The 8th edition was held in Malang in September 2023 and the 9th in Mataram in September 2025
+- Proceedings published by IEEE in both years
+- Not the same as ICEEI (Electrical Engineering and Informatics), nor the yearly ICEEIE in China (Electronics, Electrical and Information Engineering), whose papers go to SPIE
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 9th ICEEIE
+  start: 2025-09-02
+  end: 2025-09-03
+  location: Mataram, Indonesia
+  url: https://iceeie.um.ac.id/
+sources:
+- https://www.proceedings.com/content/083/083159webtoc.pdf
+- https://api.crossref.org/works?query.bibliographic=ICEEIE+Mataram&filter=member:263
+- https://api.crossref.org/works?query=ICEEIE+2023+Malang&filter=member:263,from-pub-date:2023-09,until-pub-date:2024-03
+- https://portal.core.edu.au/conf-ranks/?search=ICEEIE&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The conference website refused access when checked; the 2025 dates come from the front matter of the IEEE proceedings
+- Organizer inferred from the website domain (um.ac.id)
+- Submission deadlines and fees of the 2025 edition
+- CCF 2026 list not checked directly on ccf.org.cn

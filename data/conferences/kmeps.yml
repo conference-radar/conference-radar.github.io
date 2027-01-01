@@ -1,0 +1,51 @@
+id: kmeps
+name: KMEPS Annual Conference
+full_name: Annual Conference of the Korean Microelectronics and Packaging Society
+name_local: 한국마이크로전자패키징학회 정기학술대회
+type: conference
+tier: domestic
+areas: [general]
+region: korea
+language: korean
+frequency: annual
+organizer: KMEPS (Korean Microelectronics and Packaging Society, 한국마이크로전자패키징학회)
+organizer_country: [korea]
+proceedings: None (participants only, abstract book sent to registrants as a PDF)
+archival: false
+fee: 270,000 KRW member, 170,000 KRW student member, 320,000 KRW non-member (2026, pre-registration)
+typical:
+  deadline_months: [2, 3]
+  conference_months: [4]
+links:
+  website: https://www.kmeps.or.kr/
+notes:
+- Korean conference on semiconductor and electronics packaging, covering package design, process, substrates, materials, equipment, metrology and reliability
+- Abstract submission only; oral and poster sessions, with a tutorial day in 2026
+- Held every April since 2021, at Songdo Convensia in Incheon in 2025 and 2026
+- The society also runs the international symposium ISMP in autumn
+editions:
+- year: 2026
+  start: 2026-04-01
+  end: 2026-04-03
+  location: Incheon, South Korea (Songdo Convensia)
+  url: https://www.kmeps.or.kr/html/?pmode=inputOldList&smode=view&part=&intAcSeq=350
+  deadlines:
+  - kind: abstract
+    date: 2026-02-27
+    time: "23:00"
+    tz: KST
+  - kind: other
+    date: 2026-03-20
+    time: "23:00"
+    tz: KST
+    label: Pre-registration closes
+sources:
+- https://www.kmeps.or.kr/html/?pmode=inputOldList&part=1
+- https://www.kmeps.or.kr/html/?pmode=inputOldList&smode=view&part=&intAcSeq=350
+- https://www.kmeps.or.kr/html/?pmode=inputList&smode=ajax&fn=InputDownFile&fileSeq=8959
+- https://www.kmeps.or.kr/html/?pmode=inputOldList&smode=view&part=&intAcSeq=222
+- https://www.kmeps.or.kr/html/?pmode=event
+unverified:
+- Dates of the 2027 edition (the society calendar for 2027 was still empty on 2027-01-01)
+- Abstract book distribution is stated on the 2023 page; the 2026 page does not mention it
+last_verified: 2027-01-01

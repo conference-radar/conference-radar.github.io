@@ -1,0 +1,71 @@
+id: world-models-iclr
+name: World Models (ICLR)
+full_name: "Workshop on World Models: Understanding, Modelling and Scaling"
+type: workshop
+tier: minor
+areas: [ai, vision]
+region: worldwide
+language: english
+frequency: annual
+organizer: World Models workshop organizers (University of Bristol, Google DeepMind, UC San Diego), co-located with ICLR
+organizer_country: [international]
+proceedings: None (non-archival; accepted papers listed on the workshop site)
+archival: false
+typical:
+  deadline_months: [2]
+  conference_months: [4]
+links:
+  website: https://sites.google.com/view/iclr-2026-workshop-world-model/home
+notes:
+- ICLR workshop on world models, from model-based reinforcement learning to video generation, robotics and uses in science
+- First edition at ICLR 2025 in Singapore, second at ICLR 2026 in Rio de Janeiro
+- Full papers up to 9 pages and tiny papers up to 4 pages in ICLR format, double-blind review on OpenReview
+- Work under review elsewhere is allowed, but not work already published or accepted
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st edition, with ICLR 2025
+  start: 2025-04-28
+  end: 2025-04-28
+  location: Singapore (with ICLR 2025)
+  url: https://sites.google.com/view/worldmodel-iclr2025/
+  deadlines:
+  - kind: submission
+    date: 2025-02-26
+    time: "23:59"
+    tz: AoE
+    label: Stage 2
+  - kind: notification
+    date: 2025-03-05
+    tz: AoE
+  - kind: camera_ready
+    date: 2025-04-10
+    tz: AoE
+- year: 2026
+  label: 2nd edition, with ICLR 2026
+  start: 2026-04-27
+  end: 2026-04-27
+  location: Rio de Janeiro, Brazil (with ICLR 2026)
+  url: https://sites.google.com/view/iclr-2026-workshop-world-model/home
+  deadlines:
+  - kind: submission
+    date: 2026-02-07
+    time: "23:59"
+    tz: AoE
+    label: (extended from 2026-02-02)
+  - kind: notification
+    date: 2026-03-01
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-04-10
+    tz: AoE
+sources:
+- https://sites.google.com/view/iclr-2026-workshop-world-model/home
+- https://sites.google.com/view/iclr-2026-workshop-world-model/submit
+- https://sites.google.com/view/worldmodel-iclr2025/
+- https://sites.google.com/view/worldmodel-iclr2025/submit
+- https://iclr.cc/virtual/2026/events/workshop
+- https://portal.core.edu.au/conf-ranks/?search=World+Models&by=all&source=ICORE2026
+unverified:
+- No 2027 edition announced; the ICLR 2027 workshop list was still empty on 2027-01-01
+last_verified: 2027-01-01

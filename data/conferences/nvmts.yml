@@ -1,0 +1,42 @@
+id: nvmts
+name: NVMTS
+full_name: Non-Volatile Memory Technology Symposium
+type: conference
+tier: minor
+areas: [systems, general]
+region: worldwide
+language: english
+frequency: annual
+organizer: NVMTS committee with a local host university
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [9, 10, 12]
+links:
+  website: https://doi.org/10.1109/nvmts67274.2025
+notes:
+- International forum on established and emerging memory technologies such as flash, FeRAM, PCRAM, RRAM and MRAM, from device physics to large-scale applications, including neuromorphic concepts
+- Small symposium; the 2022 edition at Stanford had 28 invited talks, 20 student posters and 80 attendees
+- In 2022 poster abstracts were submitted first and full papers were due about two months after the event
+- Rotates worldwide (Sendai 2018, Durham NC 2019, Stanford 2022, Busan 2024, Atlanta 2025)
+- Not the same event as IEEE NVMSA (Non-Volatile Memory Systems and Applications Symposium)
+- Not listed in CORE ICORE2026 or the CCF 2026 list
+editions:
+- year: 2025
+  start: 2025-09-29
+  end: 2025-10-01
+  location: Atlanta, GA, USA
+  url: https://doi.org/10.1109/nvmts67274.2025
+sources:
+- https://api.crossref.org/works/10.1109/nvmts67274.2025
+- https://www.proceedings.com/content/084/084087webtoc.pdf
+- https://api.crossref.org/works?query.title=Non-Volatile+Memory+Technology+Symposium+NVMTS&filter=type:proceedings
+- https://nvmts22.stanford.edu/About%20NVMTS2022.htm
+- https://nvmts22.stanford.edu/NVMTS2022%20-%20Non-Volatile%20Memory%20Technology%20Symposium%202022.htm
+- https://portal.core.edu.au/conf-ranks/?search=NVMTS&by=all&source=ICORE2026
+- https://github.com/ccfddl/ccf-deadlines/blob/main/.readme_assets/ccf_recommended_2026.pdf
+unverified:
+- The 2025 conference site and its deadlines were not found; the dates come from the IEEE proceedings record
+- No 2026 or 2027 edition found (checked 2027-01-01)
+last_verified: 2027-01-01

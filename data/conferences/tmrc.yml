@@ -1,0 +1,65 @@
+id: tmrc
+name: TMRC
+full_name: The Magnetic Recording Conference (IEEE)
+type: conference
+tier: minor
+areas: [systems, general]
+region: north-america
+language: english
+frequency: annual
+organizer: IEEE Magnetics Society
+organizer_country: [international]
+proceedings: IEEE Xplore (optional two-page digests), full papers in IEEE Transactions on Magnetics after peer review
+archival: true
+typical:
+  deadline_months: [5]
+  conference_months: [7, 8]
+links:
+  website: https://tmrc2026.ucsd.edu/
+notes:
+- Annual conference of the IEEE Magnetics Society on magnetic storage and memory (hard disks, tape, MRAM, in-memory computing)
+- Talks are by invitation (45 planned in 2026, chosen from nominations); open submissions are posters with a two-page digest
+- A digest can be published on IEEE Xplore with its own DOI; this does not prevent a full paper later
+- Full manuscripts can go to IEEE Transactions on Magnetics, with a separate deadline and peer review
+- The 2026 focus includes storage architectures for AI and solid state magnetic memory
+- Student travel grants of up to 1,000 USD and best poster awards (2026)
+- Mostly held in the United States (Milpitas 2022, Minneapolis 2023, Berkeley 2024, San Diego 2026); Sendai, Japan in 2025
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 37th edition
+  start: 2026-08-02
+  end: 2026-08-05
+  location: San Diego, USA (University of California, San Diego)
+  url: https://tmrc2026.ucsd.edu/
+  status: confirmed
+  deadlines:
+  - kind: other
+    date: 2026-04-17
+    label: Nominations of invited speakers (extended)
+  - kind: submission
+    date: 2026-05-29
+    label: Poster digests (two pages)
+  - kind: notification
+    date: 2026-06-05
+    label: Posters
+  - kind: other
+    date: 2026-07-26
+    label: Full manuscripts for IEEE Transactions on Magnetics
+  - kind: camera_ready
+    date: 2026-08-31
+    label: Digests for IEEE Xplore
+sources:
+- https://tmrc2026.ucsd.edu/
+- https://ieeemagnetics.org/event/conference/37th-magnetic-recording-conference
+- https://ieeemagnetics.org/event/conference/magnetic-recording-conference-2025
+- https://ieeemagnetics.org/event/conference/35th-magnetic-recording-conference
+- https://ieeemagnetics.org/event/conference/34th-magnetic-recording-conference
+- https://ieeemagnetics.org/event/conference/33rd-magnetic-recording-conference
+- https://portal.core.edu.au/conf-ranks/?search=TMRC&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2026 site gives August 2 to 5 (workshop and reception on August 2); the IEEE Magnetics Society page gives August 3 to 5
+- Registration fee
+- The original date of the extended nomination deadline
+- The 2027 edition is not announced yet

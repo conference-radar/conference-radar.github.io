@@ -1,0 +1,61 @@
+id: isbra
+name: ISBRA
+full_name: International Symposium on Bioinformatics Research and Applications
+type: conference
+tier: minor
+areas: [general, ai, data]
+region: worldwide
+language: english
+frequency: annual
+organizer: ISBRA steering committee (chair Yi Pan, Shenzhen University of Advanced Technology) with host universities
+organizer_country: [international]
+proceedings: Springer LNCS/LNBI
+archival: true
+rank:
+  ccf: C
+typical:
+  deadline_months: [3, 4]
+  conference_months: [7, 8]
+links:
+  website: https://www.helsinki.fi/en/conferences/isbra2025
+  dblp: https://dblp.org/db/conf/isbra/
+notes:
+- Long-running bioinformatics and computational biology conference, 22nd edition in 2026
+- "Recent venues: Haifa 2022, Wroclaw 2023, Kunming 2024, Helsinki 2025, Macao 2026"
+- "Two tracks in 2025, both up to 12 pages in LNCS format: track 1 is published in Springer LNBI, track 2 is presentation only with an invitation to a journal special issue"
+- Extended versions of track 1 papers are invited to journal special issues
+- CCF C in the interdisciplinary category; not listed in ICORE2026
+editions:
+- year: 2025
+  label: 21st edition
+  start: 2025-08-03
+  end: 2025-08-05
+  location: Helsinki, Finland
+  url: https://www.helsinki.fi/en/conferences/isbra2025
+  deadlines:
+  - kind: submission
+    date: 2025-04-01
+    label: (extended from 2025-03-25)
+  - kind: notification
+    date: 2025-05-01
+  - kind: camera_ready
+    date: 2025-06-01
+- year: 2026
+  label: 22nd edition
+  start: 2026-07-22
+  end: 2026-07-24
+  location: Macao, China
+  url: https://link.springer.com/10.1007/978-981-92-3716-6
+  status: confirmed
+sources:
+- https://www.helsinki.fi/en/conferences/isbra2025
+- https://www.helsinki.fi/en/conferences/isbra2025/call-papers
+- https://www.helsinki.fi/en/conferences/isbra2025/organisation-and-contact
+- https://api.crossref.org/works/10.1007/978-981-92-3716-6 (Springer metadata of the 2026 proceedings)
+- https://api.crossref.org/works/10.1007/978-981-92-3716-6_25 (Springer metadata with the 2026 dates and place)
+- https://github.com/ccfddl/ccf-deadlines/blob/main/.readme_assets/ccf_recommended_2026.pdf
+- https://portal.core.edu.au/conf-ranks/?search=ISBRA&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The likely 2026 website (isbra2026.scimeeting.cn) refused access (HTTP 403), so it is not linked and the 2026 deadlines are left out; dates and place come from the Springer proceedings
+- 2027 edition not found yet

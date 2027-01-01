@@ -1,0 +1,61 @@
+id: jaws
+name: JAWs
+full_name: Journal Ahead Workshop
+type: workshop
+tier: minor
+areas: [software, ai]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Editors in Chief of ACM TOSEM and IEEE TSE, co-located with software engineering conferences (ICSE, ASE)
+organizer_country: [international]
+proceedings: None (extended papers go to ACM TOSEM or IEEE TSE)
+archival: false
+typical:
+  deadline_months: [1, 8]
+  conference_months: [4, 10]
+links:
+  website: https://conf.researchr.org/series/jaws
+notes:
+- Workshop for early ideas in software engineering, with the extended paper later sent to ACM TOSEM or IEEE TSE
+- First held at ICSE 2026, then as JAWs 2 at ASE 2026; the organizers plan to repeat it at the main software engineering conferences
+- Papers up to 8 pages without references in the ACM format; the first edition also took short papers up to 4 pages
+- Single-anonymous review by TOSEM and TSE editors, who recommend both the presentation and the invitation to the journal
+- Extended papers get a full journal review, so acceptance at the workshop does not guarantee publication
+- Many talks are about large language models and AI agents for software engineering
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: JAWs (ICSE 2026)
+  start: 2026-04-13
+  end: 2026-04-14
+  location: Rio de Janeiro, Brazil
+  url: https://conf.researchr.org/home/icse-2026/jaws-2026
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-01-25
+    label: Papers (extended from 2026-01-16)
+  - kind: notification
+    date: 2026-03-02
+- year: 2026
+  label: JAWs 2 (ASE 2026)
+  start: 2026-10-12
+  end: 2026-10-12
+  location: Munich, Germany
+  url: https://conf.researchr.org/home/ase-2026/jaws-2-2026
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-08-21
+    tz: AoE
+sources:
+- https://conf.researchr.org/home/icse-2026/jaws-2026
+- https://conf.researchr.org/dates/icse-2026
+- https://conf.researchr.org/home/ase-2026/jaws-2-2026
+- https://conf.researchr.org/dates/ase-2026
+- https://conf.researchr.org/series/jaws
+- https://portal.core.edu.au/conf-ranks/?search=JAWs&by=all&source=ICORE2026
+unverified:
+- No 2027 edition is listed on the series page as of 2027-01-01
+last_verified: 2027-01-01

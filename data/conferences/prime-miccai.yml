@@ -1,0 +1,57 @@
+id: prime-miccai
+name: PRIME (MICCAI)
+full_name: International Workshop on PRedictive Intelligence in MEdicine
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: worldwide
+language: english
+frequency: annual
+paused: Not among the MICCAI 2026 workshops and no 2026 page on the organizers' site (checked 2027-01-01)
+organizer: BASIRA Lab at Imperial College London with co-organizers from Stanford University, DGIST and IBM Research Africa (held with MICCAI)
+organizer_country: [europe, usa, korea]
+proceedings: Springer LNCS
+archival: true
+typical:
+  deadline_months: [6, 7]
+  conference_months: [9, 10]
+links:
+  website: https://basira-lab.com/prime-miccai-2025/
+notes:
+- MICCAI satellite workshop on models that predict missing, past or future medical data rather than only analyse it
+- Topics include disease progression, prognosis, image synthesis across modalities and missing data
+- Papers of 8 to 12 pages in Springer LNCS style, double-blind, evaluated by three reviewers; accepted papers go in a PRIME volume in Springer LNCS
+- Submissions moved from CMT to OpenReview in 2025
+- Single track with keynotes, paper talks and posters
+- Moves with MICCAI; the 8th edition was in Daejeon in 2025
+- Not the same as IEEE PRIME, the microelectronics PhD conference
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 8th edition
+  start: 2025-09-27
+  end: 2025-09-27
+  location: Daejeon, Korea
+  url: https://basira-lab.com/prime-miccai-2025/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-07-03
+    time: "23:59"
+    tz: EST
+    label: Full papers (extended from 2025-06-24)
+  - kind: notification
+    date: 2025-07-15
+  - kind: camera_ready
+    date: 2025-07-24
+    time: "23:59"
+    tz: PST
+sources:
+- https://basira-lab.com/prime-miccai-2025/
+- https://basira-lab.com/prime-miccai-2024/
+- https://conferences.miccai.org/2025/en/workshops.asp
+- https://conferences.miccai.org/2026/en/workshops.asp
+- https://portal.core.edu.au/conf-ranks/?search=PRIME&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- No page found for a 2026 or 2027 edition

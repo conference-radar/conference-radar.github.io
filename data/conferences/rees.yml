@@ -1,0 +1,71 @@
+id: rees
+name: REES
+full_name: Research in Engineering Education Symposium
+type: conference
+tier: minor
+areas: [general]
+region: worldwide
+language: english
+frequency: biennial
+organizer: Research in Engineering Education Network (REEN), hosted by a local university
+organizer_country: [international]
+proceedings: REES proceedings (published by REEN through Curran Associates, proceedings.com)
+archival: true
+typical:
+  deadline_months: [5, 6]
+  conference_months: [9, 10, 11, 12]
+links:
+  website: https://reen.co/events/rees/
+notes:
+- Biennial symposium of the Research in Engineering Education Network; the topic is research on teaching and learning in engineering, not technical EECS results
+- First held in 2007 in Honolulu; recent hosts are Cape Town 2019, Perth 2021, Hubli (the 2023 edition, held in January 2024) and Johor Bahru 2025
+- The 2025 edition was the 11th, hosted by Universiti Teknologi Malaysia together with the regional conference RCEE 2025
+- Full papers of 8 to 12 pages go into the proceedings; short papers of 3 to 5 pages are presented but not published (2025)
+- Abstract first, then the full paper; authors without an accepted abstract could also submit a full paper directly in 2025
+- PDFs of papers up to the 2023 edition are free on the REEN website; the 2025 papers have DOIs, but the publisher copy is password protected
+- The 2025 call says the proceedings will be Scopus indexed
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 11th edition
+  start: 2025-09-29
+  end: 2025-10-03
+  location: Johor Bahru, Malaysia
+  url: https://research.utm.my/cee/rees-2025/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2025-03-15
+    time: "23:59"
+    tz: AoE
+    label: Abstracts (extended from 2025-01-20)
+  - kind: notification
+    date: 2025-04-18
+    label: Abstracts
+  - kind: submission
+    date: 2025-06-15
+    time: "23:59"
+    tz: AoE
+    label: Full papers (extended from 2025-05-15)
+  - kind: notification
+    date: 2025-07-27
+    label: Full papers
+- year: 2027
+  start: 2027-11-30
+  end: 2027-12-02
+  location: Qatar
+  url: https://reen.co/
+sources:
+- https://reen.co/
+- https://reen.co/events/rees/
+- https://reen.co/publications/
+- https://research.utm.my/cee/rees-2025/
+- https://research.utm.my/cee/rees-2025-call-for-papers/
+- https://easychair.org/cfp/REES2025
+- https://doi.org/10.52202/086293
+- https://www.proceedings.com/86292.html
+- https://portal.core.edu.au/conf-ranks/?search=REES&by=all&source=ICORE2026
+unverified:
+- "2025 camera-ready deadline unclear: the symposium page says 10 August 2025, the EasyChair page says 30 August 2025"
+- City, host and deadlines of REES 2027 not announced yet
+last_verified: 2027-01-01

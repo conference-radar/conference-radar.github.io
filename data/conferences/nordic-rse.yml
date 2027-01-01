@@ -1,0 +1,62 @@
+id: nordic-rse
+name: Nordic-RSE
+full_name: Nordic Research Software Engineering Conference
+type: conference
+tier: minor
+areas: [software, general]
+region: europe
+language: english
+frequency: annual
+organizer: Nordic-RSE (Nordic Research Software Engineers ry, registered in Finland) with a local host university
+organizer_country: [europe]
+proceedings: None (book of abstracts on the event site)
+archival: false
+fee: 25 EUR (2026)
+typical:
+  deadline_months: [4]
+  conference_months: [5, 6]
+links:
+  website: https://nordic-rse.org/events/
+notes:
+- Two-day community conference on research software engineering in the Nordic and Baltic region, open to anyone who writes or supports research software
+- Call for abstracts for 20-minute talks, 10-minute lightning talks, one-hour discussion sessions and tutorials, and posters; no full papers
+- Topics include research software development, community building, teaching programming, reproducible and open science, and high-performance computing
+- "Previous in-person editions: Espoo 2024, Gothenburg 2025, Tromsø 2026; Tartu 2027 is the fourth"
+- Small event, 45 participants in 2025
+- Not listed in CORE ICORE2026
+editions:
+- year: 2026
+  start: 2026-06-09
+  end: 2026-06-10
+  location: Tromsø, Norway (UiT The Arctic University of Norway)
+  url: https://nordic-rse.org/nrse2026/
+  deadlines:
+  - kind: submission
+    date: 2026-04-27
+    time: "23:59"
+    tz: CEST
+    label: Abstracts (talks, lightning talks, discussions, tutorials)
+  - kind: submission
+    date: 2026-05-24
+    label: Poster abstracts
+  - kind: other
+    date: 2026-05-24
+    label: Registration
+- year: 2027
+  start: 2027-06-15
+  end: 2027-06-16
+  location: Tartu, Estonia (Delta Centre)
+  url: https://nordic-rse.org/nrse2027/
+  status: confirmed
+sources:
+- https://nordic-rse.org/nrse2027/
+- https://nordic-rse.org/nrse2026/
+- https://indico.neic.no/event/290/abstracts/
+- https://nordic-rse.org/events/
+- https://nordic-rse.org/events/past/
+- https://nordic-rse.org/blog/nrse-conference-report/
+- https://nordic-rse.org/about/governance/
+- https://portal.core.edu.au/conf-ranks/?search=Nordic-RSE&by=all&source=ICORE2026
+unverified:
+- Abstract deadline and registration for 2027 are not announced yet (checked 2027-01-01)
+last_verified: 2027-01-01

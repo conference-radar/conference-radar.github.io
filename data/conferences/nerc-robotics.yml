@@ -1,0 +1,65 @@
+id: nerc-robotics
+name: NERC
+full_name: Northeast Robotics Colloquium
+type: conference
+tier: minor
+areas: [ai, systems]
+region: north-america
+language: english
+frequency: annual
+organizer: Rotating host university in the northeastern US (Princeton 2026, Cornell 2025, UMass Amherst 2024, Yale 2023)
+organizer_country: [usa]
+proceedings: None (abstracts for talks and posters only)
+archival: false
+fee: 50 USD students and postdocs, 75 USD academic, 100 USD industry (2026)
+typical:
+  deadline_months: [8, 9]
+  conference_months: [10]
+links:
+  website: https://nerc2026.github.io/
+notes:
+- One-day regional robotics meeting with keynotes, Rising Stars talks by early-career researchers, posters and demos
+- Held since 2012, with no editions listed for 2020 and 2021
+- Posters can cover recently published work, preliminary results, ongoing research or demos
+- The 2026 call asked for plain text abstracts of up to 5000 characters on OpenReview; 2025 took extended abstracts of up to 2 pages
+- Rising Stars applicants also send a video of up to 2 minutes and a CV
+- 100 posters in two sessions in 2026; travel grants for students and postdocs from the Northeast
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-10-11
+  end: 2025-10-11
+  location: Cornell University, Ithaca, NY, USA
+  url: https://nerc2025.cis.cornell.edu/
+  deadlines:
+  - kind: submission
+    date: 2025-09-03
+    label: Abstracts (extended from 2025-09-02)
+  - kind: notification
+    date: 2025-09-09
+- year: 2026
+  start: 2026-10-03
+  end: 2026-10-03
+  location: Princeton University, Princeton, NJ, USA
+  url: https://nerc2026.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-08-20
+    time: "17:00"
+    tz: EDT
+    label: Poster abstracts and Rising Stars applications
+  - kind: notification
+    date: 2026-09-07
+  - kind: other
+    date: 2026-09-19
+    label: Registration closes
+sources:
+- https://nerc2026.github.io/
+- https://nerc2025.cis.cornell.edu/
+- https://portal.core.edu.au/conf-ranks/?search=NERC&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- NERC 2027 not announced as of 2027-01-01
+- The 2025 abstract deadline is given as "11:59 EST" without AM or PM, so no time is listed
+- The 2025 notification is given as "Thursday, September 9", but that day was a Tuesday
+- The site does not say explicitly that no proceedings are published; treated as non-archival because only abstracts are collected and published work may be shown

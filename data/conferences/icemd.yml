@@ -1,0 +1,36 @@
+id: icemd
+name: ICEMD
+full_name: International Conference on Electrical Machines and Drives
+type: conference
+tier: minor
+areas: [general]
+region: middle-east
+language: english
+frequency: annual
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [11, 12]
+links:
+  website: https://icemd2026.conf.sharif.ir/en
+notes:
+- Iranian conference on electric machines, drives and power electronics
+- The 3rd, 4th and 5th editions were held in Tehran in December 2023, December 2024 and November 2025, all with IEEE proceedings
+- Not the same as ICEM, ICEMS or IEMDC, the larger international conferences on electrical machines
+editions:
+- year: 2025
+  label: 5th ICEMD
+  start: 2025-11-18
+  end: 2025-11-19
+  location: Tehran, Iran
+sources:
+- https://www.proceedings.com/content/084/084994webtoc.pdf
+- https://api.crossref.org/works?query.container-title=ICEMD
+- https://portal.core.edu.au/conf-ranks/?search=Electrical%20Machines&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The conference websites did not load when checked; the 2025 dates come from the front matter of the IEEE proceedings
+- Whether a 2026 edition took place, and its dates; the linked 2026 website is on the Sharif University of Technology domain
+- Organizer, submission deadlines, fees and language of the talks
+- CCF 2026 list not checked directly on ccf.org.cn

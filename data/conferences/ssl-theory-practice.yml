@@ -1,0 +1,60 @@
+id: ssl-theory-practice
+name: SSL Theory and Practice
+full_name: "Workshop on Self-Supervised Learning: Theory and Practice"
+type: workshop
+tier: minor
+areas: [ai, vision, nlp]
+region: north-america
+language: english
+frequency: irregular
+paused: Not among the NeurIPS 2025 or NeurIPS 2026 workshops (checked 2027-01-01)
+organizer: Researchers from UC Berkeley, Meta, Google DeepMind and UC San Diego (2024); co-located workshop of NeurIPS
+organizer_country: [usa]
+proceedings: None (non-archival)
+archival: false
+typical:
+  deadline_months: [9]
+  conference_months: [12]
+links:
+  website: https://sslneurips2024.github.io/
+notes:
+- NeurIPS workshop on why self-supervised learning works and how theory can improve it, across images, speech and text
+- Held every year from 2020 to 2024 (5th edition in 2024); not on the NeurIPS 2025 or 2026 workshop lists
+- Short papers of up to 4 pages, anonymous, at least three reviewers each, on OpenReview
+- No archival proceedings; recently published and concurrently submitted work is accepted
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  start: 2024-12-14
+  end: 2024-12-14
+  location: Vancouver, Canada (NeurIPS 2024)
+  url: https://sslneurips2024.github.io/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2024-09-17
+    time: "23:59"
+    tz: AoE
+    label: Abstract registration (extended from 2024-09-11)
+  - kind: submission
+    date: 2024-09-19
+    time: "23:59"
+    tz: AoE
+    label: Paper (extended from 2024-09-14)
+  - kind: notification
+    date: 2024-10-12
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2024-10-28
+    time: "23:59"
+    tz: AoE
+sources:
+- https://sslneurips2024.github.io/
+- https://sslneurips2024.github.io/pages/call-for-participation.html
+- https://sslneurips2024.github.io/pages/organizers.html
+- https://sslneurips23.github.io/
+- https://neurips.cc/virtual/2025/loc/san-diego/events/workshop
+- https://neurips.cc/virtual/2026/loc/atlanta/events/workshop
+- https://portal.core.edu.au/conf-ranks/?search=Self-Supervised&by=all&source=ICORE2026
+last_verified: 2027-01-01

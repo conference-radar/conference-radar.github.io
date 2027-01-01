@@ -1,0 +1,48 @@
+id: sea4dq
+name: SEA4DQ
+full_name: International Workshop on Software Engineering and AI for Data Quality in Cyber-Physical Systems/Internet of Things
+type: workshop
+tier: minor
+areas: [software, ai, data]
+region: worldwide
+language: english
+frequency: irregular
+paused: "Not among the FSE 2027 accepted workshops; latest edition found is 2024 (checked 2027-01-01)"
+organizer: SEA4DQ organizers (North Carolina State University, SINTEF, TU Darmstadt and others), co-located with ACM FSE
+organizer_country: [international]
+proceedings: ACM DL
+archival: true
+typical:
+  deadline_months: [3]
+  conference_months: [7]
+links:
+  website: https://sea4dq.github.io/
+notes:
+- Workshop on software engineering and AI methods for data quality, co-located with FSE (ESEC/FSE until 2023)
+- The 4th edition in 2024 is the latest one found; it ran in parallel with the PROMISE workshop
+- Research papers up to 10 pages, vision and industry papers up to 4 pages (2024)
+- Single-anonymous review by at least three reviewers
+- The 2024 papers were invited to a special issue of Empirical Software Engineering
+- Not listed in CORE ICORE2026
+editions:
+- year: 2024
+  label: 4th edition, with FSE 2024
+  start: 2024-07-15
+  end: 2024-07-15
+  location: Porto de Galinhas, Brazil
+  url: https://sea4dq.github.io/
+  deadlines:
+  - kind: submission
+    date: 2024-03-15
+  - kind: notification
+    date: 2024-04-26
+  - kind: camera_ready
+    date: 2024-05-17
+sources:
+- https://sea4dq.github.io/
+- https://sea4dq.github.io/sea4dq_2024_poster.pdf
+- https://conf.researchr.org/series/sea4dq
+- https://conf.researchr.org/track/fse-2027/fse-2027-workshops
+- https://api.crossref.org/works/10.1145/3663530.3665019
+- https://portal.core.edu.au/conf-ranks/?search=SEA4DQ&by=all&source=ICORE2026
+last_verified: 2027-01-01

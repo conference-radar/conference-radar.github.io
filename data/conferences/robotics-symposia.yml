@@ -1,0 +1,68 @@
+id: robotics-symposia
+name: Robotics Symposia
+full_name: Robotics Symposia (RSJ, JSME and SICE)
+name_local: ロボティクスシンポジア
+type: conference
+tier: domestic
+areas: [ai, systems]
+region: japan
+language: japanese
+frequency: annual
+organizer: JSME Robotics and Mechatronics Division, Robotics Society of Japan (RSJ) and SICE System Integration Division, which take turns as lead society
+organizer_country: [japan]
+proceedings: Symposium proceedings (download, also sold separately by JSME)
+archival: true
+typical:
+  deadline_months: [9, 10]
+  conference_months: [3]
+links:
+  website: https://www.robotics-symposia.org/
+notes:
+- Japanese robotics symposium with full-paper peer review, which is rare for a domestic conference
+- Long talks of 30 minutes with discussion, held at a hot spring or resort hotel where participants are expected to stay (2024 call)
+- "Recent places: Shirahama (2023), Nago (2024), Matsuyama (2025), Hakodate (2026), Toba (2027)"
+- Papers of 6 to 8 pages are reviewed; authors choose a 6-page full paper or a 2 to 4-page extended abstract for the proceedings (2024 call)
+- Papers can be submitted at the same time to the RSJ, JSME or SICE journals, Advanced Robotics or ROBOMECH Journal (2024 call)
+- SICE runs a journal special issue for accepted papers
+- Different from ROBOMECH and the RSJ annual conference
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 29th edition
+  start: 2024-03-05
+  end: 2024-03-06
+  location: Nago, Okinawa, Japan
+  url: http://www.robotics-symposia.org/29th/
+  deadlines:
+  - kind: other
+    date: 2023-09-22
+    label: Presentation application
+  - kind: submission
+    date: 2023-10-13
+    label: Full papers
+  - kind: notification
+    date: 2023-12-01
+  - kind: camera_ready
+    date: 2024-01-12
+- year: 2026
+  label: 31st edition
+  start: 2026-03-17
+  end: 2026-03-18
+  location: Hakodate, Hokkaido, Japan
+  url: https://www.robotics-symposia.org/31st/
+- year: 2027
+  label: 32nd edition
+  start: 2027-03-15
+  end: 2027-03-16
+  location: Toba, Mie, Japan
+  url: https://www.robotics-symposia.org/32nd/
+sources:
+- https://www.jsme.or.jp/event/27-3/
+- https://www.jsme.or.jp/rmd/
+- https://www.jsme.or.jp/event/24-3/
+- https://www.rsj.or.jp/event/symposia/
+- https://www.sice.jp/info/info_press/press_20260514-2.html
+- https://www.sice.jp/info/info_press/press_20221201-3.html
+unverified:
+- The symposium site did not respond on 2027-01-01, so the submission deadlines of the 2026 and 2027 editions are missing
+last_verified: 2027-01-01

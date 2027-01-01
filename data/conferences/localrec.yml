@@ -1,0 +1,60 @@
+id: localrec
+name: LocalRec
+full_name: ACM SIGSPATIAL Workshop on Location-based Recommendations, Geosocial Networks and Geoadvertising
+type: workshop
+tier: minor
+areas: [data, ai]
+region: worldwide
+language: english
+frequency: annual
+paused: Not among the ACM SIGSPATIAL 2025 or 2026 workshops (checked 2027-01-01)
+organizer: Workshop chairs; co-located with ACM SIGSPATIAL
+organizer_country: [international]
+proceedings: ACM DL
+archival: true
+typical:
+  deadline_months: [9]
+  conference_months: [10, 11]
+links:
+  website: https://localrec.github.io/2024/
+notes:
+- Workshop on location-aware recommender systems, geosocial networks, geoadvertising and tourism recommendations
+- First held at ACM RecSys 2015, then with ACM SIGSPATIAL every year from 2017 to 2024
+- The 2024 edition was the 8th one at SIGSPATIAL; no later edition was found
+- Long papers up to 10 pages and short papers up to 4 pages in ACM double-column format
+- The 2024 call added LLMs for recommender systems and travel planning
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  start: 2024-10-29
+  end: 2024-10-29
+  location: Atlanta, GA, USA (with ACM SIGSPATIAL 2024)
+  url: https://localrec.github.io/2024/
+  deadlines:
+  - kind: abstract
+    date: 2024-09-13
+    time: "23:59"
+    tz: AoE
+    label: Abstract (extended from 2024-09-01)
+  - kind: submission
+    date: 2024-09-13
+    time: "23:59"
+    tz: AoE
+    label: Papers (extended from 2024-09-08)
+  - kind: notification
+    date: 2024-09-30
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2024-10-07
+    time: "23:59"
+    tz: AoE
+sources:
+- https://localrec.github.io/2024/
+- https://localrec.github.io/2024/cfp.html
+- https://localrec.github.io/2024/guidelines.html
+- https://api.crossref.org/works/10.1145/3681773
+- https://sigspatial2025.sigspatial.org/workshop/
+- https://sigspatial2026.sigspatial.org/workshops.html
+- https://portal.core.edu.au/conf-ranks/?search=LocalRec&by=all&source=ICORE2026
+last_verified: 2027-01-01

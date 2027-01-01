@@ -1,0 +1,51 @@
+id: whoops
+name: WHOOPS
+full_name: International Workshop on Highlights in Organizing and Optimizing Proof-logging Systems
+type: workshop
+tier: minor
+areas: [software, ai]
+region: europe
+language: english
+frequency: annual
+organizer: University of Glasgow, University of Copenhagen and Lund University (MIAO group), TU Wien and others
+organizer_country: [europe]
+proceedings: None (talks only)
+archival: false
+typical:
+  deadline_months: [5]
+  conference_months: [7, 9]
+links:
+  website: https://ciaranm.github.io/WHOOPS26/
+notes:
+- Workshop on proof logging and certifying algorithms, where solvers output a machine-checkable proof of their answer
+- Covers SAT, pseudo-Boolean optimization, constraint programming, SMT, planning and theorem proving
+- Takes contributed talks from an abstract of less than one page; there are no full papers or proceedings, and published work is welcome
+- Started in Copenhagen in May 2024 as an informal meeting, then Orsay near Paris in 2025 with the final EuroProofNet symposium, then Lisbon in 2026 at FLoC (affiliated with CP and SAT)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 2nd WHOOPS
+  start: 2025-09-13
+  end: 2025-09-14
+  location: Orsay, France (Institut Pascal, with the final EuroProofNet symposium)
+  url: https://jakobnordstrom.se/WHOOPS25/
+- year: 2026
+  label: 3rd WHOOPS
+  start: 2026-07-19
+  end: 2026-07-19
+  location: Lisbon, Portugal (FLoC 2026)
+  url: https://ciaranm.github.io/WHOOPS26/
+  deadlines:
+  - kind: submission
+    date: 2026-05-15
+    label: Talk abstracts
+sources:
+- https://ciaranm.github.io/WHOOPS26/
+- https://www.floc26.org/program
+- https://jakobnordstrom.se/WHOOPS25/
+- https://jakobnordstrom.se/WHOOPS24/
+- https://portal.core.edu.au/conf-ranks/?search=WHOOPS&by=all&source=ICORE2026
+unverified:
+- The 2026 deadline and the no-proceedings statement are from the call for talks, which is now hidden in the source of the workshop page
+- No 2027 edition announced yet
+last_verified: 2027-01-01

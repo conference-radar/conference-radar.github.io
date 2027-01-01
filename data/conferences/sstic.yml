@@ -1,0 +1,67 @@
+id: sstic
+name: SSTIC
+full_name: Symposium sur la sécurité des technologies de l'information et des communications
+type: conference
+tier: minor
+areas: [security, crypto]
+region: europe
+language: mixed
+frequency: annual
+organizer: Association STIC (France)
+organizer_country: [europe]
+proceedings: SSTIC proceedings (Actes du SSTIC, free online at actes.sstic.org)
+archival: false
+fee: 360 EUR regular, 85 EUR reduced for students up to 26 and job seekers, with meals and hoodie; 265 or 30 EUR for the seat only (2027, 50 EUR more from 2027-04-26)
+typical:
+  deadline_months: [1]
+  conference_months: [6]
+links:
+  website: https://www.sstic.org/
+notes:
+- French-speaking information security conference held in June in Rennes, France; editions since 2003 (2020 was online)
+- Technical focus (hardware, systems, software and network security, reverse engineering, offensive analysis, applied cryptography)
+- Mixes academia, government and industry; the 2027 program committee has members from ANSSI, INRIA, CEA, universities and security companies
+- Talks must be in French; papers may be written in English
+- "Three submission types: long talks (6 to 25 page paper), short talks (3 to 8 pages) and tool demos"
+- Work already presented elsewhere or published as a blog post can be submitted if this is declared
+- Free seats for speakers, and the association can cover the costs of student authors without other funding
+- The 2026 edition sold out by early April
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-06-03
+  end: 2026-06-05
+  location: Couvent des Jacobins, Rennes, France
+  url: https://www.sstic.org/2026/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-01-23
+    time: "23:59"
+    tz: CET
+    label: All submission types (extended from 2026-01-18)
+- year: 2027
+  start: 2027-06-02
+  end: 2027-06-04
+  location: Couvent des Jacobins, Rennes, France
+  url: https://www.sstic.org/2027/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-18
+    time: "23:59"
+    tz: CET
+    label: All submission types
+sources:
+- https://www.sstic.org/2027/news/
+- https://www.sstic.org/2027/cfp/
+- https://www.sstic.org/2027/comites/
+- https://www.sstic.org/2027/billetterie/
+- https://www.sstic.org/2026/news/
+- https://www.sstic.org/2026/cfp/
+- https://actes.sstic.org/SSTIC26/sstic-2026-actes.pdf
+- https://actes.sstic.org/
+- https://portal.core.edu.au/conf-ranks/?search=SSTIC&by=all&source=ICORE2026
+unverified:
+- 2027 notification (mid March) and final version (mid April) have no exact day on the call
+last_verified: 2027-01-01

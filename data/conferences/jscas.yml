@@ -1,0 +1,58 @@
+id: jscas
+name: JSCAS
+full_name: Annual Congress of Japan Society of Computer Aided Surgery
+name_local: 日本コンピュータ外科学会大会
+type: conference
+tier: domestic
+areas: [vision, ai, general]
+region: japan
+language: mixed
+frequency: annual
+organizer: Japan Society of Computer Aided Surgery (JSCAS)
+organizer_country: [japan]
+proceedings: J-STAGE (congress issue of the Journal of Japan Society of Computer Aided Surgery)
+archival: false
+fee: 16,000 JPY member, 24,000 JPY non-member, 4,000 JPY student (2026, early registration)
+typical:
+  deadline_months: [8, 9]
+  conference_months: [11, 12]
+links:
+  website: https://www.jscas.org/
+notes:
+- National congress on computer-aided surgery that brings together engineers and surgeons
+- Topics include medical image processing, surgical video analysis with AI, surgical robots, XR navigation and telesurgery
+- Oral and poster talks in Japanese or English
+- Three ways to submit in 2026 - abstract only, abstract with a 1 or 2 page summary, or abstract with a short paper sent to the society journal
+- Short papers are reviewed separately by the journal; no peer review is described for the abstracts, so marked non-archival here
+- Presenters are advised to be society members, but it is not required
+- Runs the yearly JSCAS AI Challenge on AI for surgical support
+- Past congress issues are on J-STAGE; non-members cannot read the latest year
+editions:
+- year: 2026
+  label: 35th edition
+  start: 2026-12-04
+  end: 2026-12-06
+  location: Asaka, Saitama, Japan (Toyo University, Asaka Campus)
+  url: https://jscas35.jp/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-09-07
+    label: Abstract (extended from 2026-08-09)
+- year: 2027
+  label: 36th edition
+  start: 2027-11-26
+  end: 2027-11-28
+  location: Matsuyama, Japan (Matsuyama Community Center)
+  url: https://jscas36.jp/
+  status: confirmed
+sources:
+- https://www.jscas.org/business/2024/03/e5be99ed69a10b1116a75226d27947aa79c8ce26.html
+- https://jscas35.jp/
+- https://jscas35.jp/cfa.html
+- https://jscas35.jp/registration.html
+- https://jscas36.jp/outline.html
+- https://jscas36.jp/abstract.html
+last_verified: 2027-01-01
+unverified:
+- The call for abstracts of the 2027 congress is not published yet

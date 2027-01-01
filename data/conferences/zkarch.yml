@@ -1,0 +1,43 @@
+id: zkarch
+name: ZKARCH
+full_name: Workshop on Architectures for Zero-Knowledge Proofs and Verifiable Computation
+type: workshop
+tier: minor
+areas: [security, crypto, systems]
+region: worldwide
+language: english
+frequency: annual
+organizer: BAAHL Lab, New York University
+organizer_country: [usa]
+proceedings: None (talks only)
+archival: false
+typical:
+  conference_months: [10]
+links:
+  website: https://baahl-nyu.github.io/zkarch2026/
+notes:
+- Half-day workshop on hardware and software acceleration of zero-knowledge proofs and verifiable computation
+- Held with the MICRO conference (Seoul 2025, Athens 2026)
+- Program of 8 to 10 talks by researchers and companies, mostly on work published elsewhere; no call for papers or proceedings on the site
+- Topics include ZKP accelerators (GPU, FPGA, ASIC), finite-field arithmetic, MSM and NTT, zkVMs, compilers, benchmarking and side channels
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-10-18
+  end: 2025-10-18
+  location: Lotte Hotel Seoul, Seoul, Korea
+  url: https://wp.nyu.edu/baahl/zkarch-2025/
+- year: 2026
+  start: 2026-10-31
+  end: 2026-10-31
+  location: Athens, Greece
+  url: https://baahl-nyu.github.io/zkarch2026/
+sources:
+- https://baahl-nyu.github.io/zkarch2026/
+- https://wp.nyu.edu/baahl/zkarch-2025/
+- https://www.microarch.org/micro59/program/workshops-new.php
+- https://microarch.org/micro58/program/workshops.php
+- https://portal.core.edu.au/conf-ranks/?search=ZKARCH&by=all&source=ICORE2026
+unverified:
+- A 2027 edition is not announced yet (checked 2027-01-01)
+last_verified: 2027-01-01

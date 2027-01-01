@@ -1,0 +1,52 @@
+id: istar
+name: iStar
+full_name: International i* Workshop
+type: workshop
+tier: minor
+areas: [software, data]
+region: worldwide
+language: english
+frequency: irregular
+paused: No edition after 2024 found; not among the ER 2026 workshops (checked 2027-01-01)
+organizer: i* Workshop Steering Committee
+organizer_country: [international]
+proceedings: CEUR-WS
+archival: true
+typical:
+  deadline_months: [8]
+  conference_months: [9, 10]
+links:
+  website: https://sites.google.com/view/istar24/home
+notes:
+- Workshop on i* (iStar) and related goal modeling approaches such as Tropos and GRL, started in Trento in 2002
+- Held with a larger conference, for example RE 2023 in Hannover and ER 2024 in Pittsburgh
+- Papers of up to 6 pages in the one-column CEUR-ART format, peer reviewed
+- "Very small: 4 submissions, all accepted (2024)"
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 17th edition, with ER 2024
+  start: 2024-10-28
+  end: 2024-10-28
+  location: Pittsburgh, USA
+  url: https://sites.google.com/view/istar24/home
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2024-08-30
+    time: "23:59"
+    tz: AoE
+    label: Papers (extended from 2024-08-23)
+  - kind: notification
+    date: 2024-09-18
+  - kind: camera_ready
+    date: 2024-09-27
+sources:
+- https://sites.google.com/view/istar24/home
+- https://sites.google.com/view/istar24/call-for-papers
+- https://sites.google.com/view/istar24/organisation
+- https://ceur-ws.org/Vol-3936/
+- https://ceur-ws.org/Vol-3533/
+- https://er2026.org/workshops.html
+- https://portal.core.edu.au/conf-ranks/?search=iStar&by=all&source=ICORE2026
+last_verified: 2027-01-01

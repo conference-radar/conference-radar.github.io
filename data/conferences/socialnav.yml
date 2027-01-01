@@ -1,0 +1,61 @@
+id: socialnav
+name: Social Robot Navigation
+full_name: Workshop on Social Robot Navigation
+type: workshop
+tier: minor
+areas: [ai, systems]
+region: worldwide
+language: english
+frequency: annual
+organizer: Organizers from Singapore Management University, Inria, Miraikan and the University of Texas at Austin, among others; co-located with a robotics conference (IROS 2026)
+organizer_country: [international]
+proceedings: None (non-archival; papers posted on the workshop website)
+archival: false
+typical:
+  deadline_months: [3, 9]
+  conference_months: [5, 9]
+links:
+  website: https://socialnav2026.pages.dev/
+notes:
+- Workshop on robots that move among people (motion and task planning, human-robot interaction, crowd behavior, human-centered evaluation)
+- The host conference changes -> ICRA 2022, IROS 2023, RSS 2024, ICRA 2025 (Atlanta) and IROS 2026 (Pittsburgh, 5th edition)
+- The title changes with the edition; 2026 was "From Humans, to Robots, and to the World", 2025 was "Advances in Social Navigation"
+- Short papers of 4 to 6 pages (references excluded) in IROS format, not anonymized; work under review elsewhere is welcome
+- Accepted papers are posters, with short spotlight talks for selected ones; 2026 submissions went through OpenReview
+- Also runs a benchmark challenge for social robot navigation
+editions:
+- year: 2025
+  start: 2025-05-23
+  end: 2025-05-23
+  location: Atlanta, USA (with ICRA 2025)
+  url: https://socialnav2025.pages.dev/
+  deadlines:
+  - kind: submission
+    date: 2025-03-31
+    label: Short papers (extended from 2025-03-24)
+  - kind: notification
+    date: 2025-04-14
+  - kind: camera_ready
+    date: 2025-05-05
+- year: 2026
+  label: 5th edition
+  start: 2026-09-27
+  end: 2026-09-27
+  location: Pittsburgh, USA (with IROS 2026)
+  url: https://socialnav2026.pages.dev/
+  deadlines:
+  - kind: submission
+    date: 2026-09-15
+    label: Short papers (extended from 2026-09-05)
+  - kind: notification
+    date: 2026-09-21
+  - kind: camera_ready
+    date: 2026-09-25
+sources:
+- https://socialnav2026.pages.dev/
+- https://socialnav2026.pages.dev/contribution/
+- https://socialnav2026.pages.dev/organization/
+- https://socialnav2025.pages.dev/
+unverified:
+- No 2027 edition announced on the 2026 site (checked 2027-01-01)
+last_verified: 2027-01-01

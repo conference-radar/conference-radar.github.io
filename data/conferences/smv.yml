@@ -1,0 +1,49 @@
+id: smv
+name: SMV
+full_name: Workshop on Unconventional Image Sensors Meet Computer Vision
+type: workshop
+tier: minor
+areas: [vision]
+region: japan
+language: english
+frequency: irregular
+organizer: Keiichiro Kagawa and Tsuyoshi Takatani; co-located with ACCV and held in conjunction with IWISS
+organizer_country: [japan]
+proceedings: None (non-archival)
+archival: false
+typical:
+  deadline_months: [11]
+  conference_months: [12]
+links:
+  website: https://sensorsmeetvision.github.io/smv2026/
+notes:
+  - Also called Sensors Meet Vision; brings image sensor researchers and computer vision researchers together
+  - Covers single-photon and event sensors, time-of-flight and LiDAR, in-sensor computing, and multispectral and thermal imaging
+  - The 2026 edition was the first of its kind at ACCV, as workshop W09
+  - Full-day program of eleven invited talks and a poster session
+  - Poster abstracts are one page and get no peer review, only a light check of scope; previously published work is welcome
+  - Poster presenters had to attend in person and register for ACCV 2026
+  - Not listed in ICORE2026
+editions:
+  - year: 2026
+    start: 2026-12-14
+    end: 2026-12-14
+    location: Osaka, Japan (Grand Cube Osaka, with ACCV 2026)
+    url: https://sensorsmeetvision.github.io/smv2026/
+    status: confirmed
+    deadlines:
+      - kind: submission
+        date: 2026-11-08
+        time: "23:59"
+        tz: AoE
+        label: Poster abstracts (extended from 2026-10-25)
+      - kind: notification
+        date: 2026-11-17
+        label: Notification (moved from 2026-11-15)
+sources:
+  - https://sensorsmeetvision.github.io/smv2026/
+  - https://accv2026.org/workshops/
+  - https://portal.core.edu.au/conf-ranks/?search=SMV&by=all&source=ICORE2026
+unverified:
+  - No later edition is announced as of 2027-01-01
+last_verified: 2027-01-01

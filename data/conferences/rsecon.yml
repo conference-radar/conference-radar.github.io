@@ -1,0 +1,62 @@
+id: rsecon
+name: RSECon
+full_name: Research Software Engineering Conference (Society of Research Software Engineering, UK)
+type: conference
+tier: minor
+areas: [software]
+region: europe
+language: english
+frequency: annual
+organizer: Society of Research Software Engineering
+organizer_country: [europe]
+proceedings: None (slides and posters on Zenodo; separate research software papers go to the Journal of Open Source Software)
+archival: false
+typical:
+  deadline_months: [5]
+  conference_months: [9]
+links:
+  website: https://rsecon27.society-rse.org/
+notes:
+- Annual conference of the Society of Research Software Engineering, a UK registered charity; 11th edition in 2027
+- Held in the UK as a hybrid event (Sheffield 2026, Edinburgh 2027)
+- Community conference; submissions are talks, walk-throughs, workshops, BoFs and posters, peer reviewed from an abstract
+- Research software papers were added in 2026 together with the Journal of Open Source Software (JOSS), which reviews them separately
+- Presenters upload slides and posters to Zenodo under an open licence
+- Sister events are USRSE in the US and deRSE in Germany
+- Not listed in CORE ICORE2026
+editions:
+- year: 2026
+  start: 2026-09-09
+  end: 2026-09-11
+  location: Sheffield, UK (The Wave, University of Sheffield)
+  url: https://rsecon26.society-rse.org/
+  deadlines:
+  - kind: submission
+    date: 2026-04-24
+    time: "23:59"
+    tz: UTC
+    label: Research software papers (submitted to JOSS)
+  - kind: submission
+    date: 2026-05-08
+    time: "23:59"
+    tz: UTC
+    label: Talks, walk-throughs, workshops, BoFs, posters
+  - kind: notification
+    date: 2026-06-11
+- year: 2027
+  start: 2027-09-07
+  end: 2027-09-09
+  location: Edinburgh, UK
+  url: https://rsecon27.society-rse.org/
+sources:
+- https://rsecon27.society-rse.org/
+- https://rsecon26.society-rse.org/
+- https://rsecon26.society-rse.org/information/important-dates/
+- https://rsecon26.society-rse.org/calls/submissions/
+- https://rsecon26.society-rse.org/calls/research-software-papers/
+- https://society-rse.org/september-2026-newsletter/
+- https://portal.core.edu.au/conf-ranks/?search=RSECon&by=all&source=ICORE2026
+unverified:
+- The September 2026 newsletter gave 6 to 9 September 2027; the RSECon27 site says 7 to 9 September, used here
+- RSECon27 submission deadlines not announced yet
+last_verified: 2027-01-01

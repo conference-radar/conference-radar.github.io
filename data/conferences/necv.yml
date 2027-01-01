@@ -1,0 +1,62 @@
+id: necv
+name: NECV
+full_name: New England Computer Vision Workshop
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: north-america
+language: english
+frequency: annual
+organizer: Rotating New England host university (Northeastern 2026, UMass Amherst 2025, Yale 2024, Dartmouth 2023)
+organizer_country: [usa]
+proceedings: None (non-archival)
+archival: false
+fee: Free for academic researchers, paid registration for industry (2026)
+typical:
+  deadline_months: [11]
+  conference_months: [11, 12]
+links:
+  website: https://necv2026.github.io/
+notes:
+- One-day regional computer vision meeting for universities and industry labs in New England, with talks and posters
+- Held between the CVPR deadline and NeurIPS, so it suits fresh CVPR submissions and NeurIPS practice talks
+- Submissions are one-page PDF abstracts; published work and work in progress are both welcome
+- All relevant submissions get a poster; selected ones from each institution get a 12-minute talk, reserved for graduate students
+- The organizers state that there are no publications, so the work can be submitted elsewhere later
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-11-21
+  end: 2025-11-21
+  location: University of Massachusetts Amherst, Amherst, MA, USA
+  url: https://necv2025.github.io/
+  deadlines:
+  - kind: submission
+    date: 2025-11-16
+    label: One-page abstracts
+  - kind: notification
+    date: 2025-11-18
+    label: Oral decisions
+- year: 2026
+  start: 2026-12-04
+  end: 2026-12-04
+  location: Northeastern University, Boston, MA, USA
+  url: https://necv2026.github.io/
+  deadlines:
+  - kind: other
+    date: 2026-11-15
+    label: Early-bird registration
+  - kind: submission
+    date: 2026-11-20
+    label: One-page abstracts
+  - kind: notification
+    date: 2026-11-25
+    label: Oral decisions
+sources:
+- https://necv2026.github.io/
+- https://necv2025.github.io/
+- https://necv2024.github.io/
+- https://portal.core.edu.au/conf-ranks/?search=NECV&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- NECV 2027 not announced as of 2027-01-01

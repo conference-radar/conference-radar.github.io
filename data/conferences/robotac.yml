@@ -1,0 +1,61 @@
+id: robotac
+name: RoboTac
+full_name: RoboTac Workshop on Embodied Tactile Intelligence
+type: workshop
+tier: minor
+areas: [ai, systems]
+region: worldwide
+language: english
+frequency: irregular
+organizer: RoboTac Lab (BMW Group and Eindhoven University of Technology) with other universities; co-located with IROS (2018, 2023) and ICRA (2026)
+organizer_country: [europe]
+proceedings: None (accepted papers posted on the workshop website)
+archival: false
+typical:
+  deadline_months: [4, 8]
+  conference_months: [6, 10]
+links:
+  website: https://www.robotac.eu/workshops
+notes:
+- Workshop on tactile sensing and visuo-tactile perception, learning and control for robot grasping and manipulation
+- Recent editions listed on the organizers' site are 2021, 2022 (Kyoto), 2023 (IROS, Detroit) and 2026 (ICRA, Vienna)
+- Extended abstracts of 2 to 4 pages in IEEE format, shown as posters, with the best ones given as talks
+- Authors of accepted 2026 papers are invited to send a longer version to a journal special issue
+- Awards for papers, posters and demos
+- Not listed in ICORE2026
+editions:
+- year: 2023
+  label: 5th edition, with IROS 2023
+  start: 2023-10-01
+  end: 2023-10-01
+  location: Detroit, MI, USA (with IROS 2023)
+  url: https://www.robotac.eu/robotac-2023
+  deadlines:
+  - kind: submission
+    date: 2023-08-30
+    label: Extended abstracts
+  - kind: notification
+    date: 2023-09-05
+  - kind: camera_ready
+    date: 2023-09-10
+- year: 2026
+  label: 8th edition, with ICRA 2026
+  start: 2026-06-05
+  end: 2026-06-05
+  location: Vienna, Austria (with ICRA 2026)
+  url: https://www.robotac.eu/robotac-2026v2
+  deadlines:
+  - kind: notification
+    date: 2026-04-24
+  - kind: camera_ready
+    date: 2026-04-30
+sources:
+- https://www.robotac.eu/robotac-2026v2
+- https://www.robotac.eu/robotac-2023
+- https://www.robotac.eu/robotac-2022
+- https://www.robotac.eu/workshops
+- https://www.ce.cit.tum.de/ics/events/workshop-iros2018-robotac/
+unverified:
+- The 2026 page gives the submission deadline as April 15th, 2025, which looks like a typing error for 2026, so the date is left out
+- No edition after ICRA 2026 found as of 2027-01-01
+last_verified: 2027-01-01

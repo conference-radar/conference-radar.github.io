@@ -1,0 +1,50 @@
+id: nccv
+name: NCCV
+full_name: Netherlands Conference on Computer Vision
+type: conference
+tier: minor
+areas: [vision, ai]
+region: europe
+language: english
+frequency: annual
+organizer: Dutch university computer vision groups (Eindhoven University of Technology in 2026), with the ASCI research school
+organizer_country: [europe]
+proceedings: None
+archival: false
+fee: 240 EUR, or 120 EUR for students without a travel budget (2026)
+typical:
+  deadline_months: [4, 5]
+  conference_months: [6]
+links:
+  website: https://thenccv.github.io/
+notes:
+- National meeting of computer vision researchers in the Netherlands, held from lunch to lunch with an overnight stay
+- Researchers share previous and ongoing work; all papers are posters and some are also selected as orals
+- The website lists the presented papers with links to versions published elsewhere (arXiv, OpenReview, CVPR), and no proceedings are mentioned
+- The 2026 edition was co-located with CompSys, the Dutch computer systems conference; 2025 was in Utrecht
+- Space is limited, and registration closes before the paper deadline
+editions:
+- year: 2026
+  start: 2026-06-17
+  end: 2026-06-18
+  location: Doorwerth, Netherlands
+  url: https://thenccv.github.io/2026/
+  deadlines:
+  - kind: other
+    date: 2026-05-08
+    label: Registration
+  - kind: submission
+    date: 2026-05-20
+    label: Papers
+sources:
+- https://thenccv.github.io/2026/
+- https://thenccv.github.io/2026/papers/
+- https://thenccv.github.io/2026/attend/
+- https://thenccv.github.io/2026/organizers/
+- https://thenccv.github.io/2025/
+- https://thenccv.github.io/2025/location/
+- https://ivi.uva.nl/content/events/2022/05/nccv-2022.html
+unverified:
+- No page states the publication policy outright; non-archival is inferred from the description and the paper list
+- No 2027 edition was announced as of 2027-01-01
+last_verified: 2027-01-01

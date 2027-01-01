@@ -1,0 +1,60 @@
+id: wconf
+name: WCONF
+full_name: World Conference on Communication & Computing
+type: conference
+tier: minor
+areas: [communications, ai, general]
+region: south-asia
+language: english
+frequency: annual
+organizer: Kalinga University, Raipur; technically co-sponsored by the IEEE Madhya Pradesh Section
+organizer_country: [india]
+proceedings: IEEE Xplore
+archival: true
+fee: 9000 INR (IEEE member) or 9500 INR early; authors from abroad 200 or 220 USD early (2026)
+typical:
+  deadline_months: [5]
+  conference_months: [7]
+links:
+  website: https://wconf.in/
+notes:
+- Broad conference on communication, networks, data analytics, AI, signal processing and circuits
+- Held in July 2025 and July 2026 at Kalinga University, Naya Raipur, India
+- The site says all accepted and presented papers of 2023 and 2024 are in IEEE Xplore; later papers are submitted for possible inclusion
+- The 2025 edition was hybrid
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 3rd edition
+  start: 2025-07-25
+  end: 2025-07-27
+  location: Kalinga University, Naya Raipur, India (hybrid)
+  url: https://wconf.in/index.php/important-dates/
+  deadlines:
+  - kind: submission
+    date: 2025-05-30
+    label: Papers (listed as tentative)
+  - kind: notification
+    date: 2025-06-15
+    label: Notification (listed as tentative)
+  - kind: camera_ready
+    date: 2025-06-15
+    label: Camera-ready (listed as tentative)
+- year: 2026
+  label: 4th edition
+  start: 2026-07-24
+  end: 2026-07-26
+  location: Kalinga University, Naya Raipur, India
+  url: https://wconf.in/index.php/about-conference/
+sources:
+- https://wconf.in/
+- https://wconf.in/index.php/about-conference/
+- https://wconf.in/index.php/important-dates/
+- https://wconf.in/index.php/mp-section-sponsorship/
+- https://wconf.in/index.php/publications/
+- https://wconf.in/index.php/registrations-fees/
+- https://portal.core.edu.au/conf-ranks/?search=WCONF&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Submission deadlines of the 2026 edition (the dates page still shows 2025, marked tentative)
+- Whether the 2025 and 2026 papers are in IEEE Xplore

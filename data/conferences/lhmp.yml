@@ -1,0 +1,70 @@
+id: lhmp
+name: LHMP (ICRA)
+full_name: Workshop on Long-term Human Motion Prediction
+type: workshop
+tier: minor
+areas: [ai, vision]
+region: worldwide
+language: english
+frequency: annual
+organizer: Workshop organizers (2026 from TU Munich, Bosch, NVIDIA, Miraikan and Orebro University), co-located with IEEE ICRA
+organizer_country: [europe]
+proceedings: None (accepted papers posted on the workshop website)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4]
+  conference_months: [5, 6]
+links:
+  website: https://motionpredictionicra2027.github.io/
+notes:
+- Predicting human trajectories, body poses and activities for service robots, automated driving, collaborative robots and surveillance
+- Held with ICRA every year since 2019
+- Papers of up to 4 pages without references in ICRA format, submitted through CMT; a video clip is encouraged
+- Accepted papers are presented as pitch talks and posters, with a best poster award
+- The website address changes every year
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 7th LHMP
+  start: 2025-05-19
+  end: 2025-05-19
+  location: Atlanta, GA, USA (with ICRA 2025)
+  url: https://motionpredictionicra2025.github.io/
+  deadlines:
+  - kind: submission
+    date: 2025-04-14
+    label: Papers (extended from 2025-04-07)
+  - kind: notification
+    date: 2025-05-05
+    label: Notification (extended from 2025-04-21)
+- year: 2026
+  label: 8th LHMP
+  start: 2026-06-05
+  end: 2026-06-05
+  location: Vienna, Austria (with ICRA 2026)
+  url: https://motionpredictionicra2026.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-04-30
+    label: Papers (extended from 2026-04-15)
+  - kind: notification
+    date: 2026-05-15
+    label: Notification (extended from 2026-04-30)
+- year: 2027
+  label: 9th LHMP
+  location: Seoul, South Korea (with ICRA 2027)
+  url: https://motionpredictionicra2027.github.io/
+  status: tentative
+sources:
+- https://motionpredictionicra2027.github.io/
+- https://motionpredictionicra2026.github.io/
+- https://motionpredictionicra2025.github.io/
+- https://2025.ieee-icra.org/event/7th-workshop-on-long-term-human-motion-prediction/
+- https://2026.ieee-icra.org/
+- https://portal.core.edu.au/conf-ranks/?search=LHMP&by=all&source=ICORE2026
+unverified:
+- The pages do not say explicitly that the papers are non-archival; they are only posted on the workshop website
+- The 2027 page lists the workshop day (within ICRA, 2027-05-24 to 2027-05-28) and all deadlines as TBA as of 2027-01-01
+last_verified: 2027-01-01

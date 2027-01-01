@@ -1,0 +1,76 @@
+id: sagip
+name: SAGIP
+full_name: Congrès annuel de la SAGIP (Société d'Automatique, de Génie Industriel et de Productique)
+type: conference
+tier: domestic
+areas: [general]
+region: europe
+language: mixed
+frequency: annual
+organizer: SAGIP (Société d'Automatique, de Génie Industriel et de Productique)
+organizer_country: [europe]
+proceedings: Abstracts of up to 3 pages on the conference website (sciencesconf.org)
+archival: false
+fee: 360 EUR member, 410 EUR non-member, 160 EUR student member, 210 EUR student non-member (2027, until 2027-04-26)
+typical:
+  deadline_months: [2, 3, 4]
+  conference_months: [5, 6]
+links:
+  website: https://sagip2027.sciencesconf.org/
+notes:
+- Annual congress of the French research communities in automatic control and industrial engineering
+- Submissions are abstracts of up to 3 pages in French or English, each assigned to one of the society's technical committees
+- An abstract may refer to a conference paper already presented or a journal article already published or under review
+- Topics include control, signal processing, networked control systems, AI, optimization, human-machine systems and production systems
+- Earlier editions were in Villeurbanne (2024), Mulhouse (2025) and Talence near Bordeaux (2026)
+- Deadlines were extended in 2024, 2025 and 2026
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 4th congress
+  start: 2026-06-10
+  end: 2026-06-12
+  location: Talence, France
+  url: https://sagip2026.sciencesconf.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-04-17
+    label: Abstracts (extended from 2026-03-01)
+  - kind: notification
+    date: 2026-04-24
+    label: Notification (extended from 2026-04-01)
+  - kind: camera_ready
+    date: 2026-05-11
+- year: 2027
+  label: 5th congress
+  start: 2027-05-26
+  end: 2027-05-28
+  location: Université de Technologie de Troyes, Troyes, France
+  url: https://sagip2027.sciencesconf.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-02-15
+    label: Abstracts
+  - kind: notification
+    date: 2027-03-15
+  - kind: camera_ready
+    date: 2027-04-26
+  - kind: other
+    date: 2027-04-26
+    label: Early registration
+sources:
+- https://sagip2027.sciencesconf.org/
+- https://sagip2027.sciencesconf.org/page/informations_auteurs?lang=fr
+- https://sagip2027.sciencesconf.org/page/comites_techniques?lang=fr
+- https://sagip2026.sciencesconf.org/
+- https://sagip2025.sciencesconf.org/
+- https://sagip2024.sciencesconf.org/
+- https://sagip2024.sciencesconf.org/browse/author
+- https://www.sagip.org/fr
+- https://portal.core.edu.au/conf-ranks/?search=SAGIP&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The event list on sagip.org gives 2027-03-15 as the 2027 deadline, while the congress site gives 2027-02-15 for abstracts and 2027-03-15 for the notification; the congress site is used here
+- The submitted documents can be browsed for 2024, but that page is closed for 2025 and 2026; no formal proceedings volume was found

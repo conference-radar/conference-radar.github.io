@@ -1,0 +1,58 @@
+id: vampire-workshop
+name: Vampire
+full_name: Vampire Workshop
+type: workshop
+tier: minor
+areas: [ai, software]
+region: europe
+language: english
+frequency: irregular
+organizer: Vampire theorem prover team (2026 organizers Petra Hozzová, Márton Hajdu and Michael Rawson)
+organizer_country: [europe]
+proceedings: EasyChair EPiC Series in Computing (post-proceedings)
+archival: true
+typical:
+  deadline_months: [5]
+  conference_months: [7]
+links:
+  website: https://vprover.github.io/workshop.html
+notes:
+- Workshop on building, applying and evaluating first-order theorem provers, including but not limited to Vampire, for both developers and users
+- Always attached to a larger logic event (CADE, IJCAR, SAT or FLoC)
+- Held yearly from 2014 to 2019, then in 2023 (Rome), 2024 (Nancy) and 2026 (Lisbon, 9th edition)
+- The 2024 call took anything from 1-page abstracts to full papers of up to 20 pages, including work in progress
+- Open access volumes in the EasyChair EPiC Series in Computing, often two editions in one; the latest is Volume 99, titled 7th and 8th Vampire Workshop (3 articles, published April 2024)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 9th
+  start: 2026-07-24
+  end: 2026-07-24
+  location: Lisbon, Portugal (FLoC 2026)
+  url: https://vprover.github.io/workshop.html
+  deadlines:
+  - kind: submission
+    date: 2026-05-15
+    tz: AoE
+    label: Early round
+  - kind: submission
+    date: 2026-05-29
+    tz: AoE
+    label: Regular round
+  - kind: notification
+    date: 2026-06-05
+    label: Regular round
+sources:
+- https://vprover.github.io/workshop.html
+- https://program.floc26.org/Vampire-index
+- https://easychair.org/smart-program/Vampire24/
+- https://easychair.org/smart-program/Vampire24/Submission.html
+- https://easychair.org/smart-program/Vampire23/
+- https://easychair.org/publications/EPiC/all_volumes
+- https://easychair.org/publications/volume/Vampire_7_8
+- https://portal.core.edu.au/conf-ranks/?search=Vampire&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- No EPiC volume for the 2026 edition is listed yet, and its publication plan was not found
+- Next edition not announced
+- Not checked against the CCF 2026 list

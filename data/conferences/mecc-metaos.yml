@@ -1,0 +1,50 @@
+id: mecc-metaos
+name: MECC (MetaOS)
+full_name: International Workshop on MetaOS for the Cloud-Edge-IoT Continuum
+type: workshop
+tier: minor
+areas: [systems, networking]
+region: europe
+language: english
+frequency: irregular
+paused: Not in the EuroSys 2026 programme or the EuroSys 2027 workshop list (checked 2027-01-01)
+organizer: EU MetaOS projects (FLUIDOS, aerOS, ICOS, NebulOuS, NEMO, NEPHELE) and the HE MANOLO project
+organizer_country: [europe]
+proceedings: ACM DL
+archival: true
+typical:
+  deadline_months: [2]
+  conference_months: [3, 4]
+links:
+  website: https://meccworkshop.github.io/
+notes:
+- Workshop of ACM EuroSys on operating systems that span cloud, edge and IoT devices, including orchestration, serverless, energy use and security
+- 1st edition in Athens on 22 April 2024, 2nd in Rotterdam in 2025
+- Papers up to 6 pages without references in the ACM double-column format; single-blind review
+- Accepted papers are published in the ACM Digital Library
+- Different from MECC, the Modeling, Estimation and Control Conference
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 2nd MECC
+  start: 2025-03-31
+  end: 2025-03-31
+  location: Rotterdam, Netherlands (with EuroSys 2025)
+  url: https://meccworkshop.github.io/
+  deadlines:
+  - kind: submission
+    date: 2025-02-15
+    label: Paper submission (extended from 2025-01-25, then 2025-02-08)
+  - kind: notification
+    date: 2025-02-28
+  - kind: camera_ready
+    date: 2025-03-03
+sources:
+- https://meccworkshop.github.io/
+- https://meccworkshop.github.io/call-for-papers.html
+- https://meccworkshop.github.io/committee.html
+- https://meccworkshop.github.io/2024/index.html
+- https://2026.eurosys.org/workshops.html
+- https://2027.eurosys.org/workshops.html
+- https://portal.core.edu.au/conf-ranks/?search=MECC&by=all&source=ICORE2026
+last_verified: 2027-01-01

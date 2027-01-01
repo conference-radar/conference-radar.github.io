@@ -1,0 +1,73 @@
+id: iemt
+name: IEEE IEMT
+full_name: IEEE International Electronics Manufacturing Technology Conference
+type: conference
+tier: minor
+areas: [general]
+region: southeast-asia
+language: english
+frequency: biennial
+organizer: IEEE Electronics Packaging Society (EPS) Malaysia Chapter, co-sponsored by IEEE EPS
+organizer_country: [malaysia]
+proceedings: IEEE Xplore
+archival: true
+fee: 1,300 MYR author, 600 MYR student (2026, conference only, normal price)
+typical:
+  deadline_months: [3, 4]
+  conference_months: [10]
+links:
+  website: https://iemt.com.my/
+notes:
+- IEEE conference on electronics packaging, semiconductor assembly and electronics manufacturing
+- Held every two years in Malaysia in October (Putrajaya 2022, Penang 2024, Putrajaya 2026)
+- Two steps, an abstract of up to 200 words first, then a full manuscript after acceptance
+- IEMT 2024 had about 600 attendees and 90 accepted papers in 16 sessions
+- Selected 2026 papers are invited to a special issue of Microelectronics International (Emerald)
+- Includes professional development courses and an exhibition
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2024
+  label: 40th IEMT
+  start: 2024-10-16
+  end: 2024-10-18
+  location: Penang, Malaysia
+  url: https://2024.iemt.com.my/
+  deadlines:
+  - kind: abstract
+    date: 2024-03-31
+  - kind: notification
+    date: 2024-05-01
+    label: Abstract acceptance
+  - kind: submission
+    date: 2024-07-15
+    label: Full papers
+- year: 2026
+  label: 41st IEMT
+  start: 2026-10-14
+  end: 2026-10-16
+  location: Putrajaya, Malaysia
+  url: https://iemt.com.my/
+  deadlines:
+  - kind: abstract
+    date: 2026-04-30
+  - kind: notification
+    date: 2026-06-03
+    label: Abstract acceptance
+  - kind: submission
+    date: 2026-07-31
+    label: Full manuscript
+  - kind: camera_ready
+    date: 2026-09-15
+    label: Revised full manuscript
+sources:
+- https://iemt.com.my/
+- https://iemt.com.my/authors/call-for-paper/
+- https://iemt.com.my/conference-cost/
+- https://2024.iemt.com.my/
+- https://2022.iemt.com.my/
+- https://doi.org/10.1109/iemt55343.2022.9969386
+- https://portal.core.edu.au/conf-ranks/?search=IEMT&by=all&source=ICORE2026
+unverified:
+- The next edition (expected in 2028) is not announced yet
+- IEEE Xplore is confirmed from the DOIs of the 2022 papers; the 2026 pages require IEEE PDF eXpress but do not name IEEE Xplore as the publication outlet
+last_verified: 2027-01-01

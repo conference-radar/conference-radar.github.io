@@ -1,0 +1,74 @@
+id: kieeme
+name: KIEEME Conference
+full_name: KIEEME Summer and Autumn Conferences
+name_local: 한국전기전자재료학회 하계·추계학술대회
+type: conference
+tier: domestic
+areas: [general]
+region: korea
+language: korean
+frequency: multiple-per-year
+organizer: KIEEME (Korean Institute of Electrical and Electronic Material Engineers, 한국전기전자재료학회)
+organizer_country: [korea]
+proceedings: Abstract book on the KIEEME website (abstracts only)
+archival: false
+fee: 220,000 KRW member, 160,000 KRW student member, 295,000 KRW non-member (autumn 2026, pre-registration)
+typical:
+  deadline_months: [4, 5, 9]
+  conference_months: [6, 11]
+links:
+  website: https://www.kieeme.or.kr/
+notes:
+- Korean society conference on electrical and electronic materials, semiconductors, displays, sensors, packaging, batteries and quantum devices
+- The summer conference runs every June; the autumn one was held in 2022, 2024 and 2026, and the society's ICAE international conference is scheduled for October 2027
+- Abstract submission only; oral and poster sessions plus an undergraduate competition
+- Large event (over 1,000 papers and about 2,000 participants expected for summer 2026)
+- The society publishes the journals JEEM and TEEM separately
+editions:
+- year: 2026
+  label: Summer 2026
+  start: 2026-06-24
+  end: 2026-06-26
+  location: Busan, South Korea (BEXCO)
+  url: https://www.kieeme.or.kr/html/?pmode=inputOldList&smode=view&part=&intAcSeq=353
+  deadlines:
+  - kind: abstract
+    date: 2026-05-01
+    label: Abstracts (extended from 2026-04-17)
+  - kind: other
+    date: 2026-05-15
+    time: "23:59"
+    tz: KST
+    label: Pre-registration closes
+- year: 2026
+  label: Autumn 2026
+  start: 2026-11-11
+  end: 2026-11-13
+  location: Yeosu, South Korea (The Ocean Resort)
+  url: https://www.kieeme.or.kr/html/?pmode=inputOldList&smode=view&part=&intAcSeq=358
+  deadlines:
+  - kind: abstract
+    date: 2026-09-11
+    label: Abstracts, posters only after the first deadline (extended from 2026-08-28)
+  - kind: other
+    date: 2026-09-28
+    time: "23:59"
+    tz: KST
+    label: Pre-registration closes
+- year: 2027
+  label: Summer 2027
+  start: 2027-06-23
+  end: 2027-06-25
+  location: Gangneung, South Korea (Gangneung Convention Center)
+  url: https://www.kieeme.or.kr/html/?pmode=inputList&smode=view&part=&intAcSeq=370
+sources:
+- https://www.kieeme.or.kr/html/?pmode=summer
+- https://www.kieeme.or.kr/html/?pmode=autumnal
+- https://www.kieeme.or.kr/html/?pmode=event&part=1
+- https://www.kieeme.or.kr/html/?pmode=inputOldList&smode=view&part=&intAcSeq=353
+- https://www.kieeme.or.kr/html/?pmode=inputList&smode=view&part=&intAcSeq=358
+- https://www.kieeme.or.kr/html/?pmode=inputList&smode=view&part=&intAcSeq=370
+unverified:
+- "2026 abstract deadlines: the event headers keep the online form open until 8 May (summer) and 13 September (autumn), later than the deadlines in the instructions (recorded here)"
+- Summer 2027 abstract deadline (not announced)
+last_verified: 2027-01-01

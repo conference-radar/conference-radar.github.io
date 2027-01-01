@@ -1,0 +1,49 @@
+id: taigr
+name: TAIGR
+full_name: Workshop on Technical AI Governance Research
+type: workshop
+tier: minor
+areas: [ai, security]
+region: worldwide
+language: english
+frequency: annual
+organizer: Workshop organizers (Oxford Martin AI Governance Initiative, Harvard Law School, University of Oxford, MIT, Ada Lovelace Institute and Stanford University in 2026), co-located with ICML
+organizer_country: [international]
+proceedings: None (non-archival)
+archival: false
+typical:
+  deadline_months: [4, 5]
+  conference_months: [7]
+links:
+  website: https://taigr-workshop.com/
+notes:
+- ICML workshop on technical tools for AI governance (assessment, access, verification, security, monitoring)
+- Brings together machine learning researchers and policy experts; papers are reviewed by both
+- Non-archival; accepted papers are listed on the workshop website, and dual submission is allowed
+- Full papers up to 8 pages or tiny papers up to 2 pages, double-blind, via OpenReview
+- Fast-track option for papers already peer reviewed elsewhere
+- At least one author must present the poster in person
+- The first edition at ICML 2025 was called Workshop on Technical AI Governance (TAIG)
+- Not the same as the International Workshop on Technologies for AI Governance (TAIG)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-07-10
+  end: 2026-07-10
+  location: Seoul, South Korea (with ICML 2026)
+  url: https://taigr-workshop.com/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-04-24
+    time: "23:59"
+    tz: AoE
+    label: Full and tiny papers
+  - kind: notification
+    date: 2026-05-15
+sources:
+- https://taigr-workshop.com/
+- https://icml.cc/virtual/2026/workshop/54084
+- https://icml.cc/virtual/2025/workshop/39964
+- https://portal.core.edu.au/conf-ranks/?search=TAIGR&by=all&source=ICORE2026
+last_verified: 2027-01-01

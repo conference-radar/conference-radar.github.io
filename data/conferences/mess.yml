@@ -1,0 +1,53 @@
+id: mess
+name: MeSS
+full_name: International Workshop on MDE for Smart IoT Systems
+type: workshop
+tier: minor
+areas: [software, systems]
+region: europe
+language: english
+frequency: irregular
+paused: Not among the workshops of STAF 2025 or STAF 2026, and no 2027 edition announced (checked 2027-01-01)
+organizer: Gran Sasso Science Institute, Universite Cote d'Azur, Malardalen University and JKU Linz
+organizer_country: [europe]
+proceedings: CEUR-WS
+archival: true
+typical:
+  deadline_months: [5]
+  conference_months: [7]
+links:
+  website: https://conf.researchr.org/series/mess
+notes:
+- Workshop of the STAF federated conferences on model-driven engineering (MDE) for IoT, edge and cloud systems
+- Held each year from 2021 to 2024
+- The 2024 call asked for extended abstracts of at most 2 pages
+- Small event; the STAF 2024 workshop volume (CEUR-WS Vol-3727) holds 2 MeSS extended abstracts
+- The 2024 edition shared its session with the Agile MDE workshop
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 4th MeSS
+  start: 2024-07-10
+  end: 2024-07-10
+  location: Enschede, Netherlands (with STAF 2024)
+  url: https://conf.researchr.org/home/staf-2024/mess-2024
+  deadlines:
+  - kind: submission
+    date: 2024-05-27
+    tz: AoE
+    label: Extended abstracts
+  - kind: notification
+    date: 2024-06-11
+    tz: AoE
+  - kind: camera_ready
+    date: 2024-06-18
+    tz: AoE
+sources:
+- https://conf.researchr.org/home/staf-2024/mess-2024
+- https://conf.researchr.org/series/mess
+- https://ceur-ws.org/Vol-3727/
+- https://conf.researchr.org/home/staf-2025
+- https://conf.researchr.org/home/staf-2026
+- https://conf.researchr.org/home/staf-2027
+- https://portal.core.edu.au/conf-ranks/?search=MeSS&by=all&source=ICORE2026
+last_verified: 2027-01-01

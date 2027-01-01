@@ -1,0 +1,60 @@
+id: migars
+name: MIGARS
+full_name: International Conference on Machine Intelligence for GeoAnalytics and Remote Sensing
+type: conference
+tier: minor
+areas: [ai, vision, data]
+region: worldwide
+language: english
+frequency: annual
+organizer: Local host each year, sponsored by the IEEE Geoscience and Remote Sensing Society (IIST, Digital University of Kerala and Vasavi College of Engineering in 2026)
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  conference_months: [7, 9]
+links:
+  website: https://migars.upb.ro/
+notes:
+- Machine learning and data analysis for remote sensing and geospatial data
+- Held in Wellington (2024), Bucharest (2025, third edition) and Thiruvananthapuram (2026, fourth edition)
+- The 2025 edition took abstracts of 2 to 4 pages with single-blind review by at least two reviewers, then final papers of up to 4 pages
+- Each edition has its own website; the link above is the 2025 site, as the 2026 domain has expired
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 3rd edition
+  start: 2025-09-02
+  end: 2025-09-04
+  location: Bucharest, Romania
+  url: https://migars.upb.ro/
+  deadlines:
+  - kind: submission
+    date: 2025-06-01
+    label: Abstract of 2 to 4 pages (extended from 2025-04-15)
+  - kind: notification
+    date: 2025-07-01
+  - kind: camera_ready
+    date: 2025-07-25
+    label: Full paper
+- year: 2026
+  label: 4th edition
+  start: 2026-07-20
+  end: 2026-07-22
+  location: Thiruvananthapuram, Kerala, India (Digital University of Kerala)
+  url: https://iist.ac.in/events/4th-international-conference-machine-intelligence-geoanalytics-and-remote-sensing
+sources:
+- https://migars.upb.ro/
+- https://migars.upb.ro/guidelines_page.html
+- https://conferences.co.nz/migars2024/
+- https://iist.ac.in/events/4th-international-conference-machine-intelligence-geoanalytics-and-remote-sensing
+- https://www.grss-ieee.org/event/4th-international-conference-on-machine-intelligence-for-geoanalytics-and-remote-sensing/
+- https://www.grss-ieee.org/resources/news/in-focus-machine-intelligence-meets-remote-sensing-at-migars/
+- https://portal.core.edu.au/conf-ranks/?search=MIGARS&by=all&source=ICORE2026
+unverified:
+- Deadlines of 2026 (the conference site migars2026.org has expired)
+- IEEE Xplore publication is stated on the 2025 site; no official page was found for the 2026 proceedings
+- 2027 edition not found on the pages checked
+last_verified: 2027-01-01

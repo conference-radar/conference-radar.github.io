@@ -1,0 +1,60 @@
+id: pais-dz
+name: PAIS (Algeria)
+full_name: International Conference on Pattern Analysis and Intelligent Systems
+type: conference
+tier: minor
+areas: [ai, vision, data, general]
+region: africa
+language: english
+frequency: annual
+organizer: Algerian universities (the host changes each year)
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  deadline_months: [3]
+  conference_months: [4]
+links:
+  website: https://pais.univ-eloued.dz/
+notes:
+- Algerian conference on AI, machine learning, computer vision, data mining, cloud computing and cyber security
+- The host city changes each year; Oum El Bouaghi 2022, Setif 2023, El Oued 2024, Laghouat 2025, Aflou-Laghouat 2026
+- Held in October in 2022 and 2023, and in April since 2024
+- IEEE published the proceedings of each edition from 2022 to 2026
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 6th
+  start: 2024-04-24
+  end: 2024-04-25
+  location: University of El Oued, El Oued, Algeria
+  url: https://pais.univ-eloued.dz/
+  deadlines:
+  - kind: submission
+    date: 2024-03-07
+    label: Papers (extended from 2024-02-29)
+  - kind: notification
+    date: 2024-03-31
+  - kind: camera_ready
+    date: 2024-04-07
+- year: 2026
+  label: 8th
+  start: 2026-04-29
+  end: 2026-04-30
+  location: Aflou-Laghouat, Algeria
+  url: https://www.proceedings.com/content/086/086612webtoc.pdf
+sources:
+- https://www.proceedings.com/content/086/086612webtoc.pdf
+- https://api.crossref.org/works/10.1109/pais69842.2026.11605406
+- https://api.crossref.org/works/10.1109/pais66004.2025.11126517
+- https://pais.univ-eloued.dz/
+- https://pais.univ-eloued.dz/call-for-papers/
+- https://pais.univ-eloued.dz/past-editions/
+- https://api.crossref.org/works/10.1109/pais60821.2023
+- https://api.crossref.org/works/10.1109/pais56586.2022
+- https://portal.core.edu.au/conf-ranks/?search=PAIS&by=all&source=ICORE2026
+unverified:
+- The 2026 conference website (pais.cu-aflou.edu.dz) returned an error when checked (2027-01-01); dates and place come from the IEEE proceedings front matter and the IEEE DOI records
+- Submission deadlines for 2026 could not be confirmed
+- The 2027 edition is not announced in any page that could be opened
+last_verified: 2027-01-01

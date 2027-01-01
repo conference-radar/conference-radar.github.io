@@ -1,0 +1,51 @@
+id: ntca
+name: NTCA
+full_name: New Trends in Civil Aviation
+type: conference
+tier: minor
+areas: [general, systems]
+region: europe
+language: english
+frequency: biennial
+organizer: Department of Air Transport, Czech Technical University in Prague
+organizer_country: [europe]
+proceedings: IEEE Xplore
+archival: true
+fee: 320 EUR IEEE member, 400 EUR non-member, 280 EUR IEEE student member (2026)
+typical:
+  deadline_months: [10, 12]
+  conference_months: [4]
+links:
+  website: https://ntca.fd.cvut.cz/
+notes:
+- Aviation conference with IEEE technical sponsorship since 2020; topics include air traffic management, aviation safety and security, unmanned aerial systems, human factors, and information and communication technologies
+- Running since 1999 as a Czech and Slovak event; since 2020 held every other year in Prague by CTU alone
+- Double-blind review by two reviewers; papers of 4 to 6 pages are recommended
+- 2026 was the 25th edition, held jointly with the 12th European STAMP Workshop and Conference (ESWC)
+- At the edge of the EECS scope
+- Not listed in CORE ICORE2026 or the CCF 2026 list
+editions:
+- year: 2026
+  start: 2026-04-23
+  end: 2026-04-24
+  location: Prague, Czech Republic
+  url: https://ntca.fd.cvut.cz/
+  deadlines:
+  - kind: submission
+    date: 2025-12-31
+    label: Full papers (extended from 2025-10-31)
+  - kind: notification
+    date: 2026-02-16
+  - kind: camera_ready
+    date: 2026-03-01
+sources:
+- https://ntca.fd.cvut.cz/
+- https://ntca.fd.cvut.cz/index.php/home/
+- https://ntca.fd.cvut.cz/index.php/for-authors/
+- https://ntca.fd.cvut.cz/index.php/submissions/
+- https://ntca.fd.cvut.cz/index.php/history/
+- https://portal.core.edu.au/conf-ranks/?search=Civil+Aviation&by=all&source=ICORE2026
+- https://github.com/ccfddl/ccf-deadlines/blob/main/.readme_assets/ccf_recommended_2026.pdf
+unverified:
+- Next edition (expected 2028) is not announced yet (checked 2027-01-01)
+last_verified: 2027-01-01

@@ -1,0 +1,60 @@
+id: kosaim
+name: KoSAIM
+full_name: Annual Conference of the Korean Society of Artificial Intelligence in Medicine
+name_local: 대한의료인공지능학회 정기학술대회
+type: conference
+tier: domestic
+areas: [ai, vision]
+region: korea
+language: korean
+frequency: annual
+organizer: Korean Society of Artificial Intelligence in Medicine (KoSAIM, 대한의료인공지능학회)
+organizer_country: [korea]
+proceedings: Abstract book (300-word abstracts only)
+archival: false
+fee: 250,000 KRW regular member, 370,000 KRW general member (2026, pre-registration)
+typical:
+  deadline_months: [9]
+  conference_months: [10]
+links:
+  website: https://www.kosaim.org/
+notes:
+- Yearly domestic conference on medical AI; the society also runs a summer school in July and online seminars
+- Abstracts of up to 300 words in Korean or English, for oral or poster presentation, on any medical AI topic
+- Awards for the best oral and poster presentations
+- Satellite sessions in 2026 covered pathology imaging, women in KoSAIM, reimbursement for digital medicine, and a medical student AI contest
+- Pre-registration closed early in 2026 and there was no on-site registration
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-10-23
+  end: 2026-10-24
+  location: Seoul, Korea (Grand InterContinental Seoul Parnas)
+  url: https://www.kosaim.org/html/?pmode=BBBS0007100001&smode=view&seq=1202
+  deadlines:
+  - kind: submission
+    date: 2026-09-15
+    time: "23:00"
+    tz: KST
+    label: Abstracts for oral and poster presentations (extended)
+  - kind: other
+    date: 2026-10-14
+    time: "23:59"
+    tz: KST
+    label: Pre-registration (closed early)
+- year: 2027
+  start: 2027-10-22
+  end: 2027-10-23
+  location: Korea (venue to be announced)
+  url: https://www.kosaim.org/html/?pmode=BBBS0007100001&smode=view&seq=1290
+  status: tentative
+sources:
+- https://www.kosaim.org/html/?pmode=BBBS0007100001&smode=view&seq=1290
+- https://www.kosaim.org/html/?pmode=BBBS0007100001&smode=view&seq=1202
+- https://www.kosaim.org/html/?pmode=BBBS0007100001&smode=view&seq=1205
+- https://www.kosaim.org/html/?pmode=inputOldList&smode=view&part=&intAcSeq=109
+- https://portal.core.edu.au/conf-ranks/?search=KoSAIM&by=all&source=ICORE2026
+unverified:
+- 2027 dates come from the society's yearly plan, which says they may change
+- Original 2026 abstract deadline (only the extended date is still shown)
+last_verified: 2027-01-01

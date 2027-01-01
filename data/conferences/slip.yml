@@ -1,0 +1,60 @@
+id: slip
+name: SLIP
+full_name: ACM/IEEE International Workshop on System-Level Interconnect Pathfinding
+type: workshop
+tier: minor
+areas: [systems]
+region: worldwide
+language: english
+frequency: irregular
+organizer: ACM SIGDA; the 2027 session page lists Ghent University and Qualcomm Technologies
+organizer_country: [international]
+proceedings: None in 2025 (authors kept the copyright); ACM DL up to 2024
+archival: false
+typical:
+  deadline_months: [9]
+  conference_months: [1, 10, 11]
+links:
+  website: https://www.hipeac.net/events/sessions/8321/slip-system-level-interconnect-pathfinding/
+notes:
+- Workshop on on-chip and chip-to-chip interconnect, chiplets, 2.5D/3D architectures, NoCs and design-technology co-optimization
+- Running since 1999, earlier co-located with ISPD, DAC and ICCAD; it moves to HiPEAC in 2027
+- The 2025 workshop had no published proceedings; papers of the 2022 to 2024 workshops are in the ACM DL
+- 2024 papers were 6 to 8 pages with blind review, after an abstract registration
+editions:
+- year: 2024
+  label: 26th SLIP
+  start: 2024-10-31
+  end: 2024-10-31
+  location: Newark, NJ, USA (with ICCAD 2024)
+  url: https://2024.iccad.com/workshops/
+  deadlines:
+  - kind: abstract
+    date: 2024-09-15
+  - kind: submission
+    date: 2024-09-24
+  - kind: notification
+    date: 2024-10-08
+  - kind: camera_ready
+    date: 2024-10-15
+- year: 2025
+  start: 2025-10-30
+  end: 2025-10-30
+  location: Munich, Germany (with ICCAD 2025)
+  url: https://2025.iccad.com/workshops/
+- year: 2027
+  start: 2027-01-18
+  end: 2027-01-18
+  location: Glasgow, United Kingdom (with HiPEAC 2027)
+  url: https://www.hipeac.net/events/sessions/8321/slip-system-level-interconnect-pathfinding/
+sources:
+- https://www.hipeac.net/events/sessions/8321/slip-system-level-interconnect-pathfinding/
+- https://2025.iccad.com/workshops/
+- https://2025.iccad.com/
+- https://2024.iccad.com/workshops/
+- https://easychair.org/cfp/SLIP2024
+- https://api.crossref.org/works/10.1145/3708358
+last_verified: 2027-01-01
+unverified:
+- No call for papers or proceedings plan found for the 2027 edition at HiPEAC
+- The workshop site (sliponline.org) did not load; the 2025 deadlines and whether an edition took place in 2026 were not confirmed

@@ -1,0 +1,89 @@
+id: recomb-arch
+name: RECOMB-Arch
+full_name: RECOMB Satellite Conference on Hardware Acceleration of Bioinformatics Workloads
+type: conference
+tier: minor
+areas: [systems, general]
+region: worldwide
+language: english
+frequency: annual
+organizer: RECOMB-Arch Steering Committee
+organizer_country: [international]
+proceedings: No proceedings volume; selected proceedings track papers are invited to the journal Bioinformatics, others stay as preprints
+archival: false
+typical:
+  deadline_months: [2, 3]
+  conference_months: [5]
+links:
+  website: https://recomb-arch.github.io/
+notes:
+- One-day satellite meeting held just before the main RECOMB conference; second edition in 2027
+- Successor of the BIO-Arch workshop held with RECOMB 2023 in Istanbul
+- CPU, GPU, FPGA, ASIC and processing-in-memory acceleration of genomics and other bioinformatics workloads, including secure and privacy-preserving analysis
+- Three tracks -> proceedings (original work), overlay (under review or recently accepted elsewhere) and abstracts for short talks or posters
+- Proceedings track papers up to 10 pages without references; single-blind review
+- Accepted unpublished papers must be posted on a preprint server before the conference
+- Steering committee from Bilkent University, ETH Zurich, University of Victoria and UC San Diego
+- Registration goes through the main RECOMB conference
+- Not listed in ICORE2026 (RECOMB itself is CORE B)
+editions:
+- year: 2026
+  start: 2026-05-24
+  end: 2026-05-24
+  location: Thessaloniki, Greece (before RECOMB 2026)
+  url: https://recomb-arch.github.io/arch2026/
+  deadlines:
+  - kind: abstract
+    date: 2026-03-12
+    time: "23:59"
+    tz: AoE
+    label: Proceedings and overlay tracks (mandatory)
+  - kind: submission
+    date: 2026-03-18
+    time: "23:59"
+    tz: AoE
+    label: Full papers (updates to registered submissions only)
+  - kind: notification
+    date: 2026-04-22
+  - kind: other
+    date: 2026-04-20
+    time: "23:59"
+    tz: AoE
+    label: Abstracts for short talks and posters
+- year: 2027
+  start: 2027-05-16
+  end: 2027-05-16
+  location: Toronto, Canada (before RECOMB 2027)
+  url: https://recomb-arch.github.io/arch2027/
+  deadlines:
+  - kind: abstract
+    date: 2027-02-15
+    time: "23:59"
+    tz: AoE
+    label: Proceedings and overlay tracks (mandatory)
+  - kind: submission
+    date: 2027-02-19
+    time: "23:59"
+    tz: AoE
+    label: Full papers (updates to registered submissions only)
+  - kind: notification
+    date: 2027-03-19
+  - kind: other
+    date: 2027-03-24
+    time: "23:59"
+    tz: AoE
+    label: Abstracts for short talks and posters
+sources:
+- https://recomb-arch.github.io/arch2027/
+- https://recomb-arch.github.io/arch2027/keydates_and_deadlines
+- https://recomb-arch.github.io/arch2027/call_for_papers
+- https://recomb-arch.github.io/arch2027/call_for_abstracts
+- https://recomb-arch.github.io/arch2027/committees
+- https://recomb-arch.github.io/arch2026/
+- https://recomb-arch.github.io/arch2026/keydates_and_deadlines
+- https://recomb-arch.github.io/arch2026/call_for_papers
+- https://recomb-arch.github.io/history/
+- https://portal.core.edu.au/conf-ranks/?search=RECOMB&by=all&source=ICORE2026
+unverified:
+- Archival status judged from the 2027 call (journal invitation for selected papers, no proceedings volume mentioned)
+last_verified: 2027-01-01

@@ -1,0 +1,52 @@
+id: ias-icps
+name: IEEE I&CPS
+full_name: IEEE/IAS Industrial and Commercial Power Systems Technical Conference
+type: conference
+tier: minor
+areas: [general, communications]
+region: north-america
+language: english
+frequency: annual
+organizer: IEEE Industry Applications Society (Industrial and Commercial Power Systems Department)
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [5]
+links:
+  website: https://site.ieee.org/ias-icps/
+notes:
+- Main yearly conference of the IEEE IAS Industrial and Commercial Power Systems Department; 63rd edition in 2027
+- Covers power system engineering and protection, energy systems, codes and standards, and data center power
+- Many sessions are working group meetings on the IEEE 3000 series standards, so the audience includes many practising engineers
+- Held in Las Vegas in 2021 to 2024, then Montreal, Lexington and Ottawa
+- The Asian edition (IEEE I&CPS Asia) is a separate conference
+- Not the IEEE ICPS on industrial cyber-physical systems
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 61st edition
+  start: 2025-05-11
+  end: 2025-05-14
+  location: Montreal, Canada
+- year: 2026
+  label: 62nd edition
+  start: 2026-05-04
+  end: 2026-05-06
+  location: Lexington, Kentucky, USA
+- year: 2027
+  label: 63rd edition
+  start: 2027-05-16
+  end: 2027-05-20
+  location: Ottawa, Ontario, Canada
+  url: https://ias.ieee.org/conferences/conference-schedule/
+  status: confirmed
+sources:
+- https://ias.ieee.org/conferences/conference-schedule/
+- https://ias.ieee.org/wp-content/uploads/2025/09/ICPS-Recap-Article-IAS-Website-F-1.pdf
+- https://api.crossref.org/works/10.1109/icps67768.2026
+- https://api.crossref.org/works/10.1109/icps64254.2025.11030357
+- https://portal.core.edu.au/conf-ranks/?search=Commercial+Power&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The department site blocks automated access, so the 2027 paper deadlines and fees could not be checked

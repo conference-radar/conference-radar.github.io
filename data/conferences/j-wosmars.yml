@@ -1,0 +1,65 @@
+id: j-wosmars
+name: J-WOSMARS
+full_name: International Joint Workshop on Ontologies, Semantic Maps and Autonomous Robotics Standardization
+type: workshop
+tier: minor
+areas: [ai, data]
+region: worldwide
+language: english
+frequency: annual
+organizer: J-WOSMARS organizers (University of Lisbon, CSIC-UPC, Chungbuk National University, Sungkyunkwan University, NIST and others)
+organizer_country: [europe, korea, usa]
+proceedings: Workshop website (with the authors' permission)
+archival: false
+typical:
+  deadline_months: [4, 6]
+  conference_months: [6, 8]
+links:
+  website: https://wosra.github.io/j-wosmars/
+notes:
+- Ontologies, semantic maps and standards for autonomous robots
+- Joins the earlier WOSRA workshop (IROS 2018, ICRA 2023, ICRA 2024) with a workshop on standardization of semantic maps
+- Changes host conference (RO-MAN 2025, ICRA 2026)
+- Extended abstracts of 2 pages or short papers of 4 pages plus references in IEEE format; single-blind review
+- Papers appear only on the workshop website, so marked non-archival here
+- Supported by the IEEE Robotics and Automation Society Standing Committee for Standards
+- Eleven papers were accepted in 2026
+- Different from RobOntics, another workshop on ontologies for robots
+editions:
+- year: 2025
+  label: 1st edition, with RO-MAN 2025
+  start: 2025-08-29
+  end: 2025-08-29
+  location: Eindhoven, Netherlands (Eindhoven University of Technology)
+  url: https://wosra.github.io/j-wosmars2025/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-06-15
+  - kind: notification
+    date: 2025-07-01
+  - kind: camera_ready
+    date: 2025-08-01
+- year: 2026
+  label: 2nd edition, with ICRA 2026
+  start: 2026-06-01
+  end: 2026-06-01
+  location: Vienna, Austria
+  url: https://wosra.github.io/j-wosmars/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-04-10
+  - kind: notification
+    date: 2026-05-01
+  - kind: camera_ready
+    date: 2026-05-22
+sources:
+- https://wosra.github.io/j-wosmars/
+- https://wosra.github.io/j-wosmars/papers/
+- https://wosra.github.io/j-wosmars/organisation/
+- https://wosra.github.io/j-wosmars/previous/
+- https://wosra.github.io/j-wosmars2025/
+last_verified: 2027-01-01
+unverified:
+- No 2027 edition announced yet

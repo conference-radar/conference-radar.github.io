@@ -1,0 +1,60 @@
+id: mlc-slm
+name: MLC-SLM
+full_name: Workshop on Multilingual Conversational Speech Language Model
+type: workshop
+tier: minor
+areas: [nlp, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Lei Xie (Northwestern Polytechnical University), Shuai Wang (Nanjing University) and others, with Nexdata
+organizer_country: [china, international]
+proceedings: ISCA Archive
+archival: true
+fee: 80 AUD (2026, workshop registration)
+typical:
+  deadline_months: [6, 7]
+  conference_months: [8, 10]
+links:
+  website: https://www.nexdata.ai/competition/mlc-slm
+notes:
+- One-day workshop held with Interspeech, built around a challenge on speech language models for multilingual conversations
+- Takes challenge system papers and also regular research papers on speech large language models, data and evaluation
+- "2026 challenge tasks: speaker diarization with recognition, and conversational speech understanding"
+- Proceedings in the ISCA Archive with DOIs (10.21437/MLCSLM.2026); single-blind review
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st MLC-SLM
+  start: 2025-08-22
+  end: 2025-08-22
+  location: Rotterdam, The Netherlands
+  url: https://www.isca-archive.org/mlcslm_2025/
+  deadlines:
+  - kind: submission
+    date: 2025-06-15
+    tz: AoE
+  - kind: notification
+    date: 2025-07-01
+    tz: AoE
+- year: 2026
+  label: 2nd MLC-SLM
+  start: 2026-10-02
+  end: 2026-10-02
+  location: ICC Sydney, Sydney, Australia
+  url: https://www.nexdata.ai/competition/mlc-slm
+  deadlines:
+  - kind: submission
+    date: 2026-07-08
+    tz: AoE
+  - kind: notification
+    date: 2026-07-12
+    tz: AoE
+sources:
+- https://www.nexdata.ai/competition/mlc-slm
+- https://www.isca-archive.org/mlcslm_2026/
+- https://www.isca-archive.org/mlcslm_2025/
+- https://portal.core.edu.au/conf-ranks/?search=MLC-SLM&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- No 2027 edition announced yet

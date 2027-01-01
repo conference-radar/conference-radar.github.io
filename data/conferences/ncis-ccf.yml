@@ -1,0 +1,49 @@
+id: ncis-ccf
+name: NCIS (CCF)
+full_name: CCF National Conference of Information Storage
+name_local: CCF全国信息存储技术学术会议
+type: conference
+tier: domestic
+areas: [systems, data]
+region: china
+language: chinese
+frequency: annual
+organizer: CCF (China Computer Federation), Technical Committee on Information Storage Technology, with a local host university
+organizer_country: [china]
+proceedings: None (poster call only, no paper proceedings)
+archival: false
+typical:
+  deadline_months: [8]
+  conference_months: [9]
+links:
+  website: https://conf.ccf.org.cn/ncis2026
+notes:
+- Yearly national meeting of academia and industry on information storage and computing in China, 32nd edition in 2026
+- The call asks for posters only, either paper posters by students (ongoing work, or work published or accepted in the past year) or young researcher posters summarizing recent work
+- Chinese is preferred for posters, English is allowed
+- Some of the best posters are invited as 15-minute talks in the student paper forum or the young researcher forum
+- The 2026 program also had a main forum, company forums, a product exhibition and a technology transfer pitch session
+- Separate from the CCF China Storage Conference (ChinaStorage), which involves the same technical committee
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 32nd edition
+  start: 2026-09-18
+  end: 2026-09-20
+  location: Tianjin, China
+  url: https://conf.ccf.org.cn/ncis2026
+  deadlines:
+  - kind: submission
+    date: 2026-08-22
+    label: Posters
+  - kind: notification
+    date: 2026-08-29
+  - kind: camera_ready
+    date: 2026-09-05
+sources:
+- https://conf.ccf.org.cn/ncis2026
+- https://conf.ccf.org.cn/web/api/meetingInfo.action?meetingId=m1496529422117900288177684201840
+- https://portal.core.edu.au/conf-ranks/?search=NCIS&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- NCIS 2027 not found as of 2027-01-01

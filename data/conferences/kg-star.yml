@@ -1,0 +1,52 @@
+id: kg-star
+name: KG-STAR
+full_name: International Workshop on Knowledge Graphs for Responsible AI
+type: workshop
+tier: minor
+areas: [ai, data]
+region: worldwide
+language: english
+frequency: irregular
+paused: No edition found after 2025; not among the ESWC 2026 workshops (checked 2027-01-01)
+organizer: Birmingham City University, IBM Research, University of Maryland Baltimore County and Aalborg University (2025 organizers)
+organizer_country: [international]
+proceedings: CEUR-WS
+archival: true
+acceptance_rate: 100% (2025, 4/4)
+typical:
+  deadline_months: [3]
+  conference_months: [6]
+links:
+  website: https://sites.google.com/view/kg-star/home
+notes:
+- Knowledge graphs for fairness, transparency, explainability and privacy in AI, including their use with LLMs
+- Co-located with CIKM in 2024 (1st edition) and ESWC in 2025 (2nd edition)
+- Follows earlier editions of the Knowledge-infused Learning (KiL) and NLP4KGC workshops
+- Full papers up to 16 pages and short papers up to 7 pages, excluding references (2025)
+- Small half-day program in 2025 with two keynotes; each paper had three reviewers
+editions:
+- year: 2025
+  label: 2nd KG-STAR, with ESWC 2025
+  start: 2025-06-02
+  end: 2025-06-02
+  location: Portoroz, Slovenia
+  url: https://sites.google.com/view/kg-star/home
+  deadlines:
+  - kind: submission
+    date: 2025-03-15
+    label: Papers (extended from 2025-03-06)
+  - kind: notification
+    date: 2025-04-10
+    label: (extended from 2025-04-03)
+  - kind: camera_ready
+    date: 2025-04-17
+sources:
+- https://sites.google.com/view/kg-star/home
+- https://sites.google.com/view/kg-star/submission-guidelines
+- https://sites.google.com/view/kg-star/workshop-agenda
+- https://sites.google.com/view/kg-star/previous-workshops
+- https://ceur-ws.org/Vol-4018/
+- https://2026.eswc-conferences.org/program/workshops-tutorials/
+unverified:
+- Whether a third edition is planned
+last_verified: 2027-01-01

@@ -1,0 +1,78 @@
+id: trai
+name: TRAI
+full_name: IFIP WG 5.4 International TRIZ and Artificial Intelligence Conference
+type: conference
+tier: minor
+areas: [ai, general]
+region: europe
+language: english
+frequency: annual
+organizer: European TRIZ Association (ETRIA) and IFIP, with the International Society for AI-powered Invention and Innovation (ISAIII)
+organizer_country: [europe]
+proceedings: Springer IFIP AICT
+archival: true
+fee: EUR 500 speaker, EUR 400 student, EUR 50 less until 2027-06-15 (2027)
+typical:
+  deadline_months: [2, 3, 5]
+  conference_months: [9, 10, 11]
+links:
+  website: https://trai2027.org/
+notes:
+- Conference on combining TRIZ (theory of inventive problem solving) with AI, large language models and optimization for design and innovation
+- Continues the ETRIA TRIZ Future Conference (TFC), which became TFC-TRAI in 2024 and TRAI in 2025; 2026 was the 26th edition
+- "Two-step submission: abstract first, then the paper in the Springer LNCS template, with at least two reviewers per paper; the 2026 page gives both 6 to 12 and 8 to 12 pages for full papers, and also takes 1 to 2 page short papers and 1 page posters"
+- "Proceedings in IFIP AICT (Springer) according to the 2025 call; the 2026 proceedings are two Springer volumes"
+- Selected papers of 2026 can be extended for a special issue of the International Journal of Systematic Innovation (IJoSI)
+- Usually held in Europe (Warsaw 2022, Offenburg 2023, Cluj-Napoca 2024, Paris-Saclay 2025); the 2026 edition was in Tunisia and 2027 is in Bergamo, Italy
+- Small event; the 2026 site lists 120 seats
+editions:
+- year: 2026
+  label: 26th edition
+  start: 2026-10-21
+  end: 2026-10-23
+  location: Hammamet, Tunisia
+  url: https://www.trai2026.org/
+  deadlines:
+  - kind: abstract
+    date: 2026-03-01
+    label: Abstracts (extended from 2026-02-15)
+  - kind: notification
+    date: 2026-03-23
+    label: Abstract acceptance (moved from 2026-03-15)
+  - kind: submission
+    date: 2026-05-25
+    label: Full papers (extended from 2026-05-15)
+  - kind: notification
+    date: 2026-06-15
+    label: Full papers
+  - kind: camera_ready
+    date: 2026-07-15
+- year: 2027
+  start: 2027-11-03
+  end: 2027-11-05
+  location: Bergamo, Italy
+  url: https://trai2027.org/
+  deadlines:
+  - kind: abstract
+    date: 2027-02-15
+    label: Abstracts (submission opens 2027-01-15)
+  - kind: notification
+    date: 2027-03-15
+    label: Abstract acceptance
+  - kind: submission
+    date: 2027-05-15
+    label: Full papers
+  - kind: notification
+    date: 2027-06-15
+    label: Full papers
+  - kind: camera_ready
+    date: 2027-07-15
+sources:
+- https://trai2027.org/
+- https://www.trai2026.org/
+- https://www.trai2025.org/
+- https://etria.eu/portal/
+- https://portal.core.edu.au/conf-ranks/?search=TRIZ&by=all&source=ICORE2026
+unverified:
+- Springer series of the 2026 and 2027 volumes (both calls say "series to be confirmed"; IFIP AICT is stated for 2025 and earlier years)
+last_verified: 2027-01-01

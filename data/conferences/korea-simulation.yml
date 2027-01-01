@@ -1,0 +1,68 @@
+id: korea-simulation
+name: Korea Simulation Conference
+full_name: Korea Society for Simulation Spring Joint and Fall Conferences
+name_local: 한국시뮬레이션학회 춘계공동·추계학술대회
+type: conference
+tier: domestic
+areas: [general, systems]
+region: korea
+language: korean
+frequency: multiple-per-year
+organizer: Korea Society for Simulation (KSS, 한국시뮬레이션학회); the spring conference is joint with KORMS and KIIE
+organizer_country: [korea]
+proceedings: Abstract book (PDF shared on the society site)
+archival: false
+fee: 130,000 KRW general, 110,000 KRW graduate student (fall 2025, pre-registration)
+typical:
+  deadline_months: [4, 11]
+  conference_months: [6, 12]
+links:
+  website: https://www.simulation.or.kr/html/?pmode=inputList
+notes:
+- Domestic modeling and simulation conferences
+- The spring conference is held jointly with the Korean Operations Research and Management Science Society (KORMS) and the Korean Institute of Industrial Engineers (KIIE); topics also include data mining, industrial AI and information systems
+- In spring an abstract of about 250 words comes first, then a full paper or slides; each member submits through their own society
+- The fall conference takes abstracts or extended abstracts of up to 3 pages and has an undergraduate paper contest; the 2025 theme was digital twins and simulation in defense, cybersecurity and industry
+- In fall 2026 the society organized AsiaSim 2026 in Jeju, with one Korean-language domestic session
+- Not the International Symposium on Knowledge and Systems Sciences (KSS)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: Fall 2025 (KSC25)
+  start: 2025-12-12
+  end: 2025-12-12
+  location: Seoul, Korea (Seoul Women's University)
+  url: https://asiasim2026.org/ksc-conf
+  deadlines:
+  - kind: submission
+    date: 2025-11-24
+    label: Abstracts or extended abstracts (extended from 2025-11-10)
+- year: 2026
+  label: Spring 2026 (joint conference)
+  start: 2026-06-04
+  end: 2026-06-05
+  location: Gyeongju, Korea (HICO)
+  url: https://www.simulation.or.kr/html/?pmode=inputList&smode=view&part=&intAcSeq=24
+  deadlines:
+  - kind: abstract
+    date: 2026-04-19
+    label: Abstracts, until midnight (extended from 2026-04-15)
+  - kind: submission
+    date: 2026-05-05
+    label: Full papers or slides, until midnight (extended from 2026-04-30)
+  - kind: other
+    date: 2026-05-24
+    label: Pre-registration
+sources:
+- https://www.simulation.or.kr/html/?pmode=inputList
+- https://www.simulation.or.kr/html/?pmode=inputList&smode=view&part=&intAcSeq=24
+- https://www.simulation.or.kr/html/?pmode=BBBS0009500006&smode=view&seq=461
+- https://www.simulation.or.kr/html/?pmode=BBBS0009500006&smode=view&seq=450
+- https://www.simulation.or.kr/html/?pmode=BBBS0009500006&smode=view&seq=447
+- https://www.simulation.or.kr/html/?pmode=BBBS0009500006&smode=view&seq=446
+- https://asiasim2026.org/ksc-conf
+- https://asiasim2026.org/
+- https://portal.core.edu.au/conf-ranks/?search=Korea+Society+for+Simulation&by=all&source=ICORE2026
+unverified:
+- Spring 2027 conference not announced yet
+last_verified: 2027-01-01

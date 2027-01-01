@@ -1,0 +1,77 @@
+id: roadef
+name: ROADEF
+full_name: Congrès annuel de la Société Française de Recherche Opérationnelle et d'Aide à la Décision
+type: conference
+tier: domestic
+areas: [ai, general]
+region: europe
+language: mixed
+frequency: annual
+organizer: ROADEF (French Operations Research and Decision Support Society) with a host lab (LIA, Avignon Université in 2027) and the GdR ROD
+organizer_country: [europe]
+proceedings: Local conference proceedings (digital, given with the registration)
+archival: false
+fee: 100 EUR student member, 150 EUR student non-member, 180 EUR member, 300 EUR non-member (2027, until 2027-01-15)
+typical:
+  deadline_months: [12]
+  conference_months: [2]
+links:
+  website: https://roadef.org/pages/le-congres-annuel
+notes:
+- Main yearly meeting of the French-speaking operations research community, covering combinatorial optimization, decision support and industrial engineering
+- Abstracts of up to 2 pages including references, in French or English, submitted on EasyChair
+- Student paper prize with papers of 4 to 6 pages, published only in the local proceedings, so they can also be submitted elsewhere
+- Plenary talks, tutorials, dedicated sessions of the GdR ROD working groups and industry experience sessions
+- Held in France in late February (Tours 2026, Avignon 2027)
+- The abstract deadline was extended from late November to 3 December for both 2026 and 2027
+- Separate from the ROADEF/EURO optimization challenge
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 27th edition
+  start: 2026-02-24
+  end: 2026-02-26
+  location: Tours, France
+  url: https://roadef2026.sciencesconf.org/
+  deadlines:
+  - kind: other
+    date: 2025-10-15
+    label: Dedicated session proposals
+  - kind: submission
+    date: 2025-12-03
+    label: Abstracts and student prize papers (extended from 2025-11-23)
+  - kind: notification
+    date: 2025-12-21
+    label: From this date
+  - kind: camera_ready
+    date: 2026-01-23
+- year: 2027
+  label: 28th edition
+  start: 2027-02-24
+  end: 2027-02-26
+  location: Avignon, France
+  url: https://roadef2027.sciencesconf.org/
+  deadlines:
+  - kind: other
+    date: 2026-10-22
+    label: Dedicated session proposals
+  - kind: submission
+    date: 2026-12-03
+    label: Abstracts and student prize papers (extended from 2026-11-22)
+  - kind: notification
+    date: 2026-12-28
+    label: Sent from 2026-12-21 to 2026-12-28
+  - kind: other
+    date: 2027-01-15
+    label: Early registration
+  - kind: camera_ready
+    date: 2027-01-24
+sources:
+- https://roadef2027.sciencesconf.org/?lang=fr
+- https://roadef2027.sciencesconf.org/page/dates_importantes?lang=fr
+- https://roadef2027.sciencesconf.org/page/contribution?lang=fr
+- https://roadef2027.sciencesconf.org/page/inscription?lang=fr
+- https://roadef2027.sciencesconf.org/page/meilleur_article_etudiant?lang=fr
+- https://roadef2026.sciencesconf.org/?lang=fr
+- https://roadef.org/pages/le-congres-annuel
+last_verified: 2027-01-01

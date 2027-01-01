@@ -1,0 +1,67 @@
+id: socal-pls
+name: SoCal PLS
+full_name: SoCal Programming Languages and Systems Workshop
+type: workshop
+tier: minor
+areas: [software, systems]
+region: north-america
+language: english
+frequency: annual
+organizer: Southern California programming languages and systems groups (UCLA, USC, UCSD, UCI, UCR, Pomona College); host rotates
+organizer_country: [usa]
+proceedings: None (talks and posters only)
+archival: false
+typical:
+  deadline_months: [1]
+  conference_months: [2]
+links:
+  website: https://socalpls.github.io/
+notes:
+  - Informal one-day gathering of programming languages and systems researchers in Southern California
+  - Accepted abstracts are presented as a talk or a poster; the program committee decides the length of the talks
+  - Both original research and work already published elsewhere are welcome
+  - Held since 2002, twice a year from 2011 to 2016; after fall 2017 the archive lists no edition until February 2025, and it has been held every February since
+  - Hosted by UCSD in 2025, USC in 2026 and UCLA in 2027
+  - Not listed in ICORE2026
+editions:
+  - year: 2026
+    label: 20th edition
+    start: 2026-02-27
+    end: 2026-02-27
+    location: University of Southern California, Los Angeles, CA, USA
+    url: https://socalpls.github.io/archive/2026feb/
+    status: confirmed
+    deadlines:
+      - kind: submission
+        date: 2026-01-30
+        label: Abstracts
+      - kind: notification
+        date: 2026-02-06
+      - kind: other
+        date: 2026-02-20
+        label: Registration deadline
+  - year: 2027
+    label: 21st edition
+    start: 2027-02-26
+    end: 2027-02-26
+    location: UCLA, Los Angeles, CA, USA
+    url: https://socalpls.github.io/
+    status: confirmed
+    deadlines:
+      - kind: submission
+        date: 2027-01-22
+        label: Abstracts
+      - kind: notification
+        date: 2027-01-29
+      - kind: other
+        date: 2027-02-19
+        label: Registration deadline
+sources:
+  - https://socalpls.github.io/
+  - https://socalpls.github.io/archive/
+  - https://socalpls.github.io/archive/2026feb/
+  - https://socalpls.github.io/archive/2025feb/
+  - https://portal.core.edu.au/conf-ranks/?search=SoCal&by=all&source=ICORE2026
+unverified:
+  - The abstract submission and registration links for 2027 were not posted as of 2027-01-01
+last_verified: 2027-01-01

@@ -1,0 +1,57 @@
+id: llm-solve
+name: LLM-Solve (CP)
+full_name: Workshop on LLMs meet Constraint Solving
+type: workshop
+tier: minor
+areas: [ai, nlp]
+region: worldwide
+language: english
+frequency: annual
+organizer: Workshop organizers (2026 from KU Leuven, Brown University, TU Wien and the University of Western Macedonia), co-located with CP
+organizer_country: [europe, usa]
+proceedings: None (accepted abstracts posted on the workshop website)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [5, 6]
+  conference_months: [7, 8]
+links:
+  website: https://sites.google.com/view/llm-solve-2026
+notes:
+- Large language models for constraint modelling and solving (CP, SAT, SMT, MIP), and constraint solvers for LLM reasoning, verification and safety
+- First held with CP/SAT 2025 in Glasgow, then with CP and FLoC 2026 in Lisbon
+- Extended abstracts of up to 2 pages in LIPIcs format plus an optional appendix of up to 10 pages; single-blind review (2026)
+- Already published papers, work in progress and position papers can be submitted
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st LLM-Solve
+  start: 2025-08-11
+  end: 2025-08-11
+  location: Glasgow, Scotland, UK (with CP/SAT 2025)
+  url: https://sites.google.com/view/llm-solve-2025
+  deadlines:
+  - kind: submission
+    date: 2025-06-20
+  - kind: notification
+    date: 2025-06-25
+- year: 2026
+  label: 2nd LLM-Solve
+  start: 2026-07-19
+  end: 2026-07-19
+  location: Lisbon, Portugal (with CP, FLoC 2026)
+  url: https://sites.google.com/view/llm-solve-2026
+  deadlines:
+  - kind: submission
+    date: 2026-05-15
+    label: Extended abstracts
+  - kind: notification
+    date: 2026-05-25
+sources:
+- https://sites.google.com/view/llm-solve-2026
+- https://sites.google.com/view/llm-solve-2025
+- https://portal.core.edu.au/conf-ranks/?search=LLM-Solve&by=all&source=ICORE2026
+unverified:
+- No 2027 edition announced as of 2027-01-01
+last_verified: 2027-01-01

@@ -1,0 +1,73 @@
+id: jmai
+name: JMAI Annual Meeting
+full_name: Annual Meeting of the Japanese Association for Medical Artificial Intelligence
+name_local: 日本メディカルAI学会学術集会
+type: conference
+tier: domestic
+areas: [ai, vision, general]
+region: japan
+language: japanese
+frequency: annual
+organizer: Japanese Association for Medical Artificial Intelligence (JMAI)
+organizer_country: [japan]
+proceedings: Program and abstract collection on the conference website
+archival: false
+fee: 12,000 JPY member, 17,000 JPY non-member, 3,000 JPY student (2026, early)
+typical:
+  deadline_months: [1, 2]
+  conference_months: [6]
+links:
+  website: https://www.pac-mice.jp/jmai2027/
+notes:
+- Annual two-day domestic meeting on medical AI, held since 2019 and in June since 2021
+- Topics include medical image analysis, generative AI and language models, biosignals, omics and drug discovery, surgical robotics, medical data infrastructure and security, and ethics
+- Oral and poster presentations are selected from an abstract of up to 840 characters; no full paper
+- The presenter and all co-authors must be JMAI members with paid dues
+- Open call for 60-minute symposium proposals with the same deadline as the general abstracts (2027)
+- The JMAI Award goes to outstanding general presentations
+- Held in a different venue each year (Nagoya 2024, Kyoto 2025, Tokyo 2026, Yokohama 2027)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 8th
+  start: 2026-06-05
+  end: 2026-06-06
+  location: Toranomon Hills Forum, Tokyo, Japan
+  url: https://www.jmai2026.jp/
+  deadlines:
+  - kind: submission
+    date: 2026-02-13
+    label: General abstracts and symposium proposals (extended from 2026-01-31)
+- year: 2027
+  label: 9th
+  start: 2027-06-11
+  end: 2027-06-12
+  location: Pacifico Yokohama Conference Center, Yokohama, Japan
+  url: https://www.pac-mice.jp/jmai2027/
+  deadlines:
+  - kind: submission
+    date: 2027-01-29
+    time: "12:00"
+    tz: JST
+    label: General abstracts
+  - kind: submission
+    date: 2027-01-29
+    time: "12:00"
+    tz: JST
+    label: Symposium proposals
+sources:
+- https://www.pac-mice.jp/jmai2027/
+- https://www.pac-mice.jp/jmai2027/outline.html
+- https://www.pac-mice.jp/jmai2027/abstract.html
+- https://www.pac-mice.jp/jmai2027/symposium.html
+- https://www.jmai2026.jp/
+- https://www.jmai2026.jp/outline.html
+- https://www.jmai2026.jp/endai.html
+- https://www.jmai2026.jp/program.html
+- https://www.jmai2026.jp/registration.html
+- https://www.japan-medical-ai.org/
+- https://www.japan-medical-ai.org/複製-役員-企業名簿
+- https://portal.core.edu.au/conf-ranks/?search=JMAI&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Exact 2027 notification date (the site only says around April 2027) and the 2027 registration fee

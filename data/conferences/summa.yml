@@ -1,0 +1,43 @@
+id: summa
+name: SUMMA
+full_name: International Conference on Control Systems, Mathematical Modeling, Automation and Energy Efficiency
+type: conference
+tier: minor
+areas: [systems, general]
+region: europe
+frequency: annual
+organizer: Lipetsk State Technical University
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [11]
+links:
+  website: https://summa.stu.lipetsk.ru/
+notes:
+- Covers control theory, industrial mathematics and machine learning, industrial automation, and power systems and electric drives
+- Held every November in Lipetsk, Russia, since the first edition in 2019; the 8th edition (2026) was at Lipetsk State Technical University
+- Proceedings of each edition are published by IEEE
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-11-12
+  end: 2025-11-14
+  location: Lipetsk, Russia
+  url: https://doi.org/10.1109/summa68668.2025
+  status: confirmed
+- year: 2026
+  start: 2026-11-11
+  end: 2026-11-13
+  location: Lipetsk, Russia
+  url: https://doi.org/10.1109/summa72623.2026
+  status: confirmed
+sources:
+- https://www.stu.lipetsk.ru/struct/council/obyavleniya/v-lgtu-projdet-viii-mezhdunarodnaya-nauchno-prakticheskaya-konferencziya-summa2026.html
+- https://api.crossref.org/works/10.1109/summa72623.2026
+- https://api.crossref.org/works/10.1109/summa68668.2025
+- https://api.crossref.org/works/10.1109/summa48161.2019
+- https://portal.core.edu.au/conf-ranks/?search=SUMMA&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The conference website could not be opened, so the language, deadlines and fees are not given; dates come from the university announcement (2026) and the records IEEE registered for the proceedings

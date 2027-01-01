@@ -1,0 +1,63 @@
+id: rocqshop
+name: Rocqshop
+full_name: The Rocqshop (Rocq Workshop, formerly the Coq Workshop)
+type: workshop
+tier: minor
+areas: [software]
+region: worldwide
+language: english
+frequency: annual
+organizer: Rocq community (Rocqshop steering committee), affiliated with ITP
+organizer_country: [international]
+proceedings: None (extended abstracts posted on the workshop website)
+archival: false
+typical:
+  deadline_months: [5, 7]
+  conference_months: [7, 9]
+links:
+  website: https://coq-workshop.gitlab.io/
+notes:
+- One-day workshop for users, developers and contributors of the Rocq Prover (formerly Coq), held almost every year since 2009
+- Usually affiliated with the ITP conference and held at the same place (Tbilisi 2024, Reykjavik 2025, Lisbon 2026)
+- Different from RocqPL, which is co-located with POPL in January
+- Built around informal presentations and discussions, not traditional research papers
+- Submissions are two-page PDFs (excluding bibliography), single-blind review via HotCRP
+- Remote presentation is possible; attendees register through the host conference
+- Not listed in CORE ICORE2026
+editions:
+- year: 2025
+  start: 2025-09-27
+  end: 2025-09-27
+  location: Reykjavik, Iceland (affiliated with ITP 2025)
+  url: https://coq-workshop.gitlab.io/2025/
+  deadlines:
+  - kind: submission
+    date: 2025-07-21
+    tz: AoE
+    label: Extended abstracts (extended from 2025-07-13)
+  - kind: notification
+    date: 2025-08-11
+    tz: AoE
+- year: 2026
+  start: 2026-07-25
+  end: 2026-07-25
+  location: Lisbon, Portugal (affiliated with ITP 2026, part of FLoC 2026)
+  url: https://coq-workshop.gitlab.io/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-05-27
+    tz: AoE
+    label: Extended abstracts (extended from 2026-05-15)
+  - kind: notification
+    date: 2026-06-15
+    tz: AoE
+sources:
+- https://coq-workshop.gitlab.io/
+- https://coq-workshop.gitlab.io/2026/
+- https://coq-workshop.gitlab.io/2025/
+- https://itp-conference-2027.github.io/
+- https://portal.core.edu.au/conf-ranks/?search=Rocq&by=all&source=ICORE2026
+- https://portal.core.edu.au/conf-ranks/?search=Coq&by=all&source=ICORE2026
+unverified:
+- No 2027 edition announced yet; the ITP 2027 (Glasgow) workshop proposal deadline is 2027-01-14
+last_verified: 2027-01-01

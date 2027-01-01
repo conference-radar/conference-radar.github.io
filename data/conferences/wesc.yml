@@ -1,0 +1,56 @@
+id: wesc
+name: WESC
+full_name: Wind Energy Science Conference
+type: conference
+tier: minor
+areas: [general]
+region: europe
+language: english
+frequency: biennial
+organizer: European Academy of Wind Energy (EAWE), with a local host (Technical University of Denmark in 2027)
+organizer_country: [europe]
+proceedings: None (book of abstracts only)
+archival: false
+fee: 725 EUR early bird, 840 EUR standard, students 475 or 525 EUR (2027, incl. Danish VAT)
+typical:
+  deadline_months: [1]
+  conference_months: [6]
+links:
+  website: https://www.wesc2027.eu/
+notes:
+- Main European academic conference on wind energy, held every two years by EAWE
+- Ten themes in 2027, including turbine technology and control, monitoring and sensing, and electrical conversion and grid integration; some accepted mini-symposia are on data science and AI
+- Abstracts of 500 words only; full papers can be submitted to the journal Wind Energy Science after the conference
+- Built around mini-symposia that are proposed in a separate earlier call
+- Past hosts include Lyngby, Cork, Hannover (online, 2021), Glasgow (2023) and Nantes (2025)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-06-25
+  end: 2025-06-27
+  location: Nantes, France
+  url: https://wesc2025.eu/
+- year: 2027
+  start: 2027-06-29
+  end: 2027-07-02
+  location: Kongens Lyngby (Copenhagen), Denmark
+  url: https://www.wesc2027.eu/
+  deadlines:
+  - kind: other
+    date: 2026-09-22
+    time: "23:59"
+    label: Mini-symposium proposals (extended from 2026-09-14)
+  - kind: submission
+    date: 2027-01-20
+    label: Abstracts of 500 words
+sources:
+- https://www.wesc2027.eu/
+- https://www.wesc2027.eu/registration
+- https://www.wesc2027.eu/contactfaq
+- https://www.wesc2027.eu/themes
+- https://eawe.eu/events/wesc/
+- https://portal.core.edu.au/conf-ranks/?search=WESC&by=all&source=ICORE2026
+unverified:
+- Abstract notifications are planned for March 2027, without an exact day
+- The 2025 dates are from the EAWE page; the WESC 2025 site no longer shows them
+last_verified: 2027-01-01

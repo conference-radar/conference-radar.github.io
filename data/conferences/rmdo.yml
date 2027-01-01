@@ -1,0 +1,64 @@
+id: rmdo
+name: RMDO
+full_name: Workshop on Representing and Manipulating Deformable Objects
+type: workshop
+tier: minor
+areas: [ai, vision]
+region: worldwide
+language: english
+frequency: annual
+organizer: Workshop organizers (2025 from KTH, Roma Tre University, UC Berkeley, USC, CSIC-UPC and CMU), co-located with ICRA (2021 to 2025) and IROS (2026)
+organizer_country: [europe, usa]
+proceedings: None (accepted abstracts posted on the workshop website)
+archival: false
+typical:
+  deadline_months: [4, 8]
+  conference_months: [5, 9]
+links:
+  website: https://deformable-workshop.github.io/iros2026/
+notes:
+- Robotics workshop on perception, simulation, learning and control for deformable objects such as garments, cables, food and tissue
+- Held with ICRA every year from 2021 to 2025, then with IROS 2026 under the name DOM-R3 (Deformable Objects Manipulation, Research Foundations, Reproducibility and Real-World Challenges)
+- Extended abstracts of 3 pages plus unlimited references and appendices, IEEE conference style
+- Single-blind review; already published work is allowed
+- Posters and selected spotlight talks; hybrid, but one author must attend in person for the Q&A
+- Best paper award of 500 USD in 2026
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 5th edition, with ICRA 2025
+  start: 2025-05-23
+  end: 2025-05-23
+  location: Atlanta, GA, USA (with ICRA 2025)
+  url: https://deformable-workshop.github.io/icra2025/
+  deadlines:
+  - kind: submission
+    date: 2025-04-14
+    time: "23:59"
+    tz: PST
+    label: Extended abstracts (extended from 2025-03-31)
+  - kind: notification
+    date: 2025-04-30
+  - kind: camera_ready
+    date: 2025-05-07
+- year: 2026
+  label: DOM-R3, with IROS 2026
+  start: 2026-09-27
+  end: 2026-09-27
+  location: Pittsburgh, PA, USA (with IROS 2026)
+  url: https://deformable-workshop.github.io/iros2026/
+  deadlines:
+  - kind: submission
+    date: 2026-08-29
+    time: "23:59"
+    tz: PST
+    label: Extended abstracts
+  - kind: notification
+    date: 2026-09-10
+sources:
+- https://deformable-workshop.github.io/iros2026/
+- https://deformable-workshop.github.io/icra2025/
+- https://2025.ieee-icra.org/event/5th-workshop-reflections-on-representations-and-manipulating-deformable-objects/
+unverified:
+- No 2027 edition found as of 2027-01-01
+last_verified: 2027-01-01

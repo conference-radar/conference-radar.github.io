@@ -1,0 +1,81 @@
+id: misdoom
+name: MISDOOM
+full_name: Multidisciplinary International Symposium on Disinformation in Open Online Media
+type: conference
+tier: minor
+areas: [data, nlp, ai]
+region: europe
+language: english
+frequency: annual
+paused: No edition after the 6th (September 2024) found; misdoom.org still leads to the 2024 site (checked 2027-01-01)
+organizer: Rotating host universities; in 2024 the Department of Communication and the ERCIS of the University of Muenster
+organizer_country: [europe]
+proceedings: Springer LNCS
+archival: true
+typical:
+  deadline_months: [4, 7]
+  conference_months: [9, 11]
+links:
+  website: http://www.misdoom2024.uni-muenster.de/
+notes:
+- Interdisciplinary symposium on misinformation and disinformation, joining computer science (social media analysis, NLP, AI) with communication science, political communication and journalism
+- Full papers of the 2024 edition are in Springer LNCS volume 15175; extended abstracts were also accepted for presentation
+- "Editions: Hamburg 2019, Leiden 2020, Oxford 2021 (online), Boise 2022 (online), Amsterdam 2023, Muenster 2024"
+- The 2024 edition added a workshop for doctoral students
+- Full papers have 6 to 15 pages in the LNCS format; extended abstracts are not archival and are not in the proceedings (2024)
+- Not listed in ICORE2026
+editions:
+- year: 2023
+  label: 5th MISDOOM
+  start: 2023-11-21
+  end: 2023-11-22
+  location: Amsterdam, The Netherlands
+  url: https://event.cwi.nl/misdoom-2023/
+  deadlines:
+  - kind: submission
+    date: 2023-07-15
+    label: Papers (extended from 2023-06-30)
+  - kind: notification
+    date: 2023-08-28
+  - kind: camera_ready
+    date: 2023-09-11
+- year: 2024
+  label: 6th MISDOOM
+  start: 2024-09-02
+  end: 2024-09-04
+  location: Muenster, Germany
+  url: http://www.misdoom2024.uni-muenster.de/
+  deadlines:
+  - kind: submission
+    date: 2024-04-30
+    time: "23:59"
+    tz: AoE
+    label: Full papers
+  - kind: submission
+    date: 2024-05-15
+    time: "23:59"
+    tz: AoE
+    label: Extended abstracts
+  - kind: notification
+    date: 2024-06-15
+  - kind: camera_ready
+    date: 2024-06-15
+    label: Full papers
+  - kind: other
+    date: 2024-07-15
+    time: "23:59"
+    tz: AoE
+    label: Doctoral workshop applications (extended from 2024-06-15)
+sources:
+- http://www.misdoom2024.uni-muenster.de/
+- http://www.misdoom2024.uni-muenster.de/call-for-contributions/
+- https://www.wi.uni-muenster.de/node/4833
+- https://www.wi.uni-muenster.de/node/4846
+- https://www.wi.uni-muenster.de/publication/133732297
+- https://www.uni-muenster.de/Kowi/en/mitteilungen/misdoom-2024-ifk-richtet-interdisziplinaeres-symposium-zu-mis-und-desinformationen-in-online-medien-aus.html
+- https://event.cwi.nl/misdoom-2023/
+- https://event.cwi.nl/misdoom-2023/submissions/
+- https://portal.core.edu.au/conf-ranks/?search=MISDOOM&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- misdoom.org still leads to the 2024 symposium site (checked 2027-01-01), so a later edition elsewhere cannot be fully ruled out

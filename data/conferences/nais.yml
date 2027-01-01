@@ -1,0 +1,52 @@
+id: nais
+name: NAIS
+full_name: Symposium of the Norwegian AI Society
+type: conference
+tier: minor
+areas: [ai]
+region: europe
+language: english
+frequency: irregular
+organizer: Norwegian Artificial Intelligence Society (NAIS), with a host university
+organizer_country: [europe]
+proceedings: CEUR-WS
+archival: true
+typical:
+  deadline_months: [4]
+  conference_months: [6]
+links:
+  website: https://www.aisociety.no/?page_id=371
+notes:
+- Meeting of AI researchers and practitioners from Norway and Scandinavia; all areas of AI, single-blind review
+- Full papers up to 10 pages plus bibliography, and short position papers that may present work published elsewhere
+- "Proceedings: CEUR-WS in 2023 and 2025 (a Norwegian level 1 channel), Springer in 2019 and 2022"
+- The 2025 volume (CEUR-WS Vol-3975) has 9 papers from 23 submissions
+- In some years the society co-organizes the Scandinavian Conference on Artificial Intelligence (SCAI) instead, as in 2024 and 2026
+- Early-stage researchers and PhD students are especially encouraged to submit
+editions:
+- year: 2025
+  start: 2025-06-18
+  end: 2025-06-19
+  location: Tromsø, Norway (UiT The Arctic University of Norway)
+  url: https://www.aisociety.no/nais2025/
+  deadlines:
+  - kind: submission
+    date: 2025-04-18
+    label: Papers (extended from 2025-04-11)
+  - kind: notification
+    date: 2025-05-16
+  - kind: camera_ready
+    date: 2025-05-28
+  - kind: other
+    date: 2025-06-09
+    label: Registration
+sources:
+- https://www.aisociety.no/nais2025/
+- https://www.aisociety.no/?page_id=371
+- https://www.aisociety.no/?p=517
+- https://uit.no/tavla/artikkel/876589/2025_norwegian_ai_society_symposium
+- https://ceur-ws.org/Vol-3975/
+unverified:
+- The CEUR-WS volume page gives 2025-06-17 to 2025-06-18; the symposium site and the host university both give 2025-06-18 to 2025-06-19
+- No 2027 symposium was announced as of 2027-01-01
+last_verified: 2027-01-01

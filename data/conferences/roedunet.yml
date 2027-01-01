@@ -1,0 +1,63 @@
+id: roedunet
+name: RoEduNet
+full_name: "RoEduNet Conference: Networking in Education and Research"
+type: conference
+tier: minor
+areas: [networking, security, systems, general]
+region: europe
+language: english
+frequency: annual
+organizer: Agency ARNIEC/RoEduNet (Romanian Education Network), with host universities and the IEEE Computer Society Romania Chapter
+organizer_country: [europe]
+proceedings: IEEE Xplore
+archival: true
+fee: 300 EUR regular, 200 EUR student or IEEE member, per paper (2026)
+typical:
+  deadline_months: [9]
+  conference_months: [9, 11]
+links:
+  website: https://events.roedu.net/category/1/
+notes:
+- Annual conference of the Romanian research and education network, held since 2002 (25th edition in 2026)
+- Hosted by a different university each year, in Romania or in Chisinau, Moldova (Craiova 2023, Bucharest 2024, Chisinau 2025, Iasi 2026)
+- Topics include networking, network security, quantum communications and future internet technologies
+- Full papers of 4 to 6 pages in English, IEEE template, submitted and reviewed in Indico
+- Has a doctoral symposium whose papers also appear in the proceedings
+- Accepted papers are submitted to IEEE Xplore; technical sponsor is the IEEE Romania Section Computer Society chapter
+- Not listed in CORE ICORE2026
+editions:
+- year: 2025
+  start: 2025-09-17
+  end: 2025-09-19
+  location: Chisinau, Moldova (Technical University of Moldova)
+  url: https://events.roedu.net/event/8/
+- year: 2026
+  start: 2026-11-19
+  end: 2026-11-21
+  location: Iasi, Romania (Alexandru Ioan Cuza University and Gheorghe Asachi Technical University)
+  url: https://events.roedu.net/event/9/
+  deadlines:
+  - kind: abstract
+    date: 2026-09-20
+    label: Extended deadline
+  - kind: submission
+    date: 2026-09-27
+    label: Full papers
+  - kind: notification
+    date: 2026-10-11
+  - kind: camera_ready
+    date: 2026-10-18
+sources:
+- https://events.roedu.net/event/9/
+- https://events.roedu.net/event/9/page/33-announcement
+- https://events.roedu.net/event/9/page/35-guidelines-for-submission
+- https://events.roedu.net/event/9/page/39-conference-history
+- https://events.roedu.net/event/9/registrations/
+- https://events.roedu.net/event/8/
+- https://api.crossref.org/works/10.1109/roedunet72772.2026
+- https://api.crossref.org/works/10.1109/roedunet68395.2025
+- https://portal.core.edu.au/conf-ranks/?search=RoEduNet&by=all&source=ICORE2026
+unverified:
+- 2027 edition not announced yet
+- IEEE metadata gives 2025-09-20 as the last day of the 2025 edition; the conference site says 2025-09-19, used here
+last_verified: 2027-01-01

@@ -1,0 +1,43 @@
+id: wmed
+name: WMED
+full_name: IEEE Workshop on Microelectronics and Electron Devices
+type: workshop
+tier: minor
+areas: [general]
+region: north-america
+language: english
+frequency: annual
+organizer: IEEE
+organizer_country: [usa]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [3, 4]
+links:
+  website: https://doi.org/10.1109/wmed71264.2026
+notes:
+- One-day workshop on microelectronics, semiconductor devices and circuits
+- Held in Boise, Idaho, USA in spring (late March to April)
+- IEEE proceedings exist for every year from 2021 to 2026, and the series goes back to at least 2004
+- "Small event: the 2026 proceedings run to about 27 pages, with papers of 4 to 7 pages"
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-03-28
+  end: 2025-03-28
+  location: Boise, Idaho, USA
+  url: https://doi.org/10.1109/wmed65750.2025
+- year: 2026
+  start: 2026-04-10
+  end: 2026-04-10
+  location: Boise, Idaho, USA
+  url: https://doi.org/10.1109/wmed71264.2026
+sources:
+- https://api.crossref.org/works/10.1109/wmed71264.2026
+- https://api.crossref.org/works/10.1109/wmed65750.2025
+- https://doi.org/10.1109/wmed71264.2026
+- https://portal.core.edu.au/conf-ranks/?search=WMED&by=all&source=ICORE2026
+unverified:
+- The workshop website could not be opened, so dates come from the metadata IEEE registered for the proceedings DOIs
+- Submission deadlines and the 2027 edition not found
+last_verified: 2027-01-01

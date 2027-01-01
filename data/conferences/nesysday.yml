@@ -1,0 +1,49 @@
+id: nesysday
+name: NESysDay
+full_name: New England Systems Day
+type: workshop
+tier: minor
+areas: [systems, networking, security]
+region: north-america
+language: english
+frequency: annual
+organizer: Rotating New England host university (Northeastern 2025, Harvard 2026) with program chairs from Harvard and Brown
+organizer_country: [usa]
+proceedings: None
+archival: false
+typical:
+  deadline_months: [12, 1]
+  conference_months: [1, 2]
+links:
+  website: https://newenglandsystemsday.github.io/2026/
+notes:
+- One-day in-person meeting that connects systems researchers and students across New England
+- Lightning talks of 5 to 20 minutes, selected from a title and abstract; early ideas, ongoing projects and recently published work are all welcome
+- Topics include operating systems, distributed and storage systems, system security, machine learning systems, networking, computer architecture and programming languages
+- Hosted by Northeastern University in 2025 and Harvard SEAS in 2026; the 2026 edition was sponsored by Harvard SEAS and ACM SIGOPS
+editions:
+- year: 2025
+  start: 2025-02-03
+  end: 2025-02-03
+  location: Northeastern University, Boston, MA, USA
+  url: https://khoury-srg.github.io/nesd25/
+- year: 2026
+  start: 2026-01-23
+  end: 2026-01-23
+  location: Harvard SEAS, Allston, MA, USA
+  url: https://newenglandsystemsday.github.io/2026/
+  deadlines:
+  - kind: submission
+    date: 2025-12-20
+    time: "23:59"
+    tz: EST
+    label: Talk title and abstract
+  - kind: notification
+    date: 2026-01-08
+sources:
+- https://newenglandsystemsday.github.io/2026/
+- https://khoury-srg.github.io/nesd25/
+last_verified: 2027-01-01
+unverified:
+- No 2027 edition page found yet
+- The site does not say explicitly that there are no proceedings; treated as non-archival because only talk titles and abstracts are submitted

@@ -1,0 +1,64 @@
+id: msbc
+name: MSBC
+full_name: International Conference on Modelling and Simulation of Social-Behavioural Phenomena in Creative Societies
+type: conference
+tier: minor
+areas: [ai, data, general]
+region: worldwide
+language: english
+frequency: biennial
+organizer: National University of Uzbekistan (2026 host), with a programme committee chaired from Vytautas Magnus University, Lithuania
+organizer_country: [europe, other]
+proceedings: Springer CCIS
+archival: true
+fee: 240 EUR full-time, 100 EUR student, 130 EUR virtual (2026, early)
+typical:
+  deadline_months: [5]
+  conference_months: [9]
+links:
+  website: https://msbc.tech/
+notes:
+- Computational models for the social sciences, such as agent-based simulation, game theory, social media analysis, computational intelligence and large language models
+- "Held every two years since 2022, always in September: Vilnius 2019, Vilnius 2022, Almaty 2024, Tashkent 2026"
+- Proceedings in Springer CCIS (volumes 1079, 1717 and 2211 for 2019, 2022 and 2024)
+- Papers of 12 to 15 or more pages; shorter papers of 6 to 11 pages only as an exception
+- Talks without a proceedings paper need only an abstract, with a much later deadline
+- Virtual participation is possible
+- Full papers can go to special issues of the Journal of the Operations Research Society of China or Mathematics (MDPI)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 4th MSBC
+  start: 2026-09-23
+  end: 2026-09-25
+  location: Tashkent, Uzbekistan
+  url: https://msbc.tech/
+  deadlines:
+  - kind: other
+    date: 2026-03-20
+    label: Invited session proposals
+  - kind: abstract
+    date: 2026-04-20
+    label: Registration and abstract for proceedings papers
+  - kind: submission
+    date: 2026-05-25
+    label: Proceedings papers
+  - kind: notification
+    date: 2026-06-15
+  - kind: other
+    date: 2026-09-08
+    label: Early registration payment
+  - kind: abstract
+    date: 2026-09-12
+    label: Talks without a proceedings paper
+  - kind: other
+    date: 2027-02-25
+    label: Full papers for journal special issues
+sources:
+- https://msbc.tech/
+- https://msbc.tech/wp-content/uploads/2026/05/MSBC-2026.CFP_.2.pdf
+- https://portal.core.edu.au/conf-ranks/?search=MSBC&by=all&source=ICORE2026
+unverified:
+- The website lists a 5th edition for September 2028 without days or a place
+- The CCIS volume for 2026 is promised in the call, but its volume number was not found
+last_verified: 2027-01-01

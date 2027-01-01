@@ -1,0 +1,64 @@
+id: isciia
+name: ISCIIA
+full_name: International Symposium on Computational Intelligence and Industrial Applications
+name_local: 国际计算智能与工业应用研讨会
+type: conference
+tier: minor
+areas: [ai, general]
+region: china
+language: english
+frequency: biennial
+organizer: Beijing Institute of Technology, with the Beijing Association of Automation and the International Association for Computational Intelligence
+organizer_country: [china]
+proceedings: Springer CCIS
+archival: true
+typical:
+  deadline_months: [6, 7]
+  conference_months: [9, 11]
+links:
+  website: https://isciia-itca.bit.edu.cn/
+notes:
+- Held in even years; Beijing Institute of Technology runs the similar IWACIII in odd years. 10th edition in 2022 and 11th in 2024, both in Beijing
+- The 2024 edition was joint with the 15th China-Japan International Workshop on Information Technology and Control Applications (ITCA)
+- "2024 papers are in Springer CCIS; in 2022 selected papers went to a special issue of JACIII (Fuji Technology Press)"
+- Sponsors include Tokyo University of Technology and China University of Geosciences; the Japan Society for Fuzzy Theory and Intelligent Informatics (SOFT) is a supporter
+- "Topics: neural networks, evolutionary computing, fuzzy systems, multi-agent systems, intelligent control, robotics, signal and image processing, network security"
+- Not listed in ICORE2026
+editions:
+- year: 2022
+  label: 10th edition
+  start: 2022-09-23
+  end: 2022-09-25
+  location: Beijing, China
+  url: https://isciia2022.bit.edu.cn/index.htm
+  deadlines:
+  - kind: submission
+    date: 2022-06-30
+    label: (extended from 2022-05-15 and 2022-05-22)
+- year: 2024
+  label: 11th edition (with ITCA 2024)
+  start: 2024-11-01
+  end: 2024-11-05
+  location: Beijing, China
+  url: https://isciia-itca.bit.edu.cn/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2024-07-10
+    label: (extended from 2024-06-01 and 2024-06-30)
+  - kind: notification
+    date: 2024-07-15
+  - kind: camera_ready
+    date: 2024-08-20
+sources:
+- https://isciia-itca.bit.edu.cn/
+- https://isciia-itca.bit.edu.cn/ImportantDates/index.htm
+- https://isciia-itca.bit.edu.cn/CallforPapers/index.htm
+- https://isciia2022.bit.edu.cn/index.htm
+- https://isciia2022.bit.edu.cn/ImportantDates/index.htm
+- https://api.crossref.org/works/10.1007/978-981-96-4753-8 (Springer metadata of the 2024 proceedings)
+- https://www.stdaily.com/web/gdxw/2026-11/05/content_609090.html
+- https://portal.core.edu.au/conf-ranks/?search=ISCIIA&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- "ISCIIA 2026 took place in Beijing shortly before 2026-11-05 according to Science and Technology Daily, but its official site, exact dates and deadlines were not found"

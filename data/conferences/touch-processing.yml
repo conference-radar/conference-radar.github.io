@@ -1,0 +1,53 @@
+id: touch-processing
+name: Touch Processing
+full_name: Workshop on Touch Processing
+type: workshop
+tier: minor
+areas: [ai, vision]
+region: north-america
+language: english
+frequency: irregular
+paused: "Not in the NeurIPS 2025 or NeurIPS 2026 workshop lists; no later edition announced (checked 2027-01-01)"
+organizer: Workshop organizers (TU Dresden, UC Berkeley, University of Oxford, Meta AI, Chalmers); co-located with NeurIPS
+organizer_country: [europe, usa]
+proceedings: None (papers on the workshop website)
+archival: false
+typical:
+  deadline_months: [9]
+  conference_months: [12]
+links:
+  website: https://www.touchprocessing.org/
+notes:
+- NeurIPS workshop on machine learning for touch sensing, including tactile data, robotics and prostheses
+- Held with NeurIPS 2023 in New Orleans and NeurIPS 2024 in Vancouver
+- 4-page papers in the NeurIPS workshop format, double-blind review on OpenReview (2024)
+- Explicitly non-archival, so the work can be published elsewhere
+- The workshop website has a page for a third edition at NeurIPS 2025, but the published NeurIPS 2025 workshop list does not include it
+editions:
+- year: 2024
+  label: 2nd edition
+  start: 2024-12-15
+  end: 2024-12-15
+  location: Vancouver, Canada (with NeurIPS 2024)
+  url: https://www.touchprocessing.org/2024/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2024-09-22
+    tz: AoE
+    label: Papers (extended from 2024-09-09)
+  - kind: notification
+    date: 2024-10-09
+    tz: AoE
+  - kind: camera_ready
+    date: 2024-11-01
+    tz: AoE
+    label: Camera-ready papers (extended from 2024-10-23)
+sources:
+- https://www.touchprocessing.org/2024/
+- https://www.touchprocessing.org/2023/
+- https://www.touchprocessing.org/2025/
+- https://neurips.cc/virtual/2024/events/workshop
+- https://neurips.cc/virtual/2025/events/workshop
+- https://neurips.cc/virtual/2026/events/workshop
+last_verified: 2027-01-01

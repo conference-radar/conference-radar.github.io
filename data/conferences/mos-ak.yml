@@ -1,0 +1,76 @@
+id: mos-ak
+name: MOS-AK
+full_name: International MOS-AK Workshop on Compact/SPICE Modeling
+type: workshop
+tier: minor
+areas: [general]
+region: worldwide
+language: english
+frequency: multiple-per-year
+organizer: MOS-AK Association
+organizer_country: [international]
+proceedings: None (talk abstracts on the workshop website; some presentations get a Zenodo DOI)
+archival: false
+typical:
+  conference_months: [8, 9, 12]
+links:
+  website: https://www.mos-ak.org/
+notes:
+- Workshop series on compact (SPICE) models of semiconductor devices, Verilog-A standardization, parameter extraction and open process design kits
+- Run by the MOS-AK Association, a non-profit association domiciled in Switzerland
+- "Three main events a year: a half-day workshop with ESSERC in Europe (September), a workshop in China (August) and an online Silicon Valley workshop around IEDM (December)"
+- Talks come from both universities and companies; the pages for the ESSERC and Silicon Valley workshops in 2026 give no abstract deadline
+- The 2025 workshop in Shenzhen asked for 1 to 2 page extended abstracts with a 20 minute talk
+- Selected papers of the 2023 workshop in Nanjing appeared in a special issue of the International Journal of Numerical Modelling (Wiley, 2025)
+- The Silicon Valley workshop in 2026 was announced jointly with WOSET, the Workshop on Open-Source EDA Technology
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 9th Sino MOS-AK Workshop
+  start: 2025-08-14
+  end: 2025-08-16
+  location: SUSTech, Shenzhen, China
+  url: https://sme.sustech.edu.cn/mosak2025.html
+  deadlines:
+  - kind: submission
+    date: 2025-06-30
+    label: Extended abstract, 1 to 2 pages
+  - kind: notification
+    date: 2025-07-10
+  - kind: camera_ready
+    date: 2025-07-15
+- year: 2026
+  label: 23rd MOS-AK workshop, with ESSERC 2026
+  start: 2026-09-07
+  end: 2026-09-07
+  location: Palma de Mallorca, Spain
+  url: https://www.mos-ak.org/palma_2026/
+- year: 2026
+  label: 19th Silicon Valley workshop
+  start: 2026-12-16
+  end: 2026-12-17
+  location: Online
+  url: https://www.mos-ak.org/silicon_valley_2026/
+- year: 2027
+  label: With ESSERC 2027
+  start: 2027-09-06
+  end: 2027-09-06
+  location: Helsinki, Finland
+  url: https://www.mos-ak.org/
+  status: tentative
+sources:
+- https://www.mos-ak.org/
+- https://www.mos-ak.org/mstatement.html
+- https://www.mos-ak.org/palma_2026/
+- https://www.esserc2026.org/w7
+- https://www.mos-ak.org/silicon_valley_2026/
+- https://sme.sustech.edu.cn/mosak2025.html
+- https://groups.google.com/g/mos-ak/c/RDe2W8AEaas
+- https://groups.google.com/g/mos-ak/c/PN2yGu17IOQ
+- https://groups.google.com/g/mos-ak/c/WbeGK-mtLs4
+- https://www.esserc2027.org/
+- https://portal.core.edu.au/conf-ranks/?search=MOS-AK&by=all&source=ICORE2026
+unverified:
+- "The 10th China workshop (Wuxi, August 2026) is left out because official pages disagree on its dates: August 27-28 in the announcement, August 21-23 in the year-end summary"
+- The Helsinki 2027 date is only in the calendar on the MOS-AK home page; no workshop page yet
+last_verified: 2027-01-01

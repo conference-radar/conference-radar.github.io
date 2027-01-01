@@ -1,0 +1,66 @@
+id: lpop
+name: LPOP
+full_name: Workshop on Logic and Practice of Programming
+type: workshop
+tier: minor
+areas: [ai, software]
+region: worldwide
+language: english
+frequency: biennial
+organizer: Workshop chairs from Stony Brook University and KU Leuven / Vrije Universiteit Brussel (2026); co-located with a larger conference
+organizer_country: [usa, europe]
+proceedings: Informal proceedings on the workshop website (2024 also on arXiv)
+archival: false
+typical:
+  deadline_months: [5, 8]
+  conference_months: [7, 10]
+links:
+  website: https://lpop.cs.stonybrook.edu/home
+notes:
+- Small workshop that brings logic programming, databases, solvers and practical programming together
+- Held in 2018, 2020, 2022, 2024 and 2026, each time with a different host (FLoC 2018, SPLASH 2020, online in 2022, ICLP 2024, FLoC 2026)
+- The 2024 and 2026 editions focused on trustworthy AI
+- Submissions are position papers of only 1 or 2 pages, and attendees are invited based on them
+- The 2026 proceedings PDF on the website is marked as a preliminary version
+- Many invited talks, for example Moshe Vardi and Carla Gomes in 2026
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-07-25
+  end: 2026-07-25
+  location: Lisbon, Portugal (with FLoC 2026)
+  url: https://lpop.cs.stonybrook.edu/lpop2026/
+  deadlines:
+  - kind: submission
+    date: 2026-05-15
+    label: Position papers
+  - kind: notification
+    date: 2026-05-25
+  - kind: camera_ready
+    date: 2026-06-19
+- year: 2024
+  start: 2024-10-13
+  end: 2024-10-13
+  location: Dallas, TX, USA (hybrid, with ICLP 2024)
+  url: https://lpop.cs.stonybrook.edu/lpop2024
+  deadlines:
+  - kind: submission
+    date: 2024-08-18
+    label: Position papers (extended from 2024-08-16)
+  - kind: notification
+    date: 2024-09-06
+  - kind: camera_ready
+    date: 2024-09-20
+sources:
+- https://lpop.cs.stonybrook.edu/home
+- https://lpop.cs.stonybrook.edu/lpop2026/
+- https://lpop.cs.stonybrook.edu/lpop2026/proceedings-slides
+- https://lpop.cs.stonybrook.edu/lpop2024
+- https://lpop.cs.stonybrook.edu/lpop2022
+- https://lpop.cs.stonybrook.edu/lpop2020
+- https://lpop.cs.stonybrook.edu/lpop2018
+- https://arxiv.org/abs/2410.19738
+- https://portal.core.edu.au/conf-ranks/?search=LPOP&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- No edition after 2026 announced yet

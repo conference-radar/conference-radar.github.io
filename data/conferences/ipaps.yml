@@ -1,0 +1,42 @@
+id: ipaps
+name: IPAPS
+full_name: International Conference on Protection and Automation of Power Systems
+type: conference
+tier: minor
+areas: [general]
+region: middle-east
+frequency: annual
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [1]
+links:
+  website: https://ipaps2027.aut.ac.ir/en
+notes:
+- Iranian conference on power system protection and automation, held once a year, usually in January (two earlier editions began on 31 December 2019 and 30 December 2020)
+- Recent editions in Shahrood (2024), Tehran (2025) and Shiraz (2026)
+- The 2026 program also has papers on the security of digital substations (IEC 61850) and smart meters
+- The 2024 proceedings use the name Protection and Automation in Power Systems
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-01-07
+  end: 2025-01-08
+  location: Tehran, Iran
+- year: 2026
+  start: 2026-01-06
+  end: 2026-01-07
+  location: Shiraz, Iran
+sources:
+- https://api.crossref.org/works/10.1109/ipaps69408.2026
+- https://www.proceedings.com/content/086/086072webtoc.pdf
+- https://api.crossref.org/works/10.1109/ipaps65933.2025
+- https://api.crossref.org/works/10.1109/ieeeconf62358.2024
+- https://api.crossref.org/works/10.1109/ipaps52181.2020
+- https://api.crossref.org/works/10.1109/ipaps49326.2019
+- https://portal.core.edu.au/conf-ranks/?search=IPAPS&by=all&source=ICORE2026
+unverified:
+- The website of the 2027 edition could not be opened (checked 2027-01-01), so its dates, place and deadlines are not confirmed
+- Dates and places of past editions come from the records that IEEE registered and the front matter of the IEEE proceedings
+last_verified: 2027-01-01

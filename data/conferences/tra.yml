@@ -1,0 +1,54 @@
+id: tra
+name: TRA
+full_name: Transport Research Arena
+type: conference
+tier: minor
+areas: [general, ai, communications]
+region: europe
+language: english
+frequency: biennial
+organizer: European Commission and European transport technology platforms, with a national host (KTI Institute for Transport Sciences, BME and Hungarian Public Roads in 2026)
+organizer_country: [europe]
+proceedings: Springer (open access)
+archival: true
+typical:
+  deadline_months: [6, 9]
+  conference_months: [4, 5]
+links:
+  website: https://traconference.eu/
+notes:
+- Large European conference on transport research and innovation, held every two years since 2006; 2026 was the 11th edition
+- Broad transport scope; one of the four 2026 themes is transport digitalization (automated driving, V2X communication, connected vehicles, traffic data analysis, machine learning)
+- "Two submission rounds: abstract of up to 200 words in June, then a paper of up to 3000 words in September of the year before the conference"
+- Papers are reviewed by independent experts and the program committee; oral or poster presentation, one presentation per attendee
+- TRA 2026 proceedings are six open access Springer volumes with 865 peer-reviewed papers; selected papers are invited to journal special issues
+- Also has an industry exhibition and policy sessions; TRA 2024 in Dublin reported more than 4000 attendees
+- Recent hosts were Vienna 2018, Lisbon 2022, Dublin 2024 and Budapest 2026
+editions:
+- year: 2026
+  label: 11th TRA
+  start: 2026-05-18
+  end: 2026-05-21
+  location: Budapest, Hungary
+  url: https://traconference.eu/p/tra2026
+  deadlines:
+  - kind: abstract
+    date: 2025-06-30
+    label: Abstract of up to 200 words (extended from 2025-06-15)
+  - kind: submission
+    date: 2025-09-30
+    label: Conference papers (extended from 2025-09-15)
+  - kind: notification
+    date: 2026-01-31
+  - kind: camera_ready
+    date: 2026-03-31
+sources:
+- https://traconference.eu/p/tra2026
+- https://traconference.eu/p/call-for-papers
+- https://traconference.eu/p/conference-topics
+- https://traconference.eu/p/committee
+- https://2024.traconference.eu
+- https://portal.core.edu.au/conf-ranks/?search=Transport&by=all&source=ICORE2026
+unverified:
+- TRA 2028 dates and place are not announced on the 2026 site (its committee page lists Politecnico di Milano as the 2028 host)
+last_verified: 2027-01-01

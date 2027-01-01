@@ -1,0 +1,74 @@
+id: seatuc
+name: SEATUC
+full_name: South East Asian Technical University Consortium Symposium
+type: conference
+tier: minor
+areas: [general]
+region: southeast-asia
+language: english
+frequency: annual
+organizer: South East Asian Technical University Consortium (Shibaura Institute of Technology and partner universities)
+organizer_country: [japan, vietnam, thailand, malaysia, indonesia]
+proceedings: SEATUC Proceedings (published online by the organizers)
+fee: 200 USD (2027, presenter, first paper)
+typical:
+  deadline_months: [7, 9]
+  conference_months: [2, 3]
+links:
+  website: https://www.shibaura-it.ac.jp/en/about/activities/global/seatuc.html
+notes:
+- Symposium of a consortium of technical universities in Japan, Vietnam, Thailand, Malaysia and Indonesia, hosted by the members in turn
+- Covers all engineering fields, with tracks on electrical and electronics engineering, computer science and ICT, AI and data science, and semiconductors (2027)
+- Technical session papers (4 to 6 pages, oral) are reviewed by at least two reviewers and poster session papers (2 pages) by at least one; work-in-progress posters are not reviewed (20th edition)
+- Technical and poster papers go into the public proceedings; work-in-progress papers are only available to participants (20th edition)
+- Selected papers can be extended for the SEATUC Journal of Science and Engineering (SJSE) on J-STAGE
+- Two editions took place in 2025, the 19th in Ho Chi Minh City in March and the 20th in Yogyakarta in December
+- Not listed in CORE ICORE2026
+editions:
+- year: 2025
+  label: 20th edition
+  start: 2025-12-03
+  end: 2025-12-04
+  location: Yogyakarta, Indonesia
+  url: https://ft.ugm.ac.id/seatuc-2025/
+  deadlines:
+  - kind: submission
+    date: 2025-07-15
+    label: Technical session full papers and poster session short papers
+  - kind: submission
+    date: 2025-08-30
+    label: Work-in-progress session
+  - kind: notification
+    date: 2025-09-15
+  - kind: camera_ready
+    date: 2025-10-15
+- year: 2027
+  label: 21st edition
+  start: 2027-03-01
+  end: 2027-03-02
+  location: Hanoi, Vietnam
+  url: https://www.shibaura-it.ac.jp/en/about/activities/global/seatuc.html
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-09-15
+    label: Abstract or proposal, technical and poster sessions
+  - kind: submission
+    date: 2026-10-15
+    label: Abstract or proposal, work-in-progress session
+  - kind: notification
+    date: 2026-11-15
+  - kind: camera_ready
+    date: 2026-12-06
+sources:
+- https://www.shibaura-it.ac.jp/en/about/activities/global/seatuc.html
+- https://www.shibaura-it.ac.jp/assets/SEATUC2027CFP.pdf
+- https://www.shibaura-it.ac.jp/assets/SEATUC%2020th%20CFP.pdf
+- https://ft.ugm.ac.id/seatuc-2025/
+- https://www.shibaura-it.ac.jp/en/study/other/seatuc/seatucjournal/publication.html
+- https://portal.core.edu.au/conf-ranks/?search=SEATUC&by=all&source=ICORE2026
+unverified:
+- The 2027 symposium site (https://seatuc2027.hust.edu.vn/) could not be opened, so possible deadline extensions were not checked
+- The past symposium table gives December 2026 for the 20th edition, but its call for papers and the host site give December 2025
+- Whether the proceedings count as a formal publication (no publisher or indexing is named)
+last_verified: 2027-01-01

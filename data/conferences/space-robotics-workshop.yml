@@ -1,0 +1,108 @@
+id: space-robotics-workshop
+name: SRW
+full_name: Space Robotics Workshop
+type: workshop
+tier: minor
+areas: [ai, systems]
+region: worldwide
+language: english
+frequency: multiple-per-year
+organizer: Space Robotics Workshop organizers; co-located with robotics conferences (ICRA, IROS, RSS, Humanoids)
+organizer_country: [international]
+proceedings: None (non-archival)
+archival: false
+typical:
+  deadline_months: [4, 8, 11]
+  conference_months: [5, 6, 7, 9, 12]
+links:
+  website: https://space-robots.org/events/
+notes:
+- Workshop series on robots for orbit, the Moon and planets, held several times a year at different robotics conferences
+- Started in 2024 at SMC-IT/SCC in Mountain View; later at RSS 2025, ICRA 2026, IROS 2026 and Humanoids 2026
+- Each edition has its own title and organizers; the ICRA 2026 one was the Workshop on Intelligent Space Robotics and Systems
+- Extended abstracts of up to 3 pages (ICRA 2026, Humanoids 2026) or 4 pages (IROS 2026), double-blind review on OpenReview
+- Non-archival; work in progress is welcome (IROS and Humanoids 2026), and IROS 2026 also took concurrently submitted work
+- ICRA 2026 used reciprocal review, where each submission names an author who reviews two others
+- Two 2027 editions are listed, at ICRA (Seoul) and RSS (Athens)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-06-05
+  end: 2026-06-05
+  location: Vienna, Austria (ICRA 2026)
+  url: https://space-robotics-workshop.github.io/icra2026/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-04-10
+    time: "23:59"
+    tz: AoE
+    label: ICRA 2026 edition (extended from 2026-04-03)
+  - kind: notification
+    date: 2026-04-27
+    label: ICRA 2026 edition
+  - kind: camera_ready
+    date: 2026-05-09
+    time: "23:59"
+    tz: AoE
+    label: ICRA 2026 edition (extended from 2026-05-08)
+- year: 2026
+  start: 2026-09-27
+  end: 2026-09-27
+  location: Pittsburgh, USA (IROS 2026)
+  url: https://space-robots.org/events/iros2026/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-08-21
+    time: "23:59"
+    tz: AoE
+    label: IROS 2026 edition (extended from 2026-08-14)
+  - kind: notification
+    date: 2026-09-04
+    label: IROS 2026 edition
+  - kind: camera_ready
+    date: 2026-09-18
+    label: IROS 2026 edition
+- year: 2026
+  start: 2026-12-07
+  end: 2026-12-07
+  location: Santa Clara, USA (Humanoids 2026)
+  url: https://space-robots.org/events/humanoids2026/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-11-12
+    time: "23:59"
+    tz: AoE
+    label: Humanoids 2026 edition (extended from 2026-11-06)
+  - kind: notification
+    date: 2026-11-22
+    label: Humanoids 2026 edition
+  - kind: camera_ready
+    date: 2026-11-29
+    time: "23:59"
+    tz: AoE
+    label: Humanoids 2026 edition
+- year: 2027
+  start: 2027-05-24
+  end: 2027-05-28
+  location: Seoul, South Korea (ICRA 2027)
+  url: https://space-robots.org/events/
+  status: tentative
+- year: 2027
+  start: 2027-07-06
+  end: 2027-07-11
+  location: Athens, Greece (RSS 2027)
+  url: https://space-robots.org/events/
+  status: tentative
+sources:
+- https://space-robots.org/events/
+- https://space-robotics-workshop.github.io/icra2026/
+- https://space-robots.org/events/iros2026/
+- https://space-robots.org/events/humanoids2026/
+- https://2026.ieee-iros.org/program/workshops/
+- https://portal.core.edu.au/conf-ranks/?search=Space%20Robotics&by=all&source=ICORE2026
+unverified:
+- The 2027 dates are those of the host conferences; the workshop days and deadlines are not announced yet
+last_verified: 2027-01-01

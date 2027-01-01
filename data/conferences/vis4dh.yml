@@ -1,0 +1,59 @@
+id: vis4dh
+name: VIS4DH
+full_name: Workshop on Visualization for the Digital Humanities
+type: workshop
+tier: minor
+areas: [data, vision]
+region: worldwide
+language: english
+frequency: irregular
+paused: Not among the IEEE VIS 2026 workshops and no next edition on the workshop website (checked 2027-01-01)
+organizer: VIS4DH organizers from universities in Europe and Australia, held with IEEE VIS
+organizer_country: [international]
+proceedings: IEEE Xplore (optional for authors); all accepted papers as PDF on the workshop website
+archival: true
+typical:
+  deadline_months: [7]
+  conference_months: [10, 11]
+links:
+  website: https://vis4dh.dbvis.de/
+notes:
+- IEEE VIS workshop that brings together visualization and humanities researchers
+- Held every year from 2016 to 2023 and again in 2025 (9th edition); the archive lists no 2024 edition
+- Short papers of up to 5 pages excluding references; authors choose whether to publish in IEEE Xplore
+- Authors may submit anonymously or not (optional double-blind review)
+- The 2025 edition also had an Agora track with 1-page abstracts for provocations, lab showcases, work in progress and artworks
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 9th edition, with IEEE VIS 2025
+  start: 2025-11-02
+  end: 2025-11-02
+  location: Vienna, Austria
+  url: https://vis4dh.dbvis.de/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-07-07
+    time: "23:59"
+    tz: AoE
+    label: Papers (extended from 2025-06-30)
+  - kind: submission
+    date: 2025-08-22
+    time: "23:59"
+    tz: AoE
+    label: Agora track
+  - kind: notification
+    date: 2025-08-02
+    label: Papers
+  - kind: camera_ready
+    date: 2025-08-11
+    label: Papers
+sources:
+- https://vis4dh.dbvis.de/
+- https://vis4dh.dbvis.de/cfp/
+- https://vis4dh.dbvis.de/archives/
+- https://vis4dh.dbvis.de/committee/
+- https://www.ieeevis.org/year/2026/info/program/workshops
+- https://portal.core.edu.au/conf-ranks/?search=VIS4DH&by=all&source=ICORE2026
+last_verified: 2027-01-01

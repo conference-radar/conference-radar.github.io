@@ -1,0 +1,81 @@
+id: iced
+name: ICED
+full_name: International Conference on Engineering Design
+type: conference
+tier: minor
+areas: [general, ai]
+region: worldwide
+language: english
+frequency: biennial
+organizer: The Design Society
+organizer_country: [international]
+proceedings: "Cambridge University Press (Proceedings of the Design Society)"
+archival: true
+indexing: [Scopus]
+fee: From 750 EUR (2027, early bird, student members of the Design Society)
+typical:
+  deadline_months: [12]
+  conference_months: [7, 8]
+links:
+  website: https://iced.designsociety.org/
+notes:
+- Flagship biennial conference of the Design Society on engineering design research; first held in Rome in 1981
+- Topics include AI and agentic design, data-driven design, systems engineering, human behaviour and design methods
+- Double-blind peer review; all accepted papers are published open access
+- The 2025 edition had more than 400 participants from 30 countries
+- The related DESIGN conference in Croatia is held in even years
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: ICED25, 25th edition
+  start: 2025-08-11
+  end: 2025-08-14
+  location: University of Texas at Dallas, Richardson, USA
+  url: https://www.designsociety.org/2000/iced25_-_25th_international_conference_on_engineering_design
+- year: 2027
+  label: ICED27, 26th edition
+  start: 2027-08-16
+  end: 2027-08-20
+  location: Hamburg, Germany
+  url: https://iced.designsociety.org/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-12-07
+    time: "23:59"
+    tz: CET
+    label: Paper details (title, authors, abstract, topic)
+  - kind: submission
+    date: 2026-12-14
+    time: "23:59"
+    tz: CET
+    label: Full papers (extended)
+  - kind: other
+    date: 2027-01-29
+    time: "23:59"
+    tz: CET
+    label: Workshop proposals
+  - kind: notification
+    date: 2027-02-15
+  - kind: camera_ready
+    date: 2027-03-05
+    time: "23:59"
+    tz: CET
+  - kind: other
+    date: 2027-04-09
+    time: "23:59"
+    tz: CET
+    label: Author registration and end of early bird
+sources:
+- https://iced.designsociety.org/
+- https://iced.designsociety.org/15/call_for_papers
+- https://iced.designsociety.org/participate
+- https://iced.designsociety.org/about
+- https://www.designsociety.org/2000/iced25_-_25th_international_conference_on_engineering_design
+- https://www.cambridge.org/core/journals/proceedings-of-the-design-society/information/editorial-board
+- https://engineering.utdallas.edu/news/archive/fall-2025/jonsson-school-hosts-international-design-conference/
+- https://portal.core.edu.au/conf-ranks/?search=Engineering%20Design&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Full paper deadline of the 2027 edition before the extension
+- CCF 2026 list not checked directly on ccf.org.cn

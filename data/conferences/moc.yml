@@ -1,0 +1,78 @@
+id: moc
+name: MOC
+full_name: Microoptics Conference
+type: conference
+tier: minor
+areas: [communications, general]
+region: worldwide
+language: english
+frequency: annual
+organizer: Microoptics Group, Japan Society of Applied Physics (JSAP)
+organizer_country: [japan]
+proceedings: IEEE Xplore (2025 edition, with a technical digest); the 2026 edition in Brussels announced only an electronic book of abstracts
+archival: true
+fee: 695 EUR early, 870 EUR standard; students 360 and 468 EUR (2026)
+typical:
+  deadline_months: [5]
+  conference_months: [9, 10]
+links:
+  website: https://moc2027.com/
+notes:
+- Run by the Microoptics Group of JSAP; the 2025 edition was technically co-sponsored by the IEEE Photonics Society
+- Covers micro-optics and photonics from theory, materials and devices to optical communications, interconnects and sensing
+- "Often in Japan, with editions abroad: Jena 2022, Miyazaki 2023, Kaohsiung 2024, Utsunomiya 2025, Brussels 2026, Okayama 2027"
+- Authors can submit extended papers to a special issue of the Japanese Journal of Applied Physics (2025 edition; a JJAP focus collection is listed for 2027)
+- A separate call for post-deadline papers opens in summer
+editions:
+- year: 2025
+  start: 2025-10-12
+  end: 2025-10-15
+  location: Utsunomiya, Japan
+  url: https://www.comemoc.com/moc2025/
+  deadlines:
+  - kind: submission
+    date: 2025-05-30
+    label: Papers (extended from 2025-05-16)
+  - kind: submission
+    date: 2025-09-12
+    time: "12:00"
+    tz: JST
+    label: Post-deadline papers
+- year: 2026
+  start: 2026-09-27
+  end: 2026-09-30
+  location: Brussels, Belgium
+  url: https://www.moc2026.org/
+  deadlines:
+  - kind: submission
+    date: 2026-05-11
+    label: Papers, oral and poster (extended from 2026-04-27)
+  - kind: notification
+    date: 2026-06-30
+  - kind: submission
+    date: 2026-08-31
+    label: Post-deadline papers
+- year: 2027
+  start: 2027-10-03
+  end: 2027-10-06
+  location: Okayama, Japan
+  url: https://moc2027.com/
+  deadlines:
+  - kind: submission
+    date: 2027-05-14
+    label: Papers
+sources:
+- https://moc2027.com/
+- https://moc2027.com/scope/
+- https://www.moc2026.org/
+- https://www.moc2026.org/deadlines
+- https://www.moc2026.org/abstract-guidelines
+- https://www.moc2026.org/prices-activities
+- https://www.comemoc.com/moc2025/
+- https://www.comemoc.com/moc2025/paper-submission/index.html
+- https://www.comemoc.com/topics_e.html
+- https://api.crossref.org/works/10.23919/moc65514.2025.11269253
+- https://portal.core.edu.au/conf-ranks/?search=Microoptics&by=all&source=ICORE2026
+unverified:
+- Whether MOC 2026 papers appear in IEEE Xplore (the 2026 site mentions only the book of abstracts) and where MOC 2027 papers will be published
+last_verified: 2027-01-01

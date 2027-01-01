@@ -1,0 +1,52 @@
+id: jcmit
+name: JCMIT
+full_name: Joint Conference on Medical Informatics in Taiwan
+name_local: 國際醫學資訊聯合研討會
+type: conference
+tier: domestic
+areas: [general, ai, data]
+region: taiwan
+language: mixed
+frequency: annual
+organizer: Taiwan Association for Medical Informatics (TAMI, 台灣醫學資訊學會)
+organizer_country: [taiwan]
+proceedings: JCMIT electronic proceedings (sent out by the organizer after the conference)
+archival: false
+fee: 1,500 TWD per accepted paper, free for other attendees (2026)
+typical:
+  deadline_months: [10, 11]
+  conference_months: [12]
+links:
+  website: https://jcmit2026.medinfo.org.tw/
+notes:
+- National conference on medical informatics in Taiwan; the 2026 theme was AI agents in smart healthcare
+- Topics include clinical decision support, health data, electronic medical records, FHIR, medical imaging, IoT and data security and privacy
+- Full papers of 4 to 6 pages in Traditional Chinese or English, with abstracts in both languages
+- At most one paper per first author
+- Selected papers are recommended to the Taiwanese journal 醫療資訊雜誌 with a fast review
+- Oral talks are 8 minutes plus 2 minutes of questions; the program is mainly in Chinese
+- Different from JCMI, the joint conference on medical informatics in Japan
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-12-19
+  end: 2026-12-19
+  location: Tri-Service General Hospital, Taipei, Taiwan
+  url: https://jcmit2026.medinfo.org.tw/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-11-15
+    label: Full papers (extended from 2026-10-16)
+  - kind: notification
+    date: 2026-11-02
+    label: Papers sent by the first deadline
+  - kind: camera_ready
+    date: 2026-11-29
+sources:
+- https://jcmit2026.medinfo.org.tw/
+- https://easychair.org/cfp/jcmit2026
+- https://portal.core.edu.au/conf-ranks/?search=JCMIT&by=all&source=ICORE2026
+unverified:
+- The 2027 edition is not announced as of 2027-01-01
+last_verified: 2027-01-01

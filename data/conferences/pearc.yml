@@ -1,0 +1,82 @@
+id: pearc
+name: PEARC
+full_name: Practice and Experience in Advanced Research Computing
+type: conference
+tier: minor
+areas: [systems, software]
+region: north-america
+language: english
+frequency: annual
+organizer: ACM SIGHPC and ACM SIGAPP
+organizer_country: [usa]
+proceedings: ACM DL
+archival: true
+typical:
+  deadline_months: [2, 3]
+  conference_months: [7]
+links:
+  website: https://pearc.acm.org/
+notes:
+- Annual ACM conference for the research computing and data community (HPC systems, applications, research software engineering, training)
+- Held in the United States (Providence 2024, Columbus 2025, Minneapolis 2026)
+- Four paper tracks in 2026 (Applications, Systems, Workforce Development, Research Software Engineering), each with full and short papers
+- Also takes posters, visualizations, panels, BoFs, tutorials, workshops and presentation-only abstracts
+- SIGHPC offers the Ewing "Rusty" Lusk travel scholarship to graduate students attending PEARC
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-07-20
+  end: 2025-07-24
+  location: Columbus, Ohio, USA
+- year: 2026
+  start: 2026-07-26
+  end: 2026-07-30
+  location: Minneapolis, Minnesota, USA (Minneapolis Convention Center)
+  url: https://pearc.acm.org/pearc26
+  deadlines:
+  - kind: submission
+    date: 2026-02-02
+    time: "23:59"
+    tz: EST
+    label: Tutorials and workshops
+  - kind: submission
+    date: 2026-02-09
+    time: "23:59"
+    tz: EST
+    label: Full papers (all tracks)
+  - kind: notification
+    date: 2026-03-16
+    label: Full papers, tutorials and workshops
+  - kind: submission
+    date: 2026-03-23
+    time: "23:59"
+    tz: EDT
+    label: Posters, visualizations, presentation-only abstracts, panels and BoFs
+  - kind: submission
+    date: 2026-03-30
+    time: "23:59"
+    tz: EDT
+    label: Short papers (all tracks)
+  - kind: notification
+    date: 2026-04-27
+    label: Presentation-only abstracts, panels and BoFs
+  - kind: notification
+    date: 2026-05-04
+    label: Short papers, posters and visualizations
+  - kind: camera_ready
+    date: 2026-06-22
+    time: "23:59"
+    tz: EDT
+sources:
+- https://easychair.org/cfp/pearc26
+- https://api.crossref.org/works/10.1145/3785462
+- https://api.crossref.org/works/10.1145/3708035
+- https://api.crossref.org/works/10.1145/3626203.3670609
+- https://research.osu.edu/practice-and-experience-advanced-research-computing-pearc-2025
+- https://www.sighpc.org/
+- https://casc.org/policy-publications/casc-brings-strong-presence-to-pearc26-in-minneapolis/
+- https://portal.core.edu.au/conf-ranks/?search=PEARC&by=all&source=ICORE2026
+unverified:
+- The conference site (pearc.acm.org) blocks automated access, so the PEARC27 dates and place could not be checked
+- The PEARC26 call gives 26 to 30 July 2026; a CASC notice says 27 to 31 July
+last_verified: 2027-01-01

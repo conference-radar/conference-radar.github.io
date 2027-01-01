@@ -1,0 +1,55 @@
+id: iceeng
+name: ICEENG
+full_name: International Conference on Electrical Engineering
+type: conference
+tier: minor
+areas: [general, ai, security, communications]
+region: africa
+language: english
+frequency: annual
+organizer: Military Technical College, Cairo
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [4, 5]
+links:
+  website: https://iceeng.conferences.ekb.eg/
+notes:
+- Run by the Military Technical College, the engineering college of the Egyptian armed forces
+- Held in Cairo; the 2024 and 2025 editions each had one IEEE proceedings volume
+- "In 2026 it was split into three parallel conferences with separate IEEE proceedings: IICC (intelligent computing and cybersecurity), IEEC (electronics, EM waves and communications) and IPCS (power and control systems)"
+- Many papers of the 2026 IICC part are on applied deep learning
+- The 2027 edition is part of the International Congress of Engineering Conferences of the Military Technical College (ICEC-MTC), seven conferences held together
+editions:
+- year: 2025
+  label: 15th ICEENG
+  start: 2025-05-12
+  end: 2025-05-15
+  location: Cairo, Egypt
+  url: https://iceeng.conferences.ekb.eg/
+- year: 2026
+  label: ICEENG 2026 (IICC, IEEC and IPCS)
+  start: 2026-05-11
+  end: 2026-05-14
+  location: Cairo, Egypt
+  url: https://iceeng.conferences.ekb.eg/
+- year: 2027
+  label: ICEENG 2027 (IICC, IEEC and IPCS), part of ICEC-MTC 2027
+  start: 2027-04-19
+  end: 2027-04-22
+  location: Cairo, Egypt
+  url: https://www.mtc.edu.eg/mtcwebsite/ReadMore.aspx?id=168
+  status: confirmed
+sources:
+- https://www.mtc.edu.eg/mtcwebsite/ReadMore.aspx?id=168
+- https://www.mtc.edu.eg/mtcwebsite/Conference.aspx
+- https://www.proceedings.com/content/086/086502webtoc.pdf
+- https://www.proceedings.com/content/086/086503webtoc.pdf
+- https://www.proceedings.com/content/080/080748webtoc.pdf
+- https://api.crossref.org/works?query.container-title=ICEENG
+last_verified: 2027-01-01
+unverified:
+- The conference website did not load when checked; the 2025 and 2026 dates come from the front matter of the IEEE proceedings, the 2027 dates from the college website
+- Submission deadlines, fees and proceedings of the 2027 edition
+- CCF 2026 list not checked directly on ccf.org.cn

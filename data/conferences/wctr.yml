@@ -1,0 +1,53 @@
+id: wctr
+name: WCTR
+full_name: World Conference on Transport Research
+type: conference
+tier: minor
+areas: [general]
+region: worldwide
+language: english
+frequency: irregular
+organizer: World Conference on Transport Research Society (WCTRS)
+organizer_country: [international]
+proceedings: Transportation Research Procedia (Elsevier, selected papers); other selected papers go to journal special issues
+archival: true
+typical:
+  deadline_months: [10]
+  conference_months: [7]
+links:
+  website: https://wctrs-society.com/world-conference/
+notes:
+- Large world conference on all areas of transport research, held every three years (Montreal 2023, Toulouse 2026, Brisbane 2029)
+- Scope is mainly transport economics, planning and policy; the traffic management, freight and travel demand tracks also take data and machine learning papers
+- Peer review of each paper; selected papers not proposed to journal special issues can appear in Transportation Research Procedia
+- WCTR 2026 was the 17th edition, with more than 1500 participants from 65 countries and 1700 accepted contributions
+- At WCTR 2023, 949 papers were in the program and 214 were planned for the procedia
+- A young researchers' conference (WCTRS-Y) runs alongside; each participant can present only one paper
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 17th WCTR
+  start: 2026-07-06
+  end: 2026-07-10
+  location: Toulouse, France
+  url: https://www.wctr2026.fr/
+  deadlines:
+  - kind: submission
+    date: 2025-10-31
+    time: "23:59"
+    tz: CET
+    label: Full papers (extended deadline)
+  - kind: camera_ready
+    date: 2026-06-15
+    label: Paper revision (extended deadline)
+sources:
+- https://www.wctr2026.fr/
+- https://www.wctr2026.fr/scientific-program/submission-review
+- https://wctrs-society.com/world-conference/wctr-toulouse-2026/
+- https://wctrs-society.com/world-conference/wctr-montreal-2023/
+- https://wctrs-society.com/world-conference/wctr-brisbane-2029/
+- https://portal.core.edu.au/conf-ranks/?search=WCTR&by=all&source=ICORE2026
+unverified:
+- WCTR 2029 is announced for July 2029 at the University of Queensland in Brisbane, Australia, without exact dates
+- The 2026 acceptance notices were planned for the end of February 2026, without an exact day
+last_verified: 2027-01-01

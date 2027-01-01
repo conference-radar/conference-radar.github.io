@@ -1,0 +1,73 @@
+id: sigradi
+name: SIGraDi
+full_name: International Conference of the Ibero-American Society of Digital Graphics
+type: conference
+tier: minor
+areas: [general, ai]
+region: latin-america
+language: mixed
+frequency: annual
+organizer: SIGraDi (Sociedad Iberoamericana de Gráfica Digital) with a host university
+organizer_country: [international]
+proceedings: SIGraDi proceedings book (CumInCAD, Blucher Design Proceedings)
+archival: true
+indexing: [CumInCAD]
+fee: 360 to 420 USD full paper author, 200 to 260 USD short paper author or attendee, 75 to 95 USD undergraduate student (2026)
+typical:
+  deadline_months: [3, 4]
+  conference_months: [11]
+links:
+  website: https://sigradi.org/
+notes:
+- Conference on computational design, digital fabrication, generative AI, simulation and virtual reality in architecture, art and design
+- Society founded in 1997; sister society of eCAADe (Europe), ACADIA (North America), CAADRIA (Asia and Oceania) and ASCAAD (Middle East and North Africa)
+- Abstract first, then a full paper, then the camera-ready version; double-blind review
+- Papers and talks may be in English, Spanish or Portuguese; English is strongly encouraged for full papers
+- Authors of the best papers are invited to extend them for the International Journal of Architectural Computing (SAGE) or Gestão & Tecnologia de Projetos
+- Usually in Latin America; the 2024 edition was in Barcelona
+- Applied computing venue with an architecture audience, not a core computer science one
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 30th edition
+  start: 2026-11-18
+  end: 2026-11-20
+  location: University of Chile, Santiago, Chile
+  url: https://sigradi.org/sigradi2026/
+  deadlines:
+  - kind: abstract
+    date: 2026-04-17
+  - kind: notification
+    date: 2026-05-15
+    label: Abstract acceptance
+  - kind: submission
+    date: 2026-07-15
+    label: Full papers
+  - kind: notification
+    date: 2026-08-22
+    label: Full paper acceptance
+  - kind: camera_ready
+    date: 2026-10-07
+- year: 2027
+  label: 31st edition
+  start: 2027-11-17
+  end: 2027-11-19
+  location: Cusco Convention Center, Cusco, Peru
+  url: https://sigradi.org/sigradi2027/
+  deadlines:
+  - kind: abstract
+    date: 2027-03-01
+    label: Abstracts (announced as tentative)
+sources:
+- https://sigradi.org/
+- https://sigradi.org/sigradi2027/
+- https://sigradi.org/sigradi2026/
+- https://sigradi.org/sigradi2025/
+- https://sigradi.org/sigradi2024/
+- https://sigradi.org/publicaciones/
+- https://sigradi.org/acerca-de-sigradi/
+- https://portal.core.edu.au/conf-ranks/?search=SIGraDi&by=all&source=ICORE2026
+unverified:
+- "The 2027 full paper and camera-ready dates are only given as mid June and mid August 2027"
+- The 2026 deadlines were published as tentative and no later change was found on the page
+last_verified: 2027-01-01

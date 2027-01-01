@@ -1,0 +1,60 @@
+id: kgs-game
+name: Korea Game Society Conference
+full_name: Korea Game Society Spring and Autumn Conferences
+name_local: 한국게임학회 춘계·추계학술발표대회
+type: conference
+tier: domestic
+areas: [general, ai]
+region: korea
+language: korean
+frequency: multiple-per-year
+organizer: Korea Game Society (KCGS)
+organizer_country: [korea]
+proceedings: Korea Game Society conference proceedings (shared by the society after the event)
+archival: false
+fee: 60,000 KRW member, 30,000 KRW student member, 100,000 KRW non-member, 60,000 KRW student non-member (autumn 2026)
+typical:
+  deadline_months: [11]
+  conference_months: [5, 11, 12]
+links:
+  website: https://kcgs.or.kr/
+notes:
+- National conference of the Korea Game Society, held every spring and autumn
+- Sessions in 2026 covered game AI, programming, game content, education, culture and industry research
+- Papers of 1 to 6 pages, given as 10 minute talks or posters; the submitted file is the final version
+- At least one author per paper must pre-register
+- The autumn conference runs with the Global Game Challenge exhibition and a capstone design paper contest for undergraduates (up to 4 pages)
+- The society also publishes a KCI-listed journal with its own separate submission and review
+- Not the Korea Computer Graphics Society conference, which also uses the acronym KCGS
+editions:
+- year: 2026
+  label: Spring
+  start: 2026-05-29
+  end: 2026-05-30
+  location: Korea (Tech University of Korea)
+  url: https://kcgs.or.kr/board/event/article/276681
+  status: confirmed
+- year: 2026
+  label: Autumn
+  start: 2026-12-04
+  end: 2026-12-05
+  location: Korea (Chung-Ang University, Building 310)
+  url: https://kcgs.or.kr/homepage/custom/p3
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-11-13
+    label: Papers (extended)
+  - kind: notification
+    date: 2026-11-20
+sources:
+- https://kcgs.or.kr/homepage/custom/p3
+- https://kcgs.or.kr/board/event
+- https://kcgs.or.kr/board/event/article/276681
+- https://kcgs.or.kr/homepage/custom/history
+- https://kcgs.or.kr/
+last_verified: 2027-01-01
+unverified:
+- The paper deadline of the spring 2026 conference
+- How the proceedings are distributed (the text of the notice of 2026-12-07 is not publicly visible)
+- The 2027 conferences are not announced yet

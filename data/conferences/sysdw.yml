@@ -1,0 +1,66 @@
+id: sysdw
+name: SysDW
+full_name: SOSP Doctoral Workshop
+type: workshop
+tier: minor
+areas: [systems]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Workshop chairs (Shanghai Jiao Tong University and RWTH Aachen University in 2026), co-located with ACM SOSP
+organizer_country: [international]
+proceedings: None (non-archival)
+archival: false
+typical:
+  deadline_months: [7, 9]
+  conference_months: [9, 11]
+links:
+  website: https://sysdw26.github.io/
+notes:
+- Doctoral workshop of ACM SOSP where PhD students present their work and get feedback and mentoring
+- Two kinds of submission, a 2-page work-in-progress abstract for early PhD students and a 3-page research statement for senior students close to the job market
+- No published proceedings; simultaneous submissions are allowed
+- Every submission gets written feedback from the program committee
+- Half-day program in 2026 with keynotes, research statements (10 minutes) and work-in-progress talks (8 minutes)
+- Held with SOSP in 2023, 2024 (Austin) and 2026 (Prague); it was not among the SOSP 2025 workshops
+- Earlier editions wrote the name as SySDW
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  start: 2024-11-03
+  end: 2024-11-03
+  location: Austin, Texas, USA (co-located with SOSP 2024)
+  url: https://sysdw24.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2024-09-15
+    time: "23:59"
+    tz: AoE
+    label: Abstracts and research statements (extended from 2024-09-10)
+  - kind: notification
+    date: 2024-10-10
+- year: 2026
+  start: 2026-09-29
+  end: 2026-09-29
+  location: Prague, Czechia (co-located with SOSP 2026)
+  url: https://sysdw26.github.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-07-31
+    time: "23:59"
+    tz: AoE
+    label: Abstracts and research statements (extended from 2026-06-10)
+  - kind: notification
+    date: 2026-08-20
+sources:
+- https://sysdw26.github.io/
+- https://sysdw24.github.io/
+- https://sysdw23.github.io/
+- https://sigops.org/s/conferences/sosp/2026/workshops.html
+- https://sigops.org/s/conferences/sosp/2025/workshops.html
+- https://sigops.org/s/conferences/sosp/2024/workshops.html
+- https://sigops.org/s/conferences/sosp/2024/
+- https://portal.core.edu.au/conf-ranks/?search=SysDW&by=all&source=ICORE2026
+last_verified: 2027-01-01

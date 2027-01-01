@@ -1,0 +1,78 @@
+id: seet
+name: SEET
+full_name: International Conference on Software Engineering of Emerging Technologies
+type: conference
+tier: minor
+areas: [software, ai]
+region: north-america
+language: english
+frequency: annual
+organizer: SEET steering committee (Penn State Behrend, University of Oulu, California State University Long Beach, Shifa Tameer-e-Millat University)
+organizer_country: [usa, europe, other]
+proceedings: Springer (CCIS for 2025)
+archival: true
+fee: 750 USD (2027, author)
+typical:
+  deadline_months: [4, 5]
+  conference_months: [8]
+links:
+  website: https://seet27.sw-conf.com/
+notes:
+- Young conference on software engineering for AI, quantum, IoT, cloud, blockchain and other emerging technologies
+- First edition in Long Beach (August 11-12, 2025), second in Erie, Pennsylvania (2026), third at Penn State Great Valley (2027)
+- Regular papers at least 12 pages, idea and vision papers and short papers at least 6 pages; also a student research competition and a PhD track
+- The 2025 papers appeared in Springer Communications in Computer and Information Science (CCIS); the 2026 and 2027 calls name Springer Nature without a series
+- At least one author must attend; online presentation is possible in cases such as visa delays (2027)
+- Different from the ICSE education track, which is also called SEET
+- Not listed in CORE ICORE2026
+editions:
+- year: 2026
+  label: 2nd edition
+  start: 2026-08-10
+  end: 2026-08-11
+  location: Erie, Pennsylvania, USA
+  url: https://seet26.sw-conf.com/
+  deadlines:
+  - kind: submission
+    date: 2026-05-25
+    label: All tracks except PhD research (extended from 2026-05-18)
+  - kind: submission
+    date: 2026-06-13
+    label: PhD research track
+  - kind: notification
+    date: 2026-06-19
+    label: All tracks except PhD research
+  - kind: notification
+    date: 2026-06-29
+    label: PhD research track
+  - kind: camera_ready
+    date: 2026-06-30
+    label: All tracks except PhD research
+  - kind: camera_ready
+    date: 2026-07-06
+    label: PhD research track
+- year: 2027
+  label: 3rd edition
+  start: 2027-08-09
+  end: 2027-08-10
+  location: Malvern, Pennsylvania, USA
+  url: https://seet27.sw-conf.com/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-04-30
+    label: All tracks
+  - kind: notification
+    date: 2027-06-07
+  - kind: camera_ready
+    date: 2027-06-30
+sources:
+- https://seet27.sw-conf.com/
+- https://seet27.sw-conf.com/registration
+- https://seet26.sw-conf.com/
+- https://seet25.sw-conf.com/
+- https://api.crossref.org/works/10.1007/978-3-032-08977-9_15
+- https://portal.core.edu.au/conf-ranks/?search=SEET&by=all&source=ICORE2026
+unverified:
+- Springer series of the 2026 and 2027 proceedings
+last_verified: 2027-01-01

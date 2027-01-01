@@ -1,0 +1,60 @@
+id: lmrl
+name: LMRL (ICLR)
+full_name: Learning Meaningful Representations of Life Workshop
+type: workshop
+tier: minor
+areas: [ai, data]
+region: worldwide
+language: english
+frequency: annual
+organizer: LMRL workshop organizers, co-located with ICLR
+organizer_country: [international]
+proceedings: None (accepted papers posted on OpenReview)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [2]
+  conference_months: [4]
+links:
+  website: https://iclr.cc/virtual/2026/workshop/10000790
+notes:
+- Representation learning for biological data such as DNA, RNA, proteins, cell images and single-cell data
+- The 2026 edition focused on virtual cells, causality, generative models and interpretable representations
+- One-day program with keynotes, orals, spotlights and two poster sessions
+- Held with ICLR in 2025 (Singapore) and 2026 (Rio de Janeiro)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-04-28
+  end: 2025-04-28
+  location: Singapore (with ICLR 2025)
+  url: https://iclr.cc/virtual/2025/workshop/23999
+  deadlines:
+  - kind: submission
+    date: 2025-02-12
+    time: "23:59"
+    tz: AoE
+- year: 2026
+  start: 2026-04-27
+  end: 2026-04-27
+  location: Rio de Janeiro, Brazil (with ICLR 2026)
+  url: https://iclr.cc/virtual/2026/workshop/10000790
+  deadlines:
+  - kind: submission
+    date: 2026-02-08
+    time: "23:59"
+    tz: AoE
+sources:
+- https://iclr.cc/virtual/2026/workshop/10000790
+- https://iclr.cc/virtual/2025/workshop/23999
+- https://openreview.net/group?id=ICLR.cc/2026/Workshop/LMRL
+- https://openreview.net/group?id=ICLR.cc/2025/Workshop/LMRL
+- https://iclr.cc/Conferences/2026/WorkshopGuide
+- https://iclr.cc/virtual/2027/events/workshop
+- https://portal.core.edu.au/conf-ranks/?search=LMRL&by=all&source=ICORE2026
+unverified:
+- The workshop's own site (www.lmrl.org) was expired on 2027-01-01, so the call for papers, the paper formats and the archival status were not checked
+- The submission deadlines are from the OpenReview venue pages (2025-02-13 and 2026-02-09, 11:59 UTC)
+- No 2027 edition announced as of 2027-01-01 (the ICLR 2027 workshop list is still empty)
+last_verified: 2027-01-01

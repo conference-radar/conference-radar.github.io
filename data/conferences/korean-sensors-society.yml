@@ -1,0 +1,76 @@
+id: korean-sensors-society
+name: KSS Conference (Sensors)
+full_name: Korean Sensors Society Spring and Fall Conferences
+name_local: 한국센서학회 춘계·추계학술대회
+type: conference
+tier: domestic
+areas: [general, systems]
+region: korea
+language: korean
+frequency: multiple-per-year
+organizer: Korean Sensors Society (KSS, 한국센서학회)
+organizer_country: [korea]
+proceedings: None (participants and society members only; abstract book of 1-page abstracts)
+archival: false
+fee: 260,000 KRW member, 310,000 KRW non-member, 200,000 KRW student member (fall 2026, pre-registration)
+typical:
+  deadline_months: [2, 8]
+  conference_months: [3, 9]
+links:
+  website: https://sensors.or.kr/
+notes:
+- Domestic conferences on sensor technology, in 2026 in March in Seoul and in September in Yeosu; talks and posters of the spring meeting were on March 18 and 19, after a committee meeting on March 17
+- Topics include biosensors, wearables, MEMS and image sensors, tactile and robot sensors, gas sensors, sensor circuits and signal processing, quantum sensors, and AI sensor platforms
+- 1-page abstracts in English; poster, Young Scientist Forum (PhD students near the end of their studies and postdocs) and contributed oral tracks
+- All abstracts are reviewed; winners of the top paper award must publish in the Journal of Sensor Science and Technology
+- The first author must register for the abstract to appear in the abstract book
+- Not the International Symposium on Knowledge and Systems Sciences (KSS)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: Spring 2026
+  start: 2026-03-17
+  end: 2026-03-19
+  location: Seoul, Korea (Korea Science and Technology Center)
+  url: https://sensors.or.kr/conference/sensor26s
+  deadlines:
+  - kind: submission
+    date: 2026-02-19
+    label: 1-page abstracts (final deadline)
+  - kind: other
+    date: 2026-03-11
+    time: "23:59"
+    tz: KST
+    label: Pre-registration
+- year: 2026
+  label: Fall 2026
+  start: 2026-09-16
+  end: 2026-09-18
+  location: Yeosu, Korea (The Ocean Resort)
+  url: https://sensors.or.kr/conference/sensor26f
+  deadlines:
+  - kind: submission
+    date: 2026-08-07
+    time: "23:59"
+    tz: KST
+    label: 1-page abstracts (final deadline)
+  - kind: camera_ready
+    date: 2026-08-27
+    label: Corrections and minor revisions of abstracts
+  - kind: other
+    date: 2026-09-07
+    time: "23:59"
+    tz: KST
+    label: Pre-registration
+sources:
+- https://sensors.or.kr/conference/sensor26s/static/534
+- https://sensors.or.kr/conference/sensor26s/notice/article/999
+- https://sensors.or.kr/conference/sensor26f/static/641
+- https://sensors.or.kr/conference/sensor26f/static/643
+- https://sensors.or.kr/conference/sensor26f/notice/article/1158
+- https://sensors.or.kr/board/guide/article/285896
+- https://portal.core.edu.au/conf-ranks/?search=Korean+Sensors&by=all&source=ICORE2026
+unverified:
+- Spring 2027 dates (a survey for special sessions was posted on 2026-10-15, without dates)
+- Original 2026 deadlines (only the final ones are shown)
+last_verified: 2027-01-01

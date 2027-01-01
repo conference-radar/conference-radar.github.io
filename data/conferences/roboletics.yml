@@ -1,0 +1,57 @@
+id: roboletics
+name: RoboLetics
+full_name: Workshop on Athletic Robots and Dynamic Motor Skills (RoboLetics)
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Georgia Institute of Technology with the Robotics and AI Institute (2026); co-located with CoRL (2023, 2026) and ICRA (2025)
+organizer_country: [usa]
+proceedings: None (accepted papers listed on the workshop website)
+archival: false
+typical:
+  deadline_months: [4, 10]
+  conference_months: [5, 11]
+links:
+  website: https://roboletics.github.io/corl2026/
+notes:
+- Workshop on agile robots and sports robotics (table tennis, tennis, soccer, parkour), robot learning and physical human-robot interaction
+- Held at CoRL 2023 (Atlanta), ICRA 2025 (Atlanta) and CoRL 2026 (Austin); no edition in 2024
+- The 2026 edition focused on benchmarks for mixed human-robot sports
+- Papers of up to 4 pages excluding references, plus a separate demo track with videos (2026)
+- Submission through OpenReview; cash prizes for best papers and demos in 2026
+- Previously published work could also be submitted in 2023 and 2025
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: RoboLetics 2.0
+  start: 2025-05-23
+  end: 2025-05-23
+  location: Atlanta, GA, USA (with ICRA 2025)
+  url: https://sites.google.com/view/roboletics2/home
+  deadlines:
+  - kind: submission
+    date: 2025-04-20
+    tz: AoE
+    label: Papers and video demos
+- year: 2026
+  label: RoboLetics 3.0
+  start: 2026-11-12
+  end: 2026-11-12
+  location: Austin, TX, USA (with CoRL 2026)
+  url: https://roboletics.github.io/corl2026/
+  deadlines:
+  - kind: submission
+    date: 2026-10-23
+    time: "23:59"
+    tz: AoE
+    label: Papers and demos (extended from 2026-10-16)
+sources:
+- https://roboletics.github.io/corl2026/
+- https://sites.google.com/view/roboletics2/home
+- https://sites.google.com/view/roboletics/home
+unverified:
+- No edition after CoRL 2026 found as of 2027-01-01
+last_verified: 2027-01-01

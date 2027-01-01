@@ -1,0 +1,56 @@
+id: iwct-gtti
+name: IWCT (GTTI)
+full_name: Italian Workshop on Communication Technologies
+type: workshop
+tier: minor
+areas: [communications]
+region: europe
+language: english
+frequency: annual
+organizer: GTTI (Italian telecommunications and information technology group) with a local host university
+organizer_country: [europe]
+proceedings: None (presentations only)
+archival: false
+fee: 100 EUR (2027, senior members), 30 EUR for students and authors
+typical:
+  deadline_months: [12]
+  conference_months: [2]
+links:
+  website: https://www.gtti.it/iwct-2027/
+notes:
+- National workshop on physical and data link layer techniques for wireless, optical and hybrid networks
+- Started in 2026 in Rome (Sapienza University); the 2027 edition is at Politecnico di Milano
+- Contributions are 2-page extended abstracts in IEEE format, in English, sent by email
+- Aimed at PhD students and early-career researchers; the most promising contribution gets a Young Researcher Award
+- No on-site registration
+- Not the same as the IWCT on Combinatorial Testing held with ICST
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition
+  start: 2026-02-09
+  end: 2026-02-10
+  location: Rome, Italy
+  url: https://www.gtti.it/iwct-2026/
+- year: 2027
+  label: 2nd edition
+  start: 2027-02-08
+  end: 2027-02-09
+  location: Politecnico di Milano, Milan, Italy
+  url: https://www.gtti.it/iwct-2027/
+  deadlines:
+  - kind: submission
+    date: 2026-12-31
+    label: Extended abstracts (extended from 2026-12-15)
+  - kind: notification
+    date: 2027-01-08
+sources:
+- https://www.gtti.it/iwct-2027/
+- https://www.gtti.it/wp-content/uploads/2026/10/IWCT-CfP.pdf
+- https://www.gtti.it/iwct-2026/
+- https://www.gtti.it/eventi/
+- https://portal.core.edu.au/conf-ranks/?search=IWCT&by=all&source=ICORE2026
+unverified:
+- The call does not mention proceedings; it says only that selected abstracts are presented in sessions
+- Submission deadline of the 2026 edition
+last_verified: 2027-01-01

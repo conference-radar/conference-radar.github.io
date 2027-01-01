@@ -1,0 +1,66 @@
+id: icpse
+name: ICPSE
+full_name: International Conference on Power Science and Engineering
+type: conference
+tier: minor
+areas: [general, communications]
+region: worldwide
+language: english
+frequency: irregular
+organizer: ICPSE committee (chairs from Xinjiang University and State Grid Xinjiang in 2027)
+organizer_country: [china]
+proceedings: IEEE Xplore (AIP Conference Proceedings for 2024)
+archival: true
+indexing: [EI, Scopus]
+fee: 530 USD early, 560 USD regular; students 470 USD early, 500 USD regular (2027)
+typical:
+  deadline_months: [1]
+  conference_months: [6, 9, 11]
+links:
+  website: https://www.icpse.org/
+notes:
+- Covers power generation, smart grids, energy storage, power electronics and power system operation
+- Moves between countries and seasons; Ankara in September 2024, Sapporo in November 2025, Urumqi in June 2027
+- Proceedings of 2019 to 2023 and 2025 are with IEEE; the 2024 papers went to AIP Conference Proceedings volume 3368
+- Full papers of at least 4 pages; the fee covers 5 pages, and accepted abstracts are presented but not published
+- Submissions go through the iconf.org system, and the site gives only a secretariat address, no sponsoring society
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 14th edition
+  start: 2025-11-28
+  end: 2025-11-30
+  location: Sapporo, Japan
+  url: https://www.icpse.org/2025.html
+- year: 2027
+  label: 15th edition
+  start: 2027-06-25
+  end: 2027-06-27
+  location: Xinjiang University, Urumqi, China
+  url: https://www.icpse.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-20
+    label: Abstracts and full papers
+  - kind: notification
+    date: 2027-02-20
+  - kind: camera_ready
+    date: 2027-03-10
+  - kind: other
+    date: 2027-03-25
+    label: Early registration (before this date)
+sources:
+- https://www.icpse.org/
+- https://www.icpse.org/cfp.html
+- https://www.icpse.org/sub.html
+- https://www.icpse.org/reg.html
+- https://www.icpse.org/venue.html
+- https://www.icpse.org/committees.html
+- https://www.icpse.org/2025.html
+- https://www.icpse.org/2024.html
+- https://portal.core.edu.au/conf-ranks/?search=ICPSE&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Deadline time zone not stated
+- The 2027 proceedings are to be submitted to IEEE Xplore; inclusion is decided by IEEE

@@ -1,0 +1,64 @@
+id: ieea
+name: IEEA
+full_name: International Conference on Informatics, Environment, Energy and Applications
+type: conference
+tier: minor
+areas: [general]
+region: worldwide
+language: english
+frequency: annual
+organizer: Science and Engineering Institute (SCIEI)
+organizer_country: [usa]
+proceedings: ACM ICPS (ACM DL); Springer LNEE in 2025
+archival: true
+indexing: [Scopus, EI]
+fee: 650 USD regular, 600 USD student (2027, full paper)
+typical:
+  deadline_months: [1]
+  conference_months: [2]
+links:
+  website: https://ieea.org/
+notes:
+- Interdisciplinary conference on informatics (computing, networks, AI, security), environmental informatics and energy informatics
+- Run by SCIEI, which describes itself as a non-profit academic association and organizes many other conferences
+- Held every year since 2012, in February since 2023 (the virtual 2021 and 2022 editions were in March); recently Singapore 2023, Tokyo 2024, Dubai 2025 and Osaka 2026
+- "Recent proceedings: ACM for 2022 to 2024 and 2026, Springer LNEE volume 1454 for 2025"
+- Abstract-only submissions are accepted for presentation but not published
+- The regular fee covers 10 pages in Word or 6 pages in LaTeX format; extra pages cost 50 USD each
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2026
+  label: 15th IEEA
+  start: 2026-02-06
+  end: 2026-02-08
+  location: Osaka, Japan
+  url: https://ieea.org/news.html
+- year: 2027
+  label: 16th IEEA
+  start: 2027-02-24
+  end: 2027-02-26
+  location: Tokyo, Japan
+  url: https://ieea.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-15
+    label: Final submission deadline
+  - kind: notification
+    date: 2027-01-20
+  - kind: other
+    date: 2027-01-25
+    label: Registration
+sources:
+- https://ieea.org/
+- https://ieea.org/cfp.html
+- https://ieea.org/news.html
+- https://ieea.org/publication.html
+- https://ieea.org/registration.html
+- https://ieea.org/submission.html
+- https://sciei.org/
+- https://portal.core.edu.au/conf-ranks/?search=IEEA&by=all&source=ICORE2026
+unverified:
+- The 2026 deadlines were not found
+- Peer review process is not described on the submission page
+last_verified: 2027-01-01

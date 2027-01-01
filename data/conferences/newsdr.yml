@@ -1,0 +1,56 @@
+id: newsdr
+name: NEWSDR
+full_name: New England Workshop on Software-Defined Radio
+type: workshop
+tier: minor
+areas: [communications, networking, systems]
+region: north-america
+language: english
+frequency: annual
+organizer: Boston SDR User Group (SDR-Boston)
+organizer_country: [usa]
+proceedings: None
+archival: false
+fee: Free, advance registration required (2026)
+typical:
+  deadline_months: [5]
+  conference_months: [5, 6]
+links:
+  website: https://newsdr.org/workshops/
+notes:
+- Annual software-defined radio workshop, organized by the Boston SDR User Group since 2011; about 100 attendees from academia, industry and government
+- Evening of sponsor tutorials followed by a one-day main event with invited talks, short talks, sponsor talks and a poster session
+- Open submissions are abstracts for a 2 to 3 minute spotlight talk plus a poster; there is no full paper track
+- The 2025 and 2026 editions were at Worcester Polytechnic Institute (WPI)
+editions:
+- year: 2025
+  start: 2025-05-29
+  end: 2025-05-30
+  location: Worcester Polytechnic Institute, Worcester, MA, USA
+  url: https://newsdr.org/workshops/newsdr-2025/
+  deadlines:
+  - kind: submission
+    date: 2025-05-21
+    label: Spotlight talk and poster abstracts
+  - kind: notification
+    date: 2025-05-23
+- year: 2026
+  start: 2026-06-04
+  end: 2026-06-05
+  location: Worcester Polytechnic Institute, Worcester, MA, USA
+  url: https://newsdr.org/workshops/newsdr-2026/
+  deadlines:
+  - kind: submission
+    date: 2026-05-29
+    label: Spotlight talk and poster abstracts, due at noon (extended from 2026-05-25)
+  - kind: notification
+    date: 2026-05-29
+sources:
+- https://newsdr.org/workshops/
+- https://newsdr.org/workshops/newsdr-2026/
+- https://newsdr.org/workshops/newsdr-2025/
+last_verified: 2027-01-01
+unverified:
+- The site does not say explicitly that there are no proceedings; treated as non-archival because only abstracts are submitted
+- Time zone of the 2026 abstract deadline (noon) not stated
+- No 2027 edition announced yet

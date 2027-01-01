@@ -1,0 +1,47 @@
+id: jcos
+name: JCoS
+full_name: Jayewardenepura Computing Symposium
+type: conference
+tier: minor
+areas: [general, ai, software, data]
+region: south-asia
+language: english
+frequency: annual
+organizer: Faculty of Computing, University of Sri Jayewardenepura
+organizer_country: [other]
+proceedings: USJ Library Repository (abstracts only)
+archival: false
+typical:
+  deadline_months: [2]
+  conference_months: [5]
+links:
+  website: https://jcos.sjp.ac.lk/
+notes:
+- University symposium in Sri Lanka, started in 2026 and described by the organizers as annual
+- Aims to strengthen research at the university and encourages student papers
+- Tracks are computer science (including AI and cybersecurity), software engineering, information systems and computing
+- Papers of 4 to 6 pages in the Springer LNCS format, double-blind review
+- Only the abstracts of accepted papers are published, although full papers are submitted; the LNCS format does not mean publication by Springer
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition
+  start: 2026-05-20
+  end: 2026-05-20
+  location: University of Sri Jayewardenepura, Sri Lanka
+  url: https://jcos.sjp.ac.lk/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-02-05
+    label: Papers (extended deadline)
+  - kind: notification
+    date: 2026-04-10
+  - kind: camera_ready
+    date: 2026-04-20
+sources:
+- https://jcos.sjp.ac.lk/
+- https://portal.core.edu.au/conf-ranks/?search=JCoS&by=all&source=ICORE2026
+unverified:
+- The second edition is not announced as of 2027-01-01
+last_verified: 2027-01-01

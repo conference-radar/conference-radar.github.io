@@ -1,0 +1,40 @@
+id: iceast
+name: ICEAST
+full_name: International Conference on Engineering, Applied Sciences, and Technology
+type: conference
+tier: minor
+areas: [general]
+region: southeast-asia
+language: english
+frequency: annual
+organizer: King Mongkut's Institute of Technology Ladkrabang (KMITL)
+organizer_country: [thailand]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [5, 6]
+links:
+  website: https://iceast.kmitl.ac.th/2025/
+notes:
+- Broad engineering conference; the 2025 papers cover power electronics, energy systems, machine learning and industrial engineering
+- "Recent editions: Vientiane, Laos (2023), Luang Prabang, Laos (2024) and Phuket, Thailand (2025)"
+- Proceedings published by IEEE for 2023, 2024 and 2025
+- Not the same as STEMa-ICEAST, a materials conference with a similar name
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 11th ICEAST
+  start: 2025-05-06
+  end: 2025-05-09
+  location: Phuket, Thailand
+  url: https://iceast.kmitl.ac.th/2025/
+sources:
+- https://www.proceedings.com/content/081/081869webtoc.pdf
+- https://api.crossref.org/works?query.container-title=ICEAST
+- https://portal.core.edu.au/conf-ranks/?search=ICEAST&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The conference website did not load when checked; the 2025 dates come from the front matter of the IEEE proceedings
+- Organizer inferred from the website domain (kmitl.ac.th)
+- Submission deadlines and fees; whether a 2026 edition took place
+- CCF 2026 list not checked directly on ccf.org.cn

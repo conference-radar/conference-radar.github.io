@@ -1,0 +1,60 @@
+id: systol
+name: SysTol
+full_name: International Conference on Control and Fault-Tolerant Systems
+type: conference
+tier: minor
+areas: [systems, general]
+region: europe
+language: english
+frequency: irregular
+organizer: SysTol Association; KIOS Research and Innovation Center of Excellence, University of Cyprus (2025)
+organizer_country: [europe]
+proceedings: IEEE Xplore
+archival: true
+fee: 580 EUR regular, 380 EUR student (2025, early)
+typical:
+  deadline_months: [5]
+  conference_months: [9, 10]
+links:
+  website: https://www.systol.org/
+notes:
+- Fault diagnosis, fault-tolerant control, process monitoring and maintenance
+- Run under the SysTol Association, a non-profit that describes it as a triennial conference alternating with the IFAC Safeprocess symposium
+- Editions so far are 2010, 2013, 2016, 2019, 2021 and 2025 (6th)
+- The IEEE Control Systems Society is among the 2025 sponsors
+- Full papers of 6 pages (up to 2 extra pages at 100 EUR each), submitted through PaperCept
+- Short papers of 1 to 2 pages are presented but not included in the proceedings
+- A student registration does not include a paper upload
+- Past hosts are Nice (2010, 2013), Barcelona (2016), Casablanca (2019), Saint-Raphael (2021) and Ayia Napa (2025)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-10-06
+  end: 2025-10-08
+  location: Ayia Napa, Cyprus
+  url: https://www.kios.ucy.ac.cy/systol25/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-05-30
+    label: Contributed and invited papers, invited session proposals (extended from 2025-04-11)
+  - kind: submission
+    date: 2025-06-30
+    label: Short papers (not in the proceedings)
+  - kind: notification
+    date: 2025-07-08
+  - kind: camera_ready
+    date: 2025-08-08
+sources:
+- https://www.kios.ucy.ac.cy/systol25/
+- https://www.kios.ucy.ac.cy/systol25/important-dates/
+- https://www.kios.ucy.ac.cy/systol25/call-for-papers/
+- https://www.kios.ucy.ac.cy/systol25/registration/
+- https://www.kios.ucy.ac.cy/systol25/sponsors/
+- https://www.systol.org/
+- https://api.crossref.org/works/10.1109/systol66549.2025
+- https://api.crossref.org/works/10.1109/systol46326.2019
+- https://portal.core.edu.au/conf-ranks/?search=SysTol&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- No date for the next edition was found

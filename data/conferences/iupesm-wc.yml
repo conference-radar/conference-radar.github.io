@@ -1,0 +1,59 @@
+id: iupesm-wc
+name: IUPESM WC
+full_name: IUPESM World Congress on Medical Physics and Biomedical Engineering
+type: conference
+tier: minor
+areas: [general]
+region: worldwide
+language: english
+frequency: irregular
+organizer: IUPESM (IFMBE and IOMP) with the biomedical engineering and medical physics societies of the host country
+organizer_country: [international]
+proceedings: Springer IFMBE Proceedings
+archival: true
+typical:
+  deadline_months: [3]
+  conference_months: [6, 9]
+links:
+  website: https://wc2028.org/
+notes:
+- Joint world congress of IFMBE (biomedical engineering) and IOMP (medical physics), held every three years
+- Topics include medical imaging, radiotherapy, biosignal processing, medical devices and AI in healthcare
+- Submission is by abstract; authors of accepted abstracts may then submit a full paper (2025)
+- The 2025 proceedings are two volumes of IFMBE Proceedings (139 and 140) with 65 papers each
+- Held in Toronto 2015, Prague 2018, Singapore 2022 and Adelaide 2025; Monterrey in 2028
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-09-29
+  end: 2025-10-04
+  location: Adelaide, Australia
+  url: https://iupesm.org/wc2025/
+  deadlines:
+  - kind: submission
+    date: 2025-03-17
+    time: "23:59"
+    tz: UTC+10:30
+    label: Abstracts
+  - kind: submission
+    date: 2025-08-07
+    time: "23:59"
+    tz: UTC+9:30
+    label: Late-breaking abstracts
+- year: 2028
+  start: 2028-06-04
+  end: 2028-06-09
+  location: Cintermex, Monterrey, Mexico
+  url: https://wc2028.org/
+sources:
+- https://wc2028.org/
+- https://iupesm.org/wc2025/
+- https://iupesm.org/wc2025/wp-json/wp/v2/pages/1054.json
+- https://www.iomp.org/world_congress/
+- https://link.springer.com/book/10.1007/978-3-032-20287-1
+- https://link.springer.com/book/10.1007/978-3-032-20291-8
+- https://portal.core.edu.au/conf-ranks/?search=IUPESM&by=all&source=ICORE2026
+unverified:
+- Deadlines and proceedings of the 2028 congress are not announced yet
+- Full paper deadline of the 2025 congress
+last_verified: 2027-01-01

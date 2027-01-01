@@ -1,0 +1,65 @@
+id: nexta
+name: NEXTA
+full_name: IEEE Workshop on Next Level of Test Automation
+type: workshop
+tier: minor
+areas: [software]
+region: worldwide
+language: english
+frequency: annual
+paused: Not among the workshops listed for IEEE ICST 2026 or ICST 2027 (checked 2027-01-01)
+organizer: NEXTA workshop chairs, co-located with IEEE ICST
+organizer_country: [canada, europe]
+proceedings: IEEE Xplore (ICST workshop proceedings)
+archival: true
+typical:
+  deadline_months: [1, 2]
+  conference_months: [3, 4, 5]
+links:
+  website: https://conf.researchr.org/series/nexta
+notes:
+- Workshop on test automation beyond test execution, such as test generation, result analysis, test suite maintenance and test infrastructure
+- Co-located with IEEE ICST; the 8th edition was in Naples in 2025
+- Aimed at both researchers and industry practitioners
+- Technical papers up to 8 pages; position, experience and tool papers up to 4 pages (two-column IEEE format)
+- 2025 general chair was Jeremy Bradbury (Ontario Tech University), with co-chairs from Ericsson, Malardalen University and Queen's University Belfast
+editions:
+- year: 2024
+  start: 2024-05-27
+  end: 2024-05-27
+  location: Toronto, Canada (IEEE ICST 2024)
+  url: https://conf.researchr.org/home/icst-2024/nexta-2024
+  deadlines:
+  - kind: submission
+    date: 2024-02-01
+    tz: AoE
+  - kind: notification
+    date: 2024-02-26
+    tz: AoE
+  - kind: camera_ready
+    date: 2024-03-08
+    tz: AoE
+- year: 2025
+  start: 2025-03-31
+  end: 2025-03-31
+  location: Naples, Italy (IEEE ICST 2025)
+  url: https://conf.researchr.org/home/icst-2025/nexta-2025
+  deadlines:
+  - kind: submission
+    date: 2025-01-17
+    tz: AoE
+    label: All categories
+  - kind: notification
+    date: 2025-02-04
+    tz: AoE
+  - kind: camera_ready
+    date: 2025-03-08
+    tz: AoE
+sources:
+- https://conf.researchr.org/home/icst-2025/nexta-2025
+- https://conf.researchr.org/program/icst-2025/program-icst-2025/
+- https://conf.researchr.org/home/icst-2024/nexta-2024
+- https://conf.researchr.org/series/nexta
+- https://conf.researchr.org/track/icst-2026/icst-2026-workshops
+- https://conf.researchr.org/track/icst-2027/icst-2027-workshops
+last_verified: 2027-01-01

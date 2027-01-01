@@ -1,0 +1,77 @@
+id: icosahom
+name: ICOSAHOM
+full_name: International Conference on Spectral and High Order Methods
+type: conference
+tier: minor
+areas: [general, systems]
+region: worldwide
+language: english
+frequency: biennial
+organizer: ICOSAHOM International Scientific Committee with a local host (Politecnico di Milano in 2027)
+organizer_country: [international]
+proceedings: Springer LNCSE (Lecture Notes in Computational Science and Engineering), post-proceedings
+archival: true
+fee: 600 EUR early, 800 EUR regular; students 325 EUR early, 400 EUR regular (2027)
+typical:
+  deadline_months: [1, 2]
+  conference_months: [7]
+links:
+  website: https://icosahom2027.org/
+notes:
+- Main series on spectral and high-order numerical methods for differential equations; first held in 1989
+- Usually every two years, in a different country each time; London 2018, Vienna 2020, Seoul 2023, Montreal 2025, Milan 2027
+- Talks are selected from abstracts; participants may then submit a peer-reviewed paper of about 15 pages after the conference
+- More than 500 talks and 45 minisymposia in 2025
+- ICOSAHOM 2027 is a satellite meeting of ICIAM 2027 in The Hague
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 15th edition
+  start: 2025-07-13
+  end: 2025-07-18
+  location: McGill University, Montreal, Canada
+  url: https://icosahom2025.org/
+  deadlines:
+  - kind: other
+    date: 2024-11-15
+    label: Minisymposium proposals (extended from 2024-10-15)
+  - kind: submission
+    date: 2025-02-14
+    label: Talk abstracts (extended from 2025-01-31)
+  - kind: notification
+    date: 2025-02-15
+  - kind: other
+    date: 2026-04-30
+    label: Proceedings papers, after the conference
+- year: 2027
+  label: 16th edition
+  start: 2027-07-05
+  end: 2027-07-09
+  location: Politecnico di Milano, Milan, Italy
+  url: https://icosahom2027.org/
+  status: confirmed
+  deadlines:
+  - kind: other
+    date: 2026-09-14
+    label: Minisymposium proposals (extended from 2026-07-31)
+  - kind: submission
+    date: 2027-01-07
+    label: Abstracts of contributed and minisymposium talks (extended from 2026-12-31)
+  - kind: notification
+    date: 2027-01-31
+  - kind: other
+    date: 2027-03-31
+    label: Early registration
+sources:
+- https://icosahom2027.org/
+- https://icosahom2027.org/submissions
+- https://icosahom2027.org/registration
+- https://icosahom2025.org/
+- https://icosahom2025.org/dates.html
+- https://icosahom2025.org/proceedings.html
+- https://icosahom2025.org/history.html
+- https://portal.core.edu.au/conf-ranks/?search=ICOSAHOM&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2027 site does not describe the proceedings yet; the Springer series is the one used for 2025
+- Deadline time zone not stated

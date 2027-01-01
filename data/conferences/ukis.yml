@@ -1,0 +1,57 @@
+id: ukis
+name: UKIS
+full_name: UK and Ireland Speech Workshop
+type: workshop
+tier: minor
+areas: [nlp, ai]
+region: europe
+language: english
+frequency: annual
+organizer: UK and Ireland Speech (UKIS) committee with a host university
+organizer_country: [europe]
+proceedings: None (abstract book on the website)
+archival: false
+fee: GBP 85 workshop, GBP 35 tutorial (2026)
+typical:
+  deadline_months: [5]
+  conference_months: [6, 7]
+links:
+  website: https://uk-and-ireland-speech.github.io/
+notes:
+- Annual meeting of the UK and Irish speech science and technology community, known as UK Speech until 2023
+- Held since 2012, usually over two days in June or July (York 2025, London 2026, Glasgow 2027); no meeting in 2020 and 2021
+- One-page abstracts; work recently presented, accepted or in preparation elsewhere (ICASSP, Interspeech) is welcome
+- Aimed at early career researchers who want feedback and contacts
+- The 2026 edition added a one-day tutorial on speech technology for healthcare
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-06-22
+  end: 2026-06-23
+  location: King's College London, London, UK
+  url: https://sites.google.com/view/ukis2026/home
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-05-11
+    time: "17:00"
+    tz: UTC+1
+    label: 1-page abstracts (5pm BST, updated deadline)
+- year: 2027
+  start: 2027-06-30
+  end: 2027-07-01
+  location: University of Glasgow, Glasgow, UK
+  url: https://sites.google.com/view/ukis2027/home
+  status: confirmed
+sources:
+- https://uk-and-ireland-speech.github.io/
+- https://uk-and-ireland-speech.github.io/events/
+- https://sites.google.com/view/ukis2026/home
+- https://sites.google.com/view/ukis2026/submission-guidelines
+- https://sites.google.com/view/ukis2026/registration
+- https://sites.google.com/view/ukis2026/programme
+- https://sites.google.com/view/ukis2027/home
+- https://portal.core.edu.au/conf-ranks/?search=Speech+Workshop&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Abstract deadline for 2027 still listed as TBD (checked 2027-01-01)

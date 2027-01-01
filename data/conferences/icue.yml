@@ -1,0 +1,63 @@
+id: icue
+name: ICUE
+full_name: International Conference on Sustainable Energy
+type: conference
+tier: minor
+areas: [general, ai]
+region: southeast-asia
+language: english
+frequency: biennial
+organizer: Asian Institute of Technology (AIT), Regional Energy Resources Information Center (RERIC)
+organizer_country: [thailand]
+proceedings: IEEE Xplore
+archival: true
+fee: 12,000 THB regular, 10,500 THB IEEE member, 8,000 THB student (2026, early bird)
+typical:
+  deadline_months: [7]
+  conference_months: [10]
+links:
+  website: https://icue2026.ait.ac.th/
+notes:
+- Power and sustainable energy conference held every two years in Thailand (Phuket 2018, Pattaya 2022 and 2024, AIT campus 2026)
+- Earlier named International Conference and Utility Exhibition (ICUE), with a different subtitle each time
+- Technically co-sponsored by the IEEE Power & Energy Society and the IEEE Industry Applications Society (2026)
+- Themes include smart power systems, AI, IoT and cybersecurity for energy, renewable energy and climate policy
+- Full papers of up to 6 pages through Microsoft CMT
+- The top 20% of the presented papers can be reviewed further for the IEEE IAS Transactions
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  start: 2024-10-21
+  end: 2024-10-23
+  location: Pattaya, Thailand
+  url: https://icue2024.ait.ac.th/
+  status: confirmed
+- year: 2026
+  start: 2026-10-28
+  end: 2026-10-30
+  location: Pathumthani, Thailand (AIT Conference Center)
+  url: https://icue2026.ait.ac.th/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-07-31
+    label: Full papers (extended from 2026-04-30)
+  - kind: notification
+    date: 2026-08-15
+    label: Last notifications (sent from 2026-05-15)
+  - kind: camera_ready
+    date: 2026-08-31
+    label: Extended from 2026-07-31
+sources:
+- https://icue2026.ait.ac.th/
+- https://icue2026.ait.ac.th/important-dates/
+- https://icue2026.ait.ac.th/fees-and-policies/
+- https://icue2026.ait.ac.th/camera-ready-instructions/
+- https://icue2026.ait.ac.th/past-conferences/
+- https://icue2024.ait.ac.th/
+- https://api.crossref.org/works/10.1109/icue55325.2022
+- https://api.crossref.org/works/10.23919/icue43448.2018
+- https://portal.core.edu.au/conf-ranks/?search=ICUE&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2028 edition is not announced yet

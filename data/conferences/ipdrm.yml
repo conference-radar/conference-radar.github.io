@@ -1,0 +1,43 @@
+id: ipdrm
+name: IPDRM
+full_name: International Workshop on Emerging Parallel Distributed Runtime Systems and Middleware
+type: workshop
+tier: minor
+areas: [systems]
+region: north-america
+language: english
+frequency: irregular
+paused: Not among the SC26 workshops (checked 2027-01-01)
+organizer: IPDRM workshop chairs (HPE, Pacific Northwest National Laboratory, Qualcomm and universities in 2025), held with SC
+organizer_country: [usa]
+proceedings: SC Workshops Proceedings (ACM DL in 2025)
+archival: true
+typical:
+  conference_months: [11]
+links:
+  website: https://sc25.conference-program.com/session/?sess=sess235
+notes:
+- Workshop on runtime systems and middleware for high-performance computing, held with the SC conference
+- 2025 was the 7th edition, a half-day program of invited talks and papers that focused on system software between post-Moore and classical computing
+- The 2019, 2020 and 2022 editions had their own IEEE proceedings volumes; 2025 papers are in the ACM proceedings of the SC '25 workshops
+- SC26 did not list it among its 50 workshops
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 7th edition
+  start: 2025-11-21
+  end: 2025-11-21
+  location: St. Louis, MO, USA (with SC25)
+  url: https://sc25.conference-program.com/session/?sess=sess235
+sources:
+- https://sc25.conference-program.com/session/?sess=sess235
+- https://sc25.supercomputing.org/proceedings/workshops/
+- https://api.crossref.org/works/10.1145/3731599.3767462
+- https://api.crossref.org/works/10.1109/ipdrm56689.2022
+- https://api.crossref.org/works/10.1109/ipdrm51949.2020
+- https://api.crossref.org/works/10.1109/ipdrm49579.2019
+- https://sc26.supercomputing.org/2026/04/a-gold-standard-sc26-welcomes-50-workshops-to-chicago/
+- https://portal.core.edu.au/conf-ranks/?search=IPDRM&by=all&source=ICORE2026
+unverified:
+- Submission deadlines of the 2025 edition (the call for papers could not be opened)
+last_verified: 2027-01-01

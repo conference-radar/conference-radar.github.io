@@ -1,0 +1,54 @@
+id: ukairs
+name: UKAIRS
+full_name: UK AI Research Symposium
+type: conference
+tier: minor
+areas: [ai]
+region: europe
+language: english
+frequency: annual
+organizer: Host UK university with UKRI, Responsible AI UK, the UKRI AI Hubs and CDTs (APRIL AI Hub, University of Edinburgh in 2026)
+organizer_country: [europe]
+proceedings: None (talks on already published papers, and posters)
+archival: false
+fee: "GBP 200 standard / 150 student and early career early bird, 260 / 180 later (2026, includes gala dinner)"
+typical:
+  deadline_months: [6]
+  conference_months: [11]
+links:
+  website: https://www.ukairs.ac.uk/
+notes:
+- National meeting of the UK AI research community, founded in 2025 by Responsible AI UK and the UKRI AI Hubs
+- First edition in Newcastle in 2025 with around 380 researchers; second in Edinburgh in 2026
+- World Class Research Track takes papers already published at a conference or journal, for a talk of about 10 minutes
+- Emerging Research Track takes 2-page abstracts in the ACM sigconf format, reviewed by up to two reviewers, for posters
+- Submission is open to students and researchers of institutions eligible for UKRI funding, such as all UK universities
+- Six themes from AI for science and health to algorithms, engineering, sustainability and human-AI collaboration
+- Swansea University will host UKAIRS 2027
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 2nd edition
+  start: 2026-11-24
+  end: 2026-11-25
+  location: Edinburgh, UK
+  url: https://www.ukairs.ac.uk/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-06-26
+    time: "23:59"
+    label: Published papers and 2-page abstracts
+  - kind: notification
+    date: 2026-08-10
+sources:
+- https://www.ukairs.ac.uk/
+- https://www.ukairs.ac.uk/i/CallforSubmissions
+- https://www.ukairs.ac.uk/i/Registration
+- https://www.ukairs.ac.uk/i/FAQs
+- https://admin.eventsadmin.com/Content/UPLOADS/1169/UKAIRS%202026%20Brochure_web.pdf
+- https://portal.core.edu.au/conf-ranks/?search=UKAIRS&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The call for submissions does not mention proceedings; non-archival is read from the submission formats
+- Dates of UKAIRS 2027 at Swansea not announced (checked 2027-01-01)

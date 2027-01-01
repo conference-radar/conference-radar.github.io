@@ -1,0 +1,62 @@
+id: lean-workshop
+name: Lean Workshop (ITP)
+full_name: Lean Workshop at the International Conference on Interactive Theorem Proving
+type: workshop
+tier: minor
+areas: [software, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Lean prover community; co-located with ITP (part of FLoC in 2026)
+organizer_country: [international]
+proceedings: None (talks selected from abstracts)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [4, 9]
+  conference_months: [7, 10]
+links:
+  website: https://leanprover-community.github.io/floc-2026-lean-workshop/
+notes:
+- One-day workshop for developers and users of the Lean proof assistant and its library Mathlib
+- Topics include formalization of mathematics, metaprogramming, software verification with Lean and teaching with Lean
+- Talk proposals are abstracts of 100 to 500 words, for talks of 20 or 30 minutes (2026)
+- Built around informal presentations and discussions rather than research papers
+- First held with ITP 2025 in Reykjavik, then with ITP and FLoC 2026 in Lisbon
+- Separate from Lean Together, the online community meeting
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: ITP 2025 Lean Workshop
+  start: 2025-10-02
+  end: 2025-10-02
+  location: Reykjavik, Iceland (with ITP 2025)
+  url: https://leanprover-community.github.io/itp-2025-lean-workshop/
+  deadlines:
+  - kind: submission
+    date: 2025-09-08
+    tz: AoE
+    label: Talk proposals
+  - kind: notification
+    date: 2025-09-11
+- year: 2026
+  label: FLoC 2026 Lean Workshop
+  start: 2026-07-25
+  end: 2026-07-25
+  location: Lisbon, Portugal (with ITP, FLoC 2026)
+  url: https://leanprover-community.github.io/floc-2026-lean-workshop/
+  deadlines:
+  - kind: submission
+    date: 2026-04-22
+    tz: AoE
+    label: Talk proposals
+  - kind: notification
+    date: 2026-05-08
+sources:
+- https://leanprover-community.github.io/floc-2026-lean-workshop/
+- https://leanprover-community.github.io/itp-2025-lean-workshop/
+- https://portal.core.edu.au/conf-ranks/?search=Lean&by=all&source=ICORE2026
+unverified:
+- No 2027 edition announced as of 2027-01-01 (ITP 2027 is in Glasgow in August 2027)
+last_verified: 2027-01-01

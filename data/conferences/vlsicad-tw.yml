@@ -1,0 +1,57 @@
+id: vlsicad-tw
+name: VLSI Design/CAD Symposium
+full_name: VLSI Design/CAD Symposium (Taiwan)
+name_local: 超大型積體電路設計暨計算機輔助設計技術研討會
+type: conference
+tier: domestic
+areas: [systems, general]
+region: taiwan
+language: mixed
+frequency: annual
+organizer: Taiwan IC Design Society (TICD, 臺灣積體電路設計學會) with a host university each year (National Cheng Kung University in 2026)
+organizer_country: [taiwan]
+proceedings: Digital archive of the NSTC engineering promotion center (oral papers, with author consent)
+archival: false
+fee: 7,500 TWD for students including lodging; 8,000 TWD for TICD members and 10,000 TWD for non-members without lodging (2026)
+typical:
+  deadline_months: [5]
+  conference_months: [8]
+links:
+  website: https://www.ticd.org.tw/activity.php
+notes:
+- National symposium of the Taiwanese chip design community, covering analog, RF, digital, AI hardware, EDA and testing
+- First held in 1988; the 2026 edition is the 37th
+- Papers must be in English (2 to 4 pages, IEEE two-column format); the website is in Chinese
+- Oral and poster papers; selected best papers are recommended to a special issue of IJEE
+- Authors of accepted oral papers sign a consent form for a digital archive at a center of the National Science and Technology Council
+- Held at changing places in Taiwan (Kaohsiung in 2025, Tainan in 2026), with many industry sponsors and recruiting talks
+- Not the International Conference on VLSI Design (VLSID, India) or the IEEE Symposium on VLSI Technology and Circuits
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 37th edition
+  start: 2026-08-04
+  end: 2026-08-07
+  location: Tainan, Taiwan
+  url: https://vlsicad2026.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-05-29
+    time: "23:59"
+    tz: UTC+8
+    label: Papers (extended from 2026-05-20)
+  - kind: notification
+    date: 2026-06-18
+sources:
+- https://vlsicad2026.org/
+- https://vlsicad2026.org/submission-guidelines
+- https://vlsicad2026.org/about-us
+- https://vlsicad2026.org/registration-note
+- https://vlsicad2026.org/build/assets/Copyright-DEAC23Cf.docx
+- https://www.ticd.org.tw/activity.php
+- https://portal.core.edu.au/conf-ranks/?search=VLSI+Design&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The website does not mention a public proceedings volume for the poster papers
+- 2027 edition not announced yet

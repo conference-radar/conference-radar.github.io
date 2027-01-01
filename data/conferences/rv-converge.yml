@@ -1,0 +1,48 @@
+id: rv-converge
+name: RV-CONVERGE
+full_name: Workshop on RISC-V for the HPC and AI Convergence Era
+type: workshop
+tier: minor
+areas: [systems, ai]
+region: latin-america
+language: english
+frequency: irregular
+organizer: Sandro Rigo (University of Campinas) and Arthur Lorenzon (Federal University of Rio Grande do Sul); co-located with CARLA
+organizer_country: [other]
+proceedings: CEUR Workshop Proceedings
+archival: true
+typical:
+  deadline_months: [7]
+  conference_months: [9]
+links:
+  website: https://carlaconference.org/previous_editions/2026/rv-converge/
+notes:
+- Half-day workshop of CARLA, the Latin American High Performance Computing Conference
+- RISC-V for AI workloads on HPC systems, the RISC-V software ecosystem, vector extensions and custom accelerators, and open hardware in Latin America
+- Papers and posters are submitted via Springer Meteor; the call names CEUR Workshop Proceedings as publisher
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-09-22
+  end: 2026-09-22
+  location: Centro Cultural UNC, Cordoba, Argentina (co-located with CARLA 2026)
+  url: https://carlaconference.org/previous_editions/2026/rv-converge/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-07-19
+    label: Workshop abstract submission
+  - kind: notification
+    date: 2026-08-02
+    label: Notification (extended from 2026-07-26)
+sources:
+- https://carlaconference.org/previous_editions/2026/rv-converge/
+- https://carlaconference.org/previous_editions/2026/program-workshops/
+- https://registration.carlaconference.org/api/workshops
+- https://carlaconference.org/previous_editions/2026/
+- https://portal.core.edu.au/conf-ranks/?search=RV-CONVERGE&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- No CEUR-WS volume for the 2026 workshop was found yet
+- The CARLA home page shows a later notification date than the workshop page; whether the submission deadline also moved is not stated
+- Whether the workshop returns at CARLA 2027

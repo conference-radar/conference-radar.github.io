@@ -1,0 +1,34 @@
+id: simpar
+name: SIMPAR
+full_name: IEEE International Conference on Simulation, Modeling, and Programming for Autonomous Robots
+type: conference
+tier: minor
+areas: [ai, software]
+region: worldwide
+language: english
+frequency: irregular
+organizer: IEEE
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [4]
+links:
+  website: https://simpar.org/
+notes:
+- Conference on robot software, covering simulation environments, modeling, programming tools and moving results from simulation to real robots
+- Held every two years from 2008 to 2018, then not again until 2025
+- 2025 proceedings published by IEEE (DOI prefix 10.1109/SIMPAR62925.2025)
+editions:
+- year: 2025
+  start: 2025-04-14
+  end: 2025-04-18
+  location: Area della Ricerca CNR, Palermo, Italy
+  url: https://www.simpar2025.org/
+sources:
+- https://simpar.org/
+- https://api.crossref.org/works/10.1109/simpar62925.2025.10979152
+last_verified: 2027-01-01
+unverified:
+- The 2025 conference site (simpar2025.org) could not be opened, so the 2025 deadlines are missing
+- No next edition announced on simpar.org

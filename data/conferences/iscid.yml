@@ -1,0 +1,55 @@
+id: iscid
+name: ISCID
+full_name: International Symposium on Computational Intelligence and Design
+type: conference
+tier: minor
+areas: [ai, general]
+region: china
+language: english
+frequency: annual
+organizer: Zhejiang University
+organizer_country: [china]
+proceedings: IEEE Xplore (IEEE CPS)
+archival: true
+indexing: [EI, DBLP]
+typical:
+  deadline_months: [11]
+  conference_months: [12]
+links:
+  website: http://iukm.zju.edu.cn/iscid/
+  dblp: https://dblp.org/db/conf/iscid/
+notes:
+- Held every December in Hangzhou, 19th edition in 2026; financially sponsored by Zhejiang University
+- Technical sponsors are the IEEE CIS Nanjing Chapter and the CAAI committee on AI creativity and digital art
+- Proceedings by the IEEE Computer Society Conference Publishing Services (CPS); the site says all volumes from 2008 to 2025 are in IEEE Xplore and indexed by EI
+- Covers machine learning, fuzzy systems, evolutionary computing and industrial, digital and interaction design
+- Papers up to 4 pages plus at most 3 extra pages, double-blind review, sent by email
+- Late deadline, about six weeks before the conference
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 19th edition
+  start: 2026-12-19
+  end: 2026-12-20
+  location: Hangzhou, China
+  url: http://iukm.zju.edu.cn/iscid/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-11-06
+    label: Full papers (extended)
+  - kind: notification
+    date: 2026-11-30
+  - kind: camera_ready
+    date: 2026-12-09
+sources:
+- http://iukm.zju.edu.cn/iscid/
+- http://iukm.zju.edu.cn/iscid/CFP.html
+- http://iukm.zju.edu.cn/iscid/Submission.html
+- http://iukm.zju.edu.cn/iscid/Venue.html
+- https://portal.core.edu.au/conf-ranks/?search=ISCID&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- 2027 edition not announced yet
+- Registration fee not published on the site
+- Deadline time zone not stated

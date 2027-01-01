@@ -1,0 +1,59 @@
+id: mcw
+name: MCW
+full_name: Workshop on Counting, Sampling, and Synthesis (Model Counting Workshop)
+type: workshop
+tier: minor
+areas: [ai, software]
+region: worldwide
+language: english
+frequency: annual
+organizer: Johannes K. Fichte (Linkoping University), Markus Hecher (CNRS, CRIL) and Kuldeep S. Meel (Georgia Tech)
+organizer_country: [international]
+proceedings: None
+archival: false
+typical:
+  deadline_months: [5, 6]
+  conference_months: [7, 8]
+links:
+  website: https://mccompetition.org/
+notes:
+- One-day workshop of the SAT conference on model counting, sampling and synthesis for SAT, SMT, ASP and CP
+- Held every year since 2020, first as the Model Counting Workshop; "Synthesis" joined the name in 2024
+- Runs together with the Model Counting Competition, which presents a survey of its results at the workshop
+- No proceedings; abstracts and slides go on the website
+- No format requirement for submissions, only a reasonable description as a PDF
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-08-11
+  end: 2025-08-11
+  location: Glasgow, UK (workshop of SAT 2025)
+  url: https://mccompetition.org/2025/mcw_description
+  deadlines:
+  - kind: submission
+    date: 2025-06-06
+    label: Submission (extended from 2025-05-28)
+  - kind: notification
+    date: 2025-06-13
+- year: 2026
+  start: 2026-07-25
+  end: 2026-07-25
+  location: Lisbon, Portugal (FLoC 2026, workshop of SAT 2026)
+  url: https://mccompetition.org/2026/mcw_description
+  deadlines:
+  - kind: submission
+    date: 2026-05-15
+  - kind: notification
+    date: 2026-05-30
+sources:
+- https://mccompetition.org/2026/mcw_description
+- https://mccompetition.org/2026/dates
+- https://mccompetition.org/2025/mcw_description
+- https://mccompetition.org/2025/dates
+- https://mccompetition.org/past_iterations
+- https://satisfiability.org/SAT26/
+- https://satisfiability.org/SAT27/pages/affiliated-events.html
+- https://portal.core.edu.au/conf-ranks/?search=MCW&by=all&source=ICORE2026
+unverified:
+- 2027 edition not announced; SAT 2027 (Barcelona) decides on its workshops on 2027-01-29 and holds one-day workshops on 6 July 2027 (checked 2027-01-01)
+last_verified: 2027-01-01

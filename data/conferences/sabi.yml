@@ -1,0 +1,55 @@
+id: sabi
+name: SABI
+full_name: Congreso Argentino de Bioingeniería (Argentinian Congress of Bioengineering)
+type: conference
+tier: minor
+areas: [general, ai]
+region: latin-america
+language: mixed
+frequency: irregular
+organizer: Sociedad Argentina de Bioingeniería (SABI)
+organizer_country: [other]
+proceedings: Springer IFMBE Proceedings (full papers written in English); book of abstracts for the rest
+archival: true
+fee: 180 USD non-member, 120 USD member, 100 USD student non-member, 60 USD student member (2025, regular)
+typical:
+  deadline_months: [6]
+  conference_months: [10]
+links:
+  website: https://sabi.org.ar/congresos/
+notes:
+- National congress on biomedical engineering, held since 1981; since 1999 together with the Jornadas de Ingeniería Clínica (clinical engineering)
+- Topics include image and signal processing, medical informatics, biomechanics, rehabilitation engineering, and modelling and simulation of biomedical systems
+- Recent editions were in 2020, 2022, 2023 and 2025
+- Full papers of up to 15 pages in English or Spanish with double-blind review (2025)
+- Only papers submitted and reviewed in English are considered for IFMBE Proceedings
+- The Professional Experiences track takes extended abstracts of 2 to 6 pages in Spanish
+- The 2025 edition had more than 650 students and more than 250 professionals
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 25th edition
+  start: 2025-10-14
+  end: 2025-10-17
+  location: Hotel 13 de Julio, Mar del Plata, Argentina
+  url: https://sabi.org.ar/sabi2025/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-06-08
+    label: Papers (extended)
+  - kind: notification
+    date: 2025-07-06
+  - kind: camera_ready
+    date: 2025-07-15
+sources:
+- https://sabi.org.ar/congresos/
+- https://sabi.org.ar/sabi2025/
+- https://sabi.org.ar/sabi2025/envio-de-trabajos/
+- https://sabi.org.ar/sabi2025/libro-de-resumenes-y-proceedings/
+- https://sabi.org.ar/sabi2025/inscripcion/
+- https://api.crossref.org/works/10.1007/978-3-032-06401-1
+- https://portal.core.edu.au/conf-ranks/?search=SABI&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The next edition (26th) is not announced on the society site yet

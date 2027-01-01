@@ -1,0 +1,38 @@
+id: ismee
+name: ISMEE
+full_name: International Symposium on Materials and Electrical Engineering
+type: conference
+tier: minor
+areas: [general, communications]
+region: southeast-asia
+language: english
+frequency: biennial
+organizer: Universitas Pendidikan Indonesia (UPI)
+organizer_country: [indonesia]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  conference_months: [11]
+links:
+  website: https://ismee-conference.upi.edu/
+notes:
+- Published by IEEE in 2021 (3rd) and 2025 (5th), both held in Bandung in November
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 5th ISMEE
+  start: 2025-11-11
+  end: 2025-11-11
+  location: Bandung, Indonesia
+  url: https://ismee-conference.upi.edu/
+  status: confirmed
+sources:
+- https://api.crossref.org/works/10.1109/ismee68179.2025.11472816
+- https://api.crossref.org/works/10.1109/ismee54273.2021.9774041
+- https://portal.core.edu.au/conf-ranks/?search=ISMEE&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The official site and the UPI news pages blocked automated access, so deadlines and fees are left out; dates and place are from the IEEE proceedings metadata (Crossref)
+- The two-year rhythm is inferred from the edition numbers (3rd in 2021, 5th in 2025)

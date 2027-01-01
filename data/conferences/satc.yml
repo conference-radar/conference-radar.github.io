@@ -1,0 +1,43 @@
+id: satc
+name: IEEE SATC
+full_name: IEEE International Conference on Secure IoT, Assured and Trusted Computing
+type: conference
+tier: minor
+areas: [security, systems, ai]
+region: north-america
+language: english
+frequency: annual
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [2, 3]
+links:
+  website: https://doi.org/10.1109/satc69565.2026
+notes:
+- Young conference on IoT security, hardware security and trusted computing; the first edition was in Dayton, Ohio in 2025
+- The 2025 proceedings also hold many applied machine learning papers outside security
+- Not the ACM SaT-CPS workshop, which is a different event
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2025
+  label: 1st edition
+  start: 2025-02-25
+  end: 2025-02-27
+  location: Dayton, Ohio, USA
+  url: https://doi.org/10.1109/satc65530.2025
+  status: confirmed
+- year: 2026
+  label: 2nd edition
+  start: 2026-03-24
+  end: 2026-03-26
+  location: Houston, Texas, USA
+  url: https://doi.org/10.1109/satc69565.2026
+  status: confirmed
+sources:
+- https://api.crossref.org/works/10.1109/satc69565.2026
+- https://api.crossref.org/works/10.1109/satc65530.2025
+- https://portal.core.edu.au/conf-ranks/?search=SATC&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The conference website was not found, so deadlines, the organizer and its country are missing; dates and places come from the IEEE proceedings records
+- No 2027 edition was found

@@ -1,0 +1,58 @@
+id: icvns
+name: ICVNS
+full_name: International Conference on Variable Neighborhood Search
+type: conference
+tier: minor
+areas: [ai, general]
+region: worldwide
+language: english
+frequency: irregular
+organizer: ICVNS Steering Committee; the 2027 edition by the Mathematical Institute of the Serbian Academy of Sciences and Arts
+organizer_country: [international]
+proceedings: Springer LNCS
+archival: true
+typical:
+  deadline_months: [4, 5]
+  conference_months: [5, 10]
+links:
+  website: https://2027.icvns.com/
+notes:
+- Small specialist conference on Variable Neighborhood Search, a metaheuristic for combinatorial and global optimization
+- Founded by Nenad Mladenovic and Pierre Hansen
+- The 2025 edition was held inside the Optimization Days (JOPT) at HEC Montreal
+- Two steps in 2025, an abstract of 250 to 300 words for the talk, then a full paper of 12 to 15 pages after the conference
+- Post-conference proceedings in Springer LNCS
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 11th ICVNS
+  start: 2025-05-12
+  end: 2025-05-14
+  location: Montreal, Canada
+  url: https://2025.icvns.com/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-04-01
+    label: Abstracts for presentation
+  - kind: other
+    date: 2025-09-07
+    label: Full papers for the LNCS post-proceedings
+- year: 2027
+  label: 12th ICVNS
+  start: 2027-10-05
+  end: 2027-10-08
+  location: Belgrade, Serbia
+  url: https://2027.icvns.com/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-05-31
+sources:
+- https://2027.icvns.com/
+- https://2025.icvns.com/
+- https://easychair.org/cfp/icvns2025
+- https://portal.core.edu.au/conf-ranks/?search=ICVNS&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2027 call for papers, submission format, notification date and LNCS paper deadline are not announced yet

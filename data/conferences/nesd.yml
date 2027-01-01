@@ -1,0 +1,53 @@
+id: nesd
+name: NESD
+full_name: New England Security Day
+type: conference
+tier: minor
+areas: [security, crypto]
+region: north-america
+language: english
+frequency: irregular
+organizer: Rotating New England host university (UMass Amherst 2026, University of Connecticut 2024)
+organizer_country: [usa]
+proceedings: None (talks and posters only)
+archival: false
+fee: Free (2026)
+typical:
+  deadline_months: [2]
+  conference_months: [3]
+links:
+  website: https://nesd.cs.umass.edu/
+notes:
+- One-day regional security meeting for researchers, students and industry in New England, with a keynote, talks and posters
+- Came back in 2024 after a hiatus; the next edition was in 2026
+- Sessions in 2026 covered systems, networks and cryptography, hardware security and side channels, and adversarial machine learning and AI security
+- The 2024 call took proposals of at most one page with light review, planned 10 to 12 talks and considered the rest for posters
+- Preliminary, recently published and submitted work could all be presented (2024)
+- Different from NEHWS, the New England Hardware Security Day
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  start: 2024-03-15
+  end: 2024-03-15
+  location: Innovation Partnership Building, University of Connecticut, CT, USA
+  url: https://cacc.engr.uconn.edu/nesd2024-engr-home/
+  deadlines:
+  - kind: submission
+    date: 2024-02-01
+    label: Talk and poster proposals
+  - kind: notification
+    date: 2024-02-15
+- year: 2026
+  start: 2026-03-27
+  end: 2026-03-27
+  location: University of Massachusetts Amherst, Amherst, MA, USA
+  url: https://nesd.cs.umass.edu/
+sources:
+- https://nesd.cs.umass.edu/
+- https://cacc.engr.uconn.edu/nesd2024-engr-home/
+- https://portal.core.edu.au/conf-ranks/?search=NESD&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2026 submission deadline is no longer shown on the site (submissions closed)
+- The next edition is not announced as of 2027-01-01
+- The sites do not say explicitly that no proceedings are published; treated as non-archival because only talks and posters are listed

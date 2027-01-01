@@ -1,0 +1,83 @@
+id: icoseit
+name: ICoSEIT
+full_name: International Conference on Software Engineering and Information Technology
+type: conference
+tier: minor
+areas: [software, systems, ai]
+region: southeast-asia
+language: english
+frequency: annual
+organizer: Telkom University, Bandung
+organizer_country: [indonesia]
+proceedings: IEEE Xplore
+archival: true
+acceptance_rate: 40.12% (2025)
+fee: 375 USD author, 325 USD student onsite; 325 USD author, 275 USD student online (2026, international, non-IEEE)
+typical:
+  deadline_months: [4, 6, 8]
+  conference_months: [10]
+links:
+  website: https://icoseit.telkomuniversity.ac.id/
+notes:
+- Run by Telkom University in Bandung in hybrid mode; 4th edition in 2026
+- Two tracks, software engineering and information technology (governance, enterprise systems, security, IoT)
+- Papers of up to 6 pages with double-blind review by 2 to 3 reviewers, submitted through EDAS
+- Three submission rounds in 2026
+- Accepted and presented papers are submitted to IEEE Xplore, subject to IEEE quality review
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 3rd edition
+  start: 2025-10-08
+  end: 2025-10-09
+  location: Bandung, Indonesia
+  url: https://icoseit.telkomuniversity.ac.id/history-2025/
+- year: 2026
+  label: 4th edition
+  start: 2026-10-07
+  end: 2026-10-08
+  location: Telkom University, Bandung, Indonesia (hybrid)
+  url: https://icoseit.telkomuniversity.ac.id/
+  deadlines:
+  - kind: submission
+    date: 2026-04-27
+    label: Round 1
+  - kind: notification
+    date: 2026-05-27
+    label: Round 1
+  - kind: camera_ready
+    date: 2026-06-09
+    label: Round 1
+  - kind: submission
+    date: 2026-06-29
+    label: Round 2
+  - kind: notification
+    date: 2026-07-29
+    label: Round 2
+  - kind: camera_ready
+    date: 2026-08-24
+    label: Round 2
+  - kind: submission
+    date: 2026-08-18
+    time: "23:59"
+    tz: UTC+7
+    label: Extended round
+  - kind: notification
+    date: 2026-09-01
+    label: Extended round
+  - kind: camera_ready
+    date: 2026-09-15
+    label: Extended round
+sources:
+- https://icoseit.telkomuniversity.ac.id/
+- https://icoseit.telkomuniversity.ac.id/call-for-papers/
+- https://icoseit.telkomuniversity.ac.id/author-information/
+- https://icoseit.telkomuniversity.ac.id/registration/
+- https://icoseit.telkomuniversity.ac.id/history-2025/
+- https://api.crossref.org/works/10.1109/icoseit67010.2025
+- https://api.crossref.org/works/10.1109/icoseit71717.2026
+- https://portal.core.edu.au/conf-ranks/?search=ICoSEIT&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- 2027 edition not announced as of 2027-01-01
+- "The 2nd edition was in February 2024, so the yearly October rhythm is recent"

@@ -1,0 +1,62 @@
+id: mwpls
+name: MWPLS
+full_name: Midwest Programming Languages Summit
+type: workshop
+tier: minor
+areas: [software]
+region: north-america
+language: english
+frequency: annual
+organizer: Rotating Midwest host university (University of Iowa in 2026)
+organizer_country: [usa]
+proceedings: None (abstracts and slides on the website)
+archival: false
+typical:
+  deadline_months: [10, 11]
+  conference_months: [11, 12]
+links:
+  website: https://mwpls.github.io/
+notes:
+- Informal one-day workshop on programming languages and compilers and their use in systems, software engineering and human-computer interaction
+- Talks and posters on ongoing research; no formal proceedings, but abstracts and slides are put on the web afterwards
+- Recent hosts were Michigan (2023), Chicago (2024), Minnesota (2025) and Iowa (2026); there was no edition from 2020 to 2022
+- Student participation is encouraged, with travel awards funded by the US National Science Foundation
+editions:
+- year: 2025
+  start: 2025-12-13
+  end: 2025-12-13
+  location: Minneapolis, MN, USA (University of Minnesota, Twin Cities)
+  url: https://2025.mwpls.org
+  deadlines:
+  - kind: submission
+    date: 2025-11-14
+    label: Talk and poster proposals, travel grants
+  - kind: notification
+    date: 2025-11-19
+  - kind: other
+    date: 2025-11-24
+    label: Registration
+- year: 2026
+  label: 9th MWPLS
+  start: 2026-11-06
+  end: 2026-11-06
+  location: Iowa City, IA, USA (University of Iowa)
+  url: https://2026.mwpls.org
+  deadlines:
+  - kind: notification
+    date: 2026-10-16
+  - kind: other
+    date: 2026-10-16
+    label: Travel funding applications
+  - kind: other
+    date: 2026-10-26
+    label: Registration
+sources:
+- https://mwpls.github.io/
+- https://2026.mwpls.org
+- https://2025.mwpls.org
+- http://pl.cs.uchicago.edu/PLSummit/2024/
+unverified:
+- The 2026 page does not show a deadline for talk and poster proposals
+- No 2027 edition was announced as of 2027-01-01
+last_verified: 2027-01-01

@@ -1,0 +1,70 @@
+id: meta
+name: META
+full_name: International Conference on Metamaterials, Photonic Crystals and Plasmonics
+type: conference
+tier: minor
+areas: [communications, general]
+region: europe
+language: english
+frequency: annual
+organizer: META Conferences (EVENTCORP SARL; general chair Said Zouhdi, Universite Paris-Saclay)
+organizer_country: [europe]
+proceedings: META Conference Proceedings (own series, ISSN 2429-1390)
+archival: true
+indexing: [Scopus]
+fee: 800 EUR regular, 600 EUR student (2027, early)
+typical:
+  deadline_months: [2, 3]
+  conference_months: [7]
+links:
+  website: https://metaconferences.org/
+notes:
+- Conference on metamaterials, metasurfaces, photonic crystals, plasmonics and quantum photonics, held since 2008
+- Mostly held in Europe in recent years (Paris 2023, Toyama 2024, Torremolinos 2025, Dublin 2026); 2027 is in Canada
+- Contributed papers are 2 to 4 pages; the submitted paper is the proceedings version, with no later final-paper upload (2027)
+- Proceedings are self-published online and, according to the organizers, indexed in Scopus
+- Every presenting author needs a paid registration
+- Different from the Metamaterials congress of METAMORPHOSE VI and from META on metaheuristics
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 16th META
+  start: 2026-07-14
+  end: 2026-07-17
+  location: Dublin, Ireland
+  url: https://metaconferences.org/META26/index.php/META/dates
+  deadlines:
+  - kind: abstract
+    date: 2026-03-09
+    time: "23:00"
+    tz: CET
+    label: Abstract submission
+  - kind: submission
+    date: 2026-06-26
+    time: "23:00"
+    tz: CET
+    label: Full papers
+- year: 2027
+  label: 17th META
+  start: 2027-07-13
+  end: 2027-07-16
+  location: Niagara Falls, Canada
+  url: https://metaconferences.org/
+  deadlines:
+  - kind: submission
+    date: 2027-02-12
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2027-02-19
+    label: Acceptance notifications begin
+sources:
+- https://metaconferences.org/dates.html
+- https://metaconferences.org/submit.html
+- https://metaconferences.org/proceedings.html
+- https://metaconferences.org/editions.html
+- https://metaconferences.org/registration.html
+- https://metaconferences.org/committees.html
+- https://metaconferences.org/META26/index.php/META/dates
+- https://portal.core.edu.au/conf-ranks/?search=Metamaterials&by=all&source=ICORE2026
+last_verified: 2027-01-01

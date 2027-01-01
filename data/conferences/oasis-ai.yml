@@ -1,0 +1,49 @@
+id: oasis-ai
+name: OASIS-AI
+full_name: OASIS-AI Workshop on Open Architecture and Software Infrastructure for Heterogeneous AI Systems
+type: workshop
+tier: minor
+areas: [systems, software, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: BAAI (FlagOS), Linux Foundation, PyTorch Foundation, Tsinghua University and Red Hat
+organizer_country: [international]
+proceedings: None (papers posted on the workshop website)
+archival: false
+typical:
+  deadline_months: [9]
+  conference_months: [11]
+links:
+  website: https://oasis-ai.flagos.io/2026
+notes:
+- Half-day workshop held with MICRO 2026 on open compilers, kernel libraries, runtimes and framework backends for heterogeneous AI hardware
+- Topics include Triton, MLIR, PyTorch backends, hardware/software co-design and agent-driven kernel generation
+- Research papers up to 6 pages, position or work-in-progress papers up to 4 pages, demo abstracts up to 2 pages; single-blind review
+- The 2026 site lists 9 papers as PDF downloads; no publisher proceedings are mentioned
+- Only the 2026 edition is known so far; the workshop site says planning for OASIS-AI 2027 is underway
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-11-01
+  end: 2026-11-01
+  location: Athens, Greece (with MICRO 2026)
+  url: https://oasis-ai.flagos.io/2026
+  deadlines:
+  - kind: submission
+    date: 2026-09-13
+    time: "23:59"
+    tz: AoE
+  - kind: notification
+    date: 2026-09-21
+    time: "23:59"
+    tz: AoE
+sources:
+- https://oasis-ai.flagos.io/2026
+- https://oasis-ai.flagos.io/2027
+- https://easychair.org/cfp/oasis-ai-2026
+- https://www.microarch.org/micro59/program/workshops-new.php
+- https://portal.core.edu.au/conf-ranks/?search=OASIS&by=all&source=ICORE2026
+unverified:
+- Dates, place and host conference of OASIS-AI 2027 are not announced yet
+last_verified: 2027-01-01

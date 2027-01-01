@@ -1,0 +1,61 @@
+id: ipmhvc
+name: IEEE IPMHVC
+full_name: IEEE International Power Modulator and High Voltage Conference
+type: conference
+tier: minor
+areas: [general]
+region: north-america
+language: english
+frequency: biennial
+organizer: IEEE Dielectrics and Electrical Insulation Society, technically co-sponsored by the IEEE Nuclear and Plasma Sciences Society
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  deadline_months: [3]
+  conference_months: [5, 6, 7]
+links:
+  website: https://ieee-eic.org/home-ipmhvc-2026/
+notes:
+- Applied and research conference on repetitive pulsed power, power modulators and high-voltage engineering, held in the Americas every two years
+- Topics include energy storage, high-voltage testing and diagnostics, high-power microwaves and power conditioning
+- Recent editions in Knoxville (2022), Indianapolis (2024) and Las Vegas (2026)
+- Held in even years; the 2020 edition was canceled because of COVID-19
+- Selection is by abstract (300 words at most in 2026); papers of up to 4 pages are due after the conference and reviewed by at least two reviewers
+- The 2022 and 2026 editions were co-located with the IEEE Electrical Insulation Conference (EIC)
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  start: 2024-05-28
+  end: 2024-06-01
+  location: Indianapolis, IN, USA
+- year: 2026
+  start: 2026-07-12
+  end: 2026-07-16
+  location: Las Vegas, NV, USA (Caesars Palace, with EIC 2026)
+  url: https://ieee-eic.org/home-ipmhvc-2026/
+  deadlines:
+  - kind: abstract
+    date: 2026-03-04
+  - kind: notification
+    date: 2026-05-06
+  - kind: camera_ready
+    date: 2026-07-24
+    label: Paper for the proceedings
+sources:
+- https://ieeedeis.org/2024/01/ieee-international-power-modulator-and-high-voltage-conference-ipmhvc/
+- https://ieeedeis.org/conferences/
+- https://ieee-eic.org/joint-information/
+- https://ieee-eic.org/home-ipmhvc-2026/
+- https://ieee-eic.org/about-ipmhvc-2026/
+- https://ieee-eic.org/abstracts-ipmhvc-2026/
+- https://ieee-eic.org/proceeding-guidelines/
+- https://ieee-eic.org/wp-content/uploads/sites/463/2026-IPMHVC-Call-for-Papers_v2-1.pdf
+- https://api.crossref.org/works/10.1109/ipmhvc64203.2026
+- https://api.crossref.org/works/10.1109/ipmhvc55105.2024
+- https://api.crossref.org/works/10.1109/ipmhvc51093.2022
+- https://portal.core.edu.au/conf-ranks/?search=IPMHVC&by=all&source=ICORE2026
+unverified:
+- The date and place of the 2028 edition are not confirmed; the conference's own site www.ipmhvc.com could not be opened because its certificate has expired (checked 2027-01-01)
+- The IEEE DEIS page gives July 12 to 15 for 2026, while the conference site, the call for papers and the IEEE record give July 12 to 16
+last_verified: 2027-01-01

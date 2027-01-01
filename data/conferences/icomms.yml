@@ -1,0 +1,72 @@
+id: icomms
+name: ICoMMS
+full_name: International Conference on Man-Machine Systems
+type: conference
+tier: minor
+areas: [ai, systems, general]
+region: southeast-asia
+language: english
+frequency: biennial
+organizer: Faculty of Electrical Engineering and Technology, Universiti Malaysia Perlis (UniMAP)
+organizer_country: [malaysia]
+proceedings: IEEE Xplore (2025; the 2027 publisher is not named yet)
+archival: true
+fee: RM 1,500 standard, RM 1,200 student (2027, local); 300 USD normal, 240 USD student (2025)
+typical:
+  deadline_months: [3, 6]
+  conference_months: [8, 9]
+links:
+  website: https://icomms.unimap.edu.my/
+notes:
+- Run by UniMAP in Malaysia every two years; first held in 2006, 10th edition in 2027
+- Covers human-machine interaction, robotics, AI, IoT, signals and circuits, and industrial automation
+- Proceedings were in the IOP series in 2019, 2021 and 2023, and in IEEE Xplore in 2025
+- The 2027 call says papers will be submitted for Scopus indexing; the organizers also announce a listing on IEEE Conference Search
+- Papers of 4 to 6 pages with blind review, submitted through EDAS
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 9th edition
+  start: 2025-08-18
+  end: 2025-08-19
+  location: Malacca, Malaysia (hybrid)
+  url: https://sites.google.com/unimap.edu.my/icomms2025/home
+  deadlines:
+  - kind: submission
+    date: 2025-06-30
+    label: Papers (final extension)
+  - kind: notification
+    date: 2025-07-01
+    label: Last notifications (sent from 2025-04-15)
+  - kind: camera_ready
+    date: 2025-08-01
+    label: Camera ready, registration and payment
+- year: 2027
+  label: 10th edition
+  start: 2027-09-06
+  end: 2027-09-07
+  location: Langkawi, Malaysia (in person and online)
+  url: https://icomms.unimap.edu.my/icomms27/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-03-15
+  - kind: notification
+    date: 2027-04-15
+  - kind: other
+    date: 2027-05-15
+    label: Author registration
+  - kind: camera_ready
+    date: 2027-06-30
+sources:
+- https://icomms.unimap.edu.my/
+- https://icomms.unimap.edu.my/icomms27/
+- https://icomms.unimap.edu.my/icomms27/authors.html
+- https://icomms.unimap.edu.my/icomms27/files/1784204975_CFP_ICoMMS2027.pdf
+- https://sites.google.com/unimap.edu.my/icomms2025/home
+- https://sites.google.com/unimap.edu.my/icomms2025/authors-centre/2-submission
+- https://portal.core.edu.au/conf-ranks/?search=ICoMMS&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- "The 2027 CFP PDF differs from the website: conference September 6 to 8, notification 2027-05-30, camera ready 2027-07-15; the website dates are used here"
+- Deadline time zone not stated

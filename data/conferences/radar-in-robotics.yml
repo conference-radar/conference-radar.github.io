@@ -1,0 +1,56 @@
+id: radar-in-robotics
+name: Radar in Robotics
+full_name: Workshop on Radar in Robotics
+type: workshop
+tier: minor
+areas: [ai, vision, systems]
+region: worldwide
+language: english
+frequency: irregular
+organizer: University of Toronto, Seoul National University, Örebro University, University of Klagenfurt, Czech Technical University in Prague and Waabi (2026 organizers); co-located with IEEE ICRA
+organizer_country: [international]
+proceedings: None (poster workshop; each poster comes with an arXiv paper)
+archival: false
+typical:
+  deadline_months: [4]
+  conference_months: [5, 6]
+links:
+  website: https://sites.google.com/view/radar-robotics/
+notes:
+- ICRA workshop on radar sensing for robots -> odometry, SLAM, detection and tracking, scene understanding and multimodal fusion
+- Held at ICRA 2021 (online, as Radar Perception for All-Weather Autonomy), ICRA 2024 (Yokohama) and ICRA 2026 (Vienna)
+- Submit a one-page poster plus an arXiv paper on unpublished work in the ICRA template, with no length limit
+- Accepted posters get a 3-minute pitch and an interactive poster session, presented on site
+- Authors are encouraged to send the improved paper to a peer-reviewed venue afterwards
+- Also runs a radar odometry competition, a Best Student Poster award and a Community Choice award
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-06-01
+  end: 2026-06-01
+  location: Vienna, Austria (with ICRA 2026)
+  url: https://sites.google.com/view/radar-robotics/
+  deadlines:
+  - kind: submission
+    date: 2026-04-15
+    time: "23:59"
+    tz: AoE
+    label: Posters with arXiv paper (extended from 2026-04-10)
+  - kind: notification
+    date: 2026-04-24
+    label: Posters (moved from 2026-04-20)
+  - kind: other
+    date: 2026-05-15
+    label: Competition entries
+  - kind: notification
+    date: 2026-05-18
+    label: Competition results
+sources:
+- https://sites.google.com/view/radar-robotics/
+- https://sites.google.com/view/radar-robotics/poster-session
+- https://sites.google.com/view/radar-robotics/archive/2024
+- https://sites.google.com/view/radar-robotics/archive/2021
+- https://portal.core.edu.au/conf-ranks/?search=Radar&by=all&source=ICORE2026
+unverified:
+- No next edition announced on the workshop site
+last_verified: 2027-01-01

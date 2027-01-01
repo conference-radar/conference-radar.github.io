@@ -1,0 +1,50 @@
+id: kbc-lm
+name: KBC-LM
+full_name: Workshop on Knowledge Base Construction from Pre-Trained Language Models
+type: workshop
+tier: minor
+areas: [nlp, data, ai]
+region: worldwide
+language: english
+frequency: annual
+paused: Only the LM-KBC challenge ran in 2026, as a shared task of AKBC at EMNLP; the series page lists no workshop after 2025 (checked 2027-01-01)
+organizer: KBC-LM chairs (University of Amsterdam, TU Dresden, MPI for Informatics, Utrecht University)
+organizer_country: [europe]
+proceedings: CEUR-WS
+archival: true
+typical:
+  deadline_months: [7, 8]
+  conference_months: [11]
+links:
+  website: https://lm-kbc.github.io/
+notes:
+- Workshop on building knowledge bases with language models, held with ISWC in 2023, 2024 and 2025
+- Shares its proceedings with the LM-KBC challenge, where systems predict knowledge base entries from language models; the 2025 volume is CEUR-WS Vol-4041
+- Full papers of about 8 to 12 pages and short papers of 3 to 6 pages; single-blind, at least three reviewers
+- Already published papers can be presented but are not in the proceedings
+- "2025: 13 submissions to the workshop and the challenge together, 11 papers accepted"
+- The 5th LM-KBC challenge (2026) was the shared task of AKBC at EMNLP in Budapest, see AKBC
+editions:
+- year: 2025
+  label: 3rd edition, with ISWC 2025
+  start: 2025-11-02
+  end: 2025-11-02
+  location: Nara, Japan
+  url: https://lm-kbc.github.io/workshop2025/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-08-09
+    label: Papers (extended from 2025-08-02)
+  - kind: notification
+    date: 2025-08-28
+  - kind: camera_ready
+    date: 2025-09-04
+sources:
+- https://lm-kbc.github.io/
+- https://lm-kbc.github.io/workshop2025/
+- https://lm-kbc.github.io/workshop2024/
+- https://lm-kbc.github.io/workshop2023/
+- https://lm-kbc.github.io/challenge2026/
+- https://ceur-ws.org/Vol-4041/
+last_verified: 2027-01-01

@@ -1,0 +1,67 @@
+id: viscomm
+name: VisComm
+full_name: Workshop on Visualization for Communication
+type: workshop
+tier: minor
+areas: [data, vision]
+region: worldwide
+language: english
+frequency: irregular
+paused: Not among the IEEE VIS 2026 workshops and no next edition on the workshop website (checked 2027-01-01)
+organizer: VisComm organizers from Washington University in St. Louis, Purdue University, University of Utah and Urban Institute, held with IEEE VIS
+organizer_country: [usa]
+proceedings: IEEE Xplore or OSF preprints (authors choose)
+archival: true
+typical:
+  deadline_months: [7]
+  conference_months: [10, 11]
+links:
+  website: https://www.viscomm.io/
+notes:
+- IEEE VIS workshop on how data visualization communicates with the public, for researchers and practitioners such as journalists and designers
+- Held every year from 2018 to 2023 and again in 2025 (7th edition)
+- Short research and position papers (2 to 6 pages), visual case studies (1 page plus media) and late-breaking work (1 page)
+- Authors choose between IEEE Xplore and the OSF preprint archive; the OSF option is not considered archival by IEEE
+- Submissions are juried by the workshop organizers and carry author names
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 7th edition, with IEEE VIS 2025
+  start: 2025-11-02
+  end: 2025-11-02
+  location: Vienna, Austria
+  url: https://www.viscomm.io/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-07-22
+    time: "23:59"
+    tz: AoE
+    label: Short papers and visual case studies (extended from 2025-07-15)
+  - kind: submission
+    date: 2025-09-15
+    time: "23:59"
+    tz: AoE
+    label: Late-breaking work
+  - kind: notification
+    date: 2025-08-22
+    label: Short papers and visual case studies
+  - kind: notification
+    date: 2025-09-28
+    label: Late-breaking work
+  - kind: camera_ready
+    date: 2025-09-05
+    time: "23:59"
+    tz: AoE
+    label: Short papers and visual case studies
+  - kind: camera_ready
+    date: 2025-10-05
+    time: "23:59"
+    tz: AoE
+    label: Late-breaking work
+sources:
+- https://www.viscomm.io/
+- https://www.ieeevis.org/year/2025/info/program/workshops
+- https://www.ieeevis.org/year/2026/info/program/workshops
+- https://portal.core.edu.au/conf-ranks/?search=VisComm&by=all&source=ICORE2026
+last_verified: 2027-01-01

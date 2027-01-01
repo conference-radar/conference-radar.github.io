@@ -1,0 +1,68 @@
+id: tristan
+name: TRISTAN
+full_name: Triennial Symposium on Transportation Analysis
+type: conference
+tier: minor
+areas: [data, ai, general]
+region: worldwide
+language: english
+frequency: irregular
+organizer: TRISTAN Steering Committee with a local host (University of Tokyo chair in 2025, PUC-Rio in 2028)
+organizer_country: [international]
+proceedings: Extended abstracts on the conference website
+archival: false
+typical:
+  deadline_months: [9, 10]
+  conference_months: [5, 6]
+links:
+  website: https://tristanconference.org/
+notes:
+- Held about every three years since 1991; operations research, analytics and simulation for passenger and freight transport
+- Topics include vehicle routing, traffic networks, automated and connected vehicles, V2X based control, learning and big data analytics
+- Submission is an extended abstract of up to 4 pages, double-blind in 2025; each attendee may present at most one paper
+- Accepted extended abstracts are shared online as a book of abstracts; special issues in Transportation Science and Transportation Research Part C were planned for 2025
+- Recent locations are Hamilton Island 2019, Mauritius 2022 and Okinawa 2025; Brazil is next in 2028
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: TRISTAN XII
+  start: 2025-06-22
+  end: 2025-06-27
+  location: Okinawa, Japan
+  url: https://tristan2025.org/
+  deadlines:
+  - kind: submission
+    date: 2024-10-31
+    time: "23:59"
+    tz: AoE
+    label: Extended abstracts (extended from 2024-10-15)
+  - kind: notification
+    date: 2025-01-15
+  - kind: camera_ready
+    date: 2025-02-15
+    label: Revised extended abstracts
+- year: 2028
+  label: TRISTAN XIII
+  start: 2028-05-28
+  end: 2028-06-02
+  location: Porto de Galinhas, Brazil
+  url: https://galgos.inf.puc-rio.br/tristan2028
+  deadlines:
+  - kind: submission
+    date: 2027-09-26
+    label: Extended abstracts (submission opens 2027-07-12)
+  - kind: notification
+    date: 2027-12-22
+  - kind: camera_ready
+    date: 2028-01-23
+    label: Final extended abstracts
+sources:
+- https://tristanconference.org/home
+- https://tristanconference.org/editions/tristan-xiii
+- https://tristanconference.org/system/tristan-xiii/First_CFP_TRISTAN_2028.pdf
+- https://galgos.inf.puc-rio.br/tristan2028
+- https://tristan2025.org/
+- https://tristan2025.org/call
+- https://tristan2025.org/proceedings
+- https://portal.core.edu.au/conf-ranks/?search=TRISTAN&by=all&source=ICORE2026
+last_verified: 2027-01-01

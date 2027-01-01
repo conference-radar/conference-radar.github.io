@@ -1,0 +1,53 @@
+id: nocarc
+name: NoCArc
+full_name: International Workshop on Network on Chip Architectures
+type: workshop
+tier: minor
+areas: [systems, networking]
+region: worldwide
+language: english
+frequency: annual
+paused: Not among the workshops listed for MICRO 2025 or MICRO 2026 (checked 2027-01-01)
+organizer: NoCArc steering committee (University of Catania, KTH, UPC and others), co-located with IEEE/ACM MICRO
+organizer_country: [international]
+proceedings: IEEE Xplore or ACM DL (varies by year; IEEE for 2024)
+archival: true
+typical:
+  deadline_months: [7, 8]
+  conference_months: [10, 11]
+links:
+  website: https://www.nocarc.org/
+notes:
+- Workshop on design, analysis, testing and application of on-chip networks, including chip-to-chip, optical and wireless interconnects and NoCs for machine learning
+- Held with the IEEE/ACM MICRO symposium every year up to the 17th edition in 2024
+- Papers up to 6 pages in two-column IEEE format; work in progress papers are also welcome
+- Proceedings were in the ACM Digital Library in 2023 and with IEEE in 2022 and 2024
+editions:
+- year: 2023
+  start: 2023-10-28
+  end: 2023-10-28
+  location: Toronto, Canada (MICRO-56)
+  url: https://www.nocarc.org/past-editions-proceedings
+- year: 2024
+  start: 2024-11-03
+  end: 2024-11-03
+  location: Austin, TX, USA (MICRO-57)
+  url: https://www.nocarc.org/
+  deadlines:
+  - kind: submission
+    date: 2024-08-12
+    label: Abstracts and full papers (full papers extended from 2024-07-29)
+  - kind: notification
+    date: 2024-09-02
+  - kind: camera_ready
+    date: 2024-09-16
+sources:
+- https://www.nocarc.org/
+- https://www.nocarc.org/submission
+- https://www.nocarc.org/committees
+- https://www.nocarc.org/past-editions-proceedings
+- https://easychair.org/cfp/nocarc2024
+- https://microarch.org/micro57/program/workshops.php
+- https://www.microarch.org/micro58/program/workshops.php
+- https://microarch.org/micro59/program/workshops-new.php
+last_verified: 2027-01-01

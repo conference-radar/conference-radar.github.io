@@ -1,0 +1,60 @@
+id: ny-cryptoday
+name: NY CryptoDay
+full_name: New York CryptoDay
+type: workshop
+tier: minor
+areas: [crypto]
+region: north-america
+language: english
+frequency: multiple-per-year
+organizer: Organizers from Amazon Web Services and Google with a New York area host (NYU, CUNY, Columbia University, JPMorgan)
+organizer_country: [usa]
+proceedings: None (talks only)
+archival: false
+fee: Free, registration mandatory (2027)
+typical:
+  conference_months: [1, 2, 5, 10]
+links:
+  website: https://nycryptoday.wordpress.com/
+notes:
+- One-day event to promote cryptography research in the New York area, running since 2010
+- Program of four invited 50-minute talks; no call for papers and no proceedings
+- "Held about three times a year; the last editions were at Columbia University (October 2025), City College (February 2026), NYU (May 2026) and JPMorgan (October 2026)"
+- Dates are announced on the blog about two and a half to four weeks ahead
+- Not listed in CORE ICORE2026
+editions:
+- year: 2026
+  label: May 2026
+  start: 2026-05-29
+  end: 2026-05-29
+  location: NYU Center for Data Science, New York, NY, USA
+  url: https://nycryptoday.wordpress.com/2026/05/
+- year: 2026
+  label: October 2026
+  start: 2026-10-02
+  end: 2026-10-02
+  location: JPMorgan, 270 Park Avenue, New York, NY, USA
+  url: https://nycryptoday.wordpress.com/2026/09/
+- year: 2027
+  label: January 2027
+  start: 2027-01-29
+  end: 2027-01-29
+  location: Warren Weaver Hall, NYU, New York, NY, USA
+  url: https://nycryptoday.wordpress.com/2026/12/31/cryptoday-nyu-friday-jan-29-2027/
+  status: confirmed
+  deadlines:
+  - kind: other
+    date: 2027-01-25
+    time: "23:59"
+    tz: EST
+    label: Registration (free but mandatory)
+sources:
+- https://nycryptoday.wordpress.com/
+- https://nycryptoday.wordpress.com/about/
+- https://nycryptoday.wordpress.com/2026/12/
+- https://nycryptoday.wordpress.com/2026/09/
+- https://nycryptoday.wordpress.com/2026/05/
+- https://nycryptoday.wordpress.com/2026/01/
+- https://nycryptoday.wordpress.com/2025/09/
+- https://portal.core.edu.au/conf-ranks/?search=CryptoDay&by=all&source=ICORE2026
+last_verified: 2027-01-01

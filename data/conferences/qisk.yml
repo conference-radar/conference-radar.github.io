@@ -1,0 +1,64 @@
+id: qisk
+name: QISK Annual Meeting
+full_name: Annual Meeting of the Quantum Information Society of Korea
+name_local: 한국양자정보학회 정기학술대회
+type: conference
+tier: domestic
+areas: [general, communications, crypto]
+region: korea
+language: korean
+frequency: annual
+organizer: Quantum Information Society of Korea (QISK, 한국양자정보학회)
+organizer_country: [korea]
+proceedings: Abstract book (PDF on the conference site)
+archival: false
+fee: 350,000 KRW member, 150,000 KRW student member, 460,000 KRW non-member, free for undergraduates (2027, pre-registration)
+typical:
+  deadline_months: [12]
+  conference_months: [2]
+links:
+  website: https://www.qisk.or.kr/
+notes:
+- Yearly domestic conference on quantum information, held with the society's general meeting; the 2027 edition is the 4th
+- Tracks are quantum computing, quantum communication, quantum sensing, quantum theory, quantum devices, quantum applications and quantum science
+- Abstracts in Korean or English on the society's template, for a contributed talk or a poster; society membership is needed to submit
+- The 2026 communication track had a special session on next-generation quantum cryptographic communication
+- In 2027, January 31 is a pre-conference day and the main conference runs from February 1 to 3
+- Held in Busan in 2024 and 2025, in Seoul in 2026 and in Gangneung in 2027
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-02-25
+  end: 2026-02-27
+  location: Seoul, Korea (SETEC)
+  url: https://www.qisk.or.kr/content/conferences/pre_reg_guide.php?id=53
+  deadlines:
+  - kind: other
+    date: 2026-01-31
+    label: Pre-registration
+- year: 2027
+  label: 4th annual meeting
+  start: 2027-01-31
+  end: 2027-02-03
+  location: Gangneung, Korea (Gangneung Convention Center)
+  url: https://www.qisk.or.kr/content/conferences/pre_greeting.php?id=59
+  deadlines:
+  - kind: submission
+    date: 2026-12-18
+    label: Abstracts (extended)
+  - kind: other
+    date: 2027-01-12
+    label: Pre-registration
+sources:
+- https://www.qisk.or.kr/content/conferences/list.php
+- https://www.qisk.or.kr/content/conferences/pre_reg_guide.php?id=59
+- https://www.qisk.or.kr/content/conferences/pre_greeting.php?id=59
+- https://www.qisk.or.kr/content/community/post_view.php?bt=11&post_id=650&page=1&id=59
+- https://www.qisk.or.kr/content/conferences/pre_reg_main.php?id=59
+- https://www.qisk.or.kr/content/conferences/pre_reg_guide.php?id=53
+- https://www.qisk.or.kr/content/conferences/pre_reg_program.php?id=53
+- https://sensors.or.kr/board/relatedor/article/289043
+- https://portal.core.edu.au/conf-ranks/?search=QISK&by=all&source=ICORE2026
+unverified:
+- Original 2027 abstract deadline (only the extended date is shown) and the 2026 abstract deadline
+last_verified: 2027-01-01

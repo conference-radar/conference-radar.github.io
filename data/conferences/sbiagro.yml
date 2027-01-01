@@ -1,0 +1,55 @@
+id: sbiagro
+name: SBIAgro
+full_name: Congresso Brasileiro de Agroinformática (Brazilian Conference on Digital Agriculture)
+name_local: Congresso Brasileiro de Agroinformática
+type: conference
+tier: domestic
+areas: [general, ai, data]
+region: latin-america
+language: mixed
+frequency: biennial
+organizer: SBIAgro (Associação Brasileira de Agroinformática)
+organizer_country: [other]
+proceedings: SBC OpenLib (SOL)
+archival: true
+acceptance_rate: 58% for full papers, 61% for short papers (2023)
+typical:
+  deadline_months: [10]
+  conference_months: [11, 12]
+links:
+  website: https://sites.google.com/usp.br/sbiagro2025
+notes:
+- Brazilian conference on computing in agriculture, organized by the Brazilian Association for Digital Agriculture (SBIAgro); held every two years since 1997 (odd years)
+- Topics include data science and machine learning, decision support systems, automation and robotics, sensing, connectivity and security applied to agriculture
+- Papers of 8 to 10 pages plus up to 2 pages of references, in Portuguese or English; double-blind review
+- Proceedings are published open access in the SBC OpenLib (SOL) digital library with a DOI for each paper
+- Also has a thesis and dissertation contest (CTD) and an undergraduate research contest (CIC)
+- Held in Natal in 2023 and fully online in 2025
+- Not listed in CORE ICORE2026
+editions:
+- year: 2025
+  start: 2025-12-10
+  end: 2025-12-12
+  location: Online
+  url: https://sites.google.com/usp.br/sbiagro2025
+  deadlines:
+  - kind: submission
+    date: 2025-10-27
+    label: Main track (extended from 2025-10-20)
+  - kind: notification
+    date: 2025-11-21
+    label: Main track
+  - kind: camera_ready
+    date: 2025-12-05
+    label: Final paper and presentation video (extended from 2025-12-01)
+sources:
+- https://sites.google.com/usp.br/sbiagro2025
+- https://sites.google.com/usp.br/sbiagro2025/início/sbiagro-main-track
+- https://sites.google.com/usp.br/sbiagro2025/início/sbiagro-sobre
+- https://sol.sbc.org.br/index.php/sbiagro
+- https://sbiagro.org/pt_br/
+- https://portal.core.edu.au/conf-ranks/?search=SBIAgro&by=all&source=ICORE2026
+unverified:
+- SBIAgro 2027 dates and place are not announced yet
+- The 2025 proceedings volume was not seen in SBC OpenLib, where the 2023 volume is still shown as the current one
+last_verified: 2027-01-01

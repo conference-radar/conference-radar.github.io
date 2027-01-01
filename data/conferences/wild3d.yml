@@ -1,0 +1,63 @@
+id: wild3d
+name: Wild3D
+full_name: Workshop on 3D Modeling, Reconstruction, and Generation in the Wild
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Wild3D workshop organizers, co-located with a major vision conference (ICCV 2025, ECCV 2026)
+organizer_country: [international]
+proceedings: None (posters only in 2026; 2025 papers were shown on the workshop website)
+archival: false
+typical:
+  deadline_months: [8, 9]
+  conference_months: [9, 10]
+links:
+  website: https://3d-in-the-wild.github.io/
+notes:
+- Workshop on modeling, reconstructing and generating static or dynamic 3D scenes from challenging in-the-wild images and video
+- Editions in 2024 (ECCV, Milan), 2025 (ICCV, Honolulu) and 2026 (ECCV, Malmö)
+- The 2026 edition had no paper review track, only a poster interest form; work already accepted elsewhere was welcome
+- The 2025 edition took 4-page extended abstracts and 8-page full papers through OpenReview, also non-archival
+- Half-day program of invited talks and a poster session in 2026
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: with ICCV 2025
+  start: 2025-10-20
+  end: 2025-10-20
+  location: Honolulu, Hawaii, USA (with ICCV 2025)
+  url: https://3d-in-the-wild.github.io/2025.html
+  deadlines:
+  - kind: submission
+    date: 2025-09-01
+    time: "23:59"
+    tz: PST
+  - kind: notification
+    date: 2025-09-12
+  - kind: camera_ready
+    date: 2025-09-19
+- year: 2026
+  label: with ECCV 2026
+  start: 2026-09-09
+  end: 2026-09-09
+  location: Malmö, Sweden (with ECCV 2026)
+  url: https://3d-in-the-wild.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-08-25
+    time: "23:59"
+    tz: AoE
+    label: Poster interest form
+  - kind: notification
+    date: 2026-08-28
+sources:
+- https://3d-in-the-wild.github.io/
+- https://3d-in-the-wild.github.io/2025.html
+- https://3d-in-the-wild.github.io/2024.html
+- https://portal.core.edu.au/conf-ranks/?search=Wild3D&by=all&source=ICORE2026
+unverified:
+- 2027 edition not announced
+last_verified: 2027-01-01

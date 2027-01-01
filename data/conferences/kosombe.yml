@@ -1,0 +1,80 @@
+id: kosombe
+name: KOSOMBE Conference
+full_name: Korean Society of Medical and Biological Engineering Spring and Autumn Conferences
+name_local: 대한의용생체공학회 춘계·추계학술대회
+type: conference
+tier: domestic
+areas: [general, ai, vision]
+region: korea
+language: korean
+frequency: multiple-per-year
+organizer: Korean Society of Medical and Biological Engineering (KOSOMBE, 대한의용생체공학회)
+organizer_country: [korea]
+proceedings: Abstract book (2-page extended abstracts, PDF on the conference site)
+archival: false
+fee: 300,000 KRW member, 350,000 KRW non-member, 200,000 KRW graduate student member (spring 2026, pre-registration)
+typical:
+  deadline_months: [4, 9]
+  conference_months: [5, 11]
+links:
+  website: https://www.kosombe.or.kr/
+notes:
+- Domestic biomedical engineering conferences, held in May and November
+- Topics include neural engineering, biosignal measurement, medical imaging, medical AI, biosensors and biochips, and biomedical optics
+- 2-page extended abstracts; authors who want an oral talk must also send a video of up to 5 minutes, and all others get a poster
+- The autumn 2026 conference was held together with APCMBE 2026, the 13th IFMBE Asian Pacific Conference on Medical and Biological Engineering, in English with 300-word abstracts and an optional paper in the Springer IFMBE Proceedings
+- Recent editions were in Jeju (spring 2025 and 2026), Gimhae (autumn 2025) and Seoul (autumn 2024)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: Spring 2026
+  start: 2026-05-07
+  end: 2026-05-09
+  location: Jeju, Korea (Jeju Shinhwa World)
+  url: https://www.kosombe.or.kr/register/2026_spring/main.html
+  deadlines:
+  - kind: submission
+    date: 2026-04-03
+    label: Abstracts for oral presentations, with video
+  - kind: submission
+    date: 2026-04-10
+    label: Abstracts for posters only (extended from 2026-04-03)
+  - kind: notification
+    date: 2026-04-17
+  - kind: other
+    date: 2026-04-24
+    label: Pre-registration (extended from 2026-04-17)
+- year: 2026
+  label: Autumn 2026 (with APCMBE 2026)
+  start: 2026-11-04
+  end: 2026-11-07
+  location: Daegu, Korea (EXCO)
+  url: https://www.apcmbe2026.org/
+  deadlines:
+  - kind: submission
+    date: 2026-09-18
+    label: Abstracts, first round (also the video deadline for oral presentations)
+  - kind: notification
+    date: 2026-10-02
+    label: First round
+  - kind: submission
+    date: 2026-10-08
+    label: Abstracts, final deadline
+  - kind: notification
+    date: 2026-10-12
+    label: Second round
+sources:
+- https://www.kosombe.or.kr/workshop/main.html
+- https://www.kosombe.or.kr/zevent/list.html
+- https://www.kosombe.or.kr/register/
+- https://www.kosombe.or.kr/register/2026_spring/abstract/info.html
+- https://www.kosombe.or.kr/register/2026_spring/entry/info.html
+- https://www.kosombe.or.kr/event/sub04.html
+- https://www.apcmbe2026.org/
+- https://www.apcmbe2026.org/index.php?GP=apcmbe/overview
+- https://www.apcmbe2026.org/index.php?GP=program/abs
+- https://portal.core.edu.au/conf-ranks/?search=KOSOMBE&by=all&source=ICORE2026
+unverified:
+- Spring 2027 conference not announced yet
+- The APCMBE 2026 abstracts page still shows 2026-10-02 and 2026-10-16 for the second round; the home page shows the later deadline 2026-10-08 and notification 2026-10-12 used here
+last_verified: 2027-01-01

@@ -1,0 +1,66 @@
+id: ismb-bearings
+name: ISMB (Magnetic Bearings)
+full_name: International Symposium on Magnetic Bearings
+type: conference
+tier: minor
+areas: [general, systems]
+region: worldwide
+language: english
+frequency: biennial
+organizer: Local host with an international advisory committee (2025 by the Japan Society of Mechanical Engineers)
+organizer_country: [international]
+proceedings: ISMB proceedings (open repository at magneticbearings.org)
+archival: true
+fee: 90,000 JPY regular, 45,000 JPY student, early registration (2025)
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3, 7]
+  conference_months: [8]
+links:
+  website: https://www.magneticbearings.org/
+notes:
+- Main international meeting on active and passive magnetic bearings, bearingless motors, rotor dynamics, control and maglev
+- Held every two years since 1988, rotating between Europe, Asia and the Americas
+- Digest submission first, then a full paper
+- All ISMB papers are hosted in the repository of the magneticbearings.org portal (Linz Center of Mechatronics)
+- Not the bioinformatics conference ISMB (Intelligent Systems for Molecular Biology)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: ISMB19
+  start: 2025-08-19
+  end: 2025-08-22
+  location: Otsu, Japan
+  url: https://www.jsme.or.jp/conference/ismb19/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2025-03-28
+    label: Digests (extended from 2025-03-01)
+  - kind: notification
+    date: 2025-05-16
+    label: Moved from 2025-04-15
+  - kind: submission
+    date: 2025-07-14
+    label: Final papers (extended from 2025-06-15)
+- year: 2027
+  label: ISMB20
+  start: 2027-08-16
+  end: 2027-08-19
+  location: Nanjing, China
+  url: https://ismb20.scimeeting.cn/
+  status: confirmed
+sources:
+- https://www.magneticbearings.org/
+- https://www.magneticbearings.org/related-events
+- https://www.magneticbearings.org/event/
+- https://www.magneticbearings.org/history-of-ismb/
+- https://www.magneticbearings.org/publications/
+- https://www.jsme.or.jp/conference/ismb19/
+- https://www.jsme.or.jp/event/25-201/
+- https://jsme.or.jp/conference/ismb19/img/CFP_ISMB19.pdf
+- https://portal.core.edu.au/conf-ranks/?search=ISMB&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The ISMB20 site blocked automated access, so its deadlines are not listed; its dates and city are from the magneticbearings.org portal

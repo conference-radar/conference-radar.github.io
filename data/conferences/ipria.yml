@@ -1,0 +1,42 @@
+id: ipria
+name: IPRIA
+full_name: International Conference on Pattern Recognition and Image Analysis
+type: conference
+tier: minor
+areas: [vision, ai]
+region: middle-east
+frequency: biennial
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+links:
+  website: https://ipria2025.lahijan.iau.ir
+notes:
+- Iranian conference on pattern recognition, image processing and computer vision, held every two years in a different city
+- Recent editions in Tehran (4th, 2019), Kashan (5th, 2021), Qom (6th, 2023) and Lahijan (7th, 2025)
+- The month changes between editions (March 2019, April 2021, February 2023, September 2025)
+- Different from IbPRIA, the Iberian conference with a similar name
+- Not listed in ICORE2026
+editions:
+- year: 2023
+  label: 6th IPRIA
+  start: 2023-02-14
+  end: 2023-02-16
+  location: Qom, Iran
+- year: 2025
+  label: 7th IPRIA
+  start: 2025-09-24
+  end: 2025-09-25
+  location: Lahijan, Iran
+  url: https://ipria2025.lahijan.iau.ir
+sources:
+- https://api.crossref.org/works/10.1109/ipria68579.2025
+- https://www.proceedings.com/content/083/083209webtoc.pdf
+- https://api.crossref.org/works/10.1109/ipria59240.2023
+- https://api.crossref.org/works/10.1109/ipria53572.2021
+- https://api.crossref.org/works/10.1109/ipria46979.2019
+- https://portal.core.edu.au/conf-ranks/?search=IPRIA&by=all&source=ICORE2026
+unverified:
+- The conference website could not be opened (checked 2027-01-01); dates and places come from the records that IEEE registered and the front matter of the IEEE proceedings
+- Submission deadlines of the 2025 edition and the date of the next edition are not confirmed
+last_verified: 2027-01-01

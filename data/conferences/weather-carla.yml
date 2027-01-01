@@ -1,0 +1,59 @@
+id: weather-carla
+name: LAC Weather Forecasting (CARLA)
+full_name: Latin America and Caribbean Advances on Weather Forecasting Workshop
+type: workshop
+tier: minor
+areas: [systems, ai]
+region: latin-america
+language: english
+frequency: annual
+organizer: Chairs from CyberColombia, INPE (Brazil), NCAR (USA) and Ecopetrol in 2026; co-located with CARLA
+organizer_country: [other, usa]
+proceedings: CEUR Workshop Proceedings (2026 call); selected full papers in the journal Avances en Ciencias e Ingenieria
+archival: true
+typical:
+  deadline_months: [7, 8]
+  conference_months: [9]
+links:
+  website: https://carlaconference.org/previous_editions/2026/workshop-weather/
+notes:
+- Full-day workshop of CARLA, the Latin American High Performance Computing Conference
+- Weather and climate models on HPC clusters and clouds (WRF, MPAS, MONAN), AI weather models and regional cooperation
+- Full papers of 8 to 15 pages with single-blind review by at least two experts, or a 1 to 2 page abstract for a technical or user experience talk
+- The programs consist mostly of invited and technical talks
+- Attendance requires registration for CARLA
+editions:
+- year: 2025
+  label: 1st edition
+  start: 2025-09-23
+  end: 2025-09-23
+  location: Kingston, Jamaica (co-located with CARLA 2025)
+  url: https://carlaconference.org/previous_editions/2025/index.html%3Fp=317.html
+  deadlines:
+  - kind: submission
+    date: 2025-08-15
+    label: Papers and technical talks
+  - kind: notification
+    date: 2025-08-22
+  - kind: camera_ready
+    date: 2025-09-05
+- year: 2026
+  label: 2nd edition
+  start: 2026-09-22
+  end: 2026-09-22
+  location: Cordoba, Argentina (co-located with CARLA 2026)
+  url: https://carlaconference.org/previous_editions/2026/workshop-weather/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-07-19
+    label: Workshop abstract submission
+  - kind: notification
+    date: 2026-07-26
+sources:
+- https://carlaconference.org/previous_editions/2026/workshop-weather/
+- https://carlaconference.org/previous_editions/2025/index.html%3Fp=317.html
+last_verified: 2027-01-01
+unverified:
+- The 2026 page names both CEUR and the journal Avances en Ciencias e Ingenieria for papers; no published volume was found
+- Whether the workshop returns at CARLA 2027

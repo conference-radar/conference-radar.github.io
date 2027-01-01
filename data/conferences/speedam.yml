@@ -1,0 +1,58 @@
+id: speedam
+name: SPEEDAM
+full_name: International Symposium on Power Electronics, Electrical Drives, Automation and Motion
+type: conference
+tier: minor
+areas: [general]
+region: europe
+language: english
+frequency: biennial
+organizer: University of Naples Federico II with the University of Cassino and Southern Lazio and Politecnico di Milano
+organizer_country: [europe]
+proceedings: IEEE Xplore
+archival: true
+fee: 900 EUR, 870 EUR IEEE or IEEJ member, 500 EUR student (2024, early payment)
+typical:
+  deadline_months: [1, 3]
+  conference_months: [6]
+links:
+  website: https://www.speedam.org/
+notes:
+- Power electronics, electrical machines and drives, smart grids, power quality, traction, industrial automation, renewables, storage and electric vehicles
+- Held in June in southern Italy -> Amalfi 2018, Sorrento 2020 and 2022, Ischia 2024 (27th edition)
+- The 2026 symposium was canceled; the organizers plan the next one for June 2027
+- Full paper of at least 5 pages is submitted directly, with blind review by 2 reviewers; 6 pages recommended and 8 at most for the final version
+- The site lists the IEEE Industry Applications, Industrial Electronics, Power Electronics, and Power and Energy societies as technical co-sponsors
+- A student fee does not cover a paper; each paper needs a full conference fee (2024)
+editions:
+- year: 2024
+  label: 27th edition
+  start: 2024-06-19
+  end: 2024-06-21
+  location: Ischia, Italy
+  url: https://www.speedam.org/
+  deadlines:
+  - kind: submission
+    date: 2024-03-18
+    label: Provisional full paper (extended from 2024-01-31)
+  - kind: notification
+    date: 2024-04-15
+  - kind: camera_ready
+    date: 2024-05-10
+- year: 2027
+  location: Italy
+  url: https://www.speedam.org/
+  status: tentative
+sources:
+- https://www.speedam.org/
+- https://www.speedam.org/?p=1999
+- https://www.speedam.org/?page_id=953
+- https://www.speedam.org/?page_id=957
+- https://www.speedam.org/?page_id=959
+- https://www.speedam.org/?page_id=971
+- http://registration.speedam.org/SPEEDAM_2024_CFP.pdf
+- https://api.crossref.org/works?query.bibliographic=SPEEDAM+2024&filter=from-pub-date:2024-01,until-pub-date:2024-12-31,type:proceedings-article
+- https://portal.core.edu.au/conf-ranks/?search=SPEEDAM&by=all&source=ICORE2026
+unverified:
+- The 2027 page gives only "June xx-yy, 2027, Italy"; exact dates, city and deadlines are not announced (checked 2027-01-01)
+last_verified: 2027-01-01

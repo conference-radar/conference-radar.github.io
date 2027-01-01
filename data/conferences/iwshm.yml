@@ -1,0 +1,65 @@
+id: iwshm
+name: IWSHM
+full_name: International Workshop on Structural Health Monitoring
+type: conference
+tier: minor
+areas: [general, ai]
+region: north-america
+language: english
+frequency: biennial
+organizer: Stanford University (Department of Aeronautics and Astronautics), with ETSI Aeronautics, Madrid
+organizer_country: [usa]
+proceedings: DEStech Publications (Structural Health Monitoring volumes)
+archival: true
+fee: 1,100 USD full package, 850 USD student (2025)
+typical:
+  deadline_months: [2]
+  conference_months: [9]
+links:
+  website: https://iwshm2027.stanford.edu/
+notes:
+- Biennial event on structural health monitoring at Stanford University; the 15th edition was in 2025
+- Topics include sensors and sensor networks, signal processing, physics-based AI, digital twins, edge computing and data management and encryption
+- Selection by a one-page abstract (at least 300 words) with key figures, then a full paper
+- All accepted papers appear in a special proceedings volume; the 2025 volume is on the DEStech proceedings site
+- Engineering rather than computer science; EWSHM is the European event in the same field
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 15th edition
+  start: 2025-09-09
+  end: 2025-09-11
+  location: Stanford University, Stanford, CA, USA
+  url: https://iwshm2025.stanford.edu/
+  status: confirmed
+  deadlines:
+  - kind: notification
+    date: 2025-03-01
+    label: Abstract acceptance
+  - kind: submission
+    date: 2025-05-15
+    label: Full papers (extended deadline)
+- year: 2027
+  start: 2027-08-31
+  end: 2027-09-02
+  location: Stanford University, Stanford, CA, USA
+  url: https://iwshm2027.stanford.edu/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2027-02-01
+  - kind: notification
+    date: 2027-03-01
+    label: Abstract acceptance
+  - kind: submission
+    date: 2027-05-01
+    label: Full papers
+sources:
+- https://iwshm2027.stanford.edu/
+- https://iwshm2027.stanford.edu/call_for_paper
+- https://iwshm2027.stanford.edu/abstract-submission
+- https://iwshm2025.stanford.edu/
+- https://iwshm2025.stanford.edu/registration
+- https://www.dpi-proceedings.com/index.php/shm2025
+- https://portal.core.edu.au/conf-ranks/?search=IWSHM&by=all&source=ICORE2026
+last_verified: 2027-01-01

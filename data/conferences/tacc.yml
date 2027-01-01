@@ -1,0 +1,68 @@
+id: tacc
+name: TACC
+full_name: Tunisian-Algerian Joint Conference on Applied Computing
+type: conference
+tier: minor
+areas: [software, ai, systems, general]
+region: africa
+language: english
+frequency: irregular
+organizer: LIRE Laboratory (Constantine 2 University, Algeria) and ReDCAD (University of Sfax, Tunisia)
+organizer_country: [other]
+proceedings: CEUR Workshop Proceedings
+archival: true
+acceptance_rate: 38% (2024, 18/47)
+typical:
+  deadline_months: [9, 10]
+  conference_months: [11, 12]
+links:
+  website: https://www.redcad.org/events/tacc2025/
+notes:
+- Joint conference of the LIRE laboratory in Constantine and the ReDCAD laboratory in Sfax
+- Alternates between Tunisia (Tabarka 2021, Sousse 2023 and 2025) and Algeria (Constantine 2022, 2024)
+- Peer-reviewed; the 2021 to 2024 editions are published in open access on CEUR-WS, and 2025 used the CEUR-WS paper format
+- Papers up to 12 pages in 2025 (8 pages in 2024), written in English, submitted through Microsoft CMT
+- Papers on software engineering, IoT and edge computing, deep learning and language processing
+- "Acceptance: 18 of 47 papers in 2024, 18 of 44 in 2023, 11 of 18 in 2022"
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  start: 2024-12-17
+  end: 2024-12-18
+  location: Constantine, Algeria
+  url: https://www.redcad.org/events/tacc2024/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2024-10-18
+    label: Papers (extended from 2024-09-10)
+  - kind: notification
+    date: 2024-11-08
+  - kind: camera_ready
+    date: 2024-12-06
+- year: 2025
+  start: 2025-11-20
+  end: 2025-11-22
+  location: Sousse, Tunisia
+  url: https://www.redcad.org/events/tacc2025/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-09-10
+    label: Regular papers
+  - kind: notification
+    date: 2025-10-12
+  - kind: camera_ready
+    date: 2025-10-28
+sources:
+- https://www.redcad.org/events/tacc2025/
+- https://www.redcad.org/events/tacc2024/
+- https://ceur-ws.org/Vol-3973/
+- https://ceur-ws.org/Vol-3642/
+- https://ceur-ws.org/Vol-3333/
+- https://ceur-ws.org/Vol-3067/
+- https://portal.core.edu.au/conf-ranks/?search=TACC&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- No edition after 2025 was found
+- The CEUR-WS volume for 2025 was not on the CEUR-WS list when checked

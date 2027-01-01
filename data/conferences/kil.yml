@@ -1,0 +1,50 @@
+id: kil
+name: KiL
+full_name: International Workshop on Knowledge-infused Learning
+type: workshop
+tier: minor
+areas: [ai, nlp, data]
+region: worldwide
+language: english
+frequency: irregular
+paused: Not among the KDD 2025 or KDD 2026 workshops (checked 2027-01-01)
+organizer: University of Maryland Baltimore County, Samsung Research, Booz Allen Hamilton, Amazon and Ohio State University (2024 organizers)
+organizer_country: [usa]
+proceedings: CEUR-WS
+archival: true
+typical:
+  deadline_months: [5]
+  conference_months: [8]
+links:
+  website: https://kil-workshop.github.io/
+notes:
+- Combines symbolic knowledge with statistical learning; the 2024 theme was consistent, reliable, explainable and safe LLMs
+- Co-located with ACM KDD in 2020, 2023 and 2024 (4th edition), and with The Knowledge Graph Conference in 2021
+- Full papers up to 9 pages, position papers and demos 4 to 6 pages, short papers 6 pages, including references (2024)
+- Double-blind review through OpenReview; work under review or recently accepted elsewhere was also welcome
+- 2024 papers appeared in a joint CEUR-WS volume with the DL4KG workshop
+editions:
+- year: 2024
+  label: 4th KiL, with KDD 2024
+  start: 2024-08-26
+  end: 2024-08-26
+  location: Barcelona, Spain
+  url: https://kil-workshop.github.io/
+  deadlines:
+  - kind: submission
+    date: 2024-05-31
+    label: Papers (extended from 2024-05-25)
+  - kind: notification
+    date: 2024-06-27
+    label: (extended from 2024-06-21)
+  - kind: camera_ready
+    date: 2024-07-07
+    label: (extended from 2024-06-30)
+sources:
+- https://kil-workshop.github.io/
+- https://ceur-ws.org/Vol-3894/
+- https://kdd.org/kdd2025/workshops/
+- https://kdd2026.kdd.org/workshops/
+unverified:
+- Whether a fifth edition is planned
+last_verified: 2027-01-01

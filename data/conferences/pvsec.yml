@@ -1,0 +1,87 @@
+id: pvsec
+name: PVSEC
+full_name: International Photovoltaic Science and Engineering Conference
+type: conference
+tier: minor
+areas: [general]
+region: asia-pacific
+language: english
+frequency: annual
+organizer: PVSEC International Advisory Committee with a yearly local host
+organizer_country: [international]
+proceedings: PVSEC Proceedings (own electronic volume with ISBN in 2025); special issues in journals such as the Japanese Journal of Applied Physics
+archival: true
+fee: 500 USD (2026, regular, early bird); 150 USD for students
+typical:
+  deadline_months: [6, 7]
+  conference_months: [11]
+links:
+  website: https://pvsec.org/
+notes:
+- Asia-Pacific counterpart of IEEE PVSC (USA) and EU PVSEC (Europe), running since 1984
+- Covers solar cell materials and processes, modules, photovoltaic systems, grid integration, energy management and policy
+- Every four years it merges with IEEE PVSC and EU PVSEC into the World Conference on Photovoltaic Energy Conversion (WCPEC); the 2026 edition was WCPEC-9
+- Selection is by abstract (1 page in 2025); manuscripts for the proceedings come later
+- The 2025 proceedings are a peer-reviewed volume (ISBN 978-974-456-842-7) offered for download on the conference site
+- The 2026 WCPEC edition lists only journal special issues as publications, among them the IEEE Journal of Photovoltaics
+- PVSEC-36 had 462 participants, 34% of them students, and 500 abstracts
+- "Recent hosts: Shenzhen (2023), Numazu (2024), Bangkok (2025), Daejeon (2026); next Hefei (2027), Yokohama (2028), New Delhi (2029), Jeju (2030)"
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: PVSEC-36
+  start: 2025-11-09
+  end: 2025-11-14
+  location: Chulalongkorn University, Bangkok, Thailand
+  url: https://www.pvsec-36.com/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-07-31
+    time: "23:59"
+    tz: UTC+7
+    label: Abstracts (extended from 2025-06-30)
+  - kind: notification
+    date: 2025-08-15
+  - kind: camera_ready
+    date: 2025-12-15
+    label: Proceedings manuscripts (extended from 2025-11-30)
+- year: 2026
+  label: PVSEC-37, held as WCPEC-9
+  start: 2026-11-15
+  end: 2026-11-20
+  location: Daejeon Convention Center, Daejeon, Korea
+  url: https://wcpec-9.com/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-07-20
+    label: Abstracts
+  - kind: notification
+    date: 2026-08-26
+- year: 2027
+  label: PVSEC-38
+  start: 2027-11-08
+  end: 2027-11-12
+  location: Hefei, China
+  url: https://www.pvsec-38.com/
+  status: confirmed
+sources:
+- https://pvsec.org/
+- https://pvsec.org/conference/future-conference.html
+- https://pvsec.org/history/previous-conferences.html
+- https://pvsec.org/history/technical_digest.html
+- https://pvsec.org/_userdata/Call_for_papers/PVSEC-36_Leaflet-v3.pdf
+- https://pvsec.org/_userdata/Final_report/Final_Report_PVSEC-36.pdf
+- https://www.pvsec-36.com/pvsec36v4/pvsec36v4.php
+- https://www.pvsec-36.com/pvsec36v4/pvsec36v4.php?main1=public&menu1=present&submenu1=proceedings
+- https://wcpec-9.com/en/main
+- https://wcpec-9.com/en/history
+- https://wcpec-9.com/en/publications
+- https://wcpec-9.com/en/registration_guideline
+- https://www.pvsec-38.com/
+- https://portal.core.edu.au/conf-ranks/?search=PVSEC&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The PVSEC-38 site shows an abstract deadline "extended to" 2027-07-21 and notification on 2027-08-15, but much of that site is still copied from PVSEC-34 (2023), so these dates are not recorded as deadlines yet
+- Publication outlet of PVSEC-38 not announced

@@ -1,0 +1,74 @@
+id: leap-corl
+name: LEAP (CoRL)
+full_name: Workshop on Learning Effective Abstractions for Planning
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Workshop organizers (2026 from AI2, Notre Dame, Princeton, George Mason, Georgia Tech, TU Darmstadt, Stanford and CMU), co-located with CoRL
+organizer_country: [usa, europe]
+proceedings: None (accepted papers posted on OpenReview)
+archival: false
+rank:
+  core: Unranked
+typical:
+  deadline_months: [9, 10]
+  conference_months: [9, 11]
+links:
+  website: https://leap-workshop.github.io/
+notes:
+- Robotics workshop on learned abstractions for planning, covering task and motion planning, hierarchical reinforcement learning, neuro-symbolic methods, world models and language models
+- Held with CoRL every year since 2023 (Atlanta, Munich, Seoul, Austin)
+- Long papers of up to 8 pages and short papers of up to 4 pages (2025 call)
+- No copyright transfer; work under review or accepted at other venues could be submitted, except papers accepted at the main CoRL conference (2025 call)
+- Early and late submission deadlines; the early one is meant for authors who need time for visas or funding (2025 call)
+- "Submissions received: 26 (2023), 55 (2024)"
+- Different from LEAP-HRI, the workshop on long-term human-robot interaction
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 3rd LEAP
+  start: 2025-09-27
+  end: 2025-09-27
+  location: Seoul, South Korea (with CoRL 2025)
+  url: https://leap-workshop.github.io/leap2025.html
+  deadlines:
+  - kind: submission
+    date: 2025-08-20
+    label: Early deadline
+  - kind: submission
+    date: 2025-09-05
+    label: Late deadline
+  - kind: camera_ready
+    date: 2025-09-22
+- year: 2026
+  label: 4th LEAP
+  start: 2026-11-12
+  end: 2026-11-12
+  location: Austin, TX, USA (with CoRL 2026)
+  url: https://leap-workshop.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-09-18
+    label: Early deadline
+  - kind: submission
+    date: 2026-10-07
+    time: "23:59"
+    tz: AoE
+    label: Late deadline
+  - kind: notification
+    date: 2026-10-24
+  - kind: camera_ready
+    date: 2026-11-12
+sources:
+- https://leap-workshop.github.io/
+- https://leap-workshop.github.io/leap2025.html
+- https://leap-workshop.github.io/leap2024.html
+- https://leap-workshop.github.io/leap2023.html
+- https://openreview.net/group?id=robot-learning.org/CoRL/2026/Workshop/LEAP
+- https://portal.core.edu.au/conf-ranks/?search=LEAP&by=all&source=ICORE2026
+unverified:
+- No 2027 edition announced as of 2027-01-01
+last_verified: 2027-01-01

@@ -1,0 +1,67 @@
+id: robophilosophy
+name: Robophilosophy
+full_name: Robophilosophy Conference Series
+type: conference
+tier: minor
+areas: [ai, general]
+region: europe
+language: english
+frequency: biennial
+organizer: Aarhus University (Research Unit for Robophilosophy and Integrative Social Robotics) with a host university (University College Dublin in 2026)
+organizer_country: [europe]
+proceedings: Springer LNCS
+archival: true
+typical:
+  deadline_months: [2, 3]
+  conference_months: [8]
+links:
+  website: https://cas.au.dk/en/robophilosophy/conferences
+notes:
+- Interdisciplinary conference on social robotics, human-robot interaction and robot ethics, led by philosophy and the social sciences
+- Springer LNCS proceedings for 2026; the 2014 to 2020 proceedings were published by IOS Press
+- Held every two years since 2014 in Europe (Aarhus 2014, 2016, 2020 and 2024, Vienna 2018, Helsinki 2022, Dublin 2026)
+- Full papers of 3000 to 5000 words with double-blind review by 3 reviewers; posters, art installations, workshops and panels are also accepted
+- Hybrid since 2020
+- The 2026 call asked authors not to use generative AI in submissions
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  start: 2024-08-20
+  end: 2024-08-23
+  location: Aarhus, Denmark
+  url: https://cas.au.dk/en/robophilosophy/conferences/rpc2024
+- year: 2026
+  label: 7th conference
+  start: 2026-08-11
+  end: 2026-08-14
+  location: Dublin, Ireland (hybrid)
+  url: https://www.ucd.ie/robophilosophy2026/
+  deadlines:
+  - kind: other
+    date: 2026-01-15
+    tz: AoE
+    label: Workshop and panel proposals
+  - kind: submission
+    date: 2026-02-06
+    tz: AoE
+    label: Posters, art installations and performances
+  - kind: submission
+    date: 2026-03-15
+    tz: AoE
+    label: Research papers (extended from 2026-02-06)
+  - kind: notification
+    date: 2026-04-30
+    label: Research papers (moved from 2026-04-13)
+  - kind: camera_ready
+    date: 2026-06-01
+sources:
+- https://www.ucd.ie/robophilosophy2026/
+- https://sites.google.com/view/robophilosophy2026
+- https://sites.google.com/view/robophilosophy2026/call-for-submissions
+- https://cas.au.dk/en/robophilosophy/conferences
+- https://cas.au.dk/en/robophilosophy/conferences/rpc2024
+- https://cas.au.dk/en/robophilosophy/publications/conference-research-output
+- https://cas.au.dk/en/robophilosophy/news-and-events/show/artikel/two-risr-works-accepted-for-robophilosophy-proceedings
+unverified:
+- No 2028 edition announced as of 2027-01-01
+last_verified: 2027-01-01

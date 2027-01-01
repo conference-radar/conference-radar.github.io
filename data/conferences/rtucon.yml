@@ -1,0 +1,41 @@
+id: rtucon
+name: RTUCON
+full_name: IEEE International Scientific Conference on Power and Electrical Engineering of Riga Technical University
+type: conference
+tier: minor
+areas: [general]
+region: europe
+language: english
+frequency: annual
+organizer: Riga Technical University
+organizer_country: [europe]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  deadline_months: [8]
+  conference_months: [10]
+links:
+  website: http://www.conference.rtu.lv
+notes:
+- Annual power and electrical engineering conference of Riga Technical University (66th edition in 2025), held in Riga, Latvia
+- Topics include power electronics, electrical machines and drives, smart grids, and information technology in power engineering
+- In-person lectures only; draft papers of 4 pages, final papers of 4 to 10 pages in IEEE format, submitted via EasyChair
+- Separate from ITMS, the information technology conference of the same university
+- Not listed in CORE ICORE2026
+editions:
+- year: 2025
+  start: 2025-10-23
+  end: 2025-10-25
+  location: Riga, Latvia (Riga Technical University)
+  url: https://easychair.org/cfp/RTUCON2025
+  deadlines:
+  - kind: submission
+    date: 2025-08-01
+sources:
+- https://easychair.org/cfp/RTUCON2025
+- https://api.crossref.org/works/10.1109/rtucon67996.2025
+- https://api.crossref.org/works/10.1109/rtucon62997.2024
+- https://portal.core.edu.au/conf-ranks/?search=RTUCON&by=all&source=ICORE2026
+unverified:
+- The conference website could not be opened on 2027-01-01, so the dates of the 2026 edition are not confirmed
+last_verified: 2027-01-01

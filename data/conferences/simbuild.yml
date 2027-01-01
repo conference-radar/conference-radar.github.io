@@ -1,0 +1,63 @@
+id: simbuild
+name: SimBuild
+full_name: IBPSA-USA SimBuild Conference
+type: conference
+tier: minor
+areas: [general]
+region: north-america
+language: english
+frequency: biennial
+organizer: IBPSA-USA (US affiliate of the International Building Performance Simulation Association)
+organizer_country: [usa]
+proceedings: SimBuild Conference Proceedings (ISSN 3068-0611, open online at publications.ibpsa.org)
+archival: true
+typical:
+  deadline_months: [8, 10]
+  conference_months: [5]
+links:
+  website: https://simbuild.ibpsa.us/
+notes:
+- US conference on building performance simulation, with peer-reviewed papers, short talks and seminars
+- The research conference with papers is held in even years; proceedings go back to 2004
+- "From 2027 the odd years get a practitioner event without papers, SimBuild: In Practice (Seattle, 2027-05-24 to 2027-05-28; call for presentations closes 2027-01-22)"
+- Two stages for papers, an extended abstract first and then a full paper
+- 2026 had over 250 attendees and 80 peer-reviewed papers from an initial pool of 168 abstracts
+- Co-hosted with ASHRAE from 2014 to 2022, independent again since 2024
+- Application venue for building engineering, not a core computer science one
+editions:
+- year: 2026
+  label: 12th SimBuild
+  start: 2026-05-20
+  end: 2026-05-22
+  location: Hyatt Regency, Minneapolis, USA
+  url: https://www.ibpsa.us/conferences/ibpsa-usa-2026-simbuild-recap/
+  deadlines:
+  - kind: abstract
+    date: 2025-08-04
+    label: Extended abstracts
+  - kind: submission
+    date: 2025-10-27
+    label: Full papers
+  - kind: notification
+    date: 2026-01-12
+    label: First round
+  - kind: other
+    date: 2026-02-02
+    label: Revised papers
+  - kind: notification
+    date: 2026-03-09
+    label: Final acceptance
+  - kind: camera_ready
+    date: 2026-03-23
+sources:
+- https://simbuild.ibpsa.us/
+- https://simbuild.ibpsa.us/call-for-submissions/
+- https://www.ibpsa.us/conferences/
+- https://www.ibpsa.us/conferences/ibpsa-usa-2026-simbuild-recap/
+- https://publications.ibpsa.org/simbuild-conference-proceedings/
+- https://onebuilding.org/archive-part2/bldg-sim-onebuilding.org/2025-September/005223.html
+- https://onebuilding.org/archive-part2/bldg-sim-onebuilding.org/2025-July/005201.html
+last_verified: 2027-01-01
+unverified:
+- The 2026 deadlines come from the calls posted by the scientific committee chair on the BLDG-SIM list; the abstract and full paper deadlines may have been extended later (the 2026 call page is no longer online)
+- Dates and place of the 2028 research conference not announced yet

@@ -1,0 +1,56 @@
+id: rast
+name: RAST
+full_name: International Conference on Recent Advances in Air and Space Technologies
+type: conference
+tier: minor
+areas: [general, communications, systems, security]
+region: middle-east
+language: english
+frequency: irregular
+organizer: National Defence University, Turkish Air Force Academy
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  deadline_months: [3]
+  conference_months: [5, 6]
+links:
+  website: https://rast.org.tr/
+notes:
+- Aerospace conference with electronics and computing topics -> remote sensing, GNSS and avionics, signal processing, unmanned systems, AI in aerospace, electronic warfare and cyber attacks
+- Technically co-sponsored by the IEEE Aerospace and Electronic Systems Society (2026)
+- Every edition since 2003 was in Istanbul; named Recent Advances in Space Technologies until 2019
+- The organizers call it biennial, but the last gaps were longer (2019, 2023, 2026)
+- Full papers of 6 pages with peer review; student paper competition
+- Extended versions of selected papers are considered for the Journal of Aeronautics and Space Technologies
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-05-13
+  end: 2026-05-15
+  location: Istanbul, Türkiye
+  url: https://rast.org.tr/
+  deadlines:
+  - kind: other
+    date: 2026-02-20
+    label: Special session proposals
+  - kind: submission
+    date: 2026-03-01
+    label: Full papers
+  - kind: notification
+    date: 2026-04-05
+  - kind: other
+    date: 2026-04-12
+    label: Registration
+sources:
+- https://muweb.mu.edu.tr/Newfiles/1812/1812/RAST%202026%20afi%C5%9F%202.pdf
+- https://ieee-aess.org/event/conference/2026-11th-international-conference-recent-advances-air-and-space-technologies
+- https://api.crossref.org/works/10.1109/rast69551.2026
+- https://api.crossref.org/works/10.1109/rast57548.2023
+- https://api.crossref.org/works/10.1109/rast45716.2019
+- https://api.crossref.org/works?query.title=Recent+Advances+in+Space+Technologies&filter=type:proceedings&rows=20&select=DOI,title,event
+- https://portal.core.edu.au/conf-ranks/?search=RAST&by=all&source=ICORE2026
+unverified:
+- Deadlines come from the official call for papers as posted by a Turkish university; rast.org.tr could not be opened on 2027-01-01, so a later extension cannot be ruled out
+- Date of the 12th edition not announced as far as could be checked
+last_verified: 2027-01-01

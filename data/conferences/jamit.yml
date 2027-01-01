@@ -1,0 +1,69 @@
+id: jamit
+name: JAMIT
+full_name: Annual Meeting of the Japanese Society of Medical Imaging Technology
+name_local: 日本医用画像工学会大会
+type: conference
+tier: domestic
+areas: [vision, ai]
+region: japan
+language: japanese
+frequency: annual
+organizer: Japanese Society of Medical Imaging Technology (JAMIT, 日本医用画像工学会)
+organizer_country: [japan]
+proceedings: None (participants only)
+archival: false
+fee: 15,000 JPY member, 4,000 JPY student member, 28,000 JPY non-member, 6,000 JPY non-member student (2026)
+typical:
+  deadline_months: [3]
+  conference_months: [7]
+links:
+  website: http://www.jamit.jp/
+notes:
+- National conference on medical imaging, covering image recognition, computer-aided diagnosis, reconstruction, CT, MRI, nuclear medicine and medical robots
+- The first author must be a member of the society
+- Apply with a talk title and abstract, then send a 2-page paper after acceptance
+- The proceedings are a download protected by a password given to members and participants
+- Optional reviewed track, in which a full paper goes to the society journal Medical Imaging Technology (J-STAGE) with a fast review
+- Presentations are on site only, with no streaming (2026)
+- The 2025 edition had 121 general presentations, all as posters
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 45th conference
+  start: 2026-07-05
+  end: 2026-07-07
+  location: Toyoda Auditorium, Nagoya University, Nagoya, Japan
+  url: https://jamit2026.jamit.jp/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-03-31
+    label: Presentation application (extended from 2026-03-16)
+  - kind: camera_ready
+    date: 2026-05-29
+    time: "17:00"
+    tz: JST
+    label: 2-page proceedings paper
+  - kind: other
+    date: 2026-07-30
+    label: Journal paper for the reviewed track
+- year: 2027
+  label: 46th conference
+  start: 2027-07-29
+  end: 2027-07-31
+  location: Arcrea Himeji, Himeji, Hyogo, Japan
+  url: https://jamit2027.jamit.jp/
+  status: confirmed
+sources:
+- https://jamit2027.jamit.jp/
+- https://jamit2027.jamit.jp/outline.html
+- https://jamit2026.jamit.jp/outline.html
+- https://jamit2026.jamit.jp/abstract.html
+- https://jamit2026.jamit.jp/proceedings.html
+- https://jamit2026.jamit.jp/proceedings_mit.html
+- https://jamit2026.jamit.jp/participants.html
+- http://www.jamit.jp/mit/newsletter/JAMIT_NL_No.52.pdf
+- https://portal.core.edu.au/conf-ranks/?search=JAMIT&by=all&source=ICORE2026
+unverified:
+- The 2027 application deadline is not announced yet
+last_verified: 2027-01-01

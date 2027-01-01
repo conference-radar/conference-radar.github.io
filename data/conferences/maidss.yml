@@ -1,0 +1,71 @@
+id: maidss
+name: MAIDSS
+full_name: International Conference on Modern Artificial Intelligence and Data Science Systems
+type: conference
+tier: minor
+areas: [ai, data]
+region: africa
+language: english
+frequency: irregular
+organizer: Faculty of Sciences, Mohammed V University in Rabat
+organizer_country: [other]
+proceedings: Springer Studies in Computational Intelligence
+archival: true
+indexing: [Scopus]
+rank:
+  core: Unranked
+typical:
+  deadline_months: [11, 12]
+  conference_months: [1, 2]
+links:
+  website: https://maidss.org/
+notes:
+- Covers AI, data science and their applications in business, communications, security and society
+- Started as MISC in 2018 and 2020, then ran as MAIDSS in 2022, 2024, 2026 and 2027
+- Full papers of 12 to 20 pages and short papers of 6 to 8 pages in the Springer template
+- Peer reviewed by at least two program committee members
+- Hybrid format in 2027
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 5th
+  start: 2026-01-20
+  end: 2026-01-22
+  location: Rabat, Morocco
+  url: https://maidss.org/maidss26/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-11-15
+    label: Papers (extended from 2025-10-25)
+  - kind: notification
+    date: 2025-12-03
+  - kind: camera_ready
+    date: 2025-12-07
+- year: 2027
+  label: 6th
+  start: 2027-02-02
+  end: 2027-02-04
+  location: Rabat, Morocco
+  url: https://maidss.org/maidss27/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-12-20
+    time: "23:59"
+    tz: AoE
+    label: Full, short and poster papers (extended from 2026-11-30)
+  - kind: notification
+    date: 2027-01-10
+    time: "23:59"
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-01-15
+    time: "23:59"
+    tz: AoE
+sources:
+- https://maidss.org/maidss27/
+- https://maidss.org/maidss26/
+- https://easychair.org/cfp/maidss26
+- https://portal.core.edu.au/conf-ranks/?search=MAIDSS&by=all&source=ICORE2026
+last_verified: 2027-01-01

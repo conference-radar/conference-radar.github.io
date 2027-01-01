@@ -1,0 +1,47 @@
+id: roma
+name: ROMA
+full_name: IEEE International Conference in Robotics and Manufacturing Automation
+type: conference
+tier: minor
+areas: [general, ai]
+region: southeast-asia
+language: english
+frequency: irregular
+organizer: IEEE Robotics and Automation Society Malaysia Chapter
+organizer_country: [malaysia]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  deadline_months: [5, 6]
+  conference_months: [8]
+links:
+  website: https://sites.google.com/view/ieeeroma2025/home
+notes:
+- Flagship event of the IEEE RAS Malaysia chapter; called a symposium until 2022 and a conference since 2025
+- Irregular schedule, with editions in 2014, 2016, 2017, 2018, 2022 and 2025
+- Held in Malaysia except in 2018 (Perambalur, India)
+- Topics include robotics, intelligent manufacturing, human-robot interaction and AI in automation
+- Papers of up to 6 pages in IEEE two-column format, submitted via Microsoft CMT; one author must register and present
+- Not listed in CORE ICORE2026
+editions:
+- year: 2025
+  start: 2025-08-20
+  end: 2025-08-22
+  location: Bangi, Selangor, Malaysia (UniKL Malaysia France Institute)
+  url: https://sites.google.com/view/ieeeroma2025/home
+  deadlines:
+  - kind: submission
+    date: 2025-06-22
+    label: Full papers (extended from 2025-05-30)
+  - kind: notification
+    date: 2025-06-30
+sources:
+- https://sites.google.com/view/ieeeroma2025/home
+- https://sites.google.com/view/ieeeroma2025/important-dates
+- https://sites.google.com/view/ieeeroma2025/submission
+- https://sites.google.com/view/ieeeroma2025/history
+- https://api.crossref.org/works/10.1109/roma66616.2025
+- https://portal.core.edu.au/conf-ranks/?search=ROMA&by=all&source=ICORE2026
+unverified:
+- No edition after 2025 found
+last_verified: 2027-01-01

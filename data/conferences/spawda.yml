@@ -1,0 +1,61 @@
+id: spawda
+name: SPAWDA
+full_name: Symposium on Piezoelectricity, Acoustic Waves, and Device Applications
+name_local: 全国压电和声波理论及器件应用研讨会
+type: conference
+tier: minor
+areas: [general]
+region: china
+language: mixed
+frequency: annual
+organizer: Chinese Society of Theoretical and Applied Mechanics, Acoustical Society of China and IEEE UFFC (sponsors), with a host university that changes each time
+organizer_country: [china]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  deadline_months: [10, 11]
+  conference_months: [7, 11]
+links:
+  website: http://www.spawda.com/
+notes:
+- Symposium on piezoelectric materials, acoustic waves and the devices built on them (sensors, filters, energy harvesters, ultrasound)
+- Started in 2004 at Ningbo University and held in a different Chinese city each time -> Chengdu 2023, Dongguan 2024 (18th), Shihezi 2025 (19th) and Nanjing 2026 (20th)
+- Papers are in English; the 2026 site says the full papers go to IEEE Xplore
+- An abstract comes first, then the full paper, which was due during the event in 2026
+- Plenary, invited and student competition talks; no poster session in 2026
+- Usually in autumn, but the 2025 edition was in July
+editions:
+- year: 2025
+  label: 19th edition
+  start: 2025-07-21
+  end: 2025-07-24
+  location: Shihezi, China
+  url: https://doi.org/10.1109/SPAWDA68082.2025
+- year: 2026
+  label: 20th edition
+  start: 2026-11-13
+  end: 2026-11-16
+  location: Nanjing, China
+  url: http://www.spawda.com/
+  deadlines:
+  - kind: abstract
+    date: 2026-10-31
+    label: Abstracts
+  - kind: notification
+    date: 2026-11-01
+  - kind: submission
+    date: 2026-11-15
+    label: Full papers
+sources:
+- http://www.spawda.com/
+- http://www.spawda.com/Organization
+- http://www.spawda.com/custom/116.html
+- http://www.spawda.com/custom/123.html
+- https://api.crossref.org/works/10.1109/spawda68082.2025.11203631
+- https://api.crossref.org/works/10.1109/spawda63926.2024.10878951
+- https://portal.core.edu.au/conf-ranks/?search=SPAWDA&by=all&source=ICORE2026
+unverified:
+- One box on the 2026 home page shows 2026-10-20 for abstracts; the other places on the site show 2026-10-31, which is used here
+- The 2025 date and place are from the IEEE publication records at Crossref
+- No 2027 edition announced (checked 2027-01-01)
+last_verified: 2027-01-01

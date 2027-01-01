@@ -1,0 +1,74 @@
+id: orsj-conference
+name: ORSJ Conference
+full_name: Spring and Autumn Research Conferences of the Operations Research Society of Japan
+name_local: 日本オペレーションズ・リサーチ学会 研究発表会
+type: conference
+tier: domestic
+areas: [general]
+region: japan
+language: japanese
+frequency: multiple-per-year
+organizer: Operations Research Society of Japan (ORSJ)
+organizer_country: [japan]
+proceedings: None (participants only, abstract collection download)
+archival: false
+fee: "Early registration (2026 autumn): 7,000 JPY members, 2,000 JPY student members, 20,000 JPY non-members, 7,000 JPY non-member students"
+typical:
+  deadline_months: [1, 7]
+  conference_months: [3, 9]
+links:
+  website: https://orsj.org/conference
+notes:
+- National meeting of the Japanese operations research society, held twice a year (spring in March, autumn in September) at a university that changes each time
+- Each meeting is a symposium day followed by two days of research talks; one registration covers both
+- Abstracts since autumn 2023 are given to participants only (password-protected download; printed booklets ended in 2026)
+- Student presentation award for speakers who apply for the judged sessions
+- Borderline scope; operations research and optimization rather than core computer science
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 2026 autumn
+  start: 2026-09-09
+  end: 2026-09-11
+  location: Kyoto University, Kyoto, Japan
+  url: https://orsj.org/2026f/
+  deadlines:
+  - kind: submission
+    date: 2026-07-14
+    label: Talk application (extended from 2026-07-07)
+  - kind: other
+    date: 2026-07-21
+    label: Abstract upload
+- year: 2027
+  label: 2027 spring
+  start: 2027-03-03
+  end: 2027-03-05
+  location: Tokyo University of Science, Noda Campus, Noda, Chiba, Japan
+  url: https://orsj.org/2027s/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-05
+    label: Talk application
+  - kind: other
+    date: 2027-01-12
+    label: Abstract upload
+  - kind: other
+    date: 2027-02-08
+    label: Early registration closes
+sources:
+- https://orsj.org/conference
+- https://orsj.org/past-conference
+- https://orsj.org/conference-abstract
+- https://orsj.org/2027s/
+- https://orsj.org/2027s/presentationapplication
+- https://orsj.org/2027s/%E7%A0%94%E7%A9%B6%E7%99%BA%E8%A1%A8%E4%BC%9A/
+- https://orsj.org/2027s/%E5%8F%82%E5%8A%A0%E7%94%B3%E8%BE%BC/
+- https://orsj.org/2026f/
+- https://orsj.org/2026f/conference/submission/
+- https://orsj.org/2026f/conference/proceedings/
+- https://orsj.org/2026f/participation/
+- https://portal.core.edu.au/conf-ranks/?search=ORSJ&by=all&source=ICORE2026
+unverified:
+- The autumn 2027 meeting is planned near Sapporo, but its dates are not decided yet
+last_verified: 2027-01-01

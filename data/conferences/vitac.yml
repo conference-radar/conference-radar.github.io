@@ -1,0 +1,50 @@
+id: vitac
+name: ViTac
+full_name: "ViTac Workshop: Vision-Tactile Synergy for Embodied AI"
+type: workshop
+tier: minor
+areas: [ai, vision]
+region: worldwide
+language: english
+frequency: annual
+organizer: ViTac organizers from King's College London, University of Bristol, Queen Mary University of London, Carnegie Mellon University and Purdue University, held with IEEE ICRA
+organizer_country: [europe, usa]
+proceedings: Workshop website only (extended abstracts as PDF)
+archival: false
+typical:
+  deadline_months: [3, 4]
+  conference_months: [5, 6]
+links:
+  website: https://shanluo.github.io/ViTacWorkshops/vitac2026
+notes:
+- ICRA workshop on combining vision and touch in robots, covering tactile sensors, simulation, sim-to-real transfer and foundation models
+- The 2026 edition is the 7th, after 2019, 2020, 2021, 2023, 2024 and 2025; the subtitle changes each year
+- Extended abstracts (2 pages plus references) and demos, presented as posters; the best ones are invited to give talks
+- Double-blind review through OpenReview in 2026
+- Work submitted elsewhere or already published is accepted if this is stated
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 7th edition, with ICRA 2026
+  start: 2026-06-01
+  end: 2026-06-01
+  location: Vienna, Austria
+  url: https://shanluo.github.io/ViTacWorkshops/vitac2026
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-04-10
+    time: "23:59"
+    tz: UTC
+    label: Extended abstracts and demos
+  - kind: notification
+    date: 2026-04-26
+  - kind: camera_ready
+    date: 2026-05-08
+sources:
+- https://shanluo.github.io/ViTacWorkshops/vitac2026
+- https://shanluo.github.io/ViTacWorkshops/
+- https://portal.core.edu.au/conf-ranks/?search=ViTac&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- 2027 edition not announced yet

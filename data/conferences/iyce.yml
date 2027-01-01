@@ -1,0 +1,60 @@
+id: iyce
+name: IYCE
+full_name: International Youth Conference on Energy
+type: conference
+tier: minor
+areas: [general]
+region: europe
+language: english
+frequency: biennial
+organizer: Student Association of Energy (Budapest University of Technology and Economics), an IEEE IAS Student-led Conference
+organizer_country: [europe]
+proceedings: IEEE Xplore
+archival: true
+fee: 450 EUR early, 500 EUR regular (2025)
+typical:
+  deadline_months: [5]
+  conference_months: [8]
+links:
+  website: https://www.iyce-conf.org/
+notes:
+- Student-led conference on energy and power engineering for BSc, MSc and PhD students and young engineers
+- Topics include power systems, power electronics, nuclear and renewable energy, and a digitalization track (AI, data science and cybersecurity, IoT in energy)
+- Full papers average 4 to 6 pages in the IEEE template; a paper can be submitted without an abstract first
+- At most two submissions per participant
+- Normally every two years, alternating between Hungary and another European country; recent editions were Eger 2022, Colmar 2024 and Budapest 2025
+- The 2025 edition had 77 participants from 19 countries and 56 talks, on site and online
+- Power engineering rather than computer science; not listed in ICORE2026
+editions:
+- year: 2025
+  label: 10th edition
+  start: 2025-08-05
+  end: 2025-08-09
+  location: Ensana Thermal Margaret Island, Budapest, Hungary
+  url: https://www.iyce-conf.org/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2025-02-23
+    tz: CEST
+  - kind: submission
+    date: 2025-05-31
+    tz: CEST
+    label: Full papers
+  - kind: notification
+    date: 2025-06-25
+    tz: CEST
+  - kind: camera_ready
+    date: 2025-07-20
+    tz: CEST
+sources:
+- https://www.iyce-conf.org/welcome
+- https://www.iyce-conf.org/conference
+- https://www.iyce-conf.org/registration-fees
+- https://www.iyce-conf.org/general
+- https://www.eszk.org/projektek/iyce
+- https://en.eszk.org/ieee/events
+- https://portal.core.edu.au/conf-ranks/?search=IYCE&by=all&source=ICORE2026
+unverified:
+- Next edition not announced on the conference site as of 2027-01-01
+last_verified: 2027-01-01

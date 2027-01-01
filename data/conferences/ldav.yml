@@ -1,0 +1,59 @@
+id: ldav
+name: LDAV
+full_name: IEEE Symposium on Large Data Analysis and Visualization
+type: workshop
+tier: minor
+areas: [data, systems]
+region: worldwide
+language: english
+frequency: annual
+paused: No LDAV among the workshops of IEEE VIS 2026 and no 2026 page on ldav.io (checked 2027-01-01)
+organizer: LDAV chairs from universities and national laboratories, with IEEE VGTC; held with IEEE VIS
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  deadline_months: [6]
+  conference_months: [10, 11]
+links:
+  website: https://ldav.io/
+notes:
+- Analysis and visualization of very large data, including parallel, streaming, in situ and GPU methods
+- Held every year from 2011 to 2025, recently always with IEEE VIS; called a symposium until 2024 and a workshop in 2025
+- Full papers up to 9 pages and short papers up to 4 pages, plus references, in IEEE VGTC format
+- The best paper is invited to submit an extended version to IEEE TVCG
+- Recent hosts were Oklahoma City 2022, Melbourne 2023, St. Pete Beach 2024 and Vienna 2025
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 15th edition
+  start: 2025-11-03
+  end: 2025-11-03
+  location: Vienna, Austria (with IEEE VIS 2025)
+  url: https://ldav.io/2025/
+  deadlines:
+  - kind: abstract
+    date: 2025-06-16
+    time: "23:59"
+    tz: AoE
+  - kind: submission
+    date: 2025-06-27
+    time: "23:59"
+    tz: AoE
+    label: Full and short papers (extended)
+  - kind: notification
+    date: 2025-07-25
+  - kind: camera_ready
+    date: 2025-08-08
+sources:
+- https://ldav.io/2025/
+- https://ldav.io/2025/call-for-papers.html
+- https://ldav.io/2025/program.html
+- https://ldav.io/2024/
+- https://ieeevis.org/year/2025/program/event_w-ldav.html
+- https://ieeevis.org/year/2026/info/program/workshops
+- https://tc.computer.org/vgtc/conferences/currently-sponsored-events/ldav/
+- https://portal.core.edu.au/conf-ranks/?search=LDAV&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Whether LDAV continues after 2025

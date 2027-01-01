@@ -1,0 +1,72 @@
+id: wccm
+name: WCCM
+full_name: World Congress on Computational Mechanics
+type: conference
+tier: minor
+areas: [general]
+region: worldwide
+language: english
+frequency: biennial
+organizer: International Association for Computational Mechanics (IACM) with its regional associations (ECCOMAS in 2026, APACM in 2028)
+organizer_country: [international]
+proceedings: Scipedia (open access, DOI), optional full papers after the congress
+archival: true
+fee: 815 EUR early, 915 EUR late; students 550 EUR early, 650 EUR late, without banquet (2026)
+typical:
+  deadline_months: [2]
+  conference_months: [7]
+links:
+  website: https://iacm.info/scientific-events/wccm/
+notes:
+- World congress of the IACM on computational mechanics and numerical simulation in engineering and science; first held in 1986
+- Rotates on a two-year cycle between Europe, the Americas and Asia-Australia; Yokohama 2022 (virtual), Vancouver 2024, Munich 2026, Busan 2028
+- Held jointly with the regional congress, such as ECCOMAS in 2026 and APCOM in 2028
+- Talks are selected from abstracts; a full paper is optional and due after the congress
+- Full papers are published on Scipedia with a DOI and submitted to Scopus; abstracts are also open access
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 17th edition, joint with ECCOMAS 2026
+  start: 2026-07-19
+  end: 2026-07-24
+  location: ICM Messe München, Munich, Germany
+  url: https://wccm-eccomas2026.org/
+  deadlines:
+  - kind: other
+    date: 2025-08-15
+    label: Minisymposium proposals
+  - kind: submission
+    date: 2026-02-09
+    label: Abstracts
+  - kind: notification
+    date: 2026-02-28
+  - kind: other
+    date: 2026-03-31
+    label: Speaker and early registration
+  - kind: other
+    date: 2026-09-30
+    label: Optional full papers, after the congress
+- year: 2028
+  label: 18th edition, joint with APCOM 2028
+  start: 2028-07-16
+  end: 2028-07-21
+  location: BEXCO, Busan, Korea
+  url: https://wccm-apcom2028.org/
+  status: confirmed
+  deadlines:
+  - kind: other
+    date: 2028-03-27
+    label: Early registration
+sources:
+- https://wccm-eccomas2026.org/
+- https://wccm-eccomas2026.org/conference_proceedings
+- https://wccm-eccomas2026.org/registration_fees
+- https://wccm-eccomas2026.org/location__venue
+- https://wccm-apcom2028.org/
+- https://wccm-apcom2028.org/location__venue
+- https://wccm-apcom2028.org/congress_organization
+- https://iacm.info/scientific-events/wccm/
+- https://portal.core.edu.au/conf-ranks/?search=WCCM&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Minisymposium and abstract deadlines for 2028 (the site says TBA)

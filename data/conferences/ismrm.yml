@@ -1,0 +1,72 @@
+id: ismrm
+name: ISMRM
+full_name: Annual Meeting of the International Society for Magnetic Resonance in Medicine
+type: conference
+tier: major
+areas: [general, vision, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: International Society for Magnetic Resonance in Medicine (ISMRM)
+organizer_country: [international]
+proceedings: ISMRM Proceedings (online abstracts)
+archival: false
+fee: From 920 USD member, 1450 USD non-member, 415 USD trainee member (2027, early, on site)
+typical:
+  deadline_months: [10, 11]
+  conference_months: [5]
+links:
+  website: https://www.ismrm.org/27m/
+notes:
+- Flagship meeting of the magnetic resonance imaging field, with thousands of researchers, engineers, physicists and clinicians
+- Covers MR physics and hardware, image reconstruction, and AI and machine learning for MRI, next to clinical topics
+- Submissions are abstracts of up to 750 words with up to five figures, plus a 100-word synopsis and a 40-word impact statement
+- Abstracts are peer reviewed and appear in the electronic ISMRM Proceedings; copyright of accepted abstracts goes to ISMRM
+- Accepted abstracts must be presented in person
+- "Recent places: Toronto (2023), Singapore (2024), Honolulu (2025), Cape Town (2026)"
+- After Vancouver (2027) come Copenhagen (2028, joint with ESMRMB) and Montreal (2029)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-05-09
+  end: 2026-05-14
+  location: Cape Town, South Africa
+  url: https://www.ismrm.org/26m/
+  status: confirmed
+- year: 2027
+  start: 2027-05-08
+  end: 2027-05-13
+  location: Vancouver, Canada
+  url: https://www.ismrm.org/27m/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-10-28
+    label: Abstracts
+  - kind: notification
+    date: 2027-02-09
+  - kind: other
+    date: 2027-04-08
+    label: Early registration
+- year: 2028
+  label: Joint meeting with ESMRMB
+  start: 2028-05-13
+  end: 2028-05-18
+  location: Copenhagen, Denmark
+  url: https://www.ismrm.org/meetings-workshops/future-ismrm-meetings/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-11-03
+    label: Abstracts
+sources:
+- https://www.ismrm.org/27m/
+- https://www.ismrm.org/27m/call/
+- https://www.ismrm.org/27m/registration/
+- https://www.ismrm.org/26m/
+- https://www.ismrm.org/meetings-workshops/future-ismrm-meetings/
+- https://www.ismrm.org/meetings-workshops/past-annual-meetings/
+- https://portal.core.edu.au/conf-ranks/?search=ISMRM&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Deadline time and time zone not stated on the call page

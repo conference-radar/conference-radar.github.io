@@ -1,0 +1,59 @@
+id: ursi-jrsm
+name: URSI-JRSM
+full_name: URSI-Japan Radio Science Meeting
+name_local: URSI日本電波科学会議
+type: conference
+tier: minor
+areas: [communications]
+region: japan
+language: english
+frequency: irregular
+organizer: Japan National Committee of URSI (JNC-URSI); sponsored by IEICE, technically co-sponsored by URSI
+organizer_country: [japan]
+proceedings: None (participants only)
+archival: false
+fee: "15,000 JPY regular, 7,000 JPY student or retired (2026)"
+typical:
+  deadline_months: [2]
+  conference_months: [3, 9]
+links:
+  website: https://www.ursi.jp/conference/1.html
+notes:
+- Regional radio science conference for Japan and the Asian region, covering all ten URSI commissions (A to K)
+- Held every few years, always in Tokyo (2014, 2015, 2019, 2022 and 2026); 2026 was the 5th edition
+- One-page abstract, reviewed by the committee; oral or poster presentation on site
+- The abstract book is password protected and sent to participants, so marked non-archival here
+- Presenters can submit a paper afterwards to special issues of Radio Science (AGU) and URSI Radio Science Letters
+- Student Paper Competition needs a 4-page paper in addition to the abstract
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 5th
+  start: 2026-03-02
+  end: 2026-03-03
+  location: Chofu, Tokyo, Japan (The University of Electro-Communications)
+  url: https://smartconf.jp/content/URSI-JRSM2026/
+  deadlines:
+  - kind: other
+    date: 2026-02-05
+    time: "23:59"
+    tz: JST
+    label: Student Paper Competition
+  - kind: submission
+    date: 2026-02-17
+    time: "23:59"
+    tz: JST
+    label: One-page abstract (extended from 2026-02-05)
+sources:
+- https://www.ursi.jp/
+- https://www.ursi.jp/conference/1.html
+- https://smartconf.jp/content/URSI-JRSM2026/
+- https://smartconf.jp/content/URSI-JRSM2026/abstract_submission
+- https://smartconf.jp/content/URSI-JRSM2026/reg
+- https://smartconf.jp/content/URSI-JRSM2026/student
+- https://smartconf.jp/content/URSI-JRSM2026/specialissue
+- https://portal.core.edu.au/conf-ranks/?search=URSI&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Next edition not announced
+- Not checked against the CCF 2026 list

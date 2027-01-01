@@ -1,0 +1,44 @@
+id: lsj-annual
+name: LSJ Annual Meeting
+full_name: Annual Meeting of the Laser Society of Japan
+name_local: レーザー学会学術講演会年次大会
+type: conference
+tier: domestic
+areas: [communications, general]
+region: japan
+language: japanese
+frequency: annual
+organizer: The Laser Society of Japan (LSJ)
+organizer_country: [japan]
+proceedings: LSJ website (abstract proceedings)
+archival: false
+typical:
+  conference_months: [1]
+links:
+  website: https://www.lsj.or.jp/event/annual-meeting/
+notes:
+- National annual meeting of the Laser Society of Japan, held every January in a different city
+- Covers lasers, optics and photonics; the 2027 symposia include optical wireless power transfer, terahertz waves, photonics for quantum information and lasers for space communications
+- Oral and poster presentations and proposed symposia; run by the regional branches in turn
+- The Laser Solution exhibition is held at the same time
+- The society website lists the proceedings (yokoshu) of the 2023 to 2026 meetings as downloads, but the entries had no public link when checked
+editions:
+- year: 2026
+  label: 46th
+  start: 2026-01-13
+  end: 2026-01-15
+  location: Osaka, Japan
+  url: https://pub.confit.atlas.jp/ja/event/lsj46
+- year: 2027
+  label: 47th
+  start: 2027-01-18
+  end: 2027-01-20
+  location: Utsunomiya, Japan (Light Cube Utsunomiya)
+  url: https://pub.confit.atlas.jp/ja/event/lsj47
+sources:
+- https://www.lsj.or.jp/event/annual-meeting/
+- https://pub-files.atlas.jp/public/lsj47/pdf/47SanjoShosai_ja_20260515093750329.pdf
+- https://pub-files.atlas.jp/public/lsj47/pdf/47symposium_ja_20260818143407460.pdf
+last_verified: 2027-01-01
+unverified:
+- Submission deadlines; the meeting website (confit) could not be opened

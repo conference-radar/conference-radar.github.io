@@ -1,0 +1,57 @@
+id: semtab
+name: SemTab
+full_name: Semantic Web Challenge on Tabular Data to Knowledge Graph Matching
+type: workshop
+tier: minor
+areas: [data, ai]
+region: worldwide
+language: english
+frequency: annual
+paused: "No separate SemTab 2026 or 2027 edition page; the organizers continued the challenge after 2025 with rolling evaluation and planned talks at another workshop (checked 2027-01-01)"
+organizer: SemTab challenge organizers (University of Milano-Bicocca, City St George's University of London, IBM Research), co-located with ISWC
+organizer_country: [international]
+proceedings: CEUR-WS (CEUR Workshop Proceedings)
+archival: true
+typical:
+  deadline_months: [7, 8]
+  conference_months: [11]
+links:
+  website: https://www.cs.ox.ac.uk/isg/challenges/sem-tab/
+notes:
+- Challenge on matching tables to knowledge graphs such as Wikidata, run every year since 2019 and presented at ISWC
+- Participants submit system results and a paper of up to 6 pages (2025), reviewed by one or two challenge organizers
+- The 2025 papers are in the CEUR-WS volume of the Ontology Matching workshop (Vol-4144); earlier editions are also on CEUR-WS
+- Round 1 participation was required for an invitation to present (2025)
+- The TaDA 2026 workshop at VLDB planned a systems track with SemTab participants
+- Not listed in CORE ICORE2026
+editions:
+- year: 2025
+  label: with ISWC 2025
+  start: 2025-11-03
+  end: 2025-11-03
+  location: Nara, Japan
+  url: https://sem-tab-challenge.github.io/2025/
+  deadlines:
+  - kind: submission
+    date: 2025-08-08
+    tz: AoE
+    label: Round 1 results and paper
+  - kind: notification
+    date: 2025-08-15
+  - kind: camera_ready
+    date: 2025-09-15
+  - kind: other
+    date: 2025-10-20
+    label: Round 2 results
+sources:
+- https://sem-tab-challenge.github.io/2025/
+- https://sem-tab-challenge.github.io/2024/
+- https://www.cs.ox.ac.uk/isg/challenges/sem-tab/
+- https://ceur-ws.org/Vol-4144/
+- https://ceur-ws.org/Vol-4144/om2025-SemTab-paper0.pdf
+- https://unimib-datai.github.io/mammotab-docs/semtab/
+- https://tabular-data-analysis.github.io/tada2026/
+- https://portal.core.edu.au/conf-ranks/?search=SemTab&by=all&source=ICORE2026
+unverified:
+- The 2025 schedule was labeled tentative on the official page
+last_verified: 2027-01-01
