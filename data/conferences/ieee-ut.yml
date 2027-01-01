@@ -19,6 +19,7 @@ notes:
   - Symposium of the IEEE Oceanic Engineering Society, running since 1998
   - Held in Asia every two years -> Chennai 2015, Busan 2017, Kaohsiung 2019, Tokyo 2023, Taipei 2025, Tokyo 2027
   - Covers underwater vehicles, acoustic sensing and communication, and ocean observation
+  - Selection is by abstract; accepted papers are 4 to 10 pages in the IEEE format (2027)
   - The same society also runs the biennial IEEE OES AUV Symposium
   - Not listed in ICORE2026 or the CCF 2026 list
 editions:
@@ -35,14 +36,27 @@ editions:
     location: Tokyo, Japan
     url: https://www.ut27.org
     status: confirmed
+    deadlines:
+      - kind: abstract
+        date: 2026-09-28
+        label: Extended from 2026-09-18
+      - kind: notification
+        date: 2026-10-23
+      - kind: camera_ready
+        date: 2026-12-28
+        label: Full papers of accepted abstracts
+      - kind: other
+        date: 2027-01-31
+        label: Early registration
 sources:
+  - https://www.ut27.org/
+  - https://www.ut27.org/authors.html
   - https://ieeeoes.org/
   - https://ieeeoes.org/wp-content/uploads/2026/11/UTBanner.png
   - https://doi.org/10.1109/ut61067.2025
   - https://api.crossref.org/works/10.1109/ut61067.2025
   - https://api.crossref.org/works?query.container-title=Underwater+Technology+UT&filter=prefix:10.1109,from-pub-date:2010,type:proceedings-article
   - https://portal.core.edu.au/conf-ranks/?search=Underwater+Technology&by=all&source=ICORE2026
-last_verified: 2027-01-01
+last_verified: 2027-01-02
 unverified:
-  - UT27 paper deadlines (www.ut27.org did not respond on 2027-01-01); dates and place are from the banner on the IEEE OES home page
   - Dates and venues of earlier editions come from the IEEE proceedings records (Crossref); the 2021 edition was not checked

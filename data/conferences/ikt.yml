@@ -5,21 +5,24 @@ type: conference
 tier: minor
 areas: [ai, data, networking, general]
 region: middle-east
-language: english
+language: mixed
 frequency: annual
+organizer: Iranian Association of Information and Communication Technology (2026 with Vali-e-Asr University of Rafsanjan)
 organizer_country: [other]
 proceedings: IEEE Xplore
 archival: true
 typical:
   conference_months: [12]
 links:
-  website: https://doi.org/10.1109/ikt69652.2025
+  website: https://iktconference.ir/en
 notes:
-- Yearly conference in Iran; 2025 was the 16th edition
+- Yearly conference in Iran; 2026 was the 17th edition
 - Proceedings published by IEEE (ISSN 2379-7665)
-- "Host cities change: Tehran 2020, Babol 2021, Karaj 2022, Isfahan 2023 and 2024, Tehran 2025"
+- English papers go to IEEE Xplore; papers in Persian are also accepted and indexed in ISC (2026)
+- Papers of up to 5 pages in the IEEE format, up to 7 with an extra fee
+- "Host cities change: Tehran 2020, Babol 2021, Karaj 2022, Isfahan 2023 and 2024, Tehran 2025, Rafsanjan 2026"
 - Papers cover machine learning, language models, network security, wireless systems and hardware
-- Held in the second half of December in every edition from 2020 to 2025 except 2021 (14 to 16 December)
+- Held in the second half of December in every edition from 2020 to 2026 except 2021 (14 to 16 December)
 - Not listed in CORE ICORE2026
 editions:
 - year: 2025
@@ -28,7 +31,27 @@ editions:
   location: Tehran, Iran
   url: https://doi.org/10.1109/ikt69652.2025
   status: confirmed
+- year: 2026
+  label: 17th edition
+  start: 2026-12-29
+  end: 2026-12-31
+  location: Rafsanjan, Iran
+  url: https://iktconference.ir/2026/en
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-10-02
+  - kind: notification
+    date: 2026-12-04
+  - kind: camera_ready
+    date: 2026-12-16
 sources:
+- https://iktconference.ir/en
+- https://iktconference.ir/2026/en
+- https://iktconference.ir/2026/fa
+- https://iktconference.ir/2026/en/Home/Content?id=374
+- https://iktconference.ir/2026/fa/Home/NewsContent/46?type=0
+- https://iktconference.ir/2026/fa/Home/NewsContent/50?type=0
 - https://doi.org/10.1109/ikt69652.2025
 - https://api.crossref.org/works/10.1109/ikt69652.2025
 - https://www.proceedings.com/content/086/086716webtoc.pdf
@@ -38,6 +61,7 @@ sources:
 - https://api.crossref.org/works/10.1109/ikt54664.2021.9685429
 - https://api.crossref.org/works/10.1109/ikt51791.2020.9345617
 - https://portal.core.edu.au/conf-ranks/?search=IKT&by=all&source=ICORE2026
-last_verified: 2027-01-01
+last_verified: 2027-01-02
 unverified:
-- The conference site (iktconference.ir) did not respond on 2027-01-01, so the organizer, the deadlines and the 2026 edition could not be confirmed
+- The 2026 site has no page that names the venue; Rafsanjan follows from its date notice and its lodging page (checked 2027-01-02)
+- 2027 edition not announced yet (checked 2027-01-02)
