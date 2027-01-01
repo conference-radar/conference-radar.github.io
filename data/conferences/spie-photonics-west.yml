@@ -1,0 +1,57 @@
+id: spie-photonics-west
+name: SPIE Photonics West
+full_name: SPIE Photonics West
+type: conference
+tier: minor
+areas: [communications, general]
+region: north-america
+language: english
+frequency: annual
+organizer: SPIE
+organizer_country: [usa]
+proceedings: Proceedings of SPIE (SPIE Digital Library)
+archival: true
+indexing: [Scopus, EI, Web of Science]
+typical:
+  deadline_months: [7]
+  conference_months: [1, 2]
+links:
+  website: https://spie.org/conferences-and-exhibitions/photonics-west
+notes:
+- Annual optics and photonics meeting of SPIE made of several parts with many parallel conferences, run next to a trade exhibition
+- Main parts are OPTO (optoelectronics), LASE (lasers), BiOS (biomedical optics), Quantum West and AR | VR | MR
+- Has application tracks on AI/ML and photonic chips across all conferences
+- Talks and posters are selected by the conference chairs and committee from a 200-300 word abstract; the manuscript is due about two weeks before the event
+- Only work presented at the conference is published
+- Optics in general, at the edge of the EECS scope
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  location: San Francisco, CA, USA
+  url: https://spie.org/Publications/Proceedings/Volume/13880
+- year: 2027
+  start: 2027-01-30
+  end: 2027-02-04
+  location: San Francisco, CA, USA
+  url: https://spie.org/conferences-and-exhibitions/photonics-west
+  deadlines:
+  - kind: abstract
+    date: 2026-07-22
+  - kind: notification
+    date: 2026-10-12
+  - kind: other
+    date: 2027-01-06
+    label: Poster PDFs
+  - kind: camera_ready
+    date: 2027-01-13
+    label: Manuscripts
+sources:
+- https://spie.org/conferences-and-exhibitions/photonics-west
+- https://spie.org/conferences-and-exhibitions/photonics-west/presenters/abstract-submission-guidelines
+- https://spie.org/Publications/Proceedings/Volume/13880
+- https://api.crossref.org/works/10.1117/12.3115312
+- https://portal.core.edu.au/conf-ranks/?search=Photonics&by=all&source=ICORE2026
+unverified:
+- Exact dates of the 2026 edition (held in January 2026 in San Francisco according to the Crossref record of its proceedings)
+- Deadline times and time zones not stated
+last_verified: 2027-01-01

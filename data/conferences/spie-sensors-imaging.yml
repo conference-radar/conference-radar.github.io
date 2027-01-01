@@ -1,0 +1,57 @@
+id: spie-sensors-imaging
+name: SPIE Sensors + Imaging
+full_name: SPIE Sensors + Imaging (Environmental Remote Sensing and Security + Defence)
+type: conference
+tier: minor
+areas: [vision, general]
+region: europe
+language: english
+frequency: annual
+organizer: SPIE
+organizer_country: [usa]
+proceedings: Proceedings of SPIE (SPIE Digital Library)
+archival: true
+typical:
+  deadline_months: [4]
+  conference_months: [9]
+links:
+  website: https://spie.org/conferences-and-exhibitions/sensors-and-imaging
+notes:
+- Yearly European event that combines two SPIE symposia, Environmental Remote Sensing and Security + Defence
+- Security here means physical security, not computer security
+- Conferences in 2026 included Autonomous Systems for Security and Defence, and Quantum Technologies for Defence and Security
+- Selection is by a 200-300 word abstract reviewed by the conference chairs and committee; the manuscript is due about three weeks before the event
+- Only work presented at the conference is published
+- Runs next to an exhibition
+- Sensing and optics in general, at the edge of the EECS scope
+editions:
+- year: 2026
+  location: Edinburgh, United Kingdom
+  url: https://spie.org/conferences-and-exhibitions/sensors-and-imaging
+- year: 2027
+  start: 2027-09-13
+  end: 2027-09-16
+  location: Stockholm, Sweden
+  url: https://spie.org/conferences-and-exhibitions/sensors-and-imaging
+  deadlines:
+  - kind: abstract
+    date: 2027-04-07
+  - kind: notification
+    date: 2027-06-25
+  - kind: abstract
+    date: 2027-07-26
+    label: Post-deadline abstracts
+  - kind: other
+    date: 2027-08-18
+    label: Poster PDFs
+  - kind: camera_ready
+    date: 2027-08-25
+    label: Manuscripts
+sources:
+- https://spie.org/conferences-and-exhibitions/sensors-and-imaging
+- https://spie.org/conferences-and-exhibitions/sensors-and-imaging/presenters/abstract-submission
+- https://api.crossref.org/works/10.1117/12.3116715
+unverified:
+- Exact dates of the 2026 edition (held in September 2026 in Edinburgh according to the Crossref records of its proceedings)
+- Deadline times and time zones not stated
+last_verified: 2027-01-01

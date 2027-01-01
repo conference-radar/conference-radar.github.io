@@ -1,0 +1,58 @@
+id: spie-photonics-europe
+name: SPIE Photonics Europe
+full_name: SPIE Photonics Europe
+type: conference
+tier: minor
+areas: [communications, general]
+region: europe
+language: english
+frequency: biennial
+organizer: SPIE
+organizer_country: [usa]
+proceedings: Proceedings of SPIE (SPIE Digital Library)
+archival: true
+indexing: [Scopus, EI, Web of Science]
+typical:
+  deadline_months: [11]
+  conference_months: [4]
+links:
+  website: https://spie.org/conferences-and-exhibitions/photonics-europe
+notes:
+- European optics and photonics meeting of SPIE with about 30 parallel conferences and a two-day exhibition; the edition after 2026 is in 2028
+- Topics include integrated photonics, semiconductor lasers, optical sensing, terahertz photonics, quantum technologies, real-time image and video processing, and machine learning in photonics
+- SPIE Optical Systems Design is co-located in 2028
+- Abstracts are due about five months before the event and manuscripts about three weeks before it
+- Conference chairs and editors review the manuscripts, and only work presented at the conference is published
+- Optics in general, at the edge of the EECS scope
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  location: Strasbourg, France
+  url: https://spie.org/Publications/Proceedings/Volume/14096
+- year: 2028
+  start: 2028-04-02
+  end: 2028-04-06
+  location: Strasbourg, France
+  url: https://spie.org/conferences-and-exhibitions/photonics-europe
+  deadlines:
+  - kind: abstract
+    date: 2027-11-10
+  - kind: notification
+    date: 2028-01-10
+  - kind: other
+    date: 2028-03-08
+    label: Poster PDFs
+  - kind: camera_ready
+    date: 2028-03-15
+    label: Manuscripts
+sources:
+- https://spie.org/conferences-and-exhibitions/photonics-europe
+- https://spie.org/conferences-and-exhibitions/photonics-europe/presenters/manuscript-submission
+- https://spie.org/conferences-and-exhibitions/photonics-europe/programme/conference
+- https://spie.org/Publications/Proceedings/Volume/14096
+- https://api.crossref.org/works/10.1117/12.3105957
+- https://portal.core.edu.au/conf-ranks/?search=Photonics&by=all&source=ICORE2026
+unverified:
+- Exact dates of the 2026 edition (held in April 2026 in Strasbourg according to the Crossref record of its proceedings)
+- Deadline times and time zones not stated
+last_verified: 2027-01-01
