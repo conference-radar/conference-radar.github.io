@@ -15,6 +15,8 @@ notes:
 - Iranian conference on fuzzy systems and intelligent systems
 - Recent editions in Kerman (6th, 2018), Mashhad (8th, 2020), Bam (9th, 2022) and Tehran (10th, 2025)
 - The 2025 proceedings use the name International Congress on Fuzzy and Intelligent Systems
+- The 2025 edition was hosted by Shahid Beheshti University with IEEE technical sponsorship; it was first called for September 2025 and held in December
+- Papers of up to 6 pages; selected English papers are considered for IEEE Xplore (2025)
 - Not listed in ICORE2026
 editions:
 - year: 2025
@@ -23,13 +25,26 @@ editions:
   end: 2025-12-19
   location: Tehran, Iran
   url: https://cfis2025.sbu.ac.ir/en
+  deadlines:
+  - kind: submission
+    date: 2025-11-19
+    label: Papers (final extension, from 2025-11-01 and 2025-11-12)
+  - kind: camera_ready
+    date: 2025-11-21
+  - kind: other
+    date: 2025-11-22
+    label: Registration
 sources:
+- https://cfis2025.sbu.ac.ir/en
+- https://cfis2025.sbu.ac.ir/en/Home/NewsContent/13?type=0
+- https://cfis2025.sbu.ac.ir/en/Home/Content?id=31
+- https://cfis2025.sbu.ac.ir/en/Home/Content?id=32
 - https://api.crossref.org/works/10.1109/cfis68949.2025.11652217
 - https://api.crossref.org/works/10.1109/cfis54774.2022.9756461
 - https://api.crossref.org/works/10.1109/cfis49607.2020.9238733
 - https://api.crossref.org/works/10.1109/cfis.2018.8336644
 - https://portal.core.edu.au/conf-ranks/?search=CFIS&by=all&source=ICORE2026
 unverified:
-- The conference website could not be opened (connection reset, checked 2027-01-01); dates and place come from the records that IEEE registered for the proceedings
-- Submission deadlines of the 2025 edition and the date of the next edition are not confirmed
-last_verified: 2027-01-01
+- The 2025 final-version and registration dates come from the site's date list, which still shows the submission date from before the extensions
+- The date of the next edition is not on the 2025 conference site as of 2027-01-02
+last_verified: 2027-01-02
