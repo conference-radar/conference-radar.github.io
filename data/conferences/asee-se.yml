@@ -17,12 +17,12 @@ typical:
   deadline_months: [9]
   conference_months: [3]
 links:
-  website: https://www.memphis.edu/asee_2026/
+  website: https://sites.asee.org/se/
 notes:
 - Regional conference of the American Society for Engineering Education for the southeastern USA
 - Papers must be about engineering or computing education; the call says it is not a forum for technical research
 - An abstract is submitted first, then a draft manuscript that is reviewed, then the final manuscript
-- Full papers of 6 to 10 pages and work in progress papers of 3 to 4 pages, without references (2026)
+- Full papers of 6 to 10 pages and work in progress papers of 3 to 4 pages, without references (2027)
 - Section papers go into PEER, the same ASEE repository as papers of the national conference
 - Also has roundtables, workshops, panels and an undergraduate poster competition
 - Not listed in ICORE2026
@@ -50,7 +50,36 @@ editions:
   - kind: notification
     date: 2026-01-16
     label: Final acceptance
+- year: 2027
+  start: 2027-03-21
+  end: 2027-03-23
+  location: Lexington, Virginia, USA
+  url: https://sites.asee.org/se/conference/
+  deadlines:
+  - kind: abstract
+    date: 2026-09-21
+  - kind: notification
+    date: 2026-10-05
+    label: Abstract acceptance
+  - kind: submission
+    date: 2026-11-16
+    label: Draft manuscripts
+  - kind: notification
+    date: 2026-12-14
+    label: Draft manuscript acceptance with peer reviews
+  - kind: camera_ready
+    date: 2027-01-22
+    label: Final manuscripts
+  - kind: notification
+    date: 2027-01-29
+    label: Final acceptance
+  - kind: other
+    date: 2027-02-22
+    label: Early registration
 sources:
+- https://sites.asee.org/se/conference/
+- https://sites.asee.org/se/authors/deadlines/
+- https://sites.asee.org/se/authors/call/
 - https://www.memphis.edu/asee_2026/
 - https://www.memphis.edu/asee_2026/call_for_papers/
 - https://eeti.uga.edu/asee-southeastern-section-2024-review/
@@ -58,7 +87,5 @@ sources:
 - https://www.msstate.edu/newsroom/article/2024/12/asee-southeastern-section-annual-conference-be-held-mississippi-state
 - https://portal.core.edu.au/conf-ranks/?search=ASEE&by=all&source=ICORE2026
 unverified:
-- 2027 dates and deadlines not found as of 2027-01-01; a University of Georgia page says Virginia Military Institute (Lexington, Virginia) hosts 2027
-- The section site https://sites.asee.org/se/ could not be opened (HTTP 403, bot check) on 2027-01-01
 - Deadline time not stated
 last_verified: 2027-01-01
