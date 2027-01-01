@@ -1,0 +1,49 @@
+id: mmgr
+name: MMGR
+full_name: International Workshop on Deep Multimodal Generation and Retrieval
+type: workshop
+tier: minor
+areas: [vision, ai, nlp, data]
+region: worldwide
+language: english
+frequency: annual
+paused: "Not in the list of accepted ACM Multimedia 2026 workshops; no later edition found (checked 2027-01-01)"
+organizer: Workshop organizers from National University of Singapore, Osaka University, Singapore Management University, NII, Tsinghua University and others
+organizer_country: [international]
+proceedings: ACM DL
+archival: true
+typical:
+  deadline_months: [7]
+  conference_months: [10]
+links:
+  website: https://videorelation.nextcenter.org/MMGR2025/
+notes:
+- Workshop of ACM Multimedia on generating and retrieving images, video, audio and text, including multimodal LLMs
+- Held as MMIR in 2023 (Ottawa), then as MMGR in 2024 (Melbourne) and 2025 (Dublin)
+- Position papers of 4 or 8 pages plus references, demo papers up to 2 pages, and already published papers as featured papers (2025)
+- Two-way anonymous review with at least two reviewers; submission through OpenReview
+- Small event, with 8 accepted papers and two keynotes in a half-day program in 2025
+editions:
+- year: 2025
+  label: 3rd MMGR
+  start: 2025-10-27
+  end: 2025-10-27
+  location: Dublin, Ireland (with ACM Multimedia 2025)
+  url: https://videorelation.nextcenter.org/MMGR2025/
+  deadlines:
+  - kind: submission
+    date: 2025-07-11
+    tz: AoE
+  - kind: notification
+    date: 2025-08-01
+    tz: AoE
+  - kind: camera_ready
+    date: 2025-08-11
+    tz: AoE
+sources:
+- https://videorelation.nextcenter.org/MMGR2025/
+- https://videorelation.nextcenter.org/MMGR24
+- https://videorelation.nextcenter.org/MMIR23/
+- https://2026.acmmm.org/site/workshops.html
+- https://portal.core.edu.au/conf-ranks/?search=MMGR&by=all&source=ICORE2026
+last_verified: 2027-01-01

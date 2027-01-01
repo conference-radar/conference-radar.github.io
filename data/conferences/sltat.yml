@@ -1,0 +1,63 @@
+id: sltat
+name: SLTAT
+full_name: International Workshop on Sign Language Translation and Avatar Technology
+type: workshop
+tier: minor
+areas: [nlp, vision, ai]
+region: europe
+language: english
+frequency: biennial
+organizer: SLTAT organizing committee (DFKI, ATHENA RC, DePaul University, Universite Paris-Saclay, University of Hamburg); LISN in 2027
+organizer_country: [europe, usa]
+proceedings: ACM DL (IVA 2025 Adjunct Proceedings); IEEE Xplore in 2023; not stated yet for 2027
+archival: true
+typical:
+  deadline_months: [5, 6]
+  conference_months: [9, 10]
+links:
+  website: http://sltat.cs.depaul.edu/
+notes:
+- Workshop on sign language translation, signing avatars and their evaluation, running since 2011
+- The 2025 edition was a workshop of ACM IVA 2025; the 10th edition in 2027 is a stand-alone two-day conference
+- Double-blind review in 2025, papers of 4 to 8 pages plus one page for references
+- Languages are English and International Sign, with interpretation
+- The second day of the 2027 edition focuses on usage and signing users
+- Different from WSLP (Workshop on Sign Language Processing) and SLRTP
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 9th edition, with ACM IVA 2025
+  start: 2025-09-16
+  end: 2025-09-16
+  location: Berlin, Germany
+  url: https://sltat2025.github.io/
+  deadlines:
+  - kind: submission
+    date: 2025-06-06
+    label: Extended from 2025-05-30
+  - kind: notification
+    date: 2025-07-07
+    label: Moved from 2025-06-27
+  - kind: camera_ready
+    date: 2025-07-28
+- year: 2027
+  label: 10th edition
+  start: 2027-10-13
+  end: 2027-10-14
+  location: Gif-sur-Yvette, France
+  url: https://sltat.github.io/SLTAT2027/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-05-28
+    tz: AoE
+sources:
+- http://sltat.cs.depaul.edu/
+- https://sltat.github.io/SLTAT2027/
+- https://sltat2025.github.io/
+- https://sltat2025.github.io/SLTAT2025-CFP.html
+- http://sltat.cs.depaul.edu/sltat_2023.htm
+- https://portal.core.edu.au/conf-ranks/?search=SLTAT&by=all&source=ICORE2026
+unverified:
+- Where the 2027 papers will be published
+last_verified: 2027-01-01

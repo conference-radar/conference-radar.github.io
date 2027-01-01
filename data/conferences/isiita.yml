@@ -1,0 +1,56 @@
+id: isiita
+name: ISIITA
+full_name: International Symposium on Innovation in Information Technology and Application
+type: conference
+tier: minor
+areas: [general, ai, communications, systems]
+region: asia-pacific
+language: english
+frequency: annual
+organizer: International Society for Information Technology and Application (ISITA)
+organizer_country: [korea]
+proceedings: ISIITA proceedings (published by the organizer)
+archival: false
+fee: 400 USD or 500,000 KRW per paper (2027)
+typical:
+  deadline_months: [12]
+  conference_months: [1, 2]
+links:
+  website: https://isiita.org/
+notes:
+- Small, broad IT symposium run by a society based in Gyeongsan, Korea, with several organizers from Daegu University
+- Held in a different Asian city each winter, in hybrid mode
+- Submissions are extended abstracts of 1 to 2 pages; the site says they are double-blind reviewed
+- Full papers of 4 pages or more go to the society's own journal, JIITA
+- Also has a capstone design competition for students
+editions:
+- year: 2026
+  start: 2026-01-26
+  end: 2026-01-29
+  location: Bali, Indonesia (hybrid)
+  url: https://isiita.org/isiita2026/
+- year: 2027
+  start: 2027-01-18
+  end: 2027-01-21
+  location: Sapporo, Japan (hybrid)
+  url: https://isiita.org/
+  deadlines:
+  - kind: submission
+    date: 2026-12-10
+    label: Extended abstracts (1 to 2 pages)
+  - kind: notification
+    date: 2026-12-20
+  - kind: camera_ready
+    date: 2027-01-10
+    label: Final papers (4 pages or more)
+sources:
+- https://isiita.org/
+- https://isiita.org/isiita2027/call-for-papers/
+- https://isiita.org/isiita2027/submission-guidelines-2/
+- https://isiita.org/isiita2027/registration/
+- https://isiita.org/isiita2027/committee/
+- https://isiita.org/isiita2027/past-isiita/
+- https://isiita.org/isiita2026/
+last_verified: 2027-01-01
+unverified:
+- No external publisher or indexing of the proceedings is named on the site

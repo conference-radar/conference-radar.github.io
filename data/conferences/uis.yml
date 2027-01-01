@@ -1,0 +1,74 @@
+id: uis
+name: UIS
+full_name: Workshop Umweltinformationssysteme (Environmental Information Systems)
+type: workshop
+tier: domestic
+areas: [data, general]
+region: europe
+language: mixed
+frequency: annual
+organizer: Gesellschaft für Informatik (GI), special interest group on environmental information systems (FG UIS)
+organizer_country: [europe]
+proceedings: Springer (post-proceedings book of selected papers)
+archival: true
+fee: Free, registration required (2027)
+typical:
+  deadline_months: [3]
+  conference_months: [5, 6]
+links:
+  website: https://www.ak-uis.de/
+notes:
+  - German workshop on environmental information systems and environmental informatics; 34th edition in 2027
+  - Separate from EnviroInfo, the international conference of the same GI community
+  - The website and call for papers are in German
+  - Submit an extended abstract (2 to 4 pages) or a full paper (about 12 pages); the program committee selects the talks
+  - Full papers for the Springer book are handed in after the workshop and reviewed again
+  - Hybrid format, three half days plus an excursion; student work is explicitly welcome
+  - Topics include geo and sensor data, open data, AI, digital twins and software engineering for environmental systems
+  - Merseburg in 2025, Tönning in 2026, Eberswalde in 2027
+  - Not listed in ICORE2026 or the CCF 2026 list
+editions:
+  - year: 2026
+    label: 33rd edition
+    start: 2026-06-10
+    end: 2026-06-12
+    location: Tönning, Germany (hybrid)
+    url: https://www.ak-uis.de/
+    status: confirmed
+    deadlines:
+      - kind: submission
+        date: 2026-03-20
+        label: Extended abstracts or full papers
+      - kind: notification
+        date: 2026-04-20
+      - kind: other
+        date: 2026-06-30
+        label: Full papers for the Springer book
+      - kind: camera_ready
+        date: 2026-08-31
+  - year: 2027
+    label: 34th edition
+    start: 2027-06-09
+    end: 2027-06-11
+    location: Eberswalde, Germany (hybrid)
+    url: https://www.ak-uis.de/
+    status: confirmed
+    deadlines:
+      - kind: submission
+        date: 2027-03-15
+        label: Extended abstracts or full papers
+      - kind: notification
+        date: 2027-04-19
+      - kind: other
+        date: 2027-06-30
+        label: Full papers for the Springer book
+      - kind: camera_ready
+        date: 2027-08-31
+sources:
+  - https://www.ak-uis.de/
+  - https://www.ak-uis.de/ws/ws2027/cfp_UIS_2027.pdf
+  - https://www.ak-uis.de/ws/ws2026/cfp_UIS_2026.pdf
+  - https://portal.core.edu.au/conf-ranks/?search=Umweltinformationssysteme&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+  - Deadline times are not stated

@@ -1,0 +1,58 @@
+id: eiconcit
+name: EIConCIT
+full_name: East Indonesia Conference on Computer and Information Technology
+type: conference
+tier: minor
+areas: [general, ai]
+region: southeast-asia
+language: english
+frequency: irregular
+organizer: East Indonesia Consortium (universities in East Indonesia); the 2024 host was Universitas Muslim Indonesia
+organizer_country: [indonesia]
+proceedings: Open-access proceedings or edited book (2024, publisher not named); IEEE in 2018 and 2021
+archival: true
+fee: 350 USD in person, 250 USD online (2024, international presenter, regular)
+typical:
+  deadline_months: [9, 10]
+  conference_months: [12]
+links:
+  website: https://eiconcit.umi.ac.id/
+notes:
+- Regional computing conference that rotates among universities of the consortium
+- "Editions: 2017, 2018, 2021, 2022, 2023 (Bali) and 2024 (Makassar); none in 2019 and 2020"
+- "Theme in 2024: AI for environmental resilience, with tracks on AI, IoT monitoring, security in energy policy and information systems"
+- Double-blind review by at least two reviewers; the 2024 format was a one-column paper of at least 15 pages
+- On site and online presentation in 2024
+- The organizers state Scopus indexing for the publications
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 6th edition
+  start: 2024-12-10
+  end: 2024-12-12
+  location: Makassar, Indonesia (and online)
+  url: https://eiconcit.umi.ac.id/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2024-10-20
+    label: Full papers (extended from 2024-09-15)
+  - kind: notification
+    date: 2024-10-30
+  - kind: camera_ready
+    date: 2024-11-05
+sources:
+- https://eiconcit.umi.ac.id/
+- https://eiconcit.umi.ac.id/important-dates/
+- https://eiconcit.umi.ac.id/call-for-papers/
+- https://eiconcit.umi.ac.id/submission/
+- https://eiconcit.umi.ac.id/publications/
+- https://eiconcit.umi.ac.id/registration/
+- https://eiconcit.umi.ac.id/history/
+- "https://api.crossref.org/works?query.container-title=East+Indonesia+Conference+on+Computer+and+Information+Technology&rows=40&select=DOI,container-title,event"
+- https://portal.core.edu.au/conf-ranks/?search=EIConCIT&by=all&source=ICORE2026
+unverified:
+- No edition after December 2024 is shown on the official site (checked 2027-01-01)
+- The publisher of the 2024 papers is not named
+- The history page gives December for all earlier editions, but the IEEE records give November 2018 and April 2021
+last_verified: 2027-01-01

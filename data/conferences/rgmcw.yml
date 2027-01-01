@@ -1,0 +1,71 @@
+id: rgmcw
+name: RGMCW
+full_name: Workshop on Benchmarking Robotic Grasping and Manipulation
+type: workshop
+tier: minor
+areas: [ai, systems]
+region: worldwide
+language: english
+frequency: annual
+organizer: Researchers from Sant'Anna School of Advanced Studies, University of South Florida, Queen Mary University of London and others; co-located with IROS
+organizer_country: [europe, usa]
+proceedings: None (accepted extended abstracts posted on the workshop website)
+archival: false
+typical:
+  deadline_months: [8, 9]
+  conference_months: [10]
+links:
+  website: https://sites.google.com/view/rgmcw2026/home-page
+notes:
+- IROS workshop on benchmarks, datasets and competitions for robot grasping and manipulation
+- The title changes; it was Benchmarking via Competitions in Robotic Grasping and Manipulation in 2024 and 2025, and Reproducible Benchmarking of Robotic Grasping and Manipulation in 2026
+- Linked to the Robotic Grasping and Manipulation Competition (RGMC) held at ICRA; winning teams give talks
+- "Two tracks: peer-reviewed 2-page extended abstracts of unpublished work, and abstracts of already published papers"
+- Accepted work is shown as posters, and the best extended abstract gets a talk and a cash prize (300 USD in 2026)
+- The 2025 workshop accepted 7 extended abstracts and 5 abstracts of published work
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 2nd edition, with IROS 2025
+  start: 2025-10-20
+  end: 2025-10-20
+  location: Hangzhou, China (with IROS 2025)
+  url: https://sites.google.com/view/iros2025-bench-competitions/home-page
+  deadlines:
+  - kind: submission
+    date: 2025-08-31
+    time: "23:59"
+    tz: AoE
+    label: Extended abstracts (unpublished work)
+  - kind: notification
+    date: 2025-09-10
+    label: Extended abstracts
+  - kind: camera_ready
+    date: 2025-09-20
+  - kind: submission
+    date: 2025-09-30
+    time: "23:59"
+    tz: AoE
+    label: Abstracts (published work)
+  - kind: notification
+    date: 2025-10-07
+    label: Abstracts (published work)
+- year: 2026
+  label: With IROS 2026
+  start: 2026-10-01
+  end: 2026-10-01
+  location: Pittsburgh, PA, USA (with IROS 2026)
+  url: https://sites.google.com/view/rgmcw2026/home-page
+sources:
+- https://sites.google.com/view/rgmcw2026/home-page
+- https://sites.google.com/view/rgmcw2026/contributions/call
+- https://sites.google.com/view/rgmcw2026/history
+- https://sites.google.com/view/iros2025-bench-competitions/home-page
+- https://sites.google.com/view/iros2025-bench-competitions/contributions/calls
+- https://sites.google.com/view/iros2024-workshop-bench-in-rgm/contributions
+- https://sites.google.com/view/iros2024-workshop-bench-in-rgm/organizers
+- https://2026.ieee-iros.org/program/workshops/
+last_verified: 2027-01-01
+unverified:
+- The 2026 deadlines are no longer shown on the call page
+- No 2027 edition found as of 2027-01-01

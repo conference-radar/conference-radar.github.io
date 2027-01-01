@@ -1,0 +1,68 @@
+id: aarhus
+name: Aarhus Conference
+full_name: Decennial Aarhus Conference
+type: conference
+tier: minor
+areas: [general]
+region: europe
+language: english
+frequency: irregular
+paused: Held once every ten years (last in August 2025); no next edition announced (checked 2027-01-01)
+organizer: Aarhus University
+organizer_country: [europe]
+proceedings: ACM DL
+archival: true
+fee: 2,000 DKK regular, 1,200 DKK student (2025, early, one workshop included)
+typical:
+  deadline_months: [2]
+  conference_months: [8]
+links:
+  website: https://aarhus2025.org/
+notes:
+- Critical computing and human-computer interaction conference, held only once every ten years since 1975
+- The sixth edition in 2025 had the theme Computing (X) Crisis; the 2015 theme was Critical Alternatives
+- Papers and critiques are archival in the ACM Digital Library; work in progress, demos and workshops are in the adjunct proceedings
+- Double-blind review with a meta-review; short papers below 5,000 words, long papers 5,000 to 12,000 words
+- The critiques track also takes essays, fiction, pictorials and artworks
+- The 2025 edition was onsite only
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 6th edition
+  start: 2025-08-18
+  end: 2025-08-22
+  location: Aarhus, Denmark
+  url: https://aarhus2025.org/
+  deadlines:
+  - kind: submission
+    date: 2025-02-20
+    tz: AoE
+    label: Papers
+  - kind: notification
+    date: 2025-04-29
+    label: Papers
+  - kind: submission
+    date: 2025-05-06
+    tz: AoE
+    label: Work in progress
+  - kind: camera_ready
+    date: 2025-05-27
+    tz: AoE
+    label: Papers
+  - kind: notification
+    date: 2025-06-12
+    label: Work in progress
+  - kind: camera_ready
+    date: 2025-06-26
+    tz: AoE
+    label: Work in progress
+sources:
+- https://aarhus2025.org/
+- https://aarhus2025.org/call-for-contributions/papers
+- https://aarhus2025.org/call-for-contributions/critiques
+- https://aarhus2025.org/call-for-contributions/work-in-progress
+- https://aarhus2025.org/past-conferences
+- https://aarhus2025.org/registration
+- https://aarhus2025.org/organisers
+- https://portal.core.edu.au/conf-ranks/?search=Aarhus&by=all&source=ICORE2026
+last_verified: 2027-01-01

@@ -1,0 +1,40 @@
+id: apede
+name: APEDE
+full_name: International Conference on Actual Problems of Electron Devices Engineering
+type: conference
+tier: minor
+areas: [communications]
+region: europe
+frequency: biennial
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [9]
+links:
+  website: https://doi.org/10.1109/apede69319.2026
+notes:
+- Conference on electron devices engineering, held in Saratov, Russia every two years in late September
+- Proceedings in IEEE Xplore; IEEE has registered volumes for 2002 to 2010 and for 2014 to 2026, every two years
+- The link goes to the IEEE proceedings of 2026 because no conference home page could be opened
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  start: 2024-09-26
+  end: 2024-09-27
+  location: Saratov, Russia
+  url: https://doi.org/10.1109/apede59883.2024
+- year: 2026
+  start: 2026-09-24
+  end: 2026-09-25
+  location: Saratov, Russia
+  url: https://doi.org/10.1109/apede69319.2026
+sources:
+- https://api.crossref.org/works/10.1109/apede69319.2026
+- https://api.crossref.org/works/10.1109/apede59883.2024
+- https://api.crossref.org/works?query.bibliographic=Actual+Problems+of+Electron+Devices+Engineering+APEDE&filter=type:proceedings&rows=12&select=DOI,title,event
+- https://portal.core.edu.au/conf-ranks/?search=APEDE&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Dates and place come from the DOI records that IEEE registered for the proceedings, not from a conference page
+- Organizer, paper language and submission deadlines not found

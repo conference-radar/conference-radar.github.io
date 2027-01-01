@@ -1,0 +1,76 @@
+id: gdt-iv
+name: gDT-IV
+full_name: Workshop on Generating Digital Twins from Images and Videos
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Workshop organizing committee (University of Bremen, Stanford, Carnegie Mellon, Bosch Center for AI); co-located with a vision or robotics conference
+organizer_country: [europe, usa]
+proceedings: None in 2026 (non-archival); CVF Open Access and IEEE Xplore (ICCV Workshops) for the 2025 archival track
+archival: false
+typical:
+  deadline_months: [3, 6]
+  conference_months: [6, 10]
+links:
+  website: https://awesomedigitaltwin.github.io/
+notes:
+- Workshop on building digital twins and interactive 3D models from images and videos with generative AI
+- Held at ICCV 2025 in Honolulu, then at ICRA 2026 in Vienna under the title Generative Digital Twins for Real2Sim and Sim2Real Transfer in Robotics
+- The ICCV 2025 edition had an archival track (ICCV Workshops proceedings) and a non-archival track; the ICRA 2026 edition was non-archival only
+- In 2026 extended abstracts and short papers up to 8 pages, and previously published work, were welcome
+- Double-blind review on OpenReview; authors of each paper are asked to complete three reviews
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2025
+  start: 2025-10-20
+  end: 2025-10-20
+  location: Honolulu, Hawaii, USA (with ICCV 2025)
+  url: https://awesomedigitaltwin.github.io/2025_ICCV.html
+  deadlines:
+  - kind: submission
+    date: 2025-06-27
+    label: Archival track
+  - kind: notification
+    date: 2025-07-10
+    label: Archival track
+  - kind: camera_ready
+    date: 2025-08-13
+    label: Archival track
+  - kind: submission
+    date: 2025-08-19
+    label: Non-archival track
+  - kind: notification
+    date: 2025-09-14
+    label: Non-archival track
+  - kind: camera_ready
+    date: 2025-09-28
+    label: Non-archival track
+- year: 2026
+  start: 2026-06-01
+  end: 2026-06-01
+  location: Vienna, Austria (with ICRA 2026)
+  url: https://awesomedigitaltwin.github.io/2026_ICRA.html
+  deadlines:
+  - kind: submission
+    date: 2026-03-22
+    tz: AoE
+    label: Non-archival papers
+  - kind: notification
+    date: 2026-04-15
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-04-30
+    tz: AoE
+sources:
+- https://awesomedigitaltwin.github.io/
+- https://awesomedigitaltwin.github.io/2025_ICCV.html
+- https://awesomedigitaltwin.github.io/2026_ICRA.html
+- https://openaccess.thecvf.com/ICCV2025_workshops/gDT-IV
+- https://2026.ieee-icra.org/workshops-and-tutorials/
+- https://portal.core.edu.au/conf-ranks/?search=gDT&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- No later edition was announced on the workshop site on 2027-01-01

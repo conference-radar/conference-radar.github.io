@@ -1,0 +1,56 @@
+id: arosa
+name: AROSA
+full_name: Workshop on Adaptive and Reconfigurable Systems and Architectures
+type: workshop
+tier: minor
+areas: [software, systems]
+region: worldwide
+language: english
+frequency: irregular
+paused: Not among the ECSA 2026 workshops and no 2026 page on the organizer's site (checked 2027-01-01)
+organizer: ReDCAD laboratory (University of Sfax, Tunisia) with LAAS-CNRS (Toulouse)
+organizer_country: [other, europe]
+proceedings: Springer LNCS (ECSA Tracks and Workshops volume)
+archival: true
+typical:
+  deadline_months: [5, 6]
+  conference_months: [9]
+links:
+  website: https://www.redcad.org/events/arosa2025/
+notes:
+- Workshop on adaptation and reconfiguration of distributed, service-oriented and component-based software (monitoring, diagnosis, repair, autonomic properties)
+- The website lists editions for every year from 2011 to 2022, then 2025; the 2021 and 2022 editions were tracks of the WETICE conference, 2025 was a workshop of ECSA
+- Run by the same lab as the ASOCA workshop at ICSOC
+- Full papers up to 16 pages and short papers up to 8 pages plus 2 pages of references, Springer LNCS format, single-blind review
+- Very small in 2025, one keynote and three papers
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-09-15
+  end: 2025-09-15
+  location: Limassol, Cyprus (with ECSA 2025)
+  url: https://www.redcad.org/events/arosa2025/
+  deadlines:
+  - kind: abstract
+    date: 2025-05-12
+  - kind: submission
+    date: 2025-06-06
+    label: Papers (extended from 2025-05-19)
+  - kind: notification
+    date: 2025-06-20
+  - kind: camera_ready
+    date: 2025-06-27
+sources:
+- https://www.redcad.org/events/arosa2025/
+- https://www.redcad.org/events/arosa2022/
+- https://www.redcad.org/events/arosa2021/
+- https://conf.researchr.org/info/ecsa-2025/workshops
+- https://conf.researchr.org/program/ecsa-2025/program-ecsa-2025/
+- https://conf.researchr.org/track/ecsa-2025/ecsa-2025-call-for-workshops
+- https://api.crossref.org/works/10.1007/978-3-032-04403-7_23
+- https://conf.researchr.org/home/ecsa-2026
+- https://portal.core.edu.au/conf-ranks/?search=AROSA&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The full name is the one on the ECSA 2025 pages; the workshop page gives only the acronym
+- Whether an edition is planned with ECSA 2027 is not known yet

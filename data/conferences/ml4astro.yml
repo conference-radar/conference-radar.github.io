@@ -1,0 +1,52 @@
+id: ml4astro
+name: ML4Astro
+full_name: Machine Learning for Astrophysics Workshop
+type: workshop
+tier: minor
+areas: [ai, data]
+region: worldwide
+language: english
+frequency: irregular
+paused: "Not in the ICML 2026 workshop list; no later edition found (checked 2027-01-01)"
+organizer: Academic organizing committee (2025 members from MIT/IAIFI, University of Montreal, CNRS, IAC, UBC, Simons Foundation, Harvard and others)
+organizer_country: [international]
+proceedings: None (non-archival, accepted papers linked on the workshop site)
+archival: false
+typical:
+  deadline_months: [5, 6]
+  conference_months: [7]
+links:
+  website: https://ml4astro.github.io/icml2025/
+notes:
+- Workshop on machine learning methods for astrophysics, held with ICML in 2022 (Baltimore), 2023 (Honolulu) and 2025 (Vancouver)
+- Topics include foundation models, LLM agents for science, simulation-based inference, robustness to covariate shift and anomaly detection
+- Extended abstracts of 2 to 4 pages in the ICML format (2025)
+- Recently published work can also be submitted if this is clearly stated
+- The 2025 edition was held at the University of British Columbia campus, and ICML registration was not required
+editions:
+- year: 2025
+  start: 2025-07-20
+  end: 2025-07-20
+  location: Vancouver, Canada (with ICML 2025)
+  url: https://ml4astro.github.io/icml2025/
+  deadlines:
+  - kind: submission
+    date: 2025-06-09
+    time: "23:59"
+    tz: AoE
+    label: Extended abstracts
+  - kind: notification
+    date: 2025-06-28
+  - kind: camera_ready
+    date: 2025-07-14
+    time: "23:59"
+    tz: AoE
+sources:
+- https://ml4astro.github.io/icml2025/
+- https://ml4astro.github.io/icml2023/
+- https://ml4astro.github.io/icml2022/
+- https://icml.cc/virtual/2026/events/workshop
+- https://portal.core.edu.au/conf-ranks/?search=ML4Astro&by=all&source=ICORE2026
+unverified:
+- The statement that there are no formal proceedings is from the 2022 and 2023 pages; the 2025 page only links the papers
+last_verified: 2027-01-01

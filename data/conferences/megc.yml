@@ -1,0 +1,83 @@
+id: megc
+name: MEGC / FME
+full_name: Facial Micro-Expression Workshop and Micro-Expression Grand Challenge
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Organizers from Manchester Metropolitan University, Heriot-Watt University Malaysia, the Institute of Psychology of the Chinese Academy of Sciences and Woven by Toyota; co-located with IEEE FG or ACM Multimedia
+organizer_country: [europe, malaysia, china, japan]
+proceedings: IEEE Xplore (with IEEE FG 2026); ACM Multimedia proceedings for the top challenge papers (2025)
+archival: true
+typical:
+  deadline_months: [3, 7]
+  conference_months: [5, 10]
+links:
+  website: https://megc2026.github.io/
+notes:
+- Workshop (FME) and challenge (MEGC) on spotting, recognizing and describing facial micro-expressions in video
+- Challenge held every year since 2018, with IEEE FG or ACM Multimedia
+- The 2026 challenge had two visual question answering tasks, on short clips and on long videos
+- Workshop papers of 8 pages plus references in 2026, double-blind, with at least two reviews each
+- In 2025 only the challenge was announced, with single-blind papers of 6 pages plus 2 pages of references
+- Different from the 4DMR workshop on 4D micro-expressions at IJCAI
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 8th MEGC, challenge only
+  start: 2025-10-29
+  end: 2025-10-29
+  location: Dublin, Ireland (with ACM Multimedia 2025)
+  url: https://megc2025.github.io/
+  deadlines:
+  - kind: other
+    date: 2025-07-04
+    time: "23:59"
+    tz: AoE
+    label: Challenge results, spot-then-recognize track (extended from 2025-06-27)
+  - kind: submission
+    date: 2025-07-31
+    time: "23:59"
+    tz: AoE
+    label: Challenge papers, by invitation (extended from 2025-07-30)
+  - kind: notification
+    date: 2025-08-08
+  - kind: camera_ready
+    date: 2025-08-26
+- year: 2026
+  start: 2026-05-25
+  end: 2026-05-25
+  location: Kyoto, Japan (with IEEE FG 2026)
+  url: https://megc2026.github.io/
+  deadlines:
+  - kind: submission
+    date: 2026-03-30
+    time: "23:59"
+    tz: AoE
+    label: Workshop papers (extended from 2026-03-16)
+  - kind: other
+    date: 2026-03-30
+    label: End of the challenge
+  - kind: submission
+    date: 2026-04-09
+    label: Papers by challenge winners (extended from 2026-04-06)
+  - kind: notification
+    date: 2026-04-14
+    label: Workshop papers
+  - kind: notification
+    date: 2026-04-16
+    label: Challenge papers
+  - kind: camera_ready
+    date: 2026-04-21
+sources:
+- https://megc2026.github.io/workshop.html
+- https://megc2026.github.io/challenge.html
+- https://megc2026.github.io/organisers.html
+- https://megc2026.github.io/review.html
+- https://megc2025.github.io/challenge.html
+- https://megc2025.github.io/program.html
+- https://fg2026.ieee-biometrics.org/cfp
+- https://portal.core.edu.au/conf-ranks/?search=MEGC&by=all&source=ICORE2026
+last_verified: 2027-01-01

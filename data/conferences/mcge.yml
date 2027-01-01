@@ -1,0 +1,49 @@
+id: mcge
+name: McGE
+full_name: "International Workshop on Multimedia Content Generation and Evaluation: New Methods and Practice"
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: worldwide
+language: english
+frequency: annual
+paused: Not among the accepted ACM Multimedia 2026 workshops, and no 2026 page on the workshop site (checked 2027-01-01)
+organizer: Organizers from Fudan University, Zhejiang University, University of Chinese Academy of Sciences and East China Normal University; co-located with ACM Multimedia
+organizer_country: [china]
+proceedings: ACM DL
+archival: true
+typical:
+  deadline_months: [7]
+  conference_months: [10]
+links:
+  website: https://mcge-workshop.github.io/2025/
+notes:
+- Workshop on image, video and audio generation, quality assessment and multimedia datasets
+- Held with ACM Multimedia in Ottawa (2023), Melbourne (2024) and Dublin (2025)
+- Papers of 4 to 8 pages plus references, submitted on OpenReview, with at least three reviews each
+- The 2025 workshop was hybrid
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 3rd
+  start: 2025-10-27
+  end: 2025-10-27
+  location: Dublin, Ireland (with ACM Multimedia 2025)
+  url: https://mcge-workshop.github.io/2025/
+  deadlines:
+  - kind: submission
+    date: 2025-07-15
+    label: Papers (extended from 2025-07-05)
+  - kind: notification
+    date: 2025-07-23
+  - kind: camera_ready
+    date: 2025-08-08
+    label: Camera ready (extended from 2025-08-02)
+sources:
+- https://mcge-workshop.github.io/2025/
+- https://2026.acmmm.org/site/workshops.html
+- https://api.crossref.org/works/10.1145/3746278
+- https://api.crossref.org/works/10.1145/3688867
+- https://api.crossref.org/works/10.1145/3607541
+- https://portal.core.edu.au/conf-ranks/?search=McGE&by=all&source=ICORE2026
+last_verified: 2027-01-01

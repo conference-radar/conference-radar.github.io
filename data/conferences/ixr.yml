@@ -1,0 +1,52 @@
+id: ixr
+name: IXR
+full_name: International Workshop on Interactive eXtended Reality
+type: workshop
+tier: minor
+areas: [vision, networking]
+region: worldwide
+language: english
+frequency: irregular
+paused: Not among the accepted workshops of ACM Multimedia 2026 (checked 2027-01-01)
+organizer: Workshop committee from European institutions (CWI, KU Leuven and Nokia Extended Reality Lab Spain in 2025), co-located with ACM Multimedia
+organizer_country: [europe]
+proceedings: ACM DL
+archival: true
+typical:
+  deadline_months: [7, 8]
+  conference_months: [10]
+links:
+  website: https://ixr-workshop.github.io/
+notes:
+- Workshop at ACM Multimedia on interactive extended reality, with editions in 2022, 2023 and 2025
+- Topics include low-latency encoding, networking for immersive media, point clouds and meshes, rendering and quality of experience
+- "2025 formats: full papers of 6 to 8 pages plus 2 pages of references (talk); short papers of up to 4 pages with references (poster)"
+- Double-blind review
+- "Held with the host conference: Lisbon 2022, Ottawa 2023, Dublin 2025"
+editions:
+- year: 2025
+  start: 2025-10-27
+  end: 2025-10-27
+  location: Dublin, Ireland (with ACM Multimedia 2025)
+  url: https://ixr-workshop.github.io/2025/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-07-11
+    tz: AoE
+    label: Full and short papers
+  - kind: notification
+    date: 2025-08-05
+    label: Notification (moved from 2025-08-01)
+sources:
+- https://ixr-workshop.github.io/
+- https://ixr-workshop.github.io/2025/
+- https://ixr-workshop.github.io/2025/papers
+- https://ixr-workshop.github.io/2025/committee
+- https://ixr2022.itec.aau.at/
+- https://ixr2023.itec.aau.at/
+- https://2026.acmmm.org/site/workshops.html
+unverified:
+- No page for a later edition was found
+- "Camera-ready date of 2025: the home page says August 15, the call for papers page says August 26"
+last_verified: 2027-01-01

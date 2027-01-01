@@ -1,0 +1,75 @@
+id: rtcac
+name: RTCAC
+full_name: International Workshop on Real-time Cybersecurity Analysis in the Cloud
+type: workshop
+tier: minor
+areas: [security, systems]
+region: worldwide
+language: english
+frequency: annual
+organizer: Co-located with ICSC; organizers from the University of the Incarnate Word and Texas A&M University-San Antonio
+organizer_country: [usa]
+proceedings: IEEE Xplore (submitted for possible publication, with ICSC)
+archival: true
+typical:
+  deadline_months: [3, 8]
+  conference_months: [5, 6, 9]
+links:
+  website: https://icsc-conference.org/2026/Workshops/RTCAC2026/
+notes:
+- Workshop held with the Intelligent Cybersecurity Conference (ICSC); dates and place follow ICSC
+- Covers cloud-based collection and analysis of security data, intrusion detection, SIEM, fault detection and threat forensics
+- Papers of 6 to 8 pages plus up to two pages of references, in the IEEE format
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 2nd
+  start: 2025-05-19
+  end: 2025-05-22
+  location: Tampa, Florida, USA (ICSC 2025)
+  url: https://icsc-conference.org/2025/Workshops/RTCAC2025/
+  deadlines:
+  - kind: submission
+    date: 2025-03-23
+    label: Firm and final
+  - kind: notification
+    date: 2025-04-07
+- year: 2026
+  start: 2026-09-15
+  end: 2026-09-18
+  location: Abu Dhabi, UAE (ICSC 2026)
+  url: https://icsc-conference.org/2026/workshops.php
+  deadlines:
+  - kind: submission
+    date: 2026-08-10
+    label: ICSC special tracks and workshops
+  - kind: notification
+    date: 2026-08-20
+    label: ICSC special tracks and workshops
+  - kind: camera_ready
+    date: 2026-08-30
+    label: ICSC special tracks and workshops
+- year: 2027
+  start: 2027-06-22
+  end: 2027-06-25
+  location: Bucharest, Romania (ICSC 2027)
+  url: https://icsc-conference.org/2027/
+  deadlines:
+  - kind: submission
+    date: 2027-03-30
+    label: ICSC special tracks and workshops
+sources:
+- https://icsc-conference.org/2025/Workshops/RTCAC2025/
+- https://icsc-conference.org/2026/Workshops/RTCAC2026/
+- https://icsc-conference.org/2025/
+- https://icsc-conference.org/2026/
+- https://icsc-conference.org/2026/workshops.php
+- https://icsc-conference.org/2027/
+- https://portal.core.edu.au/conf-ranks/?search=RTCAC&by=all&source=ICORE2026
+unverified:
+- The RTCAC 2026 page still shows the 2025 place and days (Tampa, 19 to 22 May) and spring deadlines; dates here are those of ICSC 2026, which lists RTCAC 2026 as an approved workshop
+- The days given are those of the whole ICSC conference; the ICSC 2025 and 2026 programs do not name RTCAC sessions
+- The 2025 camera-ready date differs between the RTCAC page (2025-04-21) and the ICSC page (2025-04-30), so it is left out
+- The RTCAC 2027 page was empty; the ICSC 2027 notification and camera-ready dates are printed with the year 2026 and are left out
+- The official pages call the 2025, 2026 and 2027 editions all the 2nd
+last_verified: 2027-01-01

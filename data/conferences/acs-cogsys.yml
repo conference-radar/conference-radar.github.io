@@ -1,0 +1,104 @@
+id: acs-cogsys
+name: ACS
+full_name: Annual Conference on Advances in Cognitive Systems
+type: conference
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Cognitive Systems Foundation
+organizer_country: [usa]
+proceedings: ACS website (cogsys.org)
+archival: true
+typical:
+  deadline_months: [8]
+  conference_months: [10]
+links:
+  website: http://cogsys.org/
+notes:
+- Conference on the original goals of AI, such as human-level intelligence, cognitive architectures, reasoning and language understanding
+- Started in 2012 after a 2011 AAAI Fall Symposium; 13th edition in 2026
+- Held in the USA until 2022 (online in 2021), then Palermo (2024), Atlanta (2025) and Edinburgh (2026); no edition in 2023
+- Papers up to 16 single-column pages, either technical papers or commentaries; peer reviewed
+- The 2026 edition had an early and a regular submission round
+- Accepted papers appear in the conference proceedings; authors of oral papers may be invited to extend them for the journal Advances in Cognitive Systems
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 12th edition
+  start: 2025-10-13
+  end: 2025-10-15
+  location: Atlanta, Georgia, USA
+  url: http://cogsys.org/conference/2025/
+  deadlines:
+  - kind: abstract
+    date: 2025-08-11
+    time: "23:59"
+    tz: AoE
+    label: (extended from 2025-07-28)
+  - kind: submission
+    date: 2025-08-18
+    time: "23:59"
+    tz: AoE
+    label: (extended from 2025-08-02)
+  - kind: notification
+    date: 2025-09-15
+  - kind: camera_ready
+    date: 2025-10-06
+    time: "23:59"
+    tz: AoE
+- year: 2026
+  label: 13th edition
+  start: 2026-10-06
+  end: 2026-10-09
+  location: Edinburgh, United Kingdom
+  url: http://cogsys.org/conference/2026/
+  deadlines:
+  - kind: abstract
+    date: 2026-07-14
+    time: "23:59"
+    tz: AoE
+    label: Early papers
+  - kind: submission
+    date: 2026-07-17
+    time: "23:59"
+    tz: AoE
+    label: Early papers
+  - kind: notification
+    date: 2026-08-07
+    label: Early papers
+  - kind: abstract
+    date: 2026-08-14
+    time: "23:59"
+    tz: AoE
+    label: Regular papers (extended from 2026-08-07)
+  - kind: submission
+    date: 2026-08-21
+    time: "23:59"
+    tz: AoE
+    label: Regular papers (extended from 2026-08-14)
+  - kind: notification
+    date: 2026-09-03
+    label: Regular papers
+  - kind: camera_ready
+    date: 2026-09-22
+    time: "23:59"
+    tz: AoE
+  - kind: other
+    date: 2026-07-14
+    time: "23:59"
+    tz: AoE
+    label: Workshop proposals
+sources:
+- http://cogsys.org/
+- http://cogsys.org/conference/2026/
+- http://cogsys.org/conference/2025/
+- http://cogsys.org/conference/2024/
+- http://cogsys.org/conference/
+- http://cogsys.org/proceedings/
+- https://portal.core.edu.au/conf-ranks/?search=ACS&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Next edition (2027) not announced as of 2027-01-01
+- The 2026 papers are not yet in the proceedings index on cogsys.org

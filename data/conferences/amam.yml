@@ -1,0 +1,74 @@
+id: amam
+name: AMAM
+full_name: International Symposium on Adaptive Motion of Animals and Machines
+type: conference
+tier: minor
+areas: [ai, systems]
+region: worldwide
+language: english
+frequency: biennial
+organizer: AMAM International Organizing Committee; hosted by UTEC Lima jointly with Dynamic Walking (2027)
+organizer_country: [international]
+proceedings: AMAM online proceedings (abstracts)
+archival: false
+rank:
+  core: Unranked
+fee: About 800 to 1100 USD including hotel and meals (2027, not final)
+typical:
+  deadline_months: [12, 3]
+  conference_months: [5, 6, 7]
+links:
+  website: https://adaptivemotion.org/
+notes:
+- Symposium on legged and bio-inspired robots, motor control and locomotion in animals and machines
+- Since 2011 held every two years; recent hosts are Lausanne (2019), online (2021), Kobe (2023) and Darmstadt (2025)
+- The 2027 edition is a joint single-track meeting with the Dynamic Walking conference
+- Abstract-based; one page in 2027, and up to two pages plus references in 2025
+- Every attendee in 2027 must be first and presenting author of an abstract
+- Accepted abstracts go in the AMAM online proceedings; authors can opt out in 2027
+- The program has a robot zoo session for robot demonstrations
+- The 2025 edition was merged with the 2nd LokoAssist Symposium, with a focus collection in the journal Bioinspiration & Biomimetics
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 12th edition, with the LokoAssist Symposium
+  start: 2025-07-08
+  end: 2025-07-11
+  location: Darmstadt, Germany
+  url: https://www.tu-darmstadt.de/lokoassist/home_lokoassist/news_und_events_lokoassist/amam25/amam25.en.jsp
+  deadlines:
+  - kind: submission
+    date: 2025-03-10
+    label: Extended abstracts (extended from 2025-02-28)
+  - kind: notification
+    date: 2025-04-15
+  - kind: camera_ready
+    date: 2025-04-30
+- year: 2027
+  label: Joint with Dynamic Walking
+  start: 2027-05-11
+  end: 2027-05-14
+  location: Lima, Peru
+  url: https://sites.google.com/view/dwamam2027/home
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-12-11
+    time: "23:59"
+    tz: AoE
+    label: Abstracts (extended from 2026-12-04)
+  - kind: notification
+    date: 2027-02-01
+  - kind: other
+    date: 2027-02-15
+    label: Registration deadline
+sources:
+- https://adaptivemotion.org/
+- https://adaptivemotion.org/Proceesings.html
+- https://adaptivemotion.org/OC.html
+- https://sites.google.com/view/dwamam2027/home
+- https://sites.google.com/view/dwamam2027/call-for-abstracts
+- https://sites.google.com/view/dwamam2027/registration
+- https://www.tu-darmstadt.de/lokoassist/home_lokoassist/news_und_events_lokoassist/amam25/amam25.en.jsp
+- https://portal.core.edu.au/conf-ranks/?search=AMAM&by=all&source=ICORE2026
+last_verified: 2027-01-01

@@ -1,0 +1,56 @@
+id: cegis
+name: CEGIS
+full_name: Workshop on Critical Evaluation of Generative Models and their Impact on Society
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: worldwide
+language: english
+frequency: irregular
+organizer: The University of Osaka, University of Tsukuba and CyberAgent
+organizer_country: [japan]
+proceedings: IEEE Xplore and CVF Open Access (ICCV 2025 workshop proceedings); ECCV workshop proceedings in 2024
+archival: true
+typical:
+  deadline_months: [7]
+  conference_months: [9, 10]
+links:
+  website: https://sites.google.com/view/cegis-workshop
+notes:
+- Workshop on evaluating image generation models and on their ethical, legal and social impact, co-located with ICCV or ECCV
+- Full papers (8 pages in 2025) go into the host conference's workshop proceedings unless the authors opt out
+- Extended abstracts (1 to 4 pages) and recently published papers can be presented but are not in the proceedings
+- Single-blind review
+- Held at ECCV 2024 in Milan and ICCV 2025 in Honolulu; not among the CVPR 2026 or ECCV 2026 workshops
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 2nd edition
+  start: 2025-10-20
+  end: 2025-10-20
+  location: Honolulu, Hawaii, USA (ICCV 2025)
+  url: https://sites.google.com/view/cegis-workshop/cegisiccv2025
+  deadlines:
+  - kind: submission
+    date: 2025-07-02
+    time: "23:59"
+    tz: PDT
+    label: Extended from 2025-06-26
+  - kind: notification
+    date: 2025-07-10
+  - kind: camera_ready
+    date: 2025-08-18
+    time: "23:59"
+    tz: PDT
+sources:
+- https://sites.google.com/view/cegis-workshop
+- https://sites.google.com/view/cegis-workshop/cegisiccv2025/call-for-papers
+- https://sites.google.com/view/cegis-workshop/cegisiccv2025/organizers
+- https://sites.google.com/view/cegis-workshop/cegiseccv2024/call-for-papers
+- https://openaccess.thecvf.com/ICCV2025_workshops/CEGIS
+- https://eccv.ecva.net/Conferences/2026/Workshops
+- https://cvpr.thecvf.com/Conferences/2026/Workshops
+- https://portal.core.edu.au/conf-ranks/?search=CEGIS&by=all&source=ICORE2026
+unverified:
+- No third edition announced (checked 2027-01-01)
+last_verified: 2027-01-01

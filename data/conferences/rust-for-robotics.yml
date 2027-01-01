@@ -1,0 +1,66 @@
+id: rust-for-robotics
+name: Rust for Robotics
+full_name: Workshop on Rust for Robotics
+type: workshop
+tier: minor
+areas: [software, systems]
+region: worldwide
+language: english
+frequency: annual
+organizer: Organizers from Carnegie Mellon University, Worcester Polytechnic Institute, New York University, Copper Robotics and 1ms.ai (2026)
+organizer_country: [usa]
+proceedings: None (accepted papers posted on the workshop website)
+archival: false
+typical:
+  deadline_months: [4, 8]
+  conference_months: [5, 9]
+links:
+  website: https://rust-for-robotics.github.io/iros2026/
+notes:
+- Full-day workshop on using the Rust programming language in robotics software, held at ICRA 2025 and IROS 2026
+- Extended abstracts of up to 4 pages in the host conference format, submitted on OpenReview, with an optional short video
+- Posters need not have a new research result; well-built robotics projects in Rust are welcome
+- Invited talks, a panel, live demonstrations and a poster session; posters are presented in person (2026)
+- Not affiliated with the Rust Foundation
+editions:
+- year: 2025
+  label: ICRA 2025 workshop
+  start: 2025-05-19
+  end: 2025-05-19
+  location: Atlanta, USA (ICRA 2025)
+  url: https://sites.google.com/view/r4rworkshop
+  deadlines:
+  - kind: submission
+    date: 2025-04-21
+    time: "11:59"
+    tz: AoE
+    label: Posters and demos
+  - kind: notification
+    date: 2025-05-05
+  - kind: camera_ready
+    date: 2025-05-12
+- year: 2026
+  label: IROS 2026 workshop
+  start: 2026-09-27
+  end: 2026-09-27
+  location: Pittsburgh, USA (IROS 2026)
+  url: https://rust-for-robotics.github.io/iros2026/
+  deadlines:
+  - kind: submission
+    date: 2026-08-28
+    time: "11:59"
+    tz: AoE
+    label: Extended abstracts (extended from 2026-08-14)
+  - kind: notification
+    date: 2026-09-11
+sources:
+- https://rust-for-robotics.github.io/iros2026/
+- https://rust-for-robotics.github.io/iros2026/callforpapers/
+- https://rust-for-robotics.github.io/iros2026/organizers/
+- https://sites.google.com/view/r4rworkshop
+- https://sites.google.com/view/r4rworkshop/call-for-contributions
+- https://2025.ieee-icra.org/event/rust-for-robotics-building-robust-foundations-for-tomorrows-autonomous-systems/
+- https://2026.ieee-iros.org/
+unverified:
+- No 2027 edition announced as of 2027-01-01; the ICRA 2027 workshop page still shows the ICRA 2025 list
+last_verified: 2027-01-01

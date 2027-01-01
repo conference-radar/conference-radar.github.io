@@ -1,0 +1,59 @@
+id: ai-meets-autonomy
+name: AI Meets Autonomy
+full_name: "AI Meets Autonomy: Vision, Language, and Autonomous Systems Workshop"
+type: workshop
+tier: minor
+areas: [ai, vision, nlp]
+region: worldwide
+language: english
+frequency: annual
+organizer: Workshop chairs led by the CMU Robotics Institute; co-located with IEEE/RSJ IROS
+organizer_country: [usa]
+proceedings: None
+archival: false
+typical:
+  deadline_months: [8]
+  conference_months: [10]
+links:
+  website: https://www.ai-meets-autonomy.com/
+notes:
+- Foundation models for robotics, such as vision-language navigation, semantic mapping and vision-language-action models
+- Held with IROS every year (Abu Dhabi 2024, Hangzhou 2025, Pittsburgh 2026)
+- Non-archival, so published papers and papers under review elsewhere are welcome
+- Papers of 4 to 8 pages including references in the IROS format; single-blind peer review on OpenReview
+- A late-breaking track without formal reviews takes posters until about two weeks before the workshop
+- Presents the results of the CMU Vision-Language-Autonomy Challenge
+editions:
+- year: 2025
+  label: 2nd edition, with IROS 2025
+  start: 2025-10-24
+  end: 2025-10-24
+  location: Hangzhou, China
+  url: https://www.ai-meets-autonomy.com/iros-workshop-2025
+  status: confirmed
+- year: 2026
+  label: 3rd edition, with IROS 2026
+  start: 2026-10-01
+  end: 2026-10-01
+  location: Pittsburgh, PA, USA
+  url: https://www.ai-meets-autonomy.com/iros-workshop-2026
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-08-25
+    time: "23:59"
+    tz: AoE
+    label: Papers
+  - kind: notification
+    date: 2026-09-05
+  - kind: submission
+    date: 2026-09-17
+    time: "23:59"
+    tz: AoE
+    label: Late-breaking submissions
+sources:
+- https://www.ai-meets-autonomy.com/iros-workshop-2026
+- https://www.ai-meets-autonomy.com/iros-workshop-2025
+unverified:
+- 2027 edition not announced yet
+last_verified: 2027-01-01

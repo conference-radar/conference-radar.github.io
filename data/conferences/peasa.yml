@@ -1,0 +1,56 @@
+id: peasa
+name: IEEE PEASA
+full_name: IEEE Workshop on Power Electronics for Aerospace Applications
+type: workshop
+tier: minor
+areas: [general]
+region: worldwide
+language: english
+frequency: annual
+organizer: IEEE Power Electronics Society (Aerospace Technical Committee, TC11), with support from the IEEE Transportation Electrification Council
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+fee: 850 IEEE member, 1000 non-member, 550 IEEE student, 650 non-member student (2026, early registration; currency not stated)
+typical:
+  deadline_months: [5]
+  conference_months: [7]
+links:
+  website: https://attend.ieee.org/peasa/
+notes:
+- Power generation, energy storage, power management and distribution, propulsion electronics, lunar infrastructure, and components such as power semiconductors and magnetics; the 2026 theme was space power
+- Authors submit an anonymous digest of up to 5 pages, then a final paper of up to 8 pages; a presentation-only option needs just an abstract
+- The 2023 and 2025 editions were in the United Kingdom (Nottingham and Glasgow)
+- IEEE Xplore also has a separate PEASA-Europe workshop (Nuremberg, September 2026)
+- Not listed in ICORE2026 or on the CCF 2026 list
+editions:
+- year: 2026
+  label: 4th edition
+  start: 2026-07-28
+  end: 2026-07-30
+  location: Laurel, Maryland, USA
+  url: https://attend.ieee.org/peasa/
+  deadlines:
+  - kind: submission
+    date: 2026-05-29
+    time: "23:59"
+    tz: EDT
+    label: Digests and presentation-only abstracts (final extension)
+  - kind: camera_ready
+    date: 2026-07-24
+sources:
+- https://attend.ieee.org/peasa/
+- https://attend.ieee.org/peasa/authors/
+- https://attend.ieee.org/peasa/paper-submission/
+- https://attend.ieee.org/peasa/about/about-peasa/
+- https://attend.ieee.org/peasa/wp-content/uploads/sites/812/PEASA-2026-Flyer-3.pdf
+- https://attend.ieee.org/peasa/attend/
+- https://attend.ieee.org/peasa/registration/
+- https://api.crossref.org/works/10.1109/peasa69433.2026
+- https://api.crossref.org/works/10.1109/peasa64120.2025
+- https://api.crossref.org/works/10.1109/peasa58318.2023
+- https://api.crossref.org/works/10.1109/peasa-europe70403.2026
+- https://portal.core.edu.au/conf-ranks/?search=PEASA&by=all&source=ICORE2026
+unverified:
+- PEASA 2027 not announced
+last_verified: 2027-01-01

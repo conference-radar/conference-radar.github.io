@@ -1,0 +1,62 @@
+id: gcwcn
+name: GCWCN
+full_name: Global Conference on Wireless Computing and Networking
+type: conference
+tier: minor
+areas: [communications, networking]
+region: south-asia
+language: english
+frequency: irregular
+organizer: Sinhgad Institute of Technology, Lonavala (Sinhgad Technical Education Society)
+organizer_country: [india]
+proceedings: IEEE Xplore
+archival: true
+fee: 8,700 INR (India) or 350 USD (foreign) for IEEE member authors, as listed on the site on 2027-01-01
+typical:
+  deadline_months: [11]
+  conference_months: [4, 11]
+links:
+  website: https://gcwcn.in/
+notes:
+- Organized by the Sinhgad Institute of Technology in Lonavala, India
+- Earlier editions in December 2014, November 2018 and November 2025 (3rd), all in Lonavala and published by IEEE
+- Tracks on communication networks, cognitive radio networks, artificial intelligence, and media and signal processing
+- The 2027 call says accepted papers will be submitted to IEEE for possible inclusion in IEEE Xplore
+- Papers submitted through Microsoft CMT, at most four authors per paper
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2025
+  label: 3rd edition
+  start: 2025-11-22
+  end: 2025-11-23
+  location: Lonavala, India
+  url: https://gcwcn.in/
+- year: 2027
+  label: 4th edition
+  start: 2027-04-12
+  end: 2027-04-13
+  location: Lonavala, India
+  url: https://gcwcn.in/
+  deadlines:
+  - kind: submission
+    date: 2026-11-18
+  - kind: notification
+    date: 2026-12-23
+  - kind: camera_ready
+    date: 2027-01-15
+sources:
+- https://gcwcn.in/
+- https://gcwcn.in/key-dates/
+- https://gcwcn.in/call-for-papers/
+- https://gcwcn.in/contact-2/
+- https://gcwcn.in/registration/
+- https://gcwcn.in/where-to-submit/
+- https://gcwcn.in/committee/
+- https://gcwcn.in/accomodation/
+- https://api.crossref.org/works/10.1109/gcwcn66157.2025.11448470
+- https://portal.core.edu.au/conf-ranks/?search=GCWCN&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2025 dates come from the metadata that IEEE registered for the proceedings; the conference site no longer shows them
+- Page limits differ between pages of the official site (4 and 6 pages are both mentioned)
+- The 2027 pages do not name the venue directly; Lonavala is the address of the organizing institute and of the listed accommodation

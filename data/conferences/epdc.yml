@@ -1,0 +1,48 @@
+id: epdc
+name: EPDC
+full_name: International Electrical Power Distribution Conference
+type: conference
+tier: minor
+areas: [general]
+region: middle-east
+frequency: annual
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [4, 5, 10]
+links:
+  website: https://doi.org/10.1109/epdc67173.2025
+notes:
+- Conference on electrical power distribution networks held in Iran, numbered as the 29th edition in 2025
+- IEEE published the proceedings of the 2017 to 2019 and the 2021 to 2025 editions
+- Moves between Iranian cities (Khorramabad 2019, Karaj 2021, Tehran 2022, Mashhad 2023, Zanjan 2024, Tehran 2025)
+- Usually held in spring (April to June); the 2021 edition was in August and the 2025 edition in October
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 28th edition
+  start: 2024-04-23
+  end: 2024-04-25
+  location: Zanjan, Iran
+  url: https://doi.org/10.1109/epdc62178.2024
+- year: 2025
+  label: 29th edition
+  start: 2025-10-28
+  end: 2025-10-30
+  location: Tehran, Iran
+  url: https://doi.org/10.1109/epdc67173.2025
+sources:
+- https://api.crossref.org/works/10.1109/epdc67173.2025
+- https://api.crossref.org/works/10.1109/epdc62178.2024.10571701
+- https://api.crossref.org/works/10.1109/epdc59105.2023.10218917
+- https://api.crossref.org/works/10.1109/epdc56235.2022.9817224
+- https://api.crossref.org/works/10.1109/epdc53015.2021.9610759
+- https://api.crossref.org/works/10.1109/epdc.2019.8903755
+- https://api.crossref.org/works/10.1109/epdc44193.2018
+- https://api.crossref.org/works/10.1109/epdc41476.2017
+- https://portal.core.edu.au/conf-ranks/?search=EPDC&by=all&source=ICORE2026
+unverified:
+- Dates come from the IEEE proceedings records; no conference site could be opened on 2027-01-01, so paper deadlines, organizer and paper language could not be checked
+- No record of a 2026 edition (30th) found
+last_verified: 2027-01-01

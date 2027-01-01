@@ -1,0 +1,52 @@
+id: redec
+name: REDEC
+full_name: International Conference on Renewable Energy for Developing Countries
+type: conference
+tier: minor
+areas: [general]
+region: middle-east
+language: mixed
+frequency: biennial
+organizer: REDEC organizing committee (Lebanon)
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  deadline_months: [4, 6]
+  conference_months: [7, 9]
+links:
+  website: https://redeconf.org/
+notes:
+- Power and energy conference in Lebanon on renewable sources, smart grids and microgrids, electric transportation and decarbonization
+- Papers may be written in English or French; only the English ones are submitted to IEEE Xplore, while all presented papers go in the conference proceedings
+- Papers of at most 6 pages; extra pages are charged
+- Each registration covers one paper, with one more allowed for an added fee
+- Earlier editions were in 2012, 2014, 2016, 2018, 2020 and 2023
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 7th edition
+  start: 2025-09-24
+  end: 2025-09-26
+  location: Notre Dame University - Louaize, Zouk Mosbeh, Lebanon
+  url: https://redeconf.org/
+  deadlines:
+  - kind: submission
+    date: 2025-06-23
+    label: Full papers (extended from 2025-04-30)
+  - kind: notification
+    date: 2025-07-14
+  - kind: camera_ready
+    date: 2025-07-31
+sources:
+- https://redeconf.org/
+- https://redeconf.org/Call-for-Papers
+- https://redeconf.org/For-Authors
+- https://redeconf.org/Registration
+- https://redeconf.org/Venue
+- https://redeconf.org/Committees
+- https://doi.org/10.1109/redec65313.2025
+- https://portal.core.edu.au/conf-ranks/?search=REDEC&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- No edition after 2025 announced as of 2027-01-01

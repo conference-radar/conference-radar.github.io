@@ -1,0 +1,58 @@
+id: uk-robot-manipulation
+name: UK Robot Manipulation Workshop
+full_name: UK Robot Manipulation Workshop
+type: workshop
+tier: minor
+areas: [ai, systems]
+region: europe
+language: english
+frequency: annual
+organizer: UK robot manipulation community with a host university (University College London in 2027)
+organizer_country: [europe]
+proceedings: None (talks and posters)
+archival: false
+fee: "GBP 25 students and academics, GBP 50 others early; GBP 100 late (2027)"
+typical:
+  deadline_months: [11]
+  conference_months: [1]
+links:
+  website: https://www.robot-manipulation.uk/
+notes:
+  - National community workshop on robot manipulation, with research talks, posters, panels and lab tours
+  - Held since 2016, and every January since 2023 (Bristol, Oxford, King's College London, Edinburgh, then UCL)
+  - Around 300 participants from universities and industry in 2026
+  - Open call for posters only
+  - Not listed in ICORE2026
+editions:
+  - year: 2026
+    label: 7th edition
+    start: 2026-01-06
+    end: 2026-01-07
+    location: Edinburgh, UK
+    url: https://www.robot-manipulation.uk/past-workshops
+    status: confirmed
+  - year: 2027
+    label: 8th edition
+    start: 2027-01-07
+    end: 2027-01-08
+    location: London, UK (UCL East)
+    url: https://www.robot-manipulation.uk/
+    status: confirmed
+    deadlines:
+      - kind: submission
+        date: 2026-11-30
+        label: Posters
+      - kind: notification
+        date: 2026-12-07
+      - kind: other
+        date: 2027-01-05
+        label: Registration closes
+sources:
+  - https://www.robot-manipulation.uk/
+  - https://www.robot-manipulation.uk/past-workshops
+  - https://www.robot-manipulation.uk/attending
+  - https://www.robot-manipulation.uk/organisation
+  - https://portal.core.edu.au/conf-ranks/?search=Robot+Manipulation&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+  - The site mentions no proceedings; non-archival is read from the poster-only call

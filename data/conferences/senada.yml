@@ -1,0 +1,65 @@
+id: senada
+name: SENADA
+full_name: Seminar Nasional Sains Data (National Data Science Seminar)
+type: conference
+tier: domestic
+areas: [data, ai]
+region: southeast-asia
+language: mixed
+frequency: annual
+organizer: Data Science Study Program, Faculty of Computer Science, UPN "Veteran" Jawa Timur
+organizer_country: [indonesia]
+proceedings: Prosiding Seminar Nasional Sains Data (online, e-ISSN 2808-5841)
+archival: true
+indexing: [Google Scholar]
+fee: 200000 IDR for presenters, 150000 IDR for students (2026)
+typical:
+  deadline_months: [6, 9]
+  conference_months: [6, 10]
+links:
+  website: https://senada.upnjatim.ac.id/
+notes:
+- Indonesian national data science conference; the site and most papers are in Indonesian
+- Covers intelligent systems, data science analytics, text and data mining, and applications in health, society, engineering and environment
+- Papers are reviewed and appear in the online proceedings; selected papers can go to a national (SINTA 2) journal
+- One proceedings volume a year since 2021
+- Moved from June in 2025 to October in 2026
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-06-19
+  end: 2025-06-19
+  location: Surabaya, Indonesia
+  url: https://senada.upnjatim.ac.id/?page_id=570
+  deadlines:
+  - kind: submission
+    date: 2025-06-13
+  - kind: notification
+    date: 2025-06-15
+  - kind: camera_ready
+    date: 2025-06-17
+- year: 2026
+  start: 2026-10-07
+  end: 2026-10-07
+  location: Surabaya, Indonesia
+  url: https://senada.upnjatim.ac.id/
+  deadlines:
+  - kind: submission
+    date: 2026-09-07
+    label: Full papers (extended from 2026-08-31)
+  - kind: notification
+    date: 2026-09-15
+  - kind: camera_ready
+    date: 2026-09-30
+    label: Revised papers and payment
+sources:
+- https://senada.upnjatim.ac.id/
+- https://senada.upnjatim.ac.id/?page_id=538
+- https://senada.upnjatim.ac.id/?page_id=568
+- https://senada.upnjatim.ac.id/?page_id=570
+- https://prosiding-senada.upnjatim.ac.id/index.php/senada
+- https://prosiding-senada.upnjatim.ac.id/index.php/senada/issue/archive
+- https://portal.core.edu.au/conf-ranks/?search=SENADA&by=all&source=ICORE2026
+unverified:
+- No 2027 edition announced as of 2027-01-01
+last_verified: 2027-01-01

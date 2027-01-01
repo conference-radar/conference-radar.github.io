@@ -1,0 +1,60 @@
+id: aeit-hvdc
+name: AEIT HVDC
+full_name: AEIT HVDC International Conference
+type: conference
+tier: minor
+areas: [general]
+region: europe
+language: english
+frequency: biennial
+organizer: AEIT (Italian association of electrical, electronics, automation, information and telecommunications engineering)
+organizer_country: [europe]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [5]
+links:
+  website: https://convegni.aeit.it/HVDC2027/
+notes:
+- Power engineering conference on high voltage direct current (HVDC) transmission, also covering medium and low voltage DC networks and microgrids
+- Topics include grid operation and protection, converters, DC cables, multi-terminal and meshed grids, and cybersecurity for DC systems
+- Full papers of six pages in IEEE format, submitted through EDAS
+- Conference content is submitted for inclusion in IEEE Xplore
+- "Held every two years in Italy: Florence 2019, Genoa 2021, Rome 2023, Genoa 2025, Rome 2027"
+- Separate from the AEIT International Annual Conference, held by the same association
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-05-29
+  end: 2025-05-30
+  location: Genoa, Italy
+  url: https://doi.org/10.1109/AEITHVDC66044.2025.11079503
+- year: 2027
+  start: 2027-05-26
+  end: 2027-05-27
+  location: Palazzo Panisperna, Rome, Italy
+  url: https://convegni.aeit.it/HVDC2027/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-03-15
+    label: Full papers
+  - kind: notification
+    date: 2027-04-15
+  - kind: camera_ready
+    date: 2027-05-05
+    label: Final manuscript and author registration
+sources:
+- https://convegni.aeit.it/HVDC2027/
+- https://convegni.aeit.it/hvdc2027/documenti/hvdc2027-cfp.pdf
+- https://convegni.aeit.it/misw8/struttura/pagedin.php?web=hvdc2027&page_cod=conf_venue&page_mod=open
+- https://api.crossref.org/works/10.1109/aeithvdc66044.2025.11079503
+- https://portal.core.edu.au/conf-ranks/?search=HVDC&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Dates and places of past editions are from the IEEE publication records, because the 2025 site now redirects to 2027
+- 2025 deadlines not found
+- Time zone of the 2027 deadlines not stated

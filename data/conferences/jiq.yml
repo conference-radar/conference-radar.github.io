@@ -1,0 +1,47 @@
+id: jiq
+name: JIQ
+full_name: Journées Informatique Quantique
+type: conference
+tier: domestic
+areas: [crypto, general]
+region: europe
+language: english
+frequency: irregular
+organizer: GT IQ (quantum computing working group of the CNRS research network GDR IFM); a French laboratory hosts each edition
+organizer_country: [europe]
+proceedings: None (talks only)
+archival: false
+typical:
+  deadline_months: [10]
+  conference_months: [1, 11]
+links:
+  website: https://members.loria.fr/SPerdrix/gt-iq/
+notes:
+- Meeting of the French computer science community working on quantum computing
+- Topics include quantum algorithms and complexity, quantum cryptography, error correction, quantum simulation and models of computation
+- Invited and contributed talks; PhD students and postdocs are encouraged to present recent or ongoing work
+- Moves between French cities (Gif-sur-Yvette in January 2025, Bordeaux in January 2026, Toulouse in November 2026)
+- The month changes, so there were two editions in 2026 and none in 2024
+editions:
+- year: 2026
+  start: 2026-11-25
+  end: 2026-11-27
+  location: Laboratoire de Physique de Toulouse, Toulouse, France
+  url: https://jiq2627.sciencesconf.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-10-09
+    label: Talk proposals
+  - kind: notification
+    date: 2026-10-13
+  - kind: other
+    date: 2026-11-01
+    label: Registration
+sources:
+- https://jiq2627.sciencesconf.org/
+- https://members.loria.fr/SPerdrix/gt-iq/
+unverified:
+- The next edition is not announced yet
+- The site mentions talks only and says nothing about proceedings
+last_verified: 2027-01-01

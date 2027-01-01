@@ -1,0 +1,60 @@
+id: ieee-inec
+name: IEEE INEC
+full_name: IEEE International Nanoelectronics Conference
+type: conference
+tier: minor
+areas: [communications, systems]
+region: asia-pacific
+language: english
+frequency: irregular
+organizer: Universiti Sains Malaysia (2027 host), technically sponsored by the IEEE Nanotechnology Council, Singapore Section
+organizer_country: [malaysia, singapore]
+proceedings: IEEE Xplore (optional full manuscript)
+archival: true
+fee: 950 SGD non-members, 780 SGD IEEE members, students 500 / 450 SGD (2027, early until 2027-04-15)
+typical:
+  deadline_months: [1]
+  conference_months: [7]
+links:
+  website: https://www.ieeeinec.org/
+notes:
+- Conference on nanoelectronic devices, materials and systems; 11th edition in 2027 after a gap (8th in January 2018, 9th in July 2019)
+- "Recent places: Kuala Lumpur 2018, Kuching 2019, Penang 2027"
+- "Two steps: an extended abstract of at least 2 pages for review, then an optional full manuscript of at least 4 pages for IEEE Xplore"
+- At most two abstracts per author across all tracks
+- Selected papers can be extended for special issues of Materials Science in Semiconductor Processing, Microelectronic Engineering or Microelectronics International
+- Tutorials on the first day cost extra (580 SGD in 2027)
+- Not listed in ICORE2026
+editions:
+- year: 2019
+  label: 9th edition
+  start: 2019-07-03
+  end: 2019-07-05
+  location: Kuching, Malaysia
+- year: 2027
+  label: 11th edition
+  start: 2027-07-12
+  end: 2027-07-15
+  location: Penang, Malaysia
+  url: https://www.ieeeinec.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-30
+    time: "23:59"
+    tz: SGT
+    label: Extended abstracts (end of day)
+  - kind: notification
+    date: 2027-02-28
+  - kind: camera_ready
+    date: 2027-05-30
+    label: Full manuscripts of accepted abstracts
+sources:
+- https://www.ieeeinec.org/
+- https://www.ieeeinec.org/paper-submission
+- https://www.ieeeinec.org/docs/INEC2027-CFP.pdf
+- https://api.crossref.org/works?query.container-title=International+Nanoelectronics+Conference+INEC&filter=from-pub-date:2018-01,until-pub-date:2019-12&rows=40&select=DOI,event
+- https://portal.core.edu.au/conf-ranks/?search=INEC&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Date and place of the 10th edition (not found in the IEEE records)

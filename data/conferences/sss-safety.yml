@@ -1,0 +1,58 @@
+id: sss-safety
+name: SSS (Safety-Critical)
+full_name: Safety-Critical Systems Symposium
+type: conference
+tier: minor
+areas: [software, systems, ai]
+region: europe
+language: english
+frequency: annual
+organizer: Safety-Critical Systems Club (SCSC)
+organizer_country: [europe]
+proceedings: SCSC proceedings volume (book with ISBN, papers on the SCSC website)
+archival: false
+fee: From 85 GBP per day (2027)
+typical:
+  conference_months: [2]
+links:
+  website: https://scsc.uk/events-diary/safety-critical-systems-club-symposia
+notes:
+- Yearly UK symposium on system safety, run by the Safety-Critical Systems Club; 35th edition in 2027
+- Themes include safety of AI, software, assurance cases, cyber security, complexity, requirements and uncrewed systems
+- Mixed audience of safety engineers from industry and university researchers, with an exhibition, workshops and tutorials
+- Talks are chosen from submitted abstracts (2026), next to keynotes and invited talks; papers are usually 8 to 20 pages
+- Authors arrange a peer check by colleagues before sending the paper to the editor
+- The proceedings volume is free for delegates and sold in print through Amazon
+- Held in York in 2025 and 2026, Bristol in 2027
+- Different from SSS, the symposium on stabilization, safety and security of distributed systems
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: SSS'26
+  start: 2026-02-10
+  end: 2026-02-12
+  location: Milner Hotel, York, UK
+  url: https://scsc.uk/events-diary/safety-critical-systems-club-symposia/safety-critical-systems-symposium-2026
+- year: 2027
+  label: SSS'27
+  start: 2027-02-09
+  end: 2027-02-11
+  location: Harbour Hotel, Bristol, UK
+  url: https://scsc.uk/events-diary/safety-critical-systems-club-symposia/safety-critical-systems-symposium-2027
+  status: confirmed
+  deadlines:
+  - kind: camera_ready
+    date: 2026-10-16
+    label: Paper for the proceedings volume
+sources:
+- https://scsc.uk/events-diary/safety-critical-systems-club-symposia
+- https://scsc.uk/events-diary/safety-critical-systems-club-symposia/safety-critical-systems-symposium-2027
+- https://scsc.uk/documents/SSS%2027%20paper%20template%20Corrected.docx
+- https://scsc.uk/events-diary/safety-critical-systems-club-symposia/safety-critical-systems-symposium-2026
+- https://scsc.uk/events-diary/all-events?start=5
+- https://scsc.uk/events-diary/all-events?start=10
+- https://portal.core.edu.au/conf-ranks/?search=Safety-Critical&by=all&source=ICORE2026
+unverified:
+- Abstract submission deadline not found on the pages checked
+- The paper template gives 16 October 2026 in its abstract but still has an older date (30 September 2025) further down
+last_verified: 2027-01-01

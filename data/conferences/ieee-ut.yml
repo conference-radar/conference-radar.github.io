@@ -1,0 +1,48 @@
+id: ieee-ut
+name: IEEE UT
+full_name: International Symposium on Underwater Technology
+type: conference
+tier: minor
+areas: [systems, communications]
+region: asia-pacific
+language: english
+frequency: biennial
+organizer: IEEE Oceanic Engineering Society (OES)
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [2, 3]
+links:
+  website: https://www.ut27.org
+notes:
+  - Symposium of the IEEE Oceanic Engineering Society, running since 1998
+  - Held in Asia every two years -> Chennai 2015, Busan 2017, Kaohsiung 2019, Tokyo 2023, Taipei 2025, Tokyo 2027
+  - Covers underwater vehicles, acoustic sensing and communication, and ocean observation
+  - The same society also runs the biennial IEEE OES AUV Symposium
+  - Not listed in ICORE2026 or the CCF 2026 list
+editions:
+  - year: 2025
+    start: 2025-03-02
+    end: 2025-03-05
+    location: Taipei, Taiwan
+    url: https://doi.org/10.1109/ut61067.2025
+    status: confirmed
+  - year: 2027
+    label: UT27
+    start: 2027-02-28
+    end: 2027-03-03
+    location: Tokyo, Japan
+    url: https://www.ut27.org
+    status: confirmed
+sources:
+  - https://ieeeoes.org/
+  - https://ieeeoes.org/wp-content/uploads/2026/11/UTBanner.png
+  - https://doi.org/10.1109/ut61067.2025
+  - https://api.crossref.org/works/10.1109/ut61067.2025
+  - https://api.crossref.org/works?query.container-title=Underwater+Technology+UT&filter=prefix:10.1109,from-pub-date:2010,type:proceedings-article
+  - https://portal.core.edu.au/conf-ranks/?search=Underwater+Technology&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+  - UT27 paper deadlines (www.ut27.org did not respond on 2027-01-01); dates and place are from the banner on the IEEE OES home page
+  - Dates and venues of earlier editions come from the IEEE proceedings records (Crossref); the 2021 edition was not checked

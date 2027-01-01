@@ -1,0 +1,69 @@
+id: zcict
+name: ZCICT
+full_name: Zimbabwe Conference of Information and Communication Technologies
+type: conference
+tier: minor
+areas: [general, ai, security, networking]
+region: africa
+language: english
+frequency: annual
+organizer: ZCICT trust, founded by Zimbabwe Information and Communication Technologies (ZICT) of the Zimbabwe Institute of Engineers (ZIE)
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+fee: 200 USD international authors, 150 USD local authors and international students, 75 USD local students (2026)
+typical:
+  deadline_months: [8]
+  conference_months: [11]
+links:
+  website: https://zcict.co.zw/
+notes:
+- Run by a volunteer board of trustees from Zimbabwean universities and industry; founded by ZICT, the ICT arm of the Zimbabwe Institute of Engineers
+- Hosted by a different Zimbabwean university each year
+- Full papers of 6 to 8 pages, 2-page posters or demonstrations, and a doctoral consortium with reports of up to 4 pages
+- Double-blind peer review
+- Covers AI and robotics, cloud and edge computing, IoT, 5G/6G, cybersecurity, human-computer interaction and ICT for development
+- Harare 2026 (5th), Chinhoyi 2025, Bulawayo 2024, Gweru 2023, Harare 2022 (1st)
+- The 2026 edition was hybrid (on site and online)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 5th edition
+  start: 2026-11-26
+  end: 2026-11-27
+  location: Harare Institute of Technology, Harare, Zimbabwe (and online)
+  url: https://zcict.co.zw/
+  deadlines:
+  - kind: abstract
+    date: 2026-07-05
+  - kind: submission
+    date: 2026-08-16
+    label: Full papers
+  - kind: notification
+    date: 2026-10-16
+  - kind: camera_ready
+    date: 2026-11-01
+  - kind: other
+    date: 2026-11-18
+    label: Registration deadline
+- year: 2025
+  label: 4th edition
+  start: 2025-11-13
+  end: 2025-11-14
+  location: Chinhoyi, Zimbabwe
+  url: https://doi.org/10.1109/zcict67553.2025.11502691
+sources:
+- https://zcict.co.zw/
+- https://zcict.co.zw/wp-content/uploads/2026/05/ZCICT2026-CALL-FOR-PAPERS.pdf
+- https://zcict.co.zw/wp-content/uploads/2026/11/ZCICT-2026-Programme.pdf
+- https://zcict.co.zw/about/
+- https://api.crossref.org/works/10.1109/zcict67553.2025.11502691
+- https://api.crossref.org/works/10.1109/zcict63770.2024.10958419
+- https://api.crossref.org/works/10.1109/zcict59466.2023.10528432
+- https://api.crossref.org/works/10.1109/zcict55726.2022.10045938
+- https://portal.core.edu.au/conf-ranks/?search=ZCICT&by=all&source=ICORE2026
+unverified:
+- The important dates list of the 2026 call gives 25 to 27 November, while the home page and the call header give 26 to 27 November
+- The 2026 papers were announced for IEEE Xplore but are not confirmed there yet; the 2022 to 2025 proceedings were published by IEEE
+- The host and dates of the 2027 edition are not announced
+last_verified: 2027-01-01

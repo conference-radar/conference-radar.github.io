@@ -1,0 +1,49 @@
+id: ieee-impact-power
+name: IEEE IMPACT (Power)
+full_name: IEEE Conference on Integrated Power Management Architectures, Circuits and Device Technologies
+type: conference
+tier: minor
+areas: [communications, systems]
+region: japan
+language: english
+organizer: IEEE Power Electronics Society (PELS), technically co-sponsored by the IEEE Solid-State Circuits Society (SSCS)
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  deadline_months: [4]
+  conference_months: [6]
+links:
+  website: https://ieee-impact.org/
+notes:
+- New conference on integrated power management (power devices, PMIC circuits, integrated passives, packaging); first edition in 2027
+- Co-located with the 2027 Symposium on VLSI Technology and Circuits, same hotel and just before it, but a separate conference
+- Papers must be exactly 3 pages in the VLSI Symposium regular paper format, and the submitted version is already camera-ready
+- Discrete power electronics work without a microelectronics integration part is out of scope
+- The preliminary call for papers also uses the title Integrated Microelectronics for Power Applications, Circuits and Technologies
+- Not the same as the metadata privacy workshop IMPACT at NDSS
+- Not listed in ICORE2026
+editions:
+- year: 2027
+  label: 1st edition
+  start: 2027-06-19
+  end: 2027-06-20
+  location: Kyoto, Japan
+  url: https://ieee-impact.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-04-02
+    label: Papers (camera-ready version)
+  - kind: notification
+    date: 2027-04-19
+sources:
+- https://ieee-impact.org/
+- https://ieee-impact.org/CfP_IMPACT_2027.pdf
+- https://ieee-impact.org/authorsguide.html
+- https://www.ieee-pels.org/conferences/conference-schedule/
+- https://portal.core.edu.au/conf-ranks/?search=Power%20Management&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The call for papers is marked preliminary and the submission portal was not open yet on 2027-01-01
+- Registration fees and the place of later editions

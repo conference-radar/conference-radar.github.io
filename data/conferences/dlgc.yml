@@ -1,0 +1,50 @@
+id: dlgc
+name: DLGC
+full_name: Workshop on Deep Learning for Geometric Computing
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: worldwide
+language: english
+frequency: irregular
+paused: "Not in the CVPR 2025, ICCV 2025 or CVPR 2026 workshop lists; no edition after 2024 found (checked 2027-01-01)"
+organizer: DLGC organizing committee (University of Plymouth, Intel, Iowa State University, University of Toulouse and others); co-located with CVPR or ICCV
+organizer_country: [international]
+proceedings: IEEE Xplore (CVPR Workshops), CVF Open Access
+archival: true
+typical:
+  deadline_months: [3]
+  conference_months: [6]
+links:
+  website: https://sites.google.com/view/dlgc-workshop-cvpr2024/home
+notes:
+- Workshop on topological and geometric shape analysis with deep learning, bringing together computer vision, computational geometry, graphics and machine learning
+- Held yearly from 2019 to 2024, at CVPR except for ICCV 2021
+- Papers of 4 to 8 pages in CVPR format, excluding references; double-blind review through CMT
+- Runs a challenge with prizes (2024 was geometric fracture reassembly)
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2024
+  start: 2024-06-18
+  end: 2024-06-18
+  location: Seattle, Washington, USA (with CVPR 2024)
+  url: https://sites.google.com/view/dlgc-workshop-cvpr2024/home
+  deadlines:
+  - kind: submission
+    date: 2024-03-19
+  - kind: notification
+    date: 2024-04-05
+  - kind: camera_ready
+    date: 2024-04-12
+sources:
+- https://sites.google.com/view/dlgc-workshop-cvpr2024/home
+- https://sites.google.com/view/dlgc-workshop-cvpr2024/submission
+- https://sites.google.com/view/dlgc-workshop-cvpr2024/organizers
+- https://sites.google.com/view/dlgc-workshop-cvpr2024/previous-dlgc
+- https://openaccess.thecvf.com/CVPR2024_workshops/DLGC
+- https://cvpr.thecvf.com/Conferences/2024
+- https://cvpr.thecvf.com/virtual/2025/events/workshop
+- https://iccv.thecvf.com/virtual/2025/events/workshop
+- https://cvpr.thecvf.com/Conferences/2026/Workshops
+- https://portal.core.edu.au/conf-ranks/?search=Geometric+Computing&by=all&source=ICORE2026
+last_verified: 2027-01-01

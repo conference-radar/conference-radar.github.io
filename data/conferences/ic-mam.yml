@@ -1,0 +1,60 @@
+id: ic-mam
+name: IC-MAM
+full_name: IEEE MTT-S International Conference on Microwave Acoustics and Mechanics
+type: conference
+tier: minor
+areas: [communications]
+region: worldwide
+language: english
+frequency: biennial
+organizer: IEEE Microwave Theory and Technology Society (MTT-S)
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+fee: 470 EUR IEEE member, 590 EUR non-member, 390 EUR IEEE student member, 490 EUR student non-member (2026, early bird)
+typical:
+  deadline_months: [2]
+  conference_months: [4, 5, 7]
+links:
+  website: https://icmam-ieee.org/
+notes:
+- IEEE MTT-S conference on microwave acoustic devices such as SAW and BAW resonators and RF filters, acoustic sensors and micromachined ultrasonic transducers
+- Held every two years (Munich 2022, Chengdu 2024, Barcelona 2026)
+- Papers of 3 to 4 pages; accepted papers are submitted to IEEE Xplore
+- Has a student paper contest
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  start: 2024-05-13
+  end: 2024-05-15
+  location: Chengdu, China
+  url: https://doi.org/10.1109/ic-mam60575.2024
+- year: 2026
+  start: 2026-04-20
+  end: 2026-04-22
+  location: Barcelona, Spain
+  url: https://icmam-ieee.org/
+  deadlines:
+  - kind: submission
+    date: 2026-02-23
+    label: Papers (extended from 2026-02-09)
+  - kind: notification
+    date: 2026-03-09
+  - kind: camera_ready
+    date: 2026-03-23
+  - kind: other
+    date: 2026-03-23
+    label: Early-bird registration ends
+sources:
+- https://icmam-ieee.org/
+- https://icmam-ieee.org/about/call-for-papers.html
+- https://icmam-ieee.org/submission.html
+- https://icmam-ieee.org/registration.html
+- https://api.crossref.org/works/10.1109/ic-mam68320.2026
+- https://api.crossref.org/works/10.1109/ic-mam60575.2024
+- https://api.crossref.org/works/10.1109/ic-mam55200.2022
+- https://portal.core.edu.au/conf-ranks/?search=Microwave&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Dates and place of the 2024 edition come from the metadata IEEE registered for the proceedings DOI
+- Dates and place of the 2028 edition not found

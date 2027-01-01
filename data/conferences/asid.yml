@@ -1,0 +1,49 @@
+id: asid
+name: ASID
+full_name: IEEE International Conference on Anti-counterfeiting, Security, and Identification
+type: conference
+tier: minor
+areas: [security, ai, systems]
+region: china
+language: english
+frequency: annual
+paused: "No edition after 2024 announced; the official site still shows ASID 2024 (checked 2027-01-01)"
+organizer: Xiamen University and Jimei University, co-sponsored by the IEEE Beijing Section
+organizer_country: [china]
+proceedings: IEEE Xplore (submitted for inclusion)
+archival: true
+fee: 605 USD non-member, 510 USD IEEE member, 400 USD student (2024, until 2024-09-20)
+typical:
+  deadline_months: [8]
+  conference_months: [11]
+links:
+  website: https://asid.xmu.edu.cn/
+notes:
+- Long-running conference; the official site lists editions back to 2007, and 2024 was the 18th
+- Topics include cryptographic algorithms and information security, IC design, RFID and EMC, machine learning and recognition, and network analysis
+- The official site says all papers of ASID 2007 to 2023 were indexed by EI
+- Regular registration covers one accepted paper of up to 5 pages; extra pages are charged
+editions:
+- year: 2024
+  label: 18th
+  start: 2024-11-01
+  end: 2024-11-03
+  location: Xiamen, China
+  url: https://asid.xmu.edu.cn/Home.htm
+  deadlines:
+  - kind: submission
+    date: 2024-08-15
+  - kind: notification
+    date: 2024-09-10
+  - kind: camera_ready
+    date: 2024-09-20
+sources:
+- https://asid.xmu.edu.cn/Home.htm
+- https://asid.xmu.edu.cn/Committee.htm
+- https://asid.xmu.edu.cn/Registration.htm
+- https://asid.xmu.edu.cn/Paper_Submission.htm
+- https://portal.core.edu.au/conf-ranks/?search=ASID&by=all&source=ICORE2026
+unverified:
+- The 2024 program page still says coming soon, so the final 2024 program could not be checked
+- No page for a 2025 or 2026 edition was found
+last_verified: 2027-01-01

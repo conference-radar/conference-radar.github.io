@@ -1,0 +1,37 @@
+id: iicm
+name: IICM
+full_name: Iranian International Conference on Microelectronics
+type: conference
+tier: minor
+areas: [communications, systems]
+region: middle-east
+frequency: irregular
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [10, 12]
+links:
+  website: https://doi.org/10.1109/iicm65053.2024
+notes:
+- Microelectronics conference held in Iran, with the 5th edition in 2023 and the 6th in 2024
+- Tehran in 2021, 2022 and 2023, Tabriz in 2024
+- Held in December in 2021 and 2022, in October in 2023 and 2024
+- No conference website could be opened, so the link goes to the 2024 proceedings in IEEE Xplore
+- Separate from ICM, the IEEE International Conference on Microelectronics
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 6th edition
+  start: 2024-10-29
+  end: 2024-10-31
+  location: Tabriz, Iran
+  url: https://doi.org/10.1109/iicm65053.2024
+sources:
+- https://api.crossref.org/works/10.1109/iicm65053.2024.10824240
+- https://api.crossref.org/works?query.container-title=Iranian+International+Conference+on+Microelectronics&rows=60
+- https://portal.core.edu.au/conf-ranks/?search=IICM&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- No 2025 or 2026 edition found in the IEEE records as of 2027-01-01
+- Organizer and submission deadlines (dates and places come from the IEEE records)

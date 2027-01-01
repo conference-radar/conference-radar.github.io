@@ -1,0 +1,69 @@
+id: icosr
+name: ICoSR
+full_name: International Conference on Service Robotics
+type: conference
+tier: minor
+areas: [ai, general]
+region: china
+language: english
+frequency: annual
+organizer_country: [china]
+proceedings: Springer lecture notes series (2025); IEEE Conference Publishing Services (2022 to 2024)
+archival: true
+indexing: [EI, Scopus]
+fee: 500 USD early, 550 USD regular for a full paper; 450 and 500 USD for students (2027)
+typical:
+  deadline_months: [2]
+  conference_months: [6, 7]
+links:
+  website: https://www.iwosr.org/
+notes:
+- Covers service robots such as humanoid, medical, construction, agriculture, cleaning and logistics robots, with robot perception, learning, control and human-robot interaction
+- Yearly since 2022; the first edition was online, then Shanghai (2023, hybrid), Hangzhou (2024), Guangzhou (2025) and Haikou (2026)
+- Full papers are blind reviewed by at least two reviewers; the standard fee covers 8 pages
+- Abstract-only presentation is possible, but only full papers go into the proceedings
+- Every accepted paper needs a registered author who presents it
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  start: 2026-07-25
+  end: 2026-07-27
+  location: Haikou, China
+  url: https://www.iwosr.org/conferencehistory.html
+  status: confirmed
+- year: 2027
+  start: 2027-06-25
+  end: 2027-06-27
+  location: China (city not announced)
+  url: https://www.iwosr.org/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2027-01-16
+    tz: UTC+8
+    label: Second round
+  - kind: submission
+    date: 2027-02-01
+    tz: UTC+8
+    label: Full papers, second round
+  - kind: notification
+    date: 2027-03-13
+    tz: UTC+8
+    label: Second round
+  - kind: camera_ready
+    date: 2027-05-10
+    tz: UTC+8
+    label: Second round
+sources:
+- https://www.iwosr.org/
+- https://www.iwosr.org/sub.html
+- https://www.iwosr.org/conferencehistory.html
+- https://www.iwosr.org/pub.html
+- https://www.iwosr.org/registration.html
+- https://www.iwosr.org/chinese.html
+- https://portal.core.edu.au/conf-ranks/?search=ICoSR&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The publisher of the 2027 proceedings is not named; the site only promises digital proceedings submitted to EI Compendex and Scopus
+- The organizing body is not named on the site
+- First round deadlines of 2027 are no longer shown

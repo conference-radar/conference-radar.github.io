@@ -1,0 +1,57 @@
+id: arwtr
+name: ARWtr
+full_name: International Advanced Research Workshop on Transformers
+type: conference
+tier: minor
+areas: [communications]
+region: europe
+language: english
+frequency: irregular
+organizer: University of Vigo and RedINtransf, with CIGRE Spain and Portugal and the IEEE PES Spain Chapter
+organizer_country: [europe]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  deadline_months: [1, 4]
+  conference_months: [10]
+links:
+  website: https://arwtr2025.webs.uvigo.es/
+notes:
+- About electrical power transformers, not the neural network model of the same name
+- Held every three years since 2004, always in Spain and in Galicia except for Cordoba in 2019 (Baiona in 2022 and 2025); 2025 was the 8th edition
+- Two steps, first a two-page digest, then the full paper, blind reviewed by at least three reviewers
+- Papers are presented as posters; the oral sessions are for invited lectures
+- Close to industry (grid operators and transformer makers support it), with student grants that cover the registration fee
+- The next edition would be in 2028 if the three-year cycle continues
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-10-12
+  end: 2025-10-15
+  location: Baiona, Spain (Parador)
+  url: https://arwtr2025.webs.uvigo.es/
+  deadlines:
+  - kind: abstract
+    date: 2025-01-31
+    label: Two-page digest
+  - kind: notification
+    date: 2025-02-28
+    label: Digests
+  - kind: submission
+    date: 2025-04-30
+    label: Full papers
+  - kind: notification
+    date: 2025-06-15
+    label: Full papers
+  - kind: camera_ready
+    date: 2025-08-01
+sources:
+- https://arwtr2025.webs.uvigo.es/
+- https://arwtr2025.webs.uvigo.es/Html/Intro.html
+- https://arwtr2025.webs.uvigo.es/Html/General_Info.html
+- https://arwtr2025.webs.uvigo.es/Html/Participation.html
+- https://api.crossref.org/works/10.23919/arwtr66130.2025
+- https://portal.core.edu.au/conf-ranks/?search=ARWtr&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Next edition not announced yet

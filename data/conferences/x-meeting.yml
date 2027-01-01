@@ -1,0 +1,65 @@
+id: x-meeting
+name: X-Meeting
+full_name: X-Meeting, Brazilian Conference on Bioinformatics
+type: conference
+tier: minor
+areas: [ai, data]
+region: latin-america
+language: english
+frequency: annual
+organizer: AB3C (Brazilian bioinformatics and computational biology association)
+organizer_country: [other]
+proceedings: Springer LNCS (LNBI)
+archival: true
+typical:
+  deadline_months: [4]
+  conference_months: [6]
+links:
+  website: https://x-meeting.com/events/
+notes:
+- Brazilian conference on bioinformatics and computational biology, 22nd edition in 2026; different from BSB, the SBC symposium
+- Full papers have appeared in Springer Lecture Notes in Bioinformatics since 2025; posters are a separate track
+- Full papers of 12 to 16 pages and short papers of 6 to 11 pages, in English, LNCS template, double-blind review
+- Talks preferably in English and in person
+- Held in a different Brazilian city each year (Salvador 2024, João Pessoa 2025, Garibaldi 2026)
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 21st edition
+  start: 2025-06-03
+  end: 2025-06-06
+  location: João Pessoa, Brazil
+  url: https://x-meeting.com/events/2025
+  deadlines:
+  - kind: submission
+    date: 2025-04-27
+    label: Full and short papers (final date)
+  - kind: notification
+    date: 2025-05-20
+  - kind: camera_ready
+    date: 2025-05-30
+- year: 2026
+  label: 22nd edition
+  start: 2026-06-09
+  end: 2026-06-12
+  location: Garibaldi, Brazil
+  url: https://x-meeting.com/events/2026
+  deadlines:
+  - kind: submission
+    date: 2026-04-21
+    label: Full and short papers (extended from 2026-04-12)
+  - kind: notification
+    date: 2026-05-16
+  - kind: camera_ready
+    date: 2026-05-23
+sources:
+- https://x-meeting.com/events/
+- https://x-meeting.com/events/2026
+- https://x-meeting.com/events/papers-2026
+- https://x-meeting.com/events/2025
+- https://x-meeting.com/events/submissions-2025/full-papers
+- https://x-meeting.com/events/2024
+- https://portal.core.edu.au/conf-ranks/?search=X-Meeting&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- X-Meeting 2027 not yet announced

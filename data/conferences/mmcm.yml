@@ -1,0 +1,51 @@
+id: mmcm
+name: MMCM
+full_name: Workshop on Multimodal Content Moderation
+type: workshop
+tier: minor
+areas: [vision, ai, nlp]
+region: north-america
+language: english
+frequency: irregular
+paused: "Not in the CVPR 2025 or CVPR 2026 workshop lists; the official site still shows the 2024 edition (checked 2027-01-01)"
+organizer: Workshop organizers from Microsoft, Meta, Amazon, Carnegie Mellon University and others
+organizer_country: [usa]
+proceedings: CVPR Workshops proceedings (IEEE Xplore and CVF Open Access)
+archival: true
+typical:
+  deadline_months: [3]
+  conference_months: [6]
+links:
+  website: https://multimodal-content-moderation.github.io/
+notes:
+- Workshop on detecting and moderating harmful content in images, video, audio and text, including AI-generated content
+- Held with CVPR in 2023 (Vancouver) and 2024 (Seattle)
+- Papers up to 8 pages plus references in the CVPR style; double-blind review without rebuttal
+- Hybrid event in 2024, with in-person and virtual attendance
+editions:
+- year: 2024
+  label: 2nd MMCM
+  start: 2024-06-17
+  end: 2024-06-17
+  location: Seattle, WA, USA (with CVPR 2024)
+  url: https://multimodal-content-moderation.github.io/
+  deadlines:
+  - kind: submission
+    date: 2024-03-22
+    time: "23:59"
+    tz: PDT
+  - kind: notification
+    date: 2024-04-10
+    label: Notification (moved from 2024-04-08)
+  - kind: camera_ready
+    date: 2024-04-14
+    time: "23:59"
+    tz: PDT
+sources:
+- https://multimodal-content-moderation.github.io/
+- https://multimodal-content-moderation.github.io/mmcm23/index.html
+- https://openaccess.thecvf.com/CVPR2024_workshops/MMCM
+- https://cvpr.thecvf.com/Conferences/2025/workshop-list
+- https://cvpr.thecvf.com/virtual/2026/events/workshop
+- https://portal.core.edu.au/conf-ranks/?search=MMCM&by=all&source=ICORE2026
+last_verified: 2027-01-01

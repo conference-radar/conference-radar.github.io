@@ -1,0 +1,58 @@
+id: itc-telemetering
+name: ITC (Telemetering)
+full_name: International Telemetering Conference
+type: conference
+tier: minor
+areas: [communications, networking, systems]
+region: north-america
+language: english
+frequency: annual
+organizer: International Foundation for Telemetering (IFT)
+organizer_country: [usa]
+proceedings: ITC Proceedings (University of Arizona Campus Repository)
+archival: true
+fee: 325 USD regular, 25 USD full-time students, free for authors (2026)
+typical:
+  deadline_months: [3, 7]
+  conference_months: [10]
+links:
+  website: https://telemetry.org/
+notes:
+- Also called International Telemetry Conference; not the International Test Conference or the other venues called ITC
+- Covers telemetry links, antennas, modulation and coding, spectrum, networks, data acquisition, and machine learning for telemetry data
+- Industry-focused event with an exhibition and short courses; the 2026 technical program had 80 peer-reviewed papers
+- Proceedings go back to 1965
+- Abstracts of up to 1,000 characters are submitted first, then the full paper
+- Cash awards and travel support for student papers
+- Some sessions contain US Controlled Unclassified Information and have attendance restrictions
+editions:
+- year: 2026
+  start: 2026-10-26
+  end: 2026-10-29
+  location: Glendale, Arizona, USA
+  url: https://telemetry.org/
+  deadlines:
+  - kind: abstract
+    date: 2026-07-15
+    label: Abstracts (extended from 2026-03-20)
+  - kind: camera_ready
+    date: 2026-07-15
+    label: Final papers (extended from 2026-06-30)
+- year: 2027
+  start: 2027-10-25
+  end: 2027-10-28
+  location: Las Vegas, Nevada, USA
+  url: https://telemetry.org/
+sources:
+- https://telemetry.org/
+- https://telemetry.org/submit-an-abstract/
+- https://telemetry.org/wp-content/uploads/ITC_CFP_2026.pdf
+- https://telemetry.org/sessions/
+- https://telemetry.org/proceedings/
+- https://telemetry.org/registration/
+- https://telemetry.org/venue/
+- https://telemetry.org/who-we-are/
+last_verified: 2027-01-01
+unverified:
+- The 2026 home page also mentions April 21 as the abstract deadline; the author page gives July 15
+- Call for papers and deadlines for 2027 not announced yet

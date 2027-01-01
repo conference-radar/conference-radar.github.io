@@ -1,0 +1,63 @@
+id: fastml
+name: FastML
+full_name: Fast Machine Learning for Science Conference
+type: conference
+tier: minor
+areas: [ai, systems]
+region: worldwide
+language: english
+frequency: annual
+organizer: Fast Machine Learning Foundation community with a host institution (UC San Diego in 2026, ETH Zurich in 2025)
+organizer_country: [international]
+proceedings: None (non-archival; accepted 4-page extended abstracts shown on OpenReview and Indico)
+archival: false
+typical:
+  deadline_months: [6, 7]
+  conference_months: [9]
+links:
+  website: https://fastmachinelearning.org/
+notes:
+- Real-time and low-latency machine learning for science, such as FPGA and ASIC inference, model compression, hardware/software co-design and trigger systems
+- Community behind the hls4ml tool; started as a workshop at Fermilab in 2019 and called a conference since 2024
+- Talks and posters are chosen from abstracts; 2026 added optional 4-page extended abstracts reviewed on OpenReview
+- The organizers state that the conference is not meant as an archival venue
+- "Recent hosts: SMU Dallas 2022, Imperial College London 2023, Purdue 2024, ETH Zurich 2025, UC San Diego 2026"
+- The 2026 program had 45 contributed talks and 49 posters
+editions:
+- year: 2025
+  start: 2025-09-01
+  end: 2025-09-05
+  location: Zurich, Switzerland
+  url: https://indico.cern.ch/event/1496673/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-07-01
+    label: Abstracts
+- year: 2026
+  label: 7th edition
+  start: 2026-08-31
+  end: 2026-09-04
+  location: San Diego, CA, USA (UC San Diego)
+  url: https://indico.cern.ch/event/1654479/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-06-15
+    label: Abstracts (extended from 2026-06-01)
+  - kind: submission
+    date: 2026-07-01
+    label: Optional 4-page extended abstracts (extended from 2026-06-15)
+  - kind: camera_ready
+    date: 2026-08-21
+    label: Extended abstracts (extended from 2026-08-15)
+sources:
+- https://fastmachinelearning.org/
+- https://fastmachinelearning.org/2026/12/23/fastml-2026-community-vision.html
+- https://indico.cern.ch/event/1654479/
+- https://indico.cern.ch/event/1654479/abstracts/
+- https://indico.cern.ch/event/1496673/
+- https://portal.core.edu.au/conf-ranks/?search=FASTML&by=all&source=ICORE2026
+unverified:
+- No 2027 edition announced on the official site as of 2027-01-01
+last_verified: 2027-01-01

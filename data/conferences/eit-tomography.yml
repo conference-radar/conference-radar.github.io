@@ -1,0 +1,58 @@
+id: eit-tomography
+name: EIT (Impedance Tomography)
+full_name: International Conference on Biomedical Applications of Electrical Impedance Tomography
+type: conference
+tier: minor
+areas: [general]
+region: worldwide
+language: english
+frequency: annual
+organizer: EIT community steering committee; the 2027 host is the University Medical Centre Schleswig-Holstein in Kiel
+organizer_country: [international]
+proceedings: Book of abstracts with a DOI (usually on Zenodo); IOP Journal of Physics Conference Series for the joint 2025 edition
+archival: false
+typical:
+  deadline_months: [3]
+  conference_months: [6, 7]
+links:
+  website: https://eit.org.uk/events/events.html
+notes:
+- Meeting of the electrical impedance tomography community, covering hardware, software, reconstruction algorithms, machine learning, inverse problems and clinical use
+- Running since 1999, every year except 2002 (a separate workshop instead) and 2020
+- "Recent editions: Aachen (2023), Hangzhou (2024), Monterrey (2025) and Sheffield (2026)"
+- In some years held jointly with the bioimpedance conference ICEBI, most recently in 2025 as ICEBI-EIT-CNIBi
+- Contributions are abstracts, given as talks or posters; all presented abstracts go into the proceedings
+- The journal Physiological Measurement runs a focus collection linked to the yearly conference
+- Many clinical talks next to the engineering ones; also has workshops on EIT devices and the EIDORS software
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 26th edition
+  start: 2026-07-06
+  end: 2026-07-08
+  location: Sheffield, UK
+  url: https://eit.org.uk/news/posts/250627_eit2026/index.html
+  status: confirmed
+- year: 2027
+  label: 27th edition
+  start: 2027-07-18
+  end: 2027-07-21
+  location: Kiel, Germany
+  url: https://eit2027.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-03-31
+    label: Abstracts
+sources:
+- https://eit2027.org/
+- https://eit2027.org/visuals/Preliminary_programme_18-12-2026.pdf
+- https://eit.org.uk/events/events.html
+- https://eit.org.uk/news/news.html
+- https://eit.org.uk/news/posts/250627_eit2026/index.html
+- https://iopscience.iop.org/issue/1742-6596/3014/1
+- https://portal.core.edu.au/conf-ranks/?search=Impedance&by=all&source=ICORE2026
+unverified:
+- The 2026 conference site has gone (its domain now shows unrelated content), so the 2026 deadlines could not be checked
+- The notification date for 2027 is not announced yet
+last_verified: 2027-01-01

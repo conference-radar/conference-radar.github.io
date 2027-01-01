@@ -1,0 +1,77 @@
+id: aces-apsce
+name: ACES (APSCE)
+full_name: APSCE International Conference on Artificial Companions in Education and Society
+type: conference
+tier: minor
+areas: [general, ai]
+region: asia-pacific
+language: english
+frequency: annual
+organizer: Asia-Pacific Society for Computers in Education (APSCE)
+organizer_country: [international]
+proceedings: APSCE Library
+archival: true
+fee: 11,000 TWD non-member, 7,000 TWD non-member student (2027, early)
+typical:
+  deadline_months: [2]
+  conference_months: [6]
+links:
+  website: https://apsce.net/TBICS/ACES/
+notes:
+- APSCE conference on AI companions in education and society, including learning analytics, teaching and ethics; 5th edition in 2027
+- Formerly MetaACES (International Conference on Metaverse and Artificial Companions in Education and Society); called AI-MetaACES in 2026 and renamed ACES from 2027
+- Not related to the ACES electromagnetics symposium
+- Part of the APSCE theme-based conference series (TBICS), held together with AI-CTE-STEM, AI3L and ICLEA
+- Full papers up to 6 pages, short papers up to 4 and posters up to 3, including references
+- Single-blind review; submission through EasyChair
+- Accepted main conference papers are published in the APSCE Library
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 4th edition (AI-MetaACES 2026)
+  start: 2026-06-25
+  end: 2026-06-27
+  location: Kumamoto, Japan
+  url: https://eds.let.media.kyoto-u.ac.jp/TBICS2026/ai-metaaces-2026/
+  deadlines:
+  - kind: submission
+    date: 2026-02-27
+    time: "23:59"
+    tz: JST
+  - kind: notification
+    date: 2026-03-27
+  - kind: camera_ready
+    date: 2026-04-30
+    time: "23:59"
+    tz: JST
+- year: 2027
+  label: 5th edition
+  start: 2027-06-17
+  end: 2027-06-19
+  location: Taipei, Taiwan
+  url: https://tbics2027.mcom.ntnu.edu.tw/call-for-papers/aces-2027/
+  deadlines:
+  - kind: submission
+    date: 2027-02-01
+    label: Main conference papers
+  - kind: notification
+    date: 2027-03-31
+  - kind: submission
+    date: 2027-04-15
+    label: Workshop papers
+  - kind: camera_ready
+    date: 2027-04-30
+  - kind: other
+    date: 2027-04-30
+    label: Author and early-bird registration
+sources:
+- https://tbics2027.mcom.ntnu.edu.tw/call-for-papers/aces-2027/
+- https://tbics2027.mcom.ntnu.edu.tw/submission/
+- https://tbics2027.mcom.ntnu.edu.tw/registration/
+- https://eds.let.media.kyoto-u.ac.jp/TBICS2026/ai-metaaces-2026/
+- https://eds.let.media.kyoto-u.ac.jp/TBICS2026/submission-and-important-dates/
+- https://apsce.net/TBICS/ACES/
+- https://portal.core.edu.au/conf-ranks/?search=ACES&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Time zone of the 2027 deadlines not stated

@@ -1,0 +1,74 @@
+id: bdssn
+name: BDSSN
+full_name: Workshop on Big Data Driven Secure and Smart Future Networks
+type: workshop
+tier: minor
+areas: [networking, security, data]
+region: worldwide
+language: english
+frequency: annual
+paused: Not in the ICCCN 2027 workshop list (checked 2027-01-01)
+organizer: Co-located with ICCCN; program chair Hanlin Zhang (Qingdao University)
+organizer_country: [china]
+proceedings: IEEE Xplore (ICCCN proceedings)
+archival: true
+typical:
+  deadline_months: [3, 4]
+  conference_months: [7, 8]
+links:
+  website: http://bdssn.net/
+notes:
+- Workshop held with ICCCN (International Conference on Computer Communications and Networks); 3rd edition in 2026
+- Topics include privacy-preserving computation, federated learning, blockchain, IoT, edge computing, and UAV and satellite networks
+- Papers are limited to 6 pages and go through the ICCCN submission site
+- Papers must be presented onsite to be included in IEEE Xplore
+editions:
+- year: 2025
+  label: 2nd
+  start: 2025-08-07
+  end: 2025-08-07
+  location: Tokyo, Japan (ICCCN 2025)
+  url: http://www.icccn.org/ICCCN25/workshop/list-of-workshops/index.html
+  deadlines:
+  - kind: submission
+    date: 2025-04-06
+    time: '23:59'
+    tz: UTC-10
+    label: ICCCN workshop papers (extended from 2025-03-01)
+  - kind: notification
+    date: 2025-05-10
+  - kind: camera_ready
+    date: 2025-06-02
+    label: Hard deadline
+- year: 2026
+  label: 3rd
+  start: 2026-07-30
+  end: 2026-07-30
+  location: Honolulu, Hawaii, USA (ICCCN 2026)
+  url: https://www.icccn.org/ICCCN26/workshop/list-of-workshops/index.html
+  deadlines:
+  - kind: submission
+    date: 2026-04-05
+    time: '23:59'
+    tz: UTC-10
+    label: ICCCN workshop papers (extended)
+  - kind: notification
+    date: 2026-04-29
+  - kind: camera_ready
+    date: 2026-05-11
+    label: Hard deadline
+sources:
+- https://www.icccn.org/ICCCN26/workshop/list-of-workshops/index.html
+- http://www.icccn.org/icccn26/call-for-papers/index.html
+- http://www.icccn.org/icccn26/call-for-papers/author-information/index.html
+- http://www.icccn.org/icccn26/wp-content/uploads/2026/Tech-Prog-n-Overview-ICCCN2026.pdf
+- http://www.icccn.org/ICCCN25/workshop/list-of-workshops/index.html
+- http://www.icccn.org/icccn25/call-for-papers/index.html
+- http://www.icccn.org/icccn25/wp-content/uploads/2025/ICCCN2025-Technical-Program-final.pdf
+- https://mojosang.github.io/bdssn/untitled.html
+- https://www.icccn.org/ICCCN27/workshop/list-of-workshops/index.html
+- https://portal.core.edu.au/conf-ranks/?search=BDSSN&by=all&source=ICORE2026
+unverified:
+- The workshop's own site (bdssn.net) did not open; the deadlines are the common ICCCN workshop dates
+- Workshop days are taken from the ICCCN technical programs
+last_verified: 2027-01-01

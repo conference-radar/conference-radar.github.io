@@ -1,0 +1,53 @@
+id: wvh-sibgrapi
+name: WVH
+full_name: Workshop on Virtual Humans (SIBGRAPI)
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: latin-america
+language: english
+frequency: annual
+organizer: VHLab, PUCRS; co-located with SIBGRAPI (SBC)
+organizer_country: [other]
+proceedings: SBC OpenLib (SOL), SIBGRAPI Extended Proceedings
+archival: true
+typical:
+  deadline_months: [8]
+  conference_months: [9]
+links:
+  website: https://vhlab.com.br/WVH/
+notes:
+- Workshop on modeling, animation, perception and AI-driven behavior of virtual humans, held with the Brazilian conference SIBGRAPI; first edition in 2025
+- Short papers up to 4 pages in the 2025 call, submitted on CMT
+- Authors of accepted 2025 papers were to be invited to publish in JBCS afterwards
+- 4 papers in the 2025 volume and 6 in the 2026 volume
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 1st edition, with SIBGRAPI 2025
+  start: 2025-09-30
+  end: 2025-09-30
+  location: Salvador, Brazil (with SIBGRAPI 2025)
+  url: https://vhlab.com.br/WVH/
+  deadlines:
+  - kind: submission
+    date: 2025-08-15
+  - kind: notification
+    date: 2025-08-30
+  - kind: camera_ready
+    date: 2025-09-10
+- year: 2026
+  label: with SIBGRAPI 2026 (conference dates)
+  start: 2026-09-29
+  end: 2026-10-02
+  location: Goiânia, Brazil (with SIBGRAPI 2026)
+  url: https://sol.sbc.org.br/index.php/sibgrapi_estendido/issue/view/1788
+sources:
+- https://vhlab.com.br/WVH/
+- https://sibgrapi.sbc.org.br/2025/
+- https://sol.sbc.org.br/index.php/sibgrapi_estendido/issue/view/1596
+- https://sol.sbc.org.br/index.php/sibgrapi_estendido/issue/view/1788
+- https://portal.core.edu.au/conf-ranks/?search=Virtual+Humans&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Workshop day and deadlines of the 2026 edition (only the proceedings volume and the conference dates were found)

@@ -1,0 +1,62 @@
+id: cac-art
+name: CAC (Computer Art)
+full_name: Computer Art Congress
+type: conference
+tier: minor
+areas: [general, ai]
+region: worldwide
+language: english
+frequency: biennial
+organizer: Computer Art Congress network (Université Paris 8) with a local host; 2026 by the University of the Aegean
+organizer_country: [europe]
+proceedings: CAC proceedings volume (own book, no digital library named)
+archival: true
+typical:
+  deadline_months: [10]
+  conference_months: [9, 10, 12]
+links:
+  website: https://cac9.sciencesconf.org/
+notes:
+- Peer-reviewed multidisciplinary congress on computer art, digital design and creative technology, running since 2002
+- The 2026 theme was creative agency with generative models, autonomous agents and other algorithmic systems
+- Past places are Paris 2002, Mexico City 2008, Paris 2012, Rio de Janeiro 2014, Paris 2016, Guanajuato 2018, Geneva 2022, La Plata 2024 and Athens 2026
+- Two stages in 2026, an extended abstract first and then a full paper (8 to 12 pages) or short paper (4 to 6 pages), both with double-blind review
+- Art and design projects, demos, panels and doctoral sessions are also accepted; projects enter the proceedings only with an accepted paper
+- Art and design audience, not a core computer science venue
+- Not the same as the China Automation Congress (CAC)
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 8th edition
+  start: 2024-10-30
+  end: 2024-11-02
+  location: La Plata, Argentina
+- year: 2026
+  label: 9th edition
+  start: 2026-12-12
+  end: 2026-12-14
+  location: Athens, Greece
+  url: https://cac9.sciencesconf.org/
+  deadlines:
+  - kind: abstract
+    date: 2026-10-30
+    label: Extended abstracts and proposals (extended from 2026-10-10)
+  - kind: notification
+    date: 2026-11-06
+    label: Abstracts and proposals
+  - kind: submission
+    date: 2026-11-25
+    label: Full and short papers of accepted abstracts
+  - kind: camera_ready
+    date: 2026-12-10
+sources:
+- https://cac9.sciencesconf.org/
+- https://cac9.sciencesconf.org/page/important_dates?lang=en
+- https://cac9.sciencesconf.org/page/cfp?lang=en
+- https://cac9.sciencesconf.org/page/past_editions?lang=en
+- https://cac9.sciencesconf.org/page/organizing_committee?lang=en
+- https://portal.core.edu.au/conf-ranks/?search=CAC&by=all&source=ICORE2026
+unverified:
+- Publisher of the 2026 proceedings volume is not named on the site
+- Next edition not announced
+last_verified: 2027-01-01

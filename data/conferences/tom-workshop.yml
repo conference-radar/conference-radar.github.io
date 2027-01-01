@@ -1,0 +1,49 @@
+id: tom-workshop
+name: ToM Workshop
+full_name: Workshop on Theory of Mind in Communicating Agents
+type: workshop
+tier: minor
+areas: [ai, nlp]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Researchers from Stanford, Auburn, Washington, Chicago, Harvard, CMU, the Allen Institute for AI and NVIDIA (2025)
+organizer_country: [usa]
+proceedings: None (accepted papers on the workshop homepage)
+archival: false
+typical:
+  deadline_months: [6]
+  conference_months: [7, 8]
+links:
+  website: https://tomworkshop.github.io/
+notes:
+  - Computational modeling of Theory of Mind for communication, with a focus on natural language and LLM agents
+  - First held at ICML 2023 (Honolulu, 28 July 2023), then at IJCAI 2025 as Generative AI and Theory of Mind in Communicating Agents
+  - Not the same as ToM4AI, the Theory of Mind workshop at AAAI
+  - Papers of 2 to 8 pages in the host conference format, anonymized; already published work and work under review are welcome
+  - Officially non-archival; 8 accepted papers are listed for 2025
+  - Not listed in ICORE2026 or the CCF 2026 list
+editions:
+  - year: 2025
+    label: With IJCAI 2025
+    start: 2025-08-17
+    end: 2025-08-17
+    location: Montreal, Canada (with IJCAI 2025)
+    url: https://tomworkshop.github.io/
+    status: confirmed
+    deadlines:
+      - kind: submission
+        date: 2025-06-20
+        tz: AoE
+      - kind: notification
+        date: 2025-07-14
+        tz: AoE
+sources:
+  - https://tomworkshop.github.io/
+  - https://2025.ijcai.org/workshops/
+  - https://2025.ijcai.org/important-dates/
+  - https://icml.cc/virtual/2023/events/workshop
+  - https://portal.core.edu.au/conf-ranks/?search=Theory+of+Mind&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+  - No edition after IJCAI 2025 is announced on the workshop site (checked 2027-01-01)

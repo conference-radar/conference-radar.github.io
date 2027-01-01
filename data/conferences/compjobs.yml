@@ -1,0 +1,47 @@
+id: compjobs
+name: CompJobs
+full_name: International Workshop on Computational Jobs Marketplace
+type: workshop
+tier: minor
+areas: [ai, data]
+region: north-america
+language: english
+frequency: irregular
+organizer: Workshop organizers from LinkedIn, CareerBuilder and ZipRecruiter; co-located with AAAI in 2025
+organizer_country: [usa]
+proceedings: None (papers posted on the workshop website)
+archival: false
+typical:
+  deadline_months: [11, 12]
+  conference_months: [2, 3]
+links:
+  website: https://compjobs.github.io/
+notes:
+- Workshop on AI, search, recommendation and data science for online job marketplaces
+- First held online with WSDM 2022, then as a half-day workshop at AAAI 2025; no fixed host conference. The site also lists a broader KDD 2022 workshop on online marketplaces as a previous edition
+- Papers up to 5 pages including references, double-blind review through OpenReview
+- Accepted papers are posted as PDF files on the workshop website
+- At least one author of each accepted paper must attend
+- Not listed in ICORE2026 or the CCF list
+editions:
+- year: 2025
+  label: With AAAI 2025
+  start: 2025-03-04
+  end: 2025-03-04
+  location: Pennsylvania Convention Center, Philadelphia, USA (with AAAI 2025)
+  url: https://compjobs.github.io/
+  deadlines:
+  - kind: submission
+    date: 2024-11-29
+    label: Papers (extended)
+  - kind: notification
+    date: 2024-12-16
+    label: Extended
+sources:
+- https://compjobs.github.io/
+- https://compjobs.github.io/compjobs2022.html
+- https://aaai.org/conference/aaai/aaai-25/workshop-program/
+- "https://portal.core.edu.au/conf-ranks/?search=CompJobs&by=all&source=ICORE2026"
+last_verified: 2027-01-01
+unverified:
+- No edition after 2025 is announced on the workshop website

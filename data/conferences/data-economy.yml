@@ -1,0 +1,51 @@
+id: data-economy
+name: Data Economy (DEC)
+full_name: Data Economy Workshop
+type: workshop
+tier: minor
+areas: [data, security]
+region: worldwide
+language: english
+frequency: irregular
+paused: Not on the SIGMOD 2026 or VLDB 2026 workshop lists (checked 2027-01-01)
+organizer: Workshop chairs from Universidad Politécnica de Madrid and University of Southampton (2025); co-located with VLDB in 2025
+organizer_country: [europe]
+proceedings: VLDB Workshop Proceedings (vldb.org)
+archival: true
+typical:
+  deadline_months: [6]
+  conference_months: [9]
+links:
+  website: https://sites.google.com/view/data-economy-2025/
+notes:
+- Workshop on data marketplaces, data pricing, personal data stores, data exchange, and privacy and governance in the data economy
+- "Earlier editions: Rome in December 2022 (with ACM CoNEXT) and Seattle in June 2023 (with ACM SIGMOD/PODS)"
+- Papers up to 6 pages plus references in the PVLDB template, single-blind review, through EasyChair
+- Half-day program with one invited talk and 5 papers in 2025
+- The VLDB 2025 workshop proceedings list it under DEC
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 3rd edition, with VLDB 2025
+  start: 2025-09-05
+  end: 2025-09-05
+  location: London, United Kingdom
+  url: https://sites.google.com/view/data-economy-2025/
+  deadlines:
+  - kind: submission
+    date: 2025-06-09
+    time: "23:59"
+    tz: AoE
+    label: Papers (extended from 2025-05-25)
+  - kind: notification
+    date: 2025-06-20
+  - kind: camera_ready
+    date: 2025-07-18
+sources:
+- https://sites.google.com/view/data-economy-2025/
+- https://sites.google.com/view/data-economy-2025/call-for-papers
+- https://www.vldb.org/2025/Workshops/VLDB-Workshops-2025/DEC/
+- https://vldb.org/2026/workshops.html
+- https://2026.sigmod.org/sigmod_workshops.shtml
+- https://portal.core.edu.au/conf-ranks/?search=Data+Economy&by=all&source=ICORE2026
+last_verified: 2027-01-01

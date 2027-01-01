@@ -1,0 +1,77 @@
+id: icdds
+name: ICDDS
+full_name: IEEE International Conference on Data, Decision and Systems
+type: conference
+tier: minor
+areas: [data, ai, systems]
+region: south-asia
+language: english
+frequency: annual
+organizer: IEEE Computer Society Bangalore Chapter with a host university each year
+organizer_country: [india]
+proceedings: IEEE Xplore
+archival: true
+fee: 375 USD (2026, regular, non-IEEE professional from abroad)
+typical:
+  deadline_months: [7, 8]
+  conference_months: [12]
+links:
+  website: https://ieeecsbangalorechapter.github.io/icdds/
+notes:
+- Flagship conference of the IEEE Computer Society Bangalore Chapter; 2026 was co-organized with CHRIST University
+- Held in Karnataka, India every December since 2022 (Bangalore 2022, Mangaluru 2023, Bangalore 2024, Dharwad 2025,
+  Bangalore 2026)
+- "Three tracks: foundational research, systems research and applications; there is also a poster track"
+- Double-blind review, up to 6 pages in IEEE format, submission via Microsoft CMT
+- The 2022 to 2025 volumes have IEEE DOIs
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-12-04
+  end: 2025-12-06
+  location: IIIT Dharwad, Dharwad, India
+  url: https://icdds.org/
+  deadlines:
+  - kind: submission
+    date: 2025-07-31
+  - kind: notification
+    date: 2025-09-30
+  - kind: camera_ready
+    date: 2025-10-20
+- year: 2026
+  start: 2026-12-11
+  end: 2026-12-13
+  location: CHRIST University, Yeshwanthpur Campus, Bangalore, India
+  url: https://ieeecsbangalorechapter.github.io/icdds/
+  deadlines:
+  - kind: submission
+    date: 2026-08-31
+    label: Full papers
+  - kind: submission
+    date: 2026-10-07
+    label: Posters
+  - kind: notification
+    date: 2026-10-10
+    label: Full papers
+  - kind: camera_ready
+    date: 2026-10-30
+    label: Full papers
+  - kind: other
+    date: 2026-11-01
+    label: Final registration
+  - kind: notification
+    date: 2026-11-07
+    label: Posters
+  - kind: camera_ready
+    date: 2026-11-15
+    label: Posters
+sources:
+- https://ieeecsbangalore.org/icdds-2026/
+- https://ieeecsbangalorechapter.github.io/icdds/
+- https://ieeecsbangalorechapter.github.io/icdds/CallForPapers.html
+- https://ieeecsbangalorechapter.github.io/icdds/registration.html
+- https://icdds.org/
+- https://icdds.org/CallForPapers.html
+- https://api.crossref.org/works/10.1109/icdds67737.2025
+- https://portal.core.edu.au/conf-ranks/?search=ICDDS&by=all&source=ICORE2026
+last_verified: 2027-01-01

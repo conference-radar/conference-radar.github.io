@@ -1,0 +1,46 @@
+id: romado
+name: RoMaDO
+full_name: Workshop on Robotic Manipulation of Deformable Objects
+type: workshop
+tier: minor
+areas: [ai, systems]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Workshop organizers (2025 from Jilin University, Tsinghua University, University of York, CMU, CNRS and others); co-located with IROS
+organizer_country: [china, europe, usa]
+proceedings: None (accepted abstracts posted on OpenReview)
+archival: false
+typical:
+  deadline_months: [9]
+  conference_months: [10]
+links:
+  website: https://romado-workshop.github.io/ROMADO2025.github.io/
+notes:
+- IROS workshop on perception, modeling, learning and control for robots that handle clothing, food and other deformable objects
+- Separate from RMDO (Representing and Manipulating Deformable Objects), a workshop with a similar topic that is listed on its own
+- Earlier editions were in 2020, 2021 (ROMADO-RA), 2022 (ROMADO-SI) and 2024 (ROMADO-TA)
+- Extended abstracts of up to 3 pages, each reviewed by two experts, through OpenReview
+- 16 abstracts were accepted in 2025, all shown as posters
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 5th edition, with IROS 2025
+  start: 2025-10-20
+  end: 2025-10-20
+  location: Hangzhou, China (with IROS 2025)
+  url: https://romado-workshop.github.io/ROMADO2025.github.io/
+  deadlines:
+  - kind: submission
+    date: 2025-09-27
+    label: Extended abstracts (extended from 2025-09-20)
+  - kind: notification
+    date: 2025-10-08
+    label: Moved from 2025-09-30
+sources:
+- https://romado-workshop.github.io/ROMADO2025.github.io/
+- https://romado-workshop.github.io/ROMADO2024.github.io/
+- https://2026.ieee-iros.org/program/workshops/
+last_verified: 2027-01-01
+unverified:
+- Not found among the IROS 2026 workshops, and no later edition found as of 2027-01-01

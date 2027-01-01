@@ -1,0 +1,54 @@
+id: thermoai-sbcas
+name: ThermoAI (SBCAS)
+full_name: Workshop on Computational Thermography and Artificial Intelligence for Medical Applications
+name_local: Workshop de Termografia Computacional e Inteligência Artificial para Aplicações Médicas
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: latin-america
+language: mixed
+frequency: biennial
+organizer: Workshop chairs from UERJ, USP and UFF, as a satellite event of SBCAS (Sociedade Brasileira de Computação)
+organizer_country: [other]
+proceedings: SBCAS extended proceedings (Anais Estendidos do SBCAS)
+archival: true
+typical:
+  deadline_months: [4]
+  conference_months: [6]
+links:
+  website: https://gbdi.icmc.usp.br/thermoai/
+notes:
+- Half-day workshop of SBCAS, the Brazilian Symposium on Computing Applied to Health; the first edition was in 2026
+- Medical infrared image processing, machine learning, temporal modelling, 3D reconstruction and clinical validation of thermography
+- Full papers of 8 to 12 pages (oral) and work in progress papers of 4 to 6 pages (poster) in the SBC template
+- Papers in Portuguese or English; double-blind review through the JEMS system
+- The workshop site announces the second edition for SBCAS 2028 in Niterói
+editions:
+- year: 2026
+  label: 1st edition
+  start: 2026-06-01
+  end: 2026-06-01
+  location: Ouro Preto, Minas Gerais, Brazil (with SBCAS 2026)
+  url: https://gbdi.icmc.usp.br/thermoai/
+  deadlines:
+  - kind: submission
+    date: 2026-04-29
+    label: Extended from 2026-04-22
+  - kind: notification
+    date: 2026-05-18
+    label: Moved from 2026-05-11
+  - kind: camera_ready
+    date: 2026-05-22
+    label: Extended from 2026-05-15
+- year: 2028
+  label: 2nd edition
+  location: Niterói, Rio de Janeiro, Brazil (with SBCAS 2028)
+  url: https://gbdi.icmc.usp.br/thermoai/
+sources:
+- https://gbdi.icmc.usp.br/thermoai/
+- https://www.sbcas2026.com/workshops
+- https://portal.core.edu.au/conf-ranks/?search=ThermoAI&by=all&source=ICORE2026
+unverified:
+- Dates of the 2028 edition are not announced; biennial is inferred from the site naming SBCAS 2028 for the second edition
+- The published volume of the 2026 extended proceedings could not be opened (sol.sbc.org.br did not respond)
+last_verified: 2027-01-01

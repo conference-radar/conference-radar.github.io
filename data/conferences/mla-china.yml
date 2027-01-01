@@ -1,0 +1,51 @@
+id: mla-china
+name: MLA (China)
+full_name: China Symposium on Machine Learning and Applications
+name_local: 中国机器学习及其应用研讨会
+type: conference
+tier: domestic
+areas: [ai, data]
+region: china
+language: chinese
+frequency: annual
+organizer: MLA steering committee (chair Zhi-Hua Zhou, Nanjing University) with a host university each year
+organizer_country: [china]
+proceedings: None (no call for papers; some invited talks appear in a Tsinghua University Press book)
+archival: false
+fee: Free (registration required)
+typical:
+  conference_months: [11]
+links:
+  website: https://www.lamda.nju.edu.cn/conf/mla/
+notes:
+- "Long-running Chinese machine learning symposium, held since 2002; 24th edition in 2026"
+- No paper submissions and no registration fee; students and researchers can attend the invited talks
+- Two days of invited talks by senior researchers plus an industry session (2026)
+- More than 2000 participants in recent years, according to the organizers; registration closes when the venue is full
+- Often held at Nanjing University; other recent hosts are USTC (2024) and Southeast University (2025)
+- Selected invited talks are collected in a Chinese book series from Tsinghua University Press, one volume for every two editions
+- Not the IEEE ICMLA conference
+editions:
+- year: 2026
+  label: 24th MLA
+  start: 2026-11-06
+  end: 2026-11-08
+  location: Nanjing University (Xianlin campus), Nanjing, China
+  url: https://www.lamda.nju.edu.cn/conf/mla26/
+  deadlines:
+  - kind: other
+    date: 2026-11-01
+    time: "23:59"
+    tz: UTC+8
+    label: Registration
+sources:
+- https://www.lamda.nju.edu.cn/conf/mla/
+- https://www.lamda.nju.edu.cn/conf/mla26/
+- https://www.lamda.nju.edu.cn/conf/mla26/program.html
+- https://www.lamda.nju.edu.cn/conf/mla26/organization.html
+- https://www.lamda.nju.edu.cn/conf/mla26/book.html
+- https://www.lamda.nju.edu.cn/conf/mla26/map.html
+- https://portal.core.edu.au/conf-ranks/?search=MLA&by=all&source=ICORE2026
+unverified:
+- MLA 2027 host and dates not announced as of 2027-01-01
+last_verified: 2027-01-01

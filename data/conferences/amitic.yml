@@ -1,0 +1,63 @@
+id: amitic
+name: AmITIC
+full_name: Congreso Internacional en Inteligencia Ambiental, Ingeniería de Software y Salud Electrónica y Móvil
+type: conference
+tier: minor
+areas: [software, ai, systems]
+region: latin-america
+language: mixed
+frequency: annual
+organizer: Universidad Tecnológica de Panamá (GITCE group) and the RedAmITIC university network
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+fee: 125 USD per paper (2025)
+typical:
+  deadline_months: [7]
+  conference_months: [9, 10, 11]
+links:
+  website: https://redamitic.utp.ac.pa/
+notes:
+- Topics include ambient intelligence, ubiquitous computing, IoT, software engineering, human-computer interaction and digital health
+- Rotates in Latin America, mostly Colombia, Panama and Costa Rica
+- "Recent hosts: San Jose (2022), Cali (2023), David (2024), Neiva (2025) and Bucaramanga (2026)"
+- Papers of up to 8 pages in English or Spanish, submitted through Microsoft CMT (2025 call)
+- Accepted papers are submitted for inclusion in IEEE Xplore; accepted posters go in the organizers' own repository
+- The 2026 submission site was shared with TEDUCA, the International Congress on Technology and Education
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 8th edition
+  start: 2025-09-24
+  end: 2025-09-26
+  location: Neiva, Colombia
+  url: https://redamitic.utp.ac.pa/amitic2025/
+  deadlines:
+  - kind: submission
+    date: 2025-07-15
+    label: Papers (extended from 2025-06-30)
+  - kind: notification
+    date: 2025-08-05
+  - kind: camera_ready
+    date: 2025-08-20
+- year: 2026
+  label: 9th edition
+  start: 2026-11-04
+  end: 2026-11-06
+  location: Bucaramanga, Colombia
+  url: https://doi.org/10.1109/amitic71172.2026
+sources:
+- https://redamitic.utp.ac.pa/
+- https://redamitic.utp.ac.pa/eventos/
+- https://redamitic.utp.ac.pa/amitic2025/
+- https://api.crossref.org/works/10.1109/amitic60194.2023
+- https://api.crossref.org/works/10.1109/amitic62658.2024
+- https://api.crossref.org/works/10.1109/amitic71172.2026
+- https://cmt3.research.microsoft.com/AMITIC2026
+- https://portal.core.edu.au/conf-ranks/?search=AmITIC&by=all&source=ICORE2026
+unverified:
+- No 2026 conference site was found; the 2026 dates and place come from the IEEE proceedings record and the 2026 deadlines are unknown
+- Next edition not announced as of 2027-01-01
+last_verified: 2027-01-01

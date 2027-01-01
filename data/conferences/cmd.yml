@@ -1,0 +1,51 @@
+id: cmd
+name: CMD
+full_name: International Conference on Condition Monitoring and Diagnosis
+type: conference
+tier: minor
+areas: [general]
+region: asia-pacific
+language: english
+frequency: biennial
+organizer: Bandung Institute of Technology (2026 host), technically sponsored by the IEEE Dielectrics and Electrical Insulation Society (DEIS)
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+typical:
+  deadline_months: [2]
+  conference_months: [11]
+links:
+  website: https://cmd2026.org
+notes:
+- Covers monitoring, fault diagnosis and asset management of electric power equipment
+- Held every two years since 2006, rotating in Asia and Oceania (Perth 2018, Thailand 2020, Kitakyushu 2022, Gangwon 2024, Bali 2026)
+- Abstract first, then a reviewed full paper
+- The 2026 edition was the 11th, held fully onsite, with a technical workshop and partial travel grants for students
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 11th CMD
+  start: 2026-11-03
+  end: 2026-11-06
+  location: Bali, Indonesia
+  url: https://cmd2026.org
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2026-02-16
+    label: Abstract (extended)
+  - kind: submission
+    date: 2026-05-31
+    label: Full paper
+  - kind: other
+    date: 2026-06-20
+    label: Full paper registration and early bird (extended)
+sources:
+- https://cmd2026.org
+- https://doi.org/10.1109/cmd70804.2026
+- https://portal.core.edu.au/conf-ranks/?search=CMD&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- 2028 edition not announced on the 2026 site
+- Fees, page limit, indexing and camera-ready date could not be read on the official page
+- Deadline times and time zones not stated

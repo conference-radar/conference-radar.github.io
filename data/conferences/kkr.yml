@@ -1,0 +1,59 @@
+id: kkr
+name: KKR
+full_name: National Conference on Robotics (Krajowa Konferencja Robotyki)
+name_local: Krajowa Konferencja Robotyki
+type: conference
+tier: domestic
+areas: [ai, general]
+region: europe
+language: mixed
+frequency: irregular
+organizer: Department of Cybernetics and Robotics, Wrocław University of Science and Technology
+organizer_country: [europe]
+proceedings: Oficyna Wydawnicza Politechniki Wrocławskiej (conference proceedings volume of the university press)
+archival: true
+fee: 1900 to 2100 PLN for regular sessions, 1600 to 1800 PLN for posters, including hotel and meals (2025, early)
+typical:
+  deadline_months: [4]
+  conference_months: [9]
+links:
+  website: https://kkr.pwr.edu.pl/
+notes:
+- Polish national robotics conference, held since 1985; 17th edition in 2025
+- Topics include robot control, motion planning, vision and sensing, mobile, medical, social, space and industrial robots
+- Papers in Polish or English, up to 10 pages; full papers of the regular sessions are published by the university press
+- Poster submissions are abstracts of up to 2 pages and are not published in the proceedings volume
+- Extended versions of recommended papers are forwarded to journals
+- The 2025 edition included a symposium on the theory of machines and mechatronic systems and a best paper competition for young researchers
+- Proceedings from 1985 to 2018 are available on the zasobynauki.pl platform
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 17th
+  start: 2025-09-10
+  end: 2025-09-12
+  location: Trzebieszowice, Poland
+  url: https://kkr.pwr.edu.pl/
+  deadlines:
+  - kind: submission
+    date: 2025-04-29
+    label: Full papers, regular sessions (extended from 2025-04-11)
+  - kind: submission
+    date: 2025-05-05
+    label: Poster sessions (extended from 2025-04-11)
+  - kind: notification
+    date: 2025-05-23
+  - kind: camera_ready
+    date: 2025-06-06
+  - kind: other
+    date: 2025-06-27
+    label: Early registration
+sources:
+- https://kkr.pwr.edu.pl/
+- https://kkr.pwr.edu.pl/dla_autorow.php
+- https://kkr.pwr.edu.pl/rejestracja.php
+- https://kkr.pwr.edu.pl/assets/custom/KKR17zawiadomienie.pdf
+- https://portal.core.edu.au/conf-ranks/?search=KKR&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 18th edition is not announced on the conference site yet

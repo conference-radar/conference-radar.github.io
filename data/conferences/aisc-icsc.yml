@@ -1,0 +1,80 @@
+id: aisc-icsc
+name: AISC (ICSC)
+full_name: International Symposium on Advanced Intelligent Systems for Cybersecurity
+type: workshop
+tier: minor
+areas: [security, ai]
+region: worldwide
+language: english
+frequency: annual
+organizer: Symposium chairs from Augusta University, UNC Charlotte, Miami University (Ohio) and Texas A&M University-San Antonio; co-located with the Intelligent Cybersecurity Conference (ICSC)
+organizer_country: [usa]
+proceedings: IEEE Xplore (submitted for possible publication)
+archival: true
+typical:
+  deadline_months: [3, 8]
+  conference_months: [5, 6, 9]
+links:
+  website: https://icsc-conference.org/2026/Workshops/AISC2026/
+notes:
+- Intelligent systems and data analytics for cybersecurity, such as intrusion and malware detection, adversarial machine learning and trustworthy AI
+- "Co-located with ICSC: Tampa 2025, Abu Dhabi 2026, Bucharest 2027"
+- ICSC lists AISC 2021 (Valencia) and AISC 2022 (San Antonio) among its own previous editions
+- Papers of 6 to 8 pages in the IEEE format, plus up to two pages for references
+- Not the Australasian Information Security Conference, which has the same acronym
+editions:
+- year: 2025
+  label: 3rd edition, with ICSC 2025 (dates of the host conference)
+  start: 2025-05-19
+  end: 2025-05-22
+  location: Tampa, FL, USA
+  url: https://icsc-conference.org/2025/Workshops/AISC2025/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-03-23
+  - kind: notification
+    date: 2025-04-07
+  - kind: camera_ready
+    date: 2025-04-21
+- year: 2026
+  label: 4th edition, with ICSC 2026 (dates of the host conference)
+  start: 2026-09-15
+  end: 2026-09-18
+  location: Abu Dhabi, UAE
+  url: https://icsc-conference.org/2026/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-08-10
+    label: ICSC special tracks and workshops
+  - kind: notification
+    date: 2026-08-20
+    label: ICSC special tracks and workshops
+  - kind: camera_ready
+    date: 2026-08-30
+    label: ICSC special tracks and workshops
+- year: 2027
+  label: With ICSC 2027 (dates of the host conference)
+  start: 2027-06-22
+  end: 2027-06-25
+  location: Bucharest, Romania
+  url: https://icsc-conference.org/2027/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-03-30
+    label: ICSC special tracks and workshops
+sources:
+- https://icsc-conference.org/2027/
+- https://icsc-conference.org/2026/
+- https://icsc-conference.org/2026/Workshops/AISC2026/
+- https://icsc-conference.org/2025/
+- https://icsc-conference.org/2025/Workshops/AISC2025/
+- https://portal.core.edu.au/conf-ranks/?search=AISC&by=all&source=ICORE2026
+unverified:
+- The AISC 2026 page still shows May 2026 in Tampa and a March deadline; the dates here are those of the ICSC 2026 home page, which lists AISC as a co-located symposium
+- Exact symposium days within the host conference
+- The AISC 2027 page is still empty; the ICSC 2027 notification and camera-ready dates are printed with the year 2026 and are left out
+- The ICSC pages call both the 2026 and the 2027 symposium the 4th
+last_verified: 2027-01-01

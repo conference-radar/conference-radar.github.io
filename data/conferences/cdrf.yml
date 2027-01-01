@@ -1,0 +1,65 @@
+id: cdrf
+name: CDRF
+full_name: International Conference on Computational Design and Robotic Fabrication (DigitalFUTURES)
+type: conference
+tier: minor
+areas: [general, ai]
+region: china
+language: english
+frequency: annual
+organizer: DigitalFUTURES (Tongji University), with the Bartlett School of Architecture, UCL in 2027
+organizer_country: [china]
+proceedings: Springer (CDRF proceedings, open access in 2024 and 2025)
+archival: true
+indexing: [EI, Scopus, CumInCAD, DOAJ]
+typical:
+  deadline_months: [12, 3]
+  conference_months: [7]
+links:
+  website: https://www.digitalfutures.world/
+notes:
+- Conference on computational design, generative AI, robotics and digital fabrication for architecture and construction
+- Part of the DigitalFUTURES events; held in Shanghai in most years since 2019 and at UCL in London in 2027
+- Two review stages, an abstract of about 600 words first and then a full paper of up to 10 pages
+- The Springer volumes of 2024 and 2025 have 47 papers each
+- Applied computing venue with an architecture audience, not a core computer science one
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 7th edition
+  start: 2025-07-05
+  end: 2025-07-06
+  location: China
+  url: https://link.springer.com/book/10.1007/978-981-92-0615-5
+- year: 2027
+  start: 2027-07-08
+  end: 2027-07-09
+  location: London, UK (The Bartlett School of Architecture, UCL)
+  url: https://www.digitalfutures.world/
+  deadlines:
+  - kind: abstract
+    date: 2026-12-21
+    label: Extended from 2026-12-15
+  - kind: notification
+    date: 2027-01-15
+    label: Abstract acceptance
+  - kind: submission
+    date: 2027-03-15
+    label: Full papers
+  - kind: notification
+    date: 2027-04-15
+    label: Full paper acceptance
+  - kind: camera_ready
+    date: 2027-05-17
+    label: Revised full papers
+sources:
+- https://www.digitalfutures.world/
+- https://link.springer.com/conference/cdrf
+- https://link.springer.com/book/10.1007/978-981-92-0615-5
+- https://link.springer.com/book/10.1007/978-981-96-3433-0
+- https://portal.core.edu.au/conf-ranks/?search=CDRF&by=all&source=ICORE2026
+unverified:
+- No 2026 conference dates or proceedings found on the official site or at Springer
+- Host city of the 2025 edition (Springer lists only China)
+- Deadline time zone not stated
+last_verified: 2027-01-01

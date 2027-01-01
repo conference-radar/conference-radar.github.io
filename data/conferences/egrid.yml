@@ -1,0 +1,81 @@
+id: egrid
+name: IEEE eGrid
+full_name: IEEE Workshop on the Electronic Grid
+type: workshop
+tier: minor
+areas: [general]
+region: worldwide
+language: english
+frequency: annual
+organizer: IEEE Power Electronics Society (PELS); the 2026 edition was hosted by the Korean Institute of Power Electronics (KIPE)
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+indexing: [EI]
+fee: 650 USD IEEE member, 700 USD non-member, 350 USD IEEE student member (2026)
+typical:
+  deadline_months: [7]
+  conference_months: [9, 10, 11]
+links:
+  website: https://egrid2026.com/
+notes:
+- Workshop on power electronics in the power grid, such as grid-forming control, HVDC, converter control and modelling, and resilient grids
+- Started in 2016 by IEEE PELS and PES; the 2016 and 2017 editions were called eT&D
+- Earlier editions include New Orleans (2021), Auckland (2022), Karlsruhe (2023), Santa Fe (2024) and Glasgow (2025)
+- Submission is an anonymous digest of up to 5 pages; the final paper is up to 6 pages
+- Accepted papers were shown in poster sessions in 2026, next to keynotes, panels and tutorials
+- Each paper needs a full (non-student) registration, and only papers presented on site go to IEEE Xplore
+- "The 2027 edition (12th) is joint with IEEE PEDG and moves from autumn to June; the calls are shared, see IEEE PEDG"
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 11th edition
+  start: 2026-11-09
+  end: 2026-11-11
+  location: Seoul, Korea (Seoul National University)
+  url: https://egrid2026.com/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-07-31
+    label: Extended digests (extended)
+  - kind: notification
+    date: 2026-08-31
+  - kind: camera_ready
+    date: 2026-09-30
+    label: Final papers
+- year: 2027
+  label: 12th eGrid, joint with the 18th IEEE PEDG
+  start: 2027-06-13
+  end: 2027-06-16
+  location: Edmonton, Alberta, Canada
+  url: https://attend.ieee.org/pedg-2027/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-02-01
+    label: Digests
+  - kind: other
+    date: 2027-03-01
+    label: Tutorial and special session proposals
+  - kind: notification
+    date: 2027-04-01
+  - kind: camera_ready
+    date: 2027-05-01
+    label: Final papers
+sources:
+- https://egrid2026.com/
+- https://egrid2026.com/cfp
+- https://egrid2026.com/registration
+- https://egrid2026.com/paperSubmission
+- https://egrid2026.com/matrix
+- https://egrid2026.com/past
+- https://attend.ieee.org/pedg-2027/
+- https://attend.ieee.org/pedg-2027/call-for-papers/
+- https://attend.ieee.org/pedg-2027/about/
+- https://portal.core.edu.au/conf-ranks/?search=eGrid&by=all&source=ICORE2026
+unverified:
+- The 2026 call gives September 30 for final papers, but the final paper page says August 31, 2026
+- The original 2026 digest deadline before the extension is not shown
+- The 2027 call does not name IEEE Xplore
+last_verified: 2027-01-01

@@ -1,0 +1,66 @@
+id: vast-challenge
+name: VAST Challenge
+full_name: IEEE Visual Analytics Science and Technology (VAST) Challenge Workshop
+type: workshop
+tier: minor
+areas: [vision, data]
+region: worldwide
+language: english
+frequency: annual
+organizer: VAST Challenge committee (Pacific Northwest National Laboratory, MIT Lincoln Laboratory), held with IEEE VIS
+organizer_country: [usa]
+proceedings: IEEE Xplore (VAST Challenge proceedings, two-page summaries)
+archival: true
+typical:
+  deadline_months: [7]
+  conference_months: [11]
+links:
+  website: https://vast-challenge.github.io/2026/
+notes:
+- Yearly visual analytics competition that ends with a half-day workshop at IEEE VIS
+- Participants solve mini-challenges or a design challenge on realistic data sets and submit an entry form and a video of up to four minutes
+- Entries are reviewed by a committee; teams with an award or honorable mention are invited to give 15-minute talks
+- Teams with a complete entry may publish an optional two-page summary in the VAST Challenge proceedings on IEEE Xplore
+- The two-page summaries are checked by the committee but do not get the peer review that the entries get
+- Student teams are marked as such in the entry form
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-11-03
+  end: 2025-11-03
+  location: Vienna, Austria (with IEEE VIS 2025)
+  url: https://vast-challenge.github.io/2025/
+  deadlines:
+  - kind: submission
+    date: 2025-07-22
+    time: "23:59"
+    tz: AoE
+    label: Challenge entries (extended)
+  - kind: camera_ready
+    date: 2025-08-20
+    label: Optional two-page summary
+- year: 2026
+  start: 2026-11-09
+  end: 2026-11-09
+  location: Boston, Massachusetts, USA (with IEEE VIS 2026)
+  url: https://vast-challenge.github.io/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-07-24
+    time: "23:59"
+    tz: AoE
+    label: Challenge entries (extended from 2026-07-17)
+  - kind: camera_ready
+    date: 2026-08-14
+    label: Optional two-page summary
+sources:
+- https://vast-challenge.github.io/2026/
+- https://vast-challenge.github.io/2026/submissions.html
+- https://vast-challenge.github.io/2026/about.html
+- https://vast-challenge.github.io/2025/
+- https://vast-challenge.github.io/2025/submissions.html
+- https://portal.core.edu.au/conf-ranks/?search=VAST&by=all&source=ICORE2026
+unverified:
+- VAST Challenge 2027 not announced yet
+- Notification dates are not stated on the challenge pages
+last_verified: 2027-01-01

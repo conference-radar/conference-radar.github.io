@@ -1,0 +1,63 @@
+id: gitcon
+name: GITCON
+full_name: Global Conference on Information Technology and Communication Networks
+type: conference
+tier: minor
+areas: [general, networking, ai]
+region: south-asia
+language: english
+frequency: irregular
+organizer: KLS Gogte Institute of Technology, Belagavi
+organizer_country: [india]
+proceedings: IEEE Xplore
+archival: true
+fee: 8,500 INR (India) or 200 USD (foreign) for IEEE member authors, early rate, as listed on the site on 2027-01-01
+typical:
+  deadline_months: [4]
+  conference_months: [8]
+links:
+  website: https://gitcon.in/
+notes:
+- Organized by KLS Gogte Institute of Technology in Belagavi, Karnataka, India
+- 1st edition in August 2025, with proceedings published by IEEE; the 2nd is planned for August 2027
+- Topics include AI and machine learning, data science, computing systems, IoT and cyber security, and wireless and optical communications
+- Double-blind review, submission through Microsoft CMT
+- Camera-ready papers up to 8 pages, with up to two extra pages for a fee, according to the registration page
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2025
+  label: 1st edition
+  start: 2025-08-29
+  end: 2025-08-31
+  location: Belagavi, India
+  url: https://gitcon.in/
+- year: 2027
+  label: 2nd edition
+  start: 2027-08-03
+  end: 2027-08-04
+  location: Belagavi, India
+  url: https://gitcon.in/
+  deadlines:
+  - kind: submission
+    date: 2027-04-17
+  - kind: notification
+    date: 2027-06-12
+  - kind: camera_ready
+    date: 2027-07-28
+  - kind: other
+    date: 2027-07-05
+    label: Registration
+sources:
+- https://gitcon.in/
+- https://gitcon.in/important-dates/
+- https://gitcon.in/author-info/
+- https://gitcon.in/call-for-paper/
+- https://gitcon.in/registration-fees/
+- https://gitcon.in/venue/
+- https://api.crossref.org/works/10.1109/gitcon65266.2025.11376973
+- https://portal.core.edu.au/conf-ranks/?search=GITCON&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2025 dates come from the metadata that IEEE registered for the proceedings; the conference site no longer shows them
+- The author page of the 2027 site says the proceedings will be submitted to IEEE, but another paragraph on the same page names SCITEPRESS
+- Page limits differ between pages of the official site (the author page gives 12 pages for full papers and 8 for short papers)

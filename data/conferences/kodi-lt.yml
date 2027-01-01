@@ -1,0 +1,57 @@
+id: kodi-lt
+name: KoDi
+full_name: Computer Days (Kompiuterininkų dienos) of the Lithuanian Computer Society
+name_local: Kompiuterininkų dienos
+type: conference
+tier: domestic
+areas: [general, ai, software]
+region: europe
+language: mixed
+frequency: biennial
+organizer: Lithuanian Computer Society (LIKS)
+organizer_country: [europe]
+proceedings: Abstract book with ISBN; accepted full papers go to journals (Informatica, Information Technology and Control, Baltic Journal of Modern Computing and others)
+archival: false
+fee: 120 EUR, or 100 EUR early; 80 or 70 EUR for LIKS members (2025)
+typical:
+  deadline_months: [6]
+  conference_months: [9]
+links:
+  website: https://www.liks.lt/kompiuterininku-dienos/
+notes:
+- National event of the Lithuanian Computer Society, held every two years in Lithuania (Kaunas, Klaipėda and Šiauliai since 2017), usually in late September
+- The 2025 event included the 22nd scientific conference of computing professionals, a school informatics conference, teacher seminars and the society's congress
+- Reviewed papers of about 12 pages are submitted for publication in journals, mostly in English; talk abstracts are up to 2 pages
+- Non-reviewed papers and abstracts are printed in the book of the event, which has an ISBN
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-09-25
+  end: 2025-09-26
+  location: Šiauliai, Lithuania
+  url: https://www.liks.lt/kodi-2025/
+  deadlines:
+  - kind: submission
+    date: 2025-06-19
+    label: Reviewed papers (extended)
+  - kind: submission
+    date: 2025-09-16
+    label: Non-reviewed papers and talk abstracts
+  - kind: other
+    date: 2025-09-17
+    label: Registration
+- year: 2027
+  start: 2027-09-23
+  end: 2027-09-25
+  location: Klaipėda, Lithuania
+  url: https://www.liks.lt/kompiuterininku-dienos/
+  status: confirmed
+sources:
+- https://www.liks.lt/kompiuterininku-dienos/
+- https://www.liks.lt/kodi-2025/
+- https://www.liks.lt/en/computer-days/
+- https://portal.core.edu.au/conf-ranks/?search=KoDi&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Deadlines for 2027 are not published yet
+- Original 2025 paper deadline (only the extended date is shown)

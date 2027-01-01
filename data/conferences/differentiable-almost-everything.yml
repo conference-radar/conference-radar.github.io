@@ -1,0 +1,46 @@
+id: differentiable-almost-everything
+name: Differentiable Almost Everything
+full_name: "Workshop on Differentiable Almost Everything: Differentiable Relaxations, Algorithms, Operators, and Simulators"
+type: workshop
+tier: minor
+areas: [ai]
+region: worldwide
+language: english
+frequency: irregular
+paused: "Not in the ICML 2025 or ICML 2026 workshop lists; the official site still shows the 2024 edition (checked 2027-01-01)"
+organizer: Workshop organizers (Stanford University, Apple, University of Bonn and others); co-located with ICML
+organizer_country: [international]
+proceedings: Accepted papers on the workshop website (no formal proceedings found)
+archival: false
+typical:
+  deadline_months: [6]
+  conference_months: [7]
+links:
+  website: https://differentiable.xyz/
+notes:
+- ICML workshop on making discrete or non-differentiable steps usable with gradients, such as relaxations of sorting, ranking, rendering, shortest paths and simulators
+- Does not cover differentiable programming in the sense of automatic differentiation tools
+- Two editions so far, at ICML 2023 (Honolulu, 46 papers) and ICML 2024 (Vienna, 43 papers)
+- 4-page papers, excluding references, submitted on OpenReview; reviews are not public
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2024
+  start: 2024-07-26
+  end: 2024-07-26
+  location: Vienna, Austria (with ICML 2024)
+  url: https://differentiable.xyz/
+  deadlines:
+  - kind: submission
+    date: 2024-06-10
+    time: "11:59"
+    tz: UTC
+sources:
+- https://differentiable.xyz/
+- https://differentiable.xyz/2023
+- https://differentiable.xyz/papers-2024
+- https://openreview.net/group?id=ICML.cc/2024/Workshop/Differentiable_Almost_Everything
+- https://icml.cc/virtual/2024/events/workshop
+- https://icml.cc/virtual/2025/events/workshop
+- https://icml.cc/virtual/2026/events/workshop
+- https://portal.core.edu.au/conf-ranks/?search=Differentiable&by=all&source=ICORE2026
+last_verified: 2027-01-01

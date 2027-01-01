@@ -1,0 +1,63 @@
+id: icenit
+name: ICENIT
+full_name: International Conference on Education, Network and Information Technology
+type: conference
+tier: minor
+areas: [general, ai]
+region: worldwide
+language: english
+frequency: annual
+proceedings: IOS Press FAIA (Frontiers in Artificial Intelligence and Applications)
+archival: true
+fee: 400 USD early, 450 USD regular (2027, author with one paper)
+typical:
+  deadline_months: [4]
+  conference_months: [7]
+links:
+  website: https://www.icenit.org/
+notes:
+- Information technology for education (e-learning, intelligent tutoring, AI in education, VR and AR, learning management systems)
+- Proceedings of 2026 in IOS Press FAIA, and IOS Press again announced for 2027; the 2024 proceedings are in IEEE Xplore
+- In China every year since 2024 (Dalian, Xi'an, Zhengzhou, Qingdao); Liverpool in 2022 and Cyberjaya in 2023
+- Double-blind review by three reviewers on average, according to the organizers; papers of 6 to 8 pages are sent by email
+- Hybrid format; small program (the 2026 report describes one day of keynotes and oral talks)
+- No society or university is named as the main organizer, only sponsors
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 9th edition
+  start: 2026-07-24
+  end: 2026-07-26
+  location: Zhengzhou, China
+  url: https://www.icenit.org/History/
+- year: 2027
+  label: 10th edition
+  start: 2027-07-30
+  end: 2027-07-31
+  location: Qingdao, China
+  url: https://www.icenit.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-04-30
+  - kind: notification
+    date: 2027-05-31
+  - kind: camera_ready
+    date: 2027-06-30
+  - kind: other
+    date: 2027-06-30
+    label: Registration deadline
+sources:
+- https://www.icenit.org/
+- https://www.icenit.org/CFP/
+- https://www.icenit.org/Organization/
+- https://www.icenit.org/Registration/
+- https://www.icenit.org/History/
+- https://www.icenit.org/News/75.html
+- https://api.crossref.org/works/10.3233/faia261211
+- https://api.crossref.org/works/10.1109/icenit61951.2024
+- https://portal.core.edu.au/conf-ranks/?search=ICENIT&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Main organizer not named on the site
+- 2026 submission deadline is no longer on the site

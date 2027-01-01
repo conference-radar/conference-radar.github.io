@@ -1,0 +1,60 @@
+id: mrr
+name: MRR
+full_name: Workshop on Multimodal Representation and Retrieval
+type: workshop
+tier: minor
+areas: [vision, data, ai]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Organizers from Amazon with the Chinese Academy of Sciences, UC Santa Cruz and the University of Pennsylvania; co-located with ICCV (2025) and SIGIR (2024)
+organizer_country: [usa, china]
+proceedings: CVF Open Access (ICCV 2025 workshop proceedings)
+archival: true
+typical:
+  deadline_months: [5, 6]
+  conference_months: [7, 10]
+links:
+  website: https://mrr-workshop.github.io/
+notes:
+- Half-day workshop on multimodal embeddings, retrieval, ranking and retrieval-augmented generation; takes research and industrial application papers
+- The host conference changes; first edition at SIGIR 2024, second at ICCV 2025
+- 2025 papers were 4 to 8 pages plus references in the ICCV style, anonymized, submitted on OpenReview; authors could opt out of the proceedings
+- The 2024 edition took short papers of up to 4 pages
+editions:
+- year: 2024
+  label: 1st edition, with SIGIR 2024
+  start: 2024-07-18
+  end: 2024-07-18
+  location: Washington DC, USA
+  url: https://mrr-workshop.github.io/2024/
+  deadlines:
+  - kind: submission
+    date: 2024-05-05
+    time: "23:59"
+    tz: AoE
+    label: Short papers (extended from 2024-04-25)
+  - kind: notification
+    date: 2024-05-23
+- year: 2025
+  label: 2nd edition, with ICCV 2025
+  start: 2025-10-20
+  end: 2025-10-20
+  location: Honolulu, USA
+  url: https://mrr-workshop.github.io/
+  deadlines:
+  - kind: submission
+    date: 2025-06-10
+    time: "23:59"
+    tz: AoE
+    label: Workshop papers (extended from 2025-06-03)
+  - kind: notification
+    date: 2025-07-02
+    label: Notification (extended from 2025-06-25)
+sources:
+- https://mrr-workshop.github.io/
+- https://mrr-workshop.github.io/2024/
+- https://portal.core.edu.au/conf-ranks/?search=MRR&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- No third edition announced on the workshop site as of 2027-01-01

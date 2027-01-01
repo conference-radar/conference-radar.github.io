@@ -1,0 +1,36 @@
+id: icefa
+name: ICEFA
+full_name: International Conference on Electric Fuses and their Applications
+type: conference
+tier: minor
+areas: [general]
+region: worldwide
+language: english
+frequency: irregular
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [9, 10]
+links:
+  website: https://doi.org/10.1109/icefa70200.2026
+notes:
+- Small specialist conference on electric fuses and circuit protection (power engineering)
+- "Topics of the 2026 papers: high-voltage and DC fuses, arc physics and modeling, breaking tests, ageing, electronic (semiconductor) fuses"
+- 12th edition in 2026; held only once every few years (the 8th was in Clermont-Ferrand in 2007)
+- The 2026 proceedings are in IEEE Xplore
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 12th edition
+  start: 2026-10-25
+  end: 2026-10-28
+  location: Xi'an, China
+  url: https://doi.org/10.1109/icefa70200.2026
+sources:
+- https://api.crossref.org/works/10.1109/icefa70200.2026
+- https://api.crossref.org/works/10.1109/icefa13084.2007
+- https://portal.core.edu.au/conf-ranks/?search=ICEFA&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The conference website was not found, so dates come from the metadata IEEE registered for the proceedings DOI
+- Organizer, submission deadlines and the next edition not found

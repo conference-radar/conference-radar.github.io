@@ -1,0 +1,68 @@
+id: enbeng
+name: ENBENG
+full_name: IEEE Portuguese Meeting on Bioengineering
+type: conference
+tier: minor
+areas: [general]
+region: europe
+language: english
+frequency: biennial
+organizer: IEEE EMBS Portugal Chapter
+organizer_country: [europe]
+proceedings: IEEE Xplore
+archival: true
+fee: 350 EUR early and 390 EUR standard for non-members, 280 / 310 EUR for IEEE members, 200 / 240 EUR for IEEE students with a paper (2025)
+typical:
+  deadline_months: [3, 5]
+  conference_months: [6, 9]
+links:
+  website: https://embs.ieee-pt.org/
+notes:
+- National biomedical engineering conference of the IEEE Engineering in Medicine and Biology Society (EMBS) chapter in Portugal
+- Held every two years in a different Portuguese city (Porto 2023, Aveiro 2025), after a gap caused by Covid-19
+- Full papers of up to 4 pages in English, IEEE format; oral and poster presentations
+- Topics include biomedical signal and image processing, wearable sensors, medical robotics, health informatics and telemedicine
+- The organizers state that the 2025 proceedings are indexed in IEEE Xplore and Scopus
+- The chapter lists organizing ENBENG among its goals for 2026-2027
+- Not listed in ICORE2026
+editions:
+- year: 2023
+  label: 7th edition
+  start: 2023-06-22
+  end: 2023-06-23
+  location: Porto, Portugal
+  url: https://embs.ieee-pt.org/7th-enbeng-2023/
+  deadlines:
+  - kind: submission
+    date: 2023-03-19
+  - kind: notification
+    date: 2023-04-28
+  - kind: camera_ready
+    date: 2023-05-30
+- year: 2025
+  label: 8th edition
+  start: 2025-09-25
+  end: 2025-09-26
+  location: University of Aveiro, Aveiro, Portugal
+  url: https://embs.ieee-pt.org/8th-enbeng-2025/
+  deadlines:
+  - kind: submission
+    date: 2025-05-18
+    label: Full papers (extended from 2025-04-27)
+  - kind: notification
+    date: 2025-07-07
+    label: Moved from 2025-06-15
+  - kind: camera_ready
+    date: 2025-07-31
+    label: Final version with author registration (extended from 2025-07-15, then 2025-07-21)
+sources:
+- https://embs.ieee-pt.org/
+- https://embs.ieee-pt.org/8th-enbeng-2025/
+- https://embs.ieee-pt.org/8th-enbeng-2025/author_information/
+- https://embs.ieee-pt.org/8th-enbeng-2025/conference-registration-2/
+- https://embs.ieee-pt.org/7th-enbeng-2023/
+- https://api.crossref.org/works/10.1109/enbeng67130.2025
+- https://portal.core.edu.au/conf-ranks/?search=ENBENG&by=all&source=ICORE2026
+unverified:
+- Dates and city of the 9th edition (expected in 2027) are not announced on the chapter site
+last_verified: 2027-01-01

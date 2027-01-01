@@ -1,0 +1,70 @@
+id: cciw-cicd
+name: CCIW (CI/CD)
+full_name: CI/CD Industry Workshop
+type: workshop
+tier: minor
+areas: [software]
+region: worldwide
+language: english
+frequency: annual
+organizer: Organizers from industry (Google, Okta, BMW Group and Broadcom in 2027); co-located with IEEE ICST
+organizer_country: [international]
+proceedings: IEEE Xplore (ICST workshop proceedings)
+archival: true
+typical:
+  deadline_months: [2, 3]
+  conference_months: [5]
+links:
+  website: https://conf.researchr.org/home/icst-2027/cciw-2027
+notes:
+- Workshop on continuous integration and delivery at scale, flaky tests, test selection and AI for CI/CD, for both academics and practitioners
+- Held with IEEE ICST, recently Toronto 2024, Naples 2025, Daejeon 2026 and San Sebastian 2027
+- Takes extended abstracts (up to 1000 words) and short papers (4 pages plus 1 for references), in IEEE format with single-blind review
+- Up to 2025 the call only took abstracts for talks
+- Talks are in person, followed by a moderated discussion
+- Not the same as the Computational Color Imaging Workshop (CCIW)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 6th edition
+  start: 2026-05-22
+  end: 2026-05-22
+  location: Daejeon, South Korea (co-located with ICST 2026)
+  url: https://conf.researchr.org/home/icst-2026/cciw-2026
+  deadlines:
+  - kind: submission
+    date: 2026-03-06
+    tz: AoE
+  - kind: notification
+    date: 2026-03-27
+    tz: AoE
+  - kind: camera_ready
+    date: 2026-04-10
+    tz: AoE
+- year: 2027
+  label: 7th edition
+  location: San Sebastian, Spain (co-located with ICST 2027, 17 to 21 May 2027)
+  url: https://conf.researchr.org/home/icst-2027/cciw-2027
+  deadlines:
+  - kind: submission
+    date: 2027-02-04
+    tz: AoE
+  - kind: notification
+    date: 2027-03-04
+    tz: AoE
+  - kind: camera_ready
+    date: 2027-03-18
+    tz: AoE
+sources:
+- https://conf.researchr.org/home/icst-2027/cciw-2027
+- https://conf.researchr.org/home/icst-2026/cciw-2026
+- https://conf.researchr.org/home/icst-2025/cciw-2025
+- https://conf.researchr.org/home/icst-2024/cciw-2024
+- https://conf.researchr.org/dates/icst-2027
+- https://conf.researchr.org/track/icst-2027/icst-2027-workshops
+- https://api.crossref.org/works/10.1109/icstw72326.2026.00025
+- https://portal.core.edu.au/conf-ranks/?search=CCIW&by=all&source=ICORE2026
+unverified:
+- Exact workshop day within ICST 2027 (17 to 21 May 2027) not yet announced
+- The call does not say whether extended abstracts are also published
+last_verified: 2027-01-01

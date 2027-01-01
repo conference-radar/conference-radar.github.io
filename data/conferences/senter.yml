@@ -1,0 +1,67 @@
+id: senter
+name: SENTER
+full_name: Seminar Nasional Teknik Elektro (National Electrical Engineering Seminar)
+type: conference
+tier: domestic
+areas: [general, communications, networking, ai]
+region: southeast-asia
+language: mixed
+frequency: annual
+organizer: Department of Electrical Engineering, UIN Sunan Gunung Djati Bandung
+organizer_country: [indonesia]
+proceedings: Prosiding Seminar Nasional Teknik Elektro (online, open access)
+archival: true
+indexing: [Google Scholar]
+fee: 300000 IDR for lecturers and general authors, 150000 IDR for students (2025)
+typical:
+  deadline_months: [10, 11]
+  conference_months: [11]
+links:
+  website: https://senter.ee.uinsgd.ac.id/2026/
+notes:
+- Indonesian national electrical engineering conference; the call and most papers are in Indonesian
+- Covers electrical and telecommunication engineering, signal processing, embedded systems, control, robotics, networks, computer security and AI
+- Peer review is run on OpenConf; selected papers can go to the journal TELKA
+- One proceedings volume a year since 2016, with an ISBN and open access
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: Vol. 10
+  start: 2025-11-04
+  end: 2025-11-04
+  location: Bandung, Indonesia
+  url: https://senter.ee.uinsgd.ac.id/2025/
+  deadlines:
+  - kind: submission
+    date: 2025-10-31
+  - kind: notification
+    date: 2025-11-02
+  - kind: other
+    date: 2025-11-03
+    label: Registration
+- year: 2026
+  label: Vol. 11
+  location: Bandung, Indonesia
+  url: https://senter.ee.uinsgd.ac.id/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-11-07
+  - kind: notification
+    date: 2026-11-14
+  - kind: other
+    date: 2026-11-15
+    label: Registration
+sources:
+- https://senter.ee.uinsgd.ac.id/2026/
+- https://senter.ee.uinsgd.ac.id/2026/call-for-paper/
+- https://senter.ee.uinsgd.ac.id/submission/2026
+- https://senter.ee.uinsgd.ac.id/2025/
+- https://senter.ee.uinsgd.ac.id/2025/call-for-paper/
+- https://senter.ee.uinsgd.ac.id/2025/pendaftaran-dan-biaya/
+- https://senter.ee.uinsgd.ac.id/repositori/index.php/prosiding
+- https://senter.ee.uinsgd.ac.id/repositori/index.php/prosiding/issue/archive
+- https://portal.core.edu.au/conf-ranks/?search=SENTER&by=all&source=ICORE2026
+unverified:
+- "2026 event date: the 2026 site shows 24 November 2025, which looks like a wrong year, so no date is given here; the 2026 proceedings appeared on 2026-12-26"
+- No 2027 edition announced as of 2027-01-01
+last_verified: 2027-01-01

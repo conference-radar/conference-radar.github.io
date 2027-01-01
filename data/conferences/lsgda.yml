@@ -1,0 +1,72 @@
+id: lsgda
+name: LSGDA
+full_name: International Workshop on Large Scale Graph Data Analytics
+type: workshop
+tier: minor
+areas: [data, ai, systems]
+region: worldwide
+language: english
+frequency: irregular
+paused: Not among the accepted VLDB 2026 workshops, and no 2026 page on the workshop site (checked 2027-01-01)
+organizer: Chairs from the University of New South Wales, Zhejiang Gongshang University and the University of Leicester (2025); co-located with VLDB
+organizer_country: [australia, china, europe]
+proceedings: VLDB Workshop Proceedings (vldb.org)
+archival: true
+typical:
+  deadline_months: [6, 7]
+  conference_months: [8, 9]
+links:
+  website: https://lsgda.github.io/
+notes:
+- Workshop on graph storage, query processing, mining, distributed and streaming graph analytics, and machine learning on graphs
+- Earlier editions with ICDE 2019 (Macau), VLDB 2020 (Tokyo), VLDB 2024 (Guangzhou) and VLDB 2025 (London)
+- Takes research, industry, vision, benchmark and survey papers of up to 8 pages without references
+- Single-blind review; authors are expected to present in person
+- The 2025 edition added an Encore track for recently published papers, given as lightning talks
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 3rd
+  start: 2024-08-26
+  end: 2024-08-26
+  location: Guangzhou, China (with VLDB 2024)
+  url: https://lsgda.github.io/2024/
+  deadlines:
+  - kind: submission
+    date: 2024-07-10
+    label: Papers (extended from 2024-06-30)
+  - kind: notification
+    date: 2024-08-01
+  - kind: camera_ready
+    date: 2024-08-08
+- year: 2025
+  label: 4th
+  start: 2025-09-05
+  end: 2025-09-05
+  location: London, UK (with VLDB 2025)
+  url: https://lsgda.github.io/2025/
+  deadlines:
+  - kind: submission
+    date: 2025-06-15
+    time: "23:59"
+    tz: AoE
+    label: Main track papers (extended from 2025-05-30)
+  - kind: notification
+    date: 2025-07-03
+    label: Main track
+  - kind: camera_ready
+    date: 2025-07-10
+    time: "23:59"
+    tz: AoE
+    label: Main track (extended from 2025-06-30)
+sources:
+- https://lsgda.github.io/2025/
+- https://lsgda.github.io/2025/submission
+- https://lsgda.github.io/2025/organisation
+- https://lsgda.github.io/2024/
+- https://www.vldb.org/2025/Workshops/VLDB-Workshops-2025/
+- https://vldb.org/2026/workshops.html
+- https://portal.core.edu.au/conf-ranks/?search=LSGDA&by=all&source=ICORE2026
+unverified:
+- "The 2025 site gives two Encore track deadlines, June 30 on the home page and July 30 on the submission page, so it is left out"
+last_verified: 2027-01-01

@@ -1,0 +1,58 @@
+id: aisp-vitap
+name: AISP (VIT-AP)
+full_name: International Conference on Artificial Intelligence and Signal Processing
+type: conference
+tier: minor
+areas: [ai, communications, vision]
+region: south-asia
+language: english
+frequency: irregular
+organizer: School of Electronics Engineering, VIT-AP University, with the IEEE Hyderabad Section
+organizer_country: [india]
+proceedings: IEEE Xplore
+archival: true
+rank:
+  core: Unranked
+typical:
+  conference_months: [10, 11]
+links:
+  website: https://www.aisp.in/
+notes:
+- Topics include AI with electronics, wireless and electromagnetic systems, signal processing, VLSI and smart grids
+- Held at VIT-AP University in Andhra Pradesh, India; the 6th edition is in October 2027
+- Earlier editions in the series were in 2020, 2022, 2023, 2024 and 2025; no 2026 edition is listed
+- Accepted and presented papers are submitted to IEEE Xplore for possible publication
+- Full papers of 5 pages (up to 2 extra pages at a fee), short papers of 4 pages, IEEE format, submitted through Microsoft CMT
+- Papers can be presented in person or online
+- Not related to the CSI International Symposium on Artificial Intelligence and Signal Processing (AISP) in Iran or the AISP workshop of JSAI
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 5th edition
+  start: 2025-11-22
+  end: 2025-11-24
+  location: Vijayawada, India
+  url: https://doi.org/10.1109/aisp68263.2025
+- year: 2027
+  label: 6th edition
+  start: 2027-10-16
+  end: 2027-10-18
+  location: VIT-AP University, Andhra Pradesh, India
+  url: https://www.aisp.in/
+  status: confirmed
+  deadlines:
+  - kind: notification
+    date: 2027-08-20
+  - kind: camera_ready
+    date: 2027-09-30
+    label: Camera-ready and last day of registration
+sources:
+- https://www.aisp.in/
+- https://www.aisp.in/keydates
+- https://www.aisp.in/author_guidelines
+- https://api.crossref.org/works/10.1109/aisp68263.2025
+- https://portal.core.edu.au/conf-ranks/?search=AISP&by=all&source=ICORE2026
+unverified:
+- The 2027 submission deadline is not announced; the dates page only says that submission starts on 2026-12-31
+- The 2025 dates come from the IEEE proceedings record; aisp.in now shows the 2027 edition only
+last_verified: 2027-01-01

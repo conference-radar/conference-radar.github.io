@@ -1,0 +1,57 @@
+id: germeval
+name: GermEval
+full_name: GermEval Shared Task Workshops on German Natural Language Processing
+type: workshop
+tier: minor
+areas: [nlp]
+region: europe
+language: english
+frequency: annual
+organizer: GermEval task organizers; co-located with KONVENS
+organizer_country: [europe]
+proceedings: ACL Anthology (KONVENS workshop volume)
+archival: true
+typical:
+  deadline_months: [7]
+  conference_months: [9]
+links:
+  website: https://germeval.github.io/
+notes:
+- Series of shared task evaluation campaigns for German language processing, started in 2014 and held every year since 2017
+- Recent editions are part of KONVENS; each task is run by its own organizers, who set the schedule
+- 2025 had four tasks (candy speech, harmful content, LLMs4Subjects and sustainability reports); 2026 had one, on harmful content in social media
+- In 2026 system papers in English up to 8 pages plus references in ACL style, submitted after the competition phase
+- System papers of 2025 are in the KONVENS 2025 workshop volume in the ACL Anthology
+- KONVENS registration is needed to attend
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2026
+  start: 2026-09-14
+  end: 2026-09-14
+  location: Hamburg, Germany (with KONVENS 2026)
+  url: https://www.codabench.org/competitions/14006/
+  deadlines:
+  - kind: other
+    date: 2026-06-26
+    label: End of the competition phase (extended from 2026-06-03)
+  - kind: submission
+    date: 2026-07-15
+    time: "23:59"
+    tz: CEST
+    label: System papers
+  - kind: camera_ready
+    date: 2026-08-12
+    time: "23:59"
+    tz: CEST
+sources:
+- https://germeval.github.io/
+- https://germeval.github.io/tasks/
+- https://www.codabench.org/competitions/14006/
+- https://konvens2026.uni-hamburg.de/index.php/workshops-germeval-tutorials/
+- https://konvens2026.uni-hamburg.de/index.php/dates-program/
+- https://konvens-2025.hs-hannover.de/2025/09/08/proceedings.html
+- https://aclanthology.org/events/konvens-2025/
+- https://portal.core.edu.au/conf-ranks/?search=GermEval&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2026 proceedings were not in the ACL Anthology on 2027-01-01

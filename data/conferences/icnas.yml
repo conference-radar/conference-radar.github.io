@@ -1,0 +1,44 @@
+id: icnas
+name: ICNAS
+full_name: International Conference on Networking and Advanced Systems
+type: conference
+tier: minor
+areas: [networking, security, ai, systems]
+region: africa
+language: english
+frequency: irregular
+proceedings: IEEE Xplore
+archival: true
+typical:
+  conference_months: [10, 11]
+links:
+  website: https://doi.org/10.1109/icnas72860.2026
+notes:
+- Algerian conference on networks, security, AI and smart systems
+- "Topics of the 2026 papers: intrusion detection for IoT and SCADA, optical networks, smart grid security, medical AI, quantum computing"
+- Always held in Algeria, mostly in Annaba (Annaba 2019 and 2021, Algiers 2023, El Tarf 2025, Annaba 2026)
+- Held every two years from 2019 to 2025, then again in 2026
+- Proceedings in IEEE Xplore
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-10-29
+  end: 2025-10-30
+  location: El Tarf, Algeria
+  url: https://doi.org/10.1109/icnas68168.2025
+- year: 2026
+  start: 2026-11-04
+  end: 2026-11-05
+  location: Annaba, Algeria
+  url: https://doi.org/10.1109/icnas72860.2026
+sources:
+- https://api.crossref.org/works/10.1109/icnas72860.2026
+- https://api.crossref.org/works/10.1109/icnas68168.2025
+- https://api.crossref.org/works/10.1109/icnas59892.2023
+- https://api.crossref.org/works/10.1109/icnas53565.2021
+- https://api.crossref.org/works/10.1109/icnas47360.2019
+- https://portal.core.edu.au/conf-ranks/?search=ICNAS&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The conference website was not found, so dates come from the metadata IEEE registered for the proceedings DOIs
+- Organizer, submission deadlines and the next edition not found

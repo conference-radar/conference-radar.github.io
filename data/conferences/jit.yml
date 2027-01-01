@@ -1,0 +1,55 @@
+id: jit
+name: JIT
+full_name: Journées d'Informatique Théâtrale
+type: conference
+tier: domestic
+areas: [ai, general]
+region: europe
+language: mixed
+frequency: biennial
+organizer: AFIT (Association Francophone d'Informatique Théâtrale) with a rotating host, Université Paris 8 in 2026
+organizer_country: [europe]
+proceedings: HAL (JIT collection)
+archival: false
+fee: Free with registration (2026, attendance)
+typical:
+  deadline_months: [4, 5]
+  conference_months: [10]
+links:
+  website: https://afit.inria.fr/journees-dinformatique-theatrale/
+notes:
+- French-speaking meeting on computing for theatre, held every two years according to the association; the first edition was in Grenoble in February 2020
+- Topics include generative AI, robotics, virtual and augmented reality, virtual actors, stage control software and digital archives of plays
+- Open to computer scientists, theatre scholars and artists
+- Abstracts of 500 words in French or English, chosen by a scientific committee; talks of 20 minutes
+- Papers of 4 to 8 pages are written after the event for the proceedings
+- The 2026 edition had more than 120 participants
+editions:
+- year: 2026
+  start: 2026-10-07
+  end: 2026-10-09
+  location: MSH Paris Nord, Saint-Denis, France
+  url: https://jit26paris8.sciencesconf.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-05-10
+    label: Abstracts (extended from 2026-04-26)
+  - kind: notification
+    date: 2026-06-15
+    label: Notification, from this date (moved from 2026-06-01)
+  - kind: camera_ready
+    date: 2027-01-31
+    label: Papers for the proceedings
+sources:
+- https://jit26paris8.sciencesconf.org/
+- https://jit26paris8.sciencesconf.org/page/appel_communication?lang=fr
+- https://jit26paris8.sciencesconf.org/page/deadlines?lang=fr
+- https://jit26paris8.sciencesconf.org/page/inscription?lang=fr
+- https://jit26paris8.sciencesconf.org/page/lieu_msh_parisnord?lang=fr
+- https://afit.inria.fr/journees-dinformatique-theatrale/
+unverified:
+- The call describes selection by abstract only and does not mention peer review of the full papers
+- The next edition is not announced yet
+- HAL hosts the proceedings of the first three editions; the proceedings of 2026 are due by 2027-04-30
+last_verified: 2027-01-01

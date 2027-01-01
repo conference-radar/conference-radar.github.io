@@ -1,0 +1,66 @@
+id: introb-fair
+name: IntRob FAIR
+full_name: Intelligent Robotics FAIR Conference
+type: conference
+tier: minor
+areas: [ai, systems, vision]
+region: europe
+language: english
+frequency: annual
+organizer: Eötvös Loránd University (ELTE)
+organizer_country: [europe]
+proceedings: ACM ICPS (2026 edition); publisher for 2027 not announced yet
+archival: true
+typical:
+  deadline_months: [2, 4]
+  conference_months: [5, 6]
+links:
+  website: https://introbfair27.inf.elte.hu/
+notes:
+- Young robotics conference at ELTE in Budapest, held since 2025 together with an expo and a public "Meet a Robot Day"
+- Topics include AI for robotics, human-robot interaction, autonomous systems, field robotics, computer vision, swarm robotics and cyber-physical systems
+- At least two reviews per paper by the program committee; single-blind in 2027
+- The first day is at the Bosch Budapest Innovation Campus, the rest at the ELTE Lágymányos Campus
+- Registration was free in 2026, but ACM publication charges could apply; 2027 fees are not announced
+editions:
+- year: 2026
+  label: 2nd edition
+  start: 2026-06-18
+  end: 2026-06-20
+  location: Budapest, Hungary
+  url: https://introbfair26.inf.elte.hu/
+  deadlines:
+  - kind: submission
+    date: 2026-04-30
+    label: Last extension
+  - kind: notification
+    date: 2026-05-15
+    label: For submissions after April 15 (May 1 for earlier ones)
+  - kind: camera_ready
+    date: 2026-06-10
+- year: 2027
+  label: 3rd edition
+  start: 2027-05-27
+  end: 2027-05-28
+  location: Budapest, Hungary
+  url: https://introbfair27.inf.elte.hu/
+  deadlines:
+  - kind: submission
+    date: 2027-02-01
+  - kind: notification
+    date: 2027-04-15
+  - kind: camera_ready
+    date: 2027-05-01
+sources:
+- https://introbfair27.inf.elte.hu/conference
+- https://introbfair27.inf.elte.hu/contribute
+- https://introbfair27.inf.elte.hu/venue-program
+- https://easychair.org/cfp/introb27
+- https://introbfair26.inf.elte.hu/conference
+- https://introbfair26.inf.elte.hu/venueandprogram
+- https://easychair.org/cfp/introb26
+- https://introb-fair.inf.elte.hu/venueprogram
+last_verified: 2027-01-01
+unverified:
+- The 2027 conference page gives April 1 as the notification date, while the author page and the call for papers give April 15
+- The 2027 proceedings publisher "will be revealed soon" according to the author page

@@ -1,0 +1,75 @@
+id: tricky
+name: TRICKY
+full_name: Workshop on Transparent & Reflective objects In the wild Challenges
+type: workshop
+tier: minor
+areas: [vision]
+region: worldwide
+language: english
+frequency: annual
+paused: Not among the ECCV 2026 workshops and no new edition announced (checked 2027-01-01)
+organizer: University of Bologna, TU Wien, Technical University of Munich and Austrian Institute of Technology
+organizer_country: [europe]
+proceedings: ICCV Workshops proceedings (IEEE Xplore, CVF Open Access) or ECCV Workshops proceedings (Springer LNCS)
+archival: true
+typical:
+  deadline_months: [7]
+  conference_months: [9, 10]
+links:
+  website: https://sites.google.com/view/iccv25tricky/home
+notes:
+  - Workshop on detection, tracking, reconstruction, depth and pose estimation for transparent and reflective objects
+  - Held with ICCV 2023, ECCV 2024 and ICCV 2025
+  - Runs challenges on monocular depth and, since 2025, category-level object pose
+  - Full papers in the host conference format go into the official workshop proceedings; extended abstracts under 4 pages are not published
+  - Small program built around invited talks; the 2025 site lists one accepted contributed paper
+  - Not listed in ICORE2026 or the CCF 2026 list
+editions:
+  - year: 2024
+    label: 2nd edition, with ECCV 2024
+    start: 2024-09-29
+    end: 2024-09-29
+    location: Milan, Italy (with ECCV 2024)
+    url: https://sites.google.com/view/eccv24-tricky-workshop/
+    status: confirmed
+    deadlines:
+      - kind: submission
+        date: 2024-07-26
+        time: "23:59"
+        tz: AoE
+        label: Papers (extended from 2024-07-12)
+      - kind: notification
+        date: 2024-08-09
+        time: "23:59"
+        tz: AoE
+      - kind: camera_ready
+        date: 2024-08-15
+        time: "23:59"
+        tz: AoE
+  - year: 2025
+    label: With ICCV 2025
+    start: 2025-10-19
+    end: 2025-10-19
+    location: Honolulu, Hawaii, USA (with ICCV 2025)
+    url: https://sites.google.com/view/iccv25tricky/home
+    status: confirmed
+    deadlines:
+      - kind: submission
+        date: 2025-07-04
+        label: Papers (extended from 2025-06-20)
+      - kind: notification
+        date: 2025-07-09
+        label: Extended from 2025-06-25
+      - kind: camera_ready
+        date: 2025-07-25
+sources:
+  - https://sites.google.com/view/iccv25tricky/home
+  - https://sites.google.com/view/eccv24-tricky-workshop/
+  - https://openaccess.thecvf.com/ICCV2025_workshops/TRICKY
+  - https://iccv2023.thecvf.com/list.of.accepted.workshops-90.php
+  - https://eccv.ecva.net/virtual/2024/events/workshop
+  - https://eccv.ecva.net/Conferences/2026/Workshops
+  - https://portal.core.edu.au/conf-ranks/?search=TRICKY&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+  - Deadline time zone for 2025 not stated

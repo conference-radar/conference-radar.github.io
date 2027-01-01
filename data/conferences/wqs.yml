@@ -1,0 +1,44 @@
+id: wqs
+name: WQS
+full_name: Workshop on Quantum Software (PLDI)
+type: workshop
+tier: minor
+areas: [software]
+region: worldwide
+language: english
+frequency: annual
+paused: Not among the PLDI 2026 workshops (checked 2027-01-01)
+organizer: Organizers from data cybernetics, University of Verona and University of Technology Sydney; co-located with ACM SIGPLAN PLDI
+organizer_country: [international]
+proceedings: None (extended abstracts; selected authors invited to an ACM Transactions on Quantum Computing special issue)
+archival: false
+typical:
+  deadline_months: [4]
+  conference_months: [6]
+links:
+  website: https://pldi25.sigplan.org/series/wqs
+notes:
+- PLDI workshop on quantum programming languages, program analysis and verification, compilation and circuit optimisation
+- Extended abstracts up to 5 pages plus references, no fixed format; already published work is also considered
+- Editions with PLDI 2024 (Copenhagen) and PLDI 2025 (Seoul)
+- Not listed in ICORE2026; different from the IEEE International Conference on Quantum Software (QSW)
+editions:
+- year: 2025
+  label: 2nd edition, with PLDI 2025
+  start: 2025-06-17
+  end: 2025-06-17
+  location: Seoul, South Korea (with PLDI 2025)
+  url: https://pldi25.sigplan.org/home/wqs-2025
+  deadlines:
+  - kind: submission
+    date: 2025-04-01
+    tz: AoE
+    label: Extended abstracts
+  - kind: notification
+    date: 2025-04-28
+sources:
+- https://pldi25.sigplan.org/home/wqs-2025
+- https://pldi25.sigplan.org/series/wqs
+- https://pldi26.sigplan.org/
+- https://portal.core.edu.au/conf-ranks/?search=Quantum+Software&by=all&source=ICORE2026
+last_verified: 2027-01-01

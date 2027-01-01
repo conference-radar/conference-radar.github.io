@@ -1,0 +1,82 @@
+id: complexis
+name: COMPLEXIS
+full_name: International Conference on Complexity, Future Information Systems and Risk
+type: conference
+tier: minor
+areas: [general, data, ai]
+region: europe
+language: english
+frequency: annual
+paused: "The official site still shows the 2024 edition and has no later one; not among the events held with ICEIS 2025, 2026 or 2027 (checked 2027-01-01)"
+organizer: INSTICC (Institute for Systems and Technologies of Information, Control and Communication)
+organizer_country: [europe]
+proceedings: SCITEPRESS Digital Library
+archival: true
+rank:
+  core: C
+typical:
+  deadline_months: [1, 2]
+  conference_months: [4]
+links:
+  website: https://complexis.scitevents.org/
+notes:
+- INSTICC conference on complex information systems, covering informatics and networking, biomedical engineering, social sciences, risk modeling and edge/fog/high-performance computing
+- Nine yearly editions from 2016 to 2024, first under the name International Conference on Complex Information Systems
+- Held together with ICEIS, ENASE, IoTBDS, ICT4AWE and FEMIB in 2024, with free cross access as a non-speaker
+- Double-blind review; accepted abstracts are presented but not published in the proceedings
+- Two submission stages for regular papers plus a late-breaking stage; all dates AoE
+- ICORE2026 rank C; not on the CCF list
+editions:
+- year: 2024
+  label: 9th
+  start: 2024-04-28
+  end: 2024-04-29
+  location: ESEO, Angers, France
+  url: https://complexis.scitevents.org/?y=2024
+  deadlines:
+  - kind: submission
+    date: 2024-01-03
+    tz: AoE
+    label: Regular papers (1st stage)
+  - kind: submission
+    date: 2024-02-01
+    tz: AoE
+    label: Position/regular papers (2nd stage)
+  - kind: notification
+    date: 2024-02-08
+    tz: AoE
+    label: Regular papers (1st stage)
+  - kind: camera_ready
+    date: 2024-02-22
+    tz: AoE
+    label: Regular papers (1st stage), with registration
+  - kind: submission
+    date: 2024-02-22
+    tz: AoE
+    label: Late-breaking papers
+  - kind: notification
+    date: 2024-02-29
+    tz: AoE
+    label: Position/regular papers (2nd stage)
+  - kind: notification
+    date: 2024-03-13
+    tz: AoE
+    label: Late-breaking papers
+  - kind: camera_ready
+    date: 2024-03-13
+    tz: AoE
+    label: Position/regular papers (2nd stage), with registration
+  - kind: camera_ready
+    date: 2024-03-20
+    tz: AoE
+    label: Late-breaking papers, with registration
+sources:
+- https://complexis.scitevents.org/
+- https://complexis.scitevents.org/CallForPapers.aspx
+- https://complexis.scitevents.org/ImportantDates.aspx
+- https://complexis.scitevents.org/BooksPublishedScitepress.aspx
+- https://iceis.scitevents.org/
+- https://enase.scitevents.org/?y=2026
+- https://femib.scitevents.org/?y=2025
+- "https://portal.core.edu.au/conf-ranks/?search=COMPLEXIS&by=all&source=ICORE2026"
+last_verified: 2027-01-01

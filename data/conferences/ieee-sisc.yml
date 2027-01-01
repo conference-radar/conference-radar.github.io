@@ -1,0 +1,55 @@
+id: ieee-sisc
+name: IEEE SISC
+full_name: IEEE Semiconductor Interface Specialists Conference
+type: conference
+tier: minor
+areas: [systems, general]
+region: north-america
+language: english
+frequency: annual
+organizer: IEEE Electron Devices Society
+organizer_country: [usa]
+proceedings: None (book of abstracts for attendees only, may not be referenced)
+archival: false
+typical:
+  deadline_months: [8]
+  conference_months: [12]
+links:
+  website: https://www.ieeesisc.org/
+notes:
+- Workshop-style meeting on semiconductor and insulator interfaces, thin films and device physics, held around the IEDM
+- Topics include logic devices, memories for AI and in-memory computing, wide bandgap power devices, ferroelectric and 2D devices
+- Extended abstracts of up to 2 pages; talks, posters, rump sessions and a Wednesday evening tutorial
+- Non-archival by policy, so authors are free to publish the work elsewhere; new and unpublished work is encouraged
+- Nicollian award for the best student presentation and T. P. Ma award for the best student poster
+- First held in 1965 and originally by invitation only; now open to the public
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 56th
+  start: 2025-12-10
+  end: 2025-12-13
+  location: San Diego, California, USA
+  url: https://www.ieeesisc.org/programs/2025_SISC_technical_program.pdf
+- year: 2026
+  label: 57th
+  start: 2026-12-09
+  end: 2026-12-12
+  location: San Diego, California, USA
+  url: https://www.ieeesisc.org/
+  deadlines:
+  - kind: submission
+    date: 2026-08-21
+    tz: PST
+    label: 2-page abstract (extended)
+sources:
+- https://www.ieeesisc.org/
+- https://www.ieeesisc.org/call.html
+- https://www.ieeesisc.org/submit.html
+- https://www.ieeesisc.org/past.html
+- https://www.ieeesisc.org/programs/2026_SISC_technical_program.pdf
+- https://www.ieeesisc.org/programs/2025_SISC_technical_program.pdf
+- https://portal.core.edu.au/conf-ranks/?search=SISC&by=all&source=ICORE2026
+unverified:
+- 2027 edition not announced yet
+last_verified: 2027-01-01

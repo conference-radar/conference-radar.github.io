@@ -1,0 +1,67 @@
+id: emc-compo
+name: EMC Compo
+full_name: International Workshop on the Electromagnetic Compatibility of Integrated Circuits
+type: workshop
+tier: minor
+areas: [general]
+region: worldwide
+language: english
+frequency: biennial
+organizer: IEICE (2026 edition), technically co-sponsored by the IEEE EMC Society; a different local host each time
+organizer_country: [international]
+proceedings: IEEE Xplore and IEICE Proceedings Series (full-length papers); one-page abstracts in the workshop proceedings only
+archival: true
+fee: 100,000 JPY early and 130,000 JPY regular for non-members, 90,000 / 120,000 JPY for members, 50,000 JPY for students (2026)
+typical:
+  deadline_months: [5, 6]
+  conference_months: [10, 12]
+links:
+  website: http://www.emccompo.org/
+notes:
+- Specialist workshop on electromagnetic compatibility at chip level, running since 1999
+- Full-length papers of 2 to 4 pages go to IEEE Xplore and the open-access IEICE Proceedings Series (2026); one-page abstracts appear in the workshop proceedings only
+- Double-blind review through EDAS (2026)
+- "Recent hosts: Hangzhou (Haining) 2019, Bruges 2022 (the postponed 2021 edition), Turin 2024, Okayama 2026"
+- Topics include signal and power integrity, chiplets and 3D ICs, automotive ICs, EM security and EMC of AI chips
+- Best Paper Award and Best Student Award (2026)
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 14th edition
+  start: 2024-10-07
+  end: 2024-10-09
+  location: Turin, Italy
+  url: https://doi.org/10.1109/emccompo61192.2024
+- year: 2026
+  label: 15th edition
+  start: 2026-12-07
+  end: 2026-12-10
+  location: Okayama Convention Center, Okayama, Japan
+  url: https://emccompo2026.jp/
+  deadlines:
+  - kind: submission
+    date: 2026-06-26
+    tz: JST
+    label: Full-length papers and one-page abstracts (extended from 2026-05-31)
+  - kind: notification
+    date: 2026-08-24
+    label: Moved from 2026-08-17
+  - kind: camera_ready
+    date: 2026-09-25
+  - kind: other
+    date: 2026-10-25
+    label: Early-bird registration (extended from 2026-09-25)
+sources:
+- http://www.emccompo.org/
+- https://emccompo2026.jp/
+- https://emccompo2026.jp/call_for_papers
+- https://emccompo2026.jp/papersubmission
+- https://emccompo2026.jp/news
+- https://easycongress.com/emccompo2026/registration/
+- https://api.crossref.org/works/10.1109/emccompo61192.2024
+- https://portal.core.edu.au/conf-ranks/?search=EMC+Compo&by=all&source=ICORE2026
+unverified:
+- The series site calls the 2026 edition the 16th, while its own call for papers says 15th
+- Whether the 2026 papers are already online in IEEE Xplore
+- No 2028 edition announced yet
+last_verified: 2027-01-01

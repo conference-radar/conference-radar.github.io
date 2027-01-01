@@ -1,0 +1,62 @@
+id: sat-iros
+name: SAT (IROS)
+full_name: "Workshop on Sensorimotor-Augmented Teleoperation: Human-Interaction-Oriented Paradigm and Real-World Concerns"
+type: workshop
+tier: minor
+areas: [ai, systems]
+region: worldwide
+language: english
+frequency: annual
+organizer: Workshop organizers (Lancaster University and partners in 2025), co-located with IEEE/RSJ IROS
+organizer_country: [international]
+proceedings: None (accepted papers posted on the workshop website)
+archival: false
+typical:
+  deadline_months: [9, 10]
+  conference_months: [10]
+links:
+  website: https://hyy2566.github.io/iros-workshop-5th-sat-2026/
+notes:
+- Robot teleoperation with haptic and multimodal feedback, shared autonomy, digital twins, rehabilitation, surgical and marine robotics
+- Half-day workshop at IROS 2025 and 2026; the IROS 2026 program lists it as Sensorimotor-Augmented Interaction
+- Grew out of related ICRA and IROS workshops on teleoperation since 2024; the 3rd was at ICRA 2025 as Human-Centric Multilateral Teleoperation
+- Takes research papers up to 6 pages, work in progress up to 2 pages and one-page demo abstracts, sent by email
+- Explicitly non-archival; selected work may be invited to journal special issues such as IEEE Transactions on Haptics
+- Nine papers and two demonstrations in 2026
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 4th edition
+  start: 2025-10-20
+  end: 2025-10-20
+  location: Hangzhou, China (with IROS 2025)
+  url: https://sites.google.com/view/iros-workshop-4th-sat-2025
+  deadlines:
+  - kind: submission
+    date: 2025-10-01
+    time: "23:59"
+    tz: AoE
+    label: Extended abstracts
+  - kind: notification
+    date: 2025-10-08
+- year: 2026
+  label: 5th edition
+  start: 2026-10-01
+  end: 2026-10-01
+  location: Pittsburgh, PA, USA (with IROS 2026)
+  url: https://hyy2566.github.io/iros-workshop-5th-sat-2026/
+  deadlines:
+  - kind: submission
+    date: 2026-09-20
+  - kind: notification
+    date: 2026-09-24
+sources:
+- https://hyy2566.github.io/iros-workshop-5th-sat-2026/
+- https://2026.ieee-iros.org/program/workshops-tutorials/
+- https://sites.google.com/view/iros-workshop-4th-sat-2025
+- https://sites.google.com/view/iros-workshop-4th-sat-2025/contributions
+- https://sites.google.com/view/icra-2025-workshop/home
+- https://portal.core.edu.au/conf-ranks/?search=Teleoperation&by=all&source=ICORE2026
+unverified:
+- No edition after 2026 is announced
+last_verified: 2027-01-01

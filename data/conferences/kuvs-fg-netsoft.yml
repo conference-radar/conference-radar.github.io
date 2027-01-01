@@ -1,0 +1,54 @@
+id: kuvs-fg-netsoft
+name: KuVS FG NetSoft
+full_name: GI/ITG KuVS Fachgespräch Network Softwarization
+type: workshop
+tier: minor
+areas: [networking, systems, security]
+region: europe
+language: english
+frequency: irregular
+organizer: GI/ITG special interest group Communication and Distributed Systems (KuVS); University of Tübingen and TU Munich
+organizer_country: [europe]
+proceedings: TOBIAS-lib, the repository of the University of Tübingen (short papers with DOI)
+archival: true
+rank:
+  core: Unranked
+fee: Free (2025)
+typical:
+  deadline_months: [2, 3]
+  conference_months: [4]
+links:
+  website: https://kuvs.de/fg/netsoft
+notes:
+- German expert workshop on SDN, NFV, programmable data planes such as P4 and eBPF, time-sensitive networking, 5G/6G and network monitoring
+- Held in 2017 (Tübingen), 2020, 2022 and 2025; the last three editions were online
+- Two kinds of contributions, an abstract of already published work or an extended abstract or short paper of up to 3 pages in the IEEE layout
+- Accepted manuscripts are published with a DOI by the University of Tübingen; the copyright stays with the authors
+- Separate from the IEEE NetSoft conference
+- Not listed in ICORE2026 (the NetSoft entry there is the IEEE conference)
+editions:
+- year: 2025
+  label: 4th edition
+  start: 2025-04-03
+  end: 2025-04-04
+  location: Online
+  url: https://kn.inf.uni-tuebingen.de/kuvs-fg-netsoft/2025/
+  deadlines:
+  - kind: submission
+    date: 2025-02-18
+    label: Abstracts and short papers (extended)
+  - kind: notification
+    date: 2025-03-16
+  - kind: camera_ready
+    date: 2025-03-23
+sources:
+- https://kuvs.de/fg/netsoft
+- https://kn.inf.uni-tuebingen.de/kuvs-fg-netsoft/2025/call-for-papers/
+- https://kn.inf.uni-tuebingen.de/kuvs-fg-netsoft/2025/program/
+- https://kn.inf.uni-tuebingen.de/kuvs-fg-netsoft/2025/registration-dial-in/
+- https://kn.inf.uni-tuebingen.de/kuvs-fg-netsoft/2022/call-for-papers/
+- https://portal.core.edu.au/conf-ranks/?search=Softwarization&by=all&source=ICORE2026
+unverified:
+- No 5th edition is announced on the KuVS page (checked 2027-01-01)
+- The original 2025 deadline before the extension is not shown
+last_verified: 2027-01-01

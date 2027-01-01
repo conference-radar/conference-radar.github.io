@@ -1,0 +1,54 @@
+id: tradicv
+name: TradiCV
+full_name: Workshop on Traditional Computer Vision in the Age of Deep Learning
+type: workshop
+tier: minor
+areas: [vision]
+region: worldwide
+language: english
+frequency: irregular
+organizer: Researchers from Politecnico di Milano, Udine, Bologna, Clermont Auvergne, INSA Lyon, MPI Informatik and CTU Prague (2024)
+organizer_country: [europe]
+proceedings: Springer LNCS (ECCV 2024 Workshops)
+archival: true
+typical:
+  deadline_months: [7]
+  conference_months: [9, 10]
+links:
+  website: https://sites.google.com/view/tradicv
+notes:
+  - Workshop on analytical and explicit-model methods in computer vision, such as camera calibration and structure from motion
+  - 1st edition online program with ICCV 2021 (16 October 2021), 2nd with ECCV 2024 in Milan
+  - Double-blind peer review, papers in the host conference format
+  - The accepted papers of 2024 are in the Springer LNCS volumes of the ECCV 2024 Workshops
+  - An IJCV special issue followed the 2021 edition
+  - Not listed in ICORE2026 or the CCF 2026 list
+editions:
+  - year: 2024
+    label: 2nd edition, with ECCV 2024
+    start: 2024-09-29
+    end: 2024-09-29
+    location: Milan, Italy (with ECCV 2024)
+    url: https://sites.google.com/view/tradicv
+    status: confirmed
+    deadlines:
+      - kind: submission
+        date: 2024-07-12
+        time: "23:59"
+        tz: PDT
+      - kind: notification
+        date: 2024-08-02
+sources:
+  - https://sites.google.com/view/tradicv
+  - https://sites.google.com/view/tradicv/call-for-papers
+  - https://sites.google.com/view/tradicv/accepted-papers
+  - https://sites.google.com/view/tradicv/committee
+  - https://sites.google.com/view/tradicv/previous-editions/1st-tradicv
+  - https://eccv.ecva.net/virtual/2024/events/workshop
+  - https://doi.org/10.1007/978-3-031-91585-7
+  - https://eccv.ecva.net/Conferences/2026/Workshops
+  - https://portal.core.edu.au/conf-ranks/?search=Traditional+Computer+Vision&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+  - No 3rd edition is announced, and TradiCV is not among the ECCV 2026 workshops (checked 2027-01-01)
+  - The workshop site does not name the proceedings; they were matched by paper titles in the publisher records of the ECCV 2024 Workshops

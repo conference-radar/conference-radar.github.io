@@ -1,0 +1,65 @@
+id: nextgcom
+name: NextGCom
+full_name: International Conference on Next Generation Communications
+type: conference
+tier: minor
+areas: [communications, networking, security, ai]
+region: europe
+language: english
+frequency: irregular
+organizer: Ionian University (Department of Digital Media and Communication) and Technology for Society, Greece
+organizer_country: [europe]
+proceedings: IEEE Xplore
+archival: true
+fee: Author 420 EUR ComSoc member, 450 EUR IEEE member, 520 EUR non-member (2026)
+typical:
+  deadline_months: [7, 8]
+  conference_months: [9]
+links:
+  website: https://nextgcom.net/
+notes:
+- New conference on next generation communications; the first edition was in September 2026 on the island of Kefalonia
+- Technically co-sponsored by the IEEE Communications Society
+- Six tracks covering physical layer, MAC and networking, IoT, AI for communications, security, and testbeds and applications
+- Two calls per edition; a paper rejected in the first call can be revised and sent to the second
+- Review versions up to 7 pages; final papers up to 6 pages (long) or 4 pages (short), submitted on EDAS
+- The 2026 program included hybrid and remote sessions
+editions:
+- year: 2026
+  label: 1st edition
+  start: 2026-09-28
+  end: 2026-09-30
+  location: Argostoli, Kefalonia, Greece
+  url: https://nextgcom.net/
+  deadlines:
+  - kind: submission
+    date: 2026-07-15
+    label: 1st call (extended)
+  - kind: notification
+    date: 2026-08-03
+    label: 1st call
+  - kind: camera_ready
+    date: 2026-08-24
+    label: 1st call
+  - kind: submission
+    date: 2026-08-24
+    label: 2nd call (extended)
+  - kind: notification
+    date: 2026-08-31
+    label: 2nd call
+  - kind: camera_ready
+    date: 2026-09-07
+    label: 2nd call
+sources:
+- https://nextgcom.net/
+- https://nextgcom.net/about/
+- https://nextgcom.net/authors/call-for-papers/
+- https://nextgcom.net/information-for-authors-accepted-papers-demos-posters/
+- https://nextgcom.net/registration/
+- https://nextgcom.net/program/
+- https://portal.core.edu.au/conf-ranks/?search=NextGCom&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The call for papers page gives 2026-08-17 for the 1st call final papers; the date here is from the conference home page
+- No second edition announced on the conference site as of 2027-01-01
+- "Accepted papers go to IEEE Xplore according to the call; the 2026 volume was not checked there"

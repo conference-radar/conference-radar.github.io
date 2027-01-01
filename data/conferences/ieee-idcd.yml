@@ -1,0 +1,53 @@
+id: ieee-idcd
+name: IEEE IDCD
+full_name: IEEE International Conference on Intelligent Design and Control of Automation and Drive Systems
+type: conference
+tier: minor
+areas: [communications, ai]
+region: online
+language: english
+frequency: irregular
+organizer: IEEE Power Electronics Society (PELS), Technical Committee on Electrical Machines, Drives, and Automation (TC3)
+organizer_country: [international]
+proceedings: IEEE Xplore
+archival: true
+fee: 600 USD non-members, 550 USD IEEE members, 500 USD PELS members, 300 USD students (2026, early); free for non-author attendees
+typical:
+  deadline_months: [2]
+  conference_months: [4]
+links:
+  website: https://www.ieee-idcd.org/
+notes:
+- Flagship conference of the IEEE PELS technical committee on electrical machines, drives and automation (TC3), launched in 2026 as a pilot event
+- The first edition was held online; the call for papers and the IEEE records still name Chicago as the place
+- "Topics: AI-based control of electric drives, design of inverter-fed machines, multi-drive automation, robotic actuators"
+- Full papers of 5 to 7 pages in IEEE format, presented orally
+- Very short review cycle in 2026 (one week between deadline and notification)
+- Not listed in ICORE2026
+editions:
+- year: 2026
+  label: 1st edition
+  start: 2026-04-23
+  end: 2026-04-24
+  location: Online
+  url: https://www.ieee-idcd.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-02-22
+    label: Full papers
+  - kind: notification
+    date: 2026-03-01
+  - kind: camera_ready
+    date: 2026-03-22
+sources:
+- https://www.ieee-idcd.org/
+- https://www.ieee-idcd.org/callforpapers
+- https://www.ieee-idcd.org/registration
+- https://www.ieee-idcd.org/finalsubmission
+- https://www.canva.com/design/DAG3wA0_LKA/Ww5l0KlQ06chx9bsfrONXw/view
+- https://api.crossref.org/works/10.1109/idcd69431.2026.11519383
+- https://portal.core.edu.au/conf-ranks/?search=IDCD&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- No second edition announced on the site as of 2027-01-01, so the frequency is not known

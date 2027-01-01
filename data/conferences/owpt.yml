@@ -1,0 +1,73 @@
+id: owpt
+name: OWPT
+full_name: Optical Wireless and Fiber Power Transmission Conference
+type: conference
+tier: minor
+areas: [communications]
+region: japan
+language: english
+frequency: annual
+organizer: The Laser Society of Japan (sponsor), within OPIC
+organizer_country: [japan]
+proceedings: SPIE Digital Library (abstract book of 2-page papers)
+archival: true
+fee: 75,000 JPY member, 89,000 JPY non-member, 25,000 JPY student member, 29,000 JPY student non-member (OPIC 2027, on or before April 3)
+typical:
+  deadline_months: [12, 1]
+  conference_months: [4]
+links:
+  website: https://owpt.opicon.jp/
+notes:
+- Power transmission by light through free space or optical fiber, covering light sources, photovoltaic receivers, systems, control, safety and applications such as IoT, drones, vehicles and space solar power
+- One of the specialized conferences of the Optics and Photonics International Congress (OPIC) at Pacifico Yokohama
+- Authors submit a 2-page paper in English, which is reviewed
+- Hybrid, but the poster session is at the venue only
+- The 2026 papers appear in the SPIE Digital Library as one combined abstract digest with a single DOI
+- Post-deadline papers are also accepted (January 5 to February 4, 2027 for the 2027 edition)
+- Held since 2019
+- Not listed in ICORE2026 or on the CCF 2026 list
+editions:
+- year: 2026
+  label: 8th edition, with OPIC 2026
+  start: 2026-04-21
+  end: 2026-04-24
+  location: Yokohama, Japan (hybrid)
+  url: https://owpt.opicon.jp/owpt2026/
+  deadlines:
+  - kind: submission
+    date: 2026-01-05
+    label: 2-page papers (extended from 2025-12-22)
+  - kind: notification
+    date: 2026-02-02
+- year: 2027
+  label: 9th edition, with OPIC 2027
+  start: 2027-04-20
+  end: 2027-04-23
+  location: Yokohama, Japan (hybrid)
+  url: https://owpt.opicon.jp/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-12-28
+    label: 2-page papers (extended from 2026-12-11)
+  - kind: notification
+    date: 2027-02-01
+  - kind: other
+    date: 2027-02-04
+    label: Post-deadline papers
+  - kind: other
+    date: 2027-04-03
+    label: Early-bird registration ends
+sources:
+- https://owpt.opicon.jp/
+- https://owpt.opicon.jp/paper-submission/
+- https://owpt.opicon.jp/venue/
+- https://owpt.opicon.jp/about/archives/
+- https://owpt.opicon.jp/owpt2026/
+- https://owpt.opicon.jp/owpt2026/paper-submission/
+- https://owpt.opicon.jp/wp-content/uploads/2026/06/OWPT_2026_Conference_Program.pdf
+- https://api.crossref.org/works/10.1117/12.3138985
+- https://opicon.jp/opic2026/
+- https://opicon.jp/registration/
+- https://portal.core.edu.au/conf-ranks/?search=OWPT&by=all&source=ICORE2026
+last_verified: 2027-01-01

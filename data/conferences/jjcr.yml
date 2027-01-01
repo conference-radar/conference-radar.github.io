@@ -1,0 +1,57 @@
+id: jjcr
+name: JJCR
+full_name: Journée des Jeunes Chercheuses et Jeunes Chercheurs en Robotique
+type: conference
+tier: domestic
+areas: [ai, systems]
+region: europe
+language: mixed
+frequency: annual
+organizer: Young researchers of the French robotics community, next to the national days of the GdR Robotique or the JNRR
+organizer_country: [europe]
+proceedings: None (talks and posters only)
+archival: false
+typical:
+  deadline_months: [9, 10]
+  conference_months: [9, 10]
+links:
+  website: https://jjcr-2026.sciencesconf.org/
+notes:
+- One-day meeting of PhD students, postdocs and engineers in robotics in France, held since 1993
+- Abstracts of up to 500 words, used to plan the programme; both published and unpublished work is welcome
+- "Three formats: short talk, thesis in 3 minutes, and poster"
+- Slides, posters and talks are encouraged in English; discussion in English or French
+- Programme includes multi-robot systems, aerial robots, robot learning, planning and control
+- Held the day before a larger national robotics meeting (JNRR in Rennes in 2025, GdR Robotique days in Paris in 2026)
+editions:
+- year: 2025
+  start: 2025-09-29
+  end: 2025-09-29
+  location: IRISA, Rennes, France
+  url: https://jjcr-2025.sciencesconf.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-09-19
+    label: Abstracts
+- year: 2026
+  start: 2026-10-19
+  end: 2026-10-19
+  location: Sorbonne Université, Paris, France
+  url: https://jjcr-2026.sciencesconf.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-10-12
+    label: Abstracts
+  - kind: other
+    date: 2026-10-18
+    label: Presentation files
+sources:
+- https://jjcr-2026.sciencesconf.org/
+- https://jjcr-2026.sciencesconf.org/data/pages/planning_JJCR_2.pdf
+- https://jjcr-2025.sciencesconf.org/
+unverified:
+- The 2027 edition is not announced yet
+- The site mentions no proceedings
+last_verified: 2027-01-01

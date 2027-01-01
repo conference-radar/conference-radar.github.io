@@ -1,0 +1,61 @@
+id: eval-fomo
+name: EVAL-FoMo
+full_name: Workshop on Emergent Visual Abilities and Limits of Foundation Models
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: worldwide
+language: english
+frequency: irregular
+paused: Not in the CVPR 2026 or ECCV 2026 workshop lists; no 3rd edition announced (checked 2027-01-01)
+organizer: Organizers from University of Oxford, University of Tuebingen, TUM, UC Berkeley, Google and others, co-located with ECCV or CVPR
+organizer_country: [europe, usa]
+proceedings: None (non-archival)
+archival: false
+typical:
+  deadline_months: [3, 7]
+  conference_months: [6, 9]
+links:
+  website: https://sites.google.com/view/eval-fomo-2-cvpr/home
+notes:
+- "Co-located workshop: 1st at ECCV 2024 (Milan), 2nd at CVPR 2025 (Nashville)"
+- About analysis and evaluation of what vision foundation models can and cannot do, including new benchmarks
+- No proceedings; papers already submitted or accepted elsewhere are allowed, and papers can be submitted to later venues
+- Double-blind review on OpenReview; submissions stay anonymous and are not made public
+- Papers of 4 to 8 pages in CVPR format in 2025; extended abstracts of up to 4 pages in 2024
+- Accepted papers are presented as posters
+editions:
+- year: 2024
+  label: 1st edition, at ECCV 2024
+  start: 2024-09-30
+  end: 2024-09-30
+  location: Milan, Italy
+  url: https://sites.google.com/view/eval-fomo-24/home
+  deadlines:
+  - kind: submission
+    date: 2024-07-31
+    time: "23:59"
+    tz: UTC
+    label: Extended abstracts
+  - kind: notification
+    date: 2024-08-24
+- year: 2025
+  label: 2nd edition, at CVPR 2025
+  start: 2025-06-11
+  end: 2025-06-11
+  location: Nashville, USA
+  url: https://sites.google.com/view/eval-fomo-2-cvpr/home
+  deadlines:
+  - kind: submission
+    date: 2025-03-19
+    time: "23:59"
+    tz: UTC
+  - kind: notification
+    date: 2025-04-18
+sources:
+- https://sites.google.com/view/eval-fomo-2-cvpr/home
+- https://sites.google.com/view/eval-fomo-24/home
+- https://cvpr.thecvf.com/Conferences/2025
+- https://cvpr.thecvf.com/virtual/2026/events/workshop
+- https://eccv.ecva.net/virtual/2026/events/workshop
+last_verified: 2027-01-01

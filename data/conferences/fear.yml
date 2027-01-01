@@ -1,0 +1,57 @@
+id: fear
+name: FEAR
+full_name: International Workshop on Formal Ethical Agents and Robots
+type: workshop
+tier: minor
+areas: [ai, software]
+region: europe
+language: english
+frequency: annual
+organizer: Program chairs from the University of Manchester, University of Bergen, University of Sheffield, University of Warwick and University of Bath
+organizer_country: [europe]
+proceedings: None (informal proceedings on OpenReview)
+archival: false
+fee: Free (2026)
+typical:
+  deadline_months: [8]
+  conference_months: [11]
+links:
+  website: https://fearworkshop.github.io/2026/
+notes:
+- Formal approaches to machine ethics, such as logics for morality, and the specification, verification and implementation of ethical reasoning in agents and robots
+- First held with iFM 2024 in Manchester; a separate event at the University of Manchester since 2025
+- Free one-day workshop with a free tutorial day before it; hybrid, in-person attendance encouraged
+- Regular papers up to 16 pages in the EPTCS style and abstracts of published work up to 2 pages; single-blind review on OpenReview
+editions:
+- year: 2025
+  label: 2nd edition (tutorial on Nov 3, workshop on Nov 4)
+  start: 2025-11-03
+  end: 2025-11-04
+  location: Manchester, UK
+  url: https://fearworkshop.github.io/2025/workshop
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-08-17
+  - kind: notification
+    date: 2025-09-11
+- year: 2026
+  label: 3rd edition (tutorial on Nov 2, workshop on Nov 3)
+  start: 2026-11-02
+  end: 2026-11-03
+  location: Manchester, UK
+  url: https://fearworkshop.github.io/2026/workshop
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-08-17
+  - kind: notification
+    date: 2026-09-21
+sources:
+- https://fearworkshop.github.io/2026/workshop
+- https://fearworkshop.github.io/2025/workshop
+- https://ifm2024.cs.manchester.ac.uk/fear.html
+- https://portal.core.edu.au/conf-ranks/?search=FEAR&by=all&source=ICORE2026
+unverified:
+- No 2027 edition announced on the official site as of 2027-01-01
+last_verified: 2027-01-01

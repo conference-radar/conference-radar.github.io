@@ -1,0 +1,69 @@
+id: poets-cvpr
+name: POETs
+full_name: "Workshop on Embodied Humans: Symbiotic Intelligence between Virtual Humans and Humanoid Robots"
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: north-america
+language: english
+frequency: irregular
+organizer: University of Michigan, UCLA and Technical University of Munich; co-located with CVPR
+organizer_country: [usa, europe]
+proceedings: None (2024 papers were released in a non-archival form; the 2025 page lists talks only)
+archival: false
+typical:
+  deadline_months: [4, 5]
+  conference_months: [6]
+links:
+  website: https://poets2024.github.io/poets2025/
+notes:
+- CVPR workshop on virtual humans (avatars, motion, rendering) and how they connect to humanoid robots and embodied AI
+- The name POETs comes from the 2024 title, Populating Empty Cities (Virtual Humans for Robotics and Autonomous Driving)
+- "2024 had an open call: long papers up to 8 pages with double-blind review, and short papers up to 2 pages, through OpenReview"
+- 2025 was a full day of keynotes, spotlight talks, panels and humanoid robot demos; its page shows no call for papers
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 1st edition, with CVPR 2024
+  start: 2024-06-17
+  end: 2024-06-17
+  location: Seattle, WA, USA (with CVPR 2024)
+  url: https://poets2024.github.io/
+  deadlines:
+  - kind: submission
+    date: 2024-04-15
+    tz: UTC
+    label: Long papers
+  - kind: notification
+    date: 2024-05-13
+    tz: UTC
+    label: Long papers
+  - kind: camera_ready
+    date: 2024-05-31
+    tz: UTC
+    label: Long papers
+  - kind: submission
+    date: 2024-05-31
+    tz: UTC
+    label: Short papers (extended from 2024-05-24)
+  - kind: notification
+    date: 2024-06-05
+    tz: UTC
+    label: Short papers
+  - kind: camera_ready
+    date: 2024-06-07
+    tz: UTC
+    label: Short papers
+- year: 2025
+  label: 2nd edition, with CVPR 2025
+  start: 2025-06-12
+  end: 2025-06-12
+  location: Nashville, TN, USA (with CVPR 2025)
+  url: https://poets2024.github.io/poets2025/
+sources:
+- https://poets2024.github.io/poets2025/
+- https://poets2024.github.io/
+- https://cvpr.thecvf.com/virtual/2025/events/workshop
+last_verified: 2027-01-01
+unverified:
+- No edition after 2025 found on the workshop site as of 2027-01-01

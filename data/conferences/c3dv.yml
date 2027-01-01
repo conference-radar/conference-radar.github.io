@@ -1,0 +1,56 @@
+id: c3dv
+name: C3DV
+full_name: Workshop on Compositional 3D Vision
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: north-america
+language: english
+frequency: annual
+paused: Not among the CVPR 2026 workshops, and no later edition on the workshop site (checked 2027-01-01)
+organizer: KAUST with Meta AI
+organizer_country: [other, usa]
+proceedings: None (non-archival 4-page abstracts in 2025)
+archival: false
+typical:
+  deadline_months: [4, 5]
+  conference_months: [6]
+links:
+  website: https://3dcompat-dataset.org/workshop/C3DV25/
+notes:
+- Co-located with CVPR; held in Vancouver 2023, Seattle 2024 and Nashville 2025
+- 4-page abstracts in CVPR format, peer-reviewed via Microsoft CMT, shown as posters with some talks
+- The 2024 edition also announced an archival track for the CVPR proceedings; the 2025 page lists dates for the non-archival track only
+- Hosts the 3DCoMPaT challenges on recognizing and segmenting parts and materials of 3D objects
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 3rd edition, with CVPR 2025
+  start: 2025-06-12
+  end: 2025-06-12
+  location: Nashville, Tennessee, USA
+  url: https://3dcompat-dataset.org/workshop/C3DV25/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2025-05-25
+    label: Non-archival track
+  - kind: notification
+    date: 2025-05-30
+    label: Non-archival track
+  - kind: other
+    date: 2025-05-30
+    label: 3DCoMPaT-200 challenge submission
+  - kind: camera_ready
+    date: 2025-06-05
+    label: Non-archival track
+sources:
+- https://3dcompat-dataset.org/workshop/C3DV25/
+- https://3dcompat-dataset.org/workshop/C3DV24/
+- https://3dcompat-dataset.org/workshop/C3DV23/
+- https://cvpr.thecvf.com/Conferences/2025/workshop-list
+- https://cvpr.thecvf.com/Conferences/2026/Workshops
+- https://portal.core.edu.au/conf-ranks/?search=C3DV&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- No C3DV papers were found in the CVF open access lists of the CVPR 2024 and 2025 workshops

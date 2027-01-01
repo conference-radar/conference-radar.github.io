@@ -1,0 +1,62 @@
+id: pcns
+name: PCNS
+full_name: Passive Components Networking Symposium
+type: conference
+tier: minor
+areas: [general, communications]
+region: europe
+language: english
+frequency: biennial
+organizer: European Passive Components Institute (EPCI) with a European host university (University of West Bohemia in 2027)
+organizer_country: [europe]
+proceedings: EPCI conference proceedings (printed book with ISBN, later PDF on the EPCI website)
+archival: true
+fee: 540 EUR early-bird, 630 EUR standard, 450 EUR speaker (2027, without VAT)
+typical:
+  deadline_months: [4]
+  conference_months: [9]
+links:
+  website: https://pcns.events/
+notes:
+- About passive electronic components only, such as capacitors, inductors, transformers, resistors, filters, RF passives and sensors, and their use in power electronics and other applications
+- Despite the name it is not about computer networks
+- Mix of university and industry speakers; the 2025 edition had 80 attendees from 17 countries and 33 full papers
+- Authors first submit an abstract for review, then a full paper
+- The proceedings have an ISBN, and presented papers are also recommended to journals
+- Talks are in person only, without streaming
+- PhD and graduate students can apply for the EPCIA Student Award, which includes free admission
+- Not listed in ICORE2026 or on the CCF 2026 list
+editions:
+- year: 2025
+  label: 5th edition
+  start: 2025-09-09
+  end: 2025-09-12
+  location: Seville, Spain
+  url: https://pcns.events/pcns-2025/
+- year: 2027
+  label: 6th edition
+  start: 2027-09-07
+  end: 2027-09-10
+  location: Pilsen, Czech Republic
+  url: https://pcns.events/
+  status: confirmed
+  deadlines:
+  - kind: abstract
+    date: 2027-04-01
+  - kind: notification
+    date: 2027-04-30
+  - kind: submission
+    date: 2027-06-01
+    label: Full papers (after abstract acceptance)
+  - kind: other
+    date: 2027-07-16
+    label: Early-bird registration ends
+sources:
+- https://pcns.events/
+- https://pcns.events/call-for-papers/
+- https://pcns.events/past-pcns-events/
+- https://pcns.events/pcns-2025/
+- https://pcns.events/wp-content/uploads/2026/10/PCNS2027_Instructions_for_Authors_and_Presenters.pdf
+- https://pcns.events/wp-content/uploads/2026/10/PCNS2027_Publication_Agreement.pdf
+- https://portal.core.edu.au/conf-ranks/?search=PCNS&by=all&source=ICORE2026
+last_verified: 2027-01-01

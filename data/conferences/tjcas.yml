@@ -1,0 +1,62 @@
+id: tjcas
+name: TJCAS
+full_name: Taiwan and Japan Conference on Circuits and Systems
+type: conference
+tier: minor
+areas: [general, systems]
+region: asia-pacific
+language: english
+frequency: annual
+organizer: IEEE Circuits and Systems Society chapters in Japan (Japan Joint, Fukuoka, Kansai, Shikoku) and Taiwan (Taipei, Tainan)
+organizer_country: [japan, taiwan]
+proceedings: None (participants only)
+archival: false
+fee: 28,000 to 35,000 JPY for students, 55,000 to 70,000 JPY regular (2026, early)
+typical:
+  deadline_months: [6, 7]
+  conference_months: [8, 9]
+links:
+  website: https://tjcas2026.org/
+notes:
+- Friendly exchange conference between Taiwan and Japan on analog, RF and digital circuits, EDA, testing, AI hardware and related systems
+- Hosted in turn by Japan and Taiwan since 2015 (online from 2020 to 2022); 2023 Hsinchu, 2024 Kumamoto, 2025 Kaohsiung, 2026 Hamamatsu
+- Submission is a one-page summary in English
+- Each paper gets a one-minute short talk and a poster (2026)
+- Student Presentation Award
+- In 2019 the proceedings of selected papers were open to participants only
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  label: 11th edition
+  start: 2025-08-27
+  end: 2025-08-29
+  location: Kaohsiung, Taiwan
+- year: 2026
+  label: 12th edition
+  start: 2026-08-25
+  end: 2026-08-27
+  location: Hamamatsu, Shizuoka, Japan
+  url: https://tjcas2026.org/
+  deadlines:
+  - kind: submission
+    date: 2026-07-14
+    label: One-page summary (extended from 2026-06-30)
+  - kind: notification
+    date: 2026-07-21
+    label: Moved from 2026-07-15
+  - kind: other
+    date: 2026-07-31
+    label: Author and early registration
+sources:
+- https://tjcas2026.org/
+- https://tjcas2026.org/submission.html
+- https://tjcas2026.org/program.html
+- https://tjcas2026.org/registration.html
+- https://tjcas2026.org/organization.html
+- https://yumilab.ei.st.gunma-u.ac.jp/~tjcas2024/
+- https://kobaweb.ei.st.gunma-u.ac.jp/tjcas2019/submission.html
+- https://portal.core.edu.au/conf-ranks/?search=TJCAS&by=all&source=ICORE2026
+unverified:
+- The 2026 site says nothing about proceedings; the value is from the 2019 edition, which used the same one-page format
+- TJCAS 2027 not announced as of 2027-01-01
+last_verified: 2027-01-01

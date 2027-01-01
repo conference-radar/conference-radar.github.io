@@ -1,0 +1,62 @@
+id: l3d-ivu
+name: L3D-IVU
+full_name: Workshop on Learning with Limited Labelled Data for Image and Video Understanding
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: north-america
+language: english
+frequency: irregular
+paused: "Not in the CVPR 2025 and CVPR 2026 workshop lists; no later edition found (checked 2027-01-01)"
+organizer: Organizers from Ontario Tech University, ServiceNow Research, UBC, CMU, York University and others; co-located with CVPR
+organizer_country: [canada, usa]
+proceedings: CVF Open Access and IEEE Xplore (CVPR Workshops proceedings)
+archival: true
+rank:
+  core: Unranked
+typical:
+  deadline_months: [3]
+  conference_months: [6]
+links:
+  website: https://sites.google.com/view/l3divu2024/overview
+notes:
+- CVPR workshop on few-shot, zero-shot, self-supervised and weakly supervised learning for images and video
+- The third edition was at CVPR 2024; the second was at CVPR 2023
+- Papers up to 8 pages without references, double-blind review on CMT
+- Full-length accepted papers go into the CVPR workshop proceedings if the authors agree; short papers are only linked on the workshop page
+- The 2024 edition also had a few-shot land cover mapping challenge and a best paper prize
+- Not listed in ICORE2026
+editions:
+- year: 2024
+  label: 3rd edition, with CVPR 2024
+  start: 2024-06-18
+  end: 2024-06-18
+  location: Seattle, WA, USA (with CVPR 2024)
+  url: https://sites.google.com/view/l3divu2024/overview
+  deadlines:
+  - kind: submission
+    date: 2024-03-11
+    time: "23:59"
+    tz: PDT
+    label: Workshop papers (extended from 2024-03-06)
+  - kind: submission
+    date: 2024-03-29
+    label: Challenge papers
+  - kind: notification
+    date: 2024-04-04
+    label: Workshop papers
+  - kind: notification
+    date: 2024-04-07
+    label: Challenge papers
+  - kind: camera_ready
+    date: 2024-04-14
+sources:
+- https://sites.google.com/view/l3divu2024/overview
+- https://sites.google.com/view/l3divu2024/call-for-papers
+- https://sites.google.com/view/l3divu2024/organizers
+- https://openaccess.thecvf.com/CVPR2024_workshops/L3D-IVU
+- https://openaccess.thecvf.com/CVPR2023_workshops/menu
+- https://cvpr.thecvf.com/Conferences/2025/workshop-list
+- https://cvpr.thecvf.com/Conferences/2026/Workshops
+- https://portal.core.edu.au/conf-ranks/?search=Labelled&by=all&source=ICORE2026
+last_verified: 2027-01-01

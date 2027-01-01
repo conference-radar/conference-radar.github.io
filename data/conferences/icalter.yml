@@ -1,0 +1,66 @@
+id: icalter
+name: ICALTER
+full_name: IEEE International Conference on Advanced Learning Technologies on Education & Research
+type: conference
+tier: minor
+areas: [general, ai]
+region: latin-america
+language: english
+frequency: annual
+organizer: ICALTER organizing committee (Peru) with a host university each year
+organizer_country: [other]
+proceedings: IEEE Xplore
+archival: true
+indexing: [Scopus]
+fee: 590 USD (2027, non-IEEE member)
+typical:
+  deadline_months: [9]
+  conference_months: [12]
+links:
+  website: https://www.icalter.com/
+notes:
+- Small IEEE conference on learning technologies (e-learning, AI in education, learning analytics, virtual reality)
+- Held in Peru every year since 2021, usually in December (Lima 2021 and 2022, Chiclayo 2023, Tarma 2024, Cajamarca 2025,
+  Ilo 2026)
+- Hybrid (in person and online); papers of 4 to 6 pages in IEEE format, in English, submitted via EasyChair
+- Proceedings of the 2021 to 2025 editions have IEEE DOIs; the site says they are indexed in Scopus
+- Not the same as IEEE ICALT
+- Not listed in ICORE2026
+editions:
+- year: 2025
+  start: 2025-12-11
+  end: 2025-12-13
+  location: Universidad Nacional de Cajamarca, Cajamarca, Peru
+  url: https://www.icalter.com/Venue
+- year: 2026
+  start: 2026-12-10
+  end: 2026-12-11
+  location: Universidad Nacional de Moquegua, Ilo, Peru
+  url: https://www.icalter.com/ConferenceProgram
+- year: 2027
+  start: 2027-12-05
+  end: 2027-12-07
+  location: Universidad Católica de Santa María, Peru
+  url: https://www.icalter.com/CallforPapers
+  deadlines:
+  - kind: submission
+    date: 2027-09-26
+  - kind: notification
+    date: 2027-11-14
+  - kind: camera_ready
+    date: 2027-11-28
+  - kind: other
+    date: 2027-11-28
+    label: Author registration
+sources:
+- https://www.icalter.com/
+- https://www.icalter.com/CallforPapers
+- https://www.icalter.com/ConferenceProgram
+- https://www.icalter.com/Venue
+- https://www.icalter.com/Version
+- https://api.crossref.org/works/10.1109/icalter69698.2025
+- https://portal.core.edu.au/conf-ranks/?search=ICALTER&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- Deadlines of the 2026 edition
+- City of the 2027 edition (the site names only the host university)

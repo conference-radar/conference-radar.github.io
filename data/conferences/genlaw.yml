@@ -1,0 +1,50 @@
+id: genlaw
+name: GenLaw
+full_name: Workshop on Generative AI and Law
+type: workshop
+tier: minor
+areas: [ai, security]
+region: worldwide
+language: english
+frequency: irregular
+paused: No GenLaw workshop after ICML 2024 is listed on genlaw.org (checked 2027-01-01)
+organizer: The GenLaw Center; co-located with ICML
+organizer_country: [usa]
+proceedings: None (non-archival, accepted papers on the workshop website)
+archival: false
+typical:
+  deadline_months: [6]
+  conference_months: [7]
+links:
+  website: https://www.genlaw.org/
+notes:
+- Interdisciplinary workshop on machine learning and law, covering copyright, privacy, data protection and memorization in generative AI
+- 1st edition at ICML 2023 in Honolulu, 2nd at ICML 2024 in Vienna with a focus on UK and EU issues
+- Submissions are abstracts of up to 2 pages in the ICML template, double-blind; accepted papers can grow to 4 to 8 pages
+- Work already accepted elsewhere could use a fast track with a light review
+- Accepted papers are presented as posters, in person or on Zoom, and some as 3-minute spotlights
+- Not listed in ICORE2026 or the CCF 2026 list
+editions:
+- year: 2024
+  label: 2nd edition
+  start: 2024-07-27
+  end: 2024-07-27
+  location: Vienna, Austria (with ICML 2024)
+  url: https://www.genlaw.org/2024-icml
+  deadlines:
+  - kind: submission
+    date: 2024-06-11
+    tz: AoE
+  - kind: notification
+    date: 2024-06-17
+  - kind: camera_ready
+    date: 2024-06-24
+sources:
+- https://www.genlaw.org/
+- https://www.genlaw.org/2024-icml
+- https://blog.genlaw.org/2024-icml/cfp.html
+- https://blog.genlaw.org/2023-workshop.html
+- https://portal.core.edu.au/conf-ranks/?search=GenLaw&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The 2024 call gives the submission deadline as both 10 June and 11 June; the workshop page says 11 June

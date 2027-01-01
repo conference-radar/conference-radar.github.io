@@ -1,0 +1,81 @@
+id: ood-cv
+name: OOD-CV
+full_name: Workshop on Out-of-Distribution Generalization in Computer Vision
+type: workshop
+tier: minor
+areas: [vision, ai]
+region: worldwide
+language: english
+frequency: irregular
+paused: Not among the ECCV 2026 workshops, and the workshop site shows no edition after 2024 (checked 2027-01-01)
+organizer: Researchers from the University of Edinburgh, Johns Hopkins University, the University of Freiburg and other institutions
+organizer_country: [international]
+proceedings: ECCV / ICCV workshop proceedings (long papers only)
+archival: true
+typical:
+  deadline_months: [7, 8]
+  conference_months: [9, 10]
+links:
+  website: https://www.ood-cv.org/
+notes:
+- Workshop on computer vision models under distribution shift, unseen conditions and rare scenarios
+- Held with ECCV 2022, ICCV 2023 and ECCV 2024; the ECCV 2024 list calls it the 3rd workshop and adds Foundation Models to the title
+- Long papers (14 pages in the ECCV format, 8 pages in the ICCV format) go into the host conference proceedings; short papers of 4 pages do not
+- All accepted papers are presented as a talk or poster
+- Runs challenges alongside the papers, such as open-set recognition and category discovery on the Semantic Shift Benchmark
+- Different from the OOD Robotics workshop (ood-robotics)
+- Not listed in ICORE2026
+editions:
+- year: 2023
+  label: With ICCV 2023
+  start: 2023-10-03
+  end: 2023-10-03
+  url: https://www.ood-cv.org/2023/index.html
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2023-07-28
+    tz: AoE
+    label: Long papers
+  - kind: submission
+    date: 2023-08-28
+    tz: AoE
+    label: Short papers
+- year: 2024
+  label: 3rd edition, with ECCV 2024
+  start: 2024-09-30
+  end: 2024-09-30
+  location: Milan, Italy
+  url: https://www.ood-cv.org/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2024-08-10
+    tz: AoE
+    label: Long papers
+  - kind: notification
+    date: 2024-08-15
+    tz: AoE
+    label: Long papers
+  - kind: submission
+    date: 2024-08-25
+    tz: AoE
+    label: Short papers
+  - kind: notification
+    date: 2024-09-07
+    tz: AoE
+    label: Short papers (moved from 2024-09-04)
+sources:
+- https://www.ood-cv.org/
+- https://www.ood-cv.org/paper.html
+- https://www.ood-cv.org/challenge.html
+- https://www.ood-cv.org/2023/index.html
+- https://www.ood-cv.org/2022/index.html
+- https://eccv.ecva.net/Conferences/2024
+- https://eccv.ecva.net/Conferences/2024/Dates
+- https://eccv.ecva.net/Conferences/2024/Workshops
+- https://eccv.ecva.net/Conferences/2026/Workshops
+- https://portal.core.edu.au/conf-ranks/?search=Out-of-Distribution&by=all&source=ICORE2026
+last_verified: 2027-01-01
+unverified:
+- The workshop site shows no edition after 2024
