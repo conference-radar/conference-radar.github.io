@@ -11,7 +11,9 @@ organizer: C. V. Raman Global University, Bhubaneswar
 organizer_country: [india]
 proceedings: IEEE Xplore
 archival: true
+fee: 200 USD foreign authors, 8000 INR Indian academics (2025, non-IEEE members)
 typical:
+  deadline_months: [6]
   conference_months: [3, 10]
 links:
   website: https://www.ic-cgu.co.in/
@@ -30,12 +32,26 @@ editions:
   start: 2025-10-10
   end: 2025-10-11
   location: Bhubaneswar, India
+  url: https://www.ic-cgu.co.in/
+  deadlines:
+  - kind: submission
+    date: 2025-06-30
+  - kind: notification
+    date: 2025-08-15
+  - kind: other
+    date: 2025-09-07
+    label: Author registration
+  - kind: camera_ready
+    date: 2025-09-10
 sources:
+- https://www.ic-cgu.co.in/
+- https://www.ic-cgu.co.in/Important_Dates.php
+- https://www.ic-cgu.co.in/Fees.php
 - https://api.crossref.org/works/10.1109/ic-cgu67042.2025.11338017
 - https://api.crossref.org/works/10.1109/ic-cgu58078.2024.10530810
 - https://cgu-odisha.ac.in/
 - https://portal.core.edu.au/conf-ranks/?search=IC-CGU&by=all&source=ICORE2026
 unverified:
-- The conference site could not be opened (403); dates and places come from the records IEEE deposited with Crossref, and the organizer from the link on the university home page
-- Submission deadlines not confirmed
-last_verified: 2027-01-01
+- No edition after 2025 is announced on the conference site (checked 2027-01-02)
+- The 2024 dates come from the records IEEE deposited with Crossref
+last_verified: 2027-01-02

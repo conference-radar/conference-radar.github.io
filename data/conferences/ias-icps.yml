@@ -11,7 +11,9 @@ organizer: IEEE Industry Applications Society (Industrial and Commercial Power S
 organizer_country: [international]
 proceedings: IEEE Xplore
 archival: true
+fee: 725 USD IEEE member, 845 USD non-member (2027, early rate with a stay at the conference hotel; 200 USD more otherwise)
 typical:
+  deadline_months: [1]
   conference_months: [5]
 links:
   website: https://site.ieee.org/ias-icps/
@@ -37,16 +39,32 @@ editions:
 - year: 2027
   label: 63rd edition
   start: 2027-05-16
-  end: 2027-05-20
+  end: 2027-05-19
   location: Ottawa, Ontario, Canada
-  url: https://ias.ieee.org/conferences/conference-schedule/
+  url: https://site.ieee.org/ias-icps/main-conference/
   status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-09
+    label: Full drafts of technical papers
+  - kind: notification
+    date: 2027-01-30
+  - kind: camera_ready
+    date: 2027-03-21
+  - kind: other
+    date: 2027-04-02
+    label: Early bird registration
 sources:
+- https://site.ieee.org/ias-icps/main-conference/
+- https://site.ieee.org/ias-icps/schedule-at-a-glance/
+- https://site.ieee.org/ias-icps/technical-program/
+- https://site.ieee.org/ias-icps/registration/
 - https://ias.ieee.org/conferences/conference-schedule/
 - https://ias.ieee.org/wp-content/uploads/2025/09/ICPS-Recap-Article-IAS-Website-F-1.pdf
 - https://api.crossref.org/works/10.1109/icps67768.2026
 - https://api.crossref.org/works/10.1109/icps64254.2025.11030357
 - https://portal.core.edu.au/conf-ranks/?search=Commercial+Power&by=all&source=ICORE2026
-last_verified: 2027-01-01
+last_verified: 2027-01-02
 unverified:
-- The department site site.ieee.org/ias-icps blocks automated access (checked 2027-01-01), so the 2027 paper deadlines and fees could not be checked
+- "The 2027 dates differ between official pages: the conference site gives May 17 to 19 with tutorials on May 16, the IAS schedule gives May 16 to 20"
+- The 2027 registration page gives April 20 for the early rate and asks authors to register before March 10; the schedule page gives April 2 for the early rate
