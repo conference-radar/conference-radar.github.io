@@ -14,15 +14,15 @@ proceedings: SBC OpenLib (SOL), Anais Estendidos do SBSI
 archival: true
 acceptance_rate: 31.2% (10 of 32, 2026)
 typical:
-  deadline_months: [2]
+  deadline_months: [1, 2]
   conference_months: [5]
 links:
-  website: https://sbsi.sbc.org.br/2026/chamada-concurso.php
+  website: https://sbsi.sbc.org.br/2027/chamadas/chamada-ctdg
 notes:
-- Contest for PhD theses, master's dissertations, undergraduate final projects and undergraduate research on information systems, held inside SBSI; 8th edition in 2026
-- The 2026 edition took works completed in 2025
-- Papers in Portuguese or English, sent through JEMS; 14 to 16 pages for PhD and master's works, 8 to 10 pages for undergraduate works
-- Each paper is reviewed by at least three specialists; up to three finalists per category go on to a panel review and a talk, in person or by video
+- Contest for PhD theses, master's dissertations, undergraduate final projects and undergraduate research on information systems, held inside SBSI; 9th edition in 2027
+- Takes works completed in the year before (2026 for the 2027 edition)
+- Sent through JEMS in Portuguese or English; in 2027 theses, dissertations and final projects go in as the original full text with a form of up to 3 pages and an advisor's letter, undergraduate research as an 8 to 10 page paper
+- Each work is reviewed by at least two specialists (2027); up to three finalists per category go on to a panel review and a talk, in person or by video
 - The summary paper may repeat published content; already published papers appear as a 2 to 3 page extended abstract
 - Papers are published in the SBSI extended proceedings in SBC OpenLib with a DOI; a publication fee applies
 - Not listed in ICORE2026
@@ -43,19 +43,30 @@ editions:
     date: 2026-04-06
     label: Also the author registration deadline
 - year: 2027
+  label: 9th edition
   start: 2027-05-17
   end: 2027-05-20
-  location: Campo Grande, Brazil (with SBSI 2027)
-  url: https://sbsi.sbc.org.br/2027
+  location: Campo Grande, Brazil (with SBSI 2027, hybrid talks)
+  url: https://sbsi.sbc.org.br/2027/chamadas/chamada-ctdg
+  deadlines:
+  - kind: submission
+    date: 2027-01-29
+  - kind: notification
+    date: 2027-03-29
+    label: Phase 1 result
+  - kind: camera_ready
+    date: 2027-04-12
+    label: Also the author registration deadline
 sources:
+- https://sbsi.sbc.org.br/2027/chamadas/chamada-ctdg
+- https://sbsi.sbc.org.br/2027/
 - https://sbsi.sbc.org.br/2026/chamada-concurso.php
 - https://sbsi.sbc.org.br/2026/
 - https://www.sbc.org.br/evento/xxi-simposio-brasileiro-de-sistemas-da-informacao-sbsi-2027/
 - https://sol.sbc.org.br/index.php/sbsi_estendido/issue/view/1674
 - https://sol.sbc.org.br/index.php/sbsi_estendido/issue/archive
 - https://portal.core.edu.au/conf-ranks/?search=ctdg-si&by=all&source=ICORE2026
-last_verified: 2027-01-01
+last_verified: 2027-01-02
 unverified:
-- The 2027 contest call (with SBSI 2027) could not be opened, so its dates are not listed here
 - Exact day of the contest within SBSI 2027 (the edition dates are those of SBSI)
 - The English name is a translation

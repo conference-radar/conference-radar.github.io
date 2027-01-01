@@ -11,6 +11,7 @@ organizer: Bandung Institute of Technology (2026 host), technically sponsored by
 organizer_country: [international]
 proceedings: IEEE Xplore
 archival: true
+fee: 550 USD IEEE member, 650 USD non-member, 325 USD IEEE student, 350 USD student (2026, early bird)
 typical:
   deadline_months: [2]
   conference_months: [11]
@@ -34,18 +35,26 @@ editions:
   - kind: abstract
     date: 2026-02-16
     label: Abstract (extended)
+  - kind: notification
+    date: 2026-03-06
+    label: Abstract acceptance
   - kind: submission
-    date: 2026-05-31
-    label: Full paper
+    date: 2026-06-20
+    label: Full paper (extended from 2026-05-31)
   - kind: other
     date: 2026-06-20
-    label: Full paper registration and early bird (extended)
+    label: Early bird registration (extended)
+  - kind: camera_ready
+    date: 2026-09-18
+  - kind: other
+    date: 2026-10-01
+    label: Final registration
 sources:
 - https://cmd2026.org
 - https://doi.org/10.1109/cmd70804.2026
 - https://portal.core.edu.au/conf-ranks/?search=CMD&by=all&source=ICORE2026
-last_verified: 2027-01-01
+last_verified: 2027-01-02
 unverified:
 - 2028 edition not announced on the 2026 site
-- Fees, page limit, indexing and camera-ready date could not be read on the official page
+- Page limit and indexing could not be read in full on the official page (checked 2027-01-02)
 - Deadline times and time zones not stated
