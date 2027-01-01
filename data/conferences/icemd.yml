@@ -5,18 +5,23 @@ type: conference
 tier: minor
 areas: [general]
 region: middle-east
-language: english
+language: mixed
 frequency: annual
+organizer: Iranian Scientific Society of Electric Machines and Drives (ISEMD) with a host university (Sharif University of Technology in 2026)
 organizer_country: [other]
 proceedings: IEEE Xplore
 archival: true
+fee: 28,000,000 IRR regular, 22,000,000 IRR IEEE member or student, one paper (2026)
 typical:
+  deadline_months: [9]
   conference_months: [11, 12]
 links:
   website: https://icemd2026.conf.sharif.ir/en
 notes:
 - Iranian conference on electric machines, drives and power electronics
 - The 3rd, 4th and 5th editions were held in Tehran in December 2023, December 2024 and November 2025, all with IEEE proceedings
+- The 6th edition was held at Sharif University of Technology in November 2026
+- Working languages are English and Persian; accepted English papers go to IEEE Xplore (2026)
 - Not the same as ICEM, ICEMS or IEMDC, the larger international conferences on electrical machines
 editions:
 - year: 2025
@@ -24,13 +29,31 @@ editions:
   start: 2025-11-18
   end: 2025-11-19
   location: Tehran, Iran
+- year: 2026
+  label: 6th ICEMD
+  start: 2026-11-17
+  end: 2026-11-18
+  location: Sharif University of Technology, Tehran, Iran
+  url: https://icemd2026.conf.sharif.ir/en
+  status: confirmed
+  deadlines:
+  - kind: other
+    date: 2026-09-05
+    label: Workshop proposals (extended)
+  - kind: submission
+    date: 2026-09-29
+    label: Papers (extended twice)
+  - kind: notification
+    date: 2026-10-31
 sources:
+- https://icemd2026.conf.sharif.ir/en
+- https://icemd2026.conf.sharif.ir/en/Home/Content?id=6
+- https://icemd2026.conf.sharif.ir/en/Home/Content?id=9
 - https://www.proceedings.com/content/084/084994webtoc.pdf
 - https://api.crossref.org/works?query.container-title=ICEMD
 - https://portal.core.edu.au/conf-ranks/?search=Electrical%20Machines&by=all&source=ICORE2026
-last_verified: 2027-01-01
+last_verified: 2027-01-02
 unverified:
-- The conference site icemd2026.conf.sharif.ir could not be opened (connection reset, checked 2027-01-01); the 2025 dates come from the front matter of the IEEE proceedings
-- Whether a 2026 edition took place, and its dates; the linked 2026 website is on the Sharif University of Technology domain
-- Organizer, submission deadlines, fees and language of the talks
+- The 2025 dates come from the front matter of the IEEE proceedings; the 2025 deadlines are missing
+- No 2027 edition announced on the 2026 site as of 2027-01-02
 - CCF 2026 list not checked directly on ccf.org.cn

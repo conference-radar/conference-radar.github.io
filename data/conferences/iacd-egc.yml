@@ -11,15 +11,15 @@ organizer: LIS, Aix-Marseille Université, co-located with EGC
 organizer_country: [europe]
 proceedings: None (papers posted on the workshop website); RNTI special issue for selected papers
 archival: false
-fee: Free without meals if registered before 5 January, then 100 EUR (2026)
+fee: Free without meals if registered before 4 January 2027, then 100 EUR (2027)
 typical:
   deadline_months: [11]
   conference_months: [1]
 links:
-  website: https://sites.google.com/view/atelier-iacd-2026
+  website: https://sites.google.com/view/atelier-iacd-2027
 notes:
 - French-speaking workshop on data-centric AI, covering data quality, labelling, cleaning, augmentation, feature engineering and benchmark generation
-- Held with the EGC conference since 2025 (Strasbourg 2025, Anglet 2026)
+- Held with the EGC conference since 2025 (Strasbourg 2025, Anglet 2026, Poitiers 2027)
 - Short papers of 2 to 4 pages and long papers of 8 to 12 pages in RNTI format, double-blind review
 - Papers must be in French in the 2026 call; work already accepted at international conferences may be submitted
 - A special issue of the RNTI journal is planned with a selection of papers from the 2025 and 2026 workshops
@@ -47,12 +47,26 @@ editions:
     date: 2025-11-28
   - kind: notification
     date: 2025-12-09
+- year: 2027
+  label: 3rd edition
+  start: 2027-02-02
+  end: 2027-02-02
+  location: Poitiers, France (with EGC 2027)
+  url: https://sites.google.com/view/atelier-iacd-2027
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-12-04
+    label: Papers (extended from 2026-11-27)
+  - kind: notification
+    date: 2026-12-15
+  - kind: camera_ready
+    date: 2027-01-15
 sources:
+- https://sites.google.com/view/atelier-iacd-2027
 - https://sites.google.com/view/atelier-iacd-2026
 - https://sites.google.com/view/atelier-iacd-2025
 - https://conferences.sigappfr.org/egc2026/liste-des-ateliers.html
 - https://www.egc.asso.fr/category/publications/actes-ateliers
 - https://portal.core.edu.au/conf-ranks/?search=IACD&by=all&source=ICORE2026
-unverified:
-- Whether the workshop is part of EGC 2027 (the EGC 2027 site returned HTTP 503 on 2027-01-01)
-last_verified: 2027-01-01
+last_verified: 2027-01-02

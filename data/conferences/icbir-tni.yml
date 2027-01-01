@@ -7,19 +7,21 @@ areas: [general, ai, software]
 region: southeast-asia
 language: english
 frequency: annual
-organizer: Thai-Nichi Institute of Technology (TNI), Technology Promotion Association (Thailand-Japan), Artificial Intelligence Association of Thailand and IEEE Thailand Section
+organizer: Thai-Nichi Institute of Technology (TNI), Technology Promotion Association (Thailand-Japan) and Artificial Intelligence Association of Thailand
 organizer_country: [thailand]
 proceedings: IEEE Xplore
 archival: true
-fee: 350 USD regular presenter, 250 USD student presenter (2025, regular rate); 10% less for IEEE members
+fee: 17,000 THB regular presenter, 14,500 THB student presenter (2027, regular rate); less for early submission and for IEEE or AIAT members
 typical:
-  deadline_months: [12]
+  deadline_months: [1, 2, 3]
   conference_months: [5]
 links:
   website: https://icbir.tni.ac.th/
 notes:
 - Multidisciplinary conference in Bangkok every May; the program mixes applied AI, IT systems and e-learning with business and industrial engineering
 - IEEE publishes the proceedings; the 2021 to 2026 volumes are registered by IEEE
+- Only papers within the IEEE scope go to IEEE Xplore; other accepted papers appear in the ICBIR proceedings, and two of the five 2027 tracks (linguistics and humanities, business and social sciences) are non-IEEE
+- Three submission rounds; the earlier rounds pay a lower registration fee (2026 and 2027)
 - Different from the ICBIR on biomimetic intelligence and robotics, which shares the acronym
 - Not listed in the CORE ICORE2026 portal
 editions:
@@ -41,7 +43,75 @@ editions:
   start: 2026-05-21
   end: 2026-05-22
   location: Bangkok, Thailand
+  url: https://icbir.tni.ac.th/2026/
+  deadlines:
+  - kind: submission
+    date: 2026-01-15
+    label: Extra early-bird round
+  - kind: submission
+    date: 2026-02-15
+    label: Early-bird round
+  - kind: submission
+    date: 2026-03-15
+    label: Regular round (extended from 2026-02-28)
+  - kind: notification
+    date: 2026-02-16
+    label: Extra early-bird round
+  - kind: notification
+    date: 2026-03-16
+    label: Early-bird round
+  - kind: notification
+    date: 2026-03-31
+    label: Regular round
+  - kind: camera_ready
+    date: 2026-02-28
+    label: Extra early-bird round
+  - kind: camera_ready
+    date: 2026-03-31
+    label: Early-bird round
+  - kind: camera_ready
+    date: 2026-04-17
+    label: Regular round
+- year: 2027
+  label: 12th ICBIR
+  start: 2027-05-13
+  end: 2027-05-14
+  location: Thai-Nichi Institute of Technology, Bangkok, Thailand
+  url: https://icbir.tni.ac.th/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2027-01-11
+    label: Extra early-bird round
+  - kind: submission
+    date: 2027-02-08
+    label: Early-bird round
+  - kind: submission
+    date: 2027-03-01
+    label: Regular round
+  - kind: notification
+    date: 2027-01-31
+    label: Extra early-bird round
+  - kind: notification
+    date: 2027-02-28
+    label: Early-bird round
+  - kind: notification
+    date: 2027-03-21
+    label: Regular round
+  - kind: camera_ready
+    date: 2027-02-21
+    label: Extra early-bird round
+  - kind: camera_ready
+    date: 2027-03-21
+    label: Early-bird round
+  - kind: camera_ready
+    date: 2027-04-11
+    label: Regular round
 sources:
+- https://icbir.tni.ac.th/
+- https://icbir.tni.ac.th/call-for-papers/
+- https://icbir.tni.ac.th/registration/
+- https://icbir.tni.ac.th/2026/
 - https://www.proceedings.com/content/086/086514webtoc.pdf
 - https://grad.ssru.ac.th/en/news/view/22112024
 - https://grad.ssru.ac.th/useruploads/files/20241121/b2b38db46ecf529e8db5ce0165209bfdd6208a40.pdf
@@ -49,7 +119,6 @@ sources:
 - https://api.crossref.org/works/10.1109/icbir69932.2026
 - "https://api.crossref.org/works?query.container-title=Business+and+Industrial+Research+ICBIR&filter=from-pub-date:2021"
 - "https://portal.core.edu.au/conf-ranks/?search=ICBIR&by=all&source=ICORE2026"
-last_verified: 2027-01-01
+last_verified: 2027-01-02
 unverified:
-- The conference site blocked automated access (bot check, 2027-01-01), so the 2026 deadlines and any 2027 announcement are missing; the 2026 dates come from the IEEE proceedings front matter
-- Organizers, fee and deadlines are taken from the 2025 call, as first published
+- The 2025 deadlines are taken from the 2025 call as first published, so later extensions may be missing

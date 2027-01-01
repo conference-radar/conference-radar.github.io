@@ -5,16 +5,24 @@ type: conference
 tier: minor
 areas: [ai, vision, general]
 region: middle-east
+language: mixed
 frequency: annual
+organizer: Iranian Society for Biomedical Engineering with a host university (Isfahan University of Technology in 2026)
 organizer_country: [other]
 proceedings: IEEE Xplore
 archival: true
 typical:
+  deadline_months: [9]
   conference_months: [11]
+links:
+  website: https://icbme.ir/
 notes:
 - National biomedical engineering conference of Iran with an international edition number (32nd national and 10th international in 2025)
 - Medical imaging, EEG and deep learning papers appear next to biomechanics and biomaterials
-- Held in Tehran from 2021 to 2024 and in Tabriz in 2025
+- Held in Tehran from 2021 to 2024, in Tabriz in 2025 and in Isfahan in 2026
+- Papers in Persian or English; only English papers can go to IEEE Xplore, for an extra indexing fee (2026 guidelines)
+- English papers have a standard limit of 5 pages, up to 8 pages with an extra page fee (2026 guidelines)
+- At least one author must be a university faculty member (2026 guidelines)
 - IEEE publishes the proceedings; the 2021 to 2025 volumes are registered by IEEE
 - Not listed in the CORE ICORE2026 portal
 editions:
@@ -28,12 +36,29 @@ editions:
   start: 2025-11-19
   end: 2025-11-20
   location: Tabriz, Iran
+- year: 2026
+  label: 33rd national and 11th international
+  start: 2026-11-18
+  end: 2026-11-19
+  location: Isfahan University of Technology, Isfahan, Iran
+  url: https://icbme.ir/
+  status: confirmed
+  deadlines:
+  - kind: submission
+    date: 2026-09-11
+    label: Papers (final extension)
+  - kind: notification
+    date: 2026-10-02
 sources:
+- https://icbme.ir/
+- https://icbme.ir/news
+- https://icbme.ir/authors/3
 - https://www.proceedings.com/content/084/084671webtoc.pdf
 - https://api.crossref.org/works/10.1109/icbme68496.2025
 - https://api.crossref.org/works/10.1109/icbme64381.2024
 - "https://api.crossref.org/works?query.container-title=Iranian+Conference+on+Biomedical+Engineering+ICBME&filter=from-pub-date:2021"
 - "https://portal.core.edu.au/conf-ranks/?search=ICBME&by=all&source=ICORE2026"
-last_verified: 2027-01-01
+last_verified: 2027-01-02
 unverified:
-- The official sites (icbme.iut.ac.ir, icbme.ir) could not be reached on 2027-01-01, so the current website, the 2026 edition, all deadlines and the organizer are not confirmed
+- The 2026 paper deadline differs on the official site; the home page and the news give 2026-09-11, the submission guidelines give 2026-09-14
+- No 2027 edition announced on icbme.ir as of 2027-01-02; the 2024 and 2025 deadlines are missing
