@@ -425,7 +425,7 @@ def llms_txt(meta: dict, base: str, areas: list[str], summaries: list[dict], fil
         f"Non-commercial use is free with credit: name Conference Radar and link to {base}",
         "- Commercial use of the data (for example inside a paid product or service) needs permission: jongmin@jaist.ac.jp",
         "- CORE and CCF ranks belong to their publishers and are not covered by this license.",
-        "- Code: MIT.",
+        "- Code of the site: MITNAC-1.0 (MIT No AI Corporations License). The data and API above are not affected.",
         "",
         "## Source",
         "",

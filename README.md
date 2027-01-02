@@ -117,12 +117,15 @@ Each file lists its sources and the date it was last verified.
 | What | License | In short |
 | --- | --- | --- |
 | Data: `data/`, and everything generated from it (`conferences.json`, `api/v1/`, `llms.txt`) | [CC BY-NC 4.0](LICENSE-DATA) | Free for non-commercial use with credit. Commercial use needs permission. |
-| Code: `scripts/`, `site/`, `.github/` | [MIT](LICENSE-CODE) | Free for any use. Keep the copyright notice. |
+| Code: `scripts/`, `site/`, `.github/` | [MIT No AI Corporations (MITNAC-1.0)](LICENSE-CODE) | Same freedoms as MIT for everyone except companies that build and offer general-purpose AI models (Claude, GPT, Gemini, ...): no training, scraping or evaluation on the code. |
 
 - **Credit**: name Conference Radar, link to https://conference-radar.github.io/ and to the
   [license](https://creativecommons.org/licenses/by-nc/4.0/), and say if you changed the data. For example:
   "Conference data from [Conference Radar](https://conference-radar.github.io/) by Jongmin Lee and contributors,
   [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)".
+- **No AI on the code**: No Claude, no GPT, no Gemini. AI companies get no rights to the code. You may still use AI
+  tools on your own copy, and the data and the [API](#api-for-ai-agents-and-scripts) stay open to AI agents under
+  CC BY-NC 4.0. MITNAC-1.0 is source-available, not an OSI-approved open source license.
 - **Commercial use of the data** (for example inside a paid product or service): ask first at jongmin@jaist.ac.jp.
 - **Not covered**: CORE and CCF ranks belong to their publishers, and conference names and logos to their owners.
   Check their terms if you reuse those parts.

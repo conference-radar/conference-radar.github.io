@@ -87,5 +87,5 @@ bullet.
 ## License of contributions
 
 By contributing (a pull request, the form or an issue) you agree that your data is published under
-[CC BY-NC 4.0](LICENSE-DATA) and your code under [MIT](LICENSE-CODE), and that the maintainer may also permit
+[CC BY-NC 4.0](LICENSE-DATA) and your code under [MITNAC-1.0](LICENSE-CODE), and that the maintainer may also permit
 commercial use of the data. Only send text you wrote yourself or are allowed to share.
