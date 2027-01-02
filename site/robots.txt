@@ -1,0 +1,58 @@
+# Conference Radar
+#
+# Search engines and AI agents acting for a person are welcome: start at /llms.txt.
+# Collecting this site to train AI models is not allowed. No Claude, no GPT, no Gemini.
+
+User-agent: *
+Allow: /
+
+# Shared "no AI training" preference (draft-kelley-aipref-training-preference-signal)
+User-agent: __usage_ai-training
+Disallow: /
+
+# Crawlers and control tokens used to collect AI training data
+User-agent: AI2Bot
+User-agent: Ai2Bot-Dolma
+User-agent: Amazonbot
+User-agent: anthropic-ai
+User-agent: Applebot-Extended
+User-agent: Brightbot
+User-agent: Bytespider
+User-agent: CCBot
+User-agent: ChatGLM-Spider
+User-agent: ClaudeBot
+User-agent: cohere-training-data-crawler
+User-agent: Cotoyogi
+User-agent: DeepSeekBot
+User-agent: ERNIEBot
+User-agent: FacebookBot
+User-agent: Factset_spyderbot
+User-agent: FriendlyCrawler
+User-agent: Google-Extended
+User-agent: GPTBot
+User-agent: Hunyuan
+User-agent: ICC-Crawler
+User-agent: img2dataset
+User-agent: ISSCyberRiskCrawler
+User-agent: Kangaroo Bot
+User-agent: KimiBot
+User-agent: laion-huggingface-processor
+User-agent: LAIONDownloader
+User-agent: meta-externalagent
+User-agent: MistralAI-Training
+User-agent: MoonshotBot
+User-agent: omgili
+User-agent: omgilibot
+User-agent: PanguBot
+User-agent: QwenBot
+User-agent: RiverBot
+User-agent: SBIntuitionsBot
+User-agent: TikTokSpider
+User-agent: Timpibot
+User-agent: VelenPublicWebCrawler
+User-agent: Webzio-Extended
+User-agent: xAI-Grok
+User-agent: YandexAdditional
+User-agent: YandexAdditionalBot
+User-agent: YiBot
+Disallow: /
